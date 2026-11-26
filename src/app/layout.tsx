@@ -7,6 +7,7 @@ import ChatWidget from '@/components/ChatWidget';
 import Analytics from '@/components/Analytics';
 import { SITE_NAME, SITE_URL, PHONE, ADDRESS, HIC_NUMBER, LOGO_URL, OG_IMAGE, OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT } from '@/lib/constants';
 
+import Script from "next/script";
 const inter = Inter({
   subsets: ['latin'],
   variable: '--font-inter',
@@ -118,6 +119,13 @@ export default function RootLayout({
         <Footer />
         <FloatingCTA />
         <ChatWidget />
+              {/* GHL External Tracking (Settings > External Tracking) */}
+        <Script
+          id="ghl-external-tracking"
+          src="https://link.msgsndr.com/js/external-tracking.js"
+          data-tracking-id="tk_441e209ef75d424f9b4061dd31387464"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
