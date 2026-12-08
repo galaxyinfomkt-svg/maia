@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "framingham",
+ "meta": "Fiber cement siding in Framingham, MA. James Hardie lap, panel and shingle installed to spec; our HardiePlank job is 8 miles away in Marlborough.",
+ "answer": "Maia Construction installs James Hardie fiber cement siding on Framingham homes, to the clearances and joint details the manufacturer requires. Our nearest finished fiber cement job is 8 miles northwest in Marlborough, and our shop is in Charlton, 30 miles west of the city.",
+ "housesHeading": "Why Framingham owners ask about fiber cement",
+ "houses": [
+  "Money is the plain reason. The Census values the median owner-occupied home in Framingham at $627,300, and at that level owners think harder about what the house looks like from the street in fifteen years. Fiber cement holds a painted finish far longer than wood, shows no seams or snap-on corners, and does not go wavy on a hot wall.",
+  "The houses decide how it goes on. On a ranch or split-level, long low walls call for full-length boards and carefully placed butt joints, each one with flashing behind it. Joints are kept off the area beside the front door and staggered from course to course so they never climb the wall like a ladder.",
+  "Clearances are where installations fail, and Framingham's mid-century houses test them. Low roofs over a breezeway or garage, concrete stoops, and decks added later all come close to the wall. Fiber cement has to stop short of each one by a set distance and be flashed there. A board run tight to a stoop or a roof will wick water into its cut edge, and 48 inches of precipitation a year gives it plenty to wick."
+ ],
+ "materialHeading": "Lap, panel, shingle and finish",
+ "material": [
+  "Lap board is what most people picture. Vertical panel with battens suits a gable or an entry bump-out as an accent. Shingle panels give the staggered look of cedar for a dormer or upper storey. Any of them comes factory-finished, which is the tidier route in a neighbourhood of close lots since nothing is sprayed on site, or primed if you want a custom colour. Trim is done in PVC."
+ ],
+ "permitHeading": "Permit and districts",
+ "permit": "The building permit is applied for online through the city's OpenGov portal. Framingham also has local historic districts, the Centre Common and Jonathan Maynard districts among them, where the commission may want to see the proposed material and exposure before approving a change.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The carriage house we clad in Marlborough is the closest example: new construction in HardiePlank, chosen so the outbuilding would keep pace with the main house without the seasonal movement vinyl shows."
+ },
+ "faqs": [
+  {"q": "Can fiber cement be installed over my existing siding?", "a": "No. It needs a flat, solid nailing base and a proper water barrier behind it. The old siding comes off, the sheathing is checked and repaired, and new wrap goes on first."},
+  {"q": "How is it different from the old asbestos shingles?", "a": "Modern fiber cement contains no asbestos. If your house still has the old asbestos-cement shingles, removing them is regulated by MassDEP, and that has to be planned before any new siding is ordered."},
+  {"q": "What upkeep does it need?", "a": "Wash it, keep the caulked joints at windows and trim in good order, and repaint when the finish eventually dulls."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25077); NOAA RCC-ACIS, 1991-2020 averages; James Hardie installation requirements; Massachusetts Historical Commission inventory; MassDEP 310 CMR 7.15; our project records."
+}

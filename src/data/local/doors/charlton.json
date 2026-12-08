@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "charlton",
+ "meta": "Door installation in Charlton, MA: entry doors, sliders to the deck and storm doors, set on flashed sills by a local crew. Free written estimate.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors for Charlton homeowners. We work from our shop in town, check the opening for rot and square before quoting, and confirm the swing, the size and the price in writing.",
+ "housesHeading": "Front door, slider, and the door from the garage",
+ "houses": [
+  "Charlton is a town of owner-occupied single houses. The Census counts 4,286 detached homes and puts owner-occupancy at 85%. A house like that often has three exterior doors doing different jobs: a front entry that faces the road and the weather, a glass door at the back, and a side or garage door that gets the daily traffic. They wear out differently.",
+  "The front entry fails at the bottom. Snow piles against it, the sun melts it, and the water runs to the threshold. Where there is no pan under that threshold, it soaks into the sill and the bottom of the jambs. The usual signs are a door that sticks in March, a soft spot when you press the jamb near the floor, and daylight under the sweep.",
+  "Back doors on houses of this age are often sliders. Their rollers flatten, the track fills with grit, and the fixed panel loses its seal and fogs. Winter matters for both kinds of door: the town centre averages 5 nights a year at zero or colder, when every gap in a weatherstrip is felt."
+ ],
+ "materialHeading": "Choosing the unit",
+ "material": [
+  "For an exposed front entry we recommend a fiberglass slab. It does not swell, dent or rust. Add a storm door or a small roof over it if the entry faces the prevailing weather. For the back, decide between a slider, which needs no swing room, and a hinged French door, which seals tighter when closed. The side door can be insulated steel. Each one is set on a flashed sill pan and fastened through to the framing."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A door replaced in its existing opening is usually treated as an ordinary repair, and enlarging or cutting a new opening is not. Building Inspectional Services at 37 Main Street will say which applies, and we file when one is required.",
+ "nearbyHeading": "Door work on record",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our photographed door project is in Norfolk, 33 miles east: a black fiberglass entry with sidelights, two sliders and a garage-to-house door, each cased and finished inside. One of our Google reviews is for a ProVia storm door installation."
+ },
+ "faqs": [
+  {"q": "Can a slider be changed to a French door?", "a": "Usually, if the opening width suits a standard hinged unit. We measure the rough opening and the floor heights inside and out before recommending it."},
+  {"q": "Why does my door only stick in late winter?", "a": "Frost under the stoop or water in the sill is lifting or swelling something. The door is telling you the opening is wet. Planing the edge treats the symptom."},
+  {"q": "Do you finish the inside trim?", "a": "Yes. A new door is cased inside as part of the job, so you are not left with a gap to patch."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); NOAA RCC-ACIS, 1991-2020 averages; CMRPC Charlton Permitting Guide (2025); our project records and Google reviews."
+}

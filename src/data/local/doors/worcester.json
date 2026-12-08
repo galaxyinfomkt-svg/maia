@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "worcester",
+ "meta": "Entry, patio and storm door installation in Worcester, MA. Settled openings rebuilt square, sills flashed, multi-family entries handled. (508) 859-9880.",
+ "answer": "Maia Construction installs entry doors, patio doors and storm doors in Worcester, and repairs the opening before the new unit goes in. We are an exterior contractor based in Charlton, registered in Massachusetts as HIC #204634, and the estimate is free and written.",
+ "housesHeading": "Old openings, many entries",
+ "houses": [
+  "A door is a rectangle and an old opening rarely is. Worcester's housing is among the older stock we work on, and decades of frost under a front stoop will tip a sill and rack a frame. We check the opening for square and level first, cut out any soft wood at the sill and the bottom of the jambs, and rebuild it true.",
+  "Then count the doors. The Census finds 7,433 Worcester homes in two-unit buildings and 21,346 in buildings of three or four. A three-decker has a shared front entry, a rear door on each porch, and sometimes a door to the basement, and they do not all need the same unit. The street door takes the weather, so that is where a fiberglass slab pays off.",
+  "Cold decides the rest. The centre of Worcester averages 5 nights a year at or below zero. At those temperatures a worn sweep and tired weatherstrip let in a draught you can feel across the room, and water sitting under a threshold with no pan beneath it freezes and lifts it."
+ ],
+ "materialHeading": "Fiberglass, steel, and where a storm door helps",
+ "material": [
+  "Fiberglass keeps its shape from season to season and will not dent or rust, so it is our pick for an entry with no porch roof over it. Insulated steel costs less and is hard to force, a good fit for a covered or secondary entry. A storm door adds a second seal and takes the rain off the main door on an exposed wall. Every unit we set sits on a flashed sill pan and is screwed through the jamb into the framing at the hinges."
+ ],
+ "permitHeading": "Permits and historic districts",
+ "permit": "Swapping a door in the same opening is a small job, and whether it needs a permit is Inspectional Services' decision. Widening an opening, or moving an exit in a multi-family building, does need one. In a local historic district the front door is a visible feature, and the commission may want to approve a new style before it is ordered.",
+ "nearbyHeading": "Our nearest photographed door job",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "It is in Norfolk, 26 miles east of Worcester: a fiberglass entry door with sidelights and a kitchen slider that came out and went back in the same day, cased inside before we left."
+ },
+ "faqs": [
+  {"q": "Will my apartment be left open overnight?", "a": "No. We do not leave an opening unsecured overnight."},
+  {"q": "Can you keep the old door and just fix the draught?", "a": "Sometimes. New weatherstrip, a sweep and an adjusted strike can buy years if the slab and frame are sound. If the sill is soft, that money is wasted."},
+  {"q": "Do you rekey or fit new locks?", "a": "We fit the hardware chosen for the new door, including multi-point locks, and adjust the latch before handing over the keys."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); NOAA RCC-ACIS, 1991-2020 averages; City of Worcester landlord guidance (2025); our project records."
+}

@@ -1,0 +1,393 @@
+{
+ "town": "Stoughton",
+ "slug": "stoughton",
+ "county": "Norfolk",
+ "zip": "02072",
+ "isShopTown": false,
+ "fromShop": {
+  "straightMiles": 44,
+  "direction": "east",
+  "roadMiles": 61,
+  "minutesNoTraffic": 83,
+  "mainRoads": [
+   "I-90",
+   "I-95",
+   "Route 20"
+  ]
+ },
+ "milesFromCoast": 13,
+ "exposureBand": "near-coastal",
+ "elevationFt": 234,
+ "housing": {
+  "homes": 11742,
+  "typicalYearBuilt": 1969,
+  "pctBuiltBefore1940": 17,
+  "pctBuiltBefore1960": 35,
+  "pctBuiltBefore1980": 71,
+  "pctOwnerOccupied": 74,
+  "pctSingleFamily": 63,
+  "pctIn2to4FamilyBuildings": 16,
+  "pctByDecade": {
+   "pre1940": 17,
+   "1940s": 7,
+   "1950s": 12,
+   "1960s": 16,
+   "1970s": 20,
+   "1980s": 11,
+   "1990s": 5,
+   "2000s": 5,
+   "2010s": 6,
+   "2020s": 1
+  },
+  "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+ },
+ "structures": {
+  "detached": 7339,
+  "attached": 931,
+  "two": 559,
+  "threeFour": 654,
+  "fivePlus": 2237,
+  "mobile": 22,
+  "total": 11742
+ },
+ "heating": {
+  "occupiedHomes": 11302,
+  "homes": {
+   "gas": 6517,
+   "bottled": 252,
+   "electric": 1471,
+   "oil": 2763,
+   "coal": 39,
+   "wood": 30,
+   "solar": 63,
+   "other": 99,
+   "none": 68
+  },
+  "pct": {
+   "gas": 58,
+   "bottled": 2,
+   "electric": 13,
+   "oil": 24,
+   "solar": 1,
+   "other": 1,
+   "none": 1
+  },
+  "source": "ACS 2020-2024 (B25040)"
+ },
+ "medianHomeValue": 523800,
+ "utilities": {
+  "electric": "National Grid (Massachusetts Electric)",
+  "gas": "Eversource Energy (EGMA)",
+  "municipalLightPlant": false,
+  "source": "MassGIS utility provider layers"
+ },
+ "energyCode": {
+  "base": false,
+  "stretch": "2015-07-01",
+  "specialized": null,
+  "source": "Mass. DOER adoption list, 2026-11-03"
+ },
+ "buildingCode": {
+  "groundSnowPsf": 35,
+  "flatRoofSnowPsf": 35,
+  "designWindMph": 122,
+  "source": "780 CMR 10th ed., Table 301.2(2)"
+ },
+ "historic": {
+  "inventoried": 109,
+  "datedBefore1800": 18,
+  "dated1800s": 59,
+  "dated1900to1949": 20,
+  "oldestDatedYear": 1732,
+  "stylesMostRecorded": [
+   [
+    "Federal",
+    14
+   ],
+   [
+    "Colonial",
+    12
+   ],
+   [
+    "Greek Revival",
+    10
+   ],
+   [
+    "Queen Anne",
+    9
+   ],
+   [
+    "Classical Revival",
+    9
+   ],
+   [
+    "Italianate",
+    5
+   ]
+  ],
+  "localHistoricDistricts": [],
+  "nationalRegisterDistricts": [],
+  "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+ },
+ "climate": {
+  "frostNightsPerYear": 119,
+  "frostNightsRange": [
+   99,
+   134
+  ],
+  "daysNeverAboveFreezing": 26,
+  "nightsAtOrBelowZeroF": 2,
+  "precipitationInches": 51,
+  "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+ },
+ "nearestTownsWeServe": [
+  {
+   "town": "Canton",
+   "miles": 3,
+   "direction": "northwest"
+  },
+  {
+   "town": "Randolph",
+   "miles": 4,
+   "direction": "northeast"
+  },
+  {
+   "town": "Sharon",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Norwood",
+   "miles": 7,
+   "direction": "northwest"
+  },
+  {
+   "town": "Braintree",
+   "miles": 8,
+   "direction": "northeast"
+  },
+  {
+   "town": "Walpole",
+   "miles": 8,
+   "direction": "west"
+  }
+ ],
+ "ourPhotographedJobs": [
+  {
+   "id": "norfolk-ma-doors",
+   "title": "Entry & Patio Door Installation",
+   "town": "Norfolk, MA",
+   "milesFromTownCentre": 11,
+   "direction": "west",
+   "shows": [
+    "doors"
+   ],
+   "whatWasDone": "Sliding patio door replaced in a single day and a fiberglass entry door with sidelights — each one set, insulated and finished with full casing.",
+   "url": "/projects/entry-and-patio-door-installation-norfolk-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "natick-ma-siding",
+   "title": "Split-Level Siding Replacement",
+   "town": "Natick, MA",
+   "milesFromTownCentre": 16,
+   "direction": "northwest",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Full siding tear-off and replacement in grey vinyl over the original brick base, with black shutters and white trim.",
+   "url": "/projects/split-level-siding-replacement-natick-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "framingham-ma-siding",
+   "title": "Full Vinyl Siding Replacement",
+   "town": "Framingham, MA",
+   "milesFromTownCentre": 19,
+   "direction": "northwest",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Complete vinyl siding replacement on a Cape-style home — a striking navy-blue exterior that lifted both curb appeal and energy efficiency.",
+   "url": "/projects/full-vinyl-siding-replacement-framingham-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "woburn-ma-siding-windows",
+   "title": "Siding, Windows & Custom PVC Trim",
+   "town": "Woburn, MA",
+   "milesFromTownCentre": 25,
+   "direction": "north",
+   "shows": [
+    "siding",
+    "windows",
+    "exterior-trim",
+    "clapboard-siding"
+   ],
+   "whatWasDone": "Full exterior on a Woburn ranch — new vinyl siding, replacement windows, a bay window, and curved PVC trim cut on site to fit a Palladian arch.",
+   "url": "/projects/siding-windows-custom-pvc-trim-woburn-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "reading-ma-cedar",
+   "title": "Cedar Shingle Siding",
+   "town": "Reading, MA",
+   "milesFromTownCentre": 28,
+   "direction": "north",
+   "shows": [
+    "cedar-shingle-siding"
+   ],
+   "whatWasDone": "Hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards.",
+   "url": "/projects/cedar-shingle-siding-reading-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "marlborough-ma-siding",
+   "title": "Carriage House Fiber-Cement Siding",
+   "town": "Marlborough, MA",
+   "milesFromTownCentre": 28,
+   "direction": "northwest",
+   "shows": [
+    "fiber-cement-siding"
+   ],
+   "whatWasDone": "HardiePlank fiber-cement siding on a new carriage house — durable, low-maintenance protection built for New England weather.",
+   "url": "/projects/carriage-house-fiber-cement-siding-marlborough-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "hudson-ma-siding",
+   "title": "Complete Exterior Siding",
+   "town": "Hudson, MA",
+   "milesFromTownCentre": 30,
+   "direction": "northwest",
+   "shows": [
+    "siding"
+   ],
+   "whatWasDone": "Full exterior siding installation in olive-green vinyl on a gambrel-roof home — weather-tight, energy-efficient and cleanly finished.",
+   "url": "/projects/complete-exterior-siding-hudson-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "worcester-ma-siding",
+   "title": "Cedar-to-Vinyl Siding Transformation",
+   "town": "Worcester, MA",
+   "milesFromTownCentre": 37,
+   "direction": "west",
+   "shows": [
+    "siding",
+    "siding-replacement",
+    "exterior-trim"
+   ],
+   "whatWasDone": "Worn cedar shingles replaced with blue-grey vinyl siding and a rebuilt front porch on a Dutch Colonial.",
+   "url": "/projects/cedar-to-vinyl-siding-transformation-worcester-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "atkinson-nh-siding",
+   "title": "Whole-House Siding Replacement",
+   "town": "Atkinson, NH",
+   "milesFromTownCentre": 49,
+   "direction": "north",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Failing cedar shakes and mismatched vinyl stripped off, then re-clad end to end in blue-grey vinyl siding with all-new trim and corner boards.",
+   "url": "/projects/whole-house-siding-replacement-atkinson-nh/",
+   "outOfState": true
+  },
+  {
+   "id": "manchester-nh-siding",
+   "title": "Vinyl Siding Replacement",
+   "town": "Manchester, NH",
+   "milesFromTownCentre": 63,
+   "direction": "north",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Two-family in Manchester, NH stripped of its old cement-shingle siding and re-clad in grey vinyl, with new white trim and a shingle-profile gable.",
+   "url": "/projects/vinyl-siding-replacement-manchester-nh/",
+   "outOfState": true
+  }
+ ],
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25",
+  "26",
+  "28",
+  "30",
+  "35",
+  "37",
+  "39",
+  "44",
+  "49",
+  "51",
+  "58",
+  "59",
+  "61",
+  "63",
+  "68",
+  "71",
+  "74",
+  "83",
+  "90",
+  "95",
+  "99",
+  "109",
+  "119",
+  "122",
+  "134",
+  "234",
+  "252",
+  "559",
+  "654",
+  "780",
+  "931",
+  "1471",
+  "1732",
+  "1969",
+  "1991",
+  "2015",
+  "2020",
+  "2024",
+  "2026",
+  "2237",
+  "2763",
+  "6517",
+  "7339",
+  "02072",
+  "11302",
+  "11742",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "523800"
+ ]
+}

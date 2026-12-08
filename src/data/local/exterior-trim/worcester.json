@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "worcester",
+ "meta": "Exterior trim repair in Worcester, MA: fascia, soffit, corner boards, bay and porch trim rebuilt in PVC or wood. MA HIC #204634. Free written estimate.",
+ "answer": "Maia Construction replaces and rebuilds exterior trim in Worcester: fascia and soffit, rake and corner boards, window and door casings, and the trim on bays and porches. The work is done in cellular PVC where water sits and in wood where the house calls for it, by our own crew from Charlton.",
+ "housesHeading": "Where trim goes first on a Worcester house",
+ "houses": [
+  "Count the trim on a three-decker. Each floor has a bay window on the front and a porch on the back, so one building carries three sets of bay skirts, three porch beams, and a cornice three storeys away from anyone's paintbrush. The state's historic inventory lists 437 buildings in Worcester under the style name Triple-decker. Their trim rots in the same places: the flat tops of the bay skirts, the ends of porch beams, and the fascia behind a gutter that has been overflowing for years.",
+  "Single-family houses fail lower down. The bottom few inches of a corner board wick water from a wet foundation line, and a window sill that has lost its pitch holds every rain. When ice builds at the eaves, meltwater backs up behind the fascia and runs into the soffit.",
+  "Before we price a trim job we take off any metal wrap covering the wood. Aluminium coil hides rot for decades, and the framing under a wrapped sill or beam end is often worse than the trim itself."
+ ],
+ "materialHeading": "PVC, wood, and matching old profiles",
+ "material": [
+  "Cellular PVC does not rot and takes paint well, so it is our default for fascia, rakes, skirts and the bottoms of corner boards. Wood stays on the table when a profile has to match its neighbours exactly, as on a Queen Anne porch or a bracketed cornice. Where the original moulding is no longer sold, a profile can be built up from stock pieces or cut to the old pattern."
+ ],
+ "permitHeading": "Trim in a historic district",
+ "permit": "Cornices, casings and corner boards are exactly what a local historic district commission looks at. If your house is in one of Worcester's districts, the commission may need to approve a change of material or profile that shows from the street before work starts. Whether a trim job needs a building permit depends on its size, and Inspectional Services makes that call.",
+ "nearbyHeading": "Trim work on our Worcester project",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "On the Dutch Colonial we re-sided in Worcester, the gambrel edges, porch columns and window surrounds were all finished in new white trim, and the front porch and its railings were rebuilt."
+ },
+ "faqs": [
+  {"q": "Can you fix trim without replacing my siding?", "a": "Yes. Trim can be done as a job of its own. We cut the siding back only as far as needed to flash the new piece properly."},
+  {"q": "My gutters overflow. Is the fascia behind them rotted?", "a": "Probably in places. We pull one section of gutter to look. If the board is soft we replace it in PVC before the gutter goes back."},
+  {"q": "Will PVC look like plastic on an old house?", "a": "Painted, it reads as wood from the ground. Its joints do need to be glued and fastened correctly, because PVC moves with temperature more than wood does."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; our project records."
+}

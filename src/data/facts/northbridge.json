@@ -1,0 +1,392 @@
+{
+ "town": "Northbridge",
+ "slug": "northbridge",
+ "county": "Worcester",
+ "zip": "01534",
+ "isShopTown": false,
+ "fromShop": {
+  "straightMiles": 16,
+  "direction": "east",
+  "roadMiles": 19,
+  "minutesNoTraffic": 36,
+  "mainRoads": [
+   "Central Turnpike",
+   "Sutton Avenue",
+   "Oxford Road"
+  ]
+ },
+ "milesFromCoast": 38,
+ "exposureBand": "inland",
+ "elevationFt": 309,
+ "housing": {
+  "homes": 7173,
+  "typicalYearBuilt": 1973,
+  "pctBuiltBefore1940": 25,
+  "pctBuiltBefore1960": 39,
+  "pctBuiltBefore1980": 56,
+  "pctOwnerOccupied": 70,
+  "pctSingleFamily": 56,
+  "pctIn2to4FamilyBuildings": 21,
+  "pctByDecade": {
+   "pre1940": 25,
+   "1940s": 5,
+   "1950s": 10,
+   "1960s": 9,
+   "1970s": 8,
+   "1980s": 14,
+   "1990s": 13,
+   "2000s": 10,
+   "2010s": 7,
+   "2020s": 1
+  },
+  "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+ },
+ "structures": {
+  "detached": 4047,
+  "attached": 953,
+  "two": 706,
+  "threeFour": 507,
+  "fivePlus": 960,
+  "mobile": 0,
+  "total": 7173
+ },
+ "heating": {
+  "occupiedHomes": 6710,
+  "homes": {
+   "gas": 1944,
+   "bottled": 278,
+   "electric": 1063,
+   "oil": 3260,
+   "wood": 113,
+   "other": 52
+  },
+  "pct": {
+   "gas": 29,
+   "bottled": 4,
+   "electric": 16,
+   "oil": 49,
+   "wood": 2,
+   "other": 1
+  },
+  "source": "ACS 2020-2024 (B25040)"
+ },
+ "medianHomeValue": 448600,
+ "utilities": {
+  "electric": "National Grid (Massachusetts Electric)",
+  "gas": "Eversource Energy (NSTAR Gas)",
+  "municipalLightPlant": false,
+  "source": "MassGIS utility provider layers"
+ },
+ "energyCode": {
+  "base": false,
+  "stretch": "2017-01-01",
+  "specialized": null,
+  "source": "Mass. DOER adoption list, 2026-11-03"
+ },
+ "buildingCode": {
+  "groundSnowPsf": 40,
+  "flatRoofSnowPsf": 35,
+  "designWindMph": 119,
+  "source": "780 CMR 10th ed., Table 301.2(2)"
+ },
+ "historic": {
+  "inventoried": 452,
+  "datedBefore1800": 2,
+  "dated1800s": 204,
+  "dated1900to1949": 34,
+  "oldestDatedYear": 1775,
+  "stylesMostRecorded": [
+   [
+    "Greek Revival",
+    76
+   ],
+   [
+    "Queen Anne",
+    58
+   ],
+   [
+    "Colonial Revival",
+    12
+   ],
+   [
+    "Federal",
+    11
+   ],
+   [
+    "Italianate",
+    7
+   ],
+   [
+    "Stick Style",
+    7
+   ]
+  ],
+  "localHistoricDistricts": [
+   "Whitinsville - Downtown Crossroads Historic District"
+  ],
+  "nationalRegisterDistricts": [
+   "Blackstone Canal Historic District",
+   "Linwood Historic District",
+   "Rockdale Common Housing District",
+   "Whitinsville Historic District"
+  ],
+  "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+ },
+ "climate": {
+  "frostNightsPerYear": 137,
+  "frostNightsRange": [
+   119,
+   156
+  ],
+  "daysNeverAboveFreezing": 29,
+  "nightsAtOrBelowZeroF": 5,
+  "precipitationInches": 49,
+  "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+ },
+ "nearestTownsWeServe": [
+  {
+   "town": "Upton",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Grafton",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Uxbridge",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Hopedale",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Mendon",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Millbury",
+   "miles": 6,
+   "direction": "northwest"
+  }
+ ],
+ "ourPhotographedJobs": [
+  {
+   "id": "worcester-ma-siding",
+   "title": "Cedar-to-Vinyl Siding Transformation",
+   "town": "Worcester, MA",
+   "milesFromTownCentre": 11,
+   "direction": "northwest",
+   "shows": [
+    "siding",
+    "siding-replacement",
+    "exterior-trim"
+   ],
+   "whatWasDone": "Worn cedar shingles replaced with blue-grey vinyl siding and a rebuilt front porch on a Dutch Colonial.",
+   "url": "/projects/cedar-to-vinyl-siding-transformation-worcester-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "framingham-ma-siding",
+   "title": "Full Vinyl Siding Replacement",
+   "town": "Framingham, MA",
+   "milesFromTownCentre": 15,
+   "direction": "northeast",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Complete vinyl siding replacement on a Cape-style home — a striking navy-blue exterior that lifted both curb appeal and energy efficiency.",
+   "url": "/projects/full-vinyl-siding-replacement-framingham-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "marlborough-ma-siding",
+   "title": "Carriage House Fiber-Cement Siding",
+   "town": "Marlborough, MA",
+   "milesFromTownCentre": 15,
+   "direction": "north",
+   "shows": [
+    "fiber-cement-siding"
+   ],
+   "whatWasDone": "HardiePlank fiber-cement siding on a new carriage house — durable, low-maintenance protection built for New England weather.",
+   "url": "/projects/carriage-house-fiber-cement-siding-marlborough-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "norfolk-ma-doors",
+   "title": "Entry & Patio Door Installation",
+   "town": "Norfolk, MA",
+   "milesFromTownCentre": 17,
+   "direction": "east",
+   "shows": [
+    "doors"
+   ],
+   "whatWasDone": "Sliding patio door replaced in a single day and a fiberglass entry door with sidelights — each one set, insulated and finished with full casing.",
+   "url": "/projects/entry-and-patio-door-installation-norfolk-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "hudson-ma-siding",
+   "title": "Complete Exterior Siding",
+   "town": "Hudson, MA",
+   "milesFromTownCentre": 17,
+   "direction": "north",
+   "shows": [
+    "siding"
+   ],
+   "whatWasDone": "Full exterior siding installation in olive-green vinyl on a gambrel-roof home — weather-tight, energy-efficient and cleanly finished.",
+   "url": "/projects/complete-exterior-siding-hudson-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "natick-ma-siding",
+   "title": "Split-Level Siding Replacement",
+   "town": "Natick, MA",
+   "milesFromTownCentre": 18,
+   "direction": "northeast",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Full siding tear-off and replacement in grey vinyl over the original brick base, with black shutters and white trim.",
+   "url": "/projects/split-level-siding-replacement-natick-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "woburn-ma-siding-windows",
+   "title": "Siding, Windows & Custom PVC Trim",
+   "town": "Woburn, MA",
+   "milesFromTownCentre": 34,
+   "direction": "northeast",
+   "shows": [
+    "siding",
+    "windows",
+    "exterior-trim",
+    "clapboard-siding"
+   ],
+   "whatWasDone": "Full exterior on a Woburn ranch — new vinyl siding, replacement windows, a bay window, and curved PVC trim cut on site to fit a Palladian arch.",
+   "url": "/projects/siding-windows-custom-pvc-trim-woburn-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "reading-ma-cedar",
+   "title": "Cedar Shingle Siding",
+   "town": "Reading, MA",
+   "milesFromTownCentre": 38,
+   "direction": "northeast",
+   "shows": [
+    "cedar-shingle-siding"
+   ],
+   "whatWasDone": "Hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards.",
+   "url": "/projects/cedar-shingle-siding-reading-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "atkinson-nh-siding",
+   "title": "Whole-House Siding Replacement",
+   "town": "Atkinson, NH",
+   "milesFromTownCentre": 54,
+   "direction": "northeast",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Failing cedar shakes and mismatched vinyl stripped off, then re-clad end to end in blue-grey vinyl siding with all-new trim and corner boards.",
+   "url": "/projects/whole-house-siding-replacement-atkinson-nh/",
+   "outOfState": true
+  },
+  {
+   "id": "manchester-nh-siding",
+   "title": "Vinyl Siding Replacement",
+   "town": "Manchester, NH",
+   "milesFromTownCentre": 59,
+   "direction": "north",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Two-family in Manchester, NH stripped of its old cement-shingle siding and re-clad in grey vinyl, with new white trim and a shingle-profile gable.",
+   "url": "/projects/vinyl-siding-replacement-manchester-nh/",
+   "outOfState": true
+  }
+ ],
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "25",
+  "29",
+  "34",
+  "35",
+  "36",
+  "38",
+  "39",
+  "40",
+  "49",
+  "52",
+  "54",
+  "56",
+  "58",
+  "59",
+  "70",
+  "76",
+  "113",
+  "119",
+  "137",
+  "156",
+  "204",
+  "278",
+  "309",
+  "452",
+  "507",
+  "706",
+  "780",
+  "953",
+  "960",
+  "1063",
+  "1775",
+  "1944",
+  "1973",
+  "1991",
+  "2017",
+  "2020",
+  "2024",
+  "2026",
+  "3260",
+  "4047",
+  "6710",
+  "7173",
+  "01534",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "448600"
+ ]
+}

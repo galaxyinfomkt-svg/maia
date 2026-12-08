@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "worcester",
+ "meta": "Siding repair in Worcester, MA: loose or cracked panels, leaks and storm damage traced to the cause and matched to the wall. Call (508) 859-9880.",
+ "answer": "Maia Construction repairs vinyl, wood, cedar and fiber cement siding in Worcester: a panel the wind pulled loose, a crack from a ladder or a ball, a stain that keeps coming back under a window. Our shop is about 23 minutes away in Charlton. We find where the water or the failure starts before we price anything.",
+ "housesHeading": "Why siding fails in Worcester",
+ "houses": [
+  "Cold does most of it. At the centre of Worcester the 1991 to 2020 record averages 138 nights a year at or below freezing and 33 days that never climb above it. Old vinyl turns brittle in that cold, so a knock that would only dent a panel in June cracks it in January. Water that has worked into a seam freezes there and opens the seam a little wider each winter.",
+  "Wind does the rest. Panels come off where a course was never locked into the one below, or where the nails were driven through the face in an earlier repair. One missing panel exposes the nailing hem of the next, and a single storm can unzip a whole gable. The fix is to re-lock and re-nail the surrounding courses.",
+  "The hard part on older vinyl is the match. Profiles are discontinued and colours fade, so a new panel never quite blends in. Where the repair faces the street, we take sound panels from a side nobody sees, use them for the visible patch, and put the new stock where the old ones came from."
+ ],
+ "materialHeading": "Repair it or replace the wall?",
+ "material": [
+  "A repair is worth doing when the damage has one cause and the wall around it is sound. It stops being worth it when panels crack wherever they are touched, or when we open one spot and the sheathing is soft well beyond it. In that case we show you the photos and say so, and the visit has still told you what you needed to know. Cedar shingles can be woven in one at a time."
+ ],
+ "permitHeading": "Do repairs need a permit?",
+ "permit": "Small ordinary repairs can be exempt from a building permit in Massachusetts, and larger ones are not. The call belongs to Worcester's Inspectional Services Department, not to the contractor, so ask before assuming either way.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "I own the building and do not live there. How do I see what you found?", "a": "In photos. Only 43% of Worcester homes are owner-occupied, so this is common. We photograph the damage, the cause and the finished repair, and you get the full set. The same set works for an insurance claim."},
+  {"q": "There is a stain on my ceiling near an outside wall. Is that siding?", "a": "It may be. Water often enters at a window head or where a porch roof meets the wall, and shows up indoors a few feet away. We trace the path from outside before opening anything."},
+  {"q": "Can a single cracked panel be changed without taking the wall apart?", "a": "Yes. Vinyl unlocks from the course above with a hand tool, the damaged piece comes out, and a replacement locks back in."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; US Census ACS 2020-24 (B25003)."
+}

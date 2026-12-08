@@ -1,0 +1,425 @@
+{
+ "town": "Framingham",
+ "slug": "framingham",
+ "county": "Middlesex",
+ "zip": "01701",
+ "isShopTown": false,
+ "fromShop": {
+  "straightMiles": 30,
+  "direction": "east",
+  "roadMiles": 34,
+  "minutesNoTraffic": 51,
+  "mainRoads": [
+   "I-90",
+   "Route 20",
+   "Route 9"
+  ]
+ },
+ "milesFromCoast": 24,
+ "exposureBand": "inland",
+ "elevationFt": 163,
+ "housing": {
+  "homes": 27918,
+  "typicalYearBuilt": 1966,
+  "pctBuiltBefore1940": 17,
+  "pctBuiltBefore1960": 40,
+  "pctBuiltBefore1980": 73,
+  "pctOwnerOccupied": 55,
+  "pctSingleFamily": 52,
+  "pctIn2to4FamilyBuildings": 16,
+  "pctByDecade": {
+   "pre1940": 17,
+   "1940s": 3,
+   "1950s": 19,
+   "1960s": 18,
+   "1970s": 15,
+   "1980s": 9,
+   "1990s": 8,
+   "2000s": 2,
+   "2010s": 8,
+   "2020s": 1
+  },
+  "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+ },
+ "structures": {
+  "detached": 14534,
+  "attached": 1369,
+  "two": 1154,
+  "threeFour": 2016,
+  "fivePlus": 8845,
+  "mobile": 0,
+  "total": 27918
+ },
+ "heating": {
+  "occupiedHomes": 26803,
+  "homes": {
+   "gas": 12270,
+   "bottled": 581,
+   "electric": 7677,
+   "oil": 5678,
+   "coal": 33,
+   "wood": 162,
+   "solar": 75,
+   "other": 273,
+   "none": 54
+  },
+  "pct": {
+   "gas": 46,
+   "bottled": 2,
+   "electric": 29,
+   "oil": 21,
+   "wood": 1,
+   "other": 1
+  },
+  "source": "ACS 2020-2024 (B25040)"
+ },
+ "medianHomeValue": 627300,
+ "utilities": {
+  "electric": "Eversource Energy (NSTAR Electric)",
+  "gas": "Eversource Energy (NSTAR Gas)",
+  "municipalLightPlant": false,
+  "source": "MassGIS utility provider layers"
+ },
+ "energyCode": {
+  "base": false,
+  "stretch": "2014-01-01",
+  "specialized": "2026-07-01",
+  "source": "Mass. DOER adoption list, 2026-11-03"
+ },
+ "buildingCode": {
+  "groundSnowPsf": 40,
+  "flatRoofSnowPsf": 35,
+  "designWindMph": 119,
+  "source": "780 CMR 10th ed., Table 301.2(2)"
+ },
+ "historic": {
+  "inventoried": 953,
+  "datedBefore1800": 56,
+  "dated1800s": 457,
+  "dated1900to1949": 271,
+  "oldestDatedYear": 1662,
+  "stylesMostRecorded": [
+   [
+    "Colonial Revival",
+    121
+   ],
+   [
+    "Italianate",
+    80
+   ],
+   [
+    "Greek Revival",
+    78
+   ],
+   [
+    "Queen Anne",
+    69
+   ],
+   [
+    "Federal",
+    57
+   ],
+   [
+    "Classical Revival",
+    41
+   ]
+  ],
+  "localHistoricDistricts": [
+   "Brewer, Col. David House",
+   "Framingham Centre Common Historic District",
+   "H. H. Richardson Depot Historic District",
+   "Maynard, Jonathan Historic District"
+  ],
+  "nationalRegisterDistricts": [
+   "Concord Square Historic District",
+   "Framingham Centre Common Historic District",
+   "Irving Square Historic District",
+   "Saxonville Historic District",
+   "Sudbury Aqueduct Linear District",
+   "Sudbury Dam Historic District",
+   "Weston Aqueduct Linear District"
+  ],
+  "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+ },
+ "climate": {
+  "frostNightsPerYear": 137,
+  "frostNightsRange": [
+   117,
+   157
+  ],
+  "daysNeverAboveFreezing": 25,
+  "nightsAtOrBelowZeroF": 4,
+  "precipitationInches": 48,
+  "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+ },
+ "researched": {
+  "permitOffice": "City of Framingham Inspectional Services, 150 Concord Street. Online permitting moved to the city's OpenGov portal on July 1, 2025.",
+  "source": "https://www.framinghamma.gov/3604/Construction-Permits",
+  "checked": "2026-12-08",
+  "profile": "After World War II much of the new housing was split-level and ranch houses. Saxonville grew as a mill village; some mill-worker housing there dates to the 1820s. South Framingham became the commercial centre after the railroad arrived. Cochituate is NOT part of Framingham (it is a village of Wayland).",
+  "profileSource": "https://en.wikipedia.org/wiki/Framingham,_Massachusetts ; https://en.wikipedia.org/wiki/Saxonville_Historic_District (read 2026-11-17, PR 2)"
+ },
+ "nearestTownsWeServe": [
+  {
+   "town": "Ashland",
+   "miles": 3,
+   "direction": "southwest"
+  },
+  {
+   "town": "Natick",
+   "miles": 3,
+   "direction": "east"
+  },
+  {
+   "town": "Sherborn",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Holliston",
+   "miles": 5,
+   "direction": "south"
+  },
+  {
+   "town": "Hopkinton",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Southborough",
+   "miles": 6,
+   "direction": "west"
+  }
+ ],
+ "ourPhotographedJobs": [
+  {
+   "id": "framingham-ma-siding",
+   "title": "Full Vinyl Siding Replacement",
+   "town": "Framingham, MA",
+   "milesFromTownCentre": 0,
+   "direction": "here",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Complete vinyl siding replacement on a Cape-style home — a striking navy-blue exterior that lifted both curb appeal and energy efficiency.",
+   "url": "/projects/full-vinyl-siding-replacement-framingham-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "natick-ma-siding",
+   "title": "Split-Level Siding Replacement",
+   "town": "Natick, MA",
+   "milesFromTownCentre": 4,
+   "direction": "east",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Full siding tear-off and replacement in grey vinyl over the original brick base, with black shutters and white trim.",
+   "url": "/projects/split-level-siding-replacement-natick-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "marlborough-ma-siding",
+   "title": "Carriage House Fiber-Cement Siding",
+   "town": "Marlborough, MA",
+   "milesFromTownCentre": 8,
+   "direction": "northwest",
+   "shows": [
+    "fiber-cement-siding"
+   ],
+   "whatWasDone": "HardiePlank fiber-cement siding on a new carriage house — durable, low-maintenance protection built for New England weather.",
+   "url": "/projects/carriage-house-fiber-cement-siding-marlborough-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "hudson-ma-siding",
+   "title": "Complete Exterior Siding",
+   "town": "Hudson, MA",
+   "milesFromTownCentre": 11,
+   "direction": "northwest",
+   "shows": [
+    "siding"
+   ],
+   "whatWasDone": "Full exterior siding installation in olive-green vinyl on a gambrel-roof home — weather-tight, energy-efficient and cleanly finished.",
+   "url": "/projects/complete-exterior-siding-hudson-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "norfolk-ma-doors",
+   "title": "Entry & Patio Door Installation",
+   "town": "Norfolk, MA",
+   "milesFromTownCentre": 12,
+   "direction": "southeast",
+   "shows": [
+    "doors"
+   ],
+   "whatWasDone": "Sliding patio door replaced in a single day and a fiberglass entry door with sidelights — each one set, insulated and finished with full casing.",
+   "url": "/projects/entry-and-patio-door-installation-norfolk-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "woburn-ma-siding-windows",
+   "title": "Siding, Windows & Custom PVC Trim",
+   "town": "Woburn, MA",
+   "milesFromTownCentre": 19,
+   "direction": "northeast",
+   "shows": [
+    "siding",
+    "windows",
+    "exterior-trim",
+    "clapboard-siding"
+   ],
+   "whatWasDone": "Full exterior on a Woburn ranch — new vinyl siding, replacement windows, a bay window, and curved PVC trim cut on site to fit a Palladian arch.",
+   "url": "/projects/siding-windows-custom-pvc-trim-woburn-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "worcester-ma-siding",
+   "title": "Cedar-to-Vinyl Siding Transformation",
+   "town": "Worcester, MA",
+   "milesFromTownCentre": 20,
+   "direction": "west",
+   "shows": [
+    "siding",
+    "siding-replacement",
+    "exterior-trim"
+   ],
+   "whatWasDone": "Worn cedar shingles replaced with blue-grey vinyl siding and a rebuilt front porch on a Dutch Colonial.",
+   "url": "/projects/cedar-to-vinyl-siding-transformation-worcester-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "reading-ma-cedar",
+   "title": "Cedar Shingle Siding",
+   "town": "Reading, MA",
+   "milesFromTownCentre": 23,
+   "direction": "northeast",
+   "shows": [
+    "cedar-shingle-siding"
+   ],
+   "whatWasDone": "Hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards.",
+   "url": "/projects/cedar-shingle-siding-reading-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "atkinson-nh-siding",
+   "title": "Whole-House Siding Replacement",
+   "town": "Atkinson, NH",
+   "milesFromTownCentre": 41,
+   "direction": "north",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Failing cedar shakes and mismatched vinyl stripped off, then re-clad end to end in blue-grey vinyl siding with all-new trim and corner boards.",
+   "url": "/projects/whole-house-siding-replacement-atkinson-nh/",
+   "outOfState": true
+  },
+  {
+   "id": "manchester-nh-siding",
+   "title": "Vinyl Siding Replacement",
+   "town": "Manchester, NH",
+   "milesFromTownCentre": 50,
+   "direction": "north",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Two-family in Manchester, NH stripped of its old cement-shingle siding and re-clad in grey vinyl, with new white trim and a shingle-profile gable.",
+   "url": "/projects/vinyl-siding-replacement-manchester-nh/",
+   "outOfState": true
+  }
+ ],
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25",
+  "29",
+  "30",
+  "33",
+  "34",
+  "35",
+  "40",
+  "41",
+  "46",
+  "48",
+  "50",
+  "51",
+  "52",
+  "54",
+  "55",
+  "56",
+  "57",
+  "69",
+  "73",
+  "75",
+  "78",
+  "80",
+  "90",
+  "117",
+  "119",
+  "121",
+  "137",
+  "150",
+  "157",
+  "162",
+  "163",
+  "271",
+  "273",
+  "457",
+  "581",
+  "780",
+  "953",
+  "1154",
+  "1369",
+  "1662",
+  "1820",
+  "1966",
+  "1991",
+  "2014",
+  "2016",
+  "2020",
+  "2024",
+  "2025",
+  "2026",
+  "3604",
+  "5678",
+  "7677",
+  "8845",
+  "01701",
+  "12270",
+  "14534",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "26803",
+  "27918",
+  "301.2",
+  "627300"
+ ]
+}

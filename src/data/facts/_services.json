@@ -1,0 +1,38 @@
+{
+ "_note": "Closed list of trade and regulatory facts a writer may use, per service. Craft knowledge comes from src/lib/services.ts (already published and reviewed). Rules come from the sources named here. A statement that is in neither place is not written.",
+ "rulesForEveryService": [
+  {"id": "permit", "fact": "Plan on a building permit for siding or window replacement; the town's building department decides, and small ordinary repairs can be exempt. The contractor, not the homeowner, should file it.", "source": "780 CMR; mass.gov licensing chart (read 2026-12-08 via search summary)"},
+  {"id": "hic-contract", "fact": "Any residential job over $1,000 needs a written contract with start and completion dates, a payment schedule and the contractor's HIC registration number; the deposit is capped at one-third of the price, or the cost of special-order materials if higher.", "source": "M.G.L. c. 142A"},
+  {"id": "lead", "fact": "Federal EPA lead-safe rules (RRP) apply when painted surfaces are disturbed on homes built before 1978. Do NOT say Maia is a certified firm; say the homeowner should ask in writing how it will be handled.", "source": "EPA Renovation, Repair and Painting Rule, 40 CFR 745"},
+  {"id": "asbestos", "fact": "Asbestos-cement shingles turn up under later siding on mid-century houses; removal and disposal are regulated by MassDEP. Do NOT say who removes it.", "source": "310 CMR 7.15"},
+  {"id": "historic-district", "fact": "Inside a local historic district, a change to the exterior that is visible from a public way can need a certificate from the district commission before work starts.", "source": "M.G.L. c. 40C"},
+  {"id": "nr-not-binding", "fact": "A National Register listing by itself does not restrict what a private owner does with private money; local historic districts do.", "source": "National Park Service, National Register FAQ"}
+ ],
+ "windowsOnly": [
+  {"id": "irs-credit-ended", "fact": "The federal Energy Efficient Home Improvement Credit applied to improvements made through December 31, 2025; windows or doors installed in 2026 do not qualify.", "source": "irs.gov, page updated 2026-04-28"},
+  {"id": "mass-save-2026", "fact": "Mass Save lists $75 per window in 2026 only when single-pane windows are replaced with ENERGY STAR Most Efficient models, with the single-pane windows counted in a Home Energy Assessment first. Always add: check masssave.com for current terms.", "source": "masssave.com (read 2026-12-08 via search summary)"},
+  {"id": "sponsors", "fact": "National Grid and Eversource are Mass Save sponsors; towns served by a municipal light plant are not covered on the electric side.", "source": "masssave.com; MassGIS utility layers"}
+ ],
+ "craft": {
+  "siding": "Vinyl moves with temperature, so it is hung, not nailed tight; a panel can change length by about a quarter inch between a January night and a July afternoon. Drainable housewrap with taped seams, flashing at every opening, kick-out flashing where a roofline meets a wall. Insulated vinyl has a foam backer: stiffer panel, warmer wall, worth most on an older wall with little insulation. Old vinyl goes brittle; panels nailed tight buckle.",
+  "fiber-cement-siding": "Looks like painted wood, does not rot, does not burn, heavier than vinyl. Cut with dust control, kept clear of roofs, decks and grade, gapped and flashed behind every butt joint, cut edges sealed, blind-nailed where the profile allows. Shows every dip in the wall in low sun, so the wall is checked for plane. Factory-finished (ColorPlus) or primed. The manufacturer warranty depends on installing to spec.",
+  "cedar-shingle-siding": "Hand-coursed; joints offset at least an inch and a half from the course below; two stainless or hot-dipped nails per shingle; a rainscreen or breathable underlayment so the backs can dry; first course kept clear of grade. Plain steel nails rust and stain. Single shingles can be woven into an existing wall; new cedar is lighter than weathered cedar for a season or two. Red or white cedar, natural or pre-finished. Weathers from honey to silver-grey.",
+  "clapboard-siding": "Clapboard is a profile, not a material: primed wood (pine, cedar), fiber cement lap or vinyl clapboard. Exposure is matched on partial walls and laid out to meet window heads evenly; wood boards are back-primed; trim (corner boards, casings, water table) is repaired first, not wrapped in aluminium. Old aluminium wrap hides rot.",
+  "siding-replacement": "Every layer comes off down to the sheathing; old siding is often fastened over earlier siding, sometimes two layers deep. Sheathing, sills and band joists are repaired, photographed and priced at the agreed rate. New drainable wrap and flashing at every opening. First siding at end of life: brittle vinyl, aluminium, asbestos-cement, painted wood that no longer holds paint. Covering over old siding is rarely recommended.",
+  "siding-repair": "Find the cause first: a stain inside is often from a flashing failure a few feet away. Faded siding never matches new stock, so matching panels are borrowed from a hidden elevation and the new ones go out of sight. Discontinued profiles on older vinyl. We say plainly when rot has gone far enough that replacement is the better spend. Photo documentation for insurance claims.",
+  "exterior-trim": "Trim is where most exterior rot starts: fascia behind a gutter, the bottom of a corner board, a sill that holds water. Cellular PVC where water sits, wood where the house calls for it; sills pitched away from the wall; soffit venting matched to the attic; custom profiles matched or cut on site. Ice dams push water behind fascia and into soffits.",
+  "windows": "Every opening measured individually at three points; insert replacement keeps interior trim when frame and sill are sound; full-frame when the sill is soft or the frame out of square. Sill pan flashing, low-expansion foam, weight pockets insulated once the cords are gone. Glass coating chosen per elevation. Bedroom egress is checked. Double-pane units from the 1990s fog when seals fail. One opening is closed before the next is opened.",
+  "doors": "Most door problems are opening problems: unflashed sill, framing settled out of square, threshold at the wrong height. Sill pan under every threshold, unit fixed through to the framing, long screws at the hinges. Fiberglass holds its shape and does not dent or rust; insulated steel suits a covered entry. Sliding and French patio doors, storm doors. An opening is never left unsecured overnight."
+ },
+ "boundariesBetweenServices": {
+  "siding": "the product: vinyl lines, insulated or standard, how it is hung. Not the tear-off story.",
+  "siding-replacement": "the decision and the tear-off: layers, what is behind, sheathing repair, any material. Not vinyl product detail.",
+  "siding-repair": "the symptom: loose panel, hole, leak, storm damage, matching. Not whole-house work.",
+  "exterior-trim": "soffit, fascia, corner boards, casings, porches. Not panels.",
+  "clapboard-siding": "the profile and its trim on older houses; choice among wood, fiber cement, vinyl.",
+  "cedar-shingle-siding": "shingle walls: new, repair, weaving, weathering.",
+  "fiber-cement-siding": "the board: weight, clearances, joints, flat walls, paint.",
+  "windows": "openings, sashes, glass, heat.",
+  "doors": "entries, thresholds, sliders, storm doors."
+ }
+}

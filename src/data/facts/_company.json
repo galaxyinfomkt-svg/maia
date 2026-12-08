@@ -1,0 +1,39 @@
+{
+ "_note": "Closed list. A writer may state ONLY these facts about the company. Anything else about the company is omitted until the owner confirms it in writing.",
+ "confirmed": {
+  "name": "Maia Construction",
+  "legalName": "Maia Construction Inc",
+  "registration": "Massachusetts Home Improvement Contractor, HIC #204634",
+  "shop": "13 Stoneybrook Rd, Charlton, MA 01507",
+  "phone": "(508) 859-9880",
+  "google": "5.0 from 21 Google reviews",
+  "crew": "work is done by our own crew",
+  "estimate": "estimates are free and written",
+  "scope": "exterior only: siding, exterior trim, windows and doors",
+  "writtenScope": "one written scope with the material spec and an agreed rate for hidden damage (process text already on the service pages)",
+  "permit": "we file the building permit with the town's building department (process text already on the service pages; owner to re-confirm)"
+ },
+ "evidencedBrands": {
+  "James Hardie / HardiePlank": "Marlborough carriage-house job (projects.ts)",
+  "ProVia storm door": "Google review, July 2026 (reviews.ts)",
+  "Marvin windows": "job photo caption (projects.ts gallery)",
+  "Pella sliding door and windows": "job photo caption (projects.ts gallery)"
+ },
+ "forbiddenUntilOwnerConfirms": [
+  "founding year, 'since 2015', years in business",
+  "'500+ projects' or any job count",
+  "manufacturer certifications ('certified', 'Elite Preferred', 'preferred installer')",
+  "'bonded', 'fully insured' with no carrier",
+  "'same-day', '24-hour' response",
+  "workmanship warranty in years; manufacturer warranty in years",
+  "Construction Supervisor License (CSL)",
+  "EPA lead-safe (RRP) firm certification",
+  "who removes asbestos-cement siding",
+  "prices, price ranges, price per square foot, financing",
+  "day counts or week counts for a job",
+  "brands not listed under evidencedBrands (CertainTeed, Alside, Therma-Tru, AZEK, Andersen, Harvey)",
+  "customer names, streets, or any job that is not in ourPhotographedJobs",
+  "New Hampshire jobs on a Massachusetts town page"
+ ],
+ "forbiddenWords": ["best", "#1", "premier", "top-rated", "leading", "unmatched", "world-class", "guarantee", "guaranteed", "certified", "bonded", "same-day", "award", "trusted", "GHL", "GoHighLevel"]
+}

@@ -1,0 +1,30 @@
+{
+ "service": "windows",
+ "city": "framingham",
+ "meta": "Window replacement in Framingham, MA for ranches, split-levels and older homes. Picture windows, egress, Eversource and Mass Save facts for 2026.",
+ "answer": "Maia Construction replaces windows in Framingham houses of every period, from picture windows in a ranch to tall double-hungs in a village colonial. Each opening is measured by itself, the unit is ordered to fit, and it is installed over a sill pan and sealed to the wall.",
+ "housesHeading": "The windows mid-century Framingham was built with",
+ "houses": [
+  "More than half of Framingham's homes went up between 1950 and 1979, and houses of that period tend to share a set of windows: a big fixed picture window in the living room, short wide units set high in the bedrooms, and aluminium frames in a breezeway or porch. Some have been replaced once already with early vinyl that is itself worn out.",
+  "Each type has a catch. A large picture window is heavy, and the header over it may have sagged, so we check the opening for deflection before ordering glass that size. High bedroom windows can fall short of today's escape-opening rule, and a like-for-like swap keeps that shortfall. If a bedroom has no other way out, we raise it with you and price a taller unit as an option. Aluminium frames sweat and frost in winter because the metal carries cold straight through.",
+  "The older villages are a separate case: wood double-hungs with weight pockets. There the decision is between a careful insert that keeps the interior casings and a full-frame unit."
+ ],
+ "materialHeading": "Frames and glass that fit this city",
+ "material": [
+  "Heating in Framingham is split three ways. Of 26,803 occupied homes, 12,270 use utility gas, 7,677 electricity and 5,678 fuel oil. It changes the glass we would suggest: the costlier your heat, the faster better glass pays its way. For frames, vinyl is the economical standard, fiberglass is stiffer and suits big picture units, and wood-clad is for houses where the inside trim is stained."
+ ],
+ "permitHeading": "Mass Save, the tax credit and the permit",
+ "permit": "Eversource supplies both electricity and gas in Framingham and is a Mass Save sponsor. For 2026 the programme lists $75 per window where single-pane windows are replaced by ENERGY STAR Most Efficient units following a Home Energy Assessment. Read the current conditions on masssave.com before counting on it. The federal credit for windows ended with installations through December 31, 2025. Permit applications go through the city's OpenGov portal.",
+ "nearbyHeading": "Windows in a whole-exterior job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The ranch we did in Woburn, 19 miles northeast, is the closest match to a Framingham house: replacement windows throughout, a new bay, and new siding and trim around them."
+ },
+ "faqs": [
+  {"q": "Can a picture window be changed to units that open?", "a": "Yes. The opening can take a centre fixed unit with casements either side, or a bay or bow if the structure above is supported properly."},
+  {"q": "Our 1950s house was built before 1978. Does lead matter for windows?", "a": "It can. Old sashes and casings are among the likeliest places for lead paint, and federal lead-safe rules cover their removal. Ask for the containment and cleanup steps in writing."},
+  {"q": "Should windows be done before or with the siding?", "a": "With it, if both are due. The new window can then be flashed directly to the sheathing and the siding trimmed neatly to it."}
+ ],
+ "derived": {"52": "19+18+15"},
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

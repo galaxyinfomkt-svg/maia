@@ -1,0 +1,30 @@
+{
+ "service": "exterior-trim",
+ "city": "charlton",
+ "meta": "Exterior trim in Charlton, MA: rotted fascia, rake boards, corner boards and window sills replaced in PVC or wood by a contractor based in town.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Charlton houses: fascia, soffit, rake boards, corner boards, and the casings and sills around windows and doors. We are based here in town, and trim can be booked as a job by itself or together with new siding.",
+ "housesHeading": "Twenty-five-year-old trim is where Charlton houses leak",
+ "houses": [
+  "A third of Charlton's housing dates from the 1990s and 2000s: 15% and 19% by the Census count. Houses of those years were commonly trimmed in primed pine, and by now that trim has had a quarter century of weather. It fails at the end grain first. Look at the bottom of the corner boards, the lower corners of the window casings, the ends of the rake boards at the eaves. If a screwdriver sinks in, the wood has gone.",
+  "Rain and melt are the cause. The town centre averages 49 inches of precipitation a year, and in a hard winter ice builds along the eaves. Meltwater trapped behind that ice has nowhere to drain, so it creeps under the roof edge, soaks the fascia from behind and drips through the soffit.",
+  "Sills are the third weak spot. A window sill should slope away from the glass. We replace them pitched outward, and we check the framing under each one, because a sill that has leaked for years has usually wet the wall below it."
+ ],
+ "materialHeading": "Why most of it goes back in PVC",
+ "material": [
+  "Cellular PVC cannot rot, holds paint and is worked with the same tools as wood, so for fascia, rakes, corner boards and sills on a house of this age it is the plain choice. On one of Charlton's early houses, where a moulding has to match what is beside it, we use wood and prime every face and cut end before it is nailed up."
+ ],
+ "permitHeading": "Does trim need a permit?",
+ "permit": "Replacing rotted trim like for like is normally an ordinary repair. Building Inspectional Services at 37 Main Street can confirm that for your job with one phone call. Inside the Northside local historic district, a visible change of trim material or profile is a matter for the district commission first.",
+ "nearbyHeading": "Trim we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The clearest example is a long way off in Woburn, 48 miles northeast: a curved PVC casing for an arched window, templated on site and assembled in the driveway because no catalogue piece would fit."
+ },
+ "faqs": [
+  {"q": "Can rotted trim be filled and painted?", "a": "A small, shallow spot can be consolidated and filled. Once rot runs the width of a board or reaches the end grain, filler is a one-winter fix. We replace the piece."},
+  {"q": "Do you paint the new trim?", "a": "PVC arrives white and can be left that way or painted. Wood is primed on all sides before installation. Tell us which you want and the estimate will state who applies the finish coat."},
+  {"q": "My soffits have no vents. Does it matter?", "a": "It can. An attic with no intake air stays damp and warm, which feeds ice at the eaves. When we replace soffit we size the venting to the attic above it."}
+ ],
+ "derived": {"34": "15+19"},
+ "sources": "US Census ACS 2020-24 (B25034); NOAA RCC-ACIS, 1991-2020 averages; CMRPC Charlton Permitting Guide (2025); our project records."
+}

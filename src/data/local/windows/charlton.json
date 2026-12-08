@@ -1,0 +1,26 @@
+{
+ "service": "windows",
+ "city": "charlton",
+ "meta": "Replacement windows in Charlton, MA, where most homes heat with oil. Fogged double-panes, insert or full-frame, and what rebates really exist in 2026.",
+ "answer": "Maia Construction replaces windows in Charlton, measured opening by opening and set on sill pan flashing. We are the exterior contractor on Stoneybrook Road, Massachusetts HIC #204634. Pricing is per opening and written down before you decide.",
+ "housesHeading": "An oil-heated town with ageing double-panes",
+ "houses": [
+  "Heating is expensive in Charlton, and the Census shows why. Of 5,007 occupied homes, 2,926 burn fuel oil, 871 heat with electricity, 555 use propane and 226 burn wood. Only 174 report utility gas, and the state's utility map lists no gas company for the town. None of those is a cheap way to heat, so a leaky window is paid for all winter long.",
+  "The windows themselves are mostly not antiques. Charlton's typical house was built in 1985, which means factory double-pane units that are now thirty to forty years old. Their failure is easy to recognise: a grey haze or beads of water between the two panes that no cleaning will reach. That is a broken seal, and the insulating gas went when it broke.",
+  "Cold here is real. The climate record for the town centre averages 38 days a year that stay below freezing from morning to night. On days like that a weak window shows itself as frost on the inside of the glass and a cold draught across the floor."
+ ],
+ "materialHeading": "Insert, full-frame and glass",
+ "material": [
+  "If the frames are square and the sills are hard, an insert unit goes into the existing frame, the inside trim stays, and the cost is lower. If the sill is soft or the old unit leaked into the wall, we take everything out to the rough opening and flash it properly. For glass, a house on oil or electric heat is where triple-pane on the north and west sides is worth pricing next to a good low-e double-pane. Ask for both prices."
+ ],
+ "permitHeading": "Rebates, credits and permits in plain terms",
+ "permit": "Charlton's electricity is supplied by National Grid, a Mass Save sponsor. The only Mass Save window incentive listed for 2026 is $75 per window for replacing single-pane glass with ENERGY STAR Most Efficient units after a Home Energy Assessment. A house that already has double-pane windows does not qualify; masssave.com has the current terms. The federal tax credit covered work through December 31, 2025 and is over. Window permits go through Building Inspectional Services at 37 Main Street.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "Can only the fogged glass be replaced?", "a": "Sometimes the sealed glass unit can be swapped and the sash kept. It makes sense when the frame is sound and only one or two have failed. When most of the house is fogging, new windows are the better spend."},
+  {"q": "Will new windows cut my oil bill?", "a": "They will reduce draughts and heat loss at the glass. We do not promise a percentage, because the rest of the house, attic and walls included, matters as much."},
+  {"q": "How long is the house open?", "a": "Each opening is closed before the next one is started, so no room stands open to the weather."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25040, B25035); MassGIS utility layers; NOAA RCC-ACIS, 1991-2020; masssave.com and irs.gov (read 2026-12-08)."
+}

@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "framingham",
+ "meta": "Exterior trim in Framingham, MA: soffit and fascia on ranches, rake and corner boards, period casings and brackets rebuilt in PVC or wood.",
+ "answer": "Maia Construction rebuilds exterior trim on Framingham homes, from the wide soffits of a ranch to the brackets of an Italianate. Rotted wood is replaced with cellular PVC or new primed wood, and shaped pieces are matched to the originals. The estimate is written and costs nothing.",
+ "housesHeading": "Two generations of trim",
+ "houses": [
+  "Framingham's trim comes in two kinds, and they fail differently. The first belongs to the old villages. The Census dates 17% of the city's homes to before 1940, and the state inventory records 80 Italianate buildings here, a style known for deep eaves carried on paired brackets. That trim is thick old wood under many coats of paint. It rots from concealed places: the top of a bracket where it meets the soffit, the back of a crown moulding, the joint where a porch roof lands on a column.",
+  "The second kind belongs to the post-war houses. Their trim is spare: a flat fascia, a plywood soffit, a rake board and plain casings. Wide roof overhangs protect the walls well, but the plywood soffit delaminates when a gutter backs up or a roof edge leaks, and the fascia behind an aluminium gutter can rot unseen for years. Sagging soffit panels and peeling paint in a line under the gutter are the signs.",
+  "For either kind we open before we price. Wrapped or painted-over trim hides its condition, and the honest number depends on how far the rot runs into the rafter tails or the framing."
+ ],
+ "materialHeading": "Matching brackets, replacing soffit",
+ "material": [
+  "On a period house the visible profiles are kept. A rotted bracket or length of crown is copied in wood or in PVC that takes paint the same way, and flat stock such as fascia and frieze goes back in PVC. On a ranch, new soffit is vented so the attic can breathe, the fascia becomes PVC, and the gutter goes back on the new board."
+ ],
+ "permitHeading": "Historic review and permits",
+ "permit": "In the Framingham Centre Common and Jonathan Maynard local historic districts, cornices, brackets and casings seen from the street fall under the commission's review, so a change of material should be cleared before fabrication. Elsewhere, like-for-like trim repair is generally an ordinary repair, and Inspectional Services decides if a permit applies.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 19 miles northeast of Framingham, a Palladian window needed a curved casing nobody sells. We templated the arch on site, cut and assembled it in PVC in the driveway, and fitted it before the siding went on around it."
+ },
+ "faqs": [
+  {"q": "Is aluminium-wrapped trim a problem?", "a": "Only when water gets behind the wrap, which you cannot see from outside. Stains at the joints, bulges or soft spots under the metal mean it should be opened."},
+  {"q": "Can soffit vents be added to a house that has none?", "a": "Yes, when the soffit is replaced. We match the vent area to the attic."},
+  {"q": "Does PVC trim need painting?", "a": "No, it is white through and through. It can be painted, and on a period house it usually is, for the right sheen and colour."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; our project records."
+}
