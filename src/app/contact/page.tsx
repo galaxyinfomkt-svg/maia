@@ -2,11 +2,11 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { Hero } from '@/components/sections';
 import { ContactForm } from '@/components/forms';
-import { JsonLd } from '@/components/seo';
+import { JsonLd, orgRef, WEBSITE_ID } from '@/components/seo';
 import ProofLine from '@/components/ProofLine';
 import { cities } from '@/lib/cities';
 import { TOWN_COUNT } from '@/lib/site-facts';
-import { SITE_NAME, PHONE, PHONE_LINK, ADDRESS, BUSINESS_HOURS, IMAGES, LOGO_URL, HIC_NUMBER } from '@/lib/constants';
+import { SITE_NAME, SITE_URL, PHONE, PHONE_LINK, ADDRESS, BUSINESS_HOURS, HIC_NUMBER } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: `FREE Estimate Today | Same-Day Response | ${PHONE}`,
@@ -30,20 +30,12 @@ export default function ContactPage() {
   const contactSchema = {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
-    mainEntity: {
-      '@type': 'HomeAndConstructionBusiness',
-      name: SITE_NAME,
-      image: LOGO_URL,
-      telephone: PHONE,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: ADDRESS.street,
-        addressLocality: ADDRESS.city,
-        addressRegion: ADDRESS.state,
-        postalCode: ADDRESS.zip,
-        addressCountry: 'US',
-      },
-    },
+    '@id': `${SITE_URL}/contact/#webpage`,
+    url: `${SITE_URL}/contact/`,
+    name: `Contact ${SITE_NAME}`,
+    isPartOf: { '@id': WEBSITE_ID },
+    about: orgRef,
+    mainEntity: orgRef,
   };
 
   const contactFaqs = [
@@ -65,23 +57,9 @@ export default function ContactPage() {
     },
   ];
 
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: contactFaqs.map((faq) => ({
-      '@type': 'Question',
-      name: faq.q,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: faq.a,
-      },
-    })),
-  };
-
   return (
     <>
       <JsonLd data={contactSchema} />
-      <JsonLd data={faqSchema} />
 
       <Hero
         title="Contact Us"

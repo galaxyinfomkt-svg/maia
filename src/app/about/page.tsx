@@ -2,8 +2,8 @@ import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Hero, CTASection } from '@/components/sections';
-import { JsonLd } from '@/components/seo';
-import { SITE_NAME, IMAGES, PHONE, ADDRESS, LOGO_URL, HIC_NUMBER, SITE_URL } from '@/lib/constants';
+import { JsonLd, orgRef, WEBSITE_ID } from '@/components/seo';
+import { SITE_NAME, IMAGES, PHONE, ADDRESS, HIC_NUMBER, SITE_URL } from '@/lib/constants';
 import { GOOGLE_REVIEW_COUNT, AVERAGE_RATING } from '@/lib/reviews';
 import { TOWN_COUNT, COUNTY_COUNT, LEGAL_NAME } from '@/lib/site-facts';
 
@@ -22,31 +22,20 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
-  const organizationSchema = {
+  const aboutSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: SITE_NAME,
-    image: LOGO_URL,
-    url: 'https://maiaconstruction.com',
-    telephone: PHONE,
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: ADDRESS.city,
-      addressRegion: ADDRESS.state,
-      postalCode: ADDRESS.zip,
-      addressCountry: 'US',
-    },
-    founder: {
-      '@type': 'Person',
-      name: 'Marcos',
-    },
-    foundingDate: '2015',
-    areaServed: 'Massachusetts',
+    '@type': 'AboutPage',
+    '@id': `${SITE_URL}/about/#webpage`,
+    url: `${SITE_URL}/about/`,
+    name: `About ${SITE_NAME}`,
+    isPartOf: { '@id': WEBSITE_ID },
+    about: orgRef,
+    mainEntity: orgRef,
   };
 
   return (
     <>
-      <JsonLd data={organizationSchema} />
+      <JsonLd data={aboutSchema} />
 
       <Hero
         title="About Maia Construction"

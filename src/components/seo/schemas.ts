@@ -1,26 +1,48 @@
-import { SITE_NAME, SITE_URL, PHONE, ADDRESS, LOGO_URL, SOCIAL_LINKS, HIC_NUMBER } from '@/lib/constants';
-import { GOOGLE_REVIEW_COUNT } from '@/lib/reviews';
+import { SITE_NAME, SITE_URL, ADDRESS, EMAIL, IMAGES, LOGO_URL, SOCIAL_LINKS, GOOGLE_MAPS_URL, HIC_NUMBER } from '@/lib/constants';
+import { LEGAL_NAME } from '@/lib/site-facts';
+import { cities } from '@/lib/cities';
 
-// Enhanced Organization Schema with all signals
+/** One id for the business, reused by every page that refers to it. */
+export const ORG_ID = `${SITE_URL}/#organization`;
+export const WEBSITE_ID = `${SITE_URL}/#website`;
+
+/** Reference to the business node, for provider / publisher / author / creator. */
+export const orgRef = { '@id': ORG_ID };
+
+/** Absolute URL for a site-relative path. Structured data must not carry relative URLs. */
+export function absoluteUrl(path: string): string {
+  return path.startsWith('http') ? path : `${SITE_URL}${path}`;
+}
+
+/** The counties we work in, read from the town list. */
+const COUNTIES = Array.from(new Set(cities.map((c) => c.county))).sort();
+
+/**
+ * The business: one entity, rendered once in the root layout on every page.
+ *
+ * No aggregateRating and no review: Google does not show stars for ratings a
+ * business publishes about itself, and treats them as self-serving. No
+ * founder or founding date until the owner confirms them.
+ */
 export const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'HomeAndConstructionBusiness',
-  '@id': `${SITE_URL}/#organization`,
+  '@id': ORG_ID,
   name: SITE_NAME,
-  alternateName: 'Maia Construction LLC',
-  url: SITE_URL,
+  legalName: LEGAL_NAME,
+  url: `${SITE_URL}/`,
   logo: {
     '@type': 'ImageObject',
-    url: LOGO_URL,
-    width: 400,
-    height: 400,
+    url: absoluteUrl(LOGO_URL),
+    width: 200,
+    height: 200,
   },
-  image: LOGO_URL,
-  telephone: PHONE,
-  email: 'contact@maiaconstruction.com',
+  image: [absoluteUrl(IMAGES.hero)],
+  telephone: '+1-508-859-9880',
+  email: EMAIL,
   address: {
     '@type': 'PostalAddress',
-    ...(ADDRESS.street ? { streetAddress: ADDRESS.street } : {}),
+    streetAddress: ADDRESS.street,
     addressLocality: ADDRESS.city,
     addressRegion: ADDRESS.state,
     postalCode: ADDRESS.zip,
@@ -28,23 +50,9 @@ export const organizationSchema = {
   },
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: ADDRESS.lat,
-    longitude: ADDRESS.lng,
+    latitude: ADDRESS.lat.toFixed(5),
+    longitude: ADDRESS.lng.toFixed(5),
   },
-  areaServed: {
-    '@type': 'State',
-    name: 'Massachusetts',
-    containsPlace: [
-      { '@type': 'City', name: 'Boston' },
-      { '@type': 'City', name: 'Worcester' },
-      { '@type': 'City', name: 'Cambridge' },
-      { '@type': 'City', name: 'Framingham' },
-      { '@type': 'City', name: 'Marlborough' },
-    ],
-  },
-  priceRange: '$$',
-  currenciesAccepted: 'USD',
-  paymentAccepted: 'Cash, Credit Card, Check, Financing',
   openingHoursSpecification: [
     {
       '@type': 'OpeningHoursSpecification',
@@ -53,43 +61,33 @@ export const organizationSchema = {
       closes: '19:00',
     },
   ],
-  sameAs: [
-    SOCIAL_LINKS.facebook,
-    SOCIAL_LINKS.instagram,
-    SOCIAL_LINKS.youtube,
-  ],
+  priceRange: '$$',
+  areaServed: COUNTIES.map((county) => ({
+    '@type': 'AdministrativeArea',
+    name: `${county} County, Massachusetts`,
+  })),
   hasCredential: {
     '@type': 'EducationalOccupationalCredential',
     credentialCategory: 'license',
     name: `Massachusetts Home Improvement Contractor License #${HIC_NUMBER}`,
   },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '5.0',
-    reviewCount: String(GOOGLE_REVIEW_COUNT),
-    bestRating: '5',
-    worstRating: '1',
-  },
+  sameAs: [
+    SOCIAL_LINKS.facebook,
+    SOCIAL_LINKS.instagram,
+    SOCIAL_LINKS.youtube,
+    GOOGLE_MAPS_URL,
+  ],
 };
 
-// WebSite Schema for sitelinks search box and brand recognition
+// WebSite node, also rendered once in the root layout.
 export const websiteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  '@id': `${SITE_URL}/#website`,
+  '@id': WEBSITE_ID,
   name: SITE_NAME,
-  alternateName: 'Maia Construction LLC',
-  url: SITE_URL,
-  publisher: {
-    '@type': 'Organization',
-    '@id': `${SITE_URL}/#organization`,
-  },
+  url: `${SITE_URL}/`,
+  publisher: orgRef,
   inLanguage: 'en-US',
-  about: {
-    '@type': 'Thing',
-    name: 'Home Improvement Contractor Services in Massachusetts',
-    description: 'Siding installation, window replacement, door installation, and general contracting services across Massachusetts.',
-  },
 };
 
 // Speakable schema for AI voice assistants
@@ -108,14 +106,8 @@ export function createSpeakableSchema(page: {
       '@type': 'SpeakableSpecification',
       cssSelector: ['.aeo-answer', '.aeo-speakable'],
     },
-    isPartOf: {
-      '@type': 'WebSite',
-      '@id': `${SITE_URL}/#website`,
-    },
-    about: {
-      '@type': 'HomeAndConstructionBusiness',
-      '@id': `${SITE_URL}/#organization`,
-    },
+    isPartOf: { '@id': WEBSITE_ID },
+    about: orgRef,
   };
 }
 
@@ -133,17 +125,13 @@ export function createServiceSchema(service: {
     '@id': `${SITE_URL}/services/${service.slug}/#service`,
     name: service.name,
     description: service.description,
-    provider: {
-      '@type': 'HomeAndConstructionBusiness',
-      '@id': `${SITE_URL}/#organization`,
-      name: SITE_NAME,
-    },
+    provider: orgRef,
     areaServed: {
       '@type': 'State',
       name: 'Massachusetts',
     },
-    image: service.image.startsWith('http') ? service.image : `${SITE_URL}${service.image}`,
-    url: `${SITE_URL}/services/${service.slug}`,
+    image: absoluteUrl(service.image),
+    url: `${SITE_URL}/services/${service.slug}/`,
     priceRange: service.priceRange || '$$',
     serviceType: service.name,
     hasOfferCatalog: {
@@ -206,45 +194,42 @@ export function createHowToSchema(howTo: {
   };
 }
 
-// Article Schema for blog posts
+/** A date-only value ("2026-02-15") as a full timestamp with the Eastern offset. */
+function withEasternTime(date: string): string {
+  if (date.includes('T')) return date;
+  const month = Number(date.slice(5, 7));
+  // Daylight time covers roughly mid-March to early November; whole months only.
+  const offset = month >= 4 && month <= 10 ? '-04:00' : '-05:00';
+  return `${date}T08:00:00${offset}`;
+}
+
+// Article schema for blog posts. The author is the business until a named
+// person signs the articles; publisher and author point at the one org node.
 export function createArticleSchema(article: {
   title: string;
   description: string;
-  image: string;
+  image?: string;
   datePublished: string;
   dateModified?: string;
   slug: string;
   tags?: string[];
 }) {
+  const url = `${SITE_URL}/blog/${article.slug}/`;
   return {
     '@context': 'https://schema.org',
-    '@type': 'Article',
-    '@id': `${SITE_URL}/blog/${article.slug}/#article`,
+    '@type': 'BlogPosting',
+    '@id': `${url}#article`,
+    mainEntityOfPage: url,
+    url,
     headline: article.title,
     description: article.description,
-    image: article.image.startsWith('http') ? article.image : `${SITE_URL}${article.image}`,
-    datePublished: article.datePublished,
-    dateModified: article.dateModified || article.datePublished,
-    author: {
-      '@type': 'Organization',
-      '@id': `${SITE_URL}/#organization`,
-      name: SITE_NAME,
-    },
-    publisher: {
-      '@type': 'Organization',
-      '@id': `${SITE_URL}/#organization`,
-      name: SITE_NAME,
-      logo: {
-        '@type': 'ImageObject',
-        url: LOGO_URL,
-      },
-    },
-    mainEntityOfPage: {
-      '@type': 'WebPage',
-      '@id': `${SITE_URL}/blog/${article.slug}`,
-    },
-    keywords: article.tags?.join(', '),
-    articleSection: 'Home Improvement',
+    ...(article.image ? { image: [absoluteUrl(article.image)] } : {}),
+    datePublished: withEasternTime(article.datePublished),
+    dateModified: withEasternTime(article.dateModified || article.datePublished),
+    author: orgRef,
+    publisher: orgRef,
+    isPartOf: { '@id': WEBSITE_ID },
+    ...(article.tags && article.tags.length ? { keywords: article.tags.join(', ') } : {}),
     inLanguage: 'en-US',
   };
 }
@@ -285,12 +270,7 @@ export function createLocalBusinessSchema(city: {
       ? `${SITE_URL}/services/${city.service}/${city.slug}/`
       : `${SITE_URL}/cities/${city.slug}/`,
     serviceType: city.service || 'Home exterior contracting',
-    provider: {
-      '@type': 'HomeAndConstructionBusiness',
-      '@id': `${SITE_URL}/#organization`,
-      name: SITE_NAME,
-      telephone: PHONE,
-    },
+    provider: orgRef,
     areaServed: {
       '@type': 'City',
       name: city.name,
@@ -320,11 +300,7 @@ export function createVideoSchema(video: {
     uploadDate: video.uploadDate,
     duration: video.duration,
     embedUrl: video.embedUrl,
-    publisher: {
-      '@type': 'Organization',
-      '@id': `${SITE_URL}/#organization`,
-      name: SITE_NAME,
-    },
+    publisher: orgRef,
   };
 }
 
@@ -371,11 +347,7 @@ export function createProductSchema(product: {
       highPrice: product.priceRange.max,
       offerCount: '1',
       availability: 'https://schema.org/InStock',
-      seller: {
-        '@type': 'Organization',
-        '@id': `${SITE_URL}/#organization`,
-        name: SITE_NAME,
-      },
+      seller: orgRef,
     },
     // No aggregateRating here: the Google reviews are about the company,
     // not about an individual product, and repeating them per product is

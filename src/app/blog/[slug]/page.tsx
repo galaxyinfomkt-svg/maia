@@ -3,9 +3,9 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import { EstimateBlock } from '@/components/sections';
-import { JsonLd, Breadcrumbs } from '@/components/seo';
+import { JsonLd, Breadcrumbs, createArticleSchema } from '@/components/seo';
 import { getAllPosts, getPostBySlug, getRecentPosts } from '@/lib/blog';
-import { SITE_NAME, PHONE, PHONE_LINK, SITE_URL } from '@/lib/constants';
+import { PHONE, PHONE_LINK, SITE_URL } from '@/lib/constants';
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>;
@@ -37,6 +37,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
       description: post.description,
       images: post.image ? [{ url: post.image }] : [],
       publishedTime: post.date,
+      modifiedTime: post.updated || post.date,
       authors: [post.author],
     },
     twitter: {
@@ -1506,22 +1507,15 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const recentPosts = getRecentPosts(3).filter((p) => p.slug !== slug);
   const content = blogContent[slug] || <p>Content coming soon...</p>;
 
-  const articleSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: post.title,
+  const articleSchema = createArticleSchema({
+    title: post.title,
     description: post.description,
     image: post.image,
     datePublished: post.date,
-    author: {
-      '@type': 'Organization',
-      name: SITE_NAME,
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: SITE_NAME,
-    },
-  };
+    dateModified: post.updated,
+    slug: post.slug,
+    tags: post.tags,
+  });
 
   return (
     <>

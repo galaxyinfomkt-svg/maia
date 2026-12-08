@@ -5,7 +5,8 @@ import { Header, Footer, TopBar } from '@/components/layout';
 import StickyBar from '@/components/StickyBar';
 import ChatWidget from '@/components/ChatWidget';
 import Analytics from '@/components/Analytics';
-import { SITE_NAME, SITE_URL, PHONE, ADDRESS, HIC_NUMBER, LOGO_URL, OG_IMAGE, OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT } from '@/lib/constants';
+import { JsonLd, organizationSchema, websiteSchema } from '@/components/seo';
+import { SITE_NAME, SITE_URL, PHONE, ADDRESS, HIC_NUMBER, OG_IMAGE, OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT } from '@/lib/constants';
 
 import Script from "next/script";
 import { TOWN_COUNT } from '@/lib/site-facts';
@@ -110,6 +111,8 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
+        <JsonLd data={organizationSchema} />
+        <JsonLd data={websiteSchema} />
         <Analytics />
         <TopBar />
         <Header />

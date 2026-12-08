@@ -1,51 +1,21 @@
 import { Metadata } from 'next';
-import Link from 'next/link';
 import { ReviewsHighlight, EstimateBlock } from '@/components/sections';
-import { JsonLd } from '@/components/seo';
 import { SITE_NAME, SITE_URL, HIC_NUMBER } from '@/lib/constants';
 import { TOWN_COUNT } from '@/lib/site-facts';
 import {
   reviews,
-  completeReviews,
   REVIEW_COUNT,
   GOOGLE_REVIEW_COUNT,
   AVERAGE_RATING,
   GOOGLE_PROFILE_URL,
 } from '@/lib/reviews';
 
-/**
- * Review markup lives here and only here — this is the one page that shows the
- * reviews to the reader, which is what Google's policy requires. Only the
- * reviews we hold in full are marked up; the truncated ones are displayed as
- * excerpts but not asserted as reviewBody.
+/*
+ * No Review / AggregateRating markup here. The reviews are about this
+ * business and published by this business: Google's review-snippet rules make
+ * such pages ineligible for stars and call the pattern self-serving. The
+ * reviews stay as visible text, each traceable to the Google profile.
  */
-const reviewsSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'ItemList',
-  name: `Customer reviews of ${SITE_NAME}`,
-  itemListElement: completeReviews.map((review, index) => ({
-    '@type': 'ListItem',
-    position: index + 1,
-    item: {
-      '@type': 'Review',
-      itemReviewed: {
-        '@type': 'HomeAndConstructionBusiness',
-        '@id': `${SITE_URL}/#organization`,
-        name: SITE_NAME,
-      },
-      author: { '@type': 'Person', name: review.author },
-      reviewRating: {
-        '@type': 'Rating',
-        ratingValue: String(review.rating),
-        bestRating: '5',
-        worstRating: '1',
-      },
-      datePublished: review.date,
-      reviewBody: review.text,
-    },
-  })),
-};
-
 export const metadata: Metadata = {
   title: `Customer Reviews | 5.0 from 21 Google Reviews | Maia Construction`,
   description: `Read the 5-star Google reviews Massachusetts homeowners have left for ${SITE_NAME}. Licensed HIC #${HIC_NUMBER}.`,
@@ -55,8 +25,6 @@ export const metadata: Metadata = {
 export default function ReviewsPage() {
   return (
     <>
-      <JsonLd data={reviewsSchema} />
-
       {/* Hero */}
       <section className="py-20 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white">
         <div className="container mx-auto px-4 text-center">

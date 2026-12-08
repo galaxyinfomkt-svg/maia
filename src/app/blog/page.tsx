@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { Hero } from '@/components/sections';
 import { BlogCard } from '@/components/cards';
-import { JsonLd } from '@/components/seo';
+import { JsonLd, orgRef } from '@/components/seo';
 import { getAllPosts, getAllTags } from '@/lib/blog';
-import { SITE_NAME, IMAGES } from '@/lib/constants';
+import { SITE_NAME, SITE_URL, IMAGES } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: `Home Improvement Blog | Expert Tips & Cost Guides 2026`,
@@ -31,19 +31,16 @@ export default function BlogPage() {
     '@type': 'Blog',
     name: `${SITE_NAME} Blog`,
     description: 'Home improvement tips, guides, and expert advice.',
-    publisher: {
-      '@type': 'Organization',
-      name: SITE_NAME,
-    },
+    url: `${SITE_URL}/blog/`,
+    publisher: orgRef,
     blogPost: posts.map((post) => ({
       '@type': 'BlogPosting',
+      '@id': `${SITE_URL}/blog/${post.slug}/#article`,
+      url: `${SITE_URL}/blog/${post.slug}/`,
       headline: post.title,
       description: post.description,
       datePublished: post.date,
-      author: {
-        '@type': 'Organization',
-        name: SITE_NAME,
-      },
+      author: orgRef,
     })),
   };
 

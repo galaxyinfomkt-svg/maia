@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Hero, CTASection } from '@/components/sections';
-import { JsonLd } from '@/components/seo';
+import { JsonLd, orgRef } from '@/components/seo';
 import { services } from '@/lib/services';
 import { cities } from '@/lib/cities';
 import { SITE_NAME, IMAGES, SITE_URL, HIC_NUMBER, PHONE } from '@/lib/constants';
@@ -36,10 +36,8 @@ export default function ServicesPage() {
         '@type': 'Service',
         name: service.name,
         description: service.shortDescription,
-        provider: {
-          '@type': 'HomeAndConstructionBusiness',
-          name: SITE_NAME,
-        },
+        url: `${SITE_URL}/services/${service.slug}/`,
+        provider: orgRef,
       },
     })),
   };

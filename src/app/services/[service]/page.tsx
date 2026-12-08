@@ -3,10 +3,10 @@ import { notFound } from 'next/navigation';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import { HeroWithForm, ServicesSection, CTASection, RealReviews } from '@/components/sections';
-import { JsonLd, Breadcrumbs } from '@/components/seo';
+import { JsonLd, Breadcrumbs, orgRef, absoluteUrl } from '@/components/seo';
 import { services, getServiceBySlug } from '@/lib/services';
 import { cities } from '@/lib/cities';
-import { SITE_NAME, PHONE, SITE_URL, HIC_NUMBER , heroPhotoFor } from '@/lib/constants';
+import { PHONE, SITE_URL, HIC_NUMBER, heroPhotoFor } from '@/lib/constants';
 import { AVERAGE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews';
 import { TOWN_COUNT } from '@/lib/site-facts';
 
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   return {
     title: { absolute: title },
     description,
-    openGraph: { title, description, url, type: 'website', images: [{ url: service.image }] },
+    openGraph: { title, description, url, type: 'website', images: [{ url: absoluteUrl(service.image) }] },
     alternates: { canonical: url },
   };
 }
@@ -79,8 +79,9 @@ export default async function ServicePage({ params }: ServicePageProps) {
     description: service.shortDescription,
     url: pageUrl,
     serviceType: service.name,
-    provider: { '@type': 'HomeAndConstructionBusiness', '@id': `${SITE_URL}/#organization`, name: SITE_NAME, telephone: PHONE },
-    areaServed: cities.map((c) => ({ '@type': 'City', name: `${c.name}, MA` })),
+    image: absoluteUrl(service.image),
+    provider: orgRef,
+    areaServed: counties.map((county) => ({ '@type': 'AdministrativeArea', name: `${county} County, Massachusetts` })),
   };
 
   const breadcrumbSchema = {

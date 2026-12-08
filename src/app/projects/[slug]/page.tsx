@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { EstimateBlock } from '@/components/sections';
-import { JsonLd } from '@/components/seo';
+import { JsonLd, orgRef } from '@/components/seo';
 import { SITE_NAME, SITE_URL } from '@/lib/constants';
 import { detailedProjects, getProject, projectPhotos } from '@/lib/projects';
 import { CITY_GEO } from '@/lib/project-geo';
@@ -21,7 +21,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     // The root layout appends "| Maia Construction" via its title template.
     title: `${project.title} in ${project.location}`,
     description: project.description,
-    alternates: { canonical: `${SITE_URL}/projects/${project.slug}` },
+    alternates: { canonical: `${SITE_URL}/projects/${project.slug}/` },
     openGraph: {
       title: `${project.title} — ${project.location}`,
       description: project.description,
@@ -56,16 +56,18 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
     '@type': 'CreativeWork',
     name: `${project.title} — ${project.location}`,
     description: project.description,
-    url: `${SITE_URL}/projects/${project.slug}`,
-    creator: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+    '@id': `${SITE_URL}/projects/${project.slug}/#project`,
+    url: `${SITE_URL}/projects/${project.slug}/`,
+    mainEntityOfPage: `${SITE_URL}/projects/${project.slug}/`,
+    creator: orgRef,
     locationCreated: place,
     about: project.service,
     image: photos.map((photo) => ({
       '@type': 'ImageObject',
       contentUrl: `${SITE_URL}${photo.src}`,
       caption: photo.caption,
-      creator: { '@type': 'Organization', name: SITE_NAME },
-      copyrightHolder: { '@type': 'Organization', name: SITE_NAME },
+      creator: orgRef,
+      copyrightHolder: orgRef,
       contentLocation: place,
     })),
   };
@@ -74,9 +76,9 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-      { '@type': 'ListItem', position: 2, name: 'Projects', item: `${SITE_URL}/projects` },
-      { '@type': 'ListItem', position: 3, name: project.title, item: `${SITE_URL}/projects/${project.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Projects', item: `${SITE_URL}/projects/` },
+      { '@type': 'ListItem', position: 3, name: project.title, item: `${SITE_URL}/projects/${project.slug}/` },
     ],
   };
 

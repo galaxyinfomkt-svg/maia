@@ -3,8 +3,7 @@ import dynamic from 'next/dynamic';
 import Image from 'next/image';
 import { srcSetFor } from '@/lib/heroImages';
 import Link from 'next/link';
-import { HeroWithForm, CTASection, WhyChooseUs, ReviewsHighlight } from '@/components/sections';
-import { JsonLd, organizationSchema, websiteSchema } from '@/components/seo';
+import { HeroWithForm, WhyChooseUs, ReviewsHighlight } from '@/components/sections';
 import { services } from '@/lib/services';
 import { GOOGLE_REVIEW_COUNT, AVERAGE_RATING } from '@/lib/reviews';
 import { TOWN_COUNT } from '@/lib/site-facts';
@@ -24,37 +23,9 @@ const BeforeAfter = dynamic(() => import('@/components/sections/BeforeAfter'), {
   loading: () => <div className="py-24 bg-slate-900" />,
 });
 
-const generalContractorSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'GeneralContractor',
-  '@id': `${SITE_URL}/#contractor`,
-  name: SITE_NAME,
-  url: SITE_URL,
-  telephone: PHONE,
-  knowsAbout: ['Siding Installation', 'Vinyl Siding', 'James Hardie Fiber Cement Siding', 'Window Replacement', 'ENERGY STAR Windows', 'Door Installation', 'Entry Doors', 'Storm Doors', 'Patio Doors', 'General Contracting', 'Home Renovation', 'Exterior Remodeling'],
-};
-
-const howToSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'HowTo',
-  name: 'How to Get a Home Exterior Renovation in Massachusetts',
-  description: `Step-by-step process for getting professional siding, windows, or doors installed by ${SITE_NAME}.`,
-  estimatedCost: { '@type': 'MonetaryAmount', currency: 'USD', value: 'Free Estimate' },
-  step: [
-    { '@type': 'HowToStep', position: 1, name: 'Free Consultation', text: 'We visit your home to assess your needs and provide a detailed quote.' },
-    { '@type': 'HowToStep', position: 2, name: 'Detailed Estimate', text: 'You receive a comprehensive written estimate with transparent pricing.' },
-    { '@type': 'HowToStep', position: 3, name: 'Expert Installation', text: 'Our skilled team completes the work with precision and care.' },
-    { '@type': 'HowToStep', position: 4, name: 'Final Walkthrough', text: 'We ensure everything meets your expectations before completion.' },
-  ],
-};
-
 export default function HomePage() {
   return (
     <>
-      <JsonLd data={organizationSchema} />
-      <JsonLd data={websiteSchema} />
-      <JsonLd data={generalContractorSchema} />
-
       {/* ========== SECTION 1: HERO WITH FORM ========== */}
       <HeroWithForm
         badge={`${TOWN_COUNT} towns · ${AVERAGE_RATING} on Google · HIC #${HIC_NUMBER}`}

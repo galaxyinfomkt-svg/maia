@@ -106,6 +106,11 @@ export const SOCIAL_LINKS = {
   google: 'https://share.google/bvgv6CUO3FUPCMGB2',
 };
 
+// The Google Business Profile as a stable Maps URL. The id is the same place
+// id used by the map embed on the home page and by the review link in the
+// footer (0x1d2168059bbbb4a0), written in decimal.
+export const GOOGLE_MAPS_URL = 'https://www.google.com/maps?cid=2099073274628256928';
+
 export const BUSINESS_HOURS = {
   weekdays: '7:00 AM - 7:00 PM',
   saturday: '7:00 AM - 7:00 PM',
