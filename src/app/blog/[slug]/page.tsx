@@ -202,15 +202,20 @@ const blogContent: Record<string, React.ReactNode> = {
         current windows and home size.
       </p>
 
-      <h2>Available Rebates and Incentives</h2>
+      <h2>Rebates and Tax Credits in 2026</h2>
       <p>
-        Don&apos;t forget to check for available incentives:
+        There is no federal tax credit for windows installed in 2026: the{' '}
+        <a href="https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit" target="_blank" rel="noopener noreferrer">IRS</a> says the Energy
+        Efficient Home Improvement Credit applies to improvements made through December 31, 2025.
+        Mass Save has a window rebate only for replacing single-pane windows with ENERGY STAR
+        Most Efficient models. Our{' '}
+        <Link href="/blog/mass-save-rebates-windows-doors/">Mass Save window rebate guide</Link>{' '}
+        explains who qualifies and how to apply.
       </p>
-      <ul>
-        <li>Federal tax credits for energy-efficient home improvements</li>
-        <li>Mass Save rebates for qualifying windows</li>
-        <li>Local utility company incentives</li>
-      </ul>
+      <p>
+        Ready to price the work? See our{' '}
+        <Link href="/services/windows/">window replacement service</Link>.
+      </p>
     </>
   ),
   'front-door-curb-appeal': (
@@ -473,7 +478,7 @@ const blogContent: Record<string, React.ReactNode> = {
         which projects offer the best financial returns helps you make informed decisions.
       </p>
 
-      <h2>Top ROI Home Improvements for 2025</h2>
+      <h2>Top ROI Home Improvements</h2>
 
       <h3>1. Siding Replacement (75-85% ROI)</h3>
       <p>
@@ -783,12 +788,12 @@ const blogContent: Record<string, React.ReactNode> = {
   'mass-save-rebates-windows-doors': (
     <>
       <p className="lead">
-        Massachusetts homeowners can save thousands of dollars on energy-efficient windows and doors
-        through the Mass Save program. This comprehensive guide explains how to take advantage of
-        these valuable rebates in 2025.
+        Mass Save helps with new windows only in limited cases, and the federal tax credit that
+        many guides still mention ended on December 31, 2025. Here is what to check before you
+        count on either one for a 2026 project.
       </p>
 
-      <BlogImg src="/images/windows/window-installation-massachusetts-3.webp" alt="Energy efficient window installation qualifying for Mass Save rebates" caption="ENERGY STAR windows like these qualify for Mass Save rebates — saving you thousands" />
+      <BlogImg src="/images/windows/window-installation-massachusetts-3.webp" alt="Replacement windows installed by Maia Construction in Massachusetts" caption="Replacement windows installed by our crew." />
 
       <h2>What is Mass Save?</h2>
       <p>
@@ -797,50 +802,55 @@ const blogContent: Record<string, React.ReactNode> = {
         assessments to help residents reduce energy usage and costs.
       </p>
 
-      <h2>Window Rebates Available in 2025</h2>
+      <h2>Does Mass Save pay for new windows in 2026?</h2>
       <p>
-        Massachusetts residents can receive substantial rebates on ENERGY STAR certified windows:
+        Only in one case. The Mass Save window rebate is for replacing single-pane windows with
+        ENERGY STAR Most Efficient models, and the single-pane windows have to be counted in a
+        Home Energy Assessment before the work is done. Replacing double-pane windows does not
+        qualify.
       </p>
-      <ul>
-        <li><strong>Standard rebate:</strong> $75 per window (up to 10 windows)</li>
-        <li><strong>Triple-pane bonus:</strong> Additional $25 per window</li>
-        <li><strong>Income-eligible households:</strong> Up to 100% of costs covered</li>
-        <li><strong>Maximum rebate:</strong> $750-$1,000 for most homeowners</li>
-      </ul>
-
-      <h2>Door Rebates</h2>
       <p>
-        Energy-efficient doors also qualify for Mass Save incentives:
+        The amount per window, the list of qualifying products and the purchase and application
+        dates are set by Mass Save and change from year to year. Read the current terms on{' '}
+        <a href="https://www.masssave.com/" target="_blank" rel="noopener noreferrer">masssave.com</a> before you
+        order, and do not plan a budget around a figure quoted in an article, including this one.
       </p>
-      <ul>
-        <li><strong>ENERGY STAR entry doors:</strong> $50-$100 rebate per door</li>
-        <li><strong>Storm doors:</strong> May qualify when combined with other upgrades</li>
-        <li><strong>Sliding patio doors:</strong> $75-$150 rebate</li>
-      </ul>
 
-      <h2>How to Qualify</h2>
+      <h2>Does Mass Save pay for new doors?</h2>
+      <p>
+        Do not plan on it. We know of no Mass Save rebate for a new entry or patio door on its
+        own. If a door rebate matters to your budget, ask Mass Save and get the answer in writing.
+      </p>
+
+      <h2>How to apply for the window rebate</h2>
       <ol>
-        <li><strong>Schedule a Home Energy Assessment:</strong> Free no-cost assessment from Mass Save</li>
-        <li><strong>Choose qualifying products:</strong> Must be ENERGY STAR certified</li>
-        <li><strong>Use approved contractors:</strong> Work with Mass Save partner contractors</li>
-        <li><strong>Submit documentation:</strong> Keep receipts and submit rebate forms</li>
+        <li><strong>Book the Home Energy Assessment.</strong> Mass Save offers it at no cost.</li>
+        <li><strong>Have the single-pane windows recorded.</strong> Ask the energy specialist to list them in the report.</li>
+        <li><strong>Check the product list.</strong> Confirm that the exact window model is on the current ENERGY STAR Most Efficient list before you order.</li>
+        <li><strong>Keep the paperwork.</strong> You will need the invoice and the product labels, and the application has a deadline shown on masssave.com.</li>
       </ol>
 
-      <h2>Federal Tax Credits</h2>
+      <h2>Is there a federal tax credit for windows or doors in 2026?</h2>
       <p>
-        In addition to Mass Save rebates, you may also qualify for federal energy tax credits:
+        No. The IRS says the Energy Efficient Home Improvement Credit applies to improvements made
+        through December 31, 2025. Windows or doors installed in 2026 do not qualify. If yours
+        were installed in 2025, the credit is claimed on the 2025 return with Form 5695.
       </p>
-      <ul>
-        <li>30% of costs up to $600 for windows</li>
-        <li>30% of costs up to $500 for doors</li>
-        <li>Maximum annual credit: $1,200 for windows and doors combined</li>
-      </ul>
-
-      <h2>Maximize Your Savings</h2>
       <p>
-        At Maia Construction, we help homeowners navigate both Mass Save rebates and federal tax
-        credits. Our team handles the paperwork and ensures your installations meet all requirements
-        for maximum savings.
+        Source:{' '}
+        <a href="https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit" target="_blank" rel="noopener noreferrer">
+          IRS, Energy Efficient Home Improvement Credit
+        </a>.
+      </p>
+
+      <h2>What we do, and what we do not</h2>
+      <p>
+        Maia Construction installs{' '}
+        <Link href="/services/windows/">replacement windows</Link> and{' '}
+        <Link href="/services/doors/">entry and patio doors</Link>, and gives you the invoice and
+        product documents a rebate application asks for. We do not decide who qualifies: Mass Save
+        does. For what replacement windows cost before any rebate, see our{' '}
+        <Link href="/blog/window-replacement-cost-massachusetts/">window replacement cost guide</Link>.
       </p>
     </>
   ),
@@ -893,7 +903,7 @@ const blogContent: Record<string, React.ReactNode> = {
         <li><strong>Multi-color schemes:</strong> Traditional &quot;painted ladies&quot; approach</li>
       </ul>
 
-      <h2>Color Trends for 2025</h2>
+      <h2>Current Color Trends</h2>
       <ul>
         <li><strong>Warm neutrals:</strong> Greige, taupe, and warm beige</li>
         <li><strong>Dark and dramatic:</strong> Charcoal, black, and deep navy</li>
@@ -1083,36 +1093,33 @@ const blogContent: Record<string, React.ReactNode> = {
   'window-replacement-cost-massachusetts': (
     <>
       <p className="lead">
-        Understanding window replacement costs in Massachusetts helps you budget effectively
-        and avoid overpaying. Here&apos;s a comprehensive 2025 pricing guide based on current
-        market rates.
+        Understanding window replacement costs in Massachusetts helps you budget and compare
+        quotes. This guide gives our own 2026 price range per opening and explains what moves a
+        quote up or down.
       </p>
 
       <BlogImg src="/images/windows/window-installation-massachusetts-4.webp" alt="Window replacement project showing cost factors in Massachusetts" caption="Window replacement costs vary by type, material, and installation complexity" />
 
-      <h2>Average Window Replacement Costs in MA</h2>
+      <h2>What a Replacement Window Costs in MA</h2>
       <p>
-        Window replacement costs vary based on several factors. Here are typical ranges:
+        Maia Construction prices{' '}
+        <Link href="/services/windows/">replacement windows</Link> at $650 to $1,400 per opening
+        installed, depending on size and frame. That is the same range shown on our window
+        service page, and it covers the unit, the installation and the flashing of the opening.
       </p>
 
       <h3>By Window Type</h3>
-      <ul>
-        <li><strong>Double-hung windows:</strong> $400-$800 per window installed</li>
-        <li><strong>Casement windows:</strong> $450-$900 per window installed</li>
-        <li><strong>Bay windows:</strong> $1,500-$3,500 installed</li>
-        <li><strong>Bow windows:</strong> $2,000-$4,000 installed</li>
-        <li><strong>Picture windows:</strong> $400-$1,200 installed</li>
-        <li><strong>Sliding windows:</strong> $350-$700 per window installed</li>
-      </ul>
+      <p>
+        A standard double-hung or sliding window sits at the lower end of the range. Casement
+        and large picture windows sit higher. Bay and bow windows are several units joined under
+        a small roof, so they are priced one by one after a site visit.
+      </p>
 
-      <h3>By Material</h3>
-      <ul>
-        <li><strong>Vinyl:</strong> $300-$600 per window</li>
-        <li><strong>Wood:</strong> $600-$1,200 per window</li>
-        <li><strong>Fiberglass:</strong> $500-$900 per window</li>
-        <li><strong>Aluminum:</strong> $400-$700 per window</li>
-        <li><strong>Composite:</strong> $500-$800 per window</li>
-      </ul>
+      <h3>By Frame Material</h3>
+      <p>
+        Vinyl is the least expensive frame. Fiberglass and composite cost more, and wood costs
+        the most and needs paint or stain over its life.
+      </p>
 
       <h2>Factors Affecting Cost</h2>
 
@@ -1123,12 +1130,11 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
 
       <h3>2. Glass Options</h3>
-      <ul>
-        <li><strong>Double-pane:</strong> Standard, included in base price</li>
-        <li><strong>Triple-pane:</strong> Add $100-$200 per window</li>
-        <li><strong>Low-E coating:</strong> Add $25-$50 per window</li>
-        <li><strong>Argon gas fill:</strong> Add $30-$50 per window</li>
-      </ul>
+      <p>
+        Double-pane glass with a low-E coating and argon fill is the usual starting point.
+        Triple-pane glass adds cost and weight, and makes the most difference on the cold,
+        windy side of a house.
+      </p>
 
       <h3>3. Installation Complexity</h3>
       <ul>
@@ -1140,22 +1146,30 @@ const blogContent: Record<string, React.ReactNode> = {
 
       <h2>Whole-House Replacement Costs</h2>
       <p>
-        For a typical Massachusetts home with 15-20 windows:
+        At $650 to $1,400 per opening, a house with 15 openings runs from about $9,750 to
+        $21,000, and a house with 20 openings from about $13,000 to $28,000. Bay and bow windows,
+        rotted frames and custom trim are priced on top.
       </p>
+
+      <h2>Rebates and Tax Credits in 2026</h2>
       <ul>
-        <li><strong>Budget vinyl:</strong> $6,000-$10,000</li>
-        <li><strong>Mid-range vinyl:</strong> $10,000-$15,000</li>
-        <li><strong>Premium vinyl/fiberglass:</strong> $15,000-$25,000</li>
-        <li><strong>Wood windows:</strong> $20,000-$35,000</li>
+        <li>
+          <strong>Mass Save:</strong> only when single-pane windows are replaced with ENERGY STAR
+          Most Efficient models. See our{' '}
+          <Link href="/blog/mass-save-rebates-windows-doors/">Mass Save window rebate guide</Link>.
+        </li>
+        <li>
+          <strong>Federal tax credit:</strong> none for windows installed in 2026. The{' '}
+          <a href="https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit" target="_blank" rel="noopener noreferrer">IRS</a> says the credit
+          applies to improvements made through December 31, 2025.
+        </li>
       </ul>
 
-      <h2>Ways to Save Money</h2>
+      <h2>Ways to Keep the Price Down</h2>
       <ul>
-        <li>Mass Save rebates (up to $750)</li>
-        <li>Federal tax credits (up to $600)</li>
-        <li>Off-season installation discounts</li>
-        <li>Multi-window package deals</li>
-        <li>Financing options with promotional rates</li>
+        <li>Keep standard sizes where the opening allows it</li>
+        <li>Replace every window on one side of the house in the same visit</li>
+        <li>Choose vinyl frames where the look of wood is not needed</li>
       </ul>
 
       <h2>Get an Accurate Quote</h2>
@@ -1559,8 +1573,25 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   month: 'long',
                   day: 'numeric',
                   year: 'numeric',
+                  timeZone: 'UTC',
                 })}
               </span>
+              {post.updated && post.updated !== post.date && (
+                <>
+                  <span>•</span>
+                  <span>
+                    Updated{' '}
+                    <time dateTime={post.updated}>
+                      {new Date(post.updated).toLocaleDateString('en-US', {
+                        month: 'long',
+                        day: 'numeric',
+                        year: 'numeric',
+                        timeZone: 'UTC',
+                      })}
+                    </time>
+                  </span>
+                </>
+              )}
             </div>
           </div>
         </div>
