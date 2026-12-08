@@ -97,9 +97,6 @@ export default function RootLayout({
             script is on the page (the env vars are unset), so the hints resolved
             hosts nothing ever contacted. Lighthouse counts them against the
             connection budget. Restore them if analytics is switched on. */}
-        {/* AI Search Engine Discovery - llms.txt for AI crawlers */}
-        <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Information" />
-        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM Full Information" />
         {/* Speakable meta for voice assistants and AI */}
         <meta name="ai-content-declaration" content="This website contains factual business information about Maia Construction, a licensed Massachusetts home improvement contractor." />
       </head>
