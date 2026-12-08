@@ -124,7 +124,7 @@ export default function BlogPage() {
           </div>
           <div className="text-center mt-8 space-x-4">
             <Link href="/contact" className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-900 rounded-full font-bold hover:shadow-xl transition-all">
-              Get Free Estimate
+              Get a Free Estimate
             </Link>
             <Link href="/cities" className="inline-flex items-center text-amber-600 font-semibold hover:text-amber-700">
               View all cities we serve →

@@ -116,15 +116,21 @@ export default function ServicesPage() {
                     </div>
                   </div>
 
-                  <Link
-                    href={`/services/${service.slug}`}
-                    className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-900 rounded-full font-bold hover:shadow-xl hover:scale-105 transition-all"
-                  >
-                    Get FREE {service.name} Estimate
-                    <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                    </svg>
-                  </Link>
+                  <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+                    <Link
+                      href={`/services/${service.slug}/#estimate`}
+                      data-cta="services_list"
+                      className="inline-flex min-h-11 items-center px-8 py-4 bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-900 rounded-full font-bold hover:shadow-xl transition-all"
+                    >
+                      Get a Free Estimate
+                    </Link>
+                    <Link
+                      href={`/services/${service.slug}/`}
+                      className="inline-flex min-h-11 items-center font-semibold text-amber-700 underline underline-offset-4 hover:text-amber-800"
+                    >
+                      More about {service.shortName} →
+                    </Link>
+                  </div>
                 </div>
               </div>
             ))}

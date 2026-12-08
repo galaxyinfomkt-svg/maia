@@ -115,7 +115,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-slate-900 mb-1">Phone</h3>
-                    <a href={PHONE_LINK} className="text-lg text-amber-500 hover:text-amber-600 font-semibold">
+                    <a href={PHONE_LINK} data-cta="contact_page" className="inline-flex min-h-11 items-center text-lg text-amber-700 hover:text-amber-800 font-semibold underline underline-offset-4">
                       {PHONE}
                     </a>
                     <p className="text-gray-500 text-sm mt-1">Call us for immediate assistance</p>

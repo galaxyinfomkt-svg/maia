@@ -39,10 +39,28 @@ html {
   color: #0f172a;
 }
 
-/* Focus outline */
+/* Focus outline: dark ring plus an amber halo, so it shows on white, on
+   amber buttons and on the dark sections alike. The amber-only ring used to
+   disappear on white and on amber. */
 *:focus-visible {
-  outline: 2px solid #fbbf24;
+  outline: 2px solid #0f172a;
   outline-offset: 2px;
+  box-shadow: 0 0 0 4px #fbbf24;
+}
+
+/* Respect "reduce motion": no smooth scrolling, no looping animations. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* Custom scrollbar */
@@ -65,7 +83,7 @@ html {
 
 /* Typography plugin overrides for blog */
 .prose {
-  --tw-prose-links: #f59e0b;
+  --tw-prose-links: #b45309;
   --tw-prose-headings: #0f172a;
 }
 

@@ -52,10 +52,10 @@ export default function Footer() {
           {/* Services */}
           <div>
             <h3 className="text-lg font-bold mb-6 text-amber-400">Our Services</h3>
-            <ul className="space-y-3">
+            <ul className="space-y-0">
               {services.map((service) => (
                 <li key={service.slug}>
-                  <Link href={`/services/${service.slug}`} className="text-gray-400 hover:text-white transition-colors text-sm">
+                  <Link href={`/services/${service.slug}`} className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">
                     {service.name}
                   </Link>
                 </li>
@@ -71,13 +71,13 @@ export default function Footer() {
           {/* Quick Links */}
           <div>
             <h3 className="text-lg font-bold mb-6 text-amber-400">Company</h3>
-            <ul className="space-y-3">
-              <li><Link href="/" className="text-gray-400 hover:text-white transition-colors text-sm">Home</Link></li>
-              <li><Link href="/about" className="text-gray-400 hover:text-white transition-colors text-sm">About Us</Link></li>
-              <li><Link href="/blog" className="text-gray-400 hover:text-white transition-colors text-sm">Blog</Link></li>
-              <li><Link href="/contact" className="text-gray-400 hover:text-white transition-colors text-sm">Contact</Link></li>
-              <li><Link href="/cities" className="text-gray-400 hover:text-white transition-colors text-sm">Service Areas</Link></li>
-              <li><Link href="/projects" className="text-gray-400 hover:text-white transition-colors text-sm">Our Projects</Link></li>
+            <ul className="space-y-0">
+              <li><Link href="/" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Home</Link></li>
+              <li><Link href="/about" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">About Us</Link></li>
+              <li><Link href="/blog" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Blog</Link></li>
+              <li><Link href="/contact" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Contact</Link></li>
+              <li><Link href="/cities" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Service Areas</Link></li>
+              <li><Link href="/projects" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Our Projects</Link></li>
             </ul>
           </div>
 
@@ -92,7 +92,7 @@ export default function Footer() {
                 <span className="text-gray-400 text-sm">{ADDRESS.full}</span>
               </li>
               <li>
-                <a href={PHONE_LINK} className="flex items-center justify-center lg:justify-start space-x-3 text-white hover:text-amber-400 transition-colors font-semibold">
+                <a href={PHONE_LINK} data-cta="footer" className="flex min-h-11 items-center justify-center lg:justify-start space-x-3 text-white hover:text-amber-400 transition-colors font-semibold">
                   <svg className="w-5 h-5 text-amber-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
                   </svg>
@@ -106,16 +106,17 @@ export default function Footer() {
             </ul>
             <div className="mt-6 flex flex-col items-center lg:items-start gap-3">
               <Link
-                href="/contact"
-                className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-900 rounded-full font-bold text-sm hover:shadow-lg transition-all"
+                href="/contact/#estimate"
+                data-cta="footer"
+                className="inline-flex min-h-11 items-center px-6 py-3 bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-900 rounded-full font-bold text-sm hover:shadow-lg transition-all"
               >
-                Request Free Quote →
+                Get a Free Estimate
               </Link>
               <a
                 href="https://g.page/r/CaC0u5sFaCEdEBM/review"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center text-amber-400 hover:text-amber-300 text-sm font-semibold transition-colors"
+                className="inline-flex min-h-11 items-center text-amber-400 hover:text-amber-300 text-sm font-semibold transition-colors"
               >
                 ★ Leave a Google Review
               </a>
@@ -166,9 +167,9 @@ export default function Footer() {
             Licensed & Insured Contractor | Serving Massachusetts
           </p>
           <div className="flex justify-center space-x-6 text-sm text-gray-500 mt-3">
-            <Link href="/privacy" className="hover:text-amber-400 transition-colors">Privacy Policy</Link>
-            <Link href="/terms" className="hover:text-amber-400 transition-colors">Terms of Service</Link>
-            <Link href="/sitemap.xml" className="hover:text-amber-400 transition-colors">Sitemap</Link>
+            <Link href="/privacy/" className="inline-flex min-h-11 items-center hover:text-amber-400 transition-colors">Privacy Policy</Link>
+            <Link href="/terms/" className="inline-flex min-h-11 items-center hover:text-amber-400 transition-colors">Terms of Service</Link>
+            <Link href="/sitemap.xml" className="inline-flex min-h-11 items-center hover:text-amber-400 transition-colors">Sitemap</Link>
           </div>
           <p className="text-gray-600 text-xs mt-3">
             Developed by{' '}

@@ -142,7 +142,7 @@ export function InlineCTA({ service }: { service?: string }) {
           href="/contact"
           className="inline-flex items-center justify-center px-6 py-3 bg-white text-slate-900 rounded-full font-bold hover:bg-slate-100 transition-colors"
         >
-          Get Free Quote
+          Get a Free Estimate
         </Link>
       </div>
     </div>

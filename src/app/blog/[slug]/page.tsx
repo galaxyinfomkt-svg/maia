@@ -1585,7 +1585,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           <div className="grid lg:grid-cols-3 gap-12">
             {/* Main Content */}
             <div className="lg:col-span-2">
-              <div className="prose prose-lg max-w-none prose-headings:text-slate-900 prose-a:text-amber-500 prose-a:no-underline hover:prose-a:underline">
+              <div className="prose prose-lg max-w-none prose-headings:text-slate-900 prose-a:text-amber-700 prose-a:underline prose-a:underline-offset-4">
                 {content}
               </div>
 

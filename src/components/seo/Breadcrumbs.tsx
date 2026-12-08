@@ -11,10 +11,10 @@ interface BreadcrumbsProps {
 
 export default function Breadcrumbs({ items }: BreadcrumbsProps) {
   return (
-    <nav className="py-4" aria-label="Breadcrumb">
-      <ol className="flex items-center space-x-2 text-sm">
+    <nav className="py-1" aria-label="Breadcrumb">
+      <ol className="flex flex-wrap items-center gap-x-2 text-sm">
         <li>
-          <Link href="/" className="text-gray-500 hover:text-amber-500 transition-colors">
+          <Link href="/" className="inline-flex min-h-11 items-center text-slate-600 underline-offset-4 hover:text-amber-700 hover:underline transition-colors">
             Home
           </Link>
         </li>
@@ -22,11 +22,11 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
           <li key={index} className="flex items-center space-x-2">
             <span className="text-gray-400">/</span>
             {item.href ? (
-              <Link href={item.href} className="text-gray-500 hover:text-amber-500 transition-colors">
+              <Link href={item.href} className="inline-flex min-h-11 items-center text-slate-600 underline-offset-4 hover:text-amber-700 hover:underline transition-colors">
                 {item.label}
               </Link>
             ) : (
-              <span className="text-slate-900 font-medium">{item.label}</span>
+              <span className="inline-flex min-h-11 items-center text-slate-900 font-medium">{item.label}</span>
             )}
           </li>
         ))}
