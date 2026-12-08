@@ -8,8 +8,8 @@ import { GOOGLE_REVIEW_COUNT, AVERAGE_RATING } from '@/lib/reviews';
 import { TOWN_COUNT, COUNTY_COUNT, LEGAL_NAME } from '@/lib/site-facts';
 
 export const metadata: Metadata = {
-  title: `About ${SITE_NAME} | Since 2015 | 500+ Projects | 5.0★ Google Rating`,
-  description: `Meet the family-owned siding team behind Maia Construction: since 2015, 500+ projects, 109 towns. Licensed HIC #${HIC_NUMBER} & insured. 21 5-star Google reviews. Call ${PHONE}`,
+  title: { absolute: 'About Us: Family-Owned Siding Crew in Charlton, MA | Maia' },
+  description: `Meet Marcos and the crew behind Maia Construction, based at ${ADDRESS.full}. Licensed HIC #${HIC_NUMBER} and insured. ${AVERAGE_RATING} on Google.`,
   keywords: [
     'about Maia Construction',
     'Massachusetts contractor history',

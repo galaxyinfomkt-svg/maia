@@ -10,8 +10,8 @@ import { TOWN_COUNT } from '@/lib/site-facts';
 import { SITE_NAME, HIC_NUMBER, PHONE, SITE_URL, PHONE_LINK, SOCIAL_LINKS, ADDRESS, BUSINESS_HOURS, EMAIL, REAL_PHOTOS, SERVICE_PHOTOS } from '@/lib/constants';
 
 export const metadata: Metadata = {
-  title: `Siding Contractor in Massachusetts | Maia Construction`,
-  description: `Siding, trim, windows and doors from our Charlton shop to 109 towns. 500+ projects, 5.0 from 21 Google reviews. Licensed HIC #${HIC_NUMBER} & insured. FREE estimates. Call ${PHONE}`,
+  title: { absolute: 'Maia Construction | Siding Contractor in Central MA' },
+  description: `Vinyl, fiber cement and cedar siding, windows and doors by our own crew from Charlton, MA. HIC #${HIC_NUMBER}. ${AVERAGE_RATING} on Google (${GOOGLE_REVIEW_COUNT} reviews). Free estimate.`,
   alternates: { canonical: SITE_URL },
 };
 

@@ -4,11 +4,11 @@ import { Hero } from '@/components/sections';
 import { BlogCard } from '@/components/cards';
 import { JsonLd, orgRef } from '@/components/seo';
 import { getAllPosts, getAllTags } from '@/lib/blog';
-import { SITE_NAME, SITE_URL, IMAGES } from '@/lib/constants';
+import { SITE_NAME, SITE_URL, HIC_NUMBER } from '@/lib/constants';
 
 export const metadata: Metadata = {
-  title: `Home Improvement Blog | Expert Tips & Cost Guides 2026`,
-  description: `Siding and exterior guides from a Massachusetts siding contractor. Siding costs, window savings, door ROI, energy tips. Updated for 2026. FREE knowledge from licensed professionals.`,
+  title: { absolute: 'Siding, Window & Door Cost Guides for Massachusetts Homes' },
+  description: `Cost guides and plain answers on siding, windows and doors for Massachusetts homes, written by a licensed siding crew (HIC #${HIC_NUMBER}) in Charlton.`,
   keywords: [
     'home improvement tips Massachusetts',
     'siding guide New England',

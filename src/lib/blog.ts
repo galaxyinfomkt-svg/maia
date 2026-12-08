@@ -8,8 +8,8 @@ const BLOG_DIR = path.join(process.cwd(), 'src/content/blog');
 export const blogPosts: BlogPostMeta[] = [
   {
     slug: 'choosing-right-siding-massachusetts',
-    title: 'How to Choose the Right Siding for Your Massachusetts Home',
-    description: 'A comprehensive guide to selecting the best siding material for New England weather conditions. Compare vinyl, fiber cement, and wood options.',
+    title: 'Best Siding for New England Homes: Vinyl, Hardie or Cedar?',
+    description: 'How vinyl, fiber cement and cedar hold up to New England freeze-thaw, wind and salt, with upkeep and trade-offs, from a licensed MA siding crew.',
     date: '2026-01-10',
     author: 'Maia Construction',
     image: '/images/before-after/exterior-before-worcester-ma.webp',
@@ -62,8 +62,8 @@ export const blogPosts: BlogPostMeta[] = [
   },
   {
     slug: 'vinyl-vs-fiber-cement-siding',
-    title: 'Vinyl vs. Fiber Cement Siding: Which Is Right for Your Home?',
-    description: 'An in-depth comparison of the two most popular siding options. Compare cost, durability, maintenance, and aesthetics.',
+    title: 'Vinyl vs. Fiber Cement Siding for Massachusetts Homes',
+    description: 'Compare vinyl and fiber cement siding for a Massachusetts home: lifespan, upkeep, fire resistance, looks and resale, from a licensed siding crew.',
     date: '2026-01-22',
     author: 'Maia Construction',
     image: '/images/before-after/exterior-after-worcester-ma.webp',
@@ -89,8 +89,8 @@ export const blogPosts: BlogPostMeta[] = [
   },
   {
     slug: 'mass-save-rebates-windows-doors',
-    title: 'Mass Save Rebates: How to Save on Windows & Doors in 2026',
-    description: 'Massachusetts homeowners can save thousands with Mass Save rebates. Learn eligibility requirements, rebate amounts, and how to apply.',
+    title: 'Mass Save Window Rebates: Who Qualifies and How to Apply',
+    description: 'What Mass Save does and does not cover for windows and doors in 2026, the federal tax credit that ended in 2025, and the steps to apply.',
     date: '2026-02-01',
     author: 'Maia Construction',
     image: '/images/windows/window-installation-massachusetts-3.webp',
@@ -125,8 +125,8 @@ export const blogPosts: BlogPostMeta[] = [
   },
   {
     slug: 'window-replacement-cost-massachusetts',
-    title: 'Window Replacement Cost in Massachusetts: 2026 Price Guide',
-    description: 'How much does window replacement cost in MA? Complete pricing guide including labor, materials, and factors that affect your total investment.',
+    title: 'Window Replacement Cost in Massachusetts (2026 Prices)',
+    description: 'What MA homeowners pay per window installed, what moves the price, and how to read a quote. From a licensed Massachusetts installer.',
     date: '2026-02-15',
     author: 'Maia Construction',
     image: '/images/windows/window-installation-massachusetts-4.webp',
@@ -134,8 +134,8 @@ export const blogPosts: BlogPostMeta[] = [
   },
   {
     slug: 'james-hardie-siding-installation',
-    title: 'James Hardie Fiber Cement Siding: Is It Worth the Investment?',
-    description: 'Complete guide to James Hardie siding installation in Massachusetts. Costs, benefits, warranty info, and why it outperforms vinyl in New England.',
+    title: 'James Hardie Siding Cost in Massachusetts: Is It Worth It?',
+    description: 'What drives the cost of James Hardie fiber cement siding in Massachusetts, how long it lasts, its fire rating, install rules and when it pays off.',
     date: '2026-02-20',
     author: 'Maia Construction',
     image: '/images/before-after/exterior-after-worcester-ma.webp',

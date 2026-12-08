@@ -24,8 +24,12 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
 
   if (!post) return {};
 
+  // The root layout appends " | Maia Construction" (20 characters). Where that
+  // would push the title past about 60, the title goes out on its own.
+  const title = post.title.length > 40 ? { absolute: post.title } : post.title;
+
   return {
-    title: post.title,
+    title,
     description: post.description,
     keywords: post.tags,
     alternates: {

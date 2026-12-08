@@ -17,8 +17,8 @@ import {
  * reviews stay as visible text, each traceable to the Google profile.
  */
 export const metadata: Metadata = {
-  title: `Customer Reviews | 5.0 from 21 Google Reviews | Maia Construction`,
-  description: `Read the 5-star Google reviews Massachusetts homeowners have left for ${SITE_NAME}. Licensed HIC #${HIC_NUMBER}.`,
+  title: { absolute: `Customer Reviews: ${AVERAGE_RATING} on Google (${GOOGLE_REVIEW_COUNT}) | Maia Construction` },
+  description: `Read the Google reviews Massachusetts homeowners left for our siding, window and door work: ${AVERAGE_RATING} from ${GOOGLE_REVIEW_COUNT} reviews. Licensed MA HIC #${HIC_NUMBER}.`,
   alternates: { canonical: `${SITE_URL}/reviews` },
 };
 

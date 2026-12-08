@@ -22,13 +22,61 @@ export async function generateStaticParams() {
   return services.map((service) => ({ service: service.slug }));
 }
 
+/* Title and description per service: the word people search with
+   (installation, replacement, repair), one brand mention, and only claims
+   the site can prove (own crew, HIC number, Google rating, free written
+   estimate). Prices, timelines and warranty terms stay out of the snippet
+   until the owner confirms them. A service missing here falls back to the
+   generic pattern below. */
+const SERVICE_META: Record<string, { title: string; description: string }> = {
+  siding: {
+    title: 'Vinyl Siding Installation in Central MA | Maia Construction',
+    description: `Insulated and standard vinyl siding over drainable housewrap, with flashing and trim, installed by our own crew. MA HIC #${HIC_NUMBER}. Free written estimate.`,
+  },
+  'fiber-cement-siding': {
+    title: 'James Hardie Fiber Cement Siding in MA | Maia Construction',
+    description: `Fiber cement lap, panel and shingle siding installed to James Hardie's written spec so the warranty holds. Licensed MA HIC #${HIC_NUMBER}. Free estimate.`,
+  },
+  'cedar-shingle-siding': {
+    title: 'Cedar Shingle Siding Installers in MA | Maia Construction',
+    description: `Natural and pre-finished cedar shingles, coursed and nailed by hand by our own crew. Licensed MA HIC #${HIC_NUMBER}. Free on-site written estimate.`,
+  },
+  'clapboard-siding': {
+    title: 'Clapboard Siding in Massachusetts | Maia Construction',
+    description: `Wood, fiber cement or vinyl clapboard with the period trim kept intact on older New England homes. Licensed MA HIC #${HIC_NUMBER}. Free on-site estimate.`,
+  },
+  'siding-replacement': {
+    title: 'Whole-House Siding Replacement in MA | Maia Construction',
+    description: `Tear-off to the sheathing, repairs and new siding in the material you choose, by our own crew. MA HIC #${HIC_NUMBER}. ${AVERAGE_RATING} on Google (${GOOGLE_REVIEW_COUNT}). Free written estimate.`,
+  },
+  'siding-repair': {
+    title: 'Siding Repair in Central Massachusetts | Maia Construction',
+    description: `Storm damage, cracked panels, rot and leaks repaired and matched to your wall by our own crew. Licensed MA HIC #${HIC_NUMBER}. Free written estimate.`,
+  },
+  'exterior-trim': {
+    title: 'Exterior Trim, Soffit & Fascia Repair MA | Maia Construction',
+    description: `PVC and wood trim, soffit, fascia and corner boards built to shed water, installed by our own crew. Licensed MA HIC #${HIC_NUMBER}. Free on-site estimate.`,
+  },
+  windows: {
+    title: 'Window Replacement in Central MA | Maia Construction',
+    description: `Insert and full-frame replacement windows, each opening measured and flashed by our own crew. Licensed MA HIC #${HIC_NUMBER}. Free written estimate.`,
+  },
+  doors: {
+    title: 'Entry & Patio Door Installation in MA | Maia Construction',
+    description: `Entry, patio and storm doors set in a square, flashed opening by our own crew. Licensed MA HIC #${HIC_NUMBER}. Free written estimate.`,
+  },
+};
+
 export async function generateMetadata({ params }: ServicePageProps): Promise<Metadata> {
   const { service: serviceSlug } = await params;
   const service = getServiceBySlug(serviceSlug);
   if (!service) return {};
 
-  const title = `${service.name} in Massachusetts | Maia Construction`;
-  const description = `${service.shortDescription} Licensed HIC #${HIC_NUMBER}, 109 towns from our Charlton shop. Free estimate: ${PHONE}.`;
+  const custom = SERVICE_META[service.slug];
+  const title = custom ? custom.title : `${service.name} in Massachusetts | Maia Construction`;
+  const description = custom
+    ? custom.description
+    : `${service.shortDescription} Licensed HIC #${HIC_NUMBER}, ${TOWN_COUNT} towns from our Charlton shop. Free estimate: ${PHONE}.`;
   const url = `${SITE_URL}/services/${service.slug}/`;
 
   return {

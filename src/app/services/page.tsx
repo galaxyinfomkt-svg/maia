@@ -5,17 +5,16 @@ import { Hero, CTASection } from '@/components/sections';
 import { JsonLd, orgRef } from '@/components/seo';
 import { services } from '@/lib/services';
 import { cities } from '@/lib/cities';
-import { SITE_NAME, IMAGES, SITE_URL, HIC_NUMBER, PHONE } from '@/lib/constants';
+import { SITE_NAME, IMAGES, SITE_URL, HIC_NUMBER } from '@/lib/constants';
 import { TOWN_COUNT } from '@/lib/site-facts';
 import { AVERAGE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews';
 
 export const metadata: Metadata = {
-  title: `Siding, Trim, Windows & Doors in Massachusetts | Maia Construction`,
-  description: `Vinyl, fiber cement, cedar and clapboard siding, siding replacement and repair, exterior trim, windows and doors. 5.0 from 21 Google reviews. Licensed HIC #${HIC_NUMBER}. FREE estimates. Call ${PHONE}`,
+  title: { absolute: 'Siding, Trim, Window & Door Services | Maia Construction' },
+  description: `${services.length} exterior services, one licensed crew: siding installation, replacement and repair, trim, windows and doors. MA HIC #${HIC_NUMBER}. Free written estimate.`,
   keywords: [
     'siding installation Massachusetts',
     'window replacement MA',
-    'door installation Boston',
     'home exterior services MA',
     'energy efficient windows MA',
     'vinyl siding contractor Massachusetts',

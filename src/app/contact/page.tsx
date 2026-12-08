@@ -9,13 +9,12 @@ import { TOWN_COUNT } from '@/lib/site-facts';
 import { SITE_NAME, SITE_URL, PHONE, PHONE_LINK, ADDRESS, BUSINESS_HOURS, HIC_NUMBER } from '@/lib/constants';
 
 export const metadata: Metadata = {
-  title: `FREE Estimate Today | Same-Day Response | ${PHONE}`,
-  description: `Get your FREE home improvement estimate today — no obligation! 5.0 on Google from 21 reviews. Siding, windows & doors. Licensed HIC #${HIC_NUMBER}. Call ${PHONE} now!`,
+  title: { absolute: 'Free Siding Estimate in Central MA | Maia Construction' },
+  description: `Request a free on-site estimate for siding, windows or doors. Call ${PHONE}, Mon–Sat 7 am–7 pm, or send the 4-field form. HIC #${HIC_NUMBER}.`,
   keywords: [
     'free estimate contractor Massachusetts',
     'free estimate siding MA',
     'contact window contractor MA',
-    'home improvement quote Boston',
     'free quote contractor near me',
   ],
   alternates: {
