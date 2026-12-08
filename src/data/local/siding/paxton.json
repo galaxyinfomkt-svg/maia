@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "paxton",
+ "meta": "Vinyl siding in Paxton, MA, hung for a hilltop town at 1,129 feet: wind locking, room to move in the cold, insulated or standard panels. Free estimate.",
+ "answer": "Maia Construction installs vinyl siding in Paxton, a 16-mile drive up Route 56 from our Charlton shop, about 29 minutes when the road is clear. The town sits high and catches wind, so the fastening and the panel choice matter more here than the color chart does.",
+ "housesHeading": "Vinyl on a town that sits at 1,129 feet",
+ "houses": [
+  "Paxton's center stands 1,129 feet above sea level, and the state building code sets the design wind speed for the town at 116 mph. Vinyl handles that figure only when every course is locked into the one beneath it and the nail hem is caught on each stud line. A single unlatched course is where a gale starts peeling a wall.",
+  "The hill's other gift is cold. The climate record gives Paxton 4 nights a year at or below zero. Between a night like that and a July afternoon a panel's length can differ by roughly a quarter inch, so each one hangs from the middle of its nail slot with room left at both ends inside the channel. Panels pinned tight are the ones that ripple once summer comes.",
+  "What sits behind the panels does the waterproofing. Vinyl sheds most rain but is never sealed, and wind pushes water sideways into every J-channel. We cover the sheathing with a drainable housewrap, tape its seams, flash each window and door, and fit a kick-out flashing wherever a roof edge dies into a wall."
+ ],
+ "materialHeading": "Standard or insulated panel",
+ "material": [
+  "Insulated vinyl carries a foam backer shaped to the profile. It makes a stiffer panel that lies flatter along a wall, and it adds a layer of warmth. The gain is largest on an older wall with little in its stud bays, which is worth checking on a Paxton house from before 1980; the Census puts 67 percent of the town's homes there. A newer wall that is already well insulated often does fine with a standard panel."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "A full vinyl job should be expected to need a building permit. The decision belongs to Paxton's building department, and the filing is ours. State law requires a written contract on any residential job over $1,000, and ours carries our registration number, HIC #204634.",
+ "nearbyHeading": "Vinyl we installed in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Our nearest photographed job that is purely a vinyl installation is in Hudson, 19 miles east of Paxton. A gambrel-roof house there was sided on every wall in olive-green vinyl. The photos show the finished walls and the gambrel ends."
+ },
+ "faqs": [
+  {"q": "Can vinyl go on during a Paxton winter?", "a": "Yes, with care. Cold vinyl is stiff and can crack if it is forced, so panels are handled more slowly."},
+  {"q": "My siding rattles when the wind blows. Is that normal?", "a": "A little movement is by design, since the panels hang loose on their nails. A loud rattle or a course that lifts usually means a lock has let go."},
+  {"q": "Does insulated vinyl replace wall insulation?", "a": "No. The foam backer slows heat loss and stiffens the panel, but it is thin. If the stud bays are empty, filling them is separate work."}
+ ],
+ "sources": "USGS elevation; 780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; US Census ACS 2020-24 (B25034); M.G.L. c. 142A; our project records."
+}

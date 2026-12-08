@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "millbury",
+ "meta": "Fiber-cement siding in Millbury, MA: HardiePlank lap for owners who want a painted-wood look without rot. Written estimate, HIC #204634.",
+ "answer": "In Millbury, Maia Construction clads houses in fiber-cement board, HardiePlank from James Hardie among them. It passes for painted wood, will not rot or burn, and keeps its manufacturer warranty only when installed the way the maker specifies.",
+ "housesHeading": "A board for owners who plan to stay",
+ "houses": [
+  "Fiber cement is a long-horizon choice, and Millbury's numbers lean toward long horizons. The Census reports that 75% of the town's homes are owner-occupied and puts the median home value at $450,100. An owner who expects to stay has reason to weigh a heavier, costlier board against the repainting and repair cycle of wood.",
+  "The board is unforgiving of a wavy wall. In low morning or evening sun, lap siding shows every dip in the framing behind it. Millbury's stock runs from houses built before 1940 to the 10% built in the 2010s, and the two ends behave differently: recent walls are generally flat, while old studs can bow and old sheathing boards can cup. We check the wall for plane once the old siding is off and correct it before the first course.",
+  "Weight and clearances shape the rest. Fiber cement is far heavier than vinyl, so it is carried, cut and fastened differently, and dust is controlled at the saw. The board stays off roofs, decks and soil. Butt joints get a gap and a strip of flashing behind, and each sawn end is sealed ahead of installation."
+ ],
+ "materialHeading": "Factory colour or primed board",
+ "material": [
+  "Finish is the first decision. James Hardie's factory finish is called ColorPlus and comes already coloured; the alternative is primed board, painted once it is up, in whatever shade you choose. Lap siding at a clapboard exposure is the familiar profile on a New England house, and where the profile permits the nails are hidden under the next course."
+ ],
+ "permitHeading": "Permit and deposit",
+ "permit": "A building permit should be expected for re-siding in fiber cement; the town's building department decides and we file. Because factory-finished board can be a special order, note the state rule on deposits: one-third of the contract price at most, or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our HardiePlank project is 15 miles northeast in Marlborough, on a newly built carriage house. It shows the board on new, flat framing. It does not show a tear-off on an older home."
+ },
+ "faqs": [
+  {"q": "Does fiber cement ever need repainting?", "a": "In time, yes. The board itself does not rot, but its coating is still paint and will need renewing eventually."},
+  {"q": "Can it be installed over my existing siding?", "a": "We do not recommend it. The board needs a flat, sound wall and correct flashing, and neither can be confirmed with old siding in the way."},
+  {"q": "Is it suitable next to a deck or a lower roof?", "a": "Yes, with the gap the maker requires. Board that rests on a roof surface or a deck takes up water at its bottom edge."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25034, median home value); M.G.L. c. 142A; our project records."
+}

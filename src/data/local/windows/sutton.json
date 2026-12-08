@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "sutton",
+ "meta": "Window replacement in Sutton, MA: insert or full-frame, glass chosen by elevation for oil-heated homes, and the 2026 Mass Save terms explained.",
+ "answer": "In Sutton, Maia Construction swaps old windows for new ones opening by opening, each set on a sill pan: an insert when frame and sill pass inspection, a full-frame unit when they fail it. The trip from our Charlton shop is 13 road miles, and the estimate is written.",
+ "housesHeading": "Oil heat and thirty-year-old glass",
+ "houses": [
+  "Sutton heats with oil. Of 3,411 occupied homes in the Census count, 2,230 burn fuel oil, which is 65%. Another 370 use utility gas, 350 electricity and 202 wood. In a house that burns oil, each leaky sash shows up on the delivery slip, so sealing the gap around the frame counts as much as the glass.",
+  "The age of the housing points at one failure in particular. Sutton's typical home went up in 1981; 22% date to the 1980s and a further 9% to the 1990s. Insulated glass of that generation clouds from the inside when its perimeter seal gives out, and wiping does nothing.",
+  "Frames that young have often stayed solid, and that favours an insert, which spares the trim inside the room. Width and height are each taken in three places. Rot in the sill, or a frame racked off square, tips the job to full-frame."
+ ],
+ "materialHeading": "Glass by elevation",
+ "material": [
+  "Coatings on glass are not interchangeable: what suits a north wall is not what a sunny west wall wants, so we assign them elevation by elevation. Sutton adopted the state's stretch energy code in 2012, one more reason to get each unit's rated performance on paper. The gap round the new unit is sealed with foam of the low-expansion kind, and where an old sash ran on cords, the empty weight pockets get insulation."
+ ],
+ "permitHeading": "Mass Save, the tax credit and the permit",
+ "permit": "Electricity in Sutton comes from National Grid and piped gas from Eversource; the two utilities are Mass Save sponsors. For 2026 the programme lists $75 a window, limited to single-pane windows that a Home Energy Assessment has counted and that give way to ENERGY STAR Most Efficient models. Check masssave.com for current terms. The federal credit stopped with work done by December 31, 2025, which leaves 2026 jobs outside it. Expect to need a building permit too.",
+ "nearbyHeading": "Bay and replacement windows in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window photographs we can show come from a ranch in Woburn, 39 miles northeast, re-sided and fitted with new windows plus a bay. Nothing from Sutton is in the album yet."
+ },
+ "faqs": [
+  {
+   "q": "Is fogged glass a reason to replace the whole window?",
+   "a": "Clouding tells you the glass unit is finished, not the frame. Where the surrounding wood is solid, an insert cures it without touching the room's trim."
+  },
+  {
+   "q": "I heat with oil. Does the Mass Save window rebate apply to me?",
+   "a": "The listing hinges on what is being taken out, single-pane glass recorded by an assessor, and on the model going in. The programme's own site is the place to confirm your case."
+  },
+  {
+   "q": "How many windows are out of the wall at once?",
+   "a": "One. We finish and close each opening ahead of starting its neighbour. Bedrooms get an egress check when the order is drawn up."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035, B25034, B25040); MassGIS utility layers; Mass. DOER adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08); our project records."
+}

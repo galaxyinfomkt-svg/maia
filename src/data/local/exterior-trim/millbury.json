@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "millbury",
+ "meta": "Exterior trim in Millbury, MA: fascia, soffit, corner boards, casings and porch trim repaired or rebuilt in PVC or wood, with ice-dam damage in mind.",
+ "answer": "Maia Construction repairs and rebuilds exterior trim on Millbury homes: fascia, soffit, rake and corner boards, window and door casings, and porch trim. We use cellular PVC where water sits and wood where the house calls for it.",
+ "housesHeading": "Where snow and ice find the trim",
+ "houses": [
+  "Snow load tells you where to look first. The state code sets Millbury's ground snow load at 50 pounds for each square foot and its flat-roof figure at 35, and the climate record shows about 5 nights a year at zero or colder. Deep snow on a roof over a warm attic melts from below, runs to the cold eave and freezes there. The ice dam that forms pushes water behind the fascia and into the soffit.",
+  "The damage is slow and mostly out of sight. A fascia board behind a gutter stays wet on its back face long after the front looks sound. Soffit panels sag or stain. Paint peels in a line beneath the gutter. By the time a gutter fastener pulls loose, the board holding it has often been soft for a while.",
+  "Lower on the house, the weak points are the ones that hold water: the foot of a corner board standing in splash-back, a window sill with no pitch, the base of a porch post. Older houses with open front porches carry a great deal of exposed trim, and porch trim takes weather from both sides."
+ ],
+ "materialHeading": "PVC where it stays wet, wood where it shows",
+ "material": [
+  "Cellular PVC goes where water lingers: fascia, rake boards, the lower lengths of corner boards, sills. It does not rot and it takes paint. Wood is kept where a moulded profile gives the house its character, and a missing shape can be matched or cut on site. New sills are pitched away from the wall, and new soffit is vented to suit the attic, which also eases the ice problem at its source."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Like-for-like trim repair is ordinarily treated as a small repair, and the town's building department decides if a permit applies to anything larger. On a house built before 1978, cutting or scraping painted trim falls under the federal lead-safe rules. Ask how that will be handled and get the answer in writing.",
+ "nearbyHeading": "A rebuilt porch in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "On the Dutch Colonial we re-sided in Worcester, 5 miles northwest of Millbury, the front porch was rebuilt as part of the work. The photographs show the finished porch against the new blue-grey siding."
+ },
+ "faqs": [
+  {"q": "Should rotted fascia be replaced before new gutters go up?", "a": "Yes. A gutter is only as secure as the board behind it, and a new gutter hung on a soft fascia will pull away."},
+  {"q": "Can you copy an old moulding that is no longer sold?", "a": "Yes. A profile can be matched from a sound piece of the original or cut on site, in wood or in PVC."},
+  {"q": "My trim is wrapped in aluminium. Is it fine underneath?", "a": "It may be. Wrap hides rot as well as it hides paint, so look for stains at the seams or dents that stay pushed in. We open a suspect section before pricing."}
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS, 1991-2020 averages; EPA RRP rule, 40 CFR 745; our project records."
+}

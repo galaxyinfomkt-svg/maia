@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "paxton",
+ "meta": "Door installation in Paxton, MA: entry doors, sliders, French and storm doors set on a flashed sill in an opening made square again. Free estimate.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Paxton. A draft, a latch that sticks or a wet threshold usually comes from the opening around the door, so we put the opening right before hanging the new unit.",
+ "housesHeading": "Detached houses and their several doors",
+ "houses": [
+  "Paxton is a town of detached houses. The Census counts 1,560 of them among 1,753 homes, 89 percent, and 92 percent of households own the place they live in. Such a house often comes with three kinds of door: the formal one at the front, a side or garage door that takes the daily traffic, and a slider or French pair opening onto a deck. The front door sees weather and little use. The side door is slammed many times a day. The patio door carries the most glass and sits closest to the snow.",
+  "Framing settles over the decades, and an opening that was square when built may now be racked enough that the latch misses its strike. Planing the door only hides that. We take the old unit out, check the sill and the framing beside it, set the new frame plumb and fix it through to the framing, with long screws at the hinges.",
+  "The threshold is where water is managed. Each one sits on a sill pan, so anything that gets past the door drains outward. On a deck slider we look at the threshold height too, since a track set level with the deck can sit in meltwater when a drift thaws."
+ ],
+ "materialHeading": "Fiberglass, steel and a storm door for the wind",
+ "material": [
+  "The state code's design wind speed for Paxton is 116 mph, and whichever door faces the wind gets rain driven at its edges. Fiberglass keeps its shape and neither dents nor rusts, which makes it a sound choice for an exposed entry. Insulated steel suits a door under a porch roof. A storm door puts a second barrier ahead of either one; a customer review from July 2026 mentions the ProVia storm door we fitted."
+ ],
+ "permitHeading": "Permit and security",
+ "permit": "A like-for-like door in the same opening is often treated as an ordinary repair, while cutting a wider opening for a slider is structural work to plan a permit for; the building department decides in each case. We do not leave an opening unsecured overnight.",
+ "nearbyHeading": "Entry and patio doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The door job we have photos of is 34 miles southeast of Paxton, in Norfolk. A sliding patio door was replaced and a fiberglass entry door with sidelights was installed. The photos show finished doors, not the sill work underneath."
+ },
+ "faqs": [
+  {"q": "The patio slider drags and its track ices up. Repair or replace?", "a": "Rollers and tracks can sometimes be renewed. If the frame has sagged or the glass has fogged, a new unit on a flashed sill is the lasting fix."},
+  {"q": "Can you widen the front door or add sidelights?", "a": "Yes. That means reframing the opening, which is where the permit question comes in."},
+  {"q": "Does a storm door help in winter?", "a": "It breaks the wind on the main door and keeps snow off the threshold."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed., Table 301.2(2); Google review, July 2026; our project records."
+}

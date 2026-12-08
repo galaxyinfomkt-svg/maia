@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "paxton",
+ "meta": "Exterior trim repair in Paxton, MA: fascia and soffits after ice dams, corner boards, sills and porch parts in PVC or wood, profiles matched on site.",
+ "answer": "Maia Construction repairs and replaces exterior trim in Paxton: fascia, soffits, corner boards, window and door casings, and porch parts. Trim is where rot on a house usually begins, and the long freezes on this hill make the eaves the first place to look.",
+ "housesHeading": "Ice at the eaves for 48 days a year",
+ "houses": [
+  "In an average year Paxton has 48 days when the temperature never rises above freezing. Snow that lands on a roof during a stretch like that stays, and the code's ground snow figure for the town, 50 psf, says how much can build. Heat leaking from the house melts the underside, the water runs down to the cold overhang and freezes again, and an ice dam forms. Water backed up behind the dam goes where it can: behind the fascia and into the soffit.",
+  "So the fascia behind a gutter is the board we probe first, then the soffit panels under it and the tops of the corner boards. Bubbled paint or a gutter that has pulled loose is often the only outward sign. When a soffit is replaced we match its venting to what the attic needs.",
+  "The other weak points are low on the house. A corner board takes up water through its end grain near the ground, and a window sill with too little pitch holds a puddle. New sills are sloped away from the wall."
+ ],
+ "materialHeading": "PVC, wood and Greek Revival proportions",
+ "material": [
+  "Paxton's historic inventory records 32 Greek Revival buildings, a style defined by its trim: wide corner pilasters, a deep frieze board, a heavy door surround. Stock profiles from the lumberyard seldom match these. We copy the existing molding or cut the shape on site, in wood for a house that should stay wood and in cellular PVC for pieces that sit in water."
+ ],
+ "permitHeading": "Permit, district and old paint",
+ "permit": "Replacing trim like for like is ordinarily a repair, and small ordinary repairs can be exempt from a permit; the building department rules on anything larger. In the Paxton Historic District, visible changes to trim can need the commission's certificate. Scraping or cutting painted trim on a pre-1978 house comes under the federal lead-safe rules.",
+ "nearbyHeading": "A rebuilt porch in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 7 miles to the southeast, a Dutch Colonial we re-sided also had its front porch rebuilt. The photos show the porch and the new trim against blue-gray siding. They do not show an eave repaired after ice damage."
+ },
+ "faqs": [
+  {"q": "Icicles hang from my gutters every winter. Is the trim being damaged?", "a": "Icicles alone are not proof, but a thick ridge of ice at the roof edge is a warning. In spring, look for peeling paint on the fascia and stains on the soffit."},
+  {"q": "Is PVC trim acceptable on an old house?", "a": "It takes paint and can be milled to the profiles wood is milled to. Inside the local historic district the commission may have a view on materials seen from the street."},
+  {"q": "Do you take the gutters down to replace fascia?", "a": "Yes, along the run being repaired. A fascia board cannot be inspected or replaced properly with the gutter in the way."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; 780 CMR 10th ed., Table 301.2(2); MACRIS via MassGIS; M.G.L. c. 40C; EPA Renovation, Repair and Painting Rule; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "spencer",
+ "meta": "Exterior trim in Spencer, MA: fascia and soffit damaged by ice dams, corner boards, casings and porch trim repaired in PVC or wood. Free written estimate.",
+ "answer": "Maia Construction repairs and replaces exterior trim in Spencer: fascia, soffits, corner boards, window and door casings, and porch parts. We use cellular PVC where water sits and wood where the house calls for it. Trim is where most exterior rot begins.",
+ "housesHeading": "Snow at the eaves, rain on the porch",
+ "houses": [
+  "Spencer's roofs are designed for heavy snow. The state code sets the ground snow load here at 50 pounds on each square foot, 35 on a flat roof, and for trim that means snow sitting at the eaves for long stretches. When attic heat melts the underside of that snow, the water refreezes at the cold overhang and builds an ice dam. The dam pushes meltwater back under the shingles, down behind the fascia and into the soffit.",
+  "The signs can be read from the ground: paint peeling on the fascia directly behind a gutter, a soffit panel stained or sagging near a corner. Add about 48 inches of precipitation in an average year and any board that stays wet has little chance to dry. We take the gutter down to see the whole fascia.",
+  "Porches are the other half of trim work in town. The Census counts 792 homes in two-family buildings and 640 in buildings of three or four units, a building type that often carries stacked porches. Posts, rails and skirt boards sit where rain and snow land on them, and the foot of a post standing on a flat board will wick water for years."
+ ],
+ "materialHeading": "PVC where it is wet, wood where it shows",
+ "material": [
+  "For fascia behind gutters, the bottoms of corner boards, sills and porch skirts, cellular PVC is the practical choice, because it does not take up water. Where a profile has to match old woodwork, wood is still right, and unusual profiles can be cut on site. Soffit venting is matched to the attic, since a colder roof deck makes fewer ice dams."
+ ],
+ "permitHeading": "When trim work needs a permit",
+ "permit": "Small ordinary repairs can be exempt from a permit. Rebuilding a porch structure is a different matter, and the town's building department will say which applies. Old trim paint on a house from before 1978 is covered by the federal lead-safe rule, so ask how scraping and cutting will be contained.",
+ "nearbyHeading": "A rebuilt porch in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our Dutch Colonial project in Worcester, 10 miles east, included a rebuilt front porch along with new siding. The published description covers the porch and the siding, not soffit or fascia work, so do not take it as an example of ice-dam repair."
+ },
+ "faqs": [
+  {
+   "q": "Should I have the old trim wrapped in aluminium?",
+   "a": "We advise against it over wood that is already wet. The wrap hides the board and holds moisture against it, so the rot continues out of sight."
+  },
+  {
+   "q": "Can PVC trim be painted?",
+   "a": "Yes, with an acrylic paint. Light colors are the safe choice."
+  },
+  {
+   "q": "My gutter overflows and the board behind it is soft. Who do I call first?",
+   "a": "Start with the trim. The fascia has to be sound before a gutter can be rehung at the right pitch."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); NOAA RCC-ACIS, 1991-2020 averages; US Census ACS 2020-24 (B25024); EPA RRP rule; our project records."
+}

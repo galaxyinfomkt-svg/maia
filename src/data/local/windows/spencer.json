@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "spencer",
+ "meta": "Window replacement in Spencer, MA: inserts or full-frame, weight pockets insulated, fogged double-pane glass, and what the 2026 rebate really covers.",
+ "answer": "Maia Construction replaces windows in Spencer, as inserts where the frame and sill are sound and as full-frame units where they are not. Each opening is measured on its own, and each new unit sits on a sill pan. The estimate is free and written.",
+ "housesHeading": "Oil, electric heat and old sashes",
+ "houses": [
+  "The fuel a Spencer house burns sets the price of every draft. Of 5,201 occupied homes, the Census counts 2,110 heated with fuel oil, 1,486 with electricity and 976 with utility gas. Oil and electric heat are usually the costlier ways to warm a house, so in roughly two homes out of three here, warmth escaping around an old sash is bought back at a high rate.",
+  "The leak is often air more than glass. In an older double-hung, the sash cords run over pulleys into hollow weight pockets on both sides of the frame. An insert dropped into that frame without dealing with them leaves an uninsulated column beside each jamb. We remove the weights, fill the pockets and seal the unit to the frame with low-expansion foam.",
+  "Newer houses have a different complaint: 1990s double-pane units that have fogged between the panes after an edge seal let go. If the frames are square and the sills are hard, an insert leaves the interior trim alone. A soft sill or a twisted frame calls for full-frame, because a new sash in that opening will not lock or seal."
+ ],
+ "materialHeading": "Glass chosen wall by wall",
+ "material": [
+  "A coating that keeps heat indoors suits north-facing rooms, while a south wall can take glass that admits more winter sun. In an electrically heated home, triple-pane units on the coldest walls can be worth pricing beside double-pane. Marvin and Pella are two makes we have installed."
+ ],
+ "permitHeading": "The rebate, the ended credit and the permit",
+ "permit": "Spencer's electric utility, National Grid, is a Mass Save sponsor. The 2026 rebate is narrow: $75 a window, for single-pane windows that a Home Energy Assessment recorded and that give way to ENERGY STAR Most Efficient models. Check masssave.com for current terms. Do not count on a federal credit either, since it stopped with work finished by December 31, 2025. Sashes pulled from a house built before 1978 need lead-safe handling, and a building permit should be expected.",
+ "nearbyHeading": "A window job with photographs",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "It is in Woburn, 46 miles east: a ranch given new windows and a bay as one part of a whole exterior. The pictures therefore show units trimmed into new siding, not inserts in an existing wall."
+ },
+ "faqs": [
+  {
+   "q": "Is January a bad month to change windows?",
+   "a": "No. We finish and close each opening before touching the next, so the cold comes in at one spot only."
+  },
+  {
+   "q": "Insert or full-frame: how can I tell?",
+   "a": "Press a screwdriver into the outside sill and look at the gaps around the sash. A hard sill and even gaps point to an insert; a soft sill or a crooked frame, to full-frame."
+  },
+  {
+   "q": "Will new windows lower my oil bill?",
+   "a": "They cut drafts and heat loss at the openings, and comfort is what changes first. Nobody can honestly promise a figure without measuring the whole house."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

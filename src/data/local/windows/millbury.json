@@ -1,0 +1,29 @@
+{
+ "service": "windows",
+ "city": "millbury",
+ "meta": "Window replacement in Millbury, MA: insert or full-frame, glass chosen for oil, gas and electric heat, and the 2026 Mass Save terms stated plainly.",
+ "answer": "For window replacement in Millbury, Maia Construction sizes every unit to its own opening, taking width and height in three places, and flashes the sill with a pan before the unit goes in. A sound frame gets an insert; a soft sill or a racked frame means a full-frame unit.",
+ "housesHeading": "Start with the fuel, then the age",
+ "houses": [
+  "Start with the fuel tank. The Census records 5,572 occupied homes in Millbury and finds oil in 2,122 of them, 38%, ahead of utility gas in 1,835 and electricity in 929. Bottled gas heats 342 more and wood 201. Every bit of warmth that leaks out through tired glass has to be bought again from the oil dealer, the gas company or the electric meter, which makes the glass decision a heating decision as well.",
+  "Then look at the age of the house. Homes built before 1980 are 65% of the town. In the oldest of them the sashes may still hang from cords tied to iron weights, and those weights ride in hollow boxes on either side of the frame. We fill the empty boxes with insulation after the cords are cut. A 1990s house tends to fail another way: the seal between two panes gives out and the glass clouds from inside.",
+  "A frame can be true on the ground floor and racked upstairs, so the insert-or-full-frame call is made window by window, and interior trim stays wherever the insert route is open."
+ ],
+ "materialHeading": "Two glass specifications on one house",
+ "material": [
+  "Coatings differ by which way a wall faces, so one house can carry two glass specifications. Millbury took up the stretch energy code in 2012. Marvin and Pella are the makes that appear in our job photographs, and the rating label on any unit we propose is yours to read before signing."
+ ],
+ "permitHeading": "Mass Save, the federal credit and the permit",
+ "permit": "Millbury's power comes from National Grid and its piped gas from Eversource. The two companies are among Mass Save's sponsors. Its 2026 window offer is narrow: $75 a window, paid only when single-pane glass noted during a Home Energy Assessment gives way to an ENERGY STAR Most Efficient unit. Terms change, so read masssave.com before counting on it. Washington's tax credit for efficient windows stopped with work finished by December 31, 2025. Expect the job to need a building permit.",
+ "nearbyHeading": "Windows and a bay in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The windows we can show you are 37 miles northeast, in Woburn, where a ranch received new units throughout and a bay as one piece of a larger exterior job."
+ },
+ "faqs": [
+  {"q": "Is the Mass Save rebate worth planning around?", "a": "Only if the house still has single-pane windows and they are counted in the assessment first. A house that already has double-pane glass falls outside the listed terms."},
+  {"q": "Do replacement windows make the glass area smaller?", "a": "An insert does, slightly, because the new frame sits inside the old one. Bedrooms need an opening large enough to escape through, and that clearance is confirmed on paper ahead of the order."},
+  {"q": "How many windows are out of the wall at once?", "a": "One. The crew finishes and shuts an opening, then moves to its neighbour."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; Mass. DOER stretch code adoption list; masssave.com and irs.gov (read 2026-12-08); our project records."
+}

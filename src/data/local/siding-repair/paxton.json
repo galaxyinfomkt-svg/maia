@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "paxton",
+ "meta": "Siding repair in Paxton, MA: cracked or loose panels, leaks traced to their source, storm damage photographed for your insurer. Call (508) 859-9880.",
+ "answer": "For a cracked panel, a loose course or a leak at the siding in Paxton, Maia Construction sends its own crew from Charlton, about 29 minutes away. The repair can be in vinyl, wood clapboard, cedar shingle or fiber cement. Before patching we trace why the piece failed.",
+ "housesHeading": "Freeze, thaw and a 1967 house",
+ "houses": [
+  "Paxton averages 125 frost nights a year in the thirty-year record, with a low of 102 and a high of 146. Many of those nights follow a day above freezing, and that cycle is what works siding loose. Meltwater runs into a lap or behind a J-channel, freezes after dark and pries the joint a little wider. By spring a panel that was snug in the fall can be hanging by its top lock.",
+  "The Census puts the typical Paxton home at 1967. Siding on a house that age is seldom the original, and whatever replaced it may itself be decades old. Old vinyl is brittle, so the pieces around the damaged one can crack as they are unzipped. And the profile may no longer be made, which rules out simply ordering a matching carton.",
+  "Water that shows beside a window has often entered higher up, at a missing piece of head flashing or where a roof edge meets the wall with no kick-out. We open the siding at the suspected entry point first. Caulking the spot where the stain appears, without finding the way in, only moves the leak."
+ ],
+ "materialHeading": "Matching what is already on the wall",
+ "material": [
+  "Sun-faded siding never matches stock fresh from the box. When the profile is still sold, we borrow weathered panels from a wall nobody studies, set them where the repair shows, and put the new ones in the hidden spot. When it is discontinued we look for a close substitute and hold it against the wall for you before fitting it. Painted wood and fiber cement are simpler: the patch is primed and painted."
+ ],
+ "permitHeading": "Storm claims and paperwork",
+ "permit": "Small ordinary repairs can be exempt from a building permit, and the town's building department has the final say when a patch grows into a larger section. For wind or tree damage we photograph the wall before, during and after the repair, so your insurer receives a record along with the written estimate.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A piece blew off in the night. How urgent is it?", "a": "If there is housewrap or felt behind it, the wall will shed rain for a while, but the open edge gives the next gust a grip on the courses above. Keep the piece if you find it and call (508) 859-9880."},
+  {"q": "Can one cracked vinyl panel be changed without taking the wall apart?", "a": "Yes. A zip tool unlocks the course above, the nails come out, and a replacement slides in and locks."},
+  {"q": "At what point do you tell me to stop repairing?", "a": "When the sheathing is soft past the edges of the patch, or the same failure is repeating on more than one wall. We show you the photos and say so."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; US Census ACS 2020-24 (B25035); 780 CMR."
+}

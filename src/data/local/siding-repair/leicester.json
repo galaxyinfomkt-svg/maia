@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "leicester",
+ "meta": "Siding repair in Leicester, MA: loose or cracked panels, open joints, leaks and wind damage in vinyl, wood, cedar and fiber cement. (508) 859-9880.",
+ "answer": "Maia Construction repairs loose, cracked, holed and leaking siding in Leicester, in vinyl, wood, cedar and fiber cement. We trace the damage back to its cause before patching, because the mark you can see is often some distance from the place the water got in.",
+ "housesHeading": "Freeze, thaw and gusts",
+ "houses": [
+  "Freezing and thawing do most of the slow damage here. The climate record for Leicester's town center averages 124 frost nights a year, and no year in the thirty-year period had fewer than 100 or more than 143. The same record shows 49 inches of precipitation a year. Water that sits in a joint at dusk is ice by morning, and each cycle opens the joint a little wider.",
+  "The symptoms follow from that. On wood siding, look for paint blistering along the bottom edge of a board or a butt joint that has opened. On vinyl, a course that rattles or sags means a lock has let go or a nail has pulled. Indoors, a stain on a wall or ceiling is often caused by a flashing failure a few feet from the mark, at a window head or where a roof meets the wall.",
+  "Wind brings the sudden failures. The building code's design wind speed for the town is 117 mph, and an upland site can see strong gusts in ordinary storms as well. After a blow, the loss that gets missed is the course beside the gap that has unlocked and is waiting for the next storm, so we go over the whole wall by hand."
+ ],
+ "materialHeading": "Making old and new agree",
+ "material": [
+  "Matching is the hard part. Sun-faded siding does not match stock fresh from the box, and older vinyl profiles are sometimes discontinued altogether. The answer is to borrow sound panels from a wall nobody looks at, use them where the repair shows, and put the new ones in the hidden spot."
+ ],
+ "permitHeading": "Permits, insurers and old paint",
+ "permit": "Small ordinary repairs can be exempt from a building permit, and Leicester's building department decides where that line falls. When the damage came from a storm, we photograph it before, during and after the repair so your insurer has a record. Where a repair disturbs old paint on a house built before 1978, federal lead-safe rules apply.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A piece of siding blew off overnight. Is the wall exposed?", "a": "The housewrap behind it sheds rain for a short while, but it is not meant to stay uncovered. Send a photo to (508) 859-9880 and keep the piece if you find it, since it may help us identify the profile."},
+  {"q": "The bottom board on one wall feels soft. How serious is that?", "a": "It depends on how far the damp has traveled. We take off enough siding to see the sheathing and the sill behind it. If the rot runs along the wall, we will tell you plainly that replacement is the better spend."},
+  {"q": "Can you fix one side of the house only?", "a": "Yes. One wall, one corner or one panel is normal repair work."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; 780 CMR 10th ed., Table 301.2(2); EPA Renovation, Repair and Painting Rule."
+}

@@ -1,0 +1,35 @@
+{
+ "service": "clapboard-siding",
+ "city": "spencer",
+ "meta": "Clapboard siding in Spencer, MA: wood, fiber cement lap or vinyl clapboard on Greek Revival and Italianate houses, with the trim repaired first.",
+ "answer": "Maia Construction installs and repairs clapboard siding in Spencer in primed wood, fiber cement lap and vinyl clapboard. On the town's nineteenth-century houses we match the existing exposure and repair corner boards, casings and water table before any new board goes on. Estimates are free and written.",
+ "housesHeading": "A town full of nineteenth-century fronts",
+ "houses": [
+  "Spencer is a clapboard town by its history. The state's historic inventory lists 386 properties here, 291 of them dated to the 1800s and 20 to before 1800, the earliest to 1742. Two styles head the list: Italianate with 78 entries and Greek Revival with 67. Both were built to be read through their trim, and the clapboard is the plain field that sets the trim off.",
+  "On a Greek Revival front that trim is wide: flat corner pilasters, a deep frieze board under the eaves, and heavy casings. The clapboards die into those boards, so the exposure has to be laid out to land evenly at the window heads and under the frieze. A course that ends in a sliver at the top of the wall is the mark of siding put up without a layout.",
+  "Italianate houses add brackets under the eaves and hooded or arched window heads, and these are the parts most easily lost when a house is covered. Aluminium wrap bent over casings and corner boards flattens the profile and can hide rot underneath. That wood is repaired before the siding is touched."
+ ],
+ "materialHeading": "One profile, three materials",
+ "material": [
+  "Primed pine or cedar, back-primed before hanging, is the right answer for a partial wall on an old house, because it can be matched board for board. Fiber cement lap gives the same shadow line with less upkeep on a full re-side. Vinyl clapboard asks the least of its owner, though its corner posts and channels are narrower than nineteenth-century trim and change the look of a formal front."
+ ],
+ "permitHeading": "Register districts and the permit",
+ "permit": "Two parts of town are National Register districts: the East Main Street - Cherry Street Historic District and the Spencer Town Center Historic District. A Register listing by itself does not restrict what a private owner does with private money. The inventory we work from shows no local historic district in Spencer, the kind that requires a commission certificate, but confirm that with the town. A building permit still applies.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you replace only the bad clapboards?",
+   "a": "Yes. Individual boards are cut out and new ones slipped in at the same exposure. Fresh paint on a few boards will show against a weathered wall until the whole side is repainted."
+  },
+  {
+   "q": "What exposure should new clapboard have?",
+   "a": "The one the house already has, measured on a wall that was never re-sided. Copying the original spacing keeps a repair from standing out."
+  },
+  {
+   "q": "Is wood clapboard too much upkeep?",
+   "a": "It needs paint on a regular cycle. In return it can be repaired a board at a time for as long as the house stands."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; M.G.L. c. 40C."
+}

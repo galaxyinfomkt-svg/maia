@@ -1,0 +1,35 @@
+{
+ "service": "clapboard-siding",
+ "city": "sutton",
+ "meta": "Clapboard siding in Sutton, MA: wood, fiber cement or vinyl lap matched to older houses, with corner boards and casings repaired first. HIC #204634.",
+ "answer": "In Sutton, Maia Construction hangs and mends clapboard walls in three materials: wood that arrives primed, fiber cement lap and vinyl. On an old house we copy the existing exposure and put the trim right ahead of the boards.",
+ "housesHeading": "A town with 607 inventoried buildings",
+ "houses": [
+  "Sutton has a long paper trail. The state historical commission's inventory runs to 607 records for the town. Of those, 67 carry dates earlier than 1800, the first of them 1719, and 338 fall in the 1800s. Greek Revival leads the styles, and Federal follows with 31. Builders of those periods commonly reached for clapboard, laid in narrow courses between painted corner boards.",
+  "Course spacing makes or breaks such a wall. Re-side half of it at a different exposure and the lines step where old meets new. Across a full wall we plan the courses so a board edge lines up with the top of each window, leaving no sliver over a casing.",
+  "Trim is dealt with before siding. Every clapboard dies into a corner board, a casing or the water table, so those are inspected and mended first. If someone once sheathed them in aluminium, the metal comes off: rot thrives unseen beneath it."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "Clapboard is a shape, and three materials come in it. Pine or cedar, primed on the back as well as the face, is the original and the right call where authenticity counts. Fiber cement lap paints up much the same and is immune to rot. Vinyl needs the least care and convinces from the road, though its joints and corner posts give it away up close. By the Census, 13% of Sutton's homes predate 1940, the group where this choice weighs most."
+ ],
+ "permitHeading": "National Register districts and the permit",
+ "permit": "Sutton contains five National Register districts, Sutton Center, West Sutton and Manchaug Village among them. Being on the Register does not, on its own, limit how a private owner spends private money on a house. The inventory data we rely on shows no local historic district here, the type with a commission that can demand approval; check with town hall before you order. The building permit is our paperwork.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can new clapboards be worked into an old wall?",
+   "a": "Yes, provided exposure and thickness agree. The new paint will show, so budget to repaint that wall to a corner."
+  },
+  {
+   "q": "My house is in the Sutton Center district. Do I need approval to re-side?",
+   "a": "Register status by itself puts no limit on privately funded work. Whether a town rule covers your address is a question for town hall."
+  },
+  {
+   "q": "How wide should the exposure be?",
+   "a": "Copy what the house has. If the wall is bare, we set it so courses resolve neatly at the window casings."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; US Census ACS 2020-24 (B25034)."
+}

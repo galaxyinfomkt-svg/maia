@@ -1,0 +1,26 @@
+{
+ "service": "windows",
+ "city": "leicester",
+ "meta": "Window replacement in Leicester, MA: insert or full-frame, weight pockets insulated, glass chosen per wall, and the real 2026 rebate terms.",
+ "answer": "Maia Construction fits replacement windows in Leicester, sizing each unit to its own opening and bedding it on a flashed sill. Oil is the town's main heating fuel, which makes a drafty sash an expense at the tank, and this year's rebate is narrower than many owners assume.",
+ "housesHeading": "Mostly oil, very little gas",
+ "houses": [
+  "Census heating figures for Leicester cover 4,058 occupied homes: 2,377 burn fuel oil, 703 run on electricity, 390 use bottled gas and 259 are on utility gas. Put as shares, 59% rely on oil and only 6% have a gas main. Those fuels tend to cost more for the same warmth than piped gas, so heat escaping at a window weighs on the budget.",
+  "What comes out depends on when the house went up. Close to half the housing, 47%, predates 1960, and wood double-hungs of that era were balanced by iron weights on cords. With the cords cut, a hollow is left on both sides of the sash, and we pack it with insulation ahead of the new unit. Later houses have their own fault: insulated glass of the 1990s that has lost its seal and gone permanently cloudy inside.",
+  "Each opening gets six measurements, three across and three up. A solid frame and sill can take an insert, and the inside casing stays as it is. A spongy sill or a racked frame calls for a full-frame unit, and that is what we price."
+ ],
+ "materialHeading": "Glass by compass direction",
+ "material": [
+  "A north wall and a south wall ask different things of a window, so the coating on the glass is picked wall by wall. With oil or electric heat it is worth seeing two prices: the standard glass package and a more efficient one for the cold faces of the house."
+ ],
+ "permitHeading": "Rebate, tax credit, permit and lead",
+ "permit": "National Grid supplies Leicester's electricity and is one of the Mass Save sponsors. The 2026 Mass Save window rebate is $75 a window. It is limited to single-pane windows that a Home Energy Assessment has recorded first, and the replacements must be ENERGY STAR Most Efficient models. Read masssave.com for current terms. No federal credit is available for windows put in during 2026, because that credit stopped with work completed by December 31, 2025. Expect a building permit, filed by us. On a pre-1978 house, removing sashes is work the federal lead-safe rules cover.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "My furnace burns oil. Can I still get the Mass Save window rebate?", "a": "The rebate turns on single-pane glass and the assessment, as explained above. Have the assessment done ahead of any order."},
+  {"q": "Will my new windows have less glass than the old ones?", "a": "With an insert, slightly less, because it sits within the old frame. That matters in a bedroom, where the opening has to remain big enough for a person to escape through in a fire."},
+  {"q": "Is there window work of yours to see near Leicester?", "a": "Not close by. The one we have photographed is a ranch in Woburn, 42 miles to the northeast, which got new windows, a bay and new siding in one project."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility provider layers; masssave.com and irs.gov (read 2026-12-08); EPA Renovation, Repair and Painting Rule; our project records."
+}

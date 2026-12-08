@@ -1,0 +1,41 @@
+{
+ "service": "doors",
+ "city": "sutton",
+ "meta": "Entry, patio and storm doors in Sutton, MA: sill pan under every threshold, frames fixed to the framing, fiberglass or steel. Free written estimate.",
+ "answer": "Maia Construction fits front doors, patio sliders, French doors and storm doors in Sutton. Each threshold sits on a sill pan, each frame is anchored into the structure of the house, and no opening stays unsecured through a night.",
+ "housesHeading": "Detached houses, several doors each",
+ "houses": [
+  "Of Sutton's 3,600 homes, the Census classes 3,017 as detached single houses and 253 as attached ones, with 237 more in buildings of two to four units. A free-standing house tends to carry three kinds of door: the formal one facing the road, the working one by the driveway or garage, and a glazed one onto the yard. Each sees different weather and different use.",
+  "A door that misbehaves is usually reporting on the hole it hangs in. Water gets under a sill nobody flashed and softens the floor. Studs settle, the jamb goes out of true and the latch stops meeting its strike. A threshold fixed too high or too low scrapes or lets daylight through. Decades give a house time for all three, so the opening is measured and corrected ahead of the new unit.",
+  "Fastening decides how long the fix lasts. Screws pass through the jamb into solid framing, and the hinge side gets long ones, so the slab's weight is carried by the house instead of the casing."
+ ],
+ "materialHeading": "Fiberglass, steel and glass doors",
+ "material": [
+  "Fiberglass keeps its dimensions, does not dent and cannot rust, so it suits an entry open to rain. Steel with an insulated core does well where a porch roof shelters it. On the yard side the choice is between a slider and a French pair. Two makers show up in our own record: a Pella slider in our job photos and a ProVia storm door in a Google review."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "A like-for-like door in the same opening may count as ordinary repair, and a wider opening is likelier to call for a permit; that ruling belongs to Sutton's building department. On a pre-1978 house, taking out a painted frame is covered by federal lead-safe rules, and the method should be given to you in writing.",
+ "nearbyHeading": "Our door photographs",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "They come from Norfolk, 23 miles east: a new patio slider and a fiberglass front door flanked by sidelights, both cased out fully. We have photographed no other door job so far."
+ },
+ "faqs": [
+  {
+   "q": "Why does my door bind in humid weather and let a draught through in the cold?",
+   "a": "The frame has probably shifted. Out of true, it pinches one corner and opens up the opposite one, and a fresh slab would inherit the fault."
+  },
+  {
+   "q": "Is the opening ever left open at night?",
+   "a": "No. The day is planned so the doorway is shut and locked by evening, finished or not."
+  },
+  {
+   "q": "What is a sill pan?",
+   "a": "A shaped piece of flashing beneath the threshold. Water that slips past the door lands in it and drains outward, away from the floor framing."
+  }
+ ],
+ "derived": {
+  "237": "114+123"
+ },
+ "sources": "US Census ACS 2020-24 (B25024); EPA RRP rule; our project records and Google reviews."
+}

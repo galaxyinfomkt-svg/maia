@@ -1,0 +1,41 @@
+{
+ "service": "siding",
+ "city": "sutton",
+ "meta": "Vinyl siding in Sutton, MA: standard or insulated panels for 1980s and 2000s houses, hung to move and fastened for a 119 mph design wind. HIC #204634.",
+ "answer": "Maia Construction installs standard and insulated vinyl siding in Sutton, MA, hung loose enough to move over drainable housewrap with taped seams. Our own crew comes over from the shop in Charlton, and the estimate is free and written.",
+ "housesHeading": "A town built largely in the 1980s and the 2000s",
+ "houses": [
+  "The Census puts the typical Sutton home at 1981. Two decades carry the town: 22% of its homes went up in the 1980s and 17% in the 2000s, which together is 39% of everything standing. A wall from either decade is normally sheathed in plywood or OSB over regular studs, so a vinyl panel has a flat, even surface to hang on.",
+  "Age shows differently in the two groups. Vinyl hung in the 1980s has been through forty-odd winters and has often gone brittle. On a 2000s house the panels can still be sound while the trouble sits in the details: courses nailed tight that now buckle in July, or a roofline that meets a wall with no kick-out flashing.",
+  "Wind sets the fastening. The state building code assigns Sutton a design wind speed of 119 mph, and the town centre sits at 668 feet. A gable end that looks out over open fields takes gusts with nothing to slow them. We read the wind rating in the panel maker's literature against that code figure and follow the nailing schedule it calls for."
+ ],
+ "materialHeading": "Which panel suits these walls",
+ "material": [
+  "Vinyl changes length with the temperature, about a quarter inch per panel between a January night and a July afternoon, so every choice starts with a product that is hung, never pinned. Insulated vinyl carries a foam backer that stiffens the panel and warms the wall. It earns its cost mostly on an older wall with little insulation in it, which in Sutton points to the farmhouses and village houses more than the 1980s colonial."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Plan on a building permit for re-siding a house; the town's building department makes the call, and we file the application as the contractor. State law also requires a written contract on any residential job over $1,000, carrying our HIC registration number, #204634.",
+ "nearbyHeading": "Vinyl we have photographed nearby",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 8 miles north of Sutton centre, we took worn cedar shingles off a Dutch Colonial and hung blue-grey vinyl in their place, rebuilding the front porch in the same job. No Sutton job has been photographed yet."
+ },
+ "faqs": [
+  {
+   "q": "My 1980s vinyl is chalky but intact. Does it have to come off?",
+   "a": "Chalk is surface wear. The real test is brittleness: if a panel cracks when it is flexed on a cold morning, it has reached the end of its life."
+  },
+  {
+   "q": "Why are the nails left loose?",
+   "a": "A panel nailed tight cannot move as it warms, so it bows outward between the studs. Each nail sits in the middle of its slot, and the panel slides behind it."
+  },
+  {
+   "q": "Does new siding include the wrap behind it?",
+   "a": "Yes. Drainable housewrap goes on first with its seams taped, and every window and door opening is flashed before a panel is hung."
+  }
+ ],
+ "derived": {
+  "39": "22+17"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR Table 301.2(2); USGS elevation; M.G.L. c. 142A; our project records."
+}

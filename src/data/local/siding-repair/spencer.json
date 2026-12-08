@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "spencer",
+ "meta": "Siding repair in Spencer, MA: cracked vinyl after a cold snap, soft clapboard ends, leaks traced to their source, storm damage photographed for insurers.",
+ "answer": "Maia Construction repairs vinyl, wood, cedar and fiber cement siding in Spencer: loose or cracked panels, holes, storm damage and leaks. We trace the cause before patching, since the stain you see is often a few feet from where water gets in. Our shop is in Charlton, the next town to the south.",
+ "housesHeading": "Cold is behind many Spencer repairs",
+ "houses": [
+  "Cold does a lot of the damage in Spencer. The thirty-year climate record for the town centre averages 141 nights of frost a year, 119 in the mildest year and 160 in the hardest, and 38 days on which the temperature stays below freezing from morning to night. Vinyl loses its give in that weather. A ladder leaned on a wall in January or a chunk of ice off the eaves can crack a panel that would have shrugged it off in August.",
+  "Freeze and thaw work on wood more quietly. Water gets into a hairline crack in the paint or an open butt joint, freezes, and widens the gap a little each cycle. A small flaw near a downspout or a hose bib can turn into a soft clapboard end within a few winters. When we replace that board we also deal with the water source.",
+  "Leaks call for patience. Water runs along housewrap, framing and the tops of windows before it shows indoors, so we work upward and sideways from the stain and check the flashing at each opening on the way."
+ ],
+ "materialHeading": "Matching is harder than mending",
+ "material": [
+  "Sun-faded vinyl will not agree with a fresh panel of the same color name, and older profiles are often discontinued. The answer is a swap: sound, weathered panels come off a side nobody studies, such as the back of a garage, and go where the damage was, while the new stock takes their place."
+ ],
+ "permitHeading": "Permits, insurers and old paint",
+ "permit": "Ordinary small repairs can be exempt from a building permit, while larger ones may need one, and the town's building department decides. After a storm we photograph the damage and each step of the fix, so your insurer gets a dated record. On a house built before 1978, cutting or scraping painted siding falls under the federal lead-safe rule.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "A panel cracked in a cold snap. Can it wait until spring?",
+   "a": "If the housewrap behind it is intact and the crack is small, usually yes. Cover it with exterior tape to keep wind-driven rain out and send a photo to (508) 859-9880 so we can judge."
+  },
+  {
+   "q": "How far do you come for a small job?",
+   "a": "Spencer is about 8 miles from our Charlton shop, so a single panel or one rotted board is a normal call for us here."
+  },
+  {
+   "q": "Carpenter bees are drilling my siding. Do you fix that?",
+   "a": "We plug or replace the damaged wood. Treating the insects is work for a pest company and should come first."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; EPA RRP rule; 780 CMR."
+}

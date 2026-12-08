@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "leicester",
+ "meta": "Cedar shingle siding in Leicester, MA: red or white cedar laid by hand over a wall that can dry, plus single-shingle repairs. Free written estimate.",
+ "answer": "Maia Construction shingles walls in cedar for Leicester homeowners and mends the shingle walls they already have. Cedar does well in a wet upland climate as long as air can get behind it, and it fails early when it cannot.",
+ "housesHeading": "Wet years and shingled gables",
+ "houses": [
+  "Leicester's climate record shows 49 inches of precipitation a year, and at 980 feet winter moisture can stay against a wall as snow. Shingles handle water by passing it down from one row to the next and then drying out. Drying is the half that gets neglected. We leave an air path behind the wall, using a rainscreen or an underlayment that breathes, and we stop the bottom row short of the soil, where snowbanks and splashing rain would hold the butts wet.",
+  "Among the town's inventoried historic buildings, the styles that used shingle as a deliberate finish appear in modest numbers: 23 Colonial Revival entries, 14 Craftsman and 11 Queen Anne. On those houses a shingled gable or upper story is in character, and a repair means copying the exposure and pattern already there.",
+  "Fastening decides how the wall ages. Two nails hold each shingle, and they must be stainless or hot-dipped galvanized, since ordinary steel bleeds rust down the face. Every joint is kept an inch and a half or more to one side of the joint under it, which denies water a direct way in."
+ ],
+ "materialHeading": "Species and finish",
+ "material": [
+  "We work in both red and white cedar. Unfinished, the wood turns from honey toward silver-grey over time. Factory-finished shingles keep one even color from the first day. That choice is made when the order is placed, so tell us which look you are after early. For repairs we weave individual shingles into the old wall and leave the rest alone."
+ ],
+ "permitHeading": "Permit or plain repair",
+ "permit": "Re-shingling a house is permit work, and we file it with Leicester's building department. Swapping a handful of shingles is ordinary repair, which the department may treat as exempt. Stripping painted shingles from a house built before 1978 is covered by federal lead-safe rules.",
+ "nearbyHeading": "The Reading addition",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The cedar work we have photographed is in Reading, 45 miles northeast of Leicester, which is a long way. There, western red cedar was laid by hand on an addition with a gambrel roof, and the corner boards and trim were renewed in white."
+ },
+ "faqs": [
+  {"q": "Will new shingles match my old ones?", "a": "Not at first. Fresh cedar is paler than weathered cedar and stays that way through a season or two."},
+  {"q": "Do cedar shingles need a finish?", "a": "No. Bare cedar weathers on its own to the grey that people associate with old New England houses. A factory finish is for owners who want a uniform wall from the start."},
+  {"q": "Is cedar a poor choice where winters are long?", "a": "Cold does not hurt cedar. Trapped moisture does. A wall built to drain and dry suits a town that averages 124 frost nights a year."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; USGS elevation; Massachusetts Historical Commission inventory (MACRIS) via MassGIS; EPA Renovation, Repair and Painting Rule; our project records."
+}

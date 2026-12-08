@@ -1,0 +1,29 @@
+{
+ "service": "clapboard-siding",
+ "city": "paxton",
+ "meta": "Clapboard siding in Paxton, MA: exposure matched on Greek Revival and Federal houses, trim repaired first, in wood, fiber cement lap or vinyl clapboard.",
+ "answer": "Clapboard work in Paxton is something Maia Construction does in three materials: primed wood, fiber cement lap and vinyl. The word describes a profile, and on the older houses here the spacing of the boards and the trim around them carry the look.",
+ "housesHeading": "A town with 123 entries in the state inventory",
+ "houses": [
+  "The Massachusetts Historical Commission's inventory holds 123 entries for Paxton. Of those, 36 are dated before 1800, the oldest to 1720, and 52 more to the 1800s. Greek Revival is the style the surveyors wrote down most, 32 times, and Federal comes next at 12. These are clapboard houses by design: narrow boards running between wide corner boards under a deep frieze.",
+  "On a wall like that the exposure is the thing to get right. If a repair or a new elevation uses a wider reveal than the original, the wall reads as a different house from the road. We measure the existing courses, then lay out the new ones so the boards meet the window heads evenly.",
+  "The trim is dealt with ahead of the boards. We go over the corner boards, the casings around windows and the water table, and fix them. Where a past owner wrapped that trim in aluminum coil, we take a section off to see what is under it, since wrap can hide rot."
+ ],
+ "materialHeading": "Wood, cement lap or vinyl clapboard",
+ "material": [
+  "For a house in the inventory, primed wood is the faithful choice: pine or cedar boards, primed on the back as well as the face. A fiber cement lap board casts much the same shadow and will not rot. Vinyl clapboard asks for the least upkeep and can suit the many Paxton houses from the 1950s and later."
+ ],
+ "permitHeading": "The historic district and the permit",
+ "permit": "Paxton has a local historic district, the Paxton Historic District. Inside it, a change of siding or trim that can be seen from a public way can require a certificate from the district commission before work begins, under M.G.L. c. 40C. Moore State Park Historic District is on the National Register, which on its own places no limit on what an owner does to a private house with private money. A building permit is a separate matter for the town's building department.",
+ "nearbyHeading": "Clapboard-profile work in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The job we have photographed with clapboard-profile siding is in Woburn, 41 miles east. It is a ranch re-sided in vinyl, with PVC trim cut on site to follow a Palladian arch. It is not a wood clapboard restoration on an early house."
+ },
+ "faqs": [
+  {"q": "Can you replace a few rotten clapboards without redoing the wall?", "a": "Yes. The bad boards are cut out, the layer behind is patched, and new back-primed boards go in at the same exposure."},
+  {"q": "My house has aluminum siding over the original clapboards. Can the wood be saved?", "a": "Sometimes. We remove a test section to see the boards and trim beneath. Boards that stayed wet under the metal often need replacing."},
+  {"q": "How do I find out if my house is inside the historic district?", "a": "The district has a mapped boundary and the town can tell you."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

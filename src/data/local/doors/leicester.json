@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "leicester",
+ "meta": "Entry, patio and storm door installation in Leicester, MA: sill pans, square openings and tight thresholds. Maia Construction, 19 minutes away.",
+ "answer": "Maia Construction hangs front doors, sliders and storm doors for Leicester homeowners. The drive from our Charlton shop takes about 19 minutes, and on every job we put the opening right before the new door goes into it.",
+ "housesHeading": "Single houses with several doors each",
+ "houses": [
+  "Leicester is largely a place of single houses with their owners living in them. By Census count 85% of its homes are single-family and 89% are owner-occupied. A detached house often has a front entry, a side or back door and a slider to a deck, and each one faces different weather.",
+  "Many door faults begin in the wall around the door. One that sticks in August and lets in drafts in January is often hung in a frame that has gone out of square with age, and the typical house here was built in 1965, long enough ago for that to have happened. Water gets to the floor framing when nothing was flashed beneath the sill. A threshold placed too high drags, and one placed too low leaves a gap.",
+  "The method is short to describe. We lay a pan below the threshold, fasten the frame into the structure of the house and drive long screws at the hinges so the studs carry the weight. No doorway stays open or unlocked when we leave for the night."
+ ],
+ "materialHeading": "Fiberglass, steel and the storm door",
+ "material": [
+  "For an entry open to the weather we suggest fiberglass, which stays true and will neither rust nor dent. A sheltered entry can take insulated steel. Leicester averages 44 days a year when the temperature stays below freezing all day, and on those days the sweep at the foot of the door and the fit of the weatherstrip decide how the front hall feels. A storm door gives an exposed entry a second layer."
+ ],
+ "permitHeading": "Permits, the ended tax credit and lead",
+ "permit": "Swapping a door within its existing opening is small work. Widening an opening or making a new one for a slider is a structural change, so the question goes to Leicester's building department first, and we file the permit when one is needed. The federal credit ended with improvements made through December 31, 2025, so a door installed in 2026 earns none. Where the old jambs on a pre-1978 house are painted, federal lead-safe rules apply.",
+ "nearbyHeading": "Our door photos are from Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The door work we have photographed is in Norfolk, 31 miles east of Leicester. A slider to the patio was replaced there, and a new fiberglass front door with sidelights was fitted and cased."
+ },
+ "faqs": [
+  {"q": "My slider is hard to move in winter. Does it need replacing?", "a": "Not always. Tracks collect grit and ice, and a cleaning can be all that is needed. A soft sill beneath the unit is a reason to replace."},
+  {"q": "Can you fit a wider door where my current one is?", "a": "A wider door needs a wider opening, which means reframing the wall around it."},
+  {"q": "Where are you based?", "a": "At 13 Stoneybrook Rd in Charlton, 11 road miles from Leicester by Route 56 and Route 20. Call (508) 859-9880 for a free written estimate."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024, B25035); NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; irs.gov (page updated 2026-04-28); EPA Renovation, Repair and Painting Rule; our project records."
+}

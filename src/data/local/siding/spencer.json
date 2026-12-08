@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "spencer",
+ "meta": "Vinyl siding in Spencer, MA for single-family houses and the town's multi-unit buildings: long walls, tall gables, wind rating. HIC #204634.",
+ "answer": "Maia Construction installs standard and insulated vinyl siding in Spencer, on single-family houses and on the multi-unit buildings that make up a large part of the town. Panels are hung loose enough to move, over a drainable housewrap with taped seams. The estimate is free and comes in writing.",
+ "housesHeading": "Tall walls and long walls",
+ "houses": [
+  "Spencer has more tall walls than a town of its size might suggest. The Census counts 5,695 housing units here: 3,345 detached houses, 792 units in two-family buildings, 640 in buildings of three or four units and 798 in buildings of five or more. A stacked two- or three-family house means several stories of wall plus a gable, and on a wall that size vinyl shows every mistake in layout.",
+  "Length is the first issue. A vinyl panel grows and shrinks with temperature, by about a quarter inch between a January night and a July afternoon, and a long side wall has many panels lapped end to end. Each has to be free to slide in its nail slots. If the courses are pinned tight, the wall ripples on the first hot day.",
+  "Height is the second. The state building code assigns Spencer a design wind speed of 117 mph, and the top story of a building that stands above its neighbors catches more of that wind than a ranch tucked behind trees. We compare the wind rating the manufacturer publishes for the panel with the code figure before the order is placed."
+ ],
+ "materialHeading": "Standard or insulated panel",
+ "material": [
+  "Insulated vinyl carries a foam backer that makes the panel stiffer and the wall warmer. It earns its place mostly on older walls with little insulation in them. On a rental property it has a second use: the backed panel stands up better to ladders and trash barrels along a driveway wall."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Plan on a building permit for re-siding; we file the application as the contractor. An owner who rents out units should know that state law requires a written contract on any residential job over $1,000, with start and completion dates and a payment schedule.",
+ "nearbyHeading": "A vinyl exterior in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Our photographed vinyl job in Hudson is 24 miles northeast of Spencer: a full exterior in olive-green vinyl on a gambrel-roof home. It is a single-family house, so it shows the finish and the trim details but not a three-story wall."
+ },
+ "faqs": [
+  {
+   "q": "Can the tenants stay while the building is re-sided?",
+   "a": "Yes. The work is outside. We agree in advance which doors and driveways stay open, and the ground along the walls is swept for nails with a magnet."
+  },
+  {
+   "q": "Will vinyl hide the uneven boards under it?",
+   "a": "Vinyl follows the surface it is fastened to. A wall with humps and hollows has to be made flat first, or the new courses will wander with it."
+  },
+  {
+   "q": "Does dark vinyl hold up?",
+   "a": "Dark colors absorb more heat and move more, so they need a panel made for it and careful nailing. Ask to see the color on a wall that has been through a few summers."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR Table 301.2(2); M.G.L. c. 142A; our project records."
+}

@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "douglas",
+ "meta": "Siding repair in Douglas, MA: loose or cracked panels, split boards, missing shingles and wall leaks traced to their cause. Call (508) 859-9880.",
+ "answer": "Maia Construction repairs siding in Douglas: loose or cracked vinyl, split clapboards, missing shingles and leaks that show up indoors. We trace the cause before patching, because the stain is often a few feet from the fault.",
+ "housesHeading": "Frost, wind and water on a Douglas wall",
+ "houses": [
+  "Winter does the first damage. Douglas averages 132 frost nights a year in the thirty-year record, anywhere from 108 to 150 depending on the winter, and 33 days stay frozen from morning to night. Water that entered a joint in the afternoon freezes there overnight and pries it a little wider. A hairline crack in October can be an open seam by March.",
+  "Wind does the second. The building code assigns Douglas a design wind speed of 120 mph, a figure for the rare storm, but an ordinary gale is enough to work on a course that was never locked properly. One loose panel lets the wind in behind its neighbours.",
+  "Water finds the rest. The town takes about 49 inches of precipitation a year. A brown mark on a ceiling or a damp patch beside a window commonly traces back to flashing that gave out farther up the wall, so we follow the path of the water before deciding what to replace. Patching the siding below a bad flashing fixes nothing."
+ ],
+ "materialHeading": "Making the new piece match",
+ "material": [
+  "The hard part of a repair is the match. Siding that has faced the sun for years is no longer the colour it was sold as, and the maker may have dropped the profile long ago. Our answer is a swap: weathered panels come off a wall that is seldom looked at, the bulkhead side or the back of the garage, and go where the eye lands, while fresh stock fills the hidden gap. Painted wood is simpler: prime it, paint it, and the board blends in when the wall is next coated."
+ ],
+ "permitHeading": "Permits, insurers and old paint",
+ "permit": "Minor repairs often need no building permit; the town's building department makes that call, and we ask before starting anything larger. Storm damage gets photographed at every stage, which gives you a file to hand the insurance adjuster. Homes older than 1978 may carry lead paint, and federal rules govern how it is disturbed.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "The wind took a panel off and I found it in the yard. Is it reusable?", "a": "Often, provided the lock and the nailing strip are intact. Store it lying flat in the shade until we can tell you if it re-hangs or needs a replacement."},
+  {"q": "There is a stain on the wall inside but the siding outside looks fine. Where do you start?", "a": "Above it and to the sides. We check the flashing at the nearest window head, roof-to-wall joint or trim seam, because water travels along the framing before it shows."},
+  {"q": "Will you tell me if a repair is money thrown away?", "a": "Yes. When rot has spread through the sheathing behind several courses, or the same crack repeats around the house, we say so and show the photos."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; 780 CMR 10th ed., Table 301.2(2); EPA RRP rule, 40 CFR 745."
+}

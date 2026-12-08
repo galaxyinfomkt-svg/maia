@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "sutton",
+ "meta": "Fiber cement siding in Sutton, MA: James Hardie lap board installed to spec, with clearances, flashed joints and sealed cuts. Free written estimate.",
+ "answer": "Maia Construction clads Sutton houses in fiber cement, James Hardie plank among the options, and follows the maker's printed rules on clearances, joints and nailing. The result reads as painted wood, yet it neither rots nor burns.",
+ "housesHeading": "Why the board fits Sutton's housing",
+ "houses": [
+  "Sutton is a town of owners in single houses. Census figures give 90% owner occupancy, 84% single-family and a median home value of $523,100. People who plan to stay put have cause to spend on a wall that holds paint and stays straight, and this board does both while passing for wood lap from the road.",
+  "It is a material that tells on the framing. Raking light along a long wall reveals each hollow, so we sight the wall for flatness ahead of the starter course. A plain side elevation on a newer colonial is more demanding in this respect than a front interrupted by bays and a porch.",
+  "Snow governs the bottom edge. The state code's ground snow figure for Sutton is 50 psf, so drifts along the foundation are expected, and the board cannot stand in them. Gaps are held above soil, above decks and above any roof plane the wall lands on, as the maker's instructions require."
+ ],
+ "materialHeading": "Factory finish or primed",
+ "material": [
+  "There are two versions. ColorPlus is James Hardie's name for plank coloured at the factory. The alternative comes primed and takes paint once it is up, in whatever shade you choose. Both are far heavier than vinyl. Sawing happens under dust control, each fresh cut gets sealer, and a flashing strip backs up every joint where two planks butt."
+ ],
+ "permitHeading": "Permit and the manufacturer's spec",
+ "permit": "Count on a building permit, which we file at the town's building department. Hardie's warranty hinges on installation to the written spec, which is why the listed clearances and nail pattern are followed and nails are hidden under the next course where the profile permits.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The example we can show is a new carriage house in Marlborough, 17 miles northeast, sided in HardiePlank. Being new construction, it illustrates finished plank and trim, with no old wall involved."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need repainting?",
+   "a": "In time, as paint anywhere does. What differs from wood is the substrate, which stays sound underneath."
+  },
+  {
+   "q": "Will you lay it over the siding I have?",
+   "a": "No. Plank mirrors its backing, so old siding beneath would read as ripples. It goes on a stripped wall."
+  },
+  {
+   "q": "Is cutting it dusty?",
+   "a": "Uncontrolled, yes. Our cuts are made outdoors with dust-control methods, at a distance from the house."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024, B25077); 780 CMR Table 301.2(2); our project records."
+}

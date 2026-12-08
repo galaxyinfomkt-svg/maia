@@ -1,0 +1,29 @@
+{
+ "service": "clapboard-siding",
+ "city": "millbury",
+ "meta": "Clapboard siding in Millbury, MA: wood, fiber cement or vinyl clapboard for Greek Revival and Federal houses, with exposure and trim matched.",
+ "answer": "Clapboard work in Millbury, new or repaired, is something Maia Construction does in three materials: wood that arrives primed, lap board of fiber cement, and vinyl. Since clapboard names a shape and not a substance, exposure, corner boards and casings are settled before the material is.",
+ "housesHeading": "Greek Revival and Federal fronts",
+ "houses": [
+  "Clapboard runs deep in Millbury's record. MACRIS, the state's historic inventory, holds 484 Millbury entries; 25 carry dates earlier than 1800, 191 fall in the 1800s, and the earliest is 1725. Among recorded styles Greek Revival leads with 84 entries and Federal comes next with 50. Each was built to be clapboarded, in narrow courses between stout corner boards, and a Greek Revival house adds a deep frieze below its eaves.",
+  "On houses like these the lines do the work. The exposure, meaning how much of each board shows, has to match the old wall when only part is replaced, and it has to be laid out so the courses meet the window heads evenly instead of ending in a sliver.",
+  "Trim comes before boards. Corner boards, casings and the water table are checked and repaired first, and they are left showing. Wrapping them in aluminium flattens the profiles and can hide rot for years; where old wrap exists, we take it off to see what it covers."
+ ],
+ "materialHeading": "Three ways to make a clapboard wall",
+ "material": [
+  "Pine or cedar clapboard is true to the house and has to be kept painted; every board is primed on its back before it is nailed. Lap board in fiber cement passes for painted wood at street distance and will not rot. Vinyl clapboard needs the least attention and fits a house whose trim was simplified long ago. For a Greek Revival or Federal front, wood or fiber cement holds the shadow lines nearest to the old ones."
+ ],
+ "permitHeading": "Historic listing and the permit",
+ "permit": "State mapping puts the Blackstone Canal Historic District, a National Register listing, in Millbury and records no locally designated district. Register status alone places no limit on a private owner spending private money. Check your own address with the town before boards are ordered. Re-siding should be assumed to need a building permit.",
+ "nearbyHeading": "What our Woburn job does and does not show",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The photographed job nearest to this subject is in Woburn, 37 miles northeast. It is a ranch with new vinyl siding and PVC trim cut on site around a Palladian arch. It shows our trim carpentry; it does not show wood clapboard on an early house."
+ },
+ "faqs": [
+  {"q": "Can you replace only the rotted clapboards?", "a": "Yes. Individual boards are cut out and new ones slipped in at the same exposure, then primed and painted."},
+  {"q": "There is aluminium siding over my clapboard. Is the wood worth uncovering?", "a": "Sometimes. We remove a test area first. Sound boards can be repaired and painted; if they are too far gone, the wall is re-clad in the profile it had."},
+  {"q": "How is fiber-cement clapboard different to live with?", "a": "It does not rot and can come factory-finished, but it is heavier than wood and its joints must be gapped and flashed as the maker specifies."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; our project records."
+}

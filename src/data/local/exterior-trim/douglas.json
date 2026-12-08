@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "douglas",
+ "meta": "Exterior trim repair in Douglas, MA: fascia, soffits, corner boards, casings and porch parts, in PVC or wood, with the cause of the rot fixed too.",
+ "answer": "On Douglas houses Maia Construction mends or renews the trim: fascia and soffit, corner boards, the casings round windows and doors, porch parts. Exterior rot usually starts in trim, so we fix the cause of the wetting along with the board.",
+ "housesHeading": "Snow load, ice dams and Douglas eaves",
+ "houses": [
+  "Snow is the trim story in Douglas. The building code gives the town a ground snow load of 40 psf and a flat-roof figure of 35, and the climate record shows 33 days a year that stay at or below freezing. Snow that sits on a roof through a cold spell melts from underneath, refreezes at the eave and builds an ice dam. The water backed up behind it goes over the fascia and into the soffit.",
+  "The signs come in spring: paint blistering on the fascia behind the gutter, a soffit panel stained or sagging, a corner board gone soft at the bottom where meltwater splashed. Each has a cause that a new board alone will not cure. We look at the gutter, the roof edge and the soffit venting, which should be matched to the attic.",
+  "Older fronts add ornament. Among the 434 Douglas entries in the state historic inventory, 56 are recorded as Victorian Eclectic and 18 as Italianate, styles that carry brackets, deep cornices and turned porch work. Those profiles are not stock items. We copy the existing piece and cut the replacement on site."
+ ],
+ "materialHeading": "PVC where it stays wet, wood where it can dry",
+ "material": [
+  "We use cellular PVC wherever water sits: the lowest foot of a corner board, fascia behind a gutter, a sill, a porch skirt. It cannot rot and it takes paint. Wood stays where the house calls for it and where it can dry, such as a casing under a deep overhang. New sills are pitched away from the wall so water leaves on its own."
+ ],
+ "permitHeading": "Repair or permit",
+ "permit": "Replacing a rotted board like for like is ordinary repair and can be exempt from a permit. Rebuilding a porch or re-trimming a whole house is something to put to the town's building department first, and we do the asking. Paint on trim from before 1978 may contain lead, so ask us in writing how scraping and sanding will be contained.",
+ "nearbyHeading": "A rebuilt porch in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 15 miles north of Douglas, a Dutch Colonial we re-sided also had its front porch rebuilt. The job was mainly a change from worn cedar shingles to vinyl, so the porch is the part to look at for trim."
+ },
+ "faqs": [
+  {"q": "Icicles hang from my gutters every winter. Is my trim at risk?", "a": "It can be. Icicles point to meltwater refreezing at the eave, and the same water can get behind the fascia. Have the fascia and soffit looked at once the snow is gone."},
+  {"q": "Does PVC trim look like plastic?", "a": "Once painted it is hard to tell from wood from the yard. It can be cut and shaped on site to follow an existing profile."},
+  {"q": "Do you repair porch posts and railings?", "a": "Yes, porches are part of our trim work. We replace rotted bases, rails and skirt boards and match what is there."}
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; Massachusetts Historical Commission inventory (MACRIS); EPA RRP rule; our project records."
+}

@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "paxton",
+ "meta": "Fiber cement siding in Paxton, MA: boards kept clear of snow, flashed joints, walls checked for flatness, factory color or primed. Free written estimate.",
+ "answer": "Maia Construction installs fiber cement siding in Paxton: lap boards that look like painted wood, do not rot and do not burn. The material is heavy and unforgiving of shortcuts, so clearances and joints decide how well it lasts in a snowy town.",
+ "housesHeading": "Snow country rules for a cement board",
+ "houses": [
+  "The building code assigns Paxton a ground snow load of 50 psf. Engineers use that number for roofs, but it also tells you how much snow can pile against a wall. Fiber cement must not sit in it. The bottom course is held clear of the ground, and the boards stop short of deck surfaces and of any roof they meet, such as a porch or garage roof under a second-floor wall.",
+  "Each board is cut with dust control, and every cut end is sealed before it goes up. Butt joints get a strip of flashing behind them, so water that enters the joint runs back out over the course below. Where the profile allows, we blind-nail and the next board hides the fastener.",
+  "Flatness is the third concern. Fiber cement follows the framing exactly, and low winter sun raking along a wall shows each dip and crown. On a Paxton house from the 1950s or 1960s the studs have had decades to move, so we check the stripped wall for plane and correct it before the first board is set."
+ ],
+ "materialHeading": "Factory color or primed board",
+ "material": [
+  "The Census puts the median home value in Paxton at $472,300. Fiber cement suits an owner who wants a house of that worth to keep the look of painted wood without the rot that comes with it. James Hardie boards, the product on our Marlborough job, are sold with a factory finish or primed for painting on site. The factory finish is even and removes a painting step; primed board leaves the color open. With both, the manufacturer's warranty depends on installation to its written specification."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Re-siding in fiber cement is work to plan a building permit for. Paxton's building department decides and we file it. If painted siding has to come off a house built before 1978 first, federal lead-safe rules cover that removal; ask for the method in writing.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The carriage house in Marlborough, 19 miles east of Paxton, was new construction clad in HardiePlank lap siding. It shows the board, the joints and the trim on fresh framing. It does not show what an older wall needs before the boards go on."
+ },
+ "faqs": [
+  {"q": "Is fiber cement too heavy for an older house?", "a": "No. The wall framing carries it. The weight matters for handling and for the nailing, which has to land in solid wood."},
+  {"q": "Does it need painting?", "a": "Factory-finished boards arrive in their color. Primed boards are painted after they are installed. Each is a painted surface that will want renewing one day."},
+  {"q": "Can it be combined with another siding?", "a": "Yes. Fiber cement lap on the walls with cedar shingles in the gables is one arrangement. The joint where the two materials meet gets its own flashing."}
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-24; EPA Renovation, Repair and Painting Rule; our project records."
+}

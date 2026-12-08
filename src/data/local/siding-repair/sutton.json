@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "sutton",
+ "meta": "Siding repair in Sutton, MA: cracked, loose or missing panels, leaks and storm damage, with the cause found first. Our shop is 27 minutes away.",
+ "answer": "Maia Construction fixes damaged siding in Sutton, in vinyl, wood, cedar or fiber cement, and looks for what caused the damage first. Our Charlton shop is about 27 minutes off in clear traffic, along Sutton Avenue, Oxford Road and Charlton Street.",
+ "housesHeading": "What a Sutton winter does to a wall",
+ "houses": [
+  "Thirty years of climate data for Sutton centre put the average at 137 frost nights a year; the mildest year had 116 and the hardest 157. On 32 days the thermometer stays below freezing from dawn to dusk, and on about 5 nights it reaches zero or lower. Cold vinyl loses its give. A ladder leaned on it, a stray ball, or ice letting go of the eaves can crack a panel in February that would have taken the knock in August.",
+  "Freezing and thawing work on the joints too. Water that gets behind a loose J-channel or an open butt joint freezes, widens the gap and reaches deeper the next night. Indoor staining frequently starts at flashing some distance from the mark itself, so we trace the water uphill before the siding is touched.",
+  "Wind is the other cause. The code's design wind speed for the town is 119 mph, and one course that has come unlatched gives a gust an edge to lift. After a storm the wall is checked course by course, since a panel can hang loose for months before it finally blows off."
+ ],
+ "materialHeading": "Making a repair hard to spot",
+ "material": [
+  "Weathered siding and new stock never agree in colour, even from one maker, and plenty of older vinyl profiles are out of production. So we trade places: good panels are lifted from a wall nobody studies, the back of the garage for instance, and moved to where the eye lands, and the new pieces fill the gap left behind. Wood and fiber cement, being painted, get a patch of the same material and a coat of paint carried to a corner or trim line."
+ ],
+ "permitHeading": "Permits and insurance claims",
+ "permit": "Whether a repair needs a building permit depends on its size; minor ones are often exempt, and Sutton's building department rules on the rest. Where an insurer is paying, we photograph the damage and every stage of the fix for the claim file.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "A panel cracked in the cold. Can it wait until spring?",
+   "a": "A crack lets water reach the wrap, and each freeze opens it further. Tape it from the ground if you can do so safely, and have the panel replaced before the thaw."
+  },
+  {
+   "q": "Will you tell me if patching is a waste of money?",
+   "a": "Yes. If the sheathing is soft well beyond the damage, or an identical failure turns up on several walls, you will hear it from us along with the photographs."
+  },
+  {
+   "q": "Do you repair siding somebody else installed?",
+   "a": "Yes. The material matters more than who put it up: the question is whether a matching or compatible piece can still be found. Call (508) 859-9880 and describe what you see."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; 780 CMR Table 301.2(2); road distance from our shop."
+}

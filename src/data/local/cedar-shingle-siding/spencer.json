@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "spencer",
+ "meta": "Cedar shingle siding in Spencer, MA: red or white cedar on inland walls, patterned gable shingles on Victorian houses, and single-shingle repairs.",
+ "answer": "Maia Construction installs red and white cedar shingles in Spencer and repairs existing shingle walls, including weaving single shingles into an old wall. Each shingle is nailed by hand with two stainless or hot-dipped nails over a layer that lets its back dry. We travel up from Charlton.",
+ "housesHeading": "How cedar behaves this far inland",
+ "houses": [
+  "Cedar in Spencer lives in inland conditions. The town centre sits at 864 feet, 53 miles from the coast, so there is no salt air working on the wood as there is at the shore. Shingles left bare here can weather unevenly: silver-grey where sun and rain reach them, darker under eaves and porch roofs where they stay dry.",
+  "Moisture is what needs managing. About 48 inches of precipitation falls in an average year, and on a wooded lot the north and east walls can stay damp for days after rain. Cedar tolerates getting wet; what shortens its life is staying wet on the back. We hang shingles over a rainscreen mat or a breathable underlayment, and keep the first course clear of the ground.",
+  "Shingles also have a place on Spencer's late-Victorian houses. The state inventory records 37 Queen Anne buildings and 52 described as Victorian Eclectic, styles whose builders often set bands of patterned shingles in gables and between stories above a clapboard first floor. Replacing those bands calls for shingles cut to the old butt shape and laid to the old course lines."
+ ],
+ "materialHeading": "Red or white, bare or pre-finished",
+ "material": [
+  "Both red and white cedar make a sound wall. Either can be ordered pre-finished, which evens out the patchy weathering an inland wall can get. If the house is to stay natural, expect new shingles to look lighter than old ones beside them for a season or two. Plain steel nails rust and streak the wall."
+ ],
+ "permitHeading": "Permit for a shingle wall",
+ "permit": "A new shingle wall is a re-siding job, so plan on a building permit, which we file. Weaving in a handful of replacement shingles is ordinary repair and can be exempt; the town's building department decides.",
+ "nearbyHeading": "Our cedar wall in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar job with photographs is in Reading, 49 miles northeast: hand-coursed western red cedar on a gambrel-roofed addition, finished with white trim and corner boards. It is a new wall on an addition, so it does not show patterned Victorian shingle work or a woven repair."
+ },
+ "faqs": [
+  {
+   "q": "Can you patch a few split or missing shingles?",
+   "a": "Yes. The damaged shingle is split out, the hidden nails are cut, and a new one is slid up and fastened. It will be paler than its neighbors at first."
+  },
+  {
+   "q": "My shingles are painted. Can they go back to natural?",
+   "a": "Not practically. Paint soaks into the grain, and stripping tears the surface. The choice is to repaint or to re-shingle the wall."
+  },
+  {
+   "q": "Why are the shingles on the shaded side turning black?",
+   "a": "That is usually mildew on a surface that stays damp. Cutting back shrubs and branches so air and light reach the wall does more than any cleaner."
+  }
+ ],
+ "sources": "USGS elevation; NOAA RCC-ACIS, 1991-2020 averages; Massachusetts Historical Commission inventory (MACRIS); our project records."
+}

@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "millbury",
+ "meta": "Entry, patio and storm doors in Millbury, MA, installed from our Charlton shop 14 road miles away. Sill pans, square openings, long hinge screws.",
+ "answer": "Maia Construction fits front and back entry doors, patio sliders, French doors and storm doors for Millbury homeowners. The crew drives in from Charlton, 14 road miles on Route 20, a trip of about 24 minutes when the road is clear.",
+ "housesHeading": "Many entries, tight openings",
+ "houses": [
+  "A short drive suits door work. A door is measured on one visit, ordered, and set on another. Being 24 minutes from the shop makes a second trip to confirm a measurement a small thing.",
+  "Millbury has more doors per building than a town of detached houses alone would. Alongside 3,911 detached homes, the Census counts 440 attached homes and 601 homes in two-family buildings, where each household has its own way in and frequently a rear door onto a porch or stair.",
+  "A door that binds or leaks is usually reporting on the hole it hangs in. Water gets under a threshold that was never flashed and softens the floor below. A house settles and the jamb goes out of square, so the latch no longer lines up. A threshold a little too low leaves a gap, and Millbury averages 30 days a year when the temperature tops out at freezing or lower. The cure is a pan beneath the sill, the frame anchored into the studs, and hinge screws long enough to reach solid wood."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders and storm doors",
+ "material": [
+  "Two materials cover nearly every entry. Fiberglass shrugs off dents, will not rust and stays true through humid summers. Steel with an insulated core belongs where a roof shelters it. At the rear, pick between a door that slides and a pair that swings. Storm doors go in front of entries worth keeping, and one Google reviewer wrote about the ProVia storm door our crew hung."
+ ],
+ "permitHeading": "When a door needs a permit",
+ "permit": "A like-for-like swap in an existing opening is the sort of work towns often treat as ordinary repair. Enlarging the opening, or making one where there was wall, cuts framing and should be assumed to need a permit; Millbury's building department has the final word. Where the old jamb and casing carry paint from before 1978, taking them out is covered by the EPA's lead-safe rule.",
+ "nearbyHeading": "Entry and patio doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Norfolk, 23 miles to the east, is where our door photographs were taken. That house got a new patio slider plus a fiberglass front door flanked by sidelights, both trimmed out with full casing."
+ },
+ "faqs": [
+  {"q": "The front door rubs in July and whistles in January. Do I need a new one?", "a": "Maybe not. Rubbing and gaps that change with the season point to the frame, so squareness and the state of the sill are checked first."},
+  {"q": "Can a slider be swapped for a French door?", "a": "Yes, where the width suits. The swing needs clear floor space inside or out, which we look at on the visit."},
+  {"q": "What if the new door cannot be finished in one visit?", "a": "The doorway is made secure before the crew goes home. No entry stays unsecured through the night."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); NOAA RCC-ACIS, 1991-2020 averages; EPA RRP rule, 40 CFR 745; our own route measurement; our project records."
+}
