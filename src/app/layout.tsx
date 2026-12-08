@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import './globals.css';
 import { Header, Footer, TopBar } from '@/components/layout';
-import FloatingCTA from '@/components/FloatingCTA';
+import StickyBar from '@/components/StickyBar';
 import ChatWidget from '@/components/ChatWidget';
 import Analytics from '@/components/Analytics';
 import { SITE_NAME, SITE_URL, PHONE, ADDRESS, HIC_NUMBER, LOGO_URL, OG_IMAGE, OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT } from '@/lib/constants';
@@ -102,7 +102,7 @@ export default function RootLayout({
         {/* Speakable meta for voice assistants and AI */}
         <meta name="ai-content-declaration" content="This website contains factual business information about Maia Construction, a licensed Massachusetts home improvement contractor." />
       </head>
-      <body className={`${inter.variable} font-sans antialiased`}>
+      <body className={`${inter.variable} font-sans antialiased pb-20 lg:pb-0`}>
         {/* Skip to main content link for accessibility */}
         <a
           href="#main-content"
@@ -117,7 +117,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
-        <FloatingCTA />
+        <StickyBar />
         <ChatWidget />
               {/* GHL External Tracking (Settings > External Tracking) */}
         <Script
