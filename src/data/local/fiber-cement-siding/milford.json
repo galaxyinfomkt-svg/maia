@@ -1,0 +1,39 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "milford",
+ "meta": "Fiber-cement siding in Milford, MA: HardiePlank boards on flat walls and multifamily buildings, gapped, flashed and sealed. Free written estimate.",
+ "answer": "Maia Construction installs fiber-cement siding, including James Hardie HardiePlank, on Milford homes. The board looks like painted wood, does not rot and does not burn, and it goes up with the clearances and flashing its maker requires.",
+ "housesHeading": "A heavier board for Milford's mix of buildings",
+ "houses": [
+  "Milford is not only single-family. The Census puts 56% of the town's homes in single-family buildings and 26% in buildings of two to four units, with another 1,628 homes in buildings of five or more. Multifamily walls are large and plain, which suits a board that is flat, stable and slow to burn.",
+  "Fiber cement is heavier than vinyl and shows every dip in the wall in low sun, so we check the wall for plane before hanging a board. Cut edges are sealed, joints are gapped and flashed behind every butt joint, and the board stays clear of roofs, decks and grade.",
+  "Cutting it makes dust, so cuts are made with dust control. The board is also blind-nailed where the profile allows, which keeps nail heads off the face of the wall and leaves a cleaner line when the paint goes on.",
+  "Fiber cement is a good fit when a wall has to look like wood and take paint, but it asks for a straighter wall than vinyl does. If the studs or sheathing are wavy, we correct that first."
+ ],
+ "materialHeading": "Primed or factory finished",
+ "material": [
+  "Boards come primed for paint or with a factory finish such as ColorPlus. Factory color is applied under controlled conditions, while field painting gives a free choice. The manufacturer's warranty depends on installing to spec, so we follow the installation sheet. The Census puts the town's median home value at $476,700, and a board that does not rot is a longer-lived way to protect that."
+ ],
+ "permitHeading": "Permit and fire rules",
+ "permit": "A new siding wall needs a building permit, which we file. On two- to four-family buildings, ask the building department whether any fire-separation rule applies at your property line before choosing a material.",
+ "nearbyHeading": "Fiber cement we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "We photographed HardiePlank on a new carriage house in Marlborough, 14 miles north of Milford. It is a small flat building, not a multifamily house."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement more work to install?",
+   "a": "Yes. It is heavier and needs dust control, so installation takes more care than vinyl."
+  },
+  {
+   "q": "Does it need painting?",
+   "a": "Primed board does. Factory-finished board comes colored."
+  },
+  {
+   "q": "Can it touch the ground?",
+   "a": "No. It is kept clear of roofs, decks and grade."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25077); James Hardie installation requirements; our project records."
+}

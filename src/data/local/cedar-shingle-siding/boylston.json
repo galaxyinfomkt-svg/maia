@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "boylston",
+ "meta": "Cedar shingle siding in Boylston, MA: hand-coursed new walls, repairs, weaving single shingles and how cedar weathers. HIC #204634.",
+ "answer": "Maia Construction lays and repairs cedar shingle walls in Boylston, coursed by hand with stainless or hot-dipped nails and an underlayment that lets the backs dry. Single shingles can be woven into an existing wall.",
+ "housesHeading": "Shingle walls on older Boylston houses",
+ "houses": [
+  "Of the 66 properties in the town's historic inventory, 23 are dated before 1800, and Craftsman and Bungalow houses account for 4 apiece. Wood shingles are part of that older and early-1900s building tradition, so a shingled wall in Boylston is often original fabric, not a modern choice. Repairs on it should read as repairs to something already weathered.",
+  "Shingle walls fail in a few familiar ways: a bottom row sitting close to the soil and wicking water, vertical joints that line up and give water a straight run, and ordinary nails that rust and bleed dark lines over the face. Every shingle gets a pair of corrosion-proof fasteners, and each seam is staggered well clear of the one beneath.",
+  "About 47 inches of rain and melted snow fall on the town in a year. A wall in that climate has to dry from behind, so we leave an air gap or breathable layer behind the cedar and lift the lowest row off the ground."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Fresh cedar looks pale beside old cedar for a season or two, then drifts from honey toward silver. You can choose red or white cedar and leave it raw or buy it finished. A wall with only a handful of bad shingles does not need re-covering: we slip new ones in singly, and the patch fades into the field."
+ ],
+ "permitHeading": "Permit and historic district",
+ "permit": "A new shingle wall is plan-on-a-permit work, and the town's building department decides what it needs. Boylston has a local historic district, and a visible exterior change inside it can need a certificate from the district commission first. Ask before ordering shingles, not after.",
+ "nearbyHeading": "Cedar work you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "We have not yet photographed cedar work in Boylston. The nearest cedar job is in Reading, 32 miles east: hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace a few shingles?",
+   "a": "Yes. They go in one at a time, and the new wood darkens toward its neighbours over a season or two."
+  },
+  {
+   "q": "Do cedar shingles need to be stained?",
+   "a": "No. Left natural, they go from honey to silver-grey. Pre-finished shingles hold their colour longer."
+  },
+  {
+   "q": "Why stainless nails?",
+   "a": "Ordinary nails corrode and leave dark runs down the wall."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS 1991-2020; M.G.L. c. 40C; Reading project record."
+}

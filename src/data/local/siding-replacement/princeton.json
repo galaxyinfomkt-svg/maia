@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "princeton",
+ "meta": "Siding replacement in Princeton, MA: when a wall needs a full tear-off, what hides under old layers, and how hidden damage is priced. Written estimate.",
+ "answer": "Maia Construction strips Princeton houses of old siding down to the sheathing, repairs what is found there, and re-clads the whole wall. Replacement is the right call when the siding is at the end of its life. You get one written scope, and an agreed rate for hidden damage.",
+ "housesHeading": "Why replacement is the usual question here",
+ "houses": [
+  "The Census puts 58% of Princeton's homes before 1980, so many walls carry original siding that is decades old. On those, the question is no longer whether to repair a panel but whether to start over. The signs are consistent: siding that cracks when touched, boards that no longer hold paint, nail stains below every fastener, and patches that never matched.",
+  "Houses of that age have often been sided twice, a second layer of vinyl or aluminium over the first, and the first may cover painted wood or cement shingle. We take every layer off, down to the sheathing, because the wall can only be judged when it is bare. Soft sheathing, sills and band joists are repaired and photographed, and each repair is billed at the rate agreed in the contract.",
+  "Covering over old siding is rarely recommended. It hides the damage underneath and leaves the old layers holding water against the framing."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "After the tear-off any material can follow: vinyl, fiber cement, cedar or a wood clapboard profile. Pick by what the house wants and what you are willing to maintain. New housewrap with taped seams goes on first, then flashing at every window and door, and kick-out flashing wherever a roof ends against a wall."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "Plan on a building permit for a full re-side; Princeton's building department decides what applies, and we file it as the contractor. A house built before 1978 triggers federal lead-safe rules where painted surfaces are disturbed, so ask any contractor in writing how it will be handled. Asbestos-cement shingles sometimes turn up under later siding on mid-century houses, and MassDEP regulates their removal and disposal.",
+ "nearbyHeading": "Tear-offs we have photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have no Princeton replacement to show yet. In Natick, 30 miles southeast, we stripped a split-level to the sheathing and re-clad it in grey vinyl over the original brick base. It shows the process and the finished result, but it is a different house type from most in Princeton."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go right over the old?",
+   "a": "We do not recommend it. The old layer hides rot and traps moisture, and a wall that cannot be inspected cannot be sealed properly."
+  },
+  {
+   "q": "What happens if you find rotted sheathing?",
+   "a": "We photograph it, repair it, and charge the rate already written in your contract. You see the photos before the new wrap goes on."
+  },
+  {
+   "q": "Will you leave a mess on the lawn?",
+   "a": "A container takes the old siding away, beds and walkways are covered during the work, and the yard is swept for nails when we finish."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 780 CMR; EPA RRP rule, 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A; our project records."
+}

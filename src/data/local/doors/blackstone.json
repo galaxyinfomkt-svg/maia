@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "blackstone",
+ "meta": "Entry, patio and storm doors in Blackstone, MA: sill pans, thresholds, fiberglass and steel units, two- and three-family entries. Free written estimate.",
+ "answer": "A door that sticks or leaks is usually telling you about the opening around it. In Blackstone we replace entry, sliding and storm doors, and every threshold gets a sill pan beneath it and the new unit is fastened into the framing.",
+ "housesHeading": "Two-family houses and the doors they have",
+ "houses": [
+  "In Blackstone 28% of homes sit in buildings of two to four units, and 583 are in two-family buildings. A two-family house has an entry for every unit, plus shared porches and rear exits, so one job can mean several doors. We plan them together so the finish and hardware match.",
+  "On any of those openings the unit is not the problem so much as the sill under it. Water that gets under an unflashed sill runs into the floor framing, and a settled house can leave the opening racked. We strip it back, look at the framing and lay the pan before hanging anything.",
+  "Nothing stays open after the crew leaves. A slider swap is planned so the wall is shut and locked by dark."
+ ],
+ "materialHeading": "Fiberglass, steel and storm doors",
+ "material": [
+  "A fiberglass slab stays true and neither dents nor rusts, which suits a door that takes weather. A covered porch can carry insulated steel. Patio slider and French doors are their own jobs, and a storm door goes in front of either. A ProVia storm door and a Pella slider appear in our records."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Whether a given job needs a permit is Blackstone's building department to decide, and the application goes in under our name, with our HIC registration on it. If the house dates from before 1978, taking out a painted frame falls under the EPA's lead-safe rules.",
+ "nearbyHeading": "Door work you can look at",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Doors we have photographed are in Norfolk, 13 miles northeast: a slider on the patio and a fiberglass entry with sidelights, both cased inside and out."
+ },
+ "faqs": [
+  {
+   "q": "Will my patio door be open overnight during the swap?",
+   "a": "No. The job is planned so the opening is sealed before the crew leaves."
+  },
+  {
+   "q": "Fiberglass or steel for the front door?",
+   "a": "A door facing the weather is better in fiberglass; one under a porch roof can be steel."
+  },
+  {
+   "q": "What is the pan under the threshold for?",
+   "a": "It turns away water that gets past the threshold, so it leaves outdoors and not through the floor."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); our project records; EPA RRP rule."
+}

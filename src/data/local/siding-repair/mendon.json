@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "mendon",
+ "meta": "Siding repair in Mendon, MA: loose panels, holes, stains and matching faded vinyl on 1990s and 2000s houses. Free written estimate from Maia Construction.",
+ "answer": "We repair loose, cracked or storm-damaged siding on Mendon houses, starting with the cause of the damage and not the panel. Matching panels are borrowed from a hidden wall so the new ones go out of sight. We say plainly when replacement is the better spend.",
+ "housesHeading": "Repairing siding on houses of the 1990s and 2000s",
+ "houses": [
+  "In the Census, 20% of Mendon's homes date from the 1990s and 12% from the 2000s. Siding of that age is fully weathered, which is the central difficulty in repair: faded vinyl never matches new stock. A fresh panel placed on a sunny wall shows as a bright patch for years, however close the colour name.",
+  "The trade answer is to borrow, not buy. We take intact panels from a hidden elevation, use them on the visible damage, and put the new panels in the hidden spot. The repair then disappears from the street. On older vinyl the profile can also be discontinued, which is another reason to match from the house itself.",
+  "A stain inside the house is often a flashing failure a few feet away from where the water appears. We find the cause before touching a panel, because replacing a cracked panel over an unflashed window head only hides the leak for a season. If rot has gone far enough, we tell you that a full replacement is the better use of the money."
+ ],
+ "materialHeading": "What a repair can and cannot fix",
+ "material": [
+  "A hole, a cracked panel or a loose course can be fixed in place. Brittleness cannot: when old vinyl cracks along the nailing hem as you press it on a cold day, patching one wall just moves the failure to the next. We also photograph the damage and the repair, which is what an insurance claim for storm damage needs."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Small ordinary repairs can be exempt from a building permit, while larger scopes are not, so the town's building department decides. If a repair grows into a larger job, we file the permit as the contractor. A written contract is required once a residential job passes $1,000. If the house was built before 1978 and painted trim will be disturbed, ask in writing how federal lead-safe rules will be met.",
+ "nearbyHeading": "Matching work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have no repair-only job photographed near Mendon. The nearest siding work with pictures is 20 miles north in Hudson, a full vinyl install on a gambrel home. It does not show siding repair or panel matching, only a finished wall."
+ },
+ "faqs": [
+  {
+   "q": "Will a new panel match my faded siding?",
+   "a": "Not if it is bought new. We take matching panels from a hidden side of the house and put the new ones where they cannot be seen."
+  },
+  {
+   "q": "There is a stain on my ceiling below an outside wall. Is it the siding?",
+   "a": "Often it is a flashing failure a few feet from the stain. We trace the water to its source before replacing anything."
+  },
+  {
+   "q": "Can you help with a storm claim?",
+   "a": "We photograph the damage and the repair so you have documentation for the insurer."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); M.G.L. c. 142A; EPA RRP rule; 780 CMR; our project records."
+}

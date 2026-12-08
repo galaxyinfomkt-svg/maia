@@ -1,0 +1,42 @@
+{
+ "service": "doors",
+ "city": "milford",
+ "meta": "Entry and patio doors in Milford, MA: fiberglass or insulated steel, sliders and storm doors, set on a flashed sill. Free written estimate.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Milford. A door that fails usually fails at the sill, the framing or the threshold, so the opening gets fixed before the new unit is hung.",
+ "housesHeading": "Milford's mix of detached houses and shared entries",
+ "houses": [
+  "Milford is a town of mixed buildings. The Census counts 6,454 detached houses, 1,005 attached homes and 4,168 homes in buildings of two or more units, which include 1,161 in two-unit buildings, 1,379 in three- to four-unit and 1,628 in five-plus. A detached house has one front door to look after, while a stair door in a larger building serves several households and is slammed all day.",
+  "On a shared entry the threshold takes the wear. We pan the sill, and the hinge side is screwed deep into the framing so the slab stops dropping on its leaf. A back door that drags on the landing is usually a framing problem, not a planing job.",
+  "On a detached house the slider is where water most often gets in, because the sill under it was never flashed. A new slider dropped onto that same bare sill leaks the way the old one did, so the sill is rebuilt first.",
+  "Snow shoveled against a door and salt tracked in on boots wear at the bottom edge. Setting the threshold at the right height and sealing the sill keeps the door from swelling shut in March."
+ ],
+ "materialHeading": "Choosing a slab and a storm door",
+ "material": [
+  "Fiberglass keeps its profile year after year and is not bothered by dents or rust. Insulated steel is the better fit where a porch roof covers the entry. A storm door in front can help an older entry; ProVia is a brand one customer named in a review of our work. Sliding and French patio units sit on a pan and are fastened through to the framing, then insulated around the frame and cased inside and out."
+ ],
+ "permitHeading": "Permit and security",
+ "permit": "Replacing a door in the same opening is often treated as routine work, though Milford's building department makes the call, and a larger opening needs a permit. We close the opening before we leave each day.",
+ "nearbyHeading": "A door job we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Ten miles east of Milford, in Norfolk, we replaced a sliding patio door and put in a fiberglass entry door with sidelights. Both were insulated at the frame and cased inside and out."
+ },
+ "faqs": [
+  {
+   "q": "Why does my door stick?",
+   "a": "Settled framing has often pushed the frame out of square, or the threshold was set at the wrong height."
+  },
+  {
+   "q": "Fiberglass or steel?",
+   "a": "Fiberglass where the door sees rain and sun, insulated steel under a porch roof."
+  },
+  {
+   "q": "Can a slider be swapped without touching the opening?",
+   "a": "Yes, as long as the framing and sill are sound."
+  }
+ ],
+ "derived": {
+  "4168": "1161+1379+1628"
+ },
+ "sources": "US Census ACS 2020-24 (B25024); our project records; company reviews."
+}

@@ -1,0 +1,39 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "upton",
+ "meta": "Fiber-cement siding in Upton, MA: HardiePlank installed to spec with gapped joints and sealed edges on flat walls. Free written estimate from Maia.",
+ "answer": "Fiber-cement siding looks like painted wood and does not rot. In Upton we hang it with dust control, gapped and flashed joints, sealed cut edges and clearance from roofs and grade, following what the manufacturer's warranty requires.",
+ "housesHeading": "Why fiber cement fits Upton's value and ownership",
+ "houses": [
+  "The median home in Upton is valued at $576,700, and 87% of homes are owner-occupied. A house worth that much, lived in by its owner, is usually a house the owner expects to keep, and the siding is chosen on that horizon. Fiber cement suits a long view: it does not rot, it does not burn, and it holds paint well.",
+  "The board is heavy, and that shapes the work. A flat wall is a requirement, because low sun exposes every dip, so we check the plane before the first board goes up and shim or straighten where needed. The bottom edge stays clear of grade, decks and roofs so it never sits in standing water.",
+  "Cutting fiber cement throws fine dust, so saws work with dust control, away from the house and the neighbors' windows. Cut edges are sealed, and each butt joint is gapped and flashed behind it."
+ ],
+ "materialHeading": "Factory-finished or primed",
+ "material": [
+  "James Hardie's HardiePlank is the board we have installed, as on the carriage house in Marlborough. It comes either factory-finished (ColorPlus) or primed for painting on site. The factory finish gives an even coat and a longer first cycle between repaints. Primed board lets you pick any colour later. Either way, the manufacturer's warranty depends on installing to specification, so we follow its instructions on fasteners, clearances and flashing."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Re-siding in fiber cement is a building-permit job, and the Town of Upton's building department decides. We file as the contractor, with our HIC registration. Massachusetts law requires a written contract with start and completion dates and a payment schedule for any residential job over $1,000.",
+ "nearbyHeading": "A fiber-cement job to look at",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "We have not yet photographed an Upton fiber-cement job. The nearest is 12 miles north in Marlborough, HardiePlank on a new carriage house. It shows the product and the finish, though it is a new building and not a re-sided older house."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement heavier than vinyl?",
+   "a": "Yes, noticeably. It needs a sound wall and more hands to hang."
+  },
+  {
+   "q": "Does it need painting?",
+   "a": "Primed board is painted after install. Factory-finished board comes colored and is repainted later."
+  },
+  {
+   "q": "Can it touch the ground?",
+   "a": "No. Keep it clear of grade, decks and roofs."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003; median home value); M.G.L. c. 142A; our project records (Marlborough carriage house).",
+ "derived": {}
+}

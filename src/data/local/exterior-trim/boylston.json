@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "boylston",
+ "meta": "Exterior trim in Boylston, MA: fascia, soffit, corner boards and sills rebuilt where water sits and ice dams push in. HIC #204634. Free written estimate.",
+ "answer": "Maia Construction rebuilds fascia, soffit, corner boards and sills in Boylston, using cellular PVC where water sits and wood where the house calls for it. Trim is where most exterior rot starts, so we fix it before any new panel goes over it.",
+ "housesHeading": "Where Boylston's winters get into the trim",
+ "houses": [
+  "Frost visits Boylston on about 136 nights a year, and on 31 days the thermometer never climbs past freezing. Water freezes in every joint that holds it, and trim is full of joints: the end of a corner board, the top of a casing, the seam in a fascia run. Each freeze opens the joint a little more.",
+  "Ice dams do the rest. The state code sets the ground snow load here at 50 psf, and a roof that sheds heat melts that snow from underneath. The melt refreezes at the eave and backs up under shingles, pushing water behind the fascia and into the soffit. Soffit venting matched to the attic keeps the roof colder and the eave drier.",
+  "The same wet spots recur: the board behind a gutter, the foot of a corner post in the splash zone, and any sill that lies flat. We tackle them in that order, and every sill we set slopes outward."
+ ],
+ "materialHeading": "Cellular PVC or wood",
+ "material": [
+  "Cellular PVC cannot rot, which makes it the choice for wet spots: fascia, sills and the feet of corner boards. Wood remains where the house demands it, for instance a profile that must echo an older casing. If nobody sells the profile, we cut a match on site."
+ ],
+ "permitHeading": "Trim and the permit question",
+ "permit": "Trim work may ride on a siding permit or need its own; the town makes that call and we file whichever is required. Old paint on trim from before 1978 brings EPA lead-safe practice into play, so have the plan put in writing.",
+ "nearbyHeading": "Trim work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed Boylston trim. The nearest trim job we have is a Woburn ranch, 29 miles east, where curved PVC trim was cut on site to fit a Palladian arch. It shows custom PVC work, not a fascia rebuild."
+ },
+ "faqs": [
+  {
+   "q": "Why does my fascia keep rotting?",
+   "a": "Usually water backs up behind it from the gutter or from an ice dam. We fix the water path, then rebuild the board."
+  },
+  {
+   "q": "Can you use PVC next to wood trim?",
+   "a": "Yes. It is painted to match and caulked at the joint, and it sits where the water does."
+  },
+  {
+   "q": "Do you match old profiles?",
+   "a": "We match a profile when it can be bought, and cut it on site when it cannot."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed., Table 301.2(2); EPA RRP rule (40 CFR 745); our project records."
+}

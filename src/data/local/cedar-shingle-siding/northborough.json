@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "northborough",
+ "meta": "Cedar shingle siding in Northborough, MA: new walls, repair and weaving in single shingles, with stainless fasteners. HIC #204634.",
+ "answer": "Maia Construction lays cedar shingle walls in Northborough by hand, in staggered courses with stainless nails, over a layer that lets the backs dry. We also weave single shingles into a worn wall. The estimate is written and costs nothing.",
+ "housesHeading": "A wet town for a wood wall",
+ "houses": [
+  "Northborough averages 48 inches of precipitation a year, and cedar copes with that if it can dry. The trouble on an old shingle wall is not the front face but the back: shingles laid straight onto sheathing and felt hold moisture, and the lower courses go black and soft long before the upper ones.",
+  "The town's age makes shingle walls more likely to be real. The Census puts 11% of homes before 1940, and the state inventory dates 40 buildings to before 1800 and records the oldest at 1711. A house of that vintage may carry hand-split shingles on one elevation and a newer course on another, with a gable or ell reclad decades later.",
+  "On such a wall we repair the failed courses and weave single shingles in, rather than start over, when the rest is sound. Where the sheathing underneath is dark or soft, the whole wall comes off first."
+ ],
+ "materialHeading": "How a cedar wall is laid",
+ "material": [
+  "Red or white cedar, natural or pre-finished, goes up in courses with staggered joints, two stainless or hot-dipped nails to a shingle. A rainscreen or breathable underlayment gives the backs room to dry, and the first course stays clear of grade. A repaired wall looks patched for a season or two before the cedar weathers from honey to silver-grey."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A new shingle wall generally needs a building permit from Northborough's building department. A repair of a few courses may be an ordinary repair, and the department decides. If the house is in the Meeting House Common Historic District, check with the commission before changing material.",
+ "nearbyHeading": "Shingle work you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "We have not yet photographed a Northborough shingle job. The nearest is 31 miles northeast in Reading, a gambrel-roofed addition in hand-coursed western red cedar with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can new shingles be woven into an old wall?",
+   "a": "Yes. Each one is slipped under the course above and nailed, so only the damaged ones change."
+  },
+  {
+   "q": "Why do new shingles look so pale?",
+   "a": "New cedar is lighter than weathered cedar and takes a season or two to darken."
+  },
+  {
+   "q": "Do shingles need staining?",
+   "a": "Not for protection. Cedar lasts either way, and pre-finished shingles keep their color longer."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, 1991-2020 averages; Massachusetts Historical Commission inventory (MACRIS); US Census ACS 2020-24 (B25034); our project records."
+}

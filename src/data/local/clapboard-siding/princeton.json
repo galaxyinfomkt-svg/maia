@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "princeton",
+ "meta": "Clapboard siding in Princeton, MA: wood, fiber cement or vinyl in a clapboard profile on Greek Revival and Federal houses, with their trim kept right.",
+ "answer": "Maia Construction installs clapboard siding on Princeton houses in primed wood, fiber cement or vinyl, and rebuilds the corner boards, casings and water table that go with it. Clapboard is a profile, not a material, so the first decision is which board suits the house. Estimates are written and free.",
+ "housesHeading": "An old town with a clapboard past",
+ "houses": [
+  "Princeton has a long record. The Massachusetts Historical Commission inventory lists 285 buildings, 32 dated before 1800 and 128 dated to the 1800s. The oldest dated one goes back to 1748. The most recorded style is Greek Revival, at 43 buildings, followed by Federal at 22 and Colonial Revival at 16. Those styles share a lap-sided wall with a flat, wide corner board and a plain casing, and the clapboard profile is part of how they read.",
+  "On a house like that, the boards are only half the job. Corner boards, window and door casings, the water table at the foot of the wall and the frieze under the eave frame each wall, and the exposure of the clapboard is laid out to meet window heads evenly. Old aluminium wrap can hide rot, so the trim is repaired or replaced first, not covered.",
+  "Five National Register districts include East Princeton Village, Four Corners and Goodnow Farm, Princeton Center, Russell Corner and West Village. We match the exposure and proportions of what is already there so a new wall does not look out of place beside its neighbours."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed wood, in pine or cedar, gives the truest grain and shadow, and is back-primed and painted. Fiber cement lap looks like painted wood and does not rot, but it is heavier and has to be flashed at every butt joint. Vinyl clapboard asks for the least upkeep, though its profile is thinner. On a partial wall we match the exposure already on the house."
+ ],
+ "permitHeading": "Historic review and permits",
+ "permit": "Princeton has no local historic districts, so no commission reviews exterior changes to the clapboard on a private house. The National Register districts are honorary: a listing does not restrict what an owner does with private money. A building permit is still the normal step for a re-side, and the town's building department decides what applies; we file it.",
+ "nearbyHeading": "Clapboard-style work we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest photographed work with clapboard-style lap siding and its trim is the Woburn ranch, 37 miles east, which also got new corner boards and custom PVC trim. It is vinyl on a 20th-century ranch, not wood on a period house."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the old exposure?",
+   "a": "Yes. We measure the exposure on a surviving wall and lay the new boards to meet the window heads evenly."
+  },
+  {
+   "q": "Is fiber cement a good clapboard substitute?",
+   "a": "It looks like painted wood and does not rot. It is heavier and needs careful flashing, and we use it where the owner wants wood's appearance without the upkeep."
+  },
+  {
+   "q": "Should the old aluminium come off?",
+   "a": "Often yes. It can hide rot in the trim underneath, and we repair that first."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; M.G.L. c. 40C; our project records."
+}

@@ -1,0 +1,39 @@
+{
+ "service": "windows",
+ "city": "upton",
+ "meta": "Window replacement in Upton, MA: insert or full-frame, glass chosen by exposure, and the 2026 rebate facts. Free written estimate from Maia Construction.",
+ "answer": "We replace windows in Upton by measuring every opening on its own, then choosing insert or full-frame by the condition of the sill and frame. Each unit goes in with a sill pan and low-expansion foam, one opening at a time.",
+ "housesHeading": "Openings from the 1990s on, and older frames",
+ "houses": [
+  "Double-pane windows from the 1990s are now old enough that their seals often fail, which shows as fog between the panes. Upton has a sizeable share of houses from that decade, and the fogged units are the easy case, because the frame is usually square and an insert fits. On older houses, the frames may have settled or the sill gone soft, and then a full-frame replacement is the sounder choice.",
+  "Every opening is measured individually at three points, and the unit is ordered to the tightest figure so the gap around it is even. If a wall has old weight pockets, the cords come out and the pockets are insulated.",
+  "Bedroom windows are checked for egress, because a new unit that shrinks the clear opening can break the rule. One opening is closed up before the next is opened."
+ ],
+ "materialHeading": "Glass, fuel and the energy picture",
+ "material": [
+  "In Upton, 1,616 of 3,003 occupied homes burn heating oil (54%), against 31% on gas and 10% on electricity. Oil prices swing, and a leaky window costs the most where oil pays for the heat. A good double-pane unit with a low-e coating and careful sealing handles most walls; we choose the coating by the direction each wall faces. Marvin and Pella are the brands we have installed in photographed jobs."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Two utilities serve Upton, National Grid for power and Eversource for gas, and both sponsor Mass Save. The 2026 Mass Save offer is $75 a window, and it applies only when single-pane units come out for ENERGY STAR Most Efficient ones after a Home Energy Assessment counts them; masssave.com has the current terms. Washington's tax credit is over: it covered work finished by December 31, 2025. The town follows the stretch energy code, adopted January 1, 2015. On any house built before 1978, lead-safe federal rules govern how old painted sashes are removed. Plan on a building permit from the town.",
+ "nearbyHeading": "A window job to look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a window job in Upton. The nearest is 31 miles northeast in Woburn, where a ranch got new vinyl siding, replacement windows, a bay window and curved PVC trim around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Insert or full-frame?",
+   "a": "Insert if the frame and sill are sound, full-frame if the sill is soft or the frame out of square."
+  },
+  {
+   "q": "Can I still get the federal credit?",
+   "a": "No. It covered work through December 31, 2025."
+  },
+  {
+   "q": "Do you leave the house open while working?",
+   "a": "No. We close one opening before starting the next."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records.",
+ "derived": {}
+}

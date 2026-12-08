@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "mendon",
+ "meta": "Clapboard siding in Mendon, MA: wood, fiber cement or vinyl, and what the town's historic districts can require. Free written estimate, HIC #204634.",
+ "answer": "Clapboard is a profile, not a material: primed wood, fiber cement lap or vinyl clapboard. On Mendon's older houses we match the exposure, repair the trim first and tell you when a historic district needs to approve the change. The estimate is free and written.",
+ "housesHeading": "Mendon has a lot of clapboard to get right",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 287 properties in Mendon. Of those dated, 19 go back before 1800 and 155 were built in the 1800s, with the oldest dated 1669. Greek Revival is the most recorded style at 79 properties, followed by Federal at 38 and Colonial Revival at 29. Those styles are clapboard styles: narrow boards, flat corner boards, deep casings and a water table at the base.",
+  "A clapboard wall depends on its trim. Exposure, the visible face of each board, is matched on partial walls and laid out to meet window heads evenly, so a repair does not show as a stripe. Wood boards are back-primed, and the corner boards, casings and water table are repaired before any siding goes on. Old aluminum wrap over those details hides rot, and we take it off first.",
+  "The choice among materials is real. Wood gives the original look and can be repaired board by board. Fiber cement lap resembles painted wood and will not rot. Vinyl clapboard is lightest on upkeep, though its profile reads thicker on a Greek Revival face."
+ ],
+ "materialHeading": "Picking a clapboard for an older face",
+ "material": [
+  "On a house in a historic district, the profile matters more than the product. A narrow exposure and a crisp corner board are what the eye reads as period. If the original wood is sound, repair it. If it is past that, fiber cement lap in a matching exposure is the usual step that keeps the look and ends the repainting cycle, while vinyl is chosen where upkeep matters most."
+ ],
+ "permitHeading": "Historic districts and the permit",
+ "permit": "Mendon has two local historic districts, Mendon Center and Washington Street. Inside a local historic district, an exterior change visible from a public way can need a certificate from the district commission before work starts. The National Register districts, which include Mendon Center and North Avenue, do not by themselves restrict what a private owner does with private money. We file the building permit with the town's building department as the contractor.",
+ "nearbyHeading": "Clapboard work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not photographed a clapboard house in Mendon. The nearest job whose photographs show clapboard profile is 33 miles northeast in Woburn, a ranch with vinyl siding and custom PVC trim; it is a ranch, not an older house, so it shows the trim detail only."
+ },
+ "faqs": [
+  {
+   "q": "Does my house need approval from the historic district?",
+   "a": "If it sits inside Mendon Center or Washington Street, ask the district commission before work starts. A National Register listing alone does not restrict you."
+  },
+  {
+   "q": "Can you match the old clapboard exposure?",
+   "a": "Yes. We measure it and lay out new boards to meet the window heads evenly."
+  },
+  {
+   "q": "Is the old aluminum wrap on my trim hiding anything?",
+   "a": "Often it hides rot. We repair the trim before any new siding goes on."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

@@ -1,0 +1,29 @@
+{
+ "service": "windows",
+ "city": "northborough",
+ "meta": "Replacement windows in Northborough, MA: insert or full-frame, oil-heated houses, 2026 Mass Save terms. HIC #204634. Written estimate.",
+ "answer": "Maia Construction replaces windows in Northborough one opening at a time, measured at three points, with a sill pan and low-expansion foam at each. We choose insert or full-frame depending on the sill and frame. The estimate is written and costs nothing.",
+ "housesHeading": "Oil-heated houses feel a bad window",
+ "houses": [
+  "In Northborough, 41% of occupied homes heat with oil, against 35% with gas, 14% with electricity and 7% with bottled gas. An oil-heated house pays for every degree it loses, and a leaky window is among the places it loses it. On a cold night the first sign is a cold sill, frost on the inside glass or a draught you can feel against your hand.",
+  "The town's age spreads that across several generations of windows. The 1990s account for 13% of homes, and a double-pane unit from that decade can fog when its seal fails. Older wood sash from before 1960 may have rotted at the bottom rail, with weights and cords inside the frame leaving a draught path once the cords go.",
+  "We measure each opening at three points, because houses settle and no two openings match. One opening is closed before the next is opened, so the house stays weathertight each night."
+ ],
+ "materialHeading": "Insert or full-frame",
+ "material": [
+  "An insert replacement keeps the existing frame and interior trim, and suits openings where the frame is sound and the sill is solid. A full-frame replacement removes everything to the studs, and is right when the sill is soft or the frame is out of square. Either way, there is a sill pan under the unit, low-expansion foam around it, and the old weight pockets are insulated once the cords are gone. Glass coating is chosen for each elevation, and bedroom egress is checked. We have installed Marvin and Pella windows."
+ ],
+ "permitHeading": "Permit and incentives",
+ "permit": "Window replacement generally needs a building permit from the town's building department, and we file it as the contractor. National Grid, which serves the town's electricity, is a Mass Save sponsor. Mass Save lists $75 per window in 2026, only when single-pane windows are replaced with ENERGY STAR Most Efficient models and counted in a Home Energy Assessment first. Check masssave.com for current terms. The federal credit ended after December 31, 2025, so windows installed in 2026 do not qualify.",
+ "nearbyHeading": "Window work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Northborough window job. The nearest with windows in its scope is 27 miles northeast in Woburn: replacement windows and a bay window on a ranch, done with new siding and custom PVC trim."
+ },
+ "faqs": [
+  {"q": "How do I know if my windows have failed?", "a": "Fog or film between the panes means the seal has failed. Frost inside on a cold night means the glass is losing heat fast."},
+  {"q": "Will you replace one window?", "a": "Yes. We measure it alone and match the frame style to the others."},
+  {"q": "Can I get a rebate in 2026?", "a": "Possibly through Mass Save, with conditions. Confirm the terms on masssave.com before you order."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25040, B25034); masssave.com (2026); irs.gov (updated 2026-04-28); MassGIS utility layers; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "mendon",
+ "meta": "Window replacement in Mendon, MA: insert or full-frame, foggy 1990s double-panes, oil-heated houses, and the 2026 rebate picture. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Mendon homes, measuring every opening separately and setting each new unit on a sill pan. We work from Charlton, 29 road miles away, under state registration HIC #204634. The written estimate costs nothing.",
+ "housesHeading": "Mendon's windows are failing from the seals, not the sashes",
+ "houses": [
+  "Sealed double-pane units from the 1990s tend to fog once the edge seal lets go, and 20% of Mendon's homes date from that decade. The fog sits between the panes and cannot be wiped away. The unit has lost its insulating gas, though the sash around it is often still sound.",
+  "That sets the type of job. A sound frame and sill take an insert, which keeps the interior trim. A soft sill or a frame out of square needs a full-frame replacement. Each opening is measured at three points, ordered to the tightest reading, and given a sill pan.",
+  "Egress matters in bedrooms: the window must be big enough to climb out of in a fire, so we check before ordering. One opening is closed before the next is opened. Federal lead-safe rules cover houses built before 1978, and the Census counts 36% of Mendon homes as built before 1980."
+ ],
+ "materialHeading": "Glass and an oil-heated town",
+ "material": [
+  "Heating oil is the main fuel in Mendon: the Census counts 1,560 of 2,118 occupied homes, or 74%, burning oil, against 5% on utility gas and 4% on electricity. A good double-pane unit with a low-e coating and careful air sealing at the frame usually covers the job, and glass is chosen by the direction each wall faces."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Utility service here is split: National Grid supplies electricity and Eversource supplies gas, and both sponsor Mass Save. Its 2026 listing pays $75 a window, but only for single-pane windows swapped for ENERGY STAR Most Efficient models after a Home Energy Assessment, so read masssave.com for the current terms. A federal credit existed through December 31, 2025 and is closed for windows installed this year. A building permit applies to window replacement, and we file it for you.",
+ "nearbyHeading": "Window work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Mendon window job. The nearest with pictures is 33 miles northeast in Woburn: a ranch with replacement windows and a bay window. It shows the finished windows and trim, not an oil-heated house."
+ },
+ "faqs": [
+  {
+   "q": "My double-pane window is foggy. Is the whole window bad?",
+   "a": "The sealed glass unit has failed. With a sound frame and sill, an insert replacement fixes it."
+  },
+  {
+   "q": "How big must a bedroom window be?",
+   "a": "Big enough to climb out of in a fire. We check egress on each bedroom before we order."
+  },
+  {
+   "q": "Will Mass Save pay for new windows?",
+   "a": "For 2026 it lists $75 a window under narrow conditions, for single-pane replacements only. Check masssave.com for current terms."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

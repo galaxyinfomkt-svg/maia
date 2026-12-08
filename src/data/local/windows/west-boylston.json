@@ -1,0 +1,38 @@
+{
+ "meta": "Window replacement in West Boylston, MA: insert or full-frame, gas, oil and electric heat, and the 2026 Mass Save picture. Free written estimate.",
+ "answer": "Our West Boylston window work goes one opening at a time. Each is measured at three points and flashed with a sill pan, and we pick insert or full-frame by the condition of the sill. The price is written opening by opening.",
+ "housesHeading": "Old sashes and mid-century frames",
+ "houses": [
+  "With 15% of West Boylston homes built before 1940 and a further 6% in the 1940s, a good share of the windows we remove are original wood sashes on ropes and iron weights. Behind the casing is a hollow pocket for each weight, and a new insert dropped in without insulating it leaves an uninsulated chimney beside the window.",
+  "Houses from the 1990s often carry a different problem. Double-pane units of that era fog when their seals fail, and the fogging is in the glass, not the frame, so a sash swap may be all the opening needs when the frame is sound.",
+  "We measure width and height at three points, order to the tightest, and check bedroom egress before ordering. Where the sill is soft or the frame has gone out of square we quote a full-frame replacement. One opening is closed before the next is opened, so the house is never left exposed."
+ ],
+ "materialHeading": "Glass and what the fuel bill says",
+ "material": [
+  "The Census counts 1,254 of West Boylston's occupied homes heated with utility gas, 1,061 with oil, and 401 with electricity. Oil and electric heat cost more per unit of warmth than gas, so lost heat through glass matters more in those houses, and a low-e coating chosen per elevation is worth the discussion. Marvin and Pella are among the brands in our job photos, and the written scope names the unit."
+ ],
+ "permitHeading": "Rebates and the permit",
+ "permit": "The town's electric service is the West Boylston Municipal Lighting Plant, and a municipal plant's customers are outside Mass Save on the electric side. Eversource supplies the gas and is a sponsor. Mass Save's 2026 listing is $75 a window, and only when single-pane units are swapped for ENERGY STAR Most Efficient ones after a Home Energy Assessment, so confirm at masssave.com. Federal credit money stopped for 2026 installs. A building permit applies; we file it.",
+ "nearbyHeading": "A window job we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our window work with pictures is a full exterior on a Woburn ranch, 33 miles east, including replacement windows and a bay. It shows finished openings; it is not a West Boylston house."
+ },
+ "faqs": [
+  {
+   "q": "When does an insert make sense?",
+   "a": "When frame and sill are sound. A soft sill or an out-of-square frame calls for full-frame."
+  },
+  {
+   "q": "Are there size rules for bedroom windows?",
+   "a": "Yes. A bedroom window must be large enough to climb out of, and egress is checked before ordering."
+  },
+  {
+   "q": "Does the Mass Save electric rebate apply in town?",
+   "a": "Not on the electric side, because of the municipal light plant. Check masssave.com for current terms."
+  }
+ ],
+ "sources": "ACS 2020-24 tables B25034 and B25040; MassGIS utility layers; masssave.com and irs.gov, read 2026-12-08; our own job records.",
+ "service": "windows",
+ "city": "west-boylston"
+}

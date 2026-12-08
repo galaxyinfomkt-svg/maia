@@ -1,0 +1,38 @@
+{
+ "meta": "Clapboard siding in Hopedale, MA: matching exposure on historic houses, wood, fiber cement or vinyl, and trim repairs first. Free written estimate.",
+ "answer": "Clapboard is a profile, not a material. Maia Construction installs it in primed wood, fiber cement or vinyl on Hopedale houses, matches the exposure of the walls already standing, and repairs corner boards and casings before any board goes on.",
+ "housesHeading": "Clapboard on a town of old houses",
+ "houses": [
+  "The state's historical inventory records 630 buildings in Hopedale, and 225 of them date from the 1800s. The most recorded style is Colonial Revival with 187 entries, and Greek Revival follows at 32. All of them are clapboard houses by origin, with narrow lapped boards and thick trim that gave the wall its shadow lines.",
+  "Hopedale Village Historic District and Bancroft Memorial Library are on the National Register. A listing by itself does not restrict what a private owner does with private money. The town has no local historic district at present, so there is no commission certificate to wait for, but a new wall reads right only when it keeps the old reveal.",
+  "The job is therefore about matching. We measure the exposure on the walls that stay and lay boards out so the courses meet window heads evenly. Corner boards, casings and the water table are repaired first, since old aluminum wrap often hides rot."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "Wood clapboard in pine or cedar is back-primed on the bench and painted on site. Fiber cement lap gives the same line with less repainting, and vinyl clapboard is the lowest-maintenance route. The profile does not change; the upkeep does. We lay out samples against the house so you judge the shadow line before ordering."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "New clapboard is exterior work that the town's building department reviews, and we file the permit as the contractor. Houses of this age were painted with lead, so ask us in writing how the paint will be handled before the old boards come off.",
+ "nearbyHeading": "A clapboard-profile job to see",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Hopedale job. In Woburn, 31 miles northeast, a ranch received new vinyl siding with custom PVC trim cut to fit a Palladian arch. It shows trim detail, not a historic wood wall."
+ },
+ "faqs": [
+  {
+   "q": "Can you match my existing exposure?",
+   "a": "Yes. We measure the walls that remain and set the new courses to meet them."
+  },
+  {
+   "q": "Is vinyl clapboard a downgrade?",
+   "a": "It is a different upkeep. The profile looks alike, but wood and fiber cement take paint and vinyl does not."
+  },
+  {
+   "q": "Do I need approval to change old clapboard?",
+   "a": "Hopedale has no local historic district, but the building department still decides the permit."
+  }
+ ],
+ "service": "clapboard-siding",
+ "city": "hopedale",
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); 780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020; MACRIS via MassGIS; Mass. DOER; our project records."
+}

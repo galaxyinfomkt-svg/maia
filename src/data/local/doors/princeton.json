@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "princeton",
+ "meta": "Entry and patio doors in Princeton, MA: sill pans, correct thresholds, fiberglass and steel entries and sliders, from our Charlton shop. Free estimate.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Princeton, with a sill pan under every threshold and the unit fixed through to the framing. Most door trouble is trouble with the opening. The estimate is written and free.",
+ "housesHeading": "Owner-occupied houses and their entries",
+ "houses": [
+  "Princeton is a town of owner-occupied single-family houses: the Census counts 94% owner-occupied and 94% single-family. That means entry doors get daily use by one household and tend to be replaced one at a time, not by the building. A door is rarely the whole story. Most door problems begin in the opening: a sill with no flashing, framing that has settled out of square, a threshold at the wrong height.",
+  "The first sign is usually air or water at the bottom of the door, a door that drags, or a slider that will not stay on its track. We look at the sill before the slab. A sill pan goes under every threshold, and the unit is fixed through to the framing with long screws at the hinges so it holds its shape for years.",
+  "A door is never left unsecured overnight. A new unit is set, insulated and trimmed in the same visit, so the opening is closed when we leave."
+ ],
+ "materialHeading": "Fiberglass, steel and sliders",
+ "material": [
+  "Fiberglass holds its shape and does not dent or rust, and suits an entry that takes weather. Insulated steel suits a covered entry. For patio doors we install sliding and French units, and the Pella slider we have set is documented in our job photos. Storm doors go on last, and a ProVia storm door is one a customer named in a review."
+ ],
+ "permitHeading": "Energy code and permit",
+ "permit": "A door replacement can fall under ordinary repair if the opening is unchanged, and the town's building department decides whether a permit applies. Changing the size of the opening does need one. Princeton adopted the stretch energy code on July 1, 2020, which sets performance requirements for new openings.",
+ "nearbyHeading": "Doors we have photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 36 miles southeast of Princeton, we replaced a sliding patio door in a single day and set a fiberglass entry door with sidelights, each one insulated and finished with full casing. It shows our door work, not a Princeton house."
+ },
+ "faqs": [
+  {
+   "q": "Why does my door stick in summer?",
+   "a": "Humidity swells a wood frame, but settled framing is the more common cause. We check the opening."
+  },
+  {
+   "q": "How far do you travel?",
+   "a": "Our shop is in Charlton, 22 miles south by air and 31 by road, about 46 minutes without traffic along I-190, I-290 and Route 20."
+  },
+  {
+   "q": "Can you replace a slider with a swing door?",
+   "a": "Yes, and it changes the opening, so the permit and framing are planned for it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); Mass. DOER adoption list (2026-11-03); our project records."
+}

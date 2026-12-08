@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "milford",
+ "meta": "Siding repair in Milford, MA: loose panels, storm damage, leaks and matching faded siding. We find the cause before we fix the symptom.",
+ "answer": "Maia Construction repairs siding in Milford: loose or cracked panels, storm damage and leaks. We trace the cause first, because a stain inside is often a flashing failure a few feet away, and we tell you plainly when replacement is the better spend.",
+ "housesHeading": "Storm damage and stains on Milford houses",
+ "houses": [
+  "Massachusetts' building code gives Milford a design wind speed of 120 mph. That is a design figure, not a forecast, but it explains why loose panels and lifted corners are the common repair after a storm. A panel that was nailed too tight or a lock that has gone brittle lets go first, and the next gust finds the open edge.",
+  "Water stains are a different problem. A brown streak below a window or a soft spot near the foundation points to a leak, and the leak is rarely where the stain is. We follow it back: a missing flashing, a roofline with no kick-out, a joint that was never sealed. Fixing the panel without fixing the flashing brings the stain back.",
+  "We photograph the damage and the cause, which helps if you are filing an insurance claim."
+ ],
+ "materialHeading": "Matching what is already on the wall",
+ "material": [
+  "Faded siding never matches new stock, and older profiles are often discontinued. So we borrow matching panels from a hidden elevation, such as the back of the house or behind a garage, and put the new ones where they will not be seen. When the profile cannot be matched at all, or when rot has spread far enough, we say so and quote a larger repair instead."
+ ],
+ "permitHeading": "When a repair needs a permit",
+ "permit": "Small ordinary repairs can be exempt from a permit, and the town's building department makes that call. Replacing a few panels is usually treated differently from re-siding a wall. If sheathing has to be replaced, ask us before work starts and we will tell you what we expect the office to require.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one cracked panel be swapped?",
+   "a": "Yes, if a matching panel exists. The old ones are unlocked and replaced from the bottom up."
+  },
+  {
+   "q": "Why does the new panel look brighter?",
+   "a": "Sun fades the old ones and the new ones are fresh. We take donor panels from a hidden wall so the difference is out of sight."
+  },
+  {
+   "q": "Will you document storm damage for my insurer?",
+   "a": "Yes. We take dated photographs of the damage and the cause, and write them into the estimate."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); our company records."
+}

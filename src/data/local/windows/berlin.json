@@ -1,0 +1,38 @@
+{
+ "meta": "Replacement windows in Berlin, MA: measured per opening, insert or full-frame, built for oil-heated homes. Mass Save terms checked. HIC #204634.",
+ "answer": "Maia Construction replaces windows in Berlin by measuring every opening at three points, then choosing an insert or a full-frame unit based on the sill and the frame. Heat loss is the usual reason people call here, because 47% of homes in town heat with oil.",
+ "housesHeading": "Heating oil and the cost of a bad window",
+ "houses": [
+  "Of the 1,447 occupied homes in Berlin, 674 heat with oil, or 47%. Another 28% use gas and 13% use electric. A drafty or fogged window costs more on an oil bill, which is why energy is the main reason owners here call about windows.",
+  "Double-pane units from the 1990s begin to fog when their seals fail. About 10% of Berlin's homes were built in that decade. Fogging between the panes means the seal has gone and the window should be replaced, not cleaned.",
+  "The state code gives Berlin a design wind speed of 117 mph, and windows are rated for pressure. We measure every opening individually, because walls are never exactly square."
+ ],
+ "materialHeading": "Insert or full-frame",
+ "material": [
+  "If the frame and sill are sound, an insert leaves your inside trim alone. If the sill has gone soft or the frame has gone out of square, the whole frame comes out. Either way a sill pan goes in, the gaps get low-expansion foam, and only one opening is ever open at a time. Bedroom egress is checked."
+ ],
+ "permitHeading": "Permits and incentives",
+ "permit": "Window replacement usually calls for a building permit, and the building department sets what it requires. Berlin falls under the Massachusetts stretch energy code. The federal window tax credit ended for work completed after December 31, 2025. Mass Save lists $75 per window in 2026 when single-pane windows are replaced with ENERGY STAR Most Efficient models after a Home Energy Assessment. Check masssave.com for current terms. National Grid is the electric provider in Berlin and Eversource the gas provider.",
+ "nearbyHeading": "Windows we have installed nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 26 miles east of Berlin, we installed replacement windows and a bay window alongside new vinyl siding and custom PVC trim."
+ },
+ "faqs": [
+  {
+   "q": "Why is there fog between the panes?",
+   "a": "The seal has failed. The glass cannot be cleaned from the inside, so the unit should be replaced."
+  },
+  {
+   "q": "Insert or full-frame?",
+   "a": "It depends on the sill and frame. If both are sound, an insert saves your interior trim."
+  },
+  {
+   "q": "Can I still get a federal credit?",
+   "a": "No. It covered improvements through December 31, 2025."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040, B25034); 780 CMR Table 301.2(2); Mass. DOER energy code list; irs.gov; masssave.com; our project records.",
+ "service": "windows",
+ "city": "berlin"
+}

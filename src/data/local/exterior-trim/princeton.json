@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "princeton",
+ "meta": "Exterior trim in Princeton, MA: fascia, soffit, corner boards and casings rebuilt in PVC or wood where snow and 50 inches of rain test them.",
+ "answer": "Maia Construction rebuilds exterior trim on Princeton homes: fascia, soffit, corner boards and casings, in cellular PVC where water sits and wood where the house calls for it. We open the trim before we price it, because rot hides under paint. The estimate is written and free.",
+ "housesHeading": "Snow, rain and the roof edge",
+ "houses": [
+  "Trim fails where water collects, and Princeton collects a lot of it. The climate record shows 50 inches of precipitation a year, and the state building code sets a ground snow load of 50 psf for the town. Snow sits on the roof, melts from the warm side and refreezes at the cold eave. That is how an ice dam forms, and it pushes water behind the fascia and up into the soffit.",
+  "The signs show from the ground: paint peeling in a line under the gutter, a soffit panel that sags or stains, a fascia board that has gone soft where a gutter bracket enters it. At corners, the bottom of a corner board stands in splash and snow and is often the first piece to rot. A window sill that holds water, or is not pitched away from the wall, rots the casing below it.",
+  "The same snow figure is why we ask about the roof edge. A flat-roof snow load of 35 psf applies to some porch and dormer roofs, and their trim carries the drip of that melt. We check the gutters, soffit vents and roofline together, so we fix the cause and not only the board."
+ ],
+ "materialHeading": "PVC where it is wet, wood where it belongs",
+ "material": [
+  "Cellular PVC takes the wet spots: fascia behind a gutter, corner-board bottoms, sills, anything near the ground. Wood stays on a house that needs the old profile, and custom shapes are matched or cut on site. Soffit venting is matched to the attic so the roof can dry from below."
+ ],
+ "permitHeading": "Permit and historic review",
+ "permit": "Like-for-like trim repair is generally ordinary repair, and the town's building department decides whether a permit applies. Princeton has no local historic districts, so no commission reviews the look of your trim, though five National Register districts exist in the town. A National Register listing by itself does not restrict what a private owner does with private money.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 37 miles east of Princeton, a Palladian window needed a curved casing nobody sells. We templated the arch on site, cut it in PVC and fitted it before the siding went on around it. It shows our trim work, not a Princeton house."
+ },
+ "faqs": [
+  {
+   "q": "What causes the stains under my soffit?",
+   "a": "Usually water from the roof edge, often an ice dam or a gutter that has backed up. We find where it enters before we replace the board."
+  },
+  {
+   "q": "Is PVC trim worth it?",
+   "a": "Where water sits, yes: it does not rot. On a period profile that PVC cannot copy, wood is the better fit."
+  },
+  {
+   "q": "Do you replace gutters too?",
+   "a": "We re-hang the gutter on the new fascia. If the gutter itself is failing, we tell you before we start."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; 780 CMR 10th ed., Table 301.2(2); MassGIS historic layers; National Park Service, National Register FAQ; our project records."
+}

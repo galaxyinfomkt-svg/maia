@@ -1,0 +1,38 @@
+{
+ "meta": "Window replacement in Hopedale, MA: insert or full-frame, oil-heated houses, 2026 Mass Save terms, and the lapsed federal credit. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Hopedale, measuring each opening at three points and flashing every new unit with a sill pan. You get a written price per opening and the glass is chosen for the direction each wall faces.",
+ "housesHeading": "Why oil-heated houses care about glass",
+ "houses": [
+  "The Census counts 1,430 of Hopedale's 2,194 occupied homes as heated with oil, which is 65%. For those households every cold night is paid in deliveries, and a leaky window is a direct cost. Better glass and a tight frame matter more here than in a town heated by cheaper fuel.",
+  "Windows from the 1990s are another frequent target: the double-pane seal fails, fog appears between the panes, and the unit stops insulating. Each opening gets its own measurements before we say how it will be done.",
+  "Where old sash weights still hang in the wall, they come out and the pockets behind them are filled with insulation. Work goes one opening at a time so the house stays shut up."
+ ],
+ "materialHeading": "Glass choice and rebates",
+ "material": [
+  "Low-e coating is chosen per elevation: more heat gain on the north, less on the south. Marvin and Pella appear in our job photos, and the model you pick is named in the written scope. We also check that each bedroom opening is still big enough to climb out of."
+ ],
+ "permitHeading": "Rebates and permits",
+ "permit": "The power lines here belong to National Grid and the gas mains to Eversource, and both sponsor Mass Save. Its 2026 rebate is $75 a window, paid only if the old units are single-pane, the new ones are ENERGY STAR Most Efficient, and a Home Energy Assessment came first; confirm the terms at masssave.com. The federal credit covered work finished by December 31, 2025, so it is gone for this year. A building permit is needed for the swap, and we file it as the contractor.",
+ "nearbyHeading": "Window work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Hopedale job. In Woburn, 31 miles northeast, a ranch got replacement windows and a bay window alongside new siding."
+ },
+ "faqs": [
+  {
+   "q": "When do you take the whole frame out?",
+   "a": "When the sill has gone soft or the opening has racked. A sound frame lets us slip a new unit inside and keep your interior casing."
+  },
+  {
+   "q": "There is moisture between the panes of one window. Is that urgent?",
+   "a": "It is not an emergency, but the insulating seal is gone and that unit now leaks heat. It can wait for the next scheduled job."
+  },
+  {
+   "q": "Is any federal money left for windows?",
+   "a": "Not for installs this year. Mass Save is the remaining program, with the conditions listed above."
+  }
+ ],
+ "service": "windows",
+ "city": "hopedale",
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); 780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020; MACRIS via MassGIS; Mass. DOER; our project records."
+}

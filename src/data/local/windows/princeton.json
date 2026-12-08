@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "princeton",
+ "meta": "Window replacement in Princeton, MA: oil-heated homes, old sash-weight openings, 2026 Mass Save terms and the municipal light plant. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Princeton homes, measuring each opening separately and setting every new unit on a flashed sill pan. Glass is chosen wall by wall, and the written price is per opening.",
+ "housesHeading": "Old openings and oil-heated houses",
+ "houses": [
+  "The Census puts 29% of Princeton's homes before 1940, and the windows in them are often original wood double-hungs on ropes and iron weights. Each side of the frame hides an empty cavity for those weights. An insert dropped in without filling them leaves a cold gap beside every sash, so we take the weights out and insulate the cavities.",
+  "Old frames are seldom square, so each opening is measured at three points and the unit ordered to the tightest figure, leaving an even gap that can be sealed. A soft sill or a racked frame will never let an insert close right, and then we quote a full-frame replacement instead. On a 1990s house, double-pane units fog when the seals fail, and those are a straightforward swap.",
+  "Heat matters here. Of the 1,330 occupied homes counted, 943 heat with oil, which is 71%. Oil is delivered by the gallon, so heat leaking through an old window is paid for twice. Bedroom egress is checked on every opening before we order."
+ ],
+ "materialHeading": "Glass, and the Marvin or Pella question",
+ "material": [
+  "For most walls, a good double-pane unit with a low-e coating and careful sealing around the frame is enough. A triple-pane unit can make sense on a north or west wall that takes the wind. We have installed Marvin and Pella windows, and the written quote shows what each offers."
+ ],
+ "permitHeading": "Rebates, the light plant and the permit",
+ "permit": "Princeton's electricity comes from the Princeton Municipal Light Department. Mass Save is sponsored by National Grid and Eversource, and towns on a municipal light plant are not covered on the electric side, so ask before assuming a rebate applies. As of 2026 the program lists $75 per window, and only when single-pane windows are replaced with ENERGY STAR Most Efficient models after a Home Energy Assessment; masssave.com has current terms. The federal credit ran only through December 31, 2025. Pulling sashes from a house built before 1978 triggers lead-safe rules. Princeton adopted the stretch energy code on July 1, 2020, and a window replacement generally needs a permit.",
+ "nearbyHeading": "Window work we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window work is in Woburn, 37 miles east: replacement windows and a bay on a full exterior job. It shows the install, not a Princeton house."
+ },
+ "faqs": [
+  {
+   "q": "Insert or full-frame?",
+   "a": "Insert keeps your interior trim when the frame and sill are sound. Full-frame is for a soft sill or an out-of-square frame."
+  },
+  {
+   "q": "Do you leave openings unsecured?",
+   "a": "No. One opening is closed before the next is opened."
+  },
+  {
+   "q": "Are there rebates?",
+   "a": "The federal credit has ended. Mass Save may not reach homes on the municipal light plant, so check first."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; Mass. DOER adoption list; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule."
+}

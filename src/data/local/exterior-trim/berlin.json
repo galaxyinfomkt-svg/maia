@@ -1,0 +1,38 @@
+{
+ "meta": "Exterior trim in Berlin, MA: fascia, soffit, corner boards and porches rebuilt in cellular PVC or wood, built for 50 psf snow. HIC #204634.",
+ "answer": "Maia Construction rebuilds exterior trim in Berlin: fascia, soffit, corner boards, casings and porch parts. Where water sits, we use cellular PVC. Where the house calls for wood, we use primed wood. The estimate is written and costs nothing.",
+ "housesHeading": "Where snow and ice find the trim",
+ "houses": [
+  "Trim is where most exterior rot starts. In Berlin the state code sets the ground snow load at 50 psf and designs a flat roof for 35 psf. That snow sits on roof edges for weeks, melts, and refreezes at the eave.",
+  "Ice dams push water behind the fascia and into the soffit. The first sign is usually paint peeling in a line under the gutter, or a soffit panel that sags. The town also gets 48 inches of precipitation a year, so a sill that holds water or a corner board that touches the ground does not last.",
+  "Five nights a year fall at or below zero, and every one of them makes wet wood and wet caulk work harder. We open a section before we price it, because painted-over trim hides how far the damage runs into the rafter tails."
+ ],
+ "materialHeading": "PVC or wood on Berlin houses",
+ "material": [
+  "We put cellular PVC at the low points that stay wet: the foot of a corner board, a sill, the fascia hiding behind a gutter. Every sill gets a pitch away from the wall. New soffit venting is sized to the attic, which keeps the roof edge cold and gives ice less to grow on. Wood stays on the house where its looks matter, and a profile you cannot buy is cut to match on site."
+ ],
+ "permitHeading": "Trim and permits",
+ "permit": "Like-for-like trim repair is often an ordinary repair, and the town's building department decides whether a permit applies. A larger rebuild, such as a porch, can need one. We file it as the contractor.",
+ "nearbyHeading": "A trim and porch job",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 12 miles southwest of Berlin, we replaced worn cedar with vinyl and rebuilt the front porch on a Dutch Colonial, with new white trim. The photographs show the finished porch and trim."
+ },
+ "faqs": [
+  {
+   "q": "Why is there a line of peeling paint under my gutter?",
+   "a": "Often meltwater from an ice dam is getting behind the fascia. It should be opened and checked."
+  },
+  {
+   "q": "Do you replace trim without replacing siding?",
+   "a": "Yes. Trim can be repaired first and the siding left alone."
+  },
+  {
+   "q": "Is PVC trim right for every house?",
+   "a": "No. It suits places where water sits. Wood can be the better choice where the house calls for its look."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS climate normals 1991-2020; our project records.",
+ "service": "exterior-trim",
+ "city": "berlin"
+}

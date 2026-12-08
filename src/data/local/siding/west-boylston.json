@@ -1,0 +1,38 @@
+{
+ "meta": "Vinyl siding in West Boylston, MA: panels for 1960s houses, wind rating at 117 mph, insulated or standard. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding in West Boylston from our shop in Charlton, 22 road miles away. We choose between insulated and standard panels wall by wall, hang them loose over drainable housewrap, and write the price down at no charge.",
+ "housesHeading": "Vinyl for a town of 1960s houses",
+ "houses": [
+  "The Census puts the typical West Boylston house at 1967, so the vinyl question here is usually about a house in its second or third round of siding. After decades of sun, older panels go chalky and brittle, and one that has lost its give cracks when a ladder touches it. That is a different problem from a panel that has only faded.",
+  "Vinyl is hung, not nailed tight. A panel can change length by about a quarter inch between a January night and a July afternoon, so the nails sit centered in their slots and the panel is left free to slide. Siding pinned snug buckles in summer.",
+  "State code sets West Boylston's design wind speed at 117 mph. A panel on an open gable end takes that load first, so we check the maker's published wind rating against the figure and fasten every course at the spacing that rating assumes."
+ ],
+ "materialHeading": "Insulated or standard panel",
+ "material": [
+  "Insulated vinyl has a foam backer. It makes a stiffer panel and a slightly warmer wall, and it pays back most on an older wall with little insulation in it. On a house with a ranch or split-level wall that is already insulated, standard panel in a heavier gauge is often the better spend. We decide per elevation after looking at the wall once the old siding is off, and the written scope names the product."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Plan on a building permit for new siding; the town's building department decides whether a given job needs one, and the contractor should file it. We file it as the contractor, with our HIC registration on the application. Any residential job over $1,000 also needs a written contract with start and completion dates and a payment schedule.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "We have not yet photographed a West Boylston job for the site. The nearest vinyl project with pictures is 7 miles south in Worcester, a Dutch Colonial that went from worn cedar to blue-grey vinyl with white trim. It shows the finished look of vinyl on an older house, not a West Boylston wall."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if my vinyl is worn out or only dirty?",
+   "a": "Wash a small patch first. If the color is still chalky and the panel flexes stiffly or cracks when pressed on a cold day, the vinyl itself has aged."
+  },
+  {
+   "q": "Is insulated vinyl worth it on my house?",
+   "a": "It depends on the wall. It helps most where the wall holds little insulation, and less where the house was built with a full cavity of it."
+  },
+  {
+   "q": "Does vinyl get a permit here?",
+   "a": "Siding replacement generally does. The town's building department makes the call, and we handle the filing."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 142A; our project records.",
+ "service": "siding",
+ "city": "west-boylston"
+}

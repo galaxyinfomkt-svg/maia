@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "milford",
+ "meta": "Window replacement in Milford, MA: insert or full-frame, glass chosen by wall direction, and the 2026 Mass Save and federal credit facts.",
+ "answer": "Maia Construction replaces windows in Milford homes, measuring every opening at three points and flashing each unit with a sill pan. We quote a written price per opening and close one before opening the next.",
+ "housesHeading": "Openings, one at a time",
+ "houses": [
+  "Milford's windows come from several eras. Eleven percent of the town's homes date to the 1990s, when double-pane units became standard, and those units are now old enough for their seals to fail. A sash that has gone cloudy between the panes is worn out, and no cleaning will clear it.",
+  "On the older wood frames, a tape measure comes out three times per opening, once at the top, middle and bottom, and the smallest reading sets the order size. When the frame and sill are still sound, an insert slides into the existing frame and the inside trim stays untouched. Where the sill has gone soft or the frame has racked, we price a full-frame unit, which means opening the wall around it.",
+  "Houses with original sash often have weight pockets beside the frame. Once the cords are gone, those cavities get insulation. Every bedroom window is also checked against the egress rule before anything is ordered, because a smaller replacement can break it, and an opening is closed in before the next one is opened."
+ ],
+ "materialHeading": "Glass and heat",
+ "material": [
+  "Of Milford's 11,234 occupied homes, the Census counts 5,403 heated with utility gas, 3,921 with oil and 1,409 with electricity. A house that burns oil or runs on electric heat pays more for every lost degree than a gas house does, so better glass pays back faster there. We choose the glass coating wall by wall, according to which way each one faces."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "National Grid delivers Milford's electricity and Eversource its gas, and both sponsor Mass Save. This year the program lists a $75 rebate per window, but only when single-pane windows come out and ENERGY STAR Most Efficient models go in, and only after a Home Energy Assessment has counted the old ones; check masssave.com for current terms. The federal tax credit covered work finished by December 31, 2025, so a 2026 install does not qualify. Window replacement generally needs a building permit, which we file, and the building department decides what applies to your address.",
+ "nearbyHeading": "A window job we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window work is in Woburn, 30 miles northeast of Milford: a ranch with replacement windows and a bay window."
+ },
+ "faqs": [
+  {
+   "q": "Insert or full-frame?",
+   "a": "Insert when the frame and sill are sound, full-frame when the sill is soft or the frame is out of square."
+  },
+  {
+   "q": "Is there a rebate?",
+   "a": "Mass Save lists $75 per window under narrow terms in 2026. The federal credit has ended."
+  },
+  {
+   "q": "Will you check bedroom egress?",
+   "a": "Yes, on every bedroom before ordering."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08)."
+}

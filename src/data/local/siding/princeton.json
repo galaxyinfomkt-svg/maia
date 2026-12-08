@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "princeton",
+ "meta": "Vinyl siding in Princeton, MA: what 1970s and 1980s houses need from a vinyl wall, and how it is hung. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Princeton houses, insulated or standard, behind which go drainable housewrap and flashing at every opening. The shop is in Charlton, and the written estimate is free. The panel is chosen for a hilltop wall that sees wind and hard cold.",
+ "housesHeading": "A hilltop town of 1970s and 1980s houses",
+ "houses": [
+  "The typical Princeton home was built in 1975 according to the Census, and 23% of the town's homes date to the 1980s, with another 17% from the 1970s. Vinyl was the common siding of those decades, so a house from this era often still wears its first panels, faded unevenly between sunny and shaded walls and loose where the lock has let go.",
+  "Slotted nail holes let each panel slide as the weather changes, and a panel driven tight against the wall will buckle on the first warm day.",
+  "Wind sets the nailing. The state building code gives Princeton a design wind speed of 116 mph, and a gable end on an open hill takes it full on. We check the published wind rating of the proposed panel and fasten every course at the spacing the maker requires."
+ ],
+ "materialHeading": "Insulated or standard vinyl on a Princeton wall",
+ "material": [
+  "On a 1970s house the walls may hold less insulation than a newer one, and that is where the foam-backed panel earns its cost: the backer makes the panel stiffer and the wall a little warmer, and the stiffness shows on long walls where standard panel waves. On a well-insulated wall, a standard panel in a heavy gauge is a sound choice. We show both in the written scope."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Residential re-siding generally needs a building permit, and Princeton's building department decides what applies to a given house. The contractor files it. The contract is written, with the material spec and a set rate for hidden damage.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "We have not yet photographed a Princeton job for the site. The nearest vinyl project with pictures is 13 miles south in Worcester, a Dutch Colonial that went from worn cedar to blue-grey vinyl with white trim. It shows the finished wall and trim, not the Princeton wind or the hilltop."
+ },
+ "faqs": [
+  {
+   "q": "How long does vinyl last on a house like mine?",
+   "a": "There is no fixed number, so judge the panel itself. On a cold morning, press a thumbnail into a sun-baked panel; if it cracks instead of flexing, it has gone brittle."
+  },
+  {
+   "q": "Do the panels have to be white or tan?",
+   "a": "No. Vinyl comes in a wide range of colours, and darker colours are made for the purpose now. We bring sample panels to the wall so you see them in your own light."
+  },
+  {
+   "q": "Will new vinyl make the house louder in the wind?",
+   "a": "A panel hung loose on slotted holes can rattle if it is nailed wrong. Properly hung vinyl is quiet, and foam-backed panels are quieter still."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed., Table 301.2(2); our project records."
+}

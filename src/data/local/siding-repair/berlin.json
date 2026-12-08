@@ -1,0 +1,35 @@
+{
+ "meta": "Siding repair in Berlin, MA: loose panels, holes, leaks and storm damage, found at the cause and matched from a hidden wall. HIC #204634.",
+ "answer": "Siding repair in Berlin starts with finding the cause. A stain inside is often a flashing failure a few feet from where it shows, and a loose panel often means nails set too tight. Matching panels come from a hidden side of the house, and we tell you when a repair has stopped making sense.",
+ "housesHeading": "What winter does to a damaged panel",
+ "houses": [
+  "Berlin sees an average of 136 frost nights a year, and 29 days when the temperature never rises above freezing. Vinyl turns brittle in that cold, so a crack that began small in a summer mower strike can run in January. Loose panels also lift in wind and rattle, which is usually how a repair job begins.",
+  "The repair itself is rarely the hard part. The cause is. A wet stain on a ceiling is often water entering at a window or a roof edge, not through the siding itself. We trace the water, correct the flashing or joint, and only then replace the panel, because new siding over a leak just hides it.",
+  "Matching is the second problem. Sun-faded siding never matches new stock, and older vinyl profiles are sometimes discontinued. So we lift sound panels from an elevation nobody sees, such as the back wall, and use the new ones there."
+ ],
+ "materialHeading": "When a repair is the wrong answer",
+ "material": [
+  "Once rot has gone far enough, replacement is the better spend, and we say so plainly. We also photograph the damage and the repair, which helps with an insurance claim after a storm."
+ ],
+ "permitHeading": "Do small repairs need a permit?",
+ "permit": "Small ordinary repairs can be exempt from a building permit, and Berlin's building department decides. Replacing a few panels usually is not a permit job. If painted surfaces are disturbed on a house built before 1978, federal lead-safe rules apply, so ask in writing how it will be handled.",
+ "nearbyHeading": "Photographs for this service",
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you fix one panel?",
+   "a": "Yes, if a spare or a hidden wall can supply a match. If the profile is discontinued, we say so before we start."
+  },
+  {
+   "q": "A ceiling stain appeared after rain. Is it the siding?",
+   "a": "Often it is flashing at a window, a roof edge or a penetration, so we find the entry point first."
+  },
+  {
+   "q": "Will insurance cover storm damage?",
+   "a": "That is your insurer's decision. We document the damage with photographs for the claim."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS climate normals 1991-2020; EPA RRP rule (40 CFR 745); our project records.",
+ "service": "siding-repair",
+ "city": "berlin"
+}

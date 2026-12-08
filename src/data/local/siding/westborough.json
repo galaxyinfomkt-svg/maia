@@ -1,0 +1,38 @@
+{
+ "meta": "Vinyl siding in Westborough, MA: insulated or standard panels, hung to move with the weather, on houses where 57% predate 1980. HIC #204634.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding in Westborough, MA, over drainable housewrap taped at the seams, with flashing at every opening. The estimate is free and in writing, and our own crew does the work.",
+ "housesHeading": "Westborough's typical house is a 1976 house",
+ "houses": [
+  "According to the Census, the typical Westborough home was built in 1976, and 57% of the town's homes went up before 1980. A wall that old has often carried vinyl, aluminum or painted wood for a few decades, and vinyl from that period can be brittle by now. Test it on a cold day by pressing a fingernail into a panel on the south wall; a crack means the panel is spent.",
+  "The 1970s alone produced 17% of the town's homes. Walls framed in that decade can have thin insulation by current standards, and that is the situation where a foam-backed vinyl panel pays for itself.",
+  "How the panel is hung matters as much as which panel it is. Heat and cold stretch and shrink vinyl, so each panel needs room to slide. We drive nails in the middle of the slot and leave the head proud of the panel. A wavy wall is usually a fastening problem."
+ ],
+ "materialHeading": "Insulated or standard vinyl here",
+ "material": [
+  "Where a 1960s or 1970s wall has thin insulation behind it, we lean toward insulated vinyl: a stiffer panel and a warmer wall for a modest step up. Where the cavity is already full, or the job is a small gable or dormer, standard panel is sound and the savings go into flashing. Under either one sits drainable wrap with taped seams, plus a kick-out where a roof edge ends against a wall."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Plan on a building permit for a vinyl re-siding job, and let the contractor file it. The application goes to the building department under our HIC registration, #204634. State law adds a written contract once a home job passes $1,000: dates for start and finish, a payment schedule, and a deposit limited to a third of the price, except where special-order material costs more.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Our site has no photographed Westborough job so far. For vinyl, the closest set of pictures is in Hudson, 9 miles north: olive-green siding across a whole gambrel-roof house."
+ },
+ "faqs": [
+  {
+   "q": "Is insulated vinyl worth it on an older Westborough house?",
+   "a": "It tends to be worth the most on a wall with little insulation behind it. On a wall that is already well insulated, the main gain is a stiffer, flatter panel."
+  },
+  {
+   "q": "Why does my vinyl wave in the afternoon sun?",
+   "a": "Usually the nails are driven tight and the panel cannot slide as it warms. Re-hanging it loose in the slot often cures the wave."
+  },
+  {
+   "q": "Do you handle the permit?",
+   "a": "Yes, as the contractor. The written estimate shows the scope and costs nothing."
+  }
+ ],
+ "service": "siding",
+ "city": "westborough",
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; M.G.L. c. 142A; our project records."
+}

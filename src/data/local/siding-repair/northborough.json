@@ -1,0 +1,29 @@
+{
+ "service": "siding-repair",
+ "city": "northborough",
+ "meta": "Siding repair in Northborough, MA: loose panels, holes, leaks and storm damage, and how we match old siding. HIC #204634. Written estimate.",
+ "answer": "Maia Construction repairs siding in Northborough by finding the cause first, then replacing only what has failed. Matching panels are borrowed from a hidden wall so new ones go where nobody looks. If the damage has gone too far, we say so and show you why.",
+ "housesHeading": "Freeze and thaw does the damage",
+ "houses": [
+  "Northborough sees an average of 139 frost nights a year, and 27 days in a year when the temperature never climbs above freezing. Cold like that makes siding repair a seasonal story. A panel that has been loose since summer is torn off by a January gust, and a crack that took in a little water in November is a split in the sheathing by March.",
+  "Most repair calls start with a symptom, not a cause. A stain on a ceiling inside is often a flashing failure a few feet away, where water runs down the wall and comes out somewhere else. A hole is easy to see; the path the water took to the wall below it is not. We follow the stain back before we price the patch.",
+  "Brittle vinyl on the sunny side will crack again beside a new panel. When a repair is going to look like a repair, or fail again in a season, we say so plainly."
+ ],
+ "materialHeading": "Matching what you have",
+ "material": [
+  "Faded siding never matches new stock, so we take matching panels from an elevation nobody sees, such as the back of a garage or the side of a shed dormer, and put the new ones in their place. If the profile has been discontinued, that borrowing is the only way to a close match. Photos of the damage and the repair are kept for an insurance claim, and we write the estimate in terms an adjuster can follow."
+ ],
+ "permitHeading": "Repairs and permits",
+ "permit": "A small, like-for-like repair is generally an ordinary repair that can be exempt from a permit, but the town's building department decides, and a larger area of replacement may need one. We ask before we start, and file the permit ourselves when one applies.",
+ "nearbyHeading": "A nearby job",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "We have not photographed a repair in Northborough, and and the photographed jobs near town do not show siding repair. The nearest is 5 miles east in Marlborough, new fiber-cement siding on a carriage house. It shows our finish work, not a repair."
+ },
+ "faqs": [
+  {"q": "A panel blew off in the wind. Is that an emergency?", "a": "The wall is open to rain and animals, so it is worth covering it right away. We can then reattach or replace the panel once the wall is dry."},
+  {"q": "Can you fix a hole from a hailstone or a branch?", "a": "Yes. A small hole is a panel swap. We check the sheathing behind it before the new panel goes on."},
+  {"q": "How do I know a repair will not be enough?", "a": "If the sheathing is soft, if several panels are brittle, or if the stain returns after a repair, replacement is the better spend."}
+ ],
+ "sources": "NOAA RCC-ACIS, 1991-2020 averages; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "princeton",
+ "meta": "Fiber-cement siding in Princeton, MA: HardiePlank installation on flat walls, clearances, joints and paint, for homes valued around $520,500.",
+ "answer": "Maia Construction installs James Hardie HardiePlank fiber-cement siding in Princeton, cut with dust control, flashed at every butt joint and kept clear of roofs and grade. It looks like painted wood and does not rot. The estimate is written and free.",
+ "housesHeading": "A wall worth building to last",
+ "houses": [
+  "The Census puts the median home value in Princeton at $520,500. At that value, the argument for fiber cement is simple: a house this valuable should be clad in something that does not rot, does not burn and holds paint for a long time. Fiber cement is a board, and the board is heavy. It asks more of the wall and the crew than vinyl does.",
+  "That weight shows up on site. The wall has to be flat, because fiber cement shows every dip in low sun, so we check the wall for plane before the first course goes up. Boards are kept clear of roofs, decks and the ground, gapped and flashed behind every butt joint, and the cut edges are sealed. We blind-nail where the profile permits.",
+  "The Census puts 11% of Princeton's homes in the 2000s and only 3% in the two decades after, so most walls we see were built before fiber cement was common. An older wall often needs sheathing repair and shimming before the boards can go on."
+ ],
+ "materialHeading": "ColorPlus or primed, and the Hardie warranty",
+ "material": [
+  "James Hardie boards come factory-finished in ColorPlus or primed for field paint. Factory finish saves a painting step; primed boards let you pick any colour. The manufacturer's warranty depends on installing the board to the maker's spec, which is why clearances and fastening are not shortcuts we take."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A re-side in fiber cement needs the same building permit as any siding job, and the town's building department decides what applies. We file it as the contractor. Cutting fiber cement makes fine dust, and we control it on site.",
+ "nearbyHeading": "Fiber cement we have installed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 18 miles southeast, we put HardiePlank on a new carriage house. It shows how we handle the board, but it is a new outbuilding, not a Princeton home."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement the same as Hardie?",
+   "a": "James Hardie is the brand we have installed. Fiber cement is the material, and HardiePlank is Hardie's lap board."
+  },
+  {
+   "q": "Does it need painting?",
+   "a": "Primed boards do. ColorPlus boards arrive factory-finished."
+  },
+  {
+   "q": "Is it heavier than vinyl?",
+   "a": "Yes, and the wall has to be flat to carry it well."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25077 value as given in our fact sheet); our project records."
+}

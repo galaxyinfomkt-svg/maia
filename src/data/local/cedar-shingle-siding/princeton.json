@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "princeton",
+ "meta": "Cedar shingle siding in Princeton, MA: hand-coursed shingles and rainscreen on a 1,142-foot hilltop, repair, weaving and weathering. Free written estimate.",
+ "answer": "Maia Construction installs and repairs cedar shingle walls in Princeton, hand-coursed with stainless nails over a breathable layer so the backs can dry. We can weave single shingles into an old wall. The estimate is written and costs nothing.",
+ "housesHeading": "A cedar wall on a high, damp hill",
+ "houses": [
+  "Princeton stands at 1,142 feet above sea level and 47 miles from the coast, and that sets how a shingle wall behaves. Cool damp air holds in the lee of the hill, and a wall that stays wet grows moss and loses its finish early. Shingles need to dry from the back as well as the face, which is why we hang them on a rainscreen or breathable underlayment, with the first course held clear of grade.",
+  "Cedar changes with the weather. New shingles are pale and go from honey to grey over a season or two, so a patch set into an old wall stands out at first. Where a repair is needed we work single shingles into the course.",
+  "Coursing is done by hand, with every joint staggered from the course beneath and two corrosion-proof nails in each shingle. Plain steel bleeds black down the wall."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Red or white cedar both work. Natural shingles weather with the house, while pre-finished ones arrive stained and cut down on the first coat. A shingle wall is not the right choice everywhere: on a very exposed gable, the exposure left to the weather needs to be matched to the house."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A re-side in cedar needs the same building permit as any other siding, and Princeton's building department decides what applies. The contractor files it. A simple repair that works in a few shingles can fall under ordinary repair, which the town may exempt.",
+ "nearbyHeading": "Cedar we have laid",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar is in Reading, 39 miles east of Princeton: western red cedar shingles coursed by hand on a gambrel-roofed addition with new white trim and corner boards. It shows the coursing, not Princeton's weather."
+ },
+ "faqs": [
+  {
+   "q": "Will new cedar match my old shingles?",
+   "a": "Not at first, because new cedar is lighter and needs a season or two."
+  },
+  {
+   "q": "Can you replace a few shingles?",
+   "a": "Yes, without opening the whole course."
+  },
+  {
+   "q": "What is wrong with plain steel nails?",
+   "a": "They rust and stain the cedar. Stainless or hot-dipped nails do not."
+  }
+ ],
+ "sources": "Elevation and coast distance from the town fact sheet; our project records."
+}

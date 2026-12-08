@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "blackstone",
+ "meta": "Clapboard siding in Blackstone, MA: wood, fiber cement or vinyl clapboard on Greek Revival and Colonial Revival houses, and the trim that frames it.",
+ "answer": "The word clapboard names a profile and not a material, so the boards can be primed wood, fiber cement or vinyl. On older Blackstone houses we copy the existing exposure, set the courses to land evenly at window heads, and fix the trim instead of hiding it.",
+ "housesHeading": "Blackstone's historic inventory is mostly clapboard houses",
+ "houses": [
+  "The Massachusetts Historical Commission's inventory lists 479 buildings in Blackstone. Of those, 339 date to the 1800s and 15 to before 1800. The styles recorded most often are Greek Revival (172) and Colonial Revival (69), and both were built to wear a narrow-exposure board.",
+  "On houses like those, the board exposure is part of the face of the building. A wider-reveal board looks wrong next to the original, so we measure what is there and match it on partial walls. We also lay the courses out so they meet window heads evenly, which is the detail an eye notices from the street.",
+  "Trim finishes the picture. Corner boards, casings and the water table get repaired before any board goes up; aluminum wrap would only conceal rot, and a new board against a soft corner will not last."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar gives the truest look and is primed on the back before it is nailed. Fiber cement lap reads as painted wood and will not rot, though it weighs more. Vinyl clapboard asks the least upkeep and suits a plainer house. The choice depends on how much the house's age and style are worth protecting, and we show the samples against the actual wall."
+ ],
+ "permitHeading": "Historic districts and the permit",
+ "permit": "Blackstone has five National Register districts and no local historic district on record. Listing on the National Register places no limit on what a private owner does with private money. A local historic district does, and inside one a change visible from the street can need a commission certificate before work begins. We check the address against the town's records, and we file the building permit as the contractor.",
+ "nearbyHeading": "Clapboard-style work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "No clapboard house in Blackstone has been photographed. The Woburn ranch, 38 miles northeast, shows our trim detailing around lap siding, but it is a ranch and not a Greek Revival, so it shows the finish and not the period."
+ },
+ "faqs": [
+  {
+   "q": "Can you match my old wood clapboard exactly?",
+   "a": "We take the reveal and profile off your wall and copy both. If a board no longer exists on the market, we tell you."
+  },
+  {
+   "q": "Does a National Register listing stop me from re-siding?",
+   "a": "On its own it does not. The limits come from a local historic district."
+  },
+  {
+   "q": "Wood or fiber cement for an old house?",
+   "a": "Choose wood when the house has to look original, and fiber cement when you want the painted look with no rot."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; National Park Service National Register FAQ; M.G.L. c. 40C; our project records."
+}

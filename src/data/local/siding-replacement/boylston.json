@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "boylston",
+ "meta": "Siding replacement in Boylston, MA: when a tear-off beats another repair, what lies under old siding, and how hidden damage is priced. HIC #204634.",
+ "answer": "When Boylston siding has reached the end of its life, we take every layer off down to the sheathing, repair what is behind it and re-clad the wall. Hidden damage is priced at a rate agreed in writing before work starts, so a surprise is not an open-ended bill.",
+ "housesHeading": "What a tear-off finds on Boylston houses",
+ "houses": [
+  "The Census counts 30% of Boylston's homes as built before 1960, and 10% before 1940. Those older walls are where a tear-off matters most, because old siding is often fastened over earlier siding, sometimes two layers deep. Painted wood that no longer holds paint, brittle vinyl and aluminum that has dented and faded are the usual reasons a first cladding is at its end.",
+  "The tear-off is also where the decision gets made. Sheathing, sills and band joists are inspected as the old layers come off, and anything soft is repaired, photographed and priced at the rate in the written scope. Covering over old siding is rarely recommended, because it buries any damage and adds weight to a wall that may already be wet.",
+  "Mid-century houses can have asbestos-cement shingles under a later layer. Removal and disposal of that material are regulated by MassDEP, so if we find it we stop and tell you, and the next step is agreed in writing before anyone touches it."
+ ],
+ "materialHeading": "Choosing the new cladding",
+ "material": [
+  "Once the wall is bare, any material is on the table: vinyl, fiber cement, cedar or a clapboard profile. The wall itself decides part of it. A wall that has dried out and been repaired can take almost anything, while one with a history of moisture needs a drainable wrap and careful flashing whichever material goes on."
+ ],
+ "permitHeading": "Permit and contract for a full replacement",
+ "permit": "A full replacement is a permit job, filed by the contractor with the town. Houses older than 1978 raise EPA lead-safe questions whenever old paint is disturbed, and a tear-off disturbs plenty, so get the plan for it in writing. State law caps the deposit at one-third of the price, unless special-order materials cost more, and requires the contract to show dates and a payment schedule.",
+ "nearbyHeading": "A tear-off you can look at",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "We have not yet photographed a Boylston tear-off. The closest is in Worcester, 11 miles southwest: worn cedar shingles on a Dutch Colonial replaced with blue-grey vinyl and a rebuilt front porch. The pictures show the before and the after of the wall."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "Seldom a good idea. It buries rot, adds load and keeps the old layer's problems."
+  },
+  {
+   "q": "What if you find rot behind the siding?",
+   "a": "You see photographs first, and the repair is charged at the rate already written into your scope."
+  },
+  {
+   "q": "Will the tear-off make a mess of my yard?",
+   "a": "A container sits on site, beds and walkways are covered, and the yard is swept for nails before the crew leaves."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); MassDEP 310 CMR 7.15; M.G.L. c. 142A; EPA RRP rule (40 CFR 745); our project records."
+}

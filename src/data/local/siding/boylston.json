@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "boylston",
+ "meta": "Vinyl siding in Boylston, MA: insulated or standard panels for 1970s houses with oil heat, hung to move. HIC #204634. Free written estimate.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding in Boylston over a drainable housewrap, with flashing at every opening. The shop is in Charlton, 26 road miles away, and you receive a written estimate at no cost.",
+ "housesHeading": "Boylston's 1970s houses and their first siding",
+ "houses": [
+  "The Census puts the typical Boylston home at 1977, and 19% of the town's homes date from the 1970s, the largest single decade after the 1950s. A house of that age is often wearing its first vinyl or an early aluminum, and panels from that era have had decades of sun on the south wall. They tend to be chalky, faded and a little brittle.",
+  "Walls from the late 1970s are often flat and plumb, which suits vinyl, because a panel needs a true wall for its locks to seat along the course.",
+  "Vinyl has to be left free to slide. Heat and cold change the length of a panel, so each nail sits mid-slot and stops short of gripping it. A panel pinned hard will ripple once the weather turns warm, which is the failure that follows a rushed install."
+ ],
+ "materialHeading": "Insulated or standard vinyl for a late-1970s wall",
+ "material": [
+  "A foam backing makes insulated vinyl stiffer and takes a little chill off the wall, and the gain is biggest where the wall holds little insulation. For a Boylston house from the 1970s that has never had its walls opened up, the insulated panel is worth pricing next to standard vinyl, and we write both on one estimate so the difference is plain."
+ ],
+ "permitHeading": "Permits and paperwork for a vinyl job",
+ "permit": "Expect a building permit for a siding job. The town decides what a given project needs, and the contractor files it, which we do on our own work. For a home from before 1978, EPA lead-safe rules reach any painted surface being disturbed, so put your question about that to every bidder in writing. Massachusetts also requires a written contract for work above $1,000, carrying dates, a payment schedule and our HIC number.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not yet photographed a Boylston job for the site. The closest vinyl project we have photographed is in Hudson, 7 miles east: olive-green vinyl on a gambrel-roof home. It shows the finished wall, not the stage behind it."
+ },
+ "faqs": [
+  {
+   "q": "How do I know my vinyl has reached the end of its life?",
+   "a": "Flex a panel gently on the sunny side in cold weather. If it splits, or the colour comes off as powder on your hand, it has had its time."
+  },
+  {
+   "q": "Does vinyl hold up in a New England winter?",
+   "a": "Yes, provided it can move. Cold shrinks the panel, so the fasteners must give it room along the wall."
+  },
+  {
+   "q": "Will the new siding match my trim?",
+   "a": "We quote the trim with the siding, so corners, casings and soffit are chosen together and the colours are agreed on the written estimate."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); our project records; M.G.L. c. 142A; EPA RRP rule (40 CFR 745)."
+}

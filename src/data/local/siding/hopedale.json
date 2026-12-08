@@ -1,0 +1,38 @@
+{
+ "meta": "Vinyl siding in Hopedale, MA: how first-generation 1980s vinyl ages, which panel to choose, and the wind figure the code sets. Free written estimate.",
+ "answer": "Maia Construction hangs vinyl siding on Hopedale houses, standard or foam-backed, with drainable housewrap behind it and flashing at each opening. We are registered as HIC #204634, work out of Charlton, and give a free written estimate.",
+ "housesHeading": "Hopedale's 1980s vinyl is coming due",
+ "houses": [
+  "The Census puts 26% of Hopedale's homes in the 1980s, the single largest block after the pre-1940 houses. That is the first generation of vinyl siding in this town, and a wall hung then now shows it: color gone chalky on the south and west faces, panels that split in the cold, and lock edges that no longer lie flat.",
+  "A house of that decade usually has a plain, flat wall under the panels, so a new vinyl job tends to go on cleanly. The trouble we expect is at openings, where a window was set without flashing and water has found the sheathing, and at a roofline that meets a wall with no kick-out to throw water clear.",
+  "Wind is the second local factor. The state code gives Hopedale a design wind speed of 120 mph. An open gable end takes the load first, so the maker's published wind rating is read against the code figure and every course is fastened at the product's required spacing. The panels hang loose enough to slide as the temperature swings."
+ ],
+ "materialHeading": "Standard or insulated vinyl",
+ "material": [
+  "In a 1980s house the walls already hold some insulation, so the foam backer is not there for warmth. Its job is stiffness, keeping a long wall flatter and tougher against knocks. A heavier standard panel suits a wall with little exposure. Both profiles are shown at the estimate, and the one you pick is written into the scope."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Siding replacement calls for a building permit from the town, filed by us as the contractor. Any job over $1,000 needs a written contract with start and completion dates, a payment schedule and our HIC registration number.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not yet photographed a Hopedale job for the site. The closest full vinyl exterior with pictures is 18 miles north in Hudson, olive-green vinyl on a gambrel-roof home."
+ },
+ "faqs": [
+  {
+   "q": "How do I tell if my vinyl is finished?",
+   "a": "If color rubs off as powder or the panel cracks under a thumbnail on a cold day, it has reached the end of its life."
+  },
+  {
+   "q": "Is insulated vinyl worth it on a 1980s house?",
+   "a": "Often for stiffness, less so for heat. The wall already has some insulation, so the main gain is a flatter, tougher panel."
+  },
+  {
+   "q": "Will the new panels be nailed tight?",
+   "a": "No. Tight nails make vinyl buckle, so each panel is fastened in the center of its slot."
+  }
+ ],
+ "service": "siding",
+ "city": "hopedale",
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); 780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020; MACRIS via MassGIS; Mass. DOER; our project records."
+}

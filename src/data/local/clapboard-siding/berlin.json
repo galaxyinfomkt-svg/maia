@@ -1,0 +1,38 @@
+{
+ "meta": "Clapboard siding in Berlin, MA: Greek Revival and Federal houses, wood, fiber cement or vinyl clapboard, and the trim around it. HIC #204634.",
+ "answer": "Clapboard is a profile, not a material. In Berlin we install it in primed wood, fiber cement or vinyl, and we repair the trim before the boards go on. Exposure is matched to the house, and boards are laid out to meet the window heads evenly.",
+ "housesHeading": "Berlin's old houses wear clapboard",
+ "houses": [
+  "The state inventory lists 110 historic buildings in Berlin. The two most recorded styles are Greek Revival, with 42, and Federal, with 40. Both were built to be clad in narrow clapboard with flat corner boards and plain casings. Another 21 of the inventoried buildings are dated before 1800.",
+  "That matters because on an old house the boards are only half the look. The corner boards, the water table and the casings are what give the wall its lines. We repair the trim first. We do not wrap it in aluminum, because aluminum hides rot and ends up changing the proportions.",
+  "Partial walls are the other common job. Exposure has to be matched to the existing courses, and the new boards laid out to land evenly at the heads of the windows, so the repair does not look like a patch."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed wood, pine or cedar, gives the truest look and is back-primed before it goes up. Fiber cement lap gives a similar line with less upkeep. Vinyl clapboard is the lowest-maintenance choice and works on a house with no historic detail to preserve."
+ ],
+ "permitHeading": "Historic review",
+ "permit": "Berlin has no local historic district in the state records, so no district certificate is required before work. The National Register lists the Wachusett Aqueduct Linear District in town, but a listing by itself does not restrict what an owner does with private money. A building permit may still be needed, and the town's building department decides.",
+ "nearbyHeading": "Clapboard nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 26 miles east of Berlin, we did a full exterior with vinyl siding, windows and curved PVC trim around a Palladian arch. That job is a ranch, not a period house, and it shows trim work more than clapboard itself."
+ },
+ "faqs": [
+  {
+   "q": "Can clapboard be repaired board by board?",
+   "a": "Yes, with matching exposure and profile. Wood boards are back-primed before installation."
+  },
+  {
+   "q": "Do I need approval to change the material?",
+   "a": "Berlin has no local historic district on record, so a district approval does not apply. Ask us about the building permit."
+  },
+  {
+   "q": "Is aluminum wrap a problem?",
+   "a": "It can hide rot. We open it and check the wood underneath."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; our project records.",
+ "service": "clapboard-siding",
+ "city": "berlin"
+}

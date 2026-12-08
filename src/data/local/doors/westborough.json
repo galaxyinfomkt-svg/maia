@@ -1,0 +1,38 @@
+{
+ "meta": "Entry doors, sliders and storm doors in Westborough, MA: sill pan, long hinge screws, nothing left open overnight. HIC #204634.",
+ "answer": "Maia Construction installs entry doors, patio sliders, French doors and storm doors in Westborough, MA. A door fails because of its opening more often than its slab, so the sill, framing and threshold height come first.",
+ "housesHeading": "Houses with many doors",
+ "houses": [
+  "Westborough has 8,342 homes, and about half are single-family. By the Census, 2,612 homes are in buildings of five or more units, and another 16% of the town's homes are in two to four unit buildings. That is a lot of entries, and many of them see a lot of traffic.",
+  "Trouble usually begins in the opening: a sill without flashing rots, framing settles, a threshold sits too high or low and the door drags or leaks. A new slab in a bad opening fails the same way.",
+  "Our shop is 23 road miles away, about 40 minutes without traffic, on Route 20. We do not leave an opening unsecured when we go home, so a slider or an entry is closed, locked and weather-tight by the end of each visit, even if the trim work waits for the next one."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders",
+ "material": [
+  "An exposed entry suits fiberglass, which keeps its shape and neither dents nor rusts; a covered porch can take insulated steel. Our photographed slider is a Pella, and a customer's July 2026 review mentions a ProVia storm door. Under each threshold we set a pan, and the frame is screwed into the framing with long screws through the hinge side."
+ ],
+ "permitHeading": "Permit and lead",
+ "permit": "Replacing an entry door in the same opening may not need a permit; a new or enlarged opening does, and the town's building department decides. The EPA's lead-safe renovation rules reach pre-1978 houses wherever painted casing or jambs are cut, so request the handling plan in writing.",
+ "nearbyHeading": "Door work you can look at",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "We have no Westborough door job photographed yet. In Norfolk, 18 miles southeast, our pictures show a sliding patio door swapped in one day and a fiberglass entry with sidelights."
+ },
+ "faqs": [
+  {
+   "q": "Can a door be replaced in a day?",
+   "a": "A slider in sound framing can be, as the Norfolk job shows. A damaged opening takes longer."
+  },
+  {
+   "q": "Fiberglass or steel?",
+   "a": "Fiberglass where the weather hits it; insulated steel under a porch roof."
+  },
+  {
+   "q": "Do you install storm doors?",
+   "a": "Yes."
+  }
+ ],
+ "service": "doors",
+ "city": "westborough",
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; M.G.L. c. 142A; our project records."
+}

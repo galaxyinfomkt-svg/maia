@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "boylston",
+ "meta": "Fiber-cement siding in Boylston, MA: HardiePlank boards for detached houses, with correct clearances, flashing and sealed cut edges.",
+ "answer": "Maia Construction installs James Hardie fiber-cement boards in Boylston, cut with dust control, gapped and flashed behind every joint, with cut edges sealed. The board resists rot and fire, and it is heavier than vinyl.",
+ "housesHeading": "Detached houses with long, plain walls",
+ "houses": [
+  "Of Boylston's 1,998 homes, 1,700 are detached, and 85% are single-family. Long walls on freestanding houses are where fiber cement earns its keep, because there is room for full-length boards and few interruptions. The same walls show every dip in low sun, so we check the sheathing for plane before the first board goes on.",
+  "Clearances matter more with this board than with most. It stays clear of roofs, decks and grade, so water that splashes up cannot sit against the bottom edge. Butt joints are gapped and flashed behind, and cut edges are sealed. Boards are blind-nailed where the profile allows.",
+  "Cutting fiber cement makes dust, so we cut with dust control and away from the house. The board is heavy, so the crew sets each one with two people on long runs."
+ ],
+ "materialHeading": "Primed or factory-finished",
+ "material": [
+  "Boards come primed for painting on site or with a factory finish such as ColorPlus. A factory finish saves a coat of paint on your house. The manufacturer's warranty depends on the board being installed to its specification, which is one reason the clearances above are not optional. At a median home value of $578,600, the Census figure for Boylston, a siding choice is a long-term decision, and a finish that lasts is part of that."
+ ],
+ "permitHeading": "Permit and lead-safe rules",
+ "permit": "Plan on a building permit for new siding; the town's building department decides what it needs, and we file it. On homes built before 1978, federal lead-safe rules apply wherever painted surfaces are disturbed, so ask in writing how it will be handled.",
+ "nearbyHeading": "Fiber cement you can look at",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "We have not yet photographed a Boylston fiber-cement job. The nearest is in Marlborough, 8 miles southeast: HardiePlank on a new carriage house. It is new construction, so it shows the board, not a tear-off."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Primed boards do. Factory-finished boards come already coloured."
+  },
+  {
+   "q": "Is it heavier than vinyl?",
+   "a": "Yes, noticeably, which is why we check the wall for plane and fix each board firmly."
+  },
+  {
+   "q": "Can it touch the ground?",
+   "a": "No. We keep it clear of grade, roofs and decks."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25077); our project records; EPA RRP rule (40 CFR 745)."
+}

@@ -1,0 +1,39 @@
+{
+ "service": "siding-repair",
+ "city": "upton",
+ "meta": "Siding repair in Upton, MA: loose panels, storm damage, leaks and matching old vinyl. We find the cause first. 24 road miles from our Charlton shop.",
+ "answer": "For siding repair in Upton, we find where the water or damage started before replacing a single panel. Matching panels are taken from a hidden wall of your house so the repair does not show, and we tell you plainly when replacement would be the better spend.",
+ "housesHeading": "Why repairs on Upton houses rarely match on the first try",
+ "houses": [
+  "Upton has 136 nights below freezing in an average year, and the daily swing between a frosty morning and a bright afternoon is hard on aging vinyl. Panels go brittle, edges lift, and a piece that has stood for years comes loose in the first strong gust. A repair there starts with checking the neighbouring panels, because one failed piece often means the ones around it are close behind.",
+  "Matching is the harder half. Twelve percent of the town's homes date from the 1970s, and houses of that age often still carry their first siding. Faded vinyl never matches new stock, and profiles from that era have often been discontinued. So we borrow matching panels from a hidden elevation, such as the back of a garage or a wall behind a deck, and put the new ones where nobody looks.",
+  "A stain on an interior wall is often a flashing failure a few feet from where it shows. We trace the water first. Replacing the panel without fixing the source only buys one more season."
+ ],
+ "materialHeading": "When a repair is the right answer and when it is not",
+ "material": [
+  "Repair makes sense when the damage is local: a hole, a section pushed in by a branch, a few loose runs or one wall hit by a storm. If rot has reached the sheathing across a wide area, or the vinyl is brittle everywhere, a patch is money spent on a wall that is failing. We say so, with photographs, and you can compare it with the whole-house option. If an insurance claim is involved, we document the damage with dated pictures."
+ ],
+ "permitHeading": "Getting to you and what a small job needs",
+ "permit": "Upton is 24 road miles from our Charlton shop, about 43 minutes without traffic, usually by Route 20, Route 140 and Millbury Street. A small ordinary repair can be exempt from a permit, and the Town of Upton's building department decides. If the work grows past a patch, we file for it as the contractor.",
+ "nearbyHeading": "What we can and cannot show",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Our photographed jobs do not show siding repair. The nearest siding work is 12 miles northeast in Framingham, a full vinyl replacement on a Cape that shows how the wall looks finished, not how a patch is blended in."
+ },
+ "faqs": [
+  {
+   "q": "Can you fix one damaged panel?",
+   "a": "Usually yes, if matching stock can be found or borrowed from a hidden side of the house."
+  },
+  {
+   "q": "A panel blew off in a storm. Is that an emergency?",
+   "a": "The wall underneath is the concern. Cover the opening with tarp or tape until we can look at it."
+  },
+  {
+   "q": "My vinyl is faded. Will new panels match?",
+   "a": "Not exactly. Colour fades over years, which is why we match from your own walls whenever we can."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020 averages; US Census ACS 2020-24 (B25034); our project records.",
+ "derived": {}
+}

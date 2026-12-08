@@ -1,0 +1,38 @@
+{
+ "meta": "Cedar shingle siding in Hopedale, MA: bungalows and English Revival houses, nailing, weathering and weaving in single shingles. Free written estimate.",
+ "answer": "Maia Construction hand-courses cedar shingles on Hopedale houses and weaves single shingles into existing walls. Joints are staggered, each shingle gets two stainless nails, and the backs are left room to dry.",
+ "housesHeading": "Shingle houses in town",
+ "houses": [
+  "Shingle walls belong to particular house types, and Hopedale has them. The state inventory counts 59 bungalows and 63 English Revival houses, styles that often carry shingle on gables, porches or whole upper floors. A bungalow with a deep porch roof can have shingle that stays shaded and damp on one side and bleached on the other.",
+  "Most calls begin with repairs. A few shingles have split or curled, a course has slipped under a porch, or a wall was patched years ago with a different size. A single shingle can be slid in under the course above, and the new one blends in only after a season or two outdoors.",
+  "Cedar weathers from honey to silver-grey. Fresh cuts on an old wall look pale at first, so we work in whole elevations where we can and keep patches to the back of the house."
+ ],
+ "materialHeading": "Fastening and finish",
+ "material": [
+  "Hopedale is about 33 miles from the coast, inland, so salt is not the concern. Plain steel nails still rust and stain, which is why two stainless or hot-dipped nails go in each shingle. The first course is kept clear of grade, and a rainscreen or breathable underlayment lets the backs dry. Red or white cedar, natural or pre-finished."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A new shingle wall is permitted work through Hopedale's building department, which we file with as the contractor. Spot repairs of a few shingles are usually ordinary maintenance. If the house predates 1978 and is painted, ask us in writing how lead paint will be handled.",
+ "nearbyHeading": "Shingle work you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "We have not yet photographed a Hopedale job. In Reading, 35 miles northeast, we coursed western red cedar by hand on a gambrel-roofed addition with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Will new shingles match old ones?",
+   "a": "Not at first. They are paler and take a season or two to weather toward the older wall."
+  },
+  {
+   "q": "Can you replace a few shingles?",
+   "a": "Yes, without stripping the wall."
+  },
+  {
+   "q": "Should cedar be stained?",
+   "a": "Natural weathering is fine, and pre-finished is available. We follow your choice."
+  }
+ ],
+ "service": "cedar-shingle-siding",
+ "city": "hopedale",
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); 780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020; MACRIS via MassGIS; Mass. DOER; our project records."
+}

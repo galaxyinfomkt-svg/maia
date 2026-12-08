@@ -1,0 +1,29 @@
+{
+ "service": "clapboard-siding",
+ "city": "northborough",
+ "meta": "Clapboard siding in Northborough, MA: wood, fiber cement or vinyl lap on Greek Revival and Colonial houses, and the trim that goes with it. HIC #204634.",
+ "answer": "Clapboard is a profile, not a material, and Northborough has a lot of houses built for it. Maia Construction installs it in primed wood, fiber cement lap or vinyl, keeps the exposure even across the wall, and repairs the trim first. The estimate is written and costs nothing.",
+ "housesHeading": "Greek Revival is the town's most recorded style",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 306 buildings in Northborough. Greek Revival is the most recorded style, with 67 entries, ahead of Victorian Eclectic at 42, Federal at 27 and Colonial Revival at 18. All of those are clapboard houses at heart, with narrow, evenly laid boards, flat corner boards and a heavy trim package.",
+  "Of the inventoried buildings, 40 are dated before 1800 and 210 to the 1800s, and the Census puts 11% of the town's homes before 1940. Houses that age rarely have one wall. Clapboard on the front may be original, while a rear ell or a porch carries a later material, and the boards have often been wrapped in aluminium or vinyl once already.",
+  "That old wrap hides rot. Before any boards go on, we pull a section and look at the corner boards, water table and window casings, because the profile only looks right if the trim around it is sound."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Primed wood, in pine or cedar, matches an old wall most closely, and the boards are back-primed so they stay flat. Fiber cement lap holds paint longer and does not rot, but it is heavier and has to be installed to the maker's specification. Vinyl clapboard is the lowest-maintenance route, with a shallower shadow line. Exposure is matched on partial walls and laid out so the courses meet window heads evenly, and the trim is repaired in place, never wrapped in metal."
+ ],
+ "permitHeading": "Historic district review",
+ "permit": "Northborough has one local historic district, the Meeting House Common Historic District. A change to the exterior visible from a public way there can need a certificate from the district commission before work starts. The Wachusett Aqueduct Linear District and Westborough State Hospital are on the National Register, which by itself does not restrict what a private owner does. Outside the district, the town's building department decides on the permit.",
+ "nearbyHeading": "Clapboard work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Northborough clapboard job. The nearest work with clapboard in its scope is 27 miles northeast in Woburn: a ranch with new vinyl siding, replacement windows and custom PVC trim. It does not show historic clapboard."
+ },
+ "faqs": [
+  {"q": "Should I pick wood, fiber cement or vinyl for a Greek Revival house?", "a": "Wood or fiber cement look closest to the original. If the house is in the local historic district, the commission may have a say."},
+  {"q": "Can you repair a few boards instead of the whole wall?", "a": "Yes, when the rest is sound. Boards are matched in width and exposure."},
+  {"q": "Do you replace the corner boards too?", "a": "We repair them first and replace them if they are rotted. Siding laid against failing trim does not last."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); M.G.L. c. 40C; National Park Service National Register FAQ."
+}
