@@ -2,41 +2,29 @@
 
 import { useEffect, useState } from 'react';
 
+/** Fired by any "Chat" button on the site. See ChatButton.tsx. */
+export const OPEN_CHAT_EVENT = 'maia:open-chat';
+
+/**
+ * The chat is loaded only when the visitor asks for it.
+ *
+ * It used to load after 5 seconds or on the first scroll/tap, and its welcome
+ * bubble opened by itself on top of the estimate form: on a phone it covered
+ * 100% of the submit button. Nothing loads here until a ChatButton fires
+ * OPEN_CHAT_EVENT, so the form is never covered by something nobody asked for.
+ */
 export default function ChatWidget() {
   const [shouldLoad, setShouldLoad] = useState(false);
 
   useEffect(() => {
-    // Delay loading chat widget for better Core Web Vitals
-    // Load after 5 seconds of page load or on user interaction
-    const timer = setTimeout(() => {
-      setShouldLoad(true);
-    }, 5000);
-
-    // Also load on user interaction (scroll, click, touch)
-    const handleInteraction = () => {
-      setShouldLoad(true);
-      // Remove listeners after first interaction
-      window.removeEventListener('scroll', handleInteraction);
-      window.removeEventListener('click', handleInteraction);
-      window.removeEventListener('touchstart', handleInteraction);
-    };
-
-    window.addEventListener('scroll', handleInteraction, { passive: true });
-    window.addEventListener('click', handleInteraction);
-    window.addEventListener('touchstart', handleInteraction, { passive: true });
-
-    return () => {
-      clearTimeout(timer);
-      window.removeEventListener('scroll', handleInteraction);
-      window.removeEventListener('click', handleInteraction);
-      window.removeEventListener('touchstart', handleInteraction);
-    };
+    const open = () => setShouldLoad(true);
+    window.addEventListener(OPEN_CHAT_EVENT, open, { once: true });
+    return () => window.removeEventListener(OPEN_CHAT_EVENT, open);
   }, []);
 
   useEffect(() => {
     if (!shouldLoad) return;
 
-    // Load the chat widget script only when needed
     const script = document.createElement('script');
     script.src = 'https://widgets.leadconnectorhq.com/loader.js';
     script.setAttribute('data-resources-url', 'https://widgets.leadconnectorhq.com/chat-widget/loader.js');
@@ -45,7 +33,6 @@ export default function ChatWidget() {
     document.body.appendChild(script);
 
     return () => {
-      // Cleanup script on unmount
       if (document.body.contains(script)) {
         document.body.removeChild(script);
       }

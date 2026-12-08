@@ -3,6 +3,7 @@ import Image from 'next/image';
 import { SITE_NAME, PHONE, PHONE_LINK, ADDRESS, BUSINESS_HOURS, SOCIAL_LINKS, HIC_NUMBER, IMAGES } from '@/lib/constants';
 import { services } from '@/lib/services';
 import { cities } from '@/lib/cities';
+import ChatButton from '@/components/ChatButton';
 
 // Same 75 cities as before. They now point at /cities/, which is the URL the
 // canonical tag names, instead of the /massachusetts/ copy.
@@ -118,6 +119,10 @@ export default function Footer() {
               >
                 ★ Leave a Google Review
               </a>
+              <ChatButton
+                location="footer"
+                className="inline-flex min-h-11 items-center text-gray-300 hover:text-amber-400 text-sm font-semibold underline underline-offset-4 transition-colors"
+              />
             </div>
           </div>
         </div>
