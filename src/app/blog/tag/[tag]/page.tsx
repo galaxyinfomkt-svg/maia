@@ -70,7 +70,7 @@ export default async function TagPage({ params }: TagPageProps) {
         <div className="container mx-auto px-4">
           <Breadcrumbs
             items={[
-              { label: 'Blog', href: '/blog' },
+              { label: 'Blog', href: '/blog/' },
               { label: displayTag },
             ]}
           />

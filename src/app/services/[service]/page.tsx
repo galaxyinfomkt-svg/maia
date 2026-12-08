@@ -9,6 +9,7 @@ import { cities } from '@/lib/cities';
 import { PHONE, SITE_URL, HIC_NUMBER, heroPhotoFor } from '@/lib/constants';
 import { AVERAGE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews';
 import { TOWN_COUNT } from '@/lib/site-facts';
+import { postsForService } from '@/lib/related';
 
 const BeforeAfter = dynamic(() => import('@/components/sections/BeforeAfter'), {
   loading: () => <div className="py-24 bg-slate-900" />,
@@ -110,6 +111,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
 
   const faqs = [...service.faq.map((f) => ({ question: f.q, answer: f.a })), ...COMMON_FAQS];
   const pageUrl = `${SITE_URL}/services/${service.slug}/`;
+  const relatedPosts = postsForService(service.slug);
 
   // Every town, grouped by county, so all 109 city pages for this service
   // are one click from the service hub.
@@ -168,7 +170,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
 
       <div className="bg-slate-50 border-b border-slate-200">
         <div className="container mx-auto px-4">
-          <Breadcrumbs items={[{ label: 'Services', href: '/services' }, { label: service.name }]} />
+          <Breadcrumbs items={[{ label: 'Services', href: '/services/' }, { label: service.name }]} />
         </div>
       </div>
 
@@ -280,6 +282,27 @@ export default async function ServicePage({ params }: ServicePageProps) {
           </div>
         </div>
       </section>
+
+      {relatedPosts.length > 0 && (
+        <section className="py-16 bg-slate-50">
+          <div className="container mx-auto px-4 max-w-4xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mb-6">Related guides</h2>
+            <ul className="grid gap-4 sm:grid-cols-2">
+              {relatedPosts.map((post) => (
+                <li key={post.slug}>
+                  <Link
+                    href={`/blog/${post.slug}/`}
+                    className="block h-full rounded-xl border border-slate-200 bg-white p-5 hover:border-amber-400 transition-colors"
+                  >
+                    <span className="font-semibold text-slate-900">{post.title}</span>
+                    <span className="mt-1 block text-sm text-gray-600">{post.description}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <ServicesSection title="Our other services" subtitle="Everything on the outside of the house, from the siding to the trim." exclude={service.slug} />
 

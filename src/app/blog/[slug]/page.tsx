@@ -6,6 +6,7 @@ import { EstimateBlock } from '@/components/sections';
 import { JsonLd, Breadcrumbs, createArticleSchema } from '@/components/seo';
 import { getAllPosts, getPostBySlug, getRecentPosts } from '@/lib/blog';
 import { PHONE, PHONE_LINK, SITE_URL } from '@/lib/constants';
+import { serviceForPost } from '@/lib/related';
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>;
@@ -1522,6 +1523,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     notFound();
   }
 
+  const relatedService = serviceForPost(post.slug);
+
   const recentPosts = getRecentPosts(3).filter((p) => p.slug !== slug);
   const content = blogContent[slug] || <p>Content coming soon...</p>;
 
@@ -1602,7 +1605,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         <div className="container mx-auto px-4">
           <Breadcrumbs
             items={[
-              { label: 'Blog', href: '/blog' },
+              { label: 'Blog', href: '/blog/' },
               { label: post.title },
             ]}
           />
@@ -1618,6 +1621,13 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <div className="prose prose-lg max-w-none prose-headings:text-slate-900 prose-a:text-amber-700 prose-a:underline prose-a:underline-offset-4">
                 {content}
               </div>
+
+              <p className="mt-10 text-lg text-slate-700">
+                Related service:{' '}
+                <Link href={`/services/${relatedService.slug}/`} className="font-semibold text-amber-700 underline underline-offset-4">
+                  {relatedService.name}
+                </Link>
+              </p>
 
               {/* CTA: jumps to the estimate form at the end of this page */}
               <div className="mt-12 p-8 bg-gradient-to-r from-slate-900 to-blue-900 rounded-2xl text-white">
@@ -1706,32 +1716,19 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   </div>
                 </div>
 
-                {/* Related Services */}
+                {/* Related service: one service page per article (lib/related.ts) */}
                 <div className="bg-white rounded-2xl p-6 border border-slate-200">
-                  <h3 className="text-xl font-bold text-slate-900 mb-4">Our Services</h3>
-                  <div className="space-y-3">
-                    <Link href="/services/siding/" className="flex items-center gap-3 p-3 rounded-lg hover:bg-amber-50 transition-colors group">
-                      <span className="text-2xl">🏠</span>
-                      <div>
-                        <p className="font-semibold text-slate-900 group-hover:text-amber-500">Siding Installation</p>
-                        <p className="text-xs text-gray-500">Vinyl & Fiber Cement</p>
-                      </div>
-                    </Link>
-                    <Link href="/services/windows/" className="flex items-center gap-3 p-3 rounded-lg hover:bg-amber-50 transition-colors group">
-                      <span className="text-2xl">🪟</span>
-                      <div>
-                        <p className="font-semibold text-slate-900 group-hover:text-amber-500">Window Replacement</p>
-                        <p className="text-xs text-gray-500">ENERGY STAR Certified</p>
-                      </div>
-                    </Link>
-                    <Link href="/services/doors/" className="flex items-center gap-3 p-3 rounded-lg hover:bg-amber-50 transition-colors group">
-                      <span className="text-2xl">🚪</span>
-                      <div>
-                        <p className="font-semibold text-slate-900 group-hover:text-amber-500">Door Installation</p>
-                        <p className="text-xs text-gray-500">Entry, Storm & Patio</p>
-                      </div>
-                    </Link>
-                  </div>
+                  <h3 className="text-xl font-bold text-slate-900 mb-4">Related Service</h3>
+                  <Link
+                    href={`/services/${relatedService.slug}/`}
+                    className="block p-3 rounded-lg hover:bg-amber-50 transition-colors group"
+                  >
+                    <p className="font-semibold text-slate-900 group-hover:text-amber-700">{relatedService.name}</p>
+                    <p className="text-sm text-gray-600">{relatedService.shortDescription}</p>
+                  </Link>
+                  <Link href="/services/" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-amber-700 underline underline-offset-4">
+                    All services
+                  </Link>
                 </div>
 
                 {/* Contact Card */}

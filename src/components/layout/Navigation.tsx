@@ -8,10 +8,12 @@ import { services } from '@/lib/services';
 
 const navItems = [
   { label: 'Home', href: '/' },
-  { label: 'Services', href: '/services', hasDropdown: true },
-  { label: 'About', href: '/about' },
-  { label: 'Blog', href: '/blog' },
-  { label: 'Contact', href: '/contact' },
+  { label: 'Services', href: '/services/', hasDropdown: true },
+  { label: 'Projects', href: '/projects/' },
+  { label: 'Reviews', href: '/reviews/' },
+  { label: 'About', href: '/about/' },
+  { label: 'Blog', href: '/blog/' },
+  { label: 'Contact', href: '/contact/' },
 ];
 
 interface NavigationProps {
@@ -60,7 +62,7 @@ export default function Navigation({ className, onItemClick, vertical = false, v
                   {services.map((service) => (
                     <Link
                       key={service.slug}
-                      href={`/services/${service.slug}`}
+                      href={`/services/${service.slug}/`}
                       onClick={onItemClick}
                       className="flex items-center gap-3 px-4 py-2 text-gray-300 hover:text-amber-400 transition-colors"
                     >
@@ -90,7 +92,7 @@ export default function Navigation({ className, onItemClick, vertical = false, v
                 onMouseEnter={() => setDropdownOpen(true)}
                 onClick={() => setDropdownOpen(!dropdownOpen)}
                 className={cn(
-                  'px-4 py-2 rounded-lg font-medium transition-colors duration-200 text-sm flex items-center gap-1',
+                  'px-3 py-2 rounded-lg font-medium transition-colors duration-200 text-sm flex items-center gap-1',
                   isActive
                     ? isLight ? 'text-amber-600 bg-amber-50' : 'text-amber-400 bg-amber-400/10'
                     : isLight ? 'text-slate-700 hover:text-amber-600 hover:bg-slate-50' : 'text-white hover:text-amber-400 hover:bg-white/5'
@@ -111,7 +113,7 @@ export default function Navigation({ className, onItemClick, vertical = false, v
                   {services.map((service, index) => (
                     <Link
                       key={service.slug}
-                      href={`/services/${service.slug}`}
+                      href={`/services/${service.slug}/`}
                       onClick={() => { setDropdownOpen(false); onItemClick?.(); }}
                       className="flex items-center gap-3 px-5 py-3 hover:bg-white/10 transition-all group"
                     >
@@ -151,7 +153,8 @@ export default function Navigation({ className, onItemClick, vertical = false, v
             href={item.href}
             onClick={onItemClick}
             className={cn(
-              'px-4 py-2 rounded-lg font-medium transition-colors duration-200 text-sm',
+              'px-3 py-2 rounded-lg font-medium transition-colors duration-200 text-sm',
+              item.href === '/' && 'hidden xl:inline-block',
               isActive
                 ? isLight ? 'text-amber-600 bg-amber-50' : 'text-amber-400 bg-amber-400/10'
                 : isLight ? 'text-slate-700 hover:text-amber-600 hover:bg-slate-50' : 'text-white hover:text-amber-400 hover:bg-white/5'
