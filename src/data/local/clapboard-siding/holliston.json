@@ -1,0 +1,35 @@
+{
+ "service": "clapboard-siding",
+ "city": "holliston",
+ "meta": "Clapboard siding in Holliston, MA: wood, fiber cement or vinyl on Greek Revival and Federal houses, exposure and trim matched. Free estimate.",
+ "answer": "Maia Construction installs and restores clapboard on Holliston houses, in primed wood, fiber cement lap or vinyl clapboard. Clapboard is a profile, so the choice of material is separate from the look. Corner boards, casings and the water table are repaired first.",
+ "housesHeading": "The profile on old Holliston houses",
+ "houses": [
+  "Holliston has a long record in its buildings. The Massachusetts Historical Commission inventory lists 353 properties here, and Greek Revival is the most recorded style with 113 entries, ahead of Federal with 47 and Italianate with 31. Those styles are clapboard styles, with narrow boards, a corner board at each edge, and casings with real shape around the doors and windows.",
+  "The Census puts 18% of the town's homes before 1940, which is the housing most likely to still wear clapboard or to have lost it under a later cover. Old aluminum wrap hides rot, and the first job on such a house is to look under it. If the original boards are there and sound, they may be worth saving. If not, the new boards have to meet the old trim correctly.",
+  "Layout counts as much as material. Exposure, the width of board showing, is matched on a partial wall and set so the courses meet window heads evenly. On a Greek Revival, the trim is part of the house: pilasters, a wide frieze, a heavy cornice. We repair the trim before laying boards against it, and we do not wrap it in metal."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "Primed pine or cedar looks right and can be repaired board by board, but needs paint upkeep, and wood boards are back-primed before they go on. Fiber cement lap gives the same look with less repainting. Vinyl clapboard is the lightest to maintain and the least convincing on a period facade. We lay out all three for your house."
+ ],
+ "permitHeading": "Historic status",
+ "permit": "Holliston has no local historic district, so there is no commission that reviews exterior changes. Two areas are listed on the National Register, the East Holliston Historic District and the Hollis, Thomas Historic District, but a National Register listing by itself does not restrict what a private owner does with private money. A building permit is still a question for the town's building department.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you match the exposure of old clapboard?",
+   "a": "Yes. On a partial wall we measure the boards that are there and match them, then set the courses to meet window heads."
+  },
+  {
+   "q": "Is vinyl clapboard right for a Greek Revival?",
+   "a": "It can be installed neatly, but the wide trim and detail of the style is better served by wood or fiber cement."
+  },
+  {
+   "q": "What do you do about aluminum wrapped trim?",
+   "a": "We open it, repair any rot, and rebuild the trim rather than cover it again."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); National Park Service National Register FAQ."
+}

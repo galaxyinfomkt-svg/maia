@@ -1,0 +1,41 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "clinton",
+ "meta": "Cedar shingle siding in Clinton, MA: hand-coursed, stainless-nailed and left to dry behind, at 37 miles from the coast. Free written estimate. HIC #204634.",
+ "answer": "Maia Construction shingles Clinton walls in hand-coursed cedar, with a ventilated gap behind and corrosion-proof fasteners. Repairs are woven into the old wall, and we say up front how fresh cedar will sit beside the weathered kind.",
+ "housesHeading": "Cedar on a house that is not by the sea",
+ "houses": [
+  "Clinton is 37 miles from the coast and 364 feet above sea level. Shingles are thought of as a seaside siding, yet the wood cares about drying, not salt. With rain and snow adding up to 47 inches a year, how a wall sheds and dries water counts for more than which cedar goes on it.",
+  "The backs rot first, so drying is designed in. Behind the shingles goes a rainscreen or breathable underlayment, the lowest course stays off the ground, and no joint lines up with the one below within an inch and a half. Each shingle takes two nails, stainless steel or hot-dip galvanized, because bare steel corrodes and bleeds black streaks down the wall.",
+  "The town's Queen Anne and Victorian Eclectic houses, 44 inventoried properties between them, are the likeliest to have shingled gables or upper walls. On a wall like that, a few single shingles can be woven in without redoing the whole elevation."
+ ],
+ "materialHeading": "Red or white, natural or pre-finished",
+ "material": [
+  "Cedar comes red or white, bare or factory-finished. Bare cedar moves from honey to silver-grey by itself, so fresh shingles read lighter beside an old wall until the new wood catches up. Factory-finished ones hold a steady color from day one."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A whole wall, or a large section of one, is permit work in Clinton, and we file it with the building department as the contractor. A small patch may not be; the department makes that call.",
+ "nearbyHeading": "Cedar jobs on file",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our nearest cedar job is in Reading, 30 miles east: western red cedar, hand-coursed on a gambrel-roofed addition, trimmed in white with matching corner boards. It illustrates the shingle work and says nothing about a Clinton house."
+ },
+ "faqs": [
+  {
+   "q": "Will new shingles match my old ones?",
+   "a": "Not right away. Fresh cedar starts paler and darkens with weather, at a pace that depends on how much sun and rain the wall gets."
+  },
+  {
+   "q": "Is a partial repair possible?",
+   "a": "Yes. The damaged shingles are cut out and single new ones are slipped in, so the rest of the wall stays as it is."
+  },
+  {
+   "q": "Do cedar shingles need to be sealed?",
+   "a": "Natural cedar can weather bare. Pre-finished shingles keep their color."
+  }
+ ],
+ "sources": "US Census; NOAA RCC-ACIS, PRISM 1991-2020; MACRIS via MassGIS.",
+ "derived": {
+  "44": "25+19"
+ }
+}

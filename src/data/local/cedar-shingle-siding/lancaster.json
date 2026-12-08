@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "lancaster",
+ "meta": "Cedar shingle siding in Lancaster, MA: hand-coursed walls, repairs, weaving in single shingles, and how cedar ages inland at 300 feet. Free estimate.",
+ "answer": "Maia Construction installs and repairs cedar shingle walls in Lancaster, hand-coursed with stainless nails and a breathable layer behind. We also weave single shingles into an existing wall, and we explain how new cedar will weather.",
+ "housesHeading": "How cedar behaves this far from the coast",
+ "houses": [
+  "Lancaster sits about 37 miles from the coast, at roughly 300 feet of elevation, and the Census-style exposure band for the town is inland. That means less salt in the air than a Cape Ann wall, so shingles weather more slowly and more evenly. Left bare, cedar here goes from honey to silver-grey over a few seasons, and the change is gradual rather than blotchy.",
+  "That gradual change creates a practical issue on a repair. New cedar is lighter than weathered cedar for a season or two, so a patch of fresh shingles on an old wall will look like a patch. A weaving repair, where single shingles are slid in under the course above, hides the join better than cutting a block out.",
+  "Shingles do wear unevenly. The side that gets the afternoon sun and the lower courses that catch splash from a wet lawn go first. We replace only what has cupped, split or rotted at the butt, and leave the sound courses alone."
+ ],
+ "materialHeading": "Red or white cedar, and how it is nailed",
+ "material": [
+  "Cedar comes red or white, bare or pre-finished. Each shingle is set by hand with its joint at least an inch and a half off the joint below, held by two stainless or hot-dipped nails. Behind the wall sits a rainscreen or breathable underlayment, so the backs of the shingles dry out, and the bottom course stays off the ground. Ordinary steel nails rust and streak the wall black, so none go in."
+ ],
+ "permitHeading": "Permit and what to ask",
+ "permit": "A full cedar re-side needs a building permit, and we file it with the town's building department as the contractor. A small shingle repair can be exempt. If the house was built before 1978 and the shingles are painted or stained over old paint, ask in writing how lead-safe handling will be done.",
+ "nearbyHeading": "Cedar work with pictures",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar job is in Reading, 29 miles east of Lancaster: hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards. Reading is closer to the coast, so the weathering there will be a little faster than here."
+ },
+ "faqs": [
+  {"q": "Will new shingles match my weathered wall?", "a": "Not on day one. Fresh cedar reads lighter than the old wall for a couple of seasons."},
+  {"q": "Should cedar be sealed or stained?", "a": "It is your choice. Natural cedar goes silver-grey, and pre-finished shingles keep a color longer."},
+  {"q": "Can a few damaged shingles be fixed without redoing the wall?", "a": "Yes, single shingles can be woven in under the course above."}
+ ],
+ "sources": "MassGIS and our fact sheet for Lancaster (distance from coast, elevation); NOAA RCC-ACIS; EPA RRP rule; our project records."
+}

@@ -1,0 +1,29 @@
+{
+ "service": "clapboard-siding",
+ "city": "lancaster",
+ "meta": "Clapboard siding in Lancaster, MA: Federal, Greek Revival and Colonial Revival houses, wood, fiber cement or vinyl lap, and the trim that frames it.",
+ "answer": "Lancaster has a large stock of old houses, and clapboard is the profile that goes with most of them. Maia Construction matches the exposure, repairs the trim first, and helps you choose between wood, fiber cement and vinyl lap.",
+ "housesHeading": "A town of recorded old houses",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 516 properties in Lancaster. Of those, 105 are dated before 1800 and 295 to the 1800s, and the oldest dated year is 1653. The styles recorded most often are Federal at 46, Colonial Revival at 38 and Greek Revival at 37, with Victorian Eclectic, Colonial and Italianate behind them. All of those wear clapboard well.",
+  "On such a house the profile matters as much as the board. The exposure, meaning how much of each board shows, is matched on a partial wall and laid out so the courses meet window heads evenly. Federal and Greek Revival houses lean on crisp corner boards, casings and a water table, and those details read from the street.",
+  "Trim comes first. Corner boards, casings and the water table are repaired before siding goes on, never wrapped in aluminum, because old aluminum wrap hides rot. Boards of wood are back-primed before they are nailed."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Primed pine or cedar clapboard is the closest match to a house of this period, and it takes paint in any color. Fiber cement lap gives the same look with less repainting and does not rot. Vinyl clapboard has the lowest upkeep and the least depth of shadow line. We show samples in daylight against the existing wall, since a board looks different on a table than on a Federal facade."
+ ],
+ "permitHeading": "Historic districts and permits",
+ "permit": "Lancaster has no local historic district on record, so no commission certificate is needed under the state's historic-district law. Five National Register districts and sites are listed in town, including Center Village and North Village, and a National Register listing by itself does not restrict what a private owner does with private money. Ask the building department about the permit for your own house.",
+ "nearbyHeading": "Clapboard-style work with pictures",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed job that shows clapboard-style siding is a Woburn ranch, 27 miles east, with new vinyl siding and curved PVC trim around a Palladian arch. A ranch is not a Federal house, but the trim cutting is the skill that carries over."
+ },
+ "faqs": [
+  {"q": "Can you match old clapboard on one wall?", "a": "Often yes. We measure the exposure and the board profile and match both, though old wood weathers and new boards look lighter for a season."},
+  {"q": "Is clapboard a type of siding material?", "a": "No, it is a profile. It can be made from wood, fiber cement or vinyl."},
+  {"q": "Do I need approval to re-side a house in the Center Village area?", "a": "The town has no local historic district, so no commission certificate. Confirm permit needs with the building department."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; M.G.L. c. 40C; our project records."
+}

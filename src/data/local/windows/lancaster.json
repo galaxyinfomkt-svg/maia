@@ -1,0 +1,29 @@
+{
+ "service": "windows",
+ "city": "lancaster",
+ "meta": "Window replacement in Lancaster, MA: oil-heated homes, glass by elevation, and the 2026 Mass Save terms. Measured per opening. Free written estimate.",
+ "answer": "Maia Construction swaps out Lancaster windows opening by opening, each with its own measurements, sill pan and foam seal. Glass is chosen by the compass direction of each wall.",
+ "housesHeading": "Heated by oil, so glass matters",
+ "houses": [
+  "Of Lancaster's 2,960 occupied homes, 1,737 are heated with oil, which is 59%. Another 471 use bottled gas and 375 use utility gas, while only 275 are electric. A window that leaks heat costs fuel that is trucked in and paid for per delivery, and that is the reason the glass specification deserves thought here rather than the cheapest unit.",
+  "Our tape goes across each opening three times, and the order follows the smallest reading. Sound frame and sill: an insert, which leaves your inside casing untouched. Soft sill or a frame that has racked: a full-frame unit, priced separately. The 1990s double-panes that have clouded between the glass are the ones we pull most.",
+  "No room is left open to the weather at day's end, because each opening is finished before we start the next. Bedrooms get an egress check before anything is ordered, since a narrower clear opening can fail that rule."
+ ],
+ "materialHeading": "Glass by elevation",
+ "material": [
+  "North and west walls take the wind and lose the most heat, and a lower-solar-gain coating can suit a south wall that already heats up in winter sun. Marvin and Pella are the two window brands we have installed and photographed. We set the glass coating for each elevation, then insulate the weight pockets of old sash windows once the cords are gone."
+ ],
+ "permitHeading": "Rebates, energy code and permit",
+ "permit": "Lancaster's electric and gas both come from National Grid, one of the Mass Save sponsors. The program's 2026 line is $75 a window, and only for single-pane units swapped for ENERGY STAR Most Efficient ones after a Home Energy Assessment; masssave.com has the current terms. Federal credit ended with work finished by December 31, 2025. The town sits under the stretch energy code, adopted in 2011. Plan on a building permit, which we file, and ask in writing about lead-safe handling on a house built before 1978.",
+ "nearbyHeading": "Windows with pictures",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window work is a Woburn ranch, 27 miles east of Lancaster: replacement windows, a bay window and curved PVC trim fitted around a Palladian arch."
+ },
+ "faqs": [
+  {"q": "Can I get the Mass Save rebate on any window?", "a": "No. The 2026 listing covers single-pane replacements with ENERGY STAR Most Efficient models, counted in an assessment first."},
+  {"q": "Insert or full-frame?", "a": "Insert when frame and sill are solid, full-frame when they are not."},
+  {"q": "How do you protect the rooms?", "a": "Drop cloths go down at the opening you are working on, and the next one waits."}
+ ],
+ "sources": "ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER adoption list, 2026-11-03; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "hudson",
+ "meta": "Exterior trim in Hudson, MA: Queen Anne and Italianate details, fascia and soffit under ice dams, rebuilt in cellular PVC or wood. HIC #204634.",
+ "answer": "Maia Construction rebuilds exterior trim in Hudson, from the gutter-line fascia to the corner boards and porch details of the town's many Queen Anne houses. Rotted pieces come out and cellular PVC or new primed wood goes in. The written estimate is free.",
+ "housesHeading": "Victorian detail, and where it rots",
+ "houses": [
+  "Massachusetts Historical Commission records list 386 inventoried properties in Hudson. The style most often recorded is Queen Anne, at 48, followed by Victorian Eclectic at 33 and Italianate at 20. Those styles trade on trim: turned porch posts, brackets, wide frieze boards, window hoods, and corner boards with shaped caps.",
+  "That kind of detail fails in the same few places. The bottom of a post sits in standing water, a bracket top collects it, and a sill with no pitch holds it. A 29-day yearly average of days that never rise above freezing makes it worse, because meltwater from an ice dam runs behind the fascia and into the soffit.",
+  "Newer houses have simpler trim, but the rule is the same. We open the questionable piece before we price it, since a painted face can hide soft wood. The cost of a corner board is small. The cost of the framing behind it is not."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house calls for it",
+ "material": [
+  "Cellular PVC goes at the bottom of corner boards, on sills, fascia and anywhere water collects, since it will not rot. Primed wood is the better answer where a profile has to match an old original or take a deep paint color. Soffit venting is matched to the attic so moisture leaves. Where a custom profile is needed, we cut it on site; the Woburn arch below is an example."
+ ],
+ "permitHeading": "Historic review",
+ "permit": "Hudson has a local historic district, Felton, Silas Historic District. Inside it, exterior changes seen from a public way, including a change of trim material, can need a certificate from the district commission before work begins. Outside it, like-for-like repair is usually ordinary work, and the town's building department decides if a permit applies.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our trim photographs are from Woburn, 22 miles east of Hudson. A Palladian arch needed a curved casing nobody sells, so it was cut and fitted in PVC on site. It shows custom PVC work and not Hudson's own period details."
+ },
+ "faqs": [
+  {
+   "q": "Can you copy a bracket that has rotted?",
+   "a": "Yes. We take the profile from the most intact surviving piece and cut a new one in PVC or primed wood."
+  },
+  {
+   "q": "Why does the paint peel under my gutter?",
+   "a": "Water is usually getting behind the gutter or the fascia board. Peeling in a line at that height points to it."
+  },
+  {
+   "q": "Do you replace soffit and fascia together?",
+   "a": "Often, since a failing fascia has usually wet the soffit beside it."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS; M.G.L. c. 40C; our project records."
+}

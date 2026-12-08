@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "holliston",
+ "meta": "Siding replacement in Holliston, MA: full tear-off to the sheathing, hidden layers, lead and asbestos questions on older houses. Free written estimate.",
+ "answer": "Maia Construction takes Holliston siding off to the sheathing, repairs what the old wall was hiding, and re-clads in the material you choose. Hidden damage is priced at a rate set in the written scope before the first panel comes off. The estimate is free.",
+ "housesHeading": "What comes off a Holliston wall",
+ "houses": [
+  "Replacement is a decision about age, and Holliston's housing is old enough to make it common. By Census figures 72% of the town's homes were built before 1980, and 36% before 1960. A house that old may have been re-sided already, with new siding nailed over earlier siding, sometimes two courses deep.",
+  "The 1950s alone account for 16% of Holliston's homes. Mid-century walls are where asbestos-cement shingles turn up beneath later siding. Looking at a wall will not tell us, so a sample is the sensible first step; the state environmental agency sets the rules for taking it out and disposing of it. If shingles of that kind are found, the written scope changes before work continues.",
+  "Once everything is off we look at what the wall was doing. Sheathing, sills and band joists that took water are repaired, photographed and billed at the rate already set in the scope, so a soft board is a line on the invoice, not a negotiation. Then new drainable wrap goes up, flashed at every opening. Siding laid over siding is rarely our advice: it hides exactly the damage that decides how long the new wall lasts."
+ ],
+ "materialHeading": "Choosing what goes back",
+ "material": [
+  "The tear-off is identical whatever goes back on: vinyl, fiber cement, cedar or a wood clapboard profile can all be hung on a properly prepared wall. Siding at the end of its first life is usually brittle vinyl, aluminum, asbestos-cement or painted wood that no longer holds paint. The estimate lays out the options for your house."
+ ],
+ "permitHeading": "Lead and the permit",
+ "permit": "Painted surfaces disturbed on a house built before 1978 fall under the federal lead-safe rules. Ask any contractor, us included, for a written description of how that will be handled. Holliston's building department expects a permit for a replacement, and we file it.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, seven miles northeast of Holliston, we took a split-level down and re-clad it in grey vinyl over the original brick base, with black shutters and white trim. It shows a full tear-off and finish, and does not show a Holliston house."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "It is rarely our advice. Covering hides rot and traps moisture, and the wall stays unflashed."
+  },
+  {
+   "q": "What if you find rotted sheathing?",
+   "a": "It is replaced, photographed, and billed at the agreed rate from the written scope. Nothing is added without the photograph."
+  },
+  {
+   "q": "Do you haul the old siding away?",
+   "a": "Yes. The tear-off debris leaves with us and the beds and walkways are covered while we work."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; our written-scope process."
+}

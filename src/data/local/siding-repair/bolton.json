@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "bolton",
+ "meta": "Siding repair in Bolton, MA: cracked or loose panels after a freeze, interior stains, and borrowing a match from a hidden wall. Written estimate.",
+ "answer": "Maia Construction repairs siding in Bolton, beginning with the source of the damage. A damp patch indoors can trace to a flashing gap outside, and a faded wall will not accept a new panel without showing it. We tell you when a re-side is the sounder choice.",
+ "housesHeading": "Frost cycles and brittle panels",
+ "houses": [
+  "NOAA counts 132 frost nights a year at the town center, ranging from 109 to 154 across the years in the record. A vinyl wall expands and contracts through each one. Panels pull against their fasteners in the cold and can split where a nail was driven too hard, so a split or sagging panel after a hard freeze is a common reason to call.",
+  "The same record lists 31 days a year when the thermometer never gets above freezing, and 5 nights at or below zero. Cold plastic is hard and brittle. A shovel, a ladder or a falling branch that a warm panel would shrug off can punch a hole in it. The hole is the visible damage, but an interior stain tells you more.",
+  "Water follows gravity to the lowest gap. A ceiling stain or wet window casing often has its source in missing flashing above or beside the spot, not in the panel in front of it. We trace the path of the water before replacing anything, because a new panel placed over an open flashing joint solves nothing."
+ ],
+ "materialHeading": "Making new match old",
+ "material": [
+  "Sun-faded vinyl will not match a panel straight from the carton. The workaround is to take sound panels from an elevation nobody sees, such as the back wall behind a shed, and put the new stock in that hidden spot. Older profiles can be out of production, and then the borrowed panel is the only way to get a true match. When the whole wall is brittle or the sheathing behind it has rotted, a patch is money wasted, and we say that in plain terms. We take dated photographs of the damage to support an insurance claim."
+ ],
+ "permitHeading": "Small repairs and big ones",
+ "permit": "Minor repairs can fall outside the permit rule, and the town's building department is the office that rules on it. A repair that grows to cover whole walls needs a permit, which we file. After storm damage, notify your insurer before work begins and hold on to the photographs.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Is it possible to swap out a single panel?",
+   "a": "If a matching one exists, yes. We usually borrow it from a back wall and put new stock there."
+  },
+  {
+   "q": "There is a stain on my ceiling below an outside wall. Is the siding to blame?",
+   "a": "Often the entry point is flashing some distance from the stain, so we follow the water first."
+  },
+  {
+   "q": "Do you file the insurance claim?",
+   "a": "No, the claim is yours to file. We supply detailed photographs of the damage."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; 780 CMR."
+}

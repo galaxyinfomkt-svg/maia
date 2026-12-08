@@ -1,0 +1,38 @@
+{
+ "meta": "Exterior trim in Sterling, MA: fascia, soffit, corner boards and sills, built for a 50 psf ground snow load and the ice dams it brings.",
+ "answer": "Maia Construction rebuilds the trim on Sterling houses: fascia, soffit, corner boards, casings and porch parts. Rot-prone spots get cellular PVC, parts that must look original stay wood, and every sill is pitched to shed water.",
+ "housesHeading": "Snow, ice and the roof edge",
+ "houses": [
+  "Sterling's building code sets a ground snow load of 50 psf and a flat-roof figure of 35 psf. Snow that deep sits for weeks. When attic heat reaches it, the bottom layer melts, runs to the eave and refreezes, building a ridge of ice. That dam holds meltwater back and drives it up under the shingles, down the back of the fascia and into the soffit.",
+  "Roof edges fail first for that reason. A fascia hidden behind a gutter stays wet, corner boards take splash at their feet, and a flat sill keeps a puddle. We start there, before siding is touched, since a new wall hung on rotted boards will fail along with them.",
+  "Venting belongs to the same job. Vents are sized to the attic so the roof stays cold in winter and snow melts from the top, not from underneath."
+ ],
+ "materialHeading": "PVC or wood",
+ "material": [
+  "Cellular PVC cannot rot, so it goes where water collects: sills, the feet of corner boards, fascia. Wood stays on parts that must look original, such as a porch rail or a casing that has to match an old profile. Curved or arched pieces are cut on site to the profile. Sills are pitched outward, so water leaves the opening instead of pooling under it."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Replacing a few boards can be an ordinary repair that does not need a permit; a larger rebuild of fascia, soffit and porch parts can. Sterling's building department decides, and we file it as your contractor when it does.",
+ "nearbyHeading": "Trim jobs on file",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The nearest photographed job with trim is in Worcester, 12 miles south, where a Dutch Colonial's porch was rebuilt along with its siding. It shows trim finished beside new siding, and it does not show roof-edge work."
+ },
+ "faqs": [
+  {
+   "q": "What rots the fascia on my house?",
+   "a": "Water held behind the gutter, often after an ice dam forces meltwater under the shingles. The board is replaced and the venting gets a look."
+  },
+  {
+   "q": "Do you replace soffit and its vents?",
+   "a": "Yes, with vents sized to the attic."
+  },
+  {
+   "q": "Can PVC trim be painted?",
+   "a": "Yes, with a paint made for it. Color matching an old painted house is a separate step we check before ordering."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); our project records.",
+ "service": "exterior-trim",
+ "city": "sterling"
+}

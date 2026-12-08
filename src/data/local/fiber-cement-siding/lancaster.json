@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "lancaster",
+ "meta": "Fiber-cement siding in Lancaster, MA: HardiePlank boards, 116 mph design wind, clearances and joints. Free written estimate from Maia Construction.",
+ "answer": "Fiber-cement siding suits Lancaster's weather: it does not rot or burn, and it holds on a wall designed for 116 mph wind. Maia Construction installs HardiePlank with the clearances, flashing and sealed edges the maker specifies.",
+ "housesHeading": "Where a heavy board earns its place",
+ "houses": [
+  "The state building code gives Lancaster a design wind speed of 116 mph. A board that weighs more than vinyl sits flat in that wind and does not drum or lift at an exposed gable. Lancaster also added housing in the 2000s: 19% of homes date from that decade, and houses of that age often have straight, flat wall framing that shows off a fiber-cement board.",
+  "A flat wall is also a test. Fiber cement shows every dip in the wall in low sun, so we check the wall for plane before hanging anything, and shim or furr where it rolls. A board cannot flex into line as a vinyl panel can.",
+  "The median home here is valued at $519,100, and that supports a siding that is painted and long lived instead of the cheapest option on the shelf. We say that as arithmetic about what the house is worth, not a claim about what neighbors choose."
+ ],
+ "materialHeading": "Boards, clearances and finish",
+ "material": [
+  "We have photographed HardiePlank on a new carriage house in Marlborough, and Lancaster work uses the same James Hardie product. The boards are cut with dust control, kept clear of roofs, decks and grade, and gapped and flashed behind every butt joint. Cut edges are sealed, and boards are blind-nailed where the profile allows. You can choose factory-finished ColorPlus or a primed board you paint. The manufacturer's warranty depends on installing to spec, and we install to spec."
+ ],
+ "permitHeading": "Permit and the stretch code",
+ "permit": "Lancaster follows the state's stretch energy code, adopted in 2011, and a re-side that opens the wall can bring insulation or air-sealing questions with it. A new wall covering needs a building permit, which we file with the town's building department.",
+ "nearbyHeading": "Fiber cement with pictures",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed HardiePlank job is the carriage house in Marlborough, 10 miles southeast of Lancaster. It is a new outbuilding rather than a house, so it shows the product and the finish but not a re-side of an existing wall."
+ },
+ "faqs": [
+  {"q": "Is fiber cement heavier to install?", "a": "Yes. The boards are heavier than vinyl and need more hands and careful cutting, which is why the crew prepares the wall first."},
+  {"q": "Does it need painting?", "a": "A factory-finished board arrives colored. A primed board is painted after it goes up."},
+  {"q": "Can it touch the ground or a roof?", "a": "No. It is kept clear of grade, decks and roofs so it can dry."}
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); ACS 2020-24 (B25034); Mass. DOER adoption list, 2026-11-03; projects.ts record of the Marlborough job."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "hudson",
+ "meta": "Clapboard siding in Hudson, MA: wood, fiber cement or vinyl clapboard for 1800s houses, with corner boards and casings done first. HIC #204634.",
+ "answer": "Maia Construction puts clapboard back on Hudson houses in primed wood, fiber cement or vinyl. Clapboard is a profile and not a material, so the choice depends on the house. Trim and casings are repaired first, and the exposure is matched to the old wall.",
+ "housesHeading": "Clapboard on the 1800s houses",
+ "houses": [
+  "The state inventory counts 167 Hudson buildings dated to the 1800s, plus 6 from before 1800, with the oldest recorded at 1693. Clapboard is the original skin of most houses from those centuries, in the Italianate, at 20 recorded, and Greek Revival, at 17.",
+  "The profile has rules. On a Greek Revival, the boards run under wide corner pilasters and a flat frieze, and the exposure, the visible band of each board, is part of the look. On an Italianate, the boards stop against brackets and tall window hoods. Change the exposure and the proportions of the wall change.",
+  "A partial wall is the hard case. When only one side is being resided, new boards must show the same exposure as the old and land evenly at the window heads. We lay out the courses from a window head, not from the ground, so the lines read as one."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar clapboard is the closest match to an original, and wood boards are back-primed before they go up. Fiber cement lap gives the painted-wood look with less upkeep. Vinyl clapboard costs least to maintain but shows a thinner shadow line. Whichever is chosen, the trim comes first: corner boards, casings and the water table are repaired, not wrapped in aluminum, because old aluminum wrap hides rot."
+ ],
+ "permitHeading": "Historic review before you choose",
+ "permit": "Hudson's Felton, Silas Historic District is a local district under M.G.L. c. 40C, so a change of siding material visible from a public way there can need a certificate from the district commission first. There are no National Register districts listed for the town, and a National Register listing alone would not restrict a private owner anyway. Elsewhere, the town's building department decides if a permit is needed.",
+ "nearbyHeading": "Clapboard work in photographs",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our clapboard-related photographs are in Woburn, 22 miles east, on a ranch with new siding and custom PVC trim. That is trim and layout work, not a wood-clapboard restoration, and we do not have a Hudson clapboard job photographed."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the exposure on my old boards?",
+   "a": "Yes. We measure the old exposure and lay the new boards to it, working from the window heads."
+  },
+  {
+   "q": "Is fiber cement allowed on an old house?",
+   "a": "In most places yes. Inside the historic district, the commission decides."
+  },
+  {
+   "q": "What happens to the old corner boards?",
+   "a": "If they are sound they stay and get repaired. If rotted, they are replaced before the siding goes on."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ."
+}

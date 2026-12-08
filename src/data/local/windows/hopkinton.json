@@ -1,0 +1,38 @@
+{
+ "meta": "Window replacement in Hopkinton, MA: insert or full-frame, 1990s units with failed seals, glass by elevation, and Mass Save rebates. Free estimate.",
+ "answer": "Windows in Hopkinton are measured one opening at a time, with the choice of insert or full-frame made from the condition of each sill. We flash every unit with a sill pan. Maia Construction estimates are free and written.",
+ "housesHeading": "Double-pane units from the 1990s",
+ "houses": [
+  "The 1990s account for 18% of Hopkinton homes, and many of those walls hold early double-pane windows. After about thirty years a failed edge seal lets moisture into the gap, and the glass clouds. A clouded unit has stopped doing its insulating job.",
+  "Fogged units set in a sound frame are the easy case. We measure each opening at three points, order an insert replacement, and keep the interior trim. Where a sill is soft or the frame is out of square, a full-frame replacement is the better job.",
+  "Only one opening is open at a time, so no room is left exposed overnight. Bedroom windows are checked for escape size before anything is ordered, since a smaller replacement can break that rule."
+ ],
+ "materialHeading": "Glass chosen by heat source",
+ "material": [
+  "Heating fuel changes what glass is worth. Of 6,660 occupied homes in town, 3,615 burn gas, 2,166 burn oil, 498 run on electricity and 261 use bottled gas. Oil and electricity cost the most to make up for heat leaking out, so those houses see the biggest return from a low-e coating chosen for each elevation. A gas-heated house is usually well served by a good double-pane unit sealed carefully at the frame. Weight pockets, where old cord-and-weight sashes were removed, are insulated before the new unit goes in."
+ ],
+ "permitHeading": "Rebates, lead and permit",
+ "permit": "Eversource supplies both electricity and gas in Hopkinton, and Eversource is a Mass Save sponsor. In 2026, Mass Save lists $75 per window, and only for single-pane windows replaced with ENERGY STAR Most Efficient models that were counted in a Home Energy Assessment first; confirm current terms at masssave.com. The federal credit covered work through December 31, 2025, so it does not apply to 2026 installs. Plan a building permit, and if the house predates 1978, ask in writing how lead-safe rules will be handled.",
+ "nearbyHeading": "Window work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window job we can show is in Woburn, 26 miles northeast: replacement windows and a bay on a ranch. It shows the finish, not a Hopkinton house."
+ },
+ "faqs": [
+  {
+   "q": "Do bedroom windows have size rules?",
+   "a": "They need to be big enough to climb out of in a fire, so we check egress before ordering."
+  },
+  {
+   "q": "Insert or full-frame?",
+   "a": "Insert when the frame and sill are sound; full-frame when they are not."
+  },
+  {
+   "q": "Is the federal credit available this year?",
+   "a": "No. It covered improvements made through December 31, 2025."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule.",
+ "service": "windows",
+ "city": "hopkinton"
+}

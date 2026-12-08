@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "bolton",
+ "meta": "Clapboard siding in Bolton, MA: wood, fiber-cement or vinyl lap for Greek Revival and Colonial Revival houses, exposure and trim. HIC #204634.",
+ "answer": "Maia Construction replaces and repairs clapboard on Bolton houses. Clapboard is a profile, so the choice is among primed wood, fiber-cement lap and vinyl clapboard, and the trim around it is repaired first. The estimate is free and written.",
+ "housesHeading": "The profile on older Bolton houses",
+ "houses": [
+  "Bolton's inventory lists 235 buildings dated to the 1800s, and Greek Revival (31) and Colonial Revival (25) are among its most-recorded styles. Both are lap-sided styles, with a narrow board exposure, flat corner boards and a pilaster or plain casing at the door. On those houses the clapboard is part of the look, and the trim around it carries as much of the character as the boards do.",
+  "Twelve percent of the town's homes predate 1940. A wall of that age has often been wrapped at some point in aluminium or vinyl, and the wrap can hide wet trim. We pull a piece back and read the corner boards, the water table and the window casings before agreeing to a profile.",
+  "On a partial wall, such as a new addition against an old front, the exposure must be matched so the lines of the boards meet at the window heads. We lay the courses out from the windows, not from the bottom, so the rhythm stays even."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Primed pine or cedar clapboard looks right on a Greek Revival front and repaints well, but it needs back-priming and a gap from the ground. Fiber-cement lap gives the same shadow line with less upkeep. Vinyl clapboard is the lowest-maintenance of the three, and its depth reads well on a plain wall with simple trim. We repair the trim first and do not wrap it in aluminium."
+ ],
+ "permitHeading": "Permit and review",
+ "permit": "Replacing clapboard is work the town's building department decides on, and we file for it as the contractor. The state inventory records no local historic district in Bolton, so no commission certificate is required for the exterior of a house here. The National Register districts (Bolton Center, East End and Pan) do not by themselves restrict private work.",
+ "nearbyHeading": "Lap siding with trim, photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 23 miles east of Bolton, a ranch got new vinyl siding with custom PVC trim cut on site. It shows vinyl and new trim on a ranch, not wood clapboard on an old house."
+ },
+ "faqs": [
+  {
+   "q": "Is aluminium wrap a problem?",
+   "a": "It can hide rot in the trim underneath. We open a section before pricing."
+  },
+  {
+   "q": "Can fiber-cement lap look like wood clapboard?",
+   "a": "Yes. It gives the same shadow line, and it is painted or factory-finished."
+  },
+  {
+   "q": "Will new boards line up with the old ones?",
+   "a": "We match the exposure on partial walls and lay out from the window heads."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); National Park Service National Register FAQ."
+}

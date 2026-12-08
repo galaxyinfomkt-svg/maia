@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "bolton",
+ "meta": "Fiber-cement siding in Bolton, MA: HardiePlank on high-value homes, clearances, joints and paint. Written estimate from Maia Construction, HIC #204634.",
+ "answer": "Maia Construction installs James Hardie fiber-cement siding on Bolton houses. The board does not rot or burn, it weighs more than vinyl, and it must be cut, gapped and flashed to the manufacturer's rules. Estimates are free and in writing.",
+ "housesHeading": "Where a board like this pays off",
+ "houses": [
+  "The Census puts Bolton's median home value at $796000. At that level a house is often expected to look like painted wood, and fiber cement is the board that does it without the rot cycle of wood. It is a choice about the finish people see from the road.",
+  "Bolton gets 48 inches of precipitation in an average year, according to NOAA. A board that holds its shape in a wet year suits that, but only if it is installed with the gaps the maker specifies: clear of roofs, decks and grade, and with a flashed joint behind every butt seam. Water that gets behind a board here has to be able to leave.",
+  "Weight changes the job. Fiber cement is heavier than vinyl, and a wall that is not flat shows every dip in low sun. We check the plane of the wall before the first board goes up and shim or plane where the framing has moved."
+ ],
+ "materialHeading": "Primed or factory-finished",
+ "material": [
+  "Factory-finished boards in the ColorPlus line arrive with the color baked on, which removes a painting step on site. Primed boards give a wider choice of color and let a painter match an existing house. Either way, every cut edge is sealed before it goes on the wall, and the nails go where the profile allows blind fastening. The maker's warranty depends on the board being installed to its instructions, which is one more reason the clearances matter."
+ ],
+ "permitHeading": "Permit and dust",
+ "permit": "A full re-side in fiber cement is work the town's building department decides on, and we file for it as the contractor. Cutting the board throws fine silica dust, so we cut with dust control and keep it out of neighbors' yards. On a house built before 1978 the lead-safe rules apply to the old paint under the siding, and you should ask us in writing how it will be handled.",
+ "nearbyHeading": "Fiber cement we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 7 miles southeast of Bolton, we installed HardiePlank on a new carriage house. It shows the board on a plain new wall, not a re-side of an older house."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "A primed board does, and the finish needs recoating over time. A factory-finished board starts with its color already on."
+  },
+  {
+   "q": "Can it go on any wall?",
+   "a": "On a wall that is flat. We check the plane first, because the board is stiff and shows dips."
+  },
+  {
+   "q": "Is the manufacturer's warranty automatic?",
+   "a": "No. It depends on the installation following the instructions, so we install to them."
+  }
+ ],
+ "sources": "US Census ACS 2020-24; NOAA RCC-ACIS 1991-2020; our Marlborough job record; EPA RRP rule."
+}

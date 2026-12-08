@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "lancaster",
+ "meta": "Exterior trim in Lancaster, MA: fascia, soffit, corner boards and sills under 47 inches of precipitation and heavy roof snow. Free written estimate.",
+ "answer": "Exterior trim in Lancaster takes more water than the siding beside it: 47 inches of precipitation a year, plus snow that slides and melts at the roof edge. Maia Construction rebuilds fascia, soffit, corner boards and sills so water drains away from them.",
+ "housesHeading": "Where trim fails on a snowy roofline",
+ "houses": [
+  "State code sets the ground snow load in Lancaster at 50 psf and the flat-roof figure at 35 psf. That is a lot of weight sitting above the fascia board every winter, and as it melts it runs down the roof to the edge. Trim there is the first thing to take the water.",
+  "The usual failure is slow. Meltwater backs up behind a gutter, soaks the fascia from the back, and the board rots from the inside while its painted face still looks fine. Ice dams make it worse by pushing water upward behind the fascia and into the soffit. Where a house has a heated attic or poor soffit venting, the effect is stronger.",
+  "Lower on the house, a corner board that sits on a wet deck or a sill that holds a puddle will rot from its bottom edge. We check these before quoting, by probing the wood with a screwdriver, and we show the owner where it gives."
+ ],
+ "materialHeading": "Cellular PVC or wood for trim",
+ "material": [
+  "Where water lingers, fascia behind a gutter, a sill, the foot of a corner board, we install cellular PVC, which absorbs nothing. Porches with period profiles can still call for wood. A sill leaves us sloping outward, the soffit vents are sized to the attic above, and an odd profile is cut on the job when no stock board fits."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Swapping trim board for board is often handled as ordinary repair, though the town's building department makes that call, and a rebuilt porch may need a permit that we file. On a house built before 1978, scraping or cutting painted trim falls under the federal lead-safe rules, so ask any contractor in writing how it will be handled.",
+ "nearbyHeading": "Trim work with pictures",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our nearest job that includes trim is in Worcester, 15 miles southwest: a Dutch Colonial re-sided in vinyl with a rebuilt front porch. It shows trim and porch work, though not the roof-edge detail described above."
+ },
+ "faqs": [
+  {"q": "How can I tell if my fascia is rotted?", "a": "Look for peeling paint along the lower edge or a soft spot when you press it with a screwdriver. Dark staining under a gutter is another sign."},
+  {"q": "Will new trim stop ice dams?", "a": "No. Trim sheds water better, but ice dams are caused by heat escaping into the attic, which is a ventilation and insulation question."},
+  {"q": "Do you make trim to match an old profile?", "a": "Yes, we cut it on site to the old profile."}
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; EPA RRP rule; our project records."
+}

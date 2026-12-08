@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "bellingham",
+ "meta": "Entry and patio door installation in Bellingham, MA: snow load, thresholds, sliders and storm doors. Free written estimate, HIC #204634.",
+ "answer": "When a door binds in winter or lets water in, look at the opening around it before blaming the slab. Maia Construction installs entry doors, patio sliders and storm doors in Bellingham, where the design snow load on the ground is 40 psf.",
+ "housesHeading": "Entries under snow",
+ "houses": [
+  "Bellingham's ground snow load is 40 psf under the state code, with a flat-roof figure of 35. Snow slides off a roof onto the steps and the threshold, and a door that jams every winter often sits in an opening that has gone out of true.",
+  "Ten percent of the town's homes are in two-to-four-family buildings, and 635 are in buildings of five or more. Shared and rear entries there raise their own questions about who can open the unit, and when.",
+  "Each door is screwed back into the framing, with long screws on the hinge side, and a pan goes beneath the threshold. Nothing is left open overnight. These steps all target winter failures: a slab that binds, meltwater creeping in under the threshold, a sidelight that fogs."
+ ],
+ "materialHeading": "Fiberglass, steel and sliders",
+ "material": [
+  "Fiberglass holds its form and shrugs off dents and rust, so it fits an entry that takes sleet and slush all winter. Under a covered porch, insulated steel makes sense. Pella is the slider we have installed, and a customer review mentions a ProVia storm door. The written scope says which product goes where, so you can see why before you sign."
+ ],
+ "permitHeading": "Permit",
+ "permit": "The building department decides whether swapping a door calls for a permit. We ask before ordering and file the paperwork if it does. Houses from before 1978 may have lead paint on the old casings, so ask how it will be handled, in writing.",
+ "nearbyHeading": "Doors in our photos",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door photographs are from Norfolk, 8 miles east of Bellingham's centre: a patio slider swapped out, and a fiberglass door at the entry with sidelights beside it, both insulated and cased in full."
+ },
+ "faqs": [
+  {
+   "q": "Why does my door catch in winter?",
+   "a": "Usually the frame has dropped and the opening has lost its square, so the slab binds when the wood swells."
+  },
+  {
+   "q": "How long does a slider take?",
+   "a": "The Norfolk slider in our photographs went in within one day."
+  },
+  {
+   "q": "Steel or fiberglass?",
+   "a": "Fiberglass where weather hits the door, insulated steel where a porch roof covers it."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); ACS 2020-24 (B25024); our project records."
+}

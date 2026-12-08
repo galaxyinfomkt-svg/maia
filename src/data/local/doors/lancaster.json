@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "lancaster",
+ "meta": "Entry and patio door installation in Lancaster, MA: sill pans, thresholds, sliders and storm doors. Own crew, free written estimate. HIC #204634.",
+ "answer": "Maia Construction sets entry doors, sliders, French doors and storm doors in Lancaster. A leaking door usually points to the rough opening, so the sill and framing get attention before a new slab goes in.",
+ "housesHeading": "Single-family houses with decks and patios",
+ "houses": [
+  "Lancaster is a town of owners in their own houses: 85% of homes are owner-occupied, and 82% are single-family. That means nearly every door is the homeowner's to decide on, and many houses have a back slider onto a deck or patio as well as a front entry. Of 3,025 homes, 2,478 are detached.",
+  "A door fails where the opening fails. An unflashed sill lets water into the subfloor, framing that has settled leaves the unit out of square, and a threshold set at the wrong height catches the weather stripping. Swapping the slab alone repeats the fault. We open the sill area, check the framing, and put a sill pan under every threshold.",
+  "Hinge-side screws run long, into the framing behind the jamb, so the door hangs from the structure and not from the casing. By dark the opening is closed and locked."
+ ],
+ "materialHeading": "Fiberglass, steel and sliders",
+ "material": [
+  "A front step that takes rain and sun is a fiberglass job: it will not dent or rust. Under a porch roof, insulated steel does the work. At the back we hang sliders and French doors, and a storm door can go over any of them. Our photographed work includes a ProVia storm door and a Pella slider."
+ ],
+ "permitHeading": "Permit and the drive out",
+ "permit": "A like-for-like door may or may not need a permit, so the building department has the last word; widening an opening for a slider does. We file what is required. The shop is in Charlton, 36 road miles from Lancaster by way of I-190, I-290 and Route 20, so the estimate visit is scheduled in advance.",
+ "nearbyHeading": "Door work with pictures",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Norfolk, 29 miles southeast of Lancaster, is where our door pictures come from: a patio slider swapped in a single day, plus a fiberglass entry with sidelights."
+ },
+ "faqs": [
+  {"q": "Why does my new door still leak?", "a": "Usually the sill. A door set on an unflashed or out-of-level sill leaks no matter how good the slab is."},
+  {"q": "Can a window opening become a patio door?", "a": "It can, but the framing has to be cut and headed, and that needs a permit."},
+  {"q": "Do you add storm doors?", "a": "Yes, over a new or an existing entry."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); company records for Charlton shop; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "clinton",
+ "meta": "Fiber-cement siding in Clinton, MA: HardiePlank installed to spec, clear of roofs and grade, in a town code-rated for 50 psf ground snow. HIC #204634.",
+ "answer": "Maia Construction installs fiber-cement boards on Clinton homes with gaps and flashing behind each butt joint and the clearances the maker requires. The board does not rot and does not burn, and it is heavier than vinyl.",
+ "housesHeading": "Snow, weight and clearances",
+ "houses": [
+  "The building code table gives Clinton a ground snow load of 50 psf and a flat-roof figure of 35 psf. For a fiber-cement wall that means roofs shed heavy snow onto whatever sits below, so boards are kept clear of roof surfaces by the gap the maker specifies. A board that touches a roof or sits in snow against grade wicks water and fails early.",
+  "Fiber cement is heavier than vinyl, and it shows every dip in the wall when low sun rakes across it. The framing is checked for plane before boards go up, and low spots are shimmed. Houses from the 1980s, 13% of Clinton's homes, usually have flat walls and square framing that suit the board.",
+  "Boards are cut with dust control, edges are sealed after cutting, and nails are driven blind where the profile allows. The manufacturer warranty depends on installing to spec, which is one reason clearances are not negotiable. A board left bare at a cut end drinks water, so every cut edge is sealed before it goes up, and a butt joint gets flashing behind it instead of caulk alone."
+ ],
+ "materialHeading": "Factory finish or primed",
+ "material": [
+  "The board comes factory-finished (ColorPlus) or primed for paint on site. Factory finish saves a coat of field labor; primed board lets you pick any color later. James Hardie's HardiePlank is the board we installed on the Marlborough carriage house below."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Re-siding a house in fiber cement needs a building permit from Clinton's building department. We file it, and the extra weight on the wall is part of what the contractor's application describes.",
+ "nearbyHeading": "Fiber cement we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 8 miles southeast, we put HardiePlank on a new carriage house. It shows the board on a new, flat wall, not a retrofit on an older Clinton house."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Primed board does; factory-finished board arrives colored."
+  },
+  {
+   "q": "Is it heavier than vinyl?",
+   "a": "Yes, noticeably, and the wall is checked for plane before it goes up."
+  },
+  {
+   "q": "Why does the board need a gap at the roof?",
+   "a": "Snow and water pile there and the board wicks it up if it touches."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-24 (B25034)."
+}

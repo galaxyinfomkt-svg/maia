@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "bellingham",
+ "meta": "Fiber-cement siding in Bellingham, MA: HardiePlank on a town where 4,946 of 6,691 homes are detached. Free written estimate, HIC #204634.",
+ "answer": "Fiber-cement board gives a Bellingham house the look of painted wood without rot or fire risk, but it is heavy and shows every dip in a wall. Of the town's 6,691 homes, 4,946 are detached, so many have four open walls for low sun to rake across.",
+ "housesHeading": "Open walls and low sun",
+ "houses": [
+  "The Census counts 4,946 detached houses among Bellingham's 6,691 homes, plus 557 attached ones. A detached house has four exposed walls, and each is a long plane in the evening sun. Fiber cement shows every dip in low light, so we check the wall for flatness before a single board goes up and straighten it where it falls short.",
+  "State code gives the town a design wind speed of 121 mph. The board is heavier than vinyl and is fixed to the framing at the maker's spacing, blind-nailed where the profile allows. On an exposed gable end, that fastening is what holds the wall.",
+  "Clearances matter as much as fastening. Board stays clear of roofs, decks and the ground, each butt joint is gapped and flashed behind, and every cut edge is sealed."
+ ],
+ "materialHeading": "Factory-finished or primed board",
+ "material": [
+  "We install James Hardie's HardiePlank, the board on our Marlborough carriage house. ColorPlus comes factory-finished, while primed board is painted once it is hung. The maker's warranty depends on installing to its instructions, which is one more reason to hold the clearances. Cutting throws dust, so it is done with dust control."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Expect a building permit for a fiber-cement re-side. The town's building department decides what it needs, and we file the application as your contractor. A house built before 1978 brings in the federal lead-safe rules whenever painted surfaces are disturbed, so ask in writing how that will be handled.",
+ "nearbyHeading": "Fiber cement you can look at",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Nothing in Bellingham has been photographed yet. The nearest fiber-cement job is 18 miles north, in Marlborough: HardiePlank on a new carriage house."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement better than vinyl?",
+   "a": "They are different products. Fiber cement is painted, heavy and rot-proof; vinyl is light and needs no paint."
+  },
+  {
+   "q": "Does it need painting?",
+   "a": "Primed board does. ColorPlus board arrives with a factory finish."
+  },
+  {
+   "q": "Can it go on a wavy wall?",
+   "a": "Poorly. We flatten the wall first or suggest another product."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR Table 301.2(2); projects record (Marlborough)."
+}

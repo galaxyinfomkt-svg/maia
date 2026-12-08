@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "bolton",
+ "meta": "Exterior trim in Bolton, MA: fascia, soffit and corner boards under heavy snow load and ice dams, rebuilt in cellular PVC or wood. HIC #204634.",
+ "answer": "Maia Construction rebuilds soffit, fascia, corner boards and casings on Bolton houses, using cellular PVC where water sits and wood where the house calls for it. The estimate is free and in writing.",
+ "housesHeading": "Snow on the roof, water in the trim",
+ "houses": [
+  "The state code sets Bolton's ground snow load at 50 psf and a flat-roof load of 35 psf. That is a lot of weight sitting on an eave for weeks, and what it melts into is the problem. Heat leaking from the attic melts the snow near the ridge, the water runs down to the cold overhang and refreezes, and the ice builds into a dam.",
+  "An ice dam pushes water backward under the shingles, behind the fascia board and into the soffit. Over several winters the lower end of a fascia and the outer edge of the soffit go soft, and the paint lifts in a line along the eave. This is the first place to look on a house with a long run of low roof.",
+  "The other weak points are lower down. The bottom of a corner board sits where snow piles against the wall. A sill that does not pitch away holds water against the casing. A window head with no drip cap sheds into the trim below it. We open any suspect section before we price, because the extent of the rot depends on how far it runs behind the board."
+ ],
+ "materialHeading": "PVC low, wood where it belongs",
+ "material": [
+  "Cellular PVC goes where water sits: fascia behind a gutter, the foot of a corner board, sills and the trim that meets grade. Wood stays where a Federal or Cape house needs its original profile. The soffit is vented to match the attic, so moist air has a way out and the roof edge stays colder and drier. Custom profiles are matched, or cut on site where nothing on the shelf fits."
+ ],
+ "permitHeading": "Permit and lead",
+ "permit": "Like-for-like trim repair is often an ordinary repair, and the town's building department decides whether a permit applies. Trim on a house built before 1978 is likely to have lead paint, so ask us in writing how it will be handled before scraping or cutting starts.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 23 miles east of Bolton, a Palladian window needed a curved PVC casing. We cut it on site to fit the arch. It shows custom trim work, not an ice-dam repair."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if an ice dam hurt my fascia?",
+   "a": "Look for peeling paint in a line along the eave, or a soft spot when you press the board with a screwdriver."
+  },
+  {
+   "q": "Is PVC trim worth it on the lower boards?",
+   "a": "Yes, because it does not take up water. Wood is better kept for places where the original profile matters."
+  },
+  {
+   "q": "Can you add soffit vents?",
+   "a": "Yes, when the soffit is replaced. We match the vent area to the attic."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); Massachusetts Historical Commission inventory; EPA RRP rule."
+}

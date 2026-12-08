@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "marlborough",
+ "meta": "Cedar shingle siding in Marlborough, MA: new shingle walls, patching and weaving, on a town with buildings dated back to 1657. Free written estimate.",
+ "answer": "Maia Construction shingles walls in cedar in Marlborough, laying them by hand one course at a time over a breathable layer so the backs can dry. We also patch a damaged wall by weaving single shingles into it.",
+ "housesHeading": "Old houses and shingled walls",
+ "houses": [
+  "The state's inventory dates 55 Marlborough buildings to before 1800, the earliest to 1657, and another 817 to the 1800s. Of the styles it records here, Queen Anne (179 buildings) and Bungalow (53) are the two most associated with shingled walls and gables.",
+  "Shingling is slow because each course is its own decision. Side joints may never sit closer than an inch and a half to the joints under them, each shingle takes two fasteners, and the bottom row stays well above the ground so it can dry between storms. On a flared or curved gable, every shingle is trimmed to follow the line.",
+  "Cedar changes color after it goes up. Fresh shingles look pale beside weathered ones, then mellow from honey toward silver-grey over a year or two. When we work a handful of new shingles into an old wall, we tell the owner they will stand out at first."
+ ],
+ "materialHeading": "Which cedar, and how to finish it",
+ "material": [
+  "Western red cedar is the one we have photographed. White cedar is the other common choice, and either can go on natural or pre-finished. Marlborough is 30 miles from the coast, so what ages these walls is sun and rain more than salt air. Fasteners are stainless or hot-dipped, because bare steel leaves black streaks down the wood, and a ventilated or breathable layer behind lets the backs dry out."
+ ],
+ "permitHeading": "Permit and the National Register",
+ "permit": "Reshingling a whole wall is likely to need a building permit from Marlborough's building department. A National Register listing, by itself, does not restrict what a private owner does with private money; a local historic district does, and there an exterior change visible from the street can need the district's certificate first.",
+ "nearbyHeading": "Hand-laid cedar to look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The cedar work we have photographed is in Reading, 26 miles northeast of Marlborough. It wraps a gambrel-roofed addition in hand-coursed western red cedar, finished with new white trim and corner boards. It is a clean new wall, not a repair."
+ },
+ "faqs": [
+  {
+   "q": "Can a few cracked shingles be replaced alone?",
+   "a": "Yes, single shingles can be woven in. They will look lighter than their neighbors at first."
+  },
+  {
+   "q": "How fast does new cedar turn grey?",
+   "a": "It starts changing within the first year or two. How far it goes depends on how much sun and rain the wall gets."
+  },
+  {
+   "q": "Would cedar suit a very old Marlborough house?",
+   "a": "It can, if shingles were the original wall. We look at the framing and the old nail pattern first."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; National Park Service, National Register FAQ; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "marlborough",
+ "meta": "Fiber-cement siding in Marlborough, MA: HardiePlank on a local carriage house, plus clearances, joints and paint. Free written estimate. HIC #204634.",
+ "answer": "Maia Construction installs HardiePlank fiber-cement siding in Marlborough, and we have a photographed carriage house here. The board does not rot or burn, but it is heavy, cut with dust control and kept clear of roofs, decks and grade.",
+ "housesHeading": "Fiber cement on a Marlborough wall",
+ "houses": [
+  "We installed HardiePlank on a new carriage house in Marlborough. That job is the clearest local look at the product: painted-wood appearance, a wall that does not rot, and the same board on a small outbuilding that must stand up to the same weather as the house.",
+  "Marlborough's design snow load is 50 psf on the ground and 35 psf on a flat roof. That matters for fiber cement because snow piles at a roofline and against decks, and the board must stay clear of those surfaces so it does not sit wet. We keep the clearance the manufacturer requires.",
+  "The board is heavier than vinyl, and low sun shows every dip in a wall. We check the wall for plane before hanging and shim where it wanders, then gap and flash behind every butt joint and seal each cut edge."
+ ],
+ "materialHeading": "Factory finish or primed, and what it costs a house",
+ "material": [
+  "The Census puts Marlborough's median home value at $513,100, and on a house at that level a wall that outlasts a repaint cycle is easy to defend. Fiber cement comes factory-finished (ColorPlus) or primed for paint after it is up. The manufacturer's warranty depends on installing to spec, so we hold to the maker's nailing, gap and clearance rules."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "A fiber-cement wall needs a building permit, and Marlborough's building department decides. We file it as the contractor. The contract must show start and completion dates, a payment schedule and our HIC number; the deposit is capped at one-third of the price.",
+ "nearbyHeading": "Our Marlborough fiber-cement job",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The carriage house is in Marlborough itself. It is a new outbuilding, so it shows the board and finish, not a replacement on an old house."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Primed board is painted on site. Factory-finished board comes colored."
+  },
+  {
+   "q": "Can you put it on a house with an uneven wall?",
+   "a": "We check the wall for plane and correct it, since low sun shows dips."
+  },
+  {
+   "q": "Why is dust control part of the job?",
+   "a": "Cutting the board throws fine dust, so we cut with dust control and keep it off the neighbors' side of the lot."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); US Census ACS 2020-24; our project records (HardiePlank carriage house, Marlborough)."
+}

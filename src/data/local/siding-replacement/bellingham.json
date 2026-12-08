@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "bellingham",
+ "meta": "Siding replacement in Bellingham, MA: full tear-off, hidden layers, sheathing repair and lead-safe questions on pre-1978 houses. Free written estimate.",
+ "answer": "A replacement in Bellingham means pulling siding down to the sheathing, fixing what turns up under it at a rate agreed beforehand, then rewrapping the wall. With 25% of the town's homes built before 1960, old layers are a fair expectation.",
+ "housesHeading": "What comes off a Bellingham wall",
+ "houses": [
+  "Census figures show 12% of Bellingham's homes were built before 1940 and 25% before 1960. Houses of that age can be on a second or third skin, because a new layer was often fastened straight over the last, sometimes twice. The only way to count the layers is to start taking them off. A bid that skips the tear-off has not looked at the wall.",
+  "Once bare, the sheathing, sills and band joists can be inspected. Soft spots are repaired, photographed and charged at the figure written into your estimate in advance, which keeps a surprise behind the wall from turning into an argument on the porch. New wrap and flashing then go on before any siding.",
+  "We seldom advise siding over siding. It hides the damage under a thicker wall and lets the old wall's dips show through. Replacement is the call for brittle vinyl, aluminium, asbestos-cement, or painted wood that will not hold paint."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "Whatever follows, the strip-down is identical, so the new material is a separate decision. Vinyl, fiber cement and cedar shingle each have a page of their own here. The right one turns on the house, the budget and how much upkeep you will take on, and the written scope sets the options side by side so the prices compare like with like."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "Federal EPA lead-safe rules apply when painted surfaces are disturbed on a home built before 1978. We do not claim a firm certification, so ask any contractor, us included, to explain in writing how lead will be handled. Asbestos-cement shingles sometimes sit under later siding on mid-century houses, and MassDEP regulates their removal and disposal. A replacement needs a building permit from the town. The inventory data we use shows no local historic district in Bellingham.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Nothing from Bellingham has been photographed yet. The nearest strip-down is a split-level in Natick, about 15 miles away, re-clad in grey vinyl over its original brick base with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go straight over the old?",
+   "a": "We rarely recommend it, because covering a wall hides its problems."
+  },
+  {
+   "q": "What happens if the wall is rotten underneath?",
+   "a": "We repair and photograph it, then bill at the rate in your written scope."
+  },
+  {
+   "q": "How would I know if my siding has asbestos?",
+   "a": "Only a lab test can say. If we see a suspect cement shingle we stop and tell you before anything comes off."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; MACRIS via MassGIS; our project records."
+}

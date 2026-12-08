@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "ashland",
+ "meta": "Siding replacement in Ashland, MA: when a wall is past repair, what comes off, the sheathing underneath, and how we file the job. Free written estimate.",
+ "answer": "Replacing siding in Ashland means stripping every layer to the sheathing, repairing what the wall was hiding, and starting over with new wrap and flashing. The decision comes first: we say in writing whether the wall is past repair. Estimates are free and written.",
+ "housesHeading": "Older Ashland walls hide more",
+ "houses": [
+  "By the Census, 29% of Ashland homes were built before 1960 and 42% before 1980. Within that group, 13% predate 1940 and another 13% are 1950s houses. Those are the walls where a tear-off can turn things up: wood clapboard under aluminum, aluminum under vinyl, sometimes a layer of asbestos-cement shingle from mid-century. A removal that goes down to the sheathing is the only way to see which.",
+  "If the first siding is brittle vinyl, aluminum, or painted wood that no longer holds paint, the wall has reached the end of its life and replacing is the better spend. Covering over it is rarely a good idea, because whatever is rotting stays rotting under the new skin. Where sills, sheathing or band joists are soft, we repair them, photograph them, and price them at the rate agreed in the written scope.",
+  "Ashland sits 33 road miles from our Charlton shop, about 50 minutes without traffic by way of I-90 and Route 20, so a tear-off is planned wall by wall and closed up before the crew leaves. Walkways and beds are covered."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "Once the old wall is bare, the new material is a free choice: vinyl, fiber cement, cedar, or a wood clapboard. What does not change is the layering behind it. New drainable wrap goes up first with taped seams, flashing is set at every window and door, and only then the siding. The material pages describe each product; this decision is about the wall."
+ ],
+ "permitHeading": "Contract, permit and old siding",
+ "permit": "A residential job over $1,000 needs a written contract with start and completion dates, a payment schedule and the contractor's HIC number, and the deposit is capped at one-third of the price unless special-order materials cost more. Ashland adopted the stretch energy code in January 2013 and the specialized code in January 2025, so ask the building department which one governs a re-side. Asbestos-cement shingle, if it turns up, is regulated by MassDEP, and we stop and tell you before anything is disturbed.",
+ "nearbyHeading": "A tear-off we photographed nearby",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Six miles east in Natick, a split-level was stripped and re-clad in grey vinyl over its original brick base, with black shutters and white trim. It shows the finished result of a full tear-off, not the layers that came off."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go straight over the old?",
+   "a": "We rarely recommend it. It hides the sheathing, and a wall that was failing keeps failing under the new skin."
+  },
+  {
+   "q": "What if the sheathing is rotten once it is bare?",
+   "a": "It is repaired, photographed and billed at the rate written into your scope beforehand, so there is no surprise number."
+  },
+  {
+   "q": "Do I need to be home during the tear-off?",
+   "a": "No, though someone should be reachable. We cover plantings and the walkway and check the grounds before leaving."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); Mass. DOER stretch code adoption list (2026-11-03); M.G.L. c. 142A; 310 CMR 7.15; our project records."
+}

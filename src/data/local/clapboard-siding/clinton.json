@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "clinton",
+ "meta": "Clapboard siding in Clinton, MA: wood, fiber cement or vinyl in the profile older houses wear, with the trim fixed first. HIC #204634.",
+ "answer": "Clapboard is a profile, not a material, and Clinton's older houses can wear it in painted wood, fiber cement or vinyl. Maia Construction matches the exposure and repairs the trim first, so the new boards look like they belong.",
+ "housesHeading": "The clapboard houses of a mill town",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 349 properties in Clinton: 8 dated before 1800, 211 from the 1800s and 100 from the first half of the 1900s, with 1730 as the oldest year recorded. The Census adds that 37% of all homes were built before 1940. The most recorded styles are Italianate (57), Victorian Eclectic (25), Colonial Revival (24), Second Empire (22), Queen Anne (19) and Greek Revival (16).",
+  "Those styles are trim-heavy. A clapboard wall on an Italianate or Second Empire house is framed by corner boards, window casings, brackets and a water table, and the exposure of the boards is laid out so courses meet each window head evenly. On a partial wall the new exposure is matched to the old, or the job looks patched from the street.",
+  "Old aluminum wrap hides rot. Where a house has been wrapped, the trim underneath is repaired first, not covered again. Wood boards are back-primed before they go up."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in the same profile",
+ "material": [
+  "Primed pine or cedar clapboard looks most like the original and needs paint. Fiber cement lap holds paint longer and does not rot. Vinyl clapboard costs least in upkeep and has the thinnest shadow line. The wall and the budget decide, and the trim details are written the same way for all three."
+ ],
+ "permitHeading": "Historic districts and the permit",
+ "permit": "Clinton has seven National Register districts, among them the Clinton Central Business District, the Bigelow Carpet mill districts and the Wachusett Dam district. A National Register listing alone does not restrict what a private owner does with private money. The state inventory data lists no local historic district in town, and only a local district can require a certificate before exterior work. The building department decides on the permit.",
+ "nearbyHeading": "A clapboard-profile job on file",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our Woburn ranch, 27 miles east, combined new vinyl siding with replacement windows and curved PVC trim cut on site. It shows trim matching on a modern house, not a historic one."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the exposure of my old clapboards?",
+   "a": "Yes. We measure the existing exposure and lay out the new boards from there."
+  },
+  {
+   "q": "My house is in a National Register district. Do I need approval?",
+   "a": "The listing alone does not bind private owners. Check with the town for any local rule."
+  },
+  {
+   "q": "Should the aluminum wrap come off?",
+   "a": "Usually, because rot can sit under it. We open a section first and report what is behind it."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NPS National Register FAQ; M.G.L. c. 40C; US Census ACS 2020-24 (B25034)."
+}

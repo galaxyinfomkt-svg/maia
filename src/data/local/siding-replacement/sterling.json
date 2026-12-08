@@ -1,0 +1,38 @@
+{
+ "meta": "Siding replacement in Sterling, MA: full tear-off to the sheathing, hidden-damage rates in writing, and what older Sterling walls tend to hide.",
+ "answer": "A full siding replacement in Sterling means every layer comes off down to the sheathing before anything new goes on. Maia Construction repairs what is found behind it at a rate agreed in the written scope. The estimate is free.",
+ "housesHeading": "What is under Sterling's old siding",
+ "houses": [
+  "About 13% of Sterling's homes went up before 1940, and 50% before 1980, per the Census. Half the town's houses are therefore old enough to carry siding that was itself a replacement, and some carry two layers. A wall that was re-clad in the 1960s or 1970s may hold wood clapboard under aluminum, or asbestos-cement shingles under vinyl.",
+  "The tear-off tells the real story. Sheathing behind a bad window flashing is often dark and soft, and sills and band joists can need new wood. We photograph each repair as it appears and price it at the rate in the written scope, so the total does not drift.",
+  "Replacement is the right call at the end of a siding's life: brittle vinyl, aluminum that dents and chalks, or painted wood that will not hold paint. Painting over or covering a worn wall delays the decision and keeps the moisture in."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "Replacement is not tied to one product. Once the wall is bare, the choice is open: vinyl, fiber cement, wood clapboard or cedar shingle, each with its own page on this site. The decision turns on the house's age, the trim you want to keep and how much maintenance you want. We lay the options out against the wall that is actually exposed."
+ ],
+ "permitHeading": "Tear-off rules that apply",
+ "permit": "Replacing siding is work to plan a building permit for; the town's building department decides the details, and we file it. Asbestos-cement shingles are regulated by MassDEP for removal and disposal, so we tell you at the estimate if a wall looks like it has them, and you can ask us in writing who will handle them. On a house built before 1978, the federal lead-safe rules apply to disturbed painted surfaces. Any contract over $1,000 must carry written dates, a payment schedule and the HIC number, with a deposit of no more than one-third.",
+ "nearbyHeading": "A tear-off you can look at",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The nearest full replacement on the site is in Worcester, 12 miles south: worn cedar shingles stripped from a Dutch Colonial and replaced with blue-grey vinyl, along with a rebuilt front porch. It shows the finish of a tear-off job. It does not show what any particular Sterling wall will hide."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if my house has two layers?",
+   "a": "Look at a window or door casing, or an outlet cover on an exterior wall. A deep reveal often means a second layer."
+  },
+  {
+   "q": "What happens if you find rot?",
+   "a": "We stop, photograph it, and repair it at the agreed rate from the written scope."
+  },
+  {
+   "q": "Can I keep my old trim?",
+   "a": "Often yes, if it is sound. We check it during the tear-off."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); MassDEP 310 CMR 7.15; M.G.L. c. 142A; EPA RRP rule; our project records.",
+ "service": "siding-replacement",
+ "city": "sterling"
+}

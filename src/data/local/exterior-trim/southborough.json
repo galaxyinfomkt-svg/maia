@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "southborough",
+ "meta": "Exterior trim in Southborough, MA: fascia, soffit, corner boards and sills where 48 inches of precipitation and a 40 psf snow load meet the roof edge.",
+ "answer": "Maia Construction rebuilds rotted fascia, soffit, corner boards and sills on Southborough houses. Boards that stay wet get cellular PVC, and wood stays where the house is built around it. Estimates are written and free.",
+ "housesHeading": "Where 48 inches of precipitation ends up",
+ "houses": [
+  "NOAA's averages give Southborough 48 inches of precipitation a year, and the state code sets a ground snow load of 40 psf. All of that water and snow eventually leaves the house at its trim. The fascia behind the gutter, the bottom of a corner board, and a sill that holds water are the places where rot starts.",
+  "Ice dams make it worse. Meltwater backs up under the roof edge, pushes behind the fascia and into the soffit, and shows up as peeling paint in a stripe under the gutter or a soffit panel that sags. By the time the stain reaches the ceiling inside, the board outside has usually been wet for a long time.",
+  "The code figure for snow on a flat roof is 35 psf. A flat porch or addition roof that meets the main wall has a joint where melt runs straight down the trim, and that joint is worth looking at first."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house wants it",
+ "material": [
+  "Where water collects, the replacement is cellular PVC: fascia, rake boards and the lowest courses of corner boards. Wood stays on shaped period details that the house depends on. Each sill is pitched so water runs off the wall, and soffit vents are sized to the attic behind them. A profile that cannot be bought gets matched or cut in the driveway. If rot reaches rafter tails or framing, we open it up before putting a number on it."
+ ],
+ "permitHeading": "Permit for trim work",
+ "permit": "Replacing trim with the same trim is generally ordinary repair, and the town's building department says whether a permit applies. Rebuilding a porch is a different scale of job from a fascia board, so ask first.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Woburn is 22 miles northeast of Southborough. A Palladian arch there needed curved casing nobody stocks, so the PVC was shaped on site to the arch. That job shows made-to-fit work, not a Southborough roof edge."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell the fascia is going?",
+   "a": "Peeling paint in a stripe below the gutter, a board that softens under a screwdriver, or a soffit that sags."
+  },
+  {
+   "q": "Is aluminum wrap a problem?",
+   "a": "Only if the wood under it is damaged, which cannot be seen from outside. We open it before we promise anything."
+  },
+  {
+   "q": "Do you add soffit vents?",
+   "a": "Yes, whenever soffit is replaced, sized to the attic."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages; 780 CMR 10th ed. Table 301.2(2); our project records."
+}

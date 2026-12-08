@@ -1,0 +1,38 @@
+{
+ "meta": "Cedar shingle siding in Sterling, MA: hand-coursed walls on single-family houses at 509 feet, 41 miles from the coast. Free written estimate.",
+ "answer": "Maia Construction lays and repairs cedar shingle walls in Sterling, hand-coursed with stainless or hot-dipped nails and a breathable layer behind. Single shingles can be woven into an existing wall.",
+ "housesHeading": "Cedar on an inland hill town",
+ "houses": [
+  "Sterling is 41 miles from the coast and 509 feet up, which puts it in the upland band, not the salt-air band where shingle houses are most common. Cedar on an upland wall weathers more slowly and more evenly than on the shore. The south and west sides go silver first, and a shaded north wall can stay honey-brown and mossy for years, so a new patch will not blend in the same season.",
+  "The housing count shows why that matters. Sterling has 3,309 homes, and 82% of them are single-family. Detached houses show four open walls to the weather, and each one ages at its own pace. When a customer wants one wall re-shingled, we tell them honestly that new cedar is lighter than the walls beside it and will take a season or two to catch up.",
+  "Shingles also suit a small job. A porch gable, a dormer cheek or a bump-out can be shingled alone, and single shingles can be woven into an old wall to replace the ones that split, without stripping the whole elevation."
+ ],
+ "materialHeading": "How the wall is built",
+ "material": [
+  "A shingle wall is coursed by hand, with each joint offset at least an inch and a half from the course below. Two nails go in each shingle, stainless or hot-dipped, because plain steel rusts and bleeds black down the wall. Behind the cedar goes a rainscreen or breathable layer so the backs can dry, and the first course is held clear of the ground. Red or white cedar are both options, in natural or pre-finished form. The wall will go from honey to silver-grey over time, and we set that expectation before ordering."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A full shingle wall is siding work, so plan on a building permit; Sterling's building department makes that call, and we file it as your contractor. A small repair that swaps a few shingles can be exempt as ordinary repair. Painted surfaces on a pre-1978 house fall under the federal lead-safe rules, and you should ask in writing how we will handle them.",
+ "nearbyHeading": "Cedar work you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar work is a Reading addition, 34 miles east, with hand-coursed shingles and white corner boards. It shows the courses and corners but not a Sterling house."
+ },
+ "faqs": [
+  {
+   "q": "Why does my new cedar look so different from the old wall?",
+   "a": "New cedar is lighter than weathered cedar. It darkens and then silvers over a season or two."
+  },
+  {
+   "q": "Can you replace a few split shingles without redoing the wall?",
+   "a": "Yes. Single shingles can be woven into an existing wall, with new nails that will not stain."
+  },
+  {
+   "q": "Is cedar harder to keep up than vinyl?",
+   "a": "It needs more attention if you want to keep the honey color, and none if you accept silver-grey."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); MACRIS via MassGIS; our project records.",
+ "service": "cedar-shingle-siding",
+ "city": "sterling"
+}

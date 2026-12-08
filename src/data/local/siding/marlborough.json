@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "marlborough",
+ "meta": "Vinyl siding in Marlborough, MA: how a 1974-era house takes a new vinyl wall, standard or insulated. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Marlborough houses from our Charlton shop, 45 minutes away without traffic. Panels go over drainable housewrap with taped seams and flashing at every opening, and the written estimate costs nothing.",
+ "housesHeading": "A 1974 house and its vinyl",
+ "houses": [
+  "The Census puts the typical Marlborough home at a 1974 build year, and 57% of the homes went up before 1980. Another 11% date from the 1970s and 16% from the 1980s. Houses of that vintage were often finished with a first wall of aluminum or early vinyl, so the panel coming off can be a thin, chalky, brittle one.",
+  "A wall from those years is commonly plywood or board sheathing on regular framing, and it is often flat enough to take vinyl without much shimming. What the old wall lacks is a modern water barrier. New work gets a drainable wrap with taped seams, so water that gets behind a panel has a path out.",
+  "Marlborough sits inland at 391 feet, and the state code gives the town a design wind speed of 118 mph. Vinyl is hung on slotted nail holes, never driven tight, because a panel can change length by about a quarter inch between a January night and a July afternoon."
+ ],
+ "materialHeading": "Standard or insulated panel on these walls",
+ "material": [
+  "Insulated vinyl carries a foam backer, which makes the panel stiffer and the wall warmer. That pays most on a wall from the 1970s with little insulation in it, where the backer is a cheap way to cut cold spots. On a long south wall the extra stiffness also keeps the panel from waving in afternoon sun. Standard panel remains a fair choice where the walls are broken up by many corners."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Plan on a building permit for a siding job. Marlborough's building department decides, and we file it as the contractor, with our HIC registration on the application. Any residential job over $1,000 needs a written contract with start and completion dates, a payment schedule and that registration number. The deposit is capped at one-third of the price, or the cost of special-order materials if higher.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not photographed a vinyl wall in Marlborough itself. The nearest is in Hudson, 3 miles north: olive-green vinyl across a full gambrel-roof home, a good look at how the panels run at the gable and roof edge."
+ },
+ "faqs": [
+  {
+   "q": "Will new vinyl show every dent in my old wall?",
+   "a": "Thin panels can. We check the sheathing for plane before hanging, and an insulated panel hides more of it than a standard one."
+  },
+  {
+   "q": "Is my aluminum siding a problem?",
+   "a": "It is a sign of the wall's age more than a problem. Older houses may have bare sheathing under it, and we look at that before choosing a panel."
+  },
+  {
+   "q": "How far is your shop from Marlborough?",
+   "a": "The shop is 26 miles southwest as the crow flies and 32 road miles via I-90, Route 20 and I-495."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR Table 301.2(2); M.G.L. c. 142A; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "meta": "Siding replacement in Hopkinton, MA: when a wall is past repair, what comes off, and how hidden damage is priced. Free written estimate. HIC #204634.",
+ "answer": "A Hopkinton siding replacement means every layer off down to the sheathing, repairs to whatever is wet or soft, then new wrap, flashing and siding. We drive in from Charlton, 24 miles straight east, and quote hidden damage at an agreed rate in writing.",
+ "housesHeading": "Tear-off on houses that reach back before 1940",
+ "houses": [
+  "About 10% of Hopkinton homes were built before 1940, and another 3% in the 1940s. Those walls are where a replacement turns into archaeology: old siding is often fastened over earlier siding, sometimes two layers deep, with wood shingle or board underneath. Nothing can be judged until the top layer comes off.",
+  "The tear-off is where we find out what the wall is. We open it to the sheathing, then check sills, band joists and the boards around windows for rot. What we find is photographed and priced at the rate agreed in the written scope, so a soft sill does not become a surprise invoice.",
+  "Houses from the 1970s and 1980s, 26% of the town together, usually come off in one layer, but the original wrap can be tarpaper or nothing at all. Either way the sheathing gets a drainable wrap and flashing at every opening before new siding goes on."
+ ],
+ "materialHeading": "Deciding between covering over and starting clean",
+ "material": [
+  "Covering over old siding is rarely worth it. It traps whatever is behind it and leaves the walls thicker at every window. The first siding that has reached the end of its life, whether brittle vinyl, aluminum, asbestos-cement or painted wood that no longer holds paint, is the clear case for a full replacement. Material is a separate choice we price in the scope: vinyl, fiber cement, or wood."
+ ],
+ "permitHeading": "Permit, energy code, lead and asbestos",
+ "permit": "Hopkinton is under the state's stretch energy code, adopted here on January 1, 2011, so ask how the wall will be air-sealed and what the permit application requires. A replacement is work to plan a building permit for, and we file it. On a house built before 1978, EPA lead-safe rules apply to painted surfaces we disturb, so ask in writing how it will be handled. Asbestos-cement shingles turn up under later siding on mid-century houses, and their removal is regulated by MassDEP.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 10 miles east, a split-level lost its siding down to the original brick base and went back in grey vinyl with black shutters and white trim. The tear-off is what that project shows; it is not a Hopkinton house."
+ },
+ "faqs": [
+  {
+   "q": "How do I know the whole wall has to go?",
+   "a": "If the panels are brittle, if the wall holds moisture, or if there are layers under the top one, patching is a poor spend."
+  },
+  {
+   "q": "What happens if you find rot?",
+   "a": "We photograph it, repair it and bill it at the rate written into the scope before work began."
+  },
+  {
+   "q": "Do I need to be home during the tear-off?",
+   "a": "You do not, but we will want a call if a surprise changes the plan."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); Mass. DOER adoption list (2026-11-03); EPA RRP rule; 310 CMR 7.15; our project records.",
+ "service": "siding-replacement",
+ "city": "hopkinton"
+}

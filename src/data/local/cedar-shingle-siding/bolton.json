@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "bolton",
+ "meta": "Cedar shingle siding in Bolton, MA: Federal, Cape and Greek Revival houses, weaving single shingles into old walls, and weathering. HIC #204634.",
+ "answer": "Maia Construction lays and repairs cedar shingle walls in Bolton. Shingles are coursed by hand with stainless or hot-dipped nails, and a single worn shingle can be woven into an existing wall. The estimate is free and written.",
+ "housesHeading": "Bolton's old houses wear wood",
+ "houses": [
+  "The state inventory records 584 historic buildings in Bolton, and 53 of them are dated before 1800. Its most-recorded styles are Federal with 50 entries, Greek Revival with 31 and Cape with 29. A Cape or a Federal farmhouse is the classic place for a shingled wall, particularly on the gable ends and the ell, where a weathered shingle surface has been the finish for generations.",
+  "Shingles on a wall that old fail in a pattern. The lowest courses, near the ground, take splash and stay damp. Courses below a roof edge take runoff. The rest of the wall may be sound enough for another decade, so the first decision is whether you need a whole new wall or a patch of new shingles woven into it.",
+  "The Bolton Center and East End historic districts are on the National Register. That listing does not by itself restrict what an owner does with private money, and the fact sheet shows no local historic district in town. Even so, a shingle wall on a house of that age reads right when the exposure and corner treatment follow the original."
+ ],
+ "materialHeading": "Red cedar, white cedar, and how it ages",
+ "material": [
+  "New cedar is lighter than weathered cedar and takes a season or two to catch up, so a woven repair will show at first. Red or white cedar can go on natural, which weathers from honey to silver-grey, or pre-finished for a set color. A rainscreen or breathable underlayment behind the shingles lets the backs dry, which is what keeps a cedar wall alive in a town with this much rain and snow."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "A re-shingled wall is exterior work the town's building department decides on, and we file for it as the contractor. A simple patch of a few shingles can fall under small ordinary repairs. Pre-1978 houses fall under federal lead-safe rules when painted trim is disturbed, so ask us in writing how it will be handled.",
+ "nearbyHeading": "Cedar shingles we have photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "In Reading, 26 miles east of Bolton, we hand-coursed western red cedar on a gambrel-roofed addition and finished it with new white trim and corner boards. It shows new cedar on an addition, not a repair to an old wall."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace just the bad shingles?",
+   "a": "Yes. Single shingles can be woven in, and the new ones will look lighter until they weather."
+  },
+  {
+   "q": "Why stainless or hot-dipped nails?",
+   "a": "Plain steel nails rust and leave streaks down the face of the cedar."
+  },
+  {
+   "q": "Does the National Register listing limit what I can do?",
+   "a": "Not by itself. Only a local historic district can, and the fact sheet records none in Bolton."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service National Register FAQ; our Reading job record."
+}

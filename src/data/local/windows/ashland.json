@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "ashland",
+ "meta": "Window replacement in Ashland, MA: gas, oil and electric homes, Mass Save terms for 2026, and lead-safe rules for older sash. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Ashland, measuring each opening on its own and flashing each new unit with a sill pan. We choose glass by the direction each wall faces, and we explain what is and is not available from rebates in 2026.",
+ "housesHeading": "Heat source decides the glass",
+ "houses": [
+  "Of Ashland's occupied homes, 65% burn utility gas, 20% oil and 10% run on electricity, per the Census. Oil and electric heat cost more per unit of warmth, so a leaky window stings more in those houses and better glass earns its price back sooner. A gas-heated house is usually well served by double-pane glass with a low-e coating and tight air sealing.",
+  "Whatever the fuel, the opening matters more than the sash. We measure each one at three points and order to the tightest. An insert replacement keeps the interior trim when the frame and sill are sound; a full-frame replacement is the answer when the sill is soft or the frame out of square. A sill pan goes under every unit, low-expansion foam fills the gap, and the weight pockets in an older frame are insulated once the cords are gone.",
+  "Double-pane units from the 1990s can fog when their seals fail. That fog is a failure of the unit, not of the wall. We close one opening before the next is opened, so no room stays exposed."
+ ],
+ "materialHeading": "Rebates in 2026",
+ "material": [
+  "One utility, Eversource, serves Ashland for both electricity and gas, and it sponsors Mass Save. The program's 2026 listing is $75 a window, and only for single-pane windows swapped for ENERGY STAR Most Efficient models that a Home Energy Assessment has counted beforehand. Terms change, so read masssave.com before ordering. The federal credit stopped covering work after December 31, 2025."
+ ],
+ "permitHeading": "Permit, lead and egress",
+ "permit": "Window replacement generally calls for a permit, which Ashland's building department decides and we file. Old sash on a pre-1978 house carries painted surfaces that fall under the federal lead-safe rules; ask us in writing how that will be handled. Every bedroom is checked for escape size before a unit is ordered.",
+ "nearbyHeading": "Windows we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest photographed window work is a full exterior in Woburn, 22 miles northeast, with replacement windows and a bay window. It shows the finished openings, not an Ashland house."
+ },
+ "faqs": [
+  {
+   "q": "Do I need to replace every window?",
+   "a": "No. We can do a few, but a mismatched set shows. We say which are worth doing first."
+  },
+  {
+   "q": "Are there rebates for 2026?",
+   "a": "A limited one through Mass Save; see masssave.com. The federal credit has ended."
+  },
+  {
+   "q": "What if the sill is soft?",
+   "a": "Then an insert would not close right, and we quote a full-frame replacement instead."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

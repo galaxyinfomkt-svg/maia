@@ -1,0 +1,38 @@
+{
+ "meta": "Vinyl siding in Sterling, MA: panels for 1980s and 2000s houses at 509 feet, wind-rated hanging, written estimate from Charlton. HIC #204634.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding in Sterling from our Charlton shop, 28 road miles away. The wall gets a drainable wrap, flashing at every opening and panels fastened loose enough to move. The written estimate is free.",
+ "housesHeading": "Sterling's middle-aged houses and the vinyl on them",
+ "houses": [
+  "The Census puts the typical Sterling house at 1980, and the 1980s and the 2000s each account for 15% of the town's homes. Siding from those decades is now past its first long stretch of weather. What we expect to see on it is color gone chalky on the south and west walls, panels bowed where they were nailed snug, and a few cracked ones near the ground.",
+  "A house of that age usually has a flat, square wall of sheathing under the cladding, which suits vinyl well. The work that decides the result is hidden: tape the seams of the housewrap, flash each window and door head, and fit kick-out flashing where a roof edge meets a wall.",
+  "Sterling sits at 509 feet, and the state code lists a design wind speed of 116 mph here. A gable end is where that matters. We read the panel's published wind rating against the code figure before we order, and we hang it by the maker's fastening pattern instead of driving nails tight."
+ ],
+ "materialHeading": "Insulated or standard vinyl for these walls",
+ "material": [
+  "Insulated vinyl has a foam backer, which makes the panel stiffer and the wall a little warmer. It earns its cost on a wall with thin insulation and on long runs that tend to ripple. On a wall already built with modern batts, a standard panel in a heavier gauge is a reasonable choice. We write the product, the color and the trim package into the estimate so the price covers one defined job."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Plan on a building permit for a siding job; Sterling's building department decides what the work needs. We file as the contractor, with our HIC registration on the paperwork, and the written contract states start and completion dates and a payment schedule. If the house was built before 1978, ask us in writing how lead-safe handling will work before the first panel comes off.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have no photographed Sterling job yet. The closest vinyl project on the site is in Hudson, 10 miles east: olive-green vinyl on a gambrel-roof house. It shows panel color and finish, and it does not show a Sterling wall."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl go straight over my old siding?",
+   "a": "We rarely recommend it. Covering hides rot and traps moisture, so the better path is described on our siding replacement page."
+  },
+  {
+   "q": "How do you get from Charlton to Sterling?",
+   "a": "The route is I-190, I-290 and Route 20, about 42 minutes with no traffic."
+  },
+  {
+   "q": "Will the panels rattle in a storm?",
+   "a": "A correctly hung panel is held by its slotted nail hems, not clamped. Rattling usually means the wrong fastening or a weak starter strip."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); 780 CMR Table 301.2(2); MassGIS; our project records.",
+ "service": "siding",
+ "city": "sterling"
+}

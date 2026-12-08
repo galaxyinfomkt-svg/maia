@@ -1,0 +1,39 @@
+{
+ "service": "siding-replacement",
+ "city": "hudson",
+ "meta": "Siding replacement in Hudson, MA: full tear-off to the sheathing on houses built before 1980, with written pricing for hidden damage. HIC #204634.",
+ "answer": "Replacing siding in Hudson means taking every layer off down to the sheathing, repairing what is behind it, and starting over with new wrap and flashing. Maia Construction does that from Charlton and writes the hidden-damage rate into the scope before the first board comes off.",
+ "housesHeading": "What sits behind Hudson's older walls",
+ "houses": [
+  "The Census puts 60% of Hudson's homes as built before 1980, and 31% before 1960. Of those, 23% are older than 1940. Houses that old have often been re-sided at least once, and the first siding can still be there under the second. A wall that sounds hollow or looks thick at a window opening may be carrying two layers.",
+  "That matters because the layers hide the condition of the sheathing. Water that got behind old wood or old vinyl can soften the boards beneath, and the first sign is often at the sill, where the sheathing meets the foundation. We strip to the sheathing, photograph what we find, and price any repair at the agreed rate.",
+  "Mid-century houses bring a second concern. Asbestos-cement shingles are sometimes found under later siding on houses from that period, and MassDEP regulates how they are removed and disposed of. Pre-1978 paint brings the federal lead-safe rules. We ask the homeowner to request in writing how each will be handled before work starts."
+ ],
+ "materialHeading": "When replacement beats patching",
+ "material": [
+  "The first siding on a house is at the end of its life when vinyl has turned brittle, aluminum is dented and chalking, or painted wood no longer holds paint. Covering old siding with new is rarely a good idea, because it buries the problems. With the median home in town valued at $496,800, a wall that traps moisture is an expensive thing to hide. Replacement can use vinyl, fiber cement, cedar or clapboard; the other pages on this site cover each material."
+ ],
+ "permitHeading": "Permit, lead and contract",
+ "permit": "A full re-side needs a building permit, and the town's building department decides the details. We file it as the contractor. Hudson has one local historic district, the Felton, Silas Historic District, and an exterior change visible from a public way inside a district can need a certificate before work starts. The written contract carries our HIC registration number.",
+ "nearbyHeading": "A replacement we photographed nearby",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Our photographed tear-off and replacement jobs are not in Hudson. The nearest is 11 miles southeast in Framingham, a Cape-style home re-clad in navy-blue vinyl. The pictures show the finished wall, not the layers beneath it."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go right over the old?",
+   "a": "We rarely recommend it. The old layer hides the sheathing, and a problem you cannot see is a problem you cannot price."
+  },
+  {
+   "q": "What if you find rot after the tear-off?",
+   "a": "It is photographed and charged at the rate agreed in the written scope, so there is no surprise number."
+  },
+  {
+   "q": "Who hauls the old siding away?",
+   "a": "Our own crew does, and the tear-off debris leaves with us."
+  }
+ ],
+ "derived": {},
+ "sources": "US Census ACS 2020-24 (B25034, B25035); MassGIS; MassDEP 310 CMR 7.15; EPA 40 CFR 745; M.G.L. c. 40C; M.G.L. c. 142A."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "marlborough",
+ "meta": "Window replacement in Marlborough, MA: how the heating mix, the 2026 Mass Save terms, lead rules and the permit shape the job. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Marlborough one opening at a time, measured separately and sealed with a sill pan. We choose glass wall by wall and write the whole scope down, free of charge.",
+ "housesHeading": "Openings from the 1980s and 1990s",
+ "houses": [
+  "The Census dates 16% of Marlborough homes to the 1980s, 11% to the 1990s and 7% to the 2000s. A double-pane unit from the 1990s starts to fog when its seal fails, and a fogged window has lost its insulating gas even when the sash still slides. The frame around it may be perfectly good, which is the first thing we sort out.",
+  "Each opening is measured on its own, at three points. Where frame and sill are sound, an insert keeps the interior casing and the paint around it. Where a sill has gone soft or a frame has dropped out of square, a full-frame replacement is the honest recommendation, because an insert will never close right in a bad frame.",
+  "Every unit gets a sill pan and low-expansion foam around it. Bedroom egress is checked before anything is ordered, since a replacement that shrinks the clear opening can break that rule. We close one opening before starting the next, so no room sits open to the weather."
+ ],
+ "materialHeading": "Glass and the heating bill",
+ "material": [
+  "Marlborough's heating split is 10,174 gas, 3,682 electric and 1,860 oil among 16,665 occupied homes. Where electricity heats the house, better glass saves the most, and a north or west wall is the place to spend on it. For gas-heated houses a low-e double-pane unit with careful sealing around the frame often covers the need. We pick the glass coating wall by wall, and Marvin and Pella are the window brands we have put on photographed jobs."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Marlborough's electric utility is National Grid and its gas utility is Eversource, and both sponsor Mass Save. The 2026 listing pays $75 a window, but only for single-pane windows swapped for ENERGY STAR Most Efficient models and counted in a Home Energy Assessment beforehand; read masssave.com for the current terms. The federal credit stopped at work done by December 31, 2025. A permit comes from the town's building department. If sashes come out of a house built before 1978, federal lead-safe rules apply.",
+ "nearbyHeading": "Windows we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have no window job photographed in Marlborough. The nearest is a Woburn ranch, 22 miles northeast, with replacement windows and a new bay beside its new siding and trim."
+ },
+ "faqs": [
+  {
+   "q": "Insert or full-frame for my windows?",
+   "a": "Insert when the frame and sill are sound, full-frame when they are soft or out of square."
+  },
+  {
+   "q": "Is there still a federal credit for new windows?",
+   "a": "No. It applied to improvements made through December 31, 2025, and windows installed in 2026 do not qualify."
+  },
+  {
+   "q": "Can you check my bedroom egress?",
+   "a": "Yes. Every bedroom window is checked before we order, so the new clear opening still works as a way out."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); masssave.com and irs.gov (read 2026-12-08); MassGIS utility layers; our project records."
+}

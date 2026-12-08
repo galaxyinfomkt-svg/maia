@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "southborough",
+ "meta": "Vinyl siding in Southborough, MA: hanging, insulated or standard panels, and wind ratings for houses from the 1980s and 1990s. Free written estimate.",
+ "answer": "Maia Construction hangs vinyl siding on Southborough houses, with drainable housewrap behind it and flashing at every opening. The estimate is written and free, and the work is done by our own crew under HIC #204634.",
+ "housesHeading": "A 1981 house and the vinyl on its walls",
+ "houses": [
+  "The Census puts the typical Southborough home at 1981, with 17% of homes dating from the 1980s and another 17% from the 1990s. A house from those two decades has often reached the age where its first vinyl looks tired: color gone chalky on the sunny wall, panels a little wavy, a corner post that has worked loose.",
+  "What suits vinyl on these walls is flat, square framing. The panel is hung from the slots in its top flange, not pinned, so it can slide with the weather. Vinyl changes length by about a quarter inch between a January night and a July afternoon, and a panel nailed tight has nowhere to go. That is how a wall ends up rippled in summer and cracked in winter.",
+  "The state code gives Southborough a design wind speed of 119 mph. On a gable end with no tree line to break the air, wind lifts at the lower edge of each course. Read the wind rating in the maker's installation sheet and compare it with that figure before you pick a panel."
+ ],
+ "materialHeading": "Insulated or standard panel here",
+ "material": [
+  "Insulated vinyl has a foam backer that makes the panel stiffer and the wall a little warmer. Walls from the 1980s and later were built with insulation already in them, so stiffness is the main gain: long walls read flatter and the panel shrugs off a ladder bump. On a rarer older wall with little insulation, the foam adds warmth too. Standard panel is a fair choice on a small, sheltered elevation. Behind either one go drainable housewrap with taped seams and kick-out flashing where a roofline meets a wall."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "A vinyl re-side normally needs a building permit, and the building department of the town says what applies to a given house. We file it as the contractor. Any job above $1,000 also calls for a written contract with start and completion dates, a payment schedule and our HIC registration number, #204634.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "The closest vinyl job in our photo record is in Hudson, 6 miles north of Southborough: a full exterior in olive-green vinyl on a gambrel-roof home, finished weather-tight with clean corners. It shows the product and the finish, not a Southborough street."
+ },
+ "faqs": [
+  {
+   "q": "Why does one wall of my vinyl ripple?",
+   "a": "Usually the panels were nailed tight and cannot slide, or the wall behind is out of plane. A rippled wall that is also brittle is a replacement conversation, not a nail-slot fix."
+  },
+  {
+   "q": "What goes behind new vinyl?",
+   "a": "Drainable housewrap with taped seams, flashing at every window and door, and kick-out flashing where a roof meets a wall. Vinyl sheds water but does not seal it."
+  },
+  {
+   "q": "Is the estimate written?",
+   "a": "Yes, and it costs nothing. It lists the material spec and an agreed rate for any hidden damage we open up."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 142A; our project records."
+}

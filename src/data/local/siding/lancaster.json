@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "lancaster",
+ "meta": "Vinyl siding in Lancaster, MA: insulated or standard panels for a town of 1971 median houses, hung to move. Free written estimate. HIC #204634.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding on Lancaster houses, over drainable housewrap with flashing at every opening. The shop is in Charlton, 36 road miles away. The estimate is free and in writing.",
+ "housesHeading": "A town whose typical house dates from 1971",
+ "houses": [
+  "The Census puts the typical Lancaster house at 1971, among roughly 3,025 homes. That is a generation that went up with plywood or board sheathing under a first skin of aluminum, hardboard or early vinyl. Panels from then have often gone chalky and brittle.",
+  "Vinyl is a product that has to move. A panel changes length by about a quarter inch between a January night and a July afternoon, so each one is hung from its nail slots and left able to slide. Nailed tight, it buckles in the first warm spell. We leave a small gap at every corner post and window channel for that reason.",
+  "Lancaster is a place of detached houses: 2,478 of the 3,025 homes stand alone, so most walls face open yard and take weather on several sides. A long gable wall with no breaks shows every ripple in a panel, which is one reason to look at stiffness before color."
+ ],
+ "materialHeading": "Insulated or standard vinyl on a 1970s wall",
+ "material": [
+  "Insulated vinyl has a foam backer on the panel. It makes the panel stiffer and the wall a little warmer, and the gain is largest on an older wall with little insulation in it. A house built around the median year may have thin batts or none, so the foam backer is worth pricing on its north and west elevations. Standard vinyl in a heavier gauge suits the sheltered sides. Either one goes over drainable housewrap with taped seams, with flashing at every opening and a kick-out where a roofline meets a wall."
+ ],
+ "permitHeading": "Contract and permit",
+ "permit": "Plan on a building permit for a whole-house siding job; the town's building department decides what it needs, and a small ordinary repair can be exempt. We file the application as the contractor. Any residential job over $1,000 also needs a written contract with start and completion dates, a payment schedule and our HIC registration number, with the deposit capped at one-third of the price unless special-order materials cost more.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not photographed a vinyl job in Lancaster itself. The closest we have on file is in Hudson, 7 miles southeast: olive-green vinyl on a gambrel-roof house, from the full exterior job on that address."
+ },
+ "faqs": [
+  {"q": "Why do some vinyl panels ripple after a few years?", "a": "Usually because they were nailed snug, so the panel could not slide as it warmed. A hung panel should rattle slightly in its slots when you tug it."},
+  {"q": "Is the foam-backed type worth it on a house from the 1970s?", "a": "Often yes on an elevation that faces the weather and has thin wall insulation. We price both so you can compare the difference on paper."},
+  {"q": "Does a vinyl job include the corners and window channels?", "a": "Yes. Corner posts, J-channel and flashing at each opening are part of the written scope with the panel spec."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25024); M.G.L. c. 142A; 780 CMR; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "holliston",
+ "meta": "Entry doors, patio sliders and storm doors in Holliston, MA: sill pans, thresholds and fiberglass or steel units. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction fits entry doors, sliders, French doors and storm doors in Holliston. A sticking door is usually an opening problem, so sill, threshold and framing are examined before anything is ordered. The written estimate is free.",
+ "housesHeading": "Doors in houses and in buildings of many units",
+ "houses": [
+  "Holliston is mostly detached houses, with exceptions: the Census count includes 328 attached homes and 451 homes in buildings of five or more units, and 7% of the housing is in duplexes through four-family buildings. There, a shared stoop, a common entry or a doorway onto a landing makes the work different from a single front door on a detached house.",
+  "Cold gets in at the threshold. Holliston logs 23 days a year when the temperature never climbs above freezing, and a sill set off height, or one with no pan beneath it, lets air and water in at the same spot. Winter drag or a latch that misses usually points to a settled frame, not a bad slab.",
+  "We find the cause before ordering. The usual suspects are sills with no flashing, framing that has dropped out of plumb and a threshold that sits off height. A pan goes under every threshold, the frame is screwed through to the studs, and the hinge side gets long screws. Nothing is left open and unsecured at night."
+ ],
+ "materialHeading": "Fiberglass, steel and sliders",
+ "material": [
+  "Fiberglass keeps its shape and resists dents and rust; insulated steel is the pick for a covered entry. We also fit sliders, French doors and storm doors. ProVia is the storm-door brand a Google review from July 2026 names."
+ ],
+ "permitHeading": "Permit and egress",
+ "permit": "Changing a door can need a permit from Holliston's building department, mainly when the opening is altered. In a multi-family building the door may be a required exit, and we check that before ordering. On a house built before 1978, lead-safe rules apply when painted surfaces are disturbed.",
+ "nearbyHeading": "Doors we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door photographs come from Norfolk, 8 miles southeast of Holliston: a patio slider swapped in one day, plus a sidelit entry door in fiberglass, both insulated and trimmed out in full casing. Neither is a Holliston house."
+ },
+ "faqs": [
+  {
+   "q": "My door sticks in winter. Does it need replacing?",
+   "a": "Not always. A settled frame or a threshold set off height can do it. The opening gets checked first."
+  },
+  {
+   "q": "Can a sliding door replace a worn-out one without redoing the wall?",
+   "a": "Usually yes, provided the opening is sound and the sill is flashed properly."
+  },
+  {
+   "q": "Is fiberglass or steel better?",
+   "a": "Fiberglass stays true in all weather. Insulated steel is for a covered entry."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); NOAA RCC-ACIS 1991-2020; Google review, July 2026; EPA RRP rule; our project records."
+}
