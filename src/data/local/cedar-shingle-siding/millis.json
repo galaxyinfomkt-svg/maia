@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "millis",
+ "meta": "Cedar shingle siding in Millis, MA: new walls, repairs and woven patches on Bungalows and older Colonials, stainless fasteners. Free written estimate.",
+ "answer": "Maia Construction lays and repairs cedar shingle siding in Millis, shingle by shingle, with stainless fasteners and a vented backing layer. New cedar can be woven into an old wall, and the estimate is free.",
+ "housesHeading": "Shingle walls in Millis",
+ "houses": [
+  "The state inventory records 15 Bungalows in Millis, a style that often wears shingles on its gables and porch skirts, and 20 Georgian houses, where shingle can cover a side wall. Millis is also 23 miles from the coast, a distance that spares most of its walls the worst salt exposure, so cedar here weathers evenly rather than chalking or pitting.",
+  "What fails on a shingle wall is not the whole wall at once. Single shingles split along the grain, the butts curl, and the lowest courses go dark where splash and moss keep them damp. A wall that has turned silver-grey is healthy. A wall with loose, cupped or soft shingles needs work.",
+  "Most Millis calls are therefore for repair: a few courses on one gable, a porch apron or a bay."
+ ],
+ "materialHeading": "Fasteners, spacing, backing",
+ "material": [
+  "Shingles are red or white cedar, natural or pre-finished, nailed with two stainless or hot-dipped nails each, joints staggered from the course below. A breathable layer behind lets the wall dry, and the lowest course is kept clear of the ground. New shingles stand out for a season or two before they weather in. Mild steel nails stain the cedar as they rust, and they are not used."
+ ],
+ "permitHeading": "Permit check",
+ "permit": "Shingle-for-shingle repair is generally ordinary maintenance. A new shingle wall or a whole-house re-side is filed with the town building department. If the paint nearby predates 1978, ask us for a written lead-safe plan.",
+ "nearbyHeading": "A cedar job we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "In Reading, 28 miles northeast of Millis, hand-coursed western red cedar covers the walls of an addition under a gambrel roof, with white trim and corner boards around it."
+ },
+ "faqs": [
+  {
+   "q": "Can new shingles blend with old ones?",
+   "a": "They start lighter, then settle toward the colour of the wall within a couple of seasons."
+  },
+  {
+   "q": "Is cedar a good fit for a Bungalow?",
+   "a": "It is the traditional choice, and it handles gables and curves better than panel siding."
+  },
+  {
+   "q": "Do shingles need sealing?",
+   "a": "A finish keeps the colour; untreated cedar greys and lasts just the same."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; our project records."
+}

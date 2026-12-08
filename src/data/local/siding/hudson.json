@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "hudson",
+ "meta": "Vinyl siding in Hudson, MA: insulated or standard panels hung to move with the weather, with a Hudson gambrel job to look at. HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Hudson houses, and one of our photographed jobs is a gambrel-roof home here, done in olive-green vinyl. The shop is in Charlton, 31 road miles away by I-290 and Route 20. The estimate is written and free.",
+ "housesHeading": "What a gambrel wall asks of vinyl",
+ "houses": [
+  "Our Hudson job is a gambrel-roof house, and the shape explains a lot about vinyl work in town. A gambrel puts a tall, steep upper wall under the roof's lower slope, so a long run of panel hangs from a high starting point and the lap joints stack along the whole height. Each course has to start straight, because an error in the first row climbs the wall and shows at the roof.",
+  "The state building code gives Hudson a design wind speed of 117 mph. Wind pulls hardest at corners and under eaves, so those are the places we check the fastening against the manufacturer's spacing before the first panel goes up. A panel nailed hard against the wall cannot move, and then it either buckles in heat or splits in cold.",
+  "Hudson sees 137 frost nights in an average year, with a range of 115 to 156 depending on the spot. Every one of those cold snaps shortens vinyl and every warm afternoon lengthens it. That is why we leave the nail heads proud of the panel, so it slides on its slots instead of being clamped."
+ ],
+ "materialHeading": "Insulated or standard panel",
+ "material": [
+  "Insulated vinyl carries a foam backer glued to the panel. It is stiffer, which helps on a tall, flat wall, and it adds some warmth to a wall that has little. Standard panel costs less to buy and is perfectly sound on a wall already well insulated. We lay out the choice per elevation on the written scope, with the housewrap, flashing and trim listed beside it."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Plan on a building permit for a full re-side; the town's building department decides what applies, and small ordinary repairs can be exempt. We file the application as the contractor and put our HIC registration on it. A contract over $1,000 needs start and completion dates, a payment schedule, and a deposit no larger than a third of the price.",
+ "nearbyHeading": "Our Hudson vinyl job",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "This is the one town page where we can point at a job in town: a full exterior of olive-green vinyl on a gambrel-roof home. The photographs show the finished walls and color. They do not show the tear-off or the layers that came off, and we make no claim about the house's age."
+ },
+ "faqs": [
+  {
+   "q": "Why does my neighbor's vinyl look wavy?",
+   "a": "Usually the panels were nailed tight, or the wall behind them was never flat. A panel has to hang loose to stay straight."
+  },
+  {
+   "q": "Is a darker color a problem for vinyl?",
+   "a": "Dark colors absorb more heat and move more. Ask for the manufacturer's heat-limit rating for any deep shade before you order it."
+  },
+  {
+   "q": "What gets installed behind the panels?",
+   "a": "Drainable housewrap with taped seams, flashing at every opening, and a kick-out where a roofline meets a wall."
+  }
+ ],
+ "sources": "MassGIS and NOAA RCC-ACIS climate normals 1991-2020; 780 CMR Table 301.2(2); M.G.L. c. 142A; our project records (hudson-ma-siding)."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "ashland",
+ "meta": "Exterior trim in Ashland, MA: fascia, soffit, corner boards and casings, roof-edge rot, Victorian and Second Empire details in PVC or wood.",
+ "answer": "Maia Construction rebuilds exterior trim on Ashland homes: fascia, soffit, corner boards, casings and porch parts. Cellular PVC goes where water sits and wood where the house calls for it. Ashland's snow load and freeze-thaw nights are hardest on the roof edge.",
+ "housesHeading": "The roof edge takes the beating",
+ "houses": [
+  "The building code assigns Ashland a ground snow load of 40 psf and a flat-roof figure of 35 psf, and the climate record counts 5 nights a year at or below zero. Together they explain where trim fails first: the fascia at the eave. Snow melts off a warm roof, refreezes at the cold edge, and builds a dam that pushes water behind the fascia and into the soffit. By the time paint blisters, the board behind it has been wet for a long while.",
+  "Look for stains on the soffit beneath a gutter, fascia boards that have started to wave, and corner boards soft at the bottom where they sit near grade. Those are the places water finds first, which is why we probe a board before quoting. A sill that holds water instead of shedding it rots in the same way and is pitched away from the wall when rebuilt.",
+  "Ashland's older houses ask for more. The state inventory lists 21 Victorian Eclectic and 14 Second Empire buildings in town. Both styles carry cornice returns, brackets and wide crown mouldings in thick wood, and a missing or rotted piece cannot be bought off a shelf. We template the profile and cut it on site or match it in PVC."
+ ],
+ "materialHeading": "PVC, wood and venting",
+ "material": [
+  "Cellular PVC goes where water pools: fascia behind a gutter, corner-board bases, sills. It does not rot and holds paint. Wood stays where the house calls for it, as on a bracket or a cornice that must read as period work. When soffit is replaced we match the vent area to the attic so the roof deck can dry from beneath, the real cure for the ice that formed the dam."
+ ],
+ "permitHeading": "Permits and lead paint",
+ "permit": "Replacing trim in kind is generally an ordinary repair, and Ashland's building department decides whether any given job needs a permit. On a house built before 1978, scraping or cutting painted trim brings the federal lead-safe rules into play, so ask us in writing how dust and paint chips will be handled.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 22 miles northeast of Ashland, a Palladian window needed a curved casing. We cut curved PVC trim on site to fit the arch. It is the closest photographed trim job that shows custom shaping."
+ },
+ "faqs": [
+  {
+   "q": "Why does my fascia rot behind the gutter?",
+   "a": "Water runs off the roof into the back of the board, where paint cannot reach. PVC does not take that damage."
+  },
+  {
+   "q": "Can you copy a bracket that is broken?",
+   "a": "Yes. We make a template from the surviving piece and cut a new one in wood or PVC."
+  },
+  {
+   "q": "Should rotted corner boards be wrapped in aluminum?",
+   "a": "No. Wrap hides rot. The board is repaired or replaced first."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS (1991-2020); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; EPA RRP rule; our project records."
+}

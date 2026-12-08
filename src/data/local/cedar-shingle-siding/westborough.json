@@ -1,0 +1,38 @@
+{
+ "meta": "Cedar shingle siding in Westborough, MA: hand-coursed, stainless-nailed, built to dry out behind. Queen Anne and Colonial Revival walls. HIC #204634.",
+ "answer": "Cedar shingle siding is laid by hand, course by course, with stainless nails and a gap behind for drying. Maia Construction builds new shingle walls, repairs old ones and weaves single shingles into Westborough, MA houses.",
+ "housesHeading": "Shingle-friendly styles in the inventory",
+ "houses": [
+  "Shingle walls are associated with a few of the styles in the town's historic inventory. The state inventory lists 51 Queen Anne homes and 41 Colonial Revival homes in Westborough, and houses in those styles can carry shingle on gables, bays and upper stories. That is an inference from the styles, not a count of shingle walls, and we look at what the house actually has.",
+  "A shingle wall repair is usually a matter of weaving. Single shingles can be cut out and replaced without disturbing the rest, and new cedar is lighter than weathered cedar for a season or two before it greys to match.",
+  "New work is laid by hand: two nails a shingle, each joint offset by an inch and a half or more from the course under it, and the first course held up off the ground."
+ ],
+ "materialHeading": "Red or white cedar, and how it is finished",
+ "material": [
+  "Cedar comes in red or white, natural or pre-finished. Natural cedar weathers from honey to silver-grey over a few years; pre-finished holds a chosen colour longer. Fasteners are stainless or hot-dipped, since plain steel bleeds rust onto the wood. A rainscreen or breathable layer behind the course gives the backs a way to dry."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A new shingle wall or a large replacement calls for a building permit, and we file it with the town's building department as the contractor. A few shingles woven into an existing wall are ordinary repair, and the department decides when that is exempt.",
+ "nearbyHeading": "Cedar work you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "We have not yet photographed a Westborough shingle job. The nearest cedar project with pictures is 31 miles northeast in Reading: hand-coursed western red cedar on a gambrel-roofed addition, with white corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can you add new shingles to an old wall?",
+   "a": "Yes. New cedar is lighter than weathered cedar at first and greys to match over a season or two."
+  },
+  {
+   "q": "Why stainless nails?",
+   "a": "Plain steel nails rust and stain cedar. Stainless or hot-dipped ones do not."
+  },
+  {
+   "q": "Does cedar need a rainscreen?",
+   "a": "We use one, or a breathable underlayment, so the back of the shingle can dry."
+  }
+ ],
+ "service": "cedar-shingle-siding",
+ "city": "westborough",
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; M.G.L. c. 142A; our project records."
+}

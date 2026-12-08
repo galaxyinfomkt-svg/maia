@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "douglas",
+ "meta": "Cedar shingle siding in Douglas, MA: red or white cedar coursed by hand over a wall that can dry, plus single-shingle repairs. HIC #204634.",
+ "answer": "Maia Construction shingles Douglas walls in cedar, red or white, setting every course by hand, and mends shingle walls already standing. We build each one so air can reach the back of the wood. We are registered in Massachusetts as HIC #204634.",
+ "housesHeading": "Inland cedar: shade and damp, not salt",
+ "houses": [
+  "Douglas sits inland, 45 miles from the coast, with its centre at 613 feet. Salt air is no factor here. What a shingle wall contends with is shade and damp: about 49 inches of precipitation falls in an average year, and a wall shaded by trees on its north side may see little direct sun for months.",
+  "Cedar handles wet weather well as long as it can dry afterwards. That is the reason for the rainscreen or breathable underlayment behind the courses, and for holding the first course up off the ground, where snow and splash would keep it soaked. Shingles nailed flat to a sealed wall stay wet on the back, then cup and split.",
+  "Fasteners are the detail that shows years later. Every shingle takes two nails, stainless or hot-dipped. Ordinary steel corrodes, and the rust runs down the face in dark streaks. Each joint lands an inch and a half or more to the side of the joint beneath it, which denies water a direct way in."
+ ],
+ "materialHeading": "Red or white, bare or pre-finished",
+ "material": [
+  "Both cedars, red and white, do well on a Douglas wall. Leave the wood unfinished and it drifts from honey toward silver-grey; buy it pre-finished and the colour is uniform from day one. On a partly shaded lot, expect a natural wall to weather unevenly for a while, greyer where the sun reaches and darker where it does not. That is the nature of the wood and not a defect."
+ ],
+ "permitHeading": "When a permit applies",
+ "permit": "A full shingle wall needs a building permit, which we file with the town. Weaving a few replacement shingles into a sound wall is the sort of ordinary repair that can be exempt, and the building department decides. Scraping or stripping old paint on a pre-1978 house brings the federal lead-safe rule with it.",
+ "nearbyHeading": "Our cedar job in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "It is a distance away, 46 miles to the northeast. There, an addition under a gambrel roof got western red cedar laid course by course, set off by white corner boards and trim."
+ },
+ "faqs": [
+  {"q": "Can you replace a few bad shingles without redoing the wall?", "a": "Yes. We weave individual shingles into the old courses. Expect the newcomers to stand out pale against the weathered ones through the first season or two."},
+  {"q": "How close to the ground can shingles go?", "a": "They should stay clear of soil, mulch and paving. In a Douglas winter, snow piled against the bottom courses can keep them wet for weeks, and that is where shingle rot begins."},
+  {"q": "Does a shingle wall need paint or stain?", "a": "Neither is required. Bare cedar greys by itself. Factory-finished shingles are for the owner who wants a fixed colour right away."}
+ ],
+ "sources": "USGS elevation; NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; EPA RRP rule, 40 CFR 745; our project records."
+}

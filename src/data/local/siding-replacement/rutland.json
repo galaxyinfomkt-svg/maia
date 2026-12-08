@@ -1,0 +1,29 @@
+{
+ "service": "siding-replacement",
+ "city": "rutland",
+ "meta": "Siding replacement in Rutland, MA: full tear-off to the sheathing, hidden damage priced at an agreed rate, new wrap and flashing. Free written estimate.",
+ "answer": "When the siding on a Rutland house has reached the end of its life, Maia Construction strips it down to the sheathing, repairs what the old layers hid and re-clads the walls in the material you choose. Hidden damage is photographed and billed at a rate agreed in writing before work starts.",
+ "housesHeading": "What comes off a Rutland wall",
+ "houses": [
+  "Rutland grew in bursts. The Census places 18 percent of its homes in the 1970s and another 18 percent in the 1990s, with 17 percent more from the 2000s. A house from the first wave has had about half a century of weather, and its original cladding, whether aluminium, painted wood or early vinyl, is often the one now in question.",
+  "Older stock tends to carry more layers. Of the town's homes, 22 percent were built before 1960, and on a mid-century house a later siding was often nailed straight over the first, sometimes two deep. Asbestos-cement shingles can turn up in that sandwich; their removal and disposal fall under MassDEP rules, so they are identified before any prying starts.",
+  "Once the wall is bare, the sheathing, window sills and band joist can be seen for the first time in decades. Each soft spot is photographed, shown to you and priced at the agreed rate. Then the wall gets new drainable wrap and flashing at every opening before a single course goes back on."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "A tear-off frees you from the old material, so the choice is open: vinyl, fiber-cement board, cedar shingle or a clapboard profile. Covering the existing siding instead of removing it is rarely the better plan, since it hides the sheathing and leaves tired flashing in place. New cladding is a sizeable decision measured against the house itself; the Census puts the median Rutland home value at $462,800."
+ ],
+ "permitHeading": "Permit, lead and asbestos",
+ "permit": "Full re-siding is building-permit work; the town's building department reviews it and we file the application. Homes finished before 1978 come under the federal EPA lead-safe rule once painted trim or boards are disturbed, so ask us in writing how dust and debris will be contained. Asbestos-cement found under old layers is regulated by MassDEP under 310 CMR 7.15.",
+ "nearbyHeading": "A split-level stripped in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our tear-off photos come from Natick, 31 miles east: the old siding came off down to the walls and grey vinyl went up above the original brick base, finished with black shutters and white trim."
+ },
+ "faqs": [
+  {"q": "How do we know it is time to replace rather than repair?", "a": "When the same failure shows on several elevations, when vinyl cracks under light pressure, or when painted wood will no longer hold paint. One damaged area is a repair."},
+  {"q": "What if the sheathing underneath is rotten?", "a": "We stop, photograph it and show you. Repairs are charged at the rate written into the scope, so there is no open-ended bill."},
+  {"q": "Can we change colour or material completely?", "a": "Yes. With the old cladding gone, the new wall can be any material that suits the house and the money you want to spend."}
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034) and median home value; EPA RRP rule, 40 CFR 745; 310 CMR 7.15; our project records."
+}

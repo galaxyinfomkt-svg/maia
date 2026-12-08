@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "millis",
+ "meta": "Siding repair in Millis, MA: cracked or loose panels, storm damage, leaks behind the wall, and matching old vinyl. Free written estimate.",
+ "answer": "Maia Construction repairs siding in Millis: cracked or loose panels, storm damage and leaks that begin behind the siding. We trace the cause before touching a panel and say so when a wall is past repair.",
+ "housesHeading": "What a Millis winter does to a wall",
+ "houses": [
+  "Millis sees 137 nights a year below freezing, and 21 days that never reach it. Vinyl gets brittle in cold, and the damage we are called to repair clusters in winter: a panel split by a snow shovel, a corner hit by a ladder, a course shaken out of its lock in a gale.",
+  "A leak is a different problem with a different cause. Water that shows at a ceiling is often getting in several feet away, past a window with no flashing or along a roof edge that drains onto the wall. A new panel there changes nothing, so we follow the water first.",
+  "For storm damage and insurance claims we photograph each damaged area before and after the repair and hand you the pictures."
+ ],
+ "materialHeading": "Matching new panels to old",
+ "material": [
+  "New vinyl will not match sun-faded vinyl, and on a house sided in the 1970s or 1980s the profile itself may be discontinued. We take sound panels from a side nobody sees and hang them on the damaged face, then put the new stock where it will be hidden. If the matching fails or rot has gone deep into the wall, we show you what a wall-wide fix involves rather than patching again."
+ ],
+ "permitHeading": "Repair or permit?",
+ "permit": "Minor, ordinary repairs can be exempt from a building permit, but swapping an entire elevation or opening up the wall is not minor. The town building department makes that decision, and we tell you which side your repair falls on at the estimate. If paint is disturbed on a house built before 1978, ask us in writing about the lead-safe rule.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one panel be replaced?",
+   "a": "Usually. If matching stock exists, the course above is released and a new panel clicks in."
+  },
+  {
+   "q": "My ceiling stain is below a window. Is the siding to blame?",
+   "a": "It can be, but the water is often entering some distance from the stain. We trace it to the source."
+  },
+  {
+   "q": "Will you document damage for the adjuster?",
+   "a": "Yes, with photos of the damage and of the finished repair."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS climate normals 1991-2020; EPA RRP rule; our project records."
+}

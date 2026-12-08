@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "medfield",
+ "meta": "Window replacement in Medfield, MA: fogged 1990s double-panes, soft sills, glass picked by elevation. Free written estimate, HIC #204634.",
+ "answer": "Medfield homeowners can have Maia Construction replace windows, each opening taken on its own terms. Sound frames get inserts and soft sills get full-frame rebuilds, spelled out per window in the written estimate. Estimates are free.",
+ "housesHeading": "Fogged panes, soft sills and old originals",
+ "houses": [
+  "Ten percent of Medfield homes date to the 1980s and another 10% to the 1990s. Sealed double-glazing from the 1990s fogs when its edge gives out, and the film cannot be wiped away. That glass unit is what needs replacing; the frame holding it is often still good.",
+  "The typical house here dates to 1970, so many openings hold older windows, some of them single-glazed. A frame that age can sit out of square or have a soft sill. Measuring at three points and ordering to the smallest figure leaves a gap of even width that can be sealed.",
+  "A firm frame and sill take an insert, which leaves the interior trim alone. If the sill has softened or the frame has racked, we quote a full frame. Both start with a flashed pan under the sill and finish with low-expansion foam, and we complete one opening before opening the next."
+ ],
+ "materialHeading": "Glass and what heats the house",
+ "material": [
+  "The Census shows gas heating 59% of Medfield's occupied homes, oil 26% (1,207 homes) and electricity 10%. Oil and electricity cost more per unit of warmth, so those houses recover the price of better glass sooner. We choose coatings wall by wall: heat-retaining on the north, solar-limiting where a west wall bakes in July. Bedroom egress is checked before ordering, since a smaller clear opening can fail the fire-escape rule."
+ ],
+ "permitHeading": "Incentives and the permit",
+ "permit": "Eversource supplies Medfield with electricity and gas and sponsors Mass Save. For 2026 the program lists $75 per window, for single-pane units swapped for ENERGY STAR Most Efficient models once a Home Energy Assessment has counted them; masssave.com carries current terms. The federal tax credit stopped with work done by December 31, 2025. The town's building department generally requires a permit for window replacement, and we file it.",
+ "nearbyHeading": "Window work we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window work we have photographed is in Woburn, 22 miles north of Medfield: replacement windows and a bay window on a ranch that also received vinyl siding and curved PVC trim."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell a seal has failed?",
+   "a": "A film or moisture between the panes that will not wipe off. The sealed unit needs replacing."
+  },
+  {
+   "q": "What decides insert versus full-frame?",
+   "a": "The sill and the frame. If both are solid, an insert keeps your trim. If not, a full frame is the honest answer."
+  },
+  {
+   "q": "Will the house be open to weather?",
+   "a": "No. We work one opening at a time and close it up before starting the next."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our project records."
+}

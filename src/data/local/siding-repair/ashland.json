@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "ashland",
+ "meta": "Siding repair in Ashland, MA: loose or cracked panels, leaks, frost damage and why new vinyl never matches old. Free written estimate, HIC #204634.",
+ "answer": "For siding repair in Ashland we find the cause before replacing a piece: a stain inside is often a flashing failure a few feet away. We match panels from a hidden wall, document damage for insurance, and say plainly when repair stops making sense.",
+ "housesHeading": "What Ashland winters do to a wall",
+ "houses": [
+  "NOAA's 1991-2020 averages give Ashland 138 nights a year with frost, and a range across the town of 120 to 158. About 25 days a year never get above freezing, and precipitation runs about 48 inches. Water gets into a wall as liquid in April, then freezes and pries at it through the next cold season. A gap that a person would call hairline in October can be a bigger gap by March.",
+  "That is why we start with a cause. A cracked panel is a symptom; a water stain on a ceiling can trace to a missing kick-out flashing where a roofline meets a wall, and replacing one panel beneath that leaves the leak in place. We open the area, check the sheathing, and show you what we found before anything is priced.",
+  "Matching is the other difficulty. Faded siding never matches new stock, and old profiles are sometimes discontinued. So we borrow panels from an elevation nobody sees, a back wall or the lee side of a garage, and put the new ones where they will not be compared. If storm or impact damage is the reason you are calling, we photograph it for the insurance claim."
+ ],
+ "materialHeading": "Repair the piece or replace the wall",
+ "material": [
+  "A cracked or loose run is a repair. Rot in the sheathing that has spread across a wall, panels gone brittle all the way around the house, or a profile with nothing to match is a different conversation. We say so plainly when repair would spend money that a new wall should have. When it does not, the repair is the smaller job with the smaller bill."
+ ],
+ "permitHeading": "Permits for repair work",
+ "permit": "Ordinary repair that replaces a few pieces in kind is often exempt from a permit; the decision belongs to Ashland's building department, and we check before starting rather than assume. Where a home was built before 1978, painted surfaces that get disturbed fall under EPA lead-safe rules, so ask us in writing how that is handled.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one damaged panel be swapped out?",
+   "a": "Yes, provided we can reach it. The panel above must be unlocked first, and the replacement should come from a hidden wall if the colour has faded."
+  },
+  {
+   "q": "A stain showed up on the ceiling under a wall. Is it the siding?",
+   "a": "Often the siding or its flashing, but not always. We look at the wall, the nearest roof edge and the window heads."
+  },
+  {
+   "q": "Will you work with my insurance company?",
+   "a": "We photograph and describe the damage in writing so you have documentation for a claim. The claim itself is between you and the insurer."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; EPA RRP rule, 40 CFR 745; our project records."
+}

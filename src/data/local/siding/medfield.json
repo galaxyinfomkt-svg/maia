@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "medfield",
+ "meta": "Vinyl siding in Medfield, MA: insulated and standard panels for 1960s and 1970s houses, hung loose and flashed. Free written estimate, HIC #204634.",
+ "answer": "Medfield homeowners can have Maia Construction hang vinyl siding in standard panels or in the foam-backed insulated line. We wrap the sheathing, flash the openings and give you the price in writing, at no charge, before any work begins.",
+ "housesHeading": "Raised ranches, split-levels and the vinyl they wear",
+ "houses": [
+  "The Census puts the typical Medfield house at 1970, and the 1960s are the town's largest building decade at 23% of homes. Raised ranches, split-levels and garrison colonials from those years tend to carry vinyl at the end of its life. Cracks on a cold morning and lifting corners are the signs.",
+  "Behind the panels, each wall gets drainable housewrap with taped seams, flashing at every window and door, and a kick-out where a roof ends against the wall.",
+  "Vinyl expands and shrinks with the temperature, by roughly a quarter inch of length between the coldest night and the hottest afternoon of the year. The panel therefore hangs in its slots, because one pinned tight will buckle. The state code sets Medfield's design wind at 120 mph, and a wall facing open ground meets that wind first, so panel gauge and fastening are chosen with it in mind."
+ ],
+ "materialHeading": "Insulated or standard vinyl",
+ "material": [
+  "Insulated vinyl has a foam layer on the back, which stiffens the panel and takes a little of the chill off the wall. That helps most on an older wall with little insulation, and a house from the 1960s can fit that description, so on those we usually price the insulated line first. Standard panels suit a wall that is already well insulated, or a garage and outbuilding where extra stiffness is not worth the difference. Both lines go over the same wrap and flashing, and colour and profile are settled against the trim before anything is ordered."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Re-siding a house needs a building permit, and Medfield's building department decides what applies to yours. We file it as the contractor. State contract law, M.G.L. c. 142A, requires a written agreement for any residential job above $1,000: start and finish dates, a payment schedule and the contractor's registration number, which for us is HIC #204634. The deposit cannot exceed one-third of the price, unless special-order materials cost more.",
+ "nearbyHeading": "A vinyl wall nearby",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 7 miles north of Medfield, the old siding on a split-level came off and grey vinyl went on over the original brick base, with black shutters and white trim. It is the closest photographed vinyl wall to Medfield."
+ },
+ "faqs": [
+  {"q": "Will new vinyl ripple or rattle?", "a": "Only if it was nailed tight. Panels hung from their slots slide a little as they warm and cool, and the wall stays flat."},
+  {"q": "Is the trim part of the same job?", "a": "It can be. Corner boards, window casings and fascia are priced into the same written scope, so the wall is finished and not left half wrapped."},
+  {"q": "How far is Medfield from your shop?", "a": "Charlton is 34 miles away in a straight line and 44 by road, usually along I-90 and Route 109 or I-495."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR Table 301.2(2); M.G.L. c. 142A; our project records."
+}

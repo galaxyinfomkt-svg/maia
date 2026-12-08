@@ -1,0 +1,38 @@
+{
+ "meta": "Siding repair in Westborough, MA: loose panels, storm holes, leaks and matching old vinyl. We find the cause first. HIC #204634.",
+ "answer": "Siding repair starts with finding why the wall failed, because a stain inside is often caused by a flashing problem a few feet away. Maia Construction repairs loose panels, holes and storm damage in Westborough, MA and photographs everything for insurance.",
+ "housesHeading": "Wind, and what it does to panels",
+ "houses": [
+  "The state building code assigns Westborough a design wind speed of 118 mph. That figure is for the code, not a forecast, but it explains why corner panels and gable ends on exposed lots are where we see lifted edges and unlocked seams after a storm.",
+  "A loose panel is usually one of three things: a panel that was nailed too tight and let go, a lock that popped when wind got under the edge, or a wall that has been hit by a branch. Each has a different fix, and from the ground they look the same. A hole from a stone or a limb is a cut-and-replace; a popped lock can often be refastened without new material.",
+  "Where water has come inside, the panel is only the visible part. We trace the stain back to its source before touching the siding, and if the cause is flashing at a window or a roof edge, that is what gets repaired first."
+ ],
+ "materialHeading": "Matching old vinyl",
+ "material": [
+  "Faded siding never matches new stock. When a panel has to be replaced, we borrow a matching one from a hidden elevation, such as the back of a garage wall, and put the new panel where nobody looks. If the profile has been discontinued, which happens with older vinyl, we tell you before we start and show the options. When rot has gone far enough that repair is wasted money, we say that too, and the estimate for replacement is written the same way."
+ ],
+ "permitHeading": "Permits on small repairs",
+ "permit": "Small, ordinary repairs can be exempt from a building permit, and the town's building department makes that call. If your repair turns into a larger area of siding, we file the permit as the contractor. For insurance claims, we document the damage with dated photographs before and after the work.",
+ "nearbyHeading": "Our nearest siding work",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not photographed a Westborough repair for the site, and the Hudson job 9 miles north does not show siding-repair: it is a full installation, so it shows our finish and not our matching work."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace one panel?",
+   "a": "Often yes. We match it from a hidden wall when the profile is gone, and we tell you if the colour will show."
+  },
+  {
+   "q": "I have a stain on my ceiling. Is it the siding?",
+   "a": "It can be. A failed flashing a few feet from the stain is a common cause, which is why we look at the roofline and openings first."
+  },
+  {
+   "q": "Will you document storm damage?",
+   "a": "Yes. We photograph the damage and the repair, and the photos go with your insurance claim."
+  }
+ ],
+ "service": "siding-repair",
+ "city": "westborough",
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; M.G.L. c. 142A; our project records."
+}

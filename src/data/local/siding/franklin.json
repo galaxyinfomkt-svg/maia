@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "franklin",
+ "meta": "Vinyl siding in Franklin, MA: what 1990s and 1980s houses ask of a vinyl wall, the state wind figure, insulated or standard. Free written estimate.",
+ "answer": "Maia Construction hangs vinyl siding on Franklin houses, insulated or standard, over drainable housewrap with flashing at every opening. The shop is in Charlton, and the written estimate costs nothing.",
+ "housesHeading": "Franklin's newest generation of siding is now the one wearing out",
+ "houses": [
+  "The Census puts the typical Franklin home at 1985. The 1990s are the largest single decade in the town's housing at 20%, ahead of the 1980s at 17%, and the 2000s and 2010s add 11% and 10% after them. A house from those years was almost always sided in vinyl the first time, so the panels on a large share of Franklin walls have now been through three decades of sun.",
+  "What that vinyl does at this age is predictable. The south and west walls fade first. Panels near the ground crack where a trimmer or a ball has hit them, and the lock along the bottom edge lets go on long runs, so a course starts to sag or rattle in a gust. A thumbnail pressed into a panel on a cold morning tells you more than the colour does.",
+  "The code gives Franklin a design wind speed of 121 mph. We use that as the number to beat when we pick a panel and a fastening pattern, because the exposed gable ends of a standalone house take the most of it."
+ ],
+ "materialHeading": "Standard or insulated vinyl on a 1990s wall",
+ "material": [
+  "Houses built from the late 1980s on usually have fiberglass in the stud bays already, so a foam-backed panel is not there to add much warmth. It earns its price by being stiff. The foam fills the hollow behind the profile, and the panel stays flatter on a wide wall and shrugs off the dents that thin standard panel collects. Where the budget is tight, a heavier-gauge standard panel is a sound choice, and we will write both options into the estimate so you can compare them line by line."
+ ],
+ "permitHeading": "Permit for a vinyl re-side",
+ "permit": "A re-side in Franklin is a job that goes through the town building department, and the filing is ours to do as the registered contractor, with HIC #204634 on the application. If the house was built before 1978, ask us in writing how painted trim and any old paint will be handled under the federal lead-safe rule.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have not photographed a vinyl job in Franklin yet. The closest set of pictures is 14 miles north, a Cape in Framingham re-sided in navy blue vinyl, which shows how the panels and corners read on a house of similar shape."
+ },
+ "faqs": [
+  {
+   "q": "Does vinyl have to be nailed tight?",
+   "a": "No, and tight nails are what buckle a wall. Panels hang from slotted holes so they can slide as the temperature changes."
+  },
+  {
+   "q": "My vinyl is thirty years old and only a little faded. Is it finished?",
+   "a": "Not necessarily. Fading alone is cosmetic. Cracking, loose bottom locks and chalky surface are the signs that decide it."
+  },
+  {
+   "q": "Will the new panels match my trim and gutters?",
+   "a": "We choose the colour with the trim and the gutters in view, and bring samples to the wall so you see them in your own light."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); EPA RRP rule; our project records."
+}

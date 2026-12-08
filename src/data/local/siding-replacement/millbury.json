@@ -1,0 +1,29 @@
+{
+ "service": "siding-replacement",
+ "city": "millbury",
+ "meta": "Siding replacement in Millbury, MA: tear-off to the sheathing on older two- and three-family houses, hidden layers, lead and asbestos rules explained.",
+ "answer": "Maia Construction replaces siding in Millbury by stripping every old layer down to the sheathing, repairing what is found, and re-cladding in the material you choose. You get one written scope with an agreed rate for hidden damage, at no charge.",
+ "housesHeading": "Old walls, tall walls, more than one layer",
+ "houses": [
+  "Millbury is older and denser than its single-family streets suggest. The Census counts 601 homes in two-family buildings and 416 in buildings of three or four units, together 21% of the town's housing, and it dates 26% of all homes to before 1940. Tall, old, multi-family walls are the kind that can carry more than one layer of siding.",
+  "Layers are the heart of the decision. A house first sided in wood clapboard may have had asbestos-cement shingles fastened over it in mid-century, and aluminium or vinyl over that. Each layer adds thickness, buries the window casings a little deeper and hides the condition of the one below. We take all of it off. Only then can the sheathing, sills and band joists be probed, photographed and repaired.",
+  "On a two- or three-storey building the tear-off also exposes a lot of wall at once. Bare sheathing should not sit open to rain, so new drainable wrap follows the stripping closely, with flashing at every opening before any cladding goes back."
+ ],
+ "materialHeading": "Choosing the material again",
+ "material": [
+  "Replacement is the moment to choose the material afresh. Vinyl is the lightest on a tall wall. Fiber cement gives a painted-wood look and does not rot. Wood clapboard or cedar suits a house whose character depends on it. The right answer follows from what the tear-off finds, how much of the old trim is worth saving, and how the building should look from the street."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "With 65% of Millbury's homes built before 1980, two rules come up often. Federal lead-safe rules apply when painted surfaces are disturbed on a house built before 1978; ask any contractor to state in writing how that will be handled. Asbestos-cement shingles found under later siding come under MassDEP removal and disposal regulations. A building permit should be expected, and the contractor is the one who files it.",
+ "nearbyHeading": "Cedar off, vinyl on, in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Five miles northwest, in Worcester, a Dutch Colonial had its worn cedar shingles taken off and replaced with blue-grey vinyl, and the front porch was rebuilt in the same job."
+ },
+ "faqs": [
+  {"q": "How can I tell there is a second layer under my siding?", "a": "Look where the siding meets a window casing. If the casing sits flush with the wall or behind it, something has been added over the original. A meter box sunk into the wall is another sign."},
+  {"q": "What happens when you find rot?", "a": "It is photographed, shown to you and repaired at the rate agreed in the written scope before any new material covers it."},
+  {"q": "How large a deposit can a contractor ask for?", "a": "State law caps it at one-third of the contract price, or the cost of special-order materials if that is higher. The contract must also carry start and completion dates and the contractor's HIC registration number; ours is HIC #204634."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "harvard",
+ "meta": "Vinyl siding in Harvard, MA: insulated or standard panels for large single-family houses in open country, fastened to the wind rating. HIC #204634.",
+ "answer": "In Harvard, Maia Construction hangs vinyl siding in insulated or standard panels over drainable housewrap, with each opening flashed before a panel goes up. The price is put in writing before any material is ordered.",
+ "housesHeading": "Detached houses with wind on every side",
+ "houses": [
+  "Harvard's housing is overwhelmingly one-family: the Census puts 86% of its 2,256 homes in single-family houses, and 89% are lived in by their owners. Of those, 1,931 stand detached. A detached house has four exposed walls, and each takes weather that a rowhouse or a two-family never sees.",
+  "The state code sets a design wind speed of 116 mph here. Harvard is an inland town 34 miles from the coast at 405 feet, and its lots are open. We compare the wind rating printed for the panel with that figure before ordering, then fasten each course the way the maker specifies for it.",
+  "Heat and cold move vinyl. Over a long season the panel lengthens and shortens, which is why it hangs on its nails instead of being clamped by them. Where a house has long, sunny elevations facing a field, we leave extra freedom at the ends and keep the nail heads off the panel face."
+ ],
+ "materialHeading": "Insulated or standard for a big house",
+ "material": [
+  "Insulated panels carry foam on the back, which makes them rigid and takes some of the chill off the wall. On a larger house the stiffness shows: long courses stay straighter. If the walls behind are already well insulated, the foam is a comfort feature more than a saving, and we say so in the written scope."
+ ],
+ "permitHeading": "Permit and contract terms",
+ "permit": "Re-siding is done under a building permit, and we file it with the town for you. A residential contract above $1,000 must be written, with start and finish dates, a payment schedule and our HIC registration number, 204634.",
+ "nearbyHeading": "Vinyl close to Harvard",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "The vinyl job we can show nearest to Harvard is in Hudson, 8 miles south: a gambrel-roof house re-clad in olive-green vinyl."
+ },
+ "faqs": [
+  {
+   "q": "My panels hum in strong wind. Is that normal?",
+   "a": "Not usually. It points to fastening that has lost its hold or panels that were never rated for exposure, and both are worth a look."
+  },
+  {
+   "q": "How is insulated vinyl priced against plain?",
+   "a": "The written scope shows each option on its own line so you can compare them."
+  },
+  {
+   "q": "Do I choose the color before you order?",
+   "a": "Yes. The written scope names the profile and color, so the order matches what you approved."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 142A; our project records."
+}

@@ -1,0 +1,35 @@
+{
+ "meta": "Siding repair in Hopedale, MA: loose panels, holes, leaks and frost damage, and why new panels rarely match old ones. Free written estimate.",
+ "answer": "Maia Construction repairs Hopedale siding by finding the cause first: a stain inside is often a flashing failure a few feet away. We match panels from a hidden wall and say plainly when the damage is too far gone for a repair to be the better spend.",
+ "housesHeading": "What winter does to a Hopedale wall",
+ "houses": [
+  "Hopedale sees about 137 frost nights a year and 25 days that never rise above freezing, according to NOAA's 1991-2020 averages for the town center. Freeze and thaw works on siding every week of the cold season: water enters a cracked panel or an open seam, freezes, and pushes the damage wider than it began.",
+  "Most repair calls open with a symptom. A panel has slipped from its lock, a hole sits where a ladder or a ball struck, a ceiling has stained, or a storm has stripped a few courses. The visible damage and the cause are often in different places, so the water is traced before any panel is replaced.",
+  "We work from our shop in Charlton, 36 road miles by I-90, I-495 and Route 20, so a repair visit is scheduled in advance. Damage is photographed as found, which also serves an insurance claim."
+ ],
+ "materialHeading": "Matching what is already there",
+ "material": [
+  "Faded siding never matches new stock, and the profile on an older house may be discontinued. Replacement panels come from a hidden wall, such as the back of the house, and the new ones go where they will not be seen. When no panel can be matched, we say so and discuss the alternatives, which may be a full wall."
+ ],
+ "permitHeading": "When a repair needs paper",
+ "permit": "Small, ordinary repairs can be exempt from a building permit, while larger replacement work is not. We confirm with the town's building department before work starts rather than guess. If the repair disturbs painted surfaces on a house built before 1978, ask us in writing how lead paint will be handled.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you replace one damaged panel?",
+   "a": "Often yes, if a matching panel exists. One is borrowed from a hidden elevation and new stock goes in out of sight."
+  },
+  {
+   "q": "My ceiling is stained under the wall. Is it the siding?",
+   "a": "Possibly, but flashing at a window, a roof edge or a penetration is the usual cause. We check those before touching panels."
+  },
+  {
+   "q": "Will you tell me if repair is not worth it?",
+   "a": "Yes. When rot or brittle vinyl has spread, replacement is the better use of money, and we put that in writing."
+  }
+ ],
+ "service": "siding-repair",
+ "city": "hopedale",
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); 780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020; MACRIS via MassGIS; Mass. DOER; our project records."
+}

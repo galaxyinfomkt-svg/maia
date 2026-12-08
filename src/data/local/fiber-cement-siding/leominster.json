@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "leominster",
+ "meta": "Fiber-cement siding in Leominster, MA: HardiePlank on 1950s and 1980s houses, clearances, joints and paint, in a town with a $380,400 median home value.",
+ "answer": "Fiber-cement siding goes up in Leominster looking like painted wood and staying put through rot and fire, though it is heavier than vinyl. The wall, the clearances and the joints are planned before the first board is lifted.",
+ "housesHeading": "Flat walls and a value worth protecting",
+ "houses": [
+  "The Census median home value in Leominster is $380,400, and 8,983 of the city's homes are detached houses. For an owner in one, a board that holds paint and keeps the look of wood is a case where a heavier product earns its cost.",
+  "Decades matter. The 1950s account for 13% of homes and the 1980s for 16%. Those houses tend to have straight, regular walls, and that suits a board that shows every dip in low sun. We sight along the wall for flatness before hanging any board.",
+  "Each butt joint gets a gap and flashing behind it, cuts are made with dust control, and the bottom edge stays clear of roofs, decks and grade. Painting is the part owners ask about last and should ask about first: a baked-on factory color, or a primed board and a painter, changes who maintains the wall."
+ ],
+ "materialHeading": "Primed or factory-finished",
+ "material": [
+  "The choice is between factory-finished boards, such as ColorPlus, and primed boards painted on site. A baked-on finish saves a step. Primed board lets you pick any color and sets up repainting later. Cut ends get sealed in either case, and nails are hidden where the profile allows. The maker's warranty is tied to following its instructions, so we follow them."
+ ],
+ "permitHeading": "Permit and paint disturbance",
+ "permit": "Hanging new boards on a house generally needs a building permit, and the local office decides. We file it as the contractor. Where the old wall was painted before 1978, ask in writing how lead-safe practice will apply.",
+ "nearbyHeading": "HardiePlank we installed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 16 miles southeast of Leominster, HardiePlank went onto a new carriage house. The photos show the product and a clean finish, though it is a new building, not a recladding of an older house."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement heavier than vinyl?",
+   "a": "Yes, and the wall must be able to carry it. We check as we strip."
+  },
+  {
+   "q": "Does it need repainting?",
+   "a": "Eventually, as any painted surface does. Factory finishes age too."
+  },
+  {
+   "q": "Can it touch the ground?",
+   "a": "No. It is kept clear of grade, roofs and decks."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25024, B25077); James Hardie product practice; our project records."
+}

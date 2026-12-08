@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "leicester",
+ "meta": "Vinyl siding in Leicester, MA: standard or insulated panels hung to move in upland cold and hold in wind. Maia Construction, Charlton. HIC #204634.",
+ "answer": "Maia Construction installs vinyl siding on Leicester homes from its shop in Charlton, 11 road miles away. On ground this high the product has to be hung loose enough to move in deep cold and locked well enough to stay put in wind.",
+ "housesHeading": "High ground, wind and cold",
+ "houses": [
+  "Leicester sits high. The town center is 980 feet above sea level, and the state building code assigns the town a design wind speed of 117 mph. Wind matters to vinyl more than to heavier claddings, because a panel is held by a row of nails along its top edge and a lock along its bottom. If the lock on one course lets go, the next gust gets behind the course above it.",
+  "Cold is the second thing. The thirty-year climate record for the town center shows 44 days a year when the temperature never climbs above freezing and 4 nights at or below zero. Vinyl shrinks as it cools, and a single panel can change length by about a quarter inch between a January night and a July afternoon. So the nails are centered in their slots and left slightly proud, which lets the panel slide.",
+  "Behind the panels goes a drainable housewrap with taped seams, plus flashing at every opening and kick-out flashing wherever a roof edge ends against a wall. Rain that gets past the vinyl on a windy night needs a clear path down and out."
+ ],
+ "materialHeading": "Standard or insulated panels",
+ "material": [
+  "The main choice is between standard and insulated vinyl. An insulated panel carries a foam backer that makes it stiffer and the wall behind it warmer. It earns its extra cost most on an older wall with little insulation in the cavities, and 26% of Leicester's homes date from before 1940. On a newer house with full cavities a standard panel is often the more sensible buy."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Plan on a building permit for re-siding a house. Leicester's building department makes that call, and we file the application. Massachusetts also requires a written contract for any residential job over $1,000, carrying the contractor's registration number. Ours is HIC #204634.",
+ "nearbyHeading": "A full vinyl exterior in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "For a complete vinyl job to look at, see our Hudson project, 20 miles to the northeast: a gambrel-roof house sided all the way around in olive-green vinyl."
+ },
+ "faqs": [
+  {"q": "Will vinyl crack in a Leicester winter?", "a": "Sound vinyl copes with cold, though any panel is stiffer below freezing and a hard knock from a shovel or a falling branch can break it. Vinyl that has gone brittle with age is near the end of its life."},
+  {"q": "My house stands on an open hill. Does that change the installation?", "a": "It changes how closely the locks and the nailing get checked, since an exposed wall takes more wind. The method stays the one the manufacturer specifies."},
+  {"q": "How far away is your shop?", "a": "It is at 13 Stoneybrook Rd in Charlton, about 19 minutes from the center of Leicester on a clear road. Estimates are free and written."}
+ ],
+ "sources": "USGS elevation; 780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; US Census ACS 2020-24 (B25034); M.G.L. c. 142A; our project records."
+}

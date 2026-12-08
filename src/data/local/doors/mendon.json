@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "mendon",
+ "meta": "Entry doors, sliding patio doors and storm doors in Mendon, MA: sill pans, thresholds and snow load at the entry. Free written estimate, HIC #204634.",
+ "answer": "We replace entry doors, sliding and French patio doors and storm doors in Mendon, and we fix the opening around each one: sill, framing and threshold. Estimates from Maia Construction are free and written.",
+ "housesHeading": "Mendon entries carry snow",
+ "houses": [
+  "The state code sets Mendon's ground snow load at 40 psf, and 35 for a flat roof. A covered entry or a porch roof can drop that load right at the door, and the snow that slides off piles against the threshold. A door set at the wrong height, or with no sill pan under it, takes that water at the one point where it can run inside.",
+  "The usual culprit is the opening, not the slab: no flashing under the sill, framing settled out of square, a threshold set at the wrong height. A new slab in a bad opening sticks or leaks within a year. Under each threshold we lay a sill pan, fix the unit to the framing, and drive long screws at the hinges.",
+  "A slider on a back deck meets weather every day, so its track and sill need the same pan and flashing as an entry. A door taken out in the morning is closed and locked by night."
+ ],
+ "materialHeading": "Fiberglass, steel and the storm door",
+ "material": [
+  "Fiberglass keeps its shape and does not dent or rust, which suits an exposed entry that sees sun and snow. Insulated steel suits a covered entry. We have fitted Pella sliders, and a customer review records a ProVia storm door. The sill and fastening work under the brand matters more than the label."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Swapping a door in the same opening is often simple, while enlarging the opening is not, and Mendon's building department decides what needs a permit. Where one does, we file it. Anything over $1,000 needs a written contract. On a house built before 1978, scraping painted casing falls under the federal lead-safe rules, so ask us in writing how that is handled.",
+ "nearbyHeading": "Door work you can look at",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "We have not yet photographed a Mendon door job. The nearest is 12 miles east in Norfolk: a sliding patio door replaced in a single day, and a fiberglass entry door with sidelights, both insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Why does my new door stick in winter?",
+   "a": "Usually the framing has settled out of square or the threshold sits at the wrong height. We correct the opening along with the slab."
+  },
+  {
+   "q": "Fiberglass or steel?",
+   "a": "Fiberglass for an exposed entry, since it will not dent or rust. Insulated steel for a covered one."
+  },
+  {
+   "q": "Do you fit storm doors and French doors?",
+   "a": "Yes, along with sliders and entries."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); M.G.L. c. 142A; EPA RRP rule; our project records and reviews."
+}

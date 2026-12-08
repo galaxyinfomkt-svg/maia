@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "medway",
+ "meta": "Clapboard siding in Medway, MA: Greek Revival, Italianate and Federal houses, choosing wood, fiber cement or vinyl, and keeping the trim lines.",
+ "answer": "Many of the oldest houses in Medway wear clapboard. We can lay that profile in primed wood, fiber cement lap or vinyl, copying the exposure the house already has and fixing the trim before any board goes up.",
+ "housesHeading": "The houses that clapboard was made for",
+ "houses": [
+  "The state inventory lists 405 Medway properties, 318 of them dated to the 1800s and 32 to before 1800. The styles at the top are Greek Revival with 85, Italianate with 75 and Federal with 44, then Colonial Revival, Victorian Eclectic and Queen Anne in the teens.",
+  "These styles depend on proportion. A Greek Revival front is read through its wide corner boards and frieze, an Italianate through its eaves and window heads. The boards have to land evenly at every window head and meet the corners squarely, or the house loses its character.",
+  "Trim is worked on first. Aluminum wrap from an earlier decade can cover rot at corners and water tables. We peel it back, mend the wood, and only then fit clapboard to edges that are sound. The Colonial Revival, Victorian Eclectic and Queen Anne houses each have their own trim, and none of it is flattened for convenience."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in the same profile",
+ "material": [
+  "Pine or cedar, primed on every face, is closest to the original and needs paint. Lap made of fiber cement keeps its paint longer and resists rot, at a higher weight. Vinyl in the same profile asks for the least upkeep of the three. When only one wall is being redone, the boards already up decide the reveal of the new ones."
+ ],
+ "permitHeading": "Historic districts and permits",
+ "permit": "No local historic district exists in Medway, which means the review that M.G.L. c. 40C sets up is not part of this job. Three districts sit on the National Register, Medway Village Historic District among them, and that listing by itself leaves a private owner free to choose. Whether a permit is needed is the building department's decision.",
+ "nearbyHeading": "A clapboard-profile job nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed list ties clapboard to a Woburn ranch, 26 miles northeast of Medway, where new siding and windows went in together. That job is a ranch, not an old wood clapboard wall."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep wood on a Medway house?",
+   "a": "Yes. Boards can be replaced one by one and the wall repainted afterward."
+  },
+  {
+   "q": "What does exposure mean?",
+   "a": "The visible face of each board. We measure the house and copy it."
+  },
+  {
+   "q": "Is a missing profile replaceable?",
+   "a": "Often, in wood or PVC, once you have approved a sample."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

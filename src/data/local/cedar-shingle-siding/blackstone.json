@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "blackstone",
+ "meta": "Cedar shingle siding in Blackstone, MA: new walls, repairs and weaving in single shingles on old houses. Hand-coursed, stainless nails. Free estimate.",
+ "answer": "Our crew lays and mends cedar shingle walls in Blackstone, coursed by hand, with stainless or hot-dipped nails and a breathable layer behind so the shingles dry from the back. A damaged shingle can be woven into the old wall.",
+ "housesHeading": "Oldest houses and the shingle that fits them",
+ "houses": [
+  "Blackstone's inventory dates its oldest recorded building to 1725, and 29 recorded buildings are in the Federal style. Shingle walls belong to this part of New England's building tradition, and houses from that age are where a cedar wall can be repaired in place instead of ripped off.",
+  "Cedar goes from honey to silver-grey as it weathers. A new shingle among old ones therefore looks pale for a season or two. We tell you that before we start, and we choose the repair location with it in mind.",
+  "On an aged shingle wall the wood is rarely the first thing to go; the fasteners are. Plain steel rusts and stains, and a low course draws moisture up from the soil, so the bottom row is held clear of grade."
+ ],
+ "materialHeading": "Red cedar, white cedar, natural or pre-finished",
+ "material": [
+  "Both red and white cedar are options, left to weather or bought pre-finished. Each shingle is held by two corrosion-proof nails, and its joint lands at least an inch and a half away from the one below. Behind the wall sits a rainscreen or breathable underlayment, and that air space is why cedar walls last. Plain steel nails would streak the face within a few winters."
+ ],
+ "permitHeading": "Permit and lead",
+ "permit": "Whether a given job needs a permit is Blackstone's building department to decide, and the application goes in under our name, with our HIC registration on it. Old shingle walls can carry many coats of paint or stain, and on a house built before 1978 the EPA's lead-safe rules govern disturbing them.",
+ "nearbyHeading": "Cedar work you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "There is no Blackstone cedar job on file. Reading, 41 miles northeast, has the nearest photographed one: an addition under a gambrel roof, shingled in western red cedar with white corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Must the whole wall be redone for a few bad shingles?",
+   "a": "No. Individual shingles are slipped in among the sound ones and weather to match over time."
+  },
+  {
+   "q": "How long until new cedar blends in?",
+   "a": "A season or two, depending on sun exposure. A pre-finished shingle narrows the gap."
+  },
+  {
+   "q": "Why stainless nails on cedar?",
+   "a": "Ordinary steel corrodes in contact with cedar and bleeds dark streaks."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; our project records; EPA RRP rule, 40 CFR 745."
+}

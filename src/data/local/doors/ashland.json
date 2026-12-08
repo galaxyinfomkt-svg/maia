@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "ashland",
+ "meta": "Entry, patio and storm door installation in Ashland, MA: sill pans, thresholds, single-family and condo entries. Free written estimate, HIC #204634.",
+ "answer": "We replace entry doors, sliders, French doors and storm doors in Ashland, setting a sill pan under every threshold and fixing each unit through to the framing. Most door problems are really opening problems, so we look at the opening first.",
+ "housesHeading": "Doors for houses and for buildings",
+ "houses": [
+  "Ashland's housing is mixed. The Census counts 4500 detached homes and 1204 attached ones, and 56% of the housing is single-family. Another 16% sits in two-to-four-family buildings, and 1331 homes are in buildings of five or more units. Owner-occupied homes make up 75%. The detached owner has full say over the entry; an attached or multifamily door often sits in a shared wall, and its color and style may be set by an association.",
+  "Whichever door it is, the failure is usually underneath. An unflashed sill lets water into the floor framing, a settled frame leaves the unit out of square, and a threshold at the wrong height leaves a gap that no weatherstrip can seal. We pull the old door, look at the opening and fix it before the new unit goes in: sill pan under every threshold, the unit fixed through to the framing, long screws at the hinges.",
+  "Sliders and French doors are heavier than they look and rely on the track and sill being flat. We check that the threshold is level before we set the glass."
+ ],
+ "materialHeading": "Fiberglass, steel or patio door",
+ "material": [
+  "Fiberglass holds its shape and does not dent or rust, which makes it the usual choice for an exposed entry. Insulated steel suits a covered entry. A storm door adds a second layer in winter. Slider or French is a question of how the room is used, and we compare the two on the actual opening."
+ ],
+ "permitHeading": "Permits and security",
+ "permit": "A like-size door swap is often treated as an ordinary repair, while a new or enlarged opening needs a permit; Ashland's building department decides which applies. An opening is never left unsecured overnight. We set the new unit and lock it before we leave.",
+ "nearbyHeading": "Doors we have photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 12 miles southeast, we replaced a sliding patio door and fitted a fiberglass entry door with sidelights, each finished with full casing. It shows the finished work, not an Ashland house."
+ },
+ "faqs": [
+  {
+   "q": "Can a sliding door be replaced in a day?",
+   "a": "The Norfolk slider was. Whether yours can be depends on the opening."
+  },
+  {
+   "q": "I live in a condo. Can I pick my own door?",
+   "a": "Often the association sets the style and colour. Ask before ordering."
+  },
+  {
+   "q": "Why does water come under my door?",
+   "a": "Usually an unflashed sill or a threshold at the wrong height. A new door alone will not fix that."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); our project records."
+}

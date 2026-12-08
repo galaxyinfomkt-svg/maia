@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "boxborough",
+ "meta": "Exterior trim in Boxborough, MA: fascia, soffit, corner boards and casings, with a 50 psf snow load driving ice dams. Free written estimate.",
+ "answer": "Maia Construction rebuilds the trim around Boxborough roofs, corners and openings, from fascia and soffit to casings and porch parts. Water-prone spots get cellular PVC, and wood stays on houses built for it. The estimate is free and in writing.",
+ "housesHeading": "Snow load and the roof edge",
+ "houses": [
+  "The state building code gives Boxborough a ground snow load of 50 psf, with 35 psf on a flat roof. That is a lot of snow to carry for weeks on an eave. Melt trickles to the cold overhang and freezes into an ice dam, pushing water in behind the fascia and up into the soffit, where wood begins to rot.",
+  "Boxborough has 1,395 detached houses among its 2,353 homes, and every one has its own trim. Three failures come up again and again: soft fascia behind a gutter, a corner board whose foot never dries, and a sill that ponds.",
+  "We open the trim before we price it. Boards that are wrapped or painted over hide their state, and the depth of the rot in the framing decides what the job costs us in time."
+ ],
+ "materialHeading": "Material by location",
+ "material": [
+  "PVC suits fascia, sills, the base of corner boards and anywhere water sits. Where the house wants wood, we use primed stock. Every sill is pitched off the wall, soffit is re-vented to suit the attic, and any profile nobody sells is made on site."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Replacing trim like for like is often ordinary repair, though the town building department decides. Old trim paint can hold lead on a house that predates 1978. Federal lead-safe rules cover its disturbance, so ask for the handling plan in writing.",
+ "nearbyHeading": "Custom PVC trim in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have no photographed Boxborough trim job. In Woburn, 19 miles east, a Palladian window on a ranch needed a curved casing, and we cut and fitted it in PVC on site."
+ },
+ "faqs": [
+  {
+   "q": "Why does fascia rot behind a gutter?",
+   "a": "Water runs behind the gutter and stays there, or an ice dam pushes it under the edge."
+  },
+  {
+   "q": "Can trim be replaced alone?",
+   "a": "If the siding is in good shape, often yes. The trim comes off and the flashing goes in behind."
+  },
+  {
+   "q": "Do I need PVC everywhere?",
+   "a": "No. It pays off where water sits, and elsewhere wood can be the right call."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); US Census ACS 2020-24 (B25024); EPA RRP rule; our project records."
+}

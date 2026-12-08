@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "blackstone",
+ "meta": "Vinyl and wood siding repair in Blackstone, MA: loose panels, storm damage, leaks and matching old siding. Free written estimate from our Charlton shop.",
+ "answer": "Repairs in Blackstone start with the cause. A stain on an inside wall can trace to flashing that failed feet away. Replacement panels come from a side of the house nobody sees, and when rot has spread too far to repair we say replacing is the smarter spend.",
+ "housesHeading": "Wind, rain and the panel that let go",
+ "houses": [
+  "Blackstone sits about 36 miles from the coast, so it is not a shoreline town, but the state code still uses a design wind speed of 121 mph for it. A panel that was hung tight, or whose nailing hem has torn, is the one that lifts first on an open gable end or a garage wall.",
+  "The town also gets about 51 inches of precipitation a year. Water finds the same small failures again and again: a window head with no flashing, a joint where a dormer meets the wall, a hole left by an old satellite dish. A wet patch on a ceiling may have come from a spot much higher on the wall.",
+  "Panels come second; the water path comes first. Fixing the cladding without fixing the flashing behind it means the same stain is back in two winters, and the repair gets blamed for what was never part of it."
+ ],
+ "materialHeading": "Matching old siding",
+ "material": [
+  "Faded siding never matches new stock, and on older houses the profile has often been discontinued as well. The donor panels are lifted from a hidden wall, say the back of a garage or the face behind a deck, and the fresh ones go up in their place out of view. If no good match exists, we tell you that before starting, and the honest answer may be a full wall or a different plan."
+ ],
+ "permitHeading": "Permits and insurance paperwork",
+ "permit": "Small ordinary repairs can be exempt from a permit; where the line falls for a given job is the building department's call, and we ask it first. Where a storm or a falling limb caused the damage, we photograph it before and after so your insurer has the record. On a house built before 1978, painted surfaces we disturb fall under the EPA's lead-safe rules.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you fix just one loose panel?",
+   "a": "Yes. One panel can be unzipped, re-hung and refastened, and a cracked one is replaced from a hidden wall."
+  },
+  {
+   "q": "Why is there a leak stain inside but the siding looks fine?",
+   "a": "The siding is often not the source. Water can enter at a window head or a roof-to-wall joint and travel before it shows."
+  },
+  {
+   "q": "Will the new panel look different?",
+   "a": "It can. Sun has faded the old ones, so we pull stock from a hidden wall and show you the match first."
+  }
+ ],
+ "sources": "US Census ACS 2020-24; 780 CMR Table 301.2(2); our project records. NOAA RCC-ACIS, 1991-2020 normals."
+}

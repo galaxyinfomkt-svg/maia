@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "boxborough",
+ "meta": "Clapboard siding in Boxborough, MA: Colonial Revival, Federal and Greek Revival houses, and a choice of wood, fiber cement or vinyl lap.",
+ "answer": "Clapboard walls in Boxborough are mended or replaced by Maia Construction in primed wood, fiber cement lap or vinyl. New courses follow the old reveal, window heads are met evenly, and trim is repaired before any board goes up.",
+ "housesHeading": "Boxborough's older housing stock",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 165 Boxborough buildings. Dated ones split into 29 from before 1800, 42 from the 1800s and 44 from the early 1900s. The oldest buildings go back to 1690. Colonial Revival has 17 entries, Federal 14 and Greek Revival 12, so lap siding in these styles is a question of proportion.",
+  "The word clapboard names a profile, not a product. It can be made of wood, of fiber cement or of vinyl. What gives an old front its look is the reveal, the corners and the water table, so those get matched before anything else.",
+  "Trim gets repaired before new boards arrive. Aluminium wrap on old trim often hides rot, so it comes off for inspection and is not simply covered again."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "Wood is nearest to the original and takes paint like old boards, and we prime the backs first. Fiber cement lap keeps sharp shadow lines and cannot rot. Vinyl clapboard asks the least of its owner. House, budget and your appetite for painting decide."
+ ],
+ "permitHeading": "Historic status",
+ "permit": "The state records no local historic district in Boxborough, so no commission reviews a private home's exterior. Boxborough Old Town Center is a National Register district, and a listing like that does not by itself limit what an owner does with private funds. Whether a siding change needs a permit is still for the town's building department to say.",
+ "nearbyHeading": "A clapboard profile in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest job on our list with clapboard in its tags is 19 miles east in Woburn: a ranch in vinyl with custom PVC trim. The pictures show the profile and trim work, and they are not of an old wood house."
+ },
+ "faqs": [
+  {
+   "q": "Is one-wall matching possible?",
+   "a": "Yes, once the reveal is measured and the courses are set out from the window heads."
+  },
+  {
+   "q": "Must an old house keep wood boards?",
+   "a": "No local district here requires it. The choice is yours and affects look and upkeep."
+  },
+  {
+   "q": "Should old aluminium stay?",
+   "a": "Only after we have checked the trim beneath it for rot."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; our project records."
+}

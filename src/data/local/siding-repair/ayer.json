@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "ayer",
+ "meta": "Siding repair in Ayer, MA: loose or cracked panels, holes, leak stains and storm damage mended with matched panels. Cause found first. Free estimate.",
+ "answer": "When a panel is cracked, loose or holed in Ayer, Maia Construction mends it with a matching piece and checks what water has done behind it. Leak stains and storm damage get the same treatment. When rot has spread too far, we say replacement is cheaper in the long run.",
+ "housesHeading": "Winters that work on every gap",
+ "houses": [
+  "Ayer sees 136 nights of frost a year at the town centre, with a range of 115 to 158 across town, and 31 days when the temperature never rises above freezing. Each of those days is a chance for water in a crack to freeze and prise it wider. A gap a thumb wide in November can be a soaked sheathing board by March.",
+  "The cause often sits somewhere else. Precipitation averages 47 inches a year, and a stain on a bedroom wall can trace to a flashing a few feet away from the stain, or to a window head that was never sealed. We follow the water before we replace a panel, since a fresh panel over a live leak just fails again.",
+  "Then comes the match. Siding fades, so new stock never quite matches the wall beside it. The usual answer is to take panels from a back or side wall nobody sees and use them on the visible damage, then put the new ones in the hidden spot. On older vinyl the profile may be discontinued, and we say so before quoting."
+ ],
+ "materialHeading": "Where repair ends",
+ "material": [
+  "A repair is one panel, one flashing or one section of wall. If the sheathing behind is soft across a wide area, or the same wall has failed twice, the better spend is replacement, and the written estimate sets out both prices side by side. After wind or a fallen limb we photograph the damage and the finished repair, so your insurance claim has a record."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Small ordinary repairs can be exempt from a building permit, and a few panels generally qualify. If the work grows to cover a full wall, Ayer's building department decides whether a permit applies, and we file when one does.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "Can one panel be swapped without it showing?", "a": "Sometimes. If a matching panel exists on a hidden wall we use it, and if not, we tell you what will show."},
+  {"q": "Why does water show up inside, far from the break?", "a": "It travels down the wall inside the cavity until it finds a way out. A stain is a clue, not the location of the leak."},
+  {"q": "Do you help with an insurance claim?", "a": "We photograph the damage and the finished work, which gives the claim a record."}
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages; our project records."
+}

@@ -1,0 +1,30 @@
+{
+ "service": "exterior-trim",
+ "city": "northbridge",
+ "meta": "Exterior trim in Northbridge, MA: rotten fascia, soffits, corner boards, casings and porch parts rebuilt in cellular PVC or wood. Free written estimate.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Northbridge houses: fascia, soffits, corner boards, window and door casings, and porch details. Rotten wood is cut out and replaced in cellular PVC where water sits, or in wood where the house calls for it.",
+ "housesHeading": "Where trim fails on Northbridge houses",
+ "houses": [
+  "Trim rots first because it is where water collects. The fascia behind a gutter, the foot of a corner board and the top of a window casing all hold moisture after a storm. Repairs start by finding where the water comes from, since a new board in the same wet spot will fail the same way.",
+  "Winter adds ice. The building code sets a flat-roof snow load of 35 psf for Northbridge, a measure of how much snow can rest along the eaves. When heat from the house melts it and the edge refreezes, ice dams push water back under the shingles and into the fascia and soffit. Soffit vents are sized to the attic so the roof deck stays colder and dams form less often.",
+  "Small multi-unit buildings are part of the housing here: 706 homes are in two-unit buildings and 507 in three- and four-unit ones, 1,213 in all. Buildings of that type can carry stacked porches, where posts, rails and skirt boards take more weather than any other trim on the house."
+ ],
+ "materialHeading": "PVC, wood and custom profiles",
+ "material": [
+  "Cellular PVC does not rot, which makes it the default for sills, the bottom of corner boards and anything that touches a roof. Wood still has a place on a facade where a moulding profile has to match the original. When no stock profile exists, the piece is copied or cut on site, and new sills are pitched so water runs away from the wall."
+ ],
+ "permitHeading": "Trim work, lead and the permit",
+ "permit": "Replacing a few boards is generally an ordinary repair, while rebuilding a porch or redoing all the trim on a house can need a building permit from the Northbridge building department. Trim carries the most paint layers on an older exterior, so on any house built before 1978 ask in writing how lead-safe rules will be met while old paint is disturbed.",
+ "nearbyHeading": "Porch and trim work in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Worcester is 11 miles northwest of Northbridge. On a Dutch Colonial there, worn cedar shingles came off for blue-grey vinyl and the front porch was rebuilt; the photos show the new porch and trim against the finished siding."
+ },
+ "faqs": [
+  {"q": "Should rotten trim be wrapped in aluminium?", "a": "Wrapping covers rot without stopping it, and water trapped under the metal speeds the decay. The wood is replaced first."},
+  {"q": "Why does water drip from my soffit in late winter?", "a": "Ice dams at the eaves are a common cause. Attic ventilation and insulation address the source; the damaged fascia and soffit are repaired afterward."},
+  {"q": "Can you match the trim on my older house?", "a": "Yes. A profile that is no longer sold can be copied from an existing piece or built up on site from stock parts."}
+ ],
+ "derived": {"1213": "706+507"},
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-24 (B25024); EPA RRP rule (40 CFR 745); our project records."
+}

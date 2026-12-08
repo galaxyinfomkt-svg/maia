@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "fitchburg",
+ "meta": "Vinyl siding for Fitchburg, MA houses and multi-unit buildings: insulated or standard panels, wind rating checked against code. HIC #204634.",
+ "answer": "Fitchburg homeowners can have vinyl siding from Maia Construction in insulated or standard panels, hung over drainable housewrap with every opening flashed. You get one written price before anything is ordered.",
+ "housesHeading": "One-family gables and long multi-unit flanks",
+ "houses": [
+  "Of Fitchburg's 17,744 homes, the Census counts 42% as single-family houses and 37% as units in buildings of two to four. A detached house gives vinyl four walls of modest length. A multi-unit building gives it one long flank with few breaks, and that is the wall where the panel's behavior matters most.",
+  "Vinyl grows and shrinks with the weather, roughly a quarter inch over the length of a panel between a January night and a July afternoon. That is why it rides loose on its fasteners and never gets driven tight. Along a long flank the movement adds up, and a panel pinned hard bows out of line.",
+  "State code gives Fitchburg a design wind speed of 115 mph, and the city sits at 452 feet on upland ground. An end gable facing open hillside meets more of that wind than a wall behind a neighbor's roof. We set the wind rating published for each panel beside the code figure, then fasten at the spacing the maker calls for."
+ ],
+ "materialHeading": "Foam-backed or plain panel",
+ "material": [
+  "The foam backing of insulated vinyl stiffens the panel and adds a little warmth to the wall. Warmth counts most where the wall behind has little insulation; where it has plenty, the benefit is a flatter face along a long run. Both versions go into the written scope, side by side, so you compare them on paper."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "A building permit is expected for re-siding. We apply for it on your behalf with the town's building department, which has the final say. Any residential job over $1,000 also gets a written contract listing start and completion dates, a payment schedule and HIC #204634.",
+ "nearbyHeading": "Vinyl we can show you",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have no Fitchburg photographs yet. For vinyl, the closest finished job we can show is in Hudson, 18 miles southeast: a gambrel-roof house re-clad in vinyl in olive."
+ },
+ "faqs": [
+  {
+   "q": "Does a two-family house need the foam-backed panel?",
+   "a": "Not automatically. It pays back where the wall has thin insulation behind it, and we price the plain panel next to it so the choice is yours."
+  },
+  {
+   "q": "My siding has waves along the bottom. What happened?",
+   "a": "Panels fastened hard cannot slide, so they buckle once the sun warms them. The cure is a refit with room to move."
+  },
+  {
+   "q": "What about the corners and window sides?",
+   "a": "Each opening gets its flashing before any panel goes up, and trim pieces are cut to leave panels free at the ends."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 142A; our project records."
+}

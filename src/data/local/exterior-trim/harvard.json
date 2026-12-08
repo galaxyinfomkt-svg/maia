@@ -1,0 +1,41 @@
+{
+ "service": "exterior-trim",
+ "city": "harvard",
+ "meta": "Exterior trim in Harvard, MA: fascia, soffit, rake and corner boards on houses of the 1960s to 1980s, rebuilt in PVC or wood. Written estimate.",
+ "answer": "Maia Construction rebuilds exterior trim in Harvard: fascia, soffit, rake boards, corner boards and porch parts. Cellular PVC goes where water sits, wood stays where the house calls for it, and the estimate is written.",
+ "housesHeading": "Trim from the 1960s through the 1980s",
+ "houses": [
+  "Between the 1960s and the 1980s Harvard built 49% of its homes, with 15%, 18% and 16% in the three decades. Trim from those years is plain: a flat fascia, a plywood soffit, a rake board, all painted wood. The roof overhangs shelter the walls, and they also carry the parts most likely to rot.",
+  "Harvard averages 47 inches of precipitation a year. When a gutter overflows or a roof edge leaks, water reaches the soffit, where plywood layers separate, and the fascia behind the gutter softens unseen. A line of peeling paint under the gutter, or soffit that sags, is the usual tell.",
+  "Suspect boards are opened before we price, because paint hides how far rot has run into the rafter tails. New boards go in pitched so water leaves the sill and moves away from the wall. Where a gutter was the cause, it is reset on the new board, and the pitch is checked at the same time."
+ ],
+ "materialHeading": "Venting and material",
+ "material": [
+  "Soffit is replaced with vents sized for the attic. Fascia, rake and corner boards turn to cellular PVC wherever water collects; wood stays where the house needs it. The gutter is rehung on the new board. Porch pieces follow the same split."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Ordinary small repairs may need no permit. Altering the roof edge or soffit venting is a question for the town's building department, and we handle any filing.",
+ "nearbyHeading": "Porch and trim work in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our trim photographs are from Worcester, 20 miles southwest: a Dutch Colonial whose front porch was rebuilt as new vinyl went on the walls. That is porch work, with no soffit or fascia in view."
+ },
+ "faqs": [
+  {
+   "q": "Will PVC take paint?",
+   "a": "Yes, when you want a color other than white."
+  },
+  {
+   "q": "Why does the soffit need vents?",
+   "a": "They let the attic breathe, so we match them to it whenever soffit is replaced. Blocked or missing vents are a common reason a roof edge stays wet."
+  },
+  {
+   "q": "How do I check for rot behind the gutter?",
+   "a": "Press a screwdriver into the board behind the gutter. Soft wood gives way, and that board should be replaced rather than painted."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM, 1991-2020 averages; US Census ACS 2020-24 (B25034); our service notes and project records.",
+ "derived": {
+  "49": "15+18+16"
+ }
+}

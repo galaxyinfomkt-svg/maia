@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "wayland",
+ "meta": "Window replacement in Wayland, MA: insert or full-frame, glass chosen for oil, gas or electric heat, and the 2026 Mass Save and tax-credit picture.",
+ "answer": "Windows come out of Wayland houses one opening at a time, each measured separately and each new unit set in flashing. The glass is chosen for the way the house is heated and the way each wall faces. Maia Construction gives a written price per opening, free of charge.",
+ "housesHeading": "Who pays to heat the glass",
+ "houses": [
+  "What a window is worth depends on what the lost heat costs to replace, and Wayland's homes heat three ways. The Census counts 3,168 of its 5,062 occupied homes on gas, 1,192 on oil and 602 on electricity, which is 63%, 24% and 12%.",
+  "In an oil-heated house, upgraded glass can pay off most on the cold exposures, the north and the west. A gas-heated house may be well served by double-pane glass with a low-e coating, provided the gap at the frame is sealed carefully. We pick the coating one wall at a time instead of ordering a single unit for everything.",
+  "Each opening is measured at three points, and the order follows the tightest figure. A frame that is out of square or a soft sill will not seal, and on those we quote a full-frame replacement instead of an insert."
+ ],
+ "materialHeading": "Insert or full frame",
+ "material": [
+  "A sound frame and sill allow an insert, which leaves your interior casing alone. When the sill is spongy or the frame has shifted, the unit goes in full-frame instead, taking everything back to the rough opening. Either way the sill is pan-flashed and the gap is foamed, and the house is never left with two openings exposed at once."
+ ],
+ "permitHeading": "Rebates, credits and code",
+ "permit": "Eversource supplies Wayland's electricity, while gas comes from Eversource or National Grid, and both utilities sponsor Mass Save. Its 2026 window offer is narrow: $75 a window, for single-pane units swapped for ENERGY STAR Most Efficient ones, and only when a Home Energy Assessment counted the old windows first. Confirm current terms at masssave.com. The IRS credit ended with 2025 work, so windows installed this year do not earn it. Wayland adopted the state stretch energy code in 2011 and the specialized code in 2025, so ask the building department what it will check when the permit is reviewed.",
+ "nearbyHeading": "A window job in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our window photographs were taken in Woburn, 13 miles northeast of Wayland, on a ranch that received new windows and a bay as part of a full exterior. It is a Woburn house, but the pictures show how the openings were finished."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit to replace windows?",
+   "a": "Plan on one. The building department decides, and we handle the filing."
+  },
+  {
+   "q": "Is triple-pane worth it for an oil-heated house?",
+   "a": "It can be on the cold walls. We compare double and triple on your elevations before you commit."
+  },
+  {
+   "q": "Can I replace only the windows on one side?",
+   "a": "Yes. Work can be sequenced a side at a time, with each opening closed before the next one is touched."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08); our project records."
+}

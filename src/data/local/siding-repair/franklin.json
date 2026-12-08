@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "franklin",
+ "meta": "Siding repair in Franklin, MA: cracked or loose vinyl, storm damage, leaks and why a patch of new siding rarely matches. Written estimate, no charge.",
+ "answer": "Maia Construction repairs siding in Franklin: loose or cracked panels, wind and impact damage, and wall leaks that start behind the siding. We find the cause first and we tell you plainly when a repair is no longer the better spend.",
+ "housesHeading": "Cold-weather damage and its causes",
+ "houses": [
+  "Franklin counts 132 nights a year at or below freezing, and 24 days when the temperature never rises above it. That cold matters to a repair because vinyl loses its flexibility long before it freezes through. A panel that took a knock from a snow shovel or a ladder in January snaps where in July it would only dent.",
+  "Winter also brings the leaks. A brown stain on an interior wall under a window is often traced a few feet away, to a flashing that let go or a roof edge that sheds into the wall. Siding cannot fix that; a repair that starts by replacing a panel without finding the source only covers it for a season.",
+  "Ice and wind bring the other common calls: a panel pulled out of its locks along the bottom edge, a corner post knocked loose, a piece of a gable end gone. For insurance claims we document every damaged area with photos."
+ ],
+ "materialHeading": "Matching a single wall",
+ "material": [
+  "New vinyl never matches old. Years of sun have faded what surrounds the damage, and an older profile may no longer be made. So sound panels are taken from a hidden side, such as the back wall, and used on the visible damage, and the new stock goes where nobody looks. If rot has spread or colour will not blend, we say so and explain what whole-wall work involves."
+ ],
+ "permitHeading": "When a repair needs a permit",
+ "permit": "Small ordinary repairs can sit outside the permit system, but replacing a whole wall or opening the framing is another matter, and the town building department draws that line. We say which side your job lands on before work starts. Disturbing paint on a house predating 1978 triggers the lead-safe rule, which we will discuss in writing on request.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one cracked panel be swapped alone?",
+   "a": "Usually yes, if matching stock exists. We release the course above, slide the old panel out and hang a new one, and the colour question is solved with a hidden-wall donor."
+  },
+  {
+   "q": "A stain appeared on my ceiling. Is it the siding?",
+   "a": "Possibly, though the stain is often several feet from the cause. We trace the water from the stain back to the opening or joint that let it in."
+  },
+  {
+   "q": "Will the insurer need paperwork?",
+   "a": "We photograph the damage and the repair, and you can pass those pictures to your adjuster."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS climate normals 1991-2020; EPA RRP rule; our project records."
+}

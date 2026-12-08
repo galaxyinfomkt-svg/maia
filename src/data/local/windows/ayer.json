@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "ayer",
+ "meta": "Window replacement in Ayer, MA: insert or full-frame, fogged double-panes, glass chosen by heating fuel. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Ayer houses and apartments, measuring every opening separately. Where the frame is in good shape an insert goes in, and where the sill is soft the whole frame is rebuilt. Estimates are free.",
+ "housesHeading": "Seals, sills and occupied apartments",
+ "houses": [
+  "A quarter of Ayer's homes, 26% by the Census, sit in buildings of two to four units, so a window job here is often in rooms where people live. We close one opening completely before the next is touched, cover the floor beside each one and leave the unit locked and sealed at the end of every visit.",
+  "Age is the other factor. The typical Ayer house was built in 1977, and 11% of homes date to the 1980s and 12% to the 1990s. Sealed double-glazing from those decades is where failures cluster: a film appears between the panes and no cleaning removes it. Only the glass unit has gone; its frame may be fine.",
+  "Older frames can be out of square or soft along the sill, so every opening is measured at three heights and widths and ordered to the tightest figure. A frame that is still firm takes an insert and keeps your trim. One with a soft sill gets a full-frame rebuild, and the estimate says which for each window."
+ ],
+ "materialHeading": "Glass and the heating fuel",
+ "material": [
+  "Gas heats 58% of Ayer's occupied homes, oil 18% and electricity 18%, which is 675 homes. A gallon of oil or a kilowatt-hour buys less warmth than a therm of gas, so better glass repays itself faster in the oil and electric houses. Coatings are chosen wall by wall. Before ordering, we check that each bedroom window still opens wide enough to climb through in a fire."
+ ],
+ "permitHeading": "Incentives and permit",
+ "permit": "Ayer's electricity and gas both come from National Grid, a Mass Save sponsor. Under the 2026 terms we read, the program pays $75 per window, only where single-pane windows come out in favor of ENERGY STAR Most Efficient ones that a Home Energy Assessment counted first; masssave.com has the current rules. The federal credit for home improvements ended on December 31, 2025. A permit from the town's building department is generally needed for new windows, and we apply for it.",
+ "nearbyHeading": "Window work we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest of our photographed jobs that includes windows is a ranch in Woburn, 23 miles east of Ayer, where a bay and replacement windows went in with new vinyl siding and curved PVC trim."
+ },
+ "faqs": [
+  {
+   "q": "Is mist between the panes fixable?",
+   "a": "No. The seal is gone and the glass unit must be replaced."
+  },
+  {
+   "q": "Can you work in a rented unit?",
+   "a": "Yes. One opening is finished and closed before the next is started."
+  },
+  {
+   "q": "Does the quote list each window?",
+   "a": "Yes. Each opening has its own line and size."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our project records."
+}

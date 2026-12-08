@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "dover",
+ "meta": "Clapboard siding in Dover, MA: wood, fiber cement or vinyl lap on Colonial Revival and Greek Revival houses, with corner boards and casings.",
+ "answer": "On a Dover house with a Colonial Revival or Greek Revival front, the lap profile is half the character. We supply it as primed wood, fiber cement or vinyl, and plan the reveal and the corner trim with the house's age in mind. Estimates are free and in writing.",
+ "housesHeading": "The old third of Dover",
+ "houses": [
+  "The state inventory lists 160 buildings in Dover: 32 dated before 1800, 55 to the 1800s and 66 to the first half of the 1900s, and the oldest dated 1685. Colonial Revival is the style named most often (33), followed by Greek Revival (17), Federal (14) and Colonial (12). Lap siding is a common cladding on houses like these, and getting it right means matching the proportions of the wall as well as the boards.",
+  "The reveal, meaning the strip of each board left showing, is the measure the eye reads from the road. Old fronts have a narrow one, and the lines are set so a course meets each window head at the same height. A wide modern board on a modest Federal front looks off. If only one wall is being redone, the existing reveal sets ours.",
+  "Trim comes before boards. An earlier owner may have sheathed the corner boards or water table in aluminum, and rot hides well under metal. That wood is repaired first, and nothing new is laid over it."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "For a house prized for its wood, primed pine or cedar boards come with a painting schedule attached. Fiber-cement lap imitates painted wood with less upkeep and more weight. Vinyl clapboard keeps the shadow line while asking the least of the owner."
+ ],
+ "permitHeading": "No local district, but a permit",
+ "permit": "The state's list shows no local historic district in Dover, so the commission review that applies in some towns is not part of the picture, though you should confirm with the building department. The National Register entry for Elm Bank does not by itself restrict what a private owner does. A building permit may still apply, and we file it.",
+ "nearbyHeading": "Lap siding photographed in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The Woburn ranch, 17 miles north of Dover, is our closest photographed lap-siding job. Its vinyl courses, corner posts and window trim are done in one scheme. The siding there is vinyl and the house is a ranch, so it says nothing about wood boards or a period front."
+ },
+ "faqs": [
+  {
+   "q": "Can I re-side only the front in clapboard?",
+   "a": "Yes, but the sides will be compared with it, so we discuss how the transition at the corners will look."
+  },
+  {
+   "q": "Which clapboard needs painting?",
+   "a": "Wood does. Fiber cement comes primed or pre-finished, and vinyl needs none."
+  },
+  {
+   "q": "What about metal wrap over my corner boards?",
+   "a": "It can hide damage. Stains or a soft feel nearby are reasons to take it off and look."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; our project records."
+}

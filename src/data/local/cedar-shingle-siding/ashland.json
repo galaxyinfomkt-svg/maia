@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "ashland",
+ "meta": "Cedar shingle siding in Ashland, MA: hand-coursed walls, stainless fastening, rainscreen backing and weathering inland. Free written estimate.",
+ "answer": "We lay cedar shingles by hand on Ashland homes, with stainless or hot-dipped nails, offset joints and a breathable backing so the shingles can dry. Ashland is inland and low, so water, not salt air, is the long-term concern.",
+ "housesHeading": "Inland cedar",
+ "houses": [
+  "Ashland sits 26 miles from the coast and 181 feet above sea level, an inland setting. Cedar shingles in that setting do not take the salt that grays and strips a seaside wall; they weather from honey to silver-grey over a few seasons, and the real threat is trapped moisture. A shingle wall that cannot dry from behind rots from the back.",
+  "So the build matters more than the species. Each shingle gets two stainless or hot-dipped nails, because plain steel rusts and stains the wood. Joints are offset at least an inch and a half from the course below. The first course is held clear of grade, and behind everything goes a rainscreen or breathable underlayment that gives the backs a path to dry.",
+  "New cedar is lighter than weathered cedar for a season or two. On a partial repair we weave single shingles into an existing wall rather than re-do it, and tell you plainly that the new ones will sit pale for a while before they blend."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Red cedar and white cedar both go on as shingles. Either can be left natural, to weather as it will, or bought pre-finished to hold a colour. A natural wall is the lowest-effort option; a finished one needs recoating on a schedule. We lay out which of the two suits the wall at the estimate."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Whether a shingle wall needs a permit is Ashland's building department's call, and a new wall generally does while a small like-for-like patch can be exempt. We file when one is required, with HIC #204634 on the paperwork. Shingle work on a house built before 1978 may disturb painted surfaces, so ask us in writing how lead-safe rules are handled.",
+ "nearbyHeading": "Cedar we have photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The nearest cedar job with photographs is in Reading, 26 miles northeast: hand-coursed western red cedar on a gambrel-roofed addition with new white trim and corner boards. It shows coursing and trim, not Ashland conditions."
+ },
+ "faqs": [
+  {
+   "q": "Will cedar rot in a wet New England year?",
+   "a": "Not if it can dry from behind. The rainscreen gap and the clear first course do that work."
+  },
+  {
+   "q": "Can you patch a few shingles?",
+   "a": "Yes, by weaving single shingles into the wall. They will look lighter than the weathered ones at first."
+  },
+  {
+   "q": "Why stainless nails?",
+   "a": "Plain steel rusts and leaves black streaks on the wood."
+  }
+ ],
+ "sources": "MassGIS and USGS elevation data for the town centre; our project records."
+}

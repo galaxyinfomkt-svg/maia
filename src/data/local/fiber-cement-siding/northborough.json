@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "northborough",
+ "meta": "Fiber-cement siding in Northborough, MA: HardiePlank clearances, joints and flat-wall prep for $620,000 homes. HIC #204634.",
+ "answer": "Maia Construction installs James Hardie fiber-cement siding in Northborough with each joint gapped and flashed, cut edges sealed and the wall checked for flatness first. It looks like painted wood and does not rot. The written estimate costs nothing.",
+ "housesHeading": "A town where the house is the investment",
+ "houses": [
+  "The Census puts Northborough's median home value at $620,000, and 83% of homes are owner-occupied. At that value, owners tend to look at a wall the way they look at a roof: something to do once. Fiber cement suits that thinking, because it does not rot, does not burn, and holds paint longer than wood.",
+  "It is also a heavier, less forgiving board than vinyl. A wavy wall shows up in low sun, so the sheathing is checked for plane and shimmed or planed flat before anything is hung. Saws run with dust control, the board stays clear of roofs, decks and grade, and nails are hidden where the profile allows.",
+  "Joints are where the work shows. Behind each butt joint goes flashing, and the cut edges are sealed before a board goes up. Following the maker's specification keeps the manufacturer warranty intact."
+ ],
+ "materialHeading": "Primed or factory-finished",
+ "material": [
+  "HardiePlank comes primed for paint or factory-finished in ColorPlus. A factory finish saves a coat on site, while primed boards allow any colour and a custom touch-up at corners and cuts. We have installed James Hardie fiber-cement siding on a carriage house in Marlborough. Trim around the boards is often cellular PVC, because it takes paint without moving and will not rot where it meets the board."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Re-siding in fiber cement generally needs a building permit from Northborough's building department, and we file it as the contractor. The finished wall is heavier than vinyl, so tell the department what is behind it if the old siding is going to stay on. Inside the Meeting House Common Historic District, a change of material visible from a public way can need a commission certificate first.",
+ "nearbyHeading": "Fiber cement you can look at",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The closest job we have photographed is 5 miles east in Marlborough: HardiePlank fiber-cement siding on a new carriage house. It is new construction, not a Northborough re-side of an existing wall."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement heavier than vinyl?",
+   "a": "Yes, noticeably. It needs a flat wall and careful handling, and is cut with dust control."
+  },
+  {
+   "q": "Does it need painting?",
+   "a": "Primed boards need paint after install. Factory-finished boards come coloured and are touched up at the cuts."
+  },
+  {
+   "q": "Can it touch the ground?",
+   "a": "No. It is kept clear of grade, roofs and decks so it can dry."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, 25077 median value); James Hardie job at Marlborough, MA (our project records); M.G.L. c. 40C."
+}

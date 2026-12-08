@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "rutland",
+ "meta": "Door installation in Rutland, MA: entry, patio and storm doors for detached homes and townhouses, hung square on a flashed sill. Free written estimate.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Rutland. The opening is put right first, with square framing, a flashed sill pan and the threshold at the proper height, and then the new unit is fastened through to the framing.",
+ "housesHeading": "Detached houses, townhouses and their entries",
+ "houses": [
+  "Rutland is mainly detached houses: 2,743 of the 3,392 homes the Census counts, alongside 336 attached single-family units of the townhouse kind, and 89 percent of homes are lived in by their owners. On a detached house the door that suffers is usually whichever one faces the weather. On an attached unit it is often the shared step, where meltwater collects at the threshold.",
+  "Door complaints mostly start in the opening rather than the slab. A latch that misses, a draft along the hinge side or a spongy floor inside the threshold points to a sill that was never flashed or framing that has shifted. Each new door sits on a sill pan that drains to the outside, with long screws at the hinges biting into the framing.",
+  "Snow is the other concern. A deck slider's track sits close to whatever piles up outside, and with a 50 psf ground snow load in the code tables, drifts against a patio door are an ordinary winter here. The threshold height is set with that in mind."
+ ],
+ "materialHeading": "Fiberglass, steel or a storm door",
+ "material": [
+  "Fiberglass entry doors keep their shape and do not dent or rust, which suits a door that takes the weather head on. Insulated steel fits well under a porch roof. Patio openings take a sliding or French unit, and Pella sliding doors appear in our job photos. A storm door adds a layer in front of the main one; a customer review from July 2026 names the ProVia storm door we installed."
+ ],
+ "permitHeading": "When a door needs a permit",
+ "permit": "If the new door fits the existing rough opening, the building department may treat the work as a repair. Enlarging the opening for a wider slider or added sidelights changes the framing and should be planned as permit work. No doorway is left open or unlocked at the end of a working day.",
+ "nearbyHeading": "Our door photos, from Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The door job in our photo set is 36 miles southeast, in Norfolk: a sliding patio door was replaced and a fiberglass entry door with sidelights put in, each trimmed out with full casing."
+ },
+ "faqs": [
+  {"q": "Cold air comes in under our front door. New door or new threshold?", "a": "Check the sweep and threshold first. If the frame is out of square or the sill is soft, the draft returns, and replacing the unit with the opening rebuilt is what lasts."},
+  {"q": "Fiberglass or steel for an entry with no roof over it?", "a": "Fiberglass, since it will not rust or dent when rain hits it directly. Steel works well where a porch keeps the rain off."},
+  {"q": "Do storm doors still make sense?", "a": "They shield the main door from wind and driving snow, and with a screen panel they let you air the house out in summer."}
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024, B25003); 780 CMR 10th ed., Table 301.2(2); Google review, July 2026; our project records."
+}

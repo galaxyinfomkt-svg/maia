@@ -1,0 +1,393 @@
+{
+ "town": "Westborough",
+ "slug": "westborough",
+ "county": "Worcester",
+ "zip": "01581",
+ "isShopTown": false,
+ "fromShop": {
+  "straightMiles": 20,
+  "direction": "northeast",
+  "roadMiles": 23,
+  "minutesNoTraffic": 40,
+  "mainRoads": [
+   "Route 20"
+  ]
+ },
+ "milesFromCoast": 34,
+ "exposureBand": "inland",
+ "elevationFt": 304,
+ "housing": {
+  "homes": 8342,
+  "typicalYearBuilt": 1976,
+  "pctBuiltBefore1940": 13,
+  "pctBuiltBefore1960": 26,
+  "pctBuiltBefore1980": 57,
+  "pctOwnerOccupied": 62,
+  "pctSingleFamily": 50,
+  "pctIn2to4FamilyBuildings": 16,
+  "pctByDecade": {
+   "pre1940": 13,
+   "1940s": 4,
+   "1950s": 9,
+   "1960s": 14,
+   "1970s": 17,
+   "1980s": 9,
+   "1990s": 15,
+   "2000s": 10,
+   "2010s": 8,
+   "2020s": 2
+  },
+  "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+ },
+ "structures": {
+  "detached": 4200,
+  "attached": 591,
+  "two": 423,
+  "threeFour": 433,
+  "fivePlus": 2612,
+  "mobile": 83,
+  "total": 8342
+ },
+ "heating": {
+  "occupiedHomes": 7964,
+  "homes": {
+   "gas": 3904,
+   "bottled": 215,
+   "electric": 2048,
+   "oil": 1601,
+   "wood": 97,
+   "other": 68,
+   "none": 31
+  },
+  "pct": {
+   "gas": 49,
+   "bottled": 3,
+   "electric": 26,
+   "oil": 20,
+   "wood": 1,
+   "other": 1
+  },
+  "source": "ACS 2020-2024 (B25040)"
+ },
+ "medianHomeValue": 685300,
+ "utilities": {
+  "electric": "National Grid (Massachusetts Electric)",
+  "gas": "Eversource Energy (NSTAR Gas)",
+  "municipalLightPlant": false,
+  "source": "MassGIS utility provider layers"
+ },
+ "energyCode": {
+  "base": false,
+  "stretch": "2018-07-01",
+  "specialized": "2027-01-01",
+  "source": "Mass. DOER adoption list, 2026-11-03"
+ },
+ "buildingCode": {
+  "groundSnowPsf": 50,
+  "flatRoofSnowPsf": 35,
+  "designWindMph": 118,
+  "source": "780 CMR 10th ed., Table 301.2(2)"
+ },
+ "historic": {
+  "inventoried": 721,
+  "datedBefore1800": 60,
+  "dated1800s": 496,
+  "dated1900to1949": 115,
+  "oldestDatedYear": 1699,
+  "stylesMostRecorded": [
+   [
+    "Italianate",
+    153
+   ],
+   [
+    "Greek Revival",
+    118
+   ],
+   [
+    "Federal",
+    63
+   ],
+   [
+    "Queen Anne",
+    51
+   ],
+   [
+    "Colonial Revival",
+    41
+   ],
+   [
+    "Second Empire",
+    40
+   ]
+  ],
+  "localHistoricDistricts": [],
+  "nationalRegisterDistricts": [
+   "Lyman School for Boys",
+   "Vintonville Historic District",
+   "West Main Street Historic District",
+   "Westborough State Hospital"
+  ],
+  "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+ },
+ "climate": {
+  "frostNightsPerYear": 136,
+  "frostNightsRange": [
+   115,
+   156
+  ],
+  "daysNeverAboveFreezing": 29,
+  "nightsAtOrBelowZeroF": 5,
+  "precipitationInches": 48,
+  "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+ },
+ "nearestTownsWeServe": [
+  {
+   "town": "Northborough",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Shrewsbury",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Southborough",
+   "miles": 5,
+   "direction": "northeast"
+  },
+  {
+   "town": "Grafton",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Hopkinton",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Marlborough",
+   "miles": 6,
+   "direction": "northeast"
+  }
+ ],
+ "ourPhotographedJobs": [
+  {
+   "id": "marlborough-ma-siding",
+   "title": "Carriage House Fiber-Cement Siding",
+   "town": "Marlborough, MA",
+   "milesFromTownCentre": 6,
+   "direction": "northeast",
+   "shows": [
+    "fiber-cement-siding"
+   ],
+   "whatWasDone": "HardiePlank fiber-cement siding on a new carriage house — durable, low-maintenance protection built for New England weather.",
+   "url": "/projects/carriage-house-fiber-cement-siding-marlborough-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "hudson-ma-siding",
+   "title": "Complete Exterior Siding",
+   "town": "Hudson, MA",
+   "milesFromTownCentre": 9,
+   "direction": "north",
+   "shows": [
+    "siding"
+   ],
+   "whatWasDone": "Full exterior siding installation in olive-green vinyl on a gambrel-roof home — weather-tight, energy-efficient and cleanly finished.",
+   "url": "/projects/complete-exterior-siding-hudson-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "framingham-ma-siding",
+   "title": "Full Vinyl Siding Replacement",
+   "town": "Framingham, MA",
+   "milesFromTownCentre": 10,
+   "direction": "east",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Complete vinyl siding replacement on a Cape-style home — a striking navy-blue exterior that lifted both curb appeal and energy efficiency.",
+   "url": "/projects/full-vinyl-siding-replacement-framingham-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "worcester-ma-siding",
+   "title": "Cedar-to-Vinyl Siding Transformation",
+   "town": "Worcester, MA",
+   "milesFromTownCentre": 10,
+   "direction": "west",
+   "shows": [
+    "siding",
+    "siding-replacement",
+    "exterior-trim"
+   ],
+   "whatWasDone": "Worn cedar shingles replaced with blue-grey vinyl siding and a rebuilt front porch on a Dutch Colonial.",
+   "url": "/projects/cedar-to-vinyl-siding-transformation-worcester-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "natick-ma-siding",
+   "title": "Split-Level Siding Replacement",
+   "town": "Natick, MA",
+   "milesFromTownCentre": 14,
+   "direction": "east",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Full siding tear-off and replacement in grey vinyl over the original brick base, with black shutters and white trim.",
+   "url": "/projects/split-level-siding-replacement-natick-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "norfolk-ma-doors",
+   "title": "Entry & Patio Door Installation",
+   "town": "Norfolk, MA",
+   "milesFromTownCentre": 18,
+   "direction": "southeast",
+   "shows": [
+    "doors"
+   ],
+   "whatWasDone": "Sliding patio door replaced in a single day and a fiberglass entry door with sidelights — each one set, insulated and finished with full casing.",
+   "url": "/projects/entry-and-patio-door-installation-norfolk-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "woburn-ma-siding-windows",
+   "title": "Siding, Windows & Custom PVC Trim",
+   "town": "Woburn, MA",
+   "milesFromTownCentre": 28,
+   "direction": "northeast",
+   "shows": [
+    "siding",
+    "windows",
+    "exterior-trim",
+    "clapboard-siding"
+   ],
+   "whatWasDone": "Full exterior on a Woburn ranch — new vinyl siding, replacement windows, a bay window, and curved PVC trim cut on site to fit a Palladian arch.",
+   "url": "/projects/siding-windows-custom-pvc-trim-woburn-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "reading-ma-cedar",
+   "title": "Cedar Shingle Siding",
+   "town": "Reading, MA",
+   "milesFromTownCentre": 31,
+   "direction": "northeast",
+   "shows": [
+    "cedar-shingle-siding"
+   ],
+   "whatWasDone": "Hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards.",
+   "url": "/projects/cedar-shingle-siding-reading-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "atkinson-nh-siding",
+   "title": "Whole-House Siding Replacement",
+   "town": "Atkinson, NH",
+   "milesFromTownCentre": 46,
+   "direction": "northeast",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Failing cedar shakes and mismatched vinyl stripped off, then re-clad end to end in blue-grey vinyl siding with all-new trim and corner boards.",
+   "url": "/projects/whole-house-siding-replacement-atkinson-nh/",
+   "outOfState": true
+  },
+  {
+   "id": "manchester-nh-siding",
+   "title": "Vinyl Siding Replacement",
+   "town": "Manchester, NH",
+   "milesFromTownCentre": 51,
+   "direction": "north",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Two-family in Manchester, NH stripped of its old cement-shingle siding and re-clad in grey vinyl, with new white trim and a shingle-profile gable.",
+   "url": "/projects/vinyl-siding-replacement-manchester-nh/",
+   "outOfState": true
+  }
+ ],
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "23",
+  "26",
+  "28",
+  "29",
+  "31",
+  "34",
+  "35",
+  "40",
+  "41",
+  "46",
+  "48",
+  "49",
+  "50",
+  "51",
+  "57",
+  "60",
+  "62",
+  "63",
+  "68",
+  "83",
+  "97",
+  "115",
+  "118",
+  "136",
+  "153",
+  "156",
+  "215",
+  "304",
+  "423",
+  "433",
+  "496",
+  "591",
+  "721",
+  "780",
+  "1601",
+  "1699",
+  "1976",
+  "1991",
+  "2018",
+  "2020",
+  "2024",
+  "2026",
+  "2027",
+  "2048",
+  "2612",
+  "3904",
+  "4200",
+  "7964",
+  "8342",
+  "01581",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "685300"
+ ]
+}

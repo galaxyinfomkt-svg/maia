@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "northborough",
+ "meta": "Exterior trim in Northborough, MA: fascia, soffit, corner boards and casings rebuilt in PVC or wood where snow and ice sit. HIC #204634.",
+ "answer": "Maia Construction rebuilds exterior trim on Northborough homes: fascia, soffit, rake and corner boards, casings and porch details. Cellular PVC goes where water sits and primed wood where the house calls for it. The estimate is written and costs nothing.",
+ "housesHeading": "Snow and ice find the trim first",
+ "houses": [
+  "Trim is where most exterior rot starts, and Northborough's roof loads show why. The state code sets a ground snow load of 50 psf here, and the figure for a flat roof is 35 psf. A winter that lays a heavy blanket on the roof sends meltwater down to the eave, and when the edge refreezes it makes an ice dam that pushes water back under the shingles and into the fascia and soffit.",
+  "The signs are on the house before the rot is. Paint peels in a line under the gutter, a soffit panel sags or stains brown, a drip mark runs down a corner board. A gutter that has been dumping water behind the fascia for years leaves a board that looks fine from the ground and crumbles under a screwdriver.",
+  "The other common failure is at ground level. The bottom of a corner board, a door casing or a porch post sits where splash and snow sit, and it takes up water through the end grain. We open these places before we price, because wrapped or painted-over trim hides how far the damage runs."
+ ],
+ "materialHeading": "PVC where water sits, wood where it belongs",
+ "material": [
+  "Cellular PVC is the right board for fascia, rake, frieze and the foot of a corner board, because it cannot rot. Wood stays on houses where the profile or the age of the building calls for it, primed on all faces and sealed at the cut ends. Soffit gets vents sized to the attic, so warm air does not melt the roof snow from below and feed the ice dam. Sills are pitched away from the wall, and any shaped piece is matched or cut on site."
+ ],
+ "permitHeading": "Permit for trim work",
+ "permit": "Like-for-like trim repair is generally an ordinary repair, and the town's building department decides whether a permit applies. If the work changes the look of a street-facing facade inside the Meeting House Common Historic District, check with the district commission before fabricating.",
+ "nearbyHeading": "Trim work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Northborough job for the site. In Woburn, 27 miles northeast, a Palladian window needed a curved casing nobody sells, so we cut curved PVC trim on site to fit the arch."
+ },
+ "faqs": [
+  {"q": "How can I tell if my fascia is rotted?", "a": "Press a screwdriver into the board behind the gutter. If it sinks in, or if paint is peeling in a line, the board has been wet for a long time."},
+  {"q": "Will new trim stop ice dams?", "a": "No. Ice dams come from heat escaping into the attic. Trim is repaired afterwards; venting and insulation are what prevent them."},
+  {"q": "Can you match an old moulding profile?", "a": "Yes, in wood or in PVC. We make a template from the original piece."}
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS, 1991-2020 averages; M.G.L. c. 40C; our project records."
+}

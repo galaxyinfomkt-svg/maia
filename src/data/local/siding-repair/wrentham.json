@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "wrentham",
+ "meta": "Siding repair in Wrentham, MA: tracing the leak, replacing damaged panels with ones taken from a back wall, and knowing when to stop patching.",
+ "answer": "Maia Construction repairs loose, holed and storm-damaged siding in Wrentham, and traces the source of water before swapping anything. Replacement panels are borrowed from a back wall so the new pieces sit where nobody looks. The estimate is written and free.",
+ "housesHeading": "What winter does to Wrentham walls",
+ "houses": [
+  "NOAA's 1991-2020 averages count 133 frost nights a year at Wrentham's centre, within a range of 117 to 152 across the town, and 50 inches of precipitation. A wall that freezes and thaws that often works its own fasteners loose. Water that slips behind a panel in November can turn to ice there by January.",
+  "A brown mark on a ceiling is often a flashing failure several feet from where it appears. We begin at the mark and move up and outward: the window head above, the roof edge, and any spot where a deck ledger or porch roof meets the wall. Swapping a panel without finding the source sets up the next repair.",
+  "Impact damage is simpler. A cracked panel, a hole from a ladder or limb, or a lifted run at a corner can be replaced without opening the whole wall, provided what sits behind it is dry and sound."
+ ],
+ "materialHeading": "Making a patch disappear",
+ "material": [
+  "Sun-bleached siding does not match new stock, and an older profile may no longer be made. So sound panels come off a hidden elevation, perhaps the back of a garage, and go onto the visible damage. New stock replaces them where no one compares it with the weathered face. If rot has spread past what a patch can reach, we say so and price the wall."
+ ],
+ "permitHeading": "Permits and claim photos",
+ "permit": "Small ordinary repairs can sit outside the permit rules, but the town's building department decides, so a phone call first is cheap. For storm damage under an insurance claim, we photograph the damage and the finished repair so the insurer holds a record.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one cracked panel be swapped?",
+   "a": "Yes, if the wall beneath it is dry and a matching panel can be found. On older vinyl that often means borrowing one from a hidden wall."
+  },
+  {
+   "q": "How can I tell the siding is the leak?",
+   "a": "Often it is not. Water travels, and the entry point may be a flashing, a window head or a roof edge some way off."
+  },
+  {
+   "q": "At what point is replacement the better buy?",
+   "a": "When many panels have failed, the wall behind is soft, or the profile cannot be matched. We tell you before you pay for a patch that will not hold."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid 1991-2020; 780 CMR; our project records."
+}

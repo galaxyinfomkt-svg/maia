@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "leominster",
+ "meta": "Siding replacement in Leominster, MA: when to tear off, what lies under old layers on pre-1960 houses, and sheathing repairs in writing. HIC #204634.",
+ "answer": "Maia Construction removes old siding in Leominster down to the sheathing, repairs what the wall shows underneath, then re-wraps and clads it. Where the choice is between replacing and patching, we say which one costs less over the life of the house.",
+ "housesHeading": "Layers on the older half of the city",
+ "houses": [
+  "The Census dates 23% of Leominster homes to before 1940 and 41% to before 1960. On houses that old, siding has often been replaced once already, and the replacement was sometimes fastened over the original. When we strip a wall we can meet wood clapboard, then a layer of cement shingle, then vinyl or aluminum on top.",
+  "That stack is why a tear-off quote starts with a plan for the unknown. Each layer comes off, the sheathing is read like a map, and soft boards, sills and band joists are photographed and handled at the rate agreed in the written scope before any work begins.",
+  "Covering the old wall with new panels is rarely the right call. It hides rot, adds weight, and leaves the wall with no drainage plane. The exception we would accept is a wall we have opened and seen to be sound."
+ ],
+ "materialHeading": "What goes back on after the tear-off",
+ "material": [
+  "Once the sheathing is bare and dry, new drainable wrap goes on with flashing at every window, door and roof-to-wall joint. Only then does the cladding decision matter, and it can be any of the products we install: vinyl, fiber cement, wood clapboard or cedar shingle. We keep the decision about the face material separate so that the framing work is never rushed to fit it."
+ ],
+ "permitHeading": "Permit, lead and asbestos",
+ "permit": "Replacing siding generally needs a building permit, which we file with the town's building department. A house built before 1978 triggers the federal lead-safe rules whenever painted surfaces are disturbed, so ask in writing how it will be handled. Mid-century walls can hide asbestos-cement shingles, and their removal is regulated by MassDEP; if we meet them we stop and sort out disposal before going further.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 18 miles south of Leominster, worn cedar shingles on a Dutch Colonial came off and blue-grey vinyl went on, with a rebuilt front porch. The photos show the result, not the sheathing repairs underneath."
+ },
+ "faqs": [
+  {
+   "q": "Must the old siding come off?",
+   "a": "In nearly every case yes. Only then can we see the sheathing, fix what is wrong with it and flash the openings."
+  },
+  {
+   "q": "What if you find rot after the tear-off?",
+   "a": "We photograph it, show you, and charge at the rate written into the scope. There is no surprise price."
+  },
+  {
+   "q": "Can I stay in the house during the work?",
+   "a": "Yes. The crew works outside, and we keep walkways clear and clean up nails each evening."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP rule; M.G.L. c. 142A; our project records."
+}

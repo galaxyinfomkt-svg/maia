@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "bellingham",
+ "meta": "Cedar shingle siding in Bellingham, MA: hand-coursed red or white cedar, ventilated layout and partial repairs. Free written estimate, HIC #204634.",
+ "answer": "Cedar shingle walls in Bellingham get about 50 inches of precipitation a year, 31 miles inland from the coast. The shingles need air behind them to dry, so Maia Construction courses them by hand over a ventilated layer.",
+ "housesHeading": "A wall that has to dry from behind",
+ "houses": [
+  "Bellingham sits 31 miles from the coast, so its cedar sees less of the salt air that silvers shingles on the Cape. NOAA's averages still put annual precipitation near 50 inches. Water that gets behind a shingle has to find a way out, and a tight, flat wall dries slowly.",
+  "For that reason the wall gets a rainscreen or a breathable underlayment first. Rain then meets the shingle, while the back face breathes and dries between storms.",
+  "Courses go on by hand. Each joint is offset at least an inch and a half from the course beneath, and every shingle takes two stainless or hot-dipped nails, because plain steel rusts and streaks the cedar. The bottom course stays clear of grade."
+ ],
+ "materialHeading": "Red or white cedar, and the first seasons",
+ "material": [
+  "Both red and white cedar weather from honey brown toward silver-grey, and either can be natural or pre-finished. Fresh shingles look lighter than the weathered ones beside them for a season or two. For a few damaged courses, single shingles can be woven in, which saves rebuilding the wall. The old shingle is split out, the nails are pulled, and the new one is tucked under the course above and fastened where the next course will cover the heads."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Shingle work follows the same rule as other re-siding: expect to need a building permit, with the town's building department setting the terms, and we handle the filing. If the house predates 1978, painted surfaces beneath the shingles bring in the federal lead-safe rules, so ask in writing how that will be managed.",
+ "nearbyHeading": "Cedar work you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Nothing in Bellingham has been photographed yet. In Reading, about 36 miles northeast, we hand-coursed western red cedar on a gambrel-roofed addition and finished it with white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Will new shingles look like my old ones?",
+   "a": "Not at first. New cedar is paler, and the gap closes over a season or two of weather."
+  },
+  {
+   "q": "Can I replace only the broken ones?",
+   "a": "Often yes, by weaving single shingles into the wall."
+  },
+  {
+   "q": "Why do you insist on stainless nails?",
+   "a": "Mild steel corrodes in damp cedar and leaves black streaks."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020; our project records."
+}

@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "bellingham",
+ "meta": "Siding repair in Bellingham, MA: loose panels, holes, leaks and storm damage, and how we match old siding. 1960s and 1970s houses. Free written estimate.",
+ "answer": "Siding repair in Bellingham starts with finding the cause of the damage, since a stain inside is often from a flashing failure a few feet away. Faded siding never matches new stock, so we borrow panels from a hidden wall and hide the new ones out of sight.",
+ "housesHeading": "Why older Bellingham siding rarely matches",
+ "houses": [
+  "The Census counts 20% of Bellingham's homes as built in the 1960s and 17% in the 1970s, more than any other decade. Siding put up on a house like that has faded for many years, and the profile it was cut from may be discontinued. A new panel set against old vinyl shows as a different shade within weeks.",
+  "So matching is a plan, not a purchase. We look for a wall that is hidden from the street, such as a back elevation or behind a garage, take matching panels from it, and put the new ones there. The visible wall gets the old, matched panels, and the new stock goes where nobody looks.",
+  "Symptom comes before cure. A loose panel can mean the nails were driven tight. A stain on an interior wall can come from flashing that failed higher up. A hole from a ball or a branch can be patched, but a cluster of damage on one side points to storm damage and a conversation about insurance, for which we photograph everything."
+ ],
+ "materialHeading": "When repair stops being the right spend",
+ "material": [
+  "We say plainly when rot has gone far enough that replacement is the better use of the money. If the sheathing is soft under the stain, patching the face only delays the day you pay for the real fix. A short visit lets us look, probe and tell you which side of that line your wall is on."
+ ],
+ "permitHeading": "Permits for small repairs",
+ "permit": "Small ordinary repairs can be exempt from a building permit, and the town's building department makes that call, not the contractor. If a repair grows into a larger section of wall, we ask the department before we start. On a house built before 1978, painted surfaces we disturb fall under federal lead-safe rules, so ask in writing how that will be handled.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you fix one cracked panel?",
+   "a": "Usually yes, if a matching panel exists or can be taken from a hidden wall."
+  },
+  {
+   "q": "Will insurance cover storm damage?",
+   "a": "That is between you and the insurer. We provide dated photographs and a written description of the damage for the claim."
+  },
+  {
+   "q": "How far is the shop from Bellingham?",
+   "a": "Our shop in Charlton is about 39 road miles away, reached by I-90, I-495 and Route 20."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule; our project records."
+}

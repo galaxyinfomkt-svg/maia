@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "millis",
+ "meta": "Replacement windows in Millis, MA: insert or full-frame, oil and gas heat, Eversource and Mass Save in 2026, bedroom egress. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Millis homes one opening at a time, each measured and pan-flashed. We quote insert or full-frame per window and explain what Mass Save does and does not pay in 2026.",
+ "housesHeading": "Windows from the 1950s to the 1980s",
+ "houses": [
+  "Millis has a lot of mid-century housing: 16% of homes date from the 1950s, 13% from the 1960s and 16% from the 1970s. The windows in those houses are often original wood or aluminum units, painted shut, drafty at the sash and, on the older ones, hung on cords with weights inside the frame. Those empty weight pockets leak air and need insulating once the weights come out.",
+  "Where frame and sill are sound, an insert keeps the interior casing. Where the sill has gone soft or the opening has racked, we quote a full-frame job. Every opening is measured at three points, and the order follows the smallest.",
+  "One opening is closed before another is opened. Each bedroom is checked as well, because a replacement must still leave a clear opening big enough to climb out of."
+ ],
+ "materialHeading": "Glass, oil heat and the fuel bill",
+ "material": [
+  "Of Millis's 3,309 occupied homes, 1,449 heat with gas, 1,281 with oil and 387 with electricity. Oil homes account for 39%, and each gallon is bought and delivered, so a window that holds heat in has a visible effect on the bill. For most houses, low-e double-pane glass chosen by the direction of each wall and sealed carefully at the frame is the practical answer; triple-pane is worth a look on electric-heat houses."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Eversource supplies both electricity and gas in Millis and is a Mass Save sponsor. The 2026 rebate is $75 per window, only where ENERGY STAR Most Efficient models replace single-pane windows after a Home Energy Assessment, so read masssave.com before ordering. The federal credit ended with 2025 work. On a pre-1978 house, the lead-safe rule covers removing sashes, and a building permit is filed by us.",
+ "nearbyHeading": "A window job we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 24 miles northeast of Millis, a ranch was fitted with new windows and a bay as part of a full exterior. It is our nearest photographed window job."
+ },
+ "faqs": [
+  {
+   "q": "My windows hung on weights. What happens to the pockets?",
+   "a": "We remove the weights and cords and insulate the empty pockets before the new window goes in."
+  },
+  {
+   "q": "Insert or full-frame?",
+   "a": "A sound frame and sill suit an insert. A soft sill or an opening out of square calls for a full frame."
+  },
+  {
+   "q": "Must the assessment come first for the rebate?",
+   "a": "Yes. The single-pane windows have to be counted in the assessment before the work."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule."
+}

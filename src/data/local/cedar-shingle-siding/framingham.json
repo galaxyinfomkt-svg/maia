@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "framingham",
+ "meta": "Cedar shingle siding in Framingham, MA: Capes, colonials and additions shingled by hand in red or white cedar, plus repairs to existing shingle walls.",
+ "answer": "Maia Construction shingles walls in red and white cedar for Framingham homeowners and repairs the cedar already on their houses. Each shingle is laid and nailed by hand over a wall that can dry. We come from Charlton, roughly 51 minutes away on a clear road.",
+ "housesHeading": "Where cedar belongs in Framingham",
+ "houses": [
+  "Cedar shingle is the classic wall of the Cape, the house type of our own Framingham project. The city also has much older houses. The state's historic inventory dates 56 surveyed entries in the city to before 1800, the earliest to 1662, and lists 69 Queen Anne buildings from the era when builders mixed shingle and clapboard on one front. On any of these, shingles are in character.",
+  "They also work on additions. When a family room or a second-floor dormer is added to an older house, matching the existing siding exactly is hard, and a near miss looks worse than a clear contrast. Shingling the addition is a traditional way to mark the new part honestly while keeping it at home on the building.",
+  "What decides whether a shingle wall lasts is drainage and air. Framingham is low ground at 163 feet, with around 137 frost nights in an average year. Shingles here do not take the beating they would on the coast, but a wall shaded by trees on the north side stays damp and grows moss and mildew. We space the wall off the sheathing with a rainscreen mat or use a breathable underlayment."
+ ],
+ "materialHeading": "Grades and finishes",
+ "material": [
+  "Shingles are sold by grade. The clear, edge-grain grades lie flattest and last longest, and they are what belongs on a main wall. For finish you have three routes: leave them bare to weather, use a semi-transparent stain that evens the colour and can be renewed, or order them pre-finished. Solid paint is the one we steer people away from on new cedar, since it traps moisture."
+ ],
+ "permitHeading": "Permit and historic review",
+ "permit": "Apply for the building permit through Framingham's OpenGov portal; the Inspectional Services office is at 150 Concord Street. Houses inside the Framingham Centre Common or Jonathan Maynard local historic districts answer to the district commission for visible changes of wall material.",
+ "nearbyHeading": "Our cedar project in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "It is 23 miles to the northeast. A gambrel-roofed addition was clad in western red cedar next to a main house in grey clapboard, which is exactly the addition case described above. The cedar was left to weather."
+ },
+ "faqs": [
+  {"q": "Green growth is spreading on my shingles. Are they rotting?", "a": "Not necessarily. Moss and mildew live on the surface where a wall stays damp. Gentle cleaning and more sun and air solve many cases. Soft, crumbling butts are the sign of actual rot."},
+  {"q": "Can you weave corners, or do you use corner boards?", "a": "Either. Woven corners are the older detail and take longer. Corner boards are quicker and give a crisp painted line."},
+  {"q": "Is pressure washing safe?", "a": "High pressure tears the soft grain out of cedar and drives water behind the wall. Use a garden hose, a soft brush and a cleaner made for wood."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); USGS elevation; NOAA RCC-ACIS, 1991-2020 averages; City of Framingham Inspectional Services; our project records."
+}

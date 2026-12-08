@@ -1,0 +1,38 @@
+{
+ "meta": "Siding replacement in Berlin, MA: tear-off to the sheathing, repairs priced at an agreed rate, new wrap and flashing. Written estimate, HIC #204634.",
+ "answer": "A siding replacement in Berlin means every layer comes off down to the sheathing, so we can see and fix what the old wall was hiding. The shop in Charlton is 29 road miles away, about 43 minutes without traffic by way of I-290 and Route 20. We write one scope with an agreed rate for hidden damage.",
+ "housesHeading": "When tearing off is the right call in Berlin",
+ "houses": [
+  "Replacement is the right job when the first siding has reached the end of its life: brittle vinyl, aluminum, painted wood that no longer holds paint. In Berlin, 43% of the homes were built before 1980 and 32% before 1960, so many walls have had decades of weather and some carry more than one layer.",
+  "Siding in this age bracket may sit on top of an older skin, sometimes two. Burying all that under a third buries rot and adds weight. Taking every layer off lets us check the sheathing, the sills and the band joists, photograph what is there, and price any repair at the rate set in the written scope.",
+  "Age also brings two rules. Where a house was built before 1978, painted surfaces fall under federal lead-safe rules, and any contractor should tell you in writing how that will be handled. Mid-century walls can also hide asbestos-cement shingles under later cladding, which MassDEP regulates for removal and disposal."
+ ],
+ "materialHeading": "Choosing the new wall",
+ "material": [
+  "The tear-off is identical whatever goes back on. Afterward come drainable housewrap with taped seams, flashing at every opening, and then the material you chose, whether vinyl, fiber cement, cedar or wood clapboard. Choosing the material is a separate decision from deciding to replace."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Expect the job to need a building permit, with Berlin's building department deciding the details. Filing is our job, not yours. Under Massachusetts law, a residential job needs a written contract with start and completion dates, a payment schedule and our HIC registration number.",
+ "nearbyHeading": "A full replacement nearby",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "In Framingham, 13 miles southeast of Berlin, we replaced the siding on a Cape-style home completely, in navy-blue vinyl. The photographs show the finished exterior. They do not show the tear-off."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "We rarely recommend it. It hides rot, and an opening cannot be flashed properly with the old wall still in place."
+  },
+  {
+   "q": "What if rotted sheathing turns up?",
+   "a": "We photograph it and repair it at the rate agreed in the written scope, so no surprise number appears."
+  },
+  {
+   "q": "Do I pull the permit myself?",
+   "a": "No. The contractor files it, and we do."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule (40 CFR 745); 310 CMR 7.15; M.G.L. c. 142A; our project records.",
+ "service": "siding-replacement",
+ "city": "berlin"
+}

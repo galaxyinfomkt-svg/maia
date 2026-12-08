@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "northborough",
+ "meta": "Entry doors, patio sliders and storm doors in Northborough, MA: sill pans, flashing and a correctly set threshold. HIC #204634.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Northborough. Most door problems start in the opening, so each unit gets a sill pan, solid fastening to the framing and a threshold at the right height. The estimate is written and costs nothing.",
+ "housesHeading": "Single-family doors, and a few shared ones",
+ "houses": [
+  "Three of every four Northborough homes are single-family, which is 75%, and detached houses number 4,566 of the town's 6,108 homes. That means most front entries are the owner's own, and so are the patio doors that open onto a deck or terrace. It is also a town of 584 homes in buildings of five or more units, where an entry door is shared property and the association decides before we start.",
+  "Doors fail from the opening, not from the slab. A sill laid without a pan lets water into the floor framing. Framing that has settled leaves a door hanging out of square, with a gap at the top and a drag at the bottom. A threshold set at the wrong height cuts the weatherstrip's seal.",
+  "Sliding doors are a particular case. Tracks fill with grit and the rollers wear, and the unit goes from a smooth slide to a heave. A replacement is often a better spend than adjustment once the frame has racked."
+ ],
+ "materialHeading": "Fiberglass, steel or a storm door",
+ "material": [
+  "Fiberglass holds its shape and does not dent or rust, and takes stain or paint. Insulated steel suits a covered entry that does not take weather directly. Sidelights bring light into a hall, and a storm door adds a second layer. We have installed ProVia storm doors and a Pella sliding door. The slab is hung on long screws through the hinges into the framing, and an opening is never left unsecured overnight."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A door replacement in an existing opening may be treated as an ordinary repair, but the town's building department decides, and changing the size of an opening needs a permit. We file as the contractor. Doors installed in 2026 do not qualify for the federal energy credit, which ended after December 31, 2025.",
+ "nearbyHeading": "Door work you can look at",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "We have not yet photographed a Northborough door job. The nearest is 21 miles southeast in Norfolk: a sliding patio door replaced in a single day, and a fiberglass entry door with sidelights, each set, insulated and finished with full casing."
+ },
+ "faqs": [
+  {"q": "My door sticks in summer and not in winter. Why?", "a": "The framing or the threshold has moved. Planing the slab is a short-term fix; the opening is the cause."},
+  {"q": "Can a patio slider be replaced in a day?", "a": "We replaced one in Norfolk in a single day. It depends on the opening and the frame."},
+  {"q": "Do you install storm doors?", "a": "Yes, along with entry doors and sliding or French patio doors."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); irs.gov (updated 2026-04-28); our project records."
+}

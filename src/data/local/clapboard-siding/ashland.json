@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "ashland",
+ "meta": "Clapboard siding in Ashland, MA: Greek Revival and Colonial Revival walls, exposure and corner trim, wood, fiber cement or vinyl. Free written estimate.",
+ "answer": "Clapboard is a profile, not a material: primed wood, fiber cement lap or vinyl clapboard all qualify. In Ashland, where the state inventory lists 220 historic buildings, we match the exposure, repair the trim first and lay it out to meet the window heads.",
+ "housesHeading": "Ashland's recorded older houses",
+ "houses": [
+  "The Massachusetts Historical Commission inventory records 220 buildings in Ashland. Of those, 109 are dated to the 1800s, 15 to before 1800, and the oldest is from 1740. The styles recorded most often are Colonial Revival at 34 buildings and Greek Revival at 25. Both are clapboard styles, with narrow exposure, flat corner boards and a deliberate trim package that frames the wall.",
+  "On that kind of house the siding is only half of the work. The other half is what holds it up: the water table at the bottom, the corner boards, the casings over windows and doors. We repair or rebuild those first. We do not wrap them in aluminum, because old aluminum wrap hides rot, and any rotted board under it keeps rotting.",
+  "Layout matters as much as the board. The courses are set so that they meet the window heads evenly instead of landing on a cut, and on a partial wall the exposure is matched to the existing run. Wood boards are back-primed before they go up. That is slow work, and it is why a clapboard wall looks right from the street."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed wood suits a restoration where the paint will be kept up, and cedar clapboard weathers well. Fiber cement lap gives the painted-wood look and does not rot. Vinyl clapboard carries the profile at the lowest upkeep. Each will read as clapboard from the road; the choice is about what you will maintain, and the written estimate sets out the trade-off for your house."
+ ],
+ "permitHeading": "Historic status and permits",
+ "permit": "The state inventory source lists no local historic district for Ashland, so the commission review that applies in districts under M.G.L. c. 40C does not appear to apply here; confirm with the building department before ordering. A National Register listing on its own does not restrict what a private owner does with private money.",
+ "nearbyHeading": "A clapboard-profile job nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The closest photographed job to list clapboard siding is the Woburn ranch, 22 miles northeast, with new vinyl siding and custom PVC trim. It is a ranch, not a period house, so it shows the profile and trim, not restoration."
+ },
+ "faqs": [
+  {
+   "q": "Can a Colonial Revival house take vinyl clapboard?",
+   "a": "It can, with a narrow exposure and proper trim. We show the profile against the house first."
+  },
+  {
+   "q": "Do you match the exposure on a partial wall?",
+   "a": "Yes. We measure the existing exposure and match it so the new run lines up."
+  },
+  {
+   "q": "Is wood clapboard worth the upkeep?",
+   "a": "On a house whose character depends on it, often yes. We will say what the repainting cycle asks of you."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

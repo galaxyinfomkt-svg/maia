@@ -1,0 +1,29 @@
+{
+ "service": "clapboard-siding",
+ "city": "leicester",
+ "meta": "Clapboard siding in Leicester, MA: wood, fiber cement or vinyl lap laid to match old exposures, with corner boards and casings repaired first.",
+ "answer": "Maia Construction lays new clapboard and mends old clapboard walls in Leicester, working in wood, fiber cement or vinyl. The town has a long list of nineteenth-century houses, and on those the lap of the boards and the trim that frames them carry the look of the front.",
+ "housesHeading": "A town of Greek Revival and Federal fronts",
+ "houses": [
+  "The state's historic inventory holds 285 entries for Leicester. The earliest carries the date 1719, 12 fall before 1800 and 162 belong to the 1800s. Greek Revival leads the list of styles with 83 entries, and Federal follows with 30. Both are clapboard styles: narrow, even courses of flat board running between wide corner boards.",
+  "On a house like that the layout matters as much as the board. The exposure, meaning the height of board left showing, has to agree on any wall where old and new meet. We also plan the courses so they arrive at the head of each window without leaving a sliver above the casing.",
+  "Trim is dealt with ahead of the siding, because the clapboards butt against the corner boards, the casings and the water table at the foot of the wall. We leave that trim unwrapped. If aluminum was bent over it years ago, we take the metal off to look at the wood, since old wrap hides rot."
+ ],
+ "materialHeading": "Three ways to get the profile",
+ "material": [
+  "Pine or cedar, primed, is what these houses were built with, and it remains the natural answer on a front meant to look original. Each wood board is back-primed so every face is sealed. A fiber cement lap casts much the same shadow and cannot rot or burn. Vinyl never needs paint, but up close its seams and corner pieces look different from wood."
+ ],
+ "permitHeading": "The National Register district and the permit",
+ "permit": "Leicester has one National Register district, Washburn Square - Leicester Common, and the fact sheet we work from records no local historic district. National Register status alone places no limit on work a private owner pays for, so the siding material is your decision. A building permit for re-siding is a separate requirement, and we file it.",
+ "nearbyHeading": "A clapboard profile in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed job with a clapboard profile is a ranch in Woburn, 42 miles to the northeast. It is vinyl, and it does not show wood clapboard or a Greek Revival front."
+ },
+ "faqs": [
+  {"q": "Can you replace only the worst boards on one wall?", "a": "Yes. The replacements are cut to the same exposure and thickness and primed on all sides."},
+  {"q": "My house faces Washburn Square. Does a board have to sign off on new siding?", "a": "Going by the state data, the district is a National Register listing, and that kind of listing does not control privately funded work. Ask at town hall before signing a contract, since local rules can change."},
+  {"q": "Is fiber cement acceptable on a house from the 1800s?", "a": "Outside a local historic district it is a matter of judgment. From the sidewalk, a smooth lap set at the old exposure looks much like painted wood."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; EPA Renovation, Repair and Painting Rule; our project records."
+}

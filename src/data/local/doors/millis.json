@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "millis",
+ "meta": "Entry and patio door replacement in Millis, MA: sill pans, threshold height, sliders to decks, fiberglass or steel entries. Free written estimate.",
+ "answer": "Maia Construction replaces entry doors, rear sliders and storm doors in Millis. We correct the opening first, then set the unit over a pan and fasten it into the framing.",
+ "housesHeading": "Doors in a town of detached houses",
+ "houses": [
+  "Of Millis's 3,471 homes, 2,355 are detached and 354 attached, and another 402 stand in buildings of three or four units, where an entry may be shared. Many of the 1970s and 1980s houses that fill the town have a front entry and a slider to the back deck.",
+  "Most door complaints are really about the opening: a sill that was never flashed, a frame that has racked, a threshold at the wrong height. A new door in that same opening inherits every one, so we pull the old unit and inspect what is under it.",
+  "The back slider gets the closest look. A leak beneath it can run for years before the deck floor shows it, and the casing inside is checked too, since poor casing hides gaps. Where a unit sits in a three- or four-unit building, we also agree access to the shared entry before work starts."
+ ],
+ "materialHeading": "What goes in the opening",
+ "material": [
+  "Fiberglass holds its shape and does not dent or rust, which suits a front entry facing weather. Insulated steel suits a covered one. Sidelights bring light into the hall and add joints that need sealing. At the rear the choice is a slider or French doors, and a storm door can be added to either. We install to the framing of the opening, never to the trim alone."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Moving or enlarging an opening takes a building permit, and the town building department decides what else does; we file. A house built before 1978 may have lead paint on the casing, so ask us in writing how it will be handled.",
+ "nearbyHeading": "Doors we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 4 miles southeast of Millis, we replaced a patio slider and fitted a fiberglass front door with sidelights, all set, insulated and fully cased."
+ },
+ "faqs": [
+  {
+   "q": "My door sticks every summer. Does it need replacing?",
+   "a": "Often the frame has moved instead. We check the opening before recommending a new door."
+  },
+  {
+   "q": "Can a storm door be added?",
+   "a": "Yes, at a new or an existing entry."
+  },
+  {
+   "q": "Is the house secure overnight?",
+   "a": "Yes. We never leave an opening unsecured overnight."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); EPA RRP rule; our project records."
+}

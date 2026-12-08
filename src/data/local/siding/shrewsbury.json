@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "shrewsbury",
+ "meta": "Vinyl siding in Shrewsbury, MA for detached homes, attached rows and larger buildings, hung loose so it can move with the seasons. Call (508) 859-9880.",
+ "answer": "Maia Construction installs vinyl siding on Shrewsbury houses, from a single detached home to a unit in an attached row, with our own crew. Panels hang on slotted nails with room to slide, over a drainable wrap whose seams are taped. The estimate is written and free.",
+ "housesHeading": "Shrewsbury's building types and vinyl",
+ "houses": [
+  "Of the 15,393 homes the Census counts in Shrewsbury, 10,018 are detached houses. That is the plain vinyl case: four elevations, a gable or two, one owner picking colour and profile. The typical home here was built in 1979, a period when plenty of walls received their first vinyl or aluminium, and that cladding is now old enough to deserve a close look.",
+  "Another 1,213 homes are attached single-family units, and 3,152 sit in buildings of five or more units. On an attached row the lap line and the colour have to make sense where one owner's wall meets the next, so a re-side is planned around that boundary. In larger buildings the choice of product often sits with an association rather than with one household.",
+  "The state building code gives Shrewsbury a design wind speed of 118 mph. Vinyl resists wind through its locking edge and the nailing hem, so panels are fastened in the centre of each slot at the spacing printed by the maker, with the head left a hair proud. That lets every course expand in July and contract in January without lifting in a gust."
+ ],
+ "materialHeading": "Standard panel or insulated panel",
+ "material": [
+  "Insulated vinyl has a foam backer glued to the panel. It stands stiffer over a wavy wall and adds some warmth, which pays off most on an older house with little insulation in the studs. On a straighter, better-insulated wall from the 1990s, a standard panel of good gauge can be the sensible spend. Ask to handle both before choosing, since the difference is easy to feel."
+ ],
+ "permitHeading": "Filing and the contract",
+ "permit": "Re-siding a Shrewsbury house generally calls for a building permit; we file it with the town's building department, and the town decides what the job needs. Your written contract lists our registration, HIC #204634, the start and finish dates, the payment schedule, and a deposit held within the one-third cap in state law.",
+ "nearbyHeading": "Vinyl in Hudson, 10 miles northeast",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "On a gambrel-roof home in Hudson, the full exterior went into olive-green vinyl. The photos show panel work and finishing on one detached house; they do not show an attached row."
+ },
+ "faqs": [
+  {"q": "Why does vinyl buckle on some houses?", "a": "A panel nailed tight has nowhere to go when it heats up, so it bows. Hung loose, it slides a little in its slots and stays flat."},
+  {"q": "Can one unit in an attached row be re-sided alone?", "a": "Yes, where the association permits it. The new siding stops at a trim line on the shared wall so the change of material looks intended."},
+  {"q": "Who actually puts the siding up?", "a": "Our own crew, the same company that wrote your estimate. Call (508) 859-9880 to book a visit."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25035); 780 CMR 10th ed., Table 301.2(2); M.G.L. c. 142A; our project records."
+}

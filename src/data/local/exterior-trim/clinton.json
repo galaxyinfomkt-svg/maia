@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "clinton",
+ "meta": "Exterior trim in Clinton, MA: fascia, soffit, corner boards and sills against 136 frost nights a year. PVC or wood. HIC #204634.",
+ "answer": "Trim is where exterior rot usually starts in Clinton, and Maia Construction rebuilds fascia, soffit, corner boards and sills so water runs away from the wall. We use cellular PVC where water sits and wood where the house calls for it.",
+ "housesHeading": "Frost, ice and the edges of a Clinton house",
+ "houses": [
+  "NOAA grid data for the town centre counts 136 frost nights a year, within a range of 114 to 157 across the town, and 30 days when the temperature never rises above freezing. A joint that holds water on a mild day will hold it solid on those days, and the ice pries the joint wider each cycle.",
+  "Ice dams do their work at the eave. Meltwater from a warm roof refreezes at the cold overhang, backs up under the shingles, and runs behind the fascia and into the soffit. A fascia board behind a gutter is the place we expect to find soft wood. Soffit vents are matched to the attic, so warm air does not leak out and feed the dam in the first place.",
+  "The bottom of a corner board and a sill that holds water are the other usual casualties. Sills are pitched away from the wall, and the lowest foot of a corner board goes in cellular PVC, which does not take up water. Custom profiles on older houses are matched or cut on site."
+ ],
+ "materialHeading": "PVC where it is wet, wood where the house wants it",
+ "material": [
+  "Cellular PVC takes paint, cuts like wood and does not rot, so it goes on fascia, water tables and sills. On a house whose original millwork is part of its look, wood is the honest choice, primed on all faces and kept off the ground. The two are often mixed on one house."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Trim work that replaces fascia, soffit or porch parts on a Clinton house can need a building permit from the town's building department. The department decides, and when a permit applies we file it as the contractor.",
+ "nearbyHeading": "Trim work in our files",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 12 miles southwest, a Dutch Colonial got new siding and a rebuilt front porch with fresh trim. It shows porch and trim work, but it is not a Clinton address."
+ },
+ "faqs": [
+  {
+   "q": "Why does paint peel at the bottom of my corner boards?",
+   "a": "Water wicks up from the ground or splashes back from a roof. The cure is replacing the foot of the board with PVC and sealing the end grain."
+  },
+  {
+   "q": "Can fascia be fixed without taking down the gutters?",
+   "a": "Rarely. The gutter comes off, the rot is cut out, and the gutter goes back once the board is sound."
+  },
+  {
+   "q": "Is PVC trim the same price as wood?",
+   "a": "Prices come only in the written estimate, itemized by material, so you can compare them for your house."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages."
+}

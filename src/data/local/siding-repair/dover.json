@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "dover",
+ "meta": "Siding repair in Dover, MA: cracked vinyl, loose panels, soft boards and leaks, found at the source and matched as closely as the wall allows.",
+ "answer": "A cracked panel, a loose corner or a damp patch inside a wall can often be fixed in Dover without re-siding the house. Maia Construction finds where the water is entering before quoting, and the quote is written. The estimate costs nothing.",
+ "housesHeading": "Frost, thaw and small openings",
+ "houses": [
+  "Dover sees 132 frost nights in an average year, and over the record the count has run between 111 and 154. About 48 inches of precipitation arrive on top of that. A crack the width of a pencil line takes in water on one wet day, freezes on the next cold night, and is wider by morning. Repair is cheapest early, before a spring thaw does a winter's worth of that work.",
+  "Where a stain shows is rarely where the leak starts. Water slides down sheathing and framing and appears at a window sill or a ceiling corner far from the real entry. Our first visit is a search from the stain upward: the flashing over a window head, the junction where a porch roof meets a wall, the caulk at a corner post.",
+  "Nearly every Dover home is owner-occupied, 98% by the Census, and 96% are single-family, so the decision about a repair is the owner's and no association has to approve it. That helps after a storm. A limb or a gust can tear a panel off and leave the wrap exposed, and exposed wrap sheds water badly. A temporary cover goes on that day if the forecast is wet, and we photograph the damage first for any insurance claim."
+ ],
+ "materialHeading": "Finding a match",
+ "material": [
+  "Sun fades siding, so a brand-new panel will not sit well beside faded neighbors. Where the profile is still made we take matching panels from a wall nobody sees and put the new ones there. Where the profile has been discontinued we say so and show you the nearest substitute. If rot has spread behind the repair, we tell you directly when re-siding that wall is the more sensible use of money."
+ ],
+ "permitHeading": "Permit for small repairs",
+ "permit": "Small, ordinary repairs can be exempt from a building permit. Whether yours is one is for Dover's building department to say, and if it is not exempt, we file it.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you replace a single section where a tree limb hit?",
+   "a": "Usually. We replace the damaged panels, check the wrap beneath and tape any tear before new ones go on."
+  },
+  {
+   "q": "Will the repaired spot show?",
+   "a": "It may, if the wall has faded a lot. We tell you before we start how visible the result will be."
+  },
+  {
+   "q": "I see water stains after storms only. Is that siding?",
+   "a": "It could be flashing or a window seal. We trace it before replacing anything."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; US Census ACS 2020-24 (B25003, B25024)."
+}

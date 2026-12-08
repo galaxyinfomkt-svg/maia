@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "milford",
+ "meta": "Clapboard siding in Milford, MA: wood, fiber cement or vinyl on Greek Revival and Italianate houses, with the corner boards and casings done right.",
+ "answer": "Clapboard is a profile, not a material. Maia Construction installs it in primed wood, fiber cement or vinyl on Milford houses, and repairs the trim first so the new boards sit on sound corner boards and casings.",
+ "housesHeading": "Milford's clapboard houses",
+ "houses": [
+  "The Massachusetts Historical Commission inventory records 548 historic buildings in Milford, and 401 are dated to the 1800s. The styles recorded most are Greek Revival (97), Victorian Eclectic (60), Italianate (58), Colonial Revival (50) and Queen Anne (48). Most of these houses were built with clapboard and wide trim around it.",
+  "On a house like that, the siding is only half the wall. Corner boards, window casings, water table and frieze carry the style, and they are where wood rots. Our rule is that trim is repaired first and not wrapped in aluminum, because old aluminum wrap hides rot.",
+  "Exposure matters as much as the board. On a partial wall we match the exposure already there, and on a whole wall we lay it out so the courses meet window heads evenly."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed wood, pine or cedar, is the closest match to the original and is back-primed before it goes up. Fiber cement lap looks like painted wood and does not rot. Vinyl clapboard is the lowest upkeep, though its profile is thinner at the shadow line. Which one belongs depends on the house and on what the neighbors' houses look like."
+ ],
+ "permitHeading": "Historic districts and permits",
+ "permit": "Milford has no local historic district on record. Hopedale Village and Prospect Heights are National Register districts, and a National Register listing by itself does not restrict what a private owner does with private money. Re-siding still calls for a building permit, which we file.",
+ "nearbyHeading": "Clapboard-profile work nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed clapboard-profile job is in Woburn, 30 miles northeast of Milford: a ranch re-sided in vinyl with custom PVC trim. It shows vinyl clapboard and trim, not period wood."
+ },
+ "faqs": [
+  {
+   "q": "Can new clapboard match old on one wall?",
+   "a": "Yes, if the exposure and profile are matched. Mismatched exposure is what shows."
+  },
+  {
+   "q": "Should I keep my wood clapboard?",
+   "a": "If it is sound and takes paint, yes. Repair and repaint it."
+  },
+  {
+   "q": "Does trim get replaced with the siding?",
+   "a": "Sound trim stays and gets repaired. Rotted trim is replaced in PVC or wood."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; our project records."
+}

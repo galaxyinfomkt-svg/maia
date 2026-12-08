@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "blackstone",
+ "meta": "Exterior trim in Blackstone, MA: fascia, soffit, corner boards and casings, with PVC where water sits. 127 frost nights a year. Free written estimate.",
+ "answer": "Trim is where most exterior rot starts, and in Blackstone it works through a long freeze season. Fascia, soffit, corner boards and casings are what we replace, in cellular PVC where water lingers and in wood where an old house needs it, with every sill sloped off the wall.",
+ "housesHeading": "127 frost nights a year",
+ "houses": [
+  "NOAA's 1991-2020 averages for the town centre show 127 nights a year with frost and about 25 days that never rise above freezing. That is a lot of cycles of wet wood freezing and thawing, and the first parts to give way are the ones that hold water: the bottom of a corner board, a flat sill, the fascia behind a gutter.",
+  "Ice dams make it worse. Snow that melts over a warm attic and freezes again at the eave backs water up under the shingles, and it reaches the fascia and soffit. Boards that look fine from the lawn can be wet and soft behind the gutter, so we probe the back edge before we price a run of trim.",
+  "Soffit is the other half of that story. Venting has to match the attic it serves, because a blocked soffit holds heat in the roof and feeds the same ice dam. We check the vents against the attic space when the old soffit comes down."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house calls for it",
+ "material": [
+  "Cellular PVC cannot rot, so it goes where boards get wet: the feet of the corner boards, sills, and anything close to the ground or under a roof edge. Wood stays where an older house has a profile that only wood can reproduce, and then it is primed on all sides and painted before it goes up. A one-off profile is copied or cut at the house."
+ ],
+ "permitHeading": "Permits and older paint",
+ "permit": "Trim work alone often falls under ordinary repair, but the town's building department decides, and we ask before we start. Painted trim on a pre-1978 house brings the EPA lead-safe rules into play whenever it is scraped or cut, so request the handling plan in writing.",
+ "nearbyHeading": "Trim work you can look at",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our trim photographs come from other towns. The closest, 22 miles northwest in Worcester, is a Dutch Colonial with a rebuilt porch and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Why does trim rot before the siding does?",
+   "a": "Trim sits at the joints where water gathers, so it takes the first hit from every freeze. Siding sheds water; a flat board holds it."
+  },
+  {
+   "q": "Can you cap my old trim in aluminum?",
+   "a": "We would rather not, since the cap can hide rot below it. We fix the wood first and cap only sound boards."
+  },
+  {
+   "q": "Does PVC trim need paint?",
+   "a": "It is optional. Paint made for PVC works, and many owners leave it white and skip the upkeep that wood needs."
+  }
+ ],
+ "sources": "US Census ACS 2020-24; 780 CMR Table 301.2(2); our project records. NOAA RCC-ACIS, 1991-2020 normals; EPA RRP rule, 40 CFR 745."
+}

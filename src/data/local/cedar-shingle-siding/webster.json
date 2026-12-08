@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "webster",
+ "meta": "Cedar shingle siding in Webster, MA: red or white cedar coursed by hand over a wall that can dry, plus single-shingle repairs to existing walls.",
+ "answer": "Cedar shingle walls in Webster are laid by hand by Maia Construction in red or white cedar, over a wall built to dry. Single damaged shingles can be woven into an existing wall, and whole elevations can be re-shingled.",
+ "housesHeading": "Inland cedar weathers on its own schedule",
+ "houses": [
+  "Webster sits 51 miles from the coast at 457 feet above sea level. Cedar here never meets the salt air and steady sea wind that help bleach shingles to an even silver along the shore. Inland, weathering tends to be slower and less uniform: walls in full sun turn grey first, while those under eaves, porches and trees hold their brown tone or darken.",
+  "Water is the bigger factor. The town averages 48 inches of precipitation a year and 143 frost nights, so a shingle wall is wetted and frozen many times each winter. Cedar tolerates that provided the back of the shingle can dry. We set shingles over a rainscreen mat or a breathable underlayment, and hold the first course clear of the ground, mulch and deck boards so it does not stand in snow melt.",
+  "Each shingle gets two nails, stainless or hot-dipped galvanized, placed so the next course covers them. Plain steel rusts and leaves a dark streak below every nail. Joints between shingles are offset from those in the course below, so water has no straight path into the wall."
+ ],
+ "materialHeading": "Red or white, bare or finished",
+ "material": [
+  "Western red cedar has the richer color and weathers from honey toward silver-grey. White cedar starts paler. Either can be ordered pre-finished, which evens out the patchy inland weathering described above, or left natural. On a repair, new shingles stand out against the old wall for a season or two, then blend."
+ ],
+ "permitHeading": "Permit and lead rules",
+ "permit": "Re-shingling a wall is siding work, so expect to need a building permit; small repairs can be exempt, and the town's building department rules on which is which. Filing is our job. Painted or stained shingles coming off a house built before 1978 are handled under the federal lead-safe rules.",
+ "nearbyHeading": "Our photographed cedar job",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "It is in Reading, 51 miles northeast of Webster: western red cedar shingles hand-laid on an addition with a gambrel roof. Reading lies far closer to the sea than Webster, so do not take its weathering as a forecast for a wall here."
+ },
+ "faqs": [
+  {
+   "q": "Will my shingles turn the silver grey seen on houses at the shore?",
+   "a": "They will grey in time, but this far inland the color tends to arrive slowly and unevenly. If an even grey matters to you, ask about pre-finished shingles in a weathered tone."
+  },
+  {
+   "q": "A few shingles have curled or split. Does the whole wall need replacing?",
+   "a": "No. Damaged shingles are split out, the hidden nails cut, and new ones slipped in and fastened. A wall is due for replacement when shingles are worn thin across the whole face or soft at the butts."
+  },
+  {
+   "q": "Can you shingle only the front of the house?",
+   "a": "Yes. A shingled front with clapboard or vinyl on the other sides is a traditional combination. The corner where the two materials meet is planned first."
+  }
+ ],
+ "sources": "USGS elevation; NOAA RCC-ACIS (PRISM grid at the town center), 1991-2020 averages; EPA Renovation, Repair and Painting Rule; our project records."
+}

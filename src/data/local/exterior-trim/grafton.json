@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "grafton",
+ "meta": "Exterior trim in Grafton, MA: fascia, soffits, corner boards, casings and porch trim rebuilt in PVC or wood where ice dams and snow cause rot.",
+ "answer": "On Grafton homes, Maia Construction fixes and rebuilds the exterior trim: fascia, soffits, corner boards, window casings and porch parts. Rotted wood is cut back to solid material, then remade in cellular PVC wherever water lingers, or in wood where the building's style asks for it.",
+ "housesHeading": "Snow, ice and the trim that fails first",
+ "houses": [
+  "The state building code gives Grafton a ground snow load of 50 psf. Snow that heavy can sit on a roof for weeks, and where attic heat melts it from below, the water freezes again at the cold eave and builds an ice dam. The dam drives meltwater back beneath the shingles, behind the gutter and into fascia and soffit, which is why eave trim is so often the first wood to rot.",
+  "Corner boards and sills fail from the bottom. Water runs down a corner, soaks into the end grain and stays. A window sill that has lost its pitch holds a puddle against the casing. Remaking those pieces in cellular PVC, with sills sloped away from the wall, breaks the cycle.",
+  "Grafton also has a deep stock of nineteenth-century buildings: the state inventory dates 603 of its entries to the 1800s. On those houses the trim is often a moulded profile that no stock board copies. Profiles are matched or cut on site so the new piece sits flush with what survives."
+ ],
+ "materialHeading": "PVC or wood",
+ "material": [
+  "Cellular PVC cannot rot, so it belongs on fascia behind gutters, the lowest foot of each corner post and anything close to a roof or deck. Wood still suits a detailed cornice on an older house and can be primed on every face before it goes up. Soffit venting is matched to the attic, because a soffit that cannot breathe helps build the ice dam that rots it."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Small trim repairs can be exempt from a building permit; larger ones may not be, and Grafton's building department decides. Old trim is nearly always painted, and on a house built before 1978 pulling it off disturbs paint that may contain lead. Ask any contractor, including us, to set out in writing how that dust will be contained.",
+ "nearbyHeading": "Porch and trim work in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Worcester is 7 miles northwest of Grafton's centre. On that Dutch Colonial, worn cedar was stripped, blue-grey vinyl hung, and the porch at the front rebuilt. The porch and its trim are the part of that job that belongs to this page."
+ },
+ "faqs": [
+  {
+   "q": "My gutters overflow and the fascia behind them is soft. One problem or two?",
+   "a": "Usually linked. Water that misses the gutter soaks the board behind it. The fascia is replaced, and the drip edge and gutter pitch are checked at the same visit."
+  },
+  {
+   "q": "Should I just wrap my trim in aluminium?",
+   "a": "A wrap covers rot and lets it keep spreading. Repairing the wood, or switching that piece to PVC, deals with the cause."
+  },
+  {
+   "q": "Can you rebuild trim on a porch?",
+   "a": "Yes. Porch columns, rails, skirt boards and ceilings fall within the trim work we take on."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); EPA RRP rule, 40 CFR 745; our project records."
+}

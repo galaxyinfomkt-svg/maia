@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "rutland",
+ "meta": "Cedar shingle siding in Rutland, MA: walls shingled by hand at 1,122 feet, fastened with stainless nails over a wall that can dry. Shingle repairs too.",
+ "answer": "Maia Construction installs red and white cedar shingles in Rutland and weaves new shingles into existing cedar walls. Each one is hand-coursed and fixed with two stainless or hot-dipped nails over an underlayment that lets its back dry.",
+ "housesHeading": "Cedar on a hilltop town",
+ "houses": [
+  "The town centre sits 1,122 feet above sea level and about 50 miles inland. Cedar up here faces cold, wind and long damp spells rather than salt air. A shingle that stays wet on its back side cups and splits, so the wall needs a way to dry out: a rainscreen mat or a breathable underlayment behind the courses.",
+  "Each course is offset so its joints sit at least an inch and a half from the joints below, and every shingle takes two nails. Plain steel nails rust and run dark streaks down the face, which is why only stainless or hot-dipped fasteners go in. The first course stays clear of the ground so snowmelt cannot wick into the butts.",
+  "Shingles can be woven into a wall that is already cedar, replacing split or missing pieces one at a time. New wood arrives paler than its weathered neighbours, and the contrast fades over a season or two."
+ ],
+ "materialHeading": "Red or white, bare or finished",
+ "material": [
+  "Western red cedar and white cedar both make good walls; white cedar is the traditional shingle of the Northeast. Left bare, either turns from honey to silver-grey. A semi-transparent stain evens the colour and can be renewed, and pre-finished shingles arrive already coated. A wall facing north into the trees will weather differently from the sunny side, and that difference is normal."
+ ],
+ "permitHeading": "Permit and the district question",
+ "permit": "A whole new cedar wall is permit work through the town's building department, filed by us. Swapping a few damaged shingles is normally treated as repair. If you think the house could lie in a local historic district, ask the town first: the state inventory names none in Rutland, but where a district exists, a change of wall material can need its approval.",
+ "nearbyHeading": "Hand-coursed cedar in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar job is in Reading, 44 miles east of Rutland: western red cedar shingles coursed by hand on a gambrel-roofed addition, with new white trim and corner boards."
+ },
+ "faqs": [
+  {"q": "Our shingles are curling at the bottom. Why?", "a": "Curling and splitting usually come from a wall that stays wet behind the shingle. Replacing shingles without giving the wall a way to dry tends to repeat the problem."},
+  {"q": "Do new shingles need treating before they go up?", "a": "Not necessarily. Bare cedar weathers on its own. For an even colour from the start, order pre-finished shingles or stain soon after installation."},
+  {"q": "Can cedar go on just the gables?", "a": "Yes. Shingled gables over lap siding below are a traditional mix, and the trim between the two is where the flashing matters."}
+ ],
+ "sources": "USGS elevation via fact sheet; Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; our project records."
+}

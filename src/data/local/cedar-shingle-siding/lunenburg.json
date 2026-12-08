@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "lunenburg",
+ "meta": "Cedar shingle siding in Lunenburg, MA: hand-coursed shingles on Capes and bungalows, stainless nails, and how cedar weathers inland. Free written estimate.",
+ "answer": "Maia Construction lays and repairs cedar shingle siding in Lunenburg, hand-coursed with stainless fasteners over a breathable underlayment. We also weave single shingles into an existing wall. The estimate is written and free.",
+ "housesHeading": "Shingle walls on Capes and bungalows",
+ "houses": [
+  "Shingles are not Lunenburg's main siding story. The state inventory counts 5 Capes, 4 bungalows and 4 Queen Annes among its 133 buildings, and the two most-recorded styles, Greek Revival and Federal, are ones usually clad in clapboard. Where cedar does turn up, it tends to be on those smaller houses, on gables and additions, or as a deliberate choice for a new wall.",
+  "A hand-coursed wall is built one shingle at a time. Each joint is offset from the one below, so water has no straight path through, and every shingle takes two stainless nails, which do not rust or leave streaks. We keep the first course clear of the ground and put a breathable layer behind the shingles, so their backs can dry after rain.",
+  "A repaired wall is the other use. A single split or missing shingle can be taken out and replaced in the pattern. The new piece will be lighter for a season or two."
+ ],
+ "materialHeading": "Weathering inland",
+ "material": [
+  "Lunenburg sits 42 miles from the coast and at 570 feet above sea level, so salt spray is not the main driver of how the wall ages. Sun and wet are. Left natural, red or white cedar goes from honey to silver-grey, and the south wall greys first. A factory finish keeps the colour longer. We explain both finishes at the estimate and put your choice in the scope."
+ ],
+ "permitHeading": "Permit for a shingle job",
+ "permit": "A re-shingled wall is a siding job, and the town's building department decides what is needed for a given wall; we file the permit as the contractor. If the house was built before 1978 and the old shingles carry paint, ask in writing how lead-safe rules will be met before anyone starts removing them.",
+ "nearbyHeading": "Cedar we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar work on the site is in Reading, 32 miles east: hand-coursed western red cedar on a gambrel-roofed addition, with new white trim and corner boards. It is a new-wall job, not a repair of old shingles."
+ },
+ "faqs": [
+  {
+   "q": "Does cedar need to be painted?",
+   "a": "No. Natural cedar weathers to grey and can be left alone. A stain or factory finish holds the colour if you want it kept."
+  },
+  {
+   "q": "Can you patch a few shingles?",
+   "a": "Yes, singly, in the course pattern. A new shingle starts lighter and weathers toward its neighbours."
+  },
+  {
+   "q": "Why stainless nails?",
+   "a": "Plain steel nails rust, stain the cedar and let go. Stainless or hot-dipped ones last as long as the wood."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; MassGIS and Census place data; EPA RRP rule; our project records."
+}

@@ -1,0 +1,29 @@
+{
+ "service": "siding-replacement",
+ "city": "charlton",
+ "meta": "Siding replacement in Charlton, MA by the local crew on Stoneybrook Road: full tear-off, sheathing repair at an agreed rate, new wrap, flashing and siding.",
+ "answer": "When the siding on a Charlton house is past repair, Maia Construction strips it to the sheathing, fixes what the tear-off exposes, and puts up a new wall with housewrap, flashing and siding as one system. Our shop is in town at 13 Stoneybrook Rd, and estimates are free and written.",
+ "housesHeading": "How to tell a Charlton house is due",
+ "houses": [
+  "With a typical year built of 1985, Charlton has few of the many-layered walls we open in older cities. Just 40% of its homes predate 1980. The common case is a first siding that has aged out all at once: every elevation chalky, panels cracking when touched in cold weather, or wood siding that sheds its paint within two summers of each repaint.",
+  "The other trigger is water at the openings. Building practice in the 1980s and 1990s did not always include flashing tape or pan flashing at windows, and housewrap was often cut back and left loose. Signs from outside are staining below the corners of windows, soft trim at the sill, and a wavy line in the siding where the sheathing behind it has swollen.",
+  "For the 40% of houses that are older, the questions change. Paint from before 1978 may contain lead, which brings in federal lead-safe rules, and a layer of asbestos-cement shingle may sit under later siding, with removal regulated by MassDEP. Ask every bidder to state in writing how each would be dealt with."
+ ],
+ "materialHeading": "Same house, better wall",
+ "material": [
+  "A replacement is the one moment the wall is open, so that is when the long-term fixes get made: sheathing replaced where it is soft, every window and door flashed properly, kick-out flashing added where a roof edge meets a wall, and a drainable wrap over the lot. After that the siding itself can be vinyl, fiber cement, cedar or clapboard."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Plan on a building permit, which we file with Building Inspectional Services at 37 Main Street. By state law the contract must be written, with start and finish dates and a payment schedule, and the deposit cannot exceed one-third of the price unless special-order materials cost more than that.",
+ "nearbyHeading": "A full replacement nearby",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our closest photographed replacement is in Worcester, 12 miles from Charlton. Every shingle came off a Dutch Colonial, the wall was rebuilt, and the front porch and railings were replaced during the same job."
+ },
+ "faqs": [
+  {"q": "Should the windows be replaced at the same time?", "a": "If they are near the end, yes. With the siding off, a window can be flashed to the sheathing the right way, which is much harder to do later through finished siding."},
+  {"q": "How do I compare two estimates?", "a": "Line them up on five things: tear-off to the sheathing or not, the wrap, the flashing at openings, what trim is included, and the stated rate for hidden rot."},
+  {"q": "Can the work be done in winter?", "a": "Vinyl can go up in the cold with wider expansion gaps. Paint and caulk have temperature limits, so fiber cement and wood are easier from late spring to autumn."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); EPA RRP rule; MassDEP 310 CMR 7.15; M.G.L. c. 142A; CMRPC Charlton Permitting Guide (2025); our project records."
+}

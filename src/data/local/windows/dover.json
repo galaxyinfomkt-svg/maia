@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "dover",
+ "meta": "Window replacement in Dover, MA: insert or full-frame, glass chosen for oil-heated houses, and the 2026 Mass Save and federal credit picture.",
+ "answer": "Maia Construction replaces windows in Dover homes, measuring and flashing each opening separately. In a town where oil heats most houses, we specify the glass wall by wall. You get a written price for every opening, free.",
+ "housesHeading": "Oil heat, window by window",
+ "houses": [
+  "Oil is the main heating fuel in Dover. The Census counts 1,367 of 1,917 occupied homes on it, or 71%, against 8% on gas, 9% on bottled gas and 7% on electricity. A window that leaks heat in an oil-heated house costs money at the tank, and the saving from better glass shows in each fill.",
+  "That argues for choosing glass with a plan. On the north and west walls, where winter wind arrives, a tighter or triple-pane unit may repay itself. On a sunny south wall, a coating that lets low winter sun in can be the better choice. We set glass by elevation rather than ordering one spec for the house.",
+  "Houses from 1970 and before often carry their original windows, and double-pane units from the 1990s can have fogged where the seal failed. Each opening is measured at three points. If the sill is soft or the frame has moved, an insert will not seal, and we quote a full-frame unit."
+ ],
+ "materialHeading": "What goes into the opening",
+ "material": [
+  "With an insert the interior casing stays; with a full-frame unit the opening is taken back to the framing. Both get a flashed sill pan and low-expansion foam. Where old weights hang in pockets, those pockets are insulated. Each opening is closed before the next is opened."
+ ],
+ "permitHeading": "Rebates, credits and permit",
+ "permit": "Eversource supplies Dover's electricity and gas. It is a Mass Save sponsor, and Mass Save lists $75 a window in 2026 only for single-pane windows replaced with ENERGY STAR Most Efficient models, after a Home Energy Assessment counts them. Check masssave.com for current terms. The federal credit ended with work done in 2025. Dover adopted the stretch energy code in 2017, so ask the building department what it checks at permit review.",
+ "nearbyHeading": "Windows in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The windows we have photographed are in Woburn, 17 miles north of Dover: new windows and a bay on a ranch, finished with custom PVC trim. It is not a Dover house."
+ },
+ "faqs": [
+  {
+   "q": "Is replacing windows worth it with oil heat?",
+   "a": "It can be, especially where windows are single-pane. We can compare unit options for your elevations."
+  },
+  {
+   "q": "Do bedroom windows need to open a certain size?",
+   "a": "Yes, for escape in a fire. We check this before ordering."
+  },
+  {
+   "q": "Do I need a permit?",
+   "a": "Plan on it. Dover's building department decides, and we file it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08); our project records."
+}

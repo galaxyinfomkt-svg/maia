@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "norfolk",
+ "meta": "Siding repair in Norfolk, MA: panels split by cold, loose runs, water stains that trace elsewhere, and matching faded vinyl on a 1980s house.",
+ "answer": "Maia Construction repairs damaged siding in Norfolk: a split panel, a loose run, storm damage or an interior stain whose source is in the wall. We find where the water enters, fix that, and quote the repair in writing.",
+ "housesHeading": "How Norfolk's winters work on siding",
+ "houses": [
+  "NOAA records for the centre of Norfolk show 134 frost nights in a typical year, 23 days that never rise above freezing, and 4 nights at or below zero. Vinyl is least forgiving in that cold. A shovel handle or a dropped sheet of ice can split a panel that would bend in warm weather.",
+  "Frost also works on small gaps. Water that enters at a window head or an end joint freezes, expands and widens the opening, and a ceiling stain may show up a good distance from the actual fault. So a repair here begins with tracing the leak, and only then with cutting out panels.",
+  "If a panel flaps in the wind, either it has slipped out of the lock above it or its nail hem has torn. The first can usually be pressed back into place; the second means a new panel."
+ ],
+ "materialHeading": "Panels that will not match",
+ "material": [
+  "A wall that has faded for forty years will not match panels just off the shelf. For a repair that would be visible, we take matching panels from an elevation you do not see and install the new ones there. When the old profile is no longer made, we tell you, and we also say plainly when the rot behind the panels makes a bigger job the sounder spend."
+ ],
+ "permitHeading": "Permits, paint and your insurer",
+ "permit": "Minor, ordinary repairs may need no building permit, and the town's building department has the last word on yours. If painted trim will be disturbed on a pre-1978 house, get the lead-safe handling in writing. After storm or impact damage, we photograph the wall before, during and after the work for your claim.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "One panel split in the cold. Is replacing just it possible?",
+   "a": "Often, if the panels around it can be unlocked without damage. Expect the new one to be a bit brighter."
+  },
+  {
+   "q": "The stain on my ceiling is nowhere near the siding.",
+   "a": "It does not need to be. Water can travel down a wall from a flashing failure higher up, and we follow it back."
+  },
+  {
+   "q": "When does repair stop making sense?",
+   "a": "When the wall around the damage is as worn as the damage. We price both options and say which one we would choose."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages; EPA RRP rule 40 CFR 745; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "sutton",
+ "meta": "Exterior trim in Sutton, MA: fascia, soffit, corner boards, casings and porch trim repaired or replaced in wood or cellular PVC. Free written estimate.",
+ "answer": "Maia Construction mends and renews the trim on Sutton houses, meaning fascia, soffit, corner boards, the casings round windows and doors, and porch parts. Wet locations get cellular PVC, the rest gets wood when the house deserves it, and the crew is our own.",
+ "housesHeading": "Water, snow and the edges of a Sutton house",
+ "houses": [
+  "Sutton takes about 49 inches of precipitation in a typical year, and its ground snow load under the state code is 50 psf. Trim is the part of the house that meets all of it first. Fascia hides behind a gutter that spills over, a corner board's base stands where rain bounces, and a level sill keeps a puddle against the casing. Rot outdoors tends to begin at exactly those three places.",
+  "Snow adds its own route in. An ice dam at the eave sends meltwater backward, in behind the fascia and down onto the soffit. The paint can look whole from the driveway while the wood under it has turned to sponge. On a trim call we probe the whole eave, because a dam does not pick one rafter bay.",
+  "Older houses raise the stakes on appearance. The state's inventory of historic buildings counts 72 in the Greek Revival style in Sutton, more than in any other, and that style lives in its trim: wide corner boards, a deep frieze under the eave and a heavy door surround. Flat stock wrapped over those erases the house, so we match profiles or mill them on the job."
+ ],
+ "materialHeading": "PVC or wood, piece by piece",
+ "material": [
+  "Material is settled one location at a time. PVC takes the wet posts: fascia, the bottom stretch of a corner board, sills, and whatever sits near a roof or deck. Wood keeps the places that show its grain and shadow line and can air out. Replacement sills slope outward, and the soffit vents are sized to the attic above."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "A handful of replaced boards is ordinary repair and usually sits outside the permit rules; a porch rebuild or whole-house re-trim may not, and that is the building department's decision. Painted trim on a pre-1978 house brings in the federal lead-safe requirements, so get the dust plan in writing.",
+ "nearbyHeading": "Custom trim in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The clearest trim example in our photos is in Woburn, 39 miles northeast: a ranch whose Palladian arch got curved PVC trim shaped on the spot, during a job that also covered siding and windows. It shows PVC only, no wood."
+ },
+ "faqs": [
+  {
+   "q": "Paint keeps peeling on one fascia board. Why?",
+   "a": "Local peeling points to water arriving from behind, commonly a gutter fault or eave ice. New paint fails again until that is stopped."
+  },
+  {
+   "q": "Can you reproduce a moulding nobody stocks any more?",
+   "a": "Yes. We take the pattern from a sound length and reproduce it, in wood or PVC."
+  },
+  {
+   "q": "Should old trim be covered in aluminium?",
+   "a": "Not if the wood might be damp. Under metal, rot continues where nobody can see it."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; 780 CMR Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); EPA RRP rule; our project records."
+}

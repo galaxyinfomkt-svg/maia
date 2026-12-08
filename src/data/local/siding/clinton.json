@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "clinton",
+ "meta": "Vinyl siding in Clinton, MA: panels hung loose for a 117 mph design wind and nights at zero. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction's own crew hangs vinyl siding on Clinton houses over a drainable housewrap, with flashing at every opening. The building code gives the town a design wind of 117 mph, and the estimate we write is free.",
+ "housesHeading": "What Clinton's wind and cold ask of a vinyl wall",
+ "houses": [
+  "The state building code table gives Clinton a design wind speed of 117 mph. For vinyl that figure matters most at the edges of a house: gable ends, the top course under an eave, and corners where gusts can find a loose lip. A panel is only as secure as its locks and its nailing slots, so the maker's published wind rating is read against 117 before a color is chosen.",
+  "Vinyl is hung, not pinned. The nail sits in the middle of the slot with the head standing a hair off the panel, so the panel can slide as the temperature swings. NOAA averages for the town centre count 5 nights a year at or below zero Fahrenheit. A panel nailed tight on a mild afternoon has nowhere to go when that cold arrives, and it ripples or cracks.",
+  "Behind the panel goes drainable housewrap with taped seams, flashing at each window and door, and a kick-out where a roofline meets a wall. None of that can be seen after the job, so the written scope lists it line by line."
+ ],
+ "materialHeading": "Standard or insulated vinyl",
+ "material": [
+  "Insulated vinyl carries a foam backer. The panel is stiffer and the wall a little warmer, and the warmth counts most on an older wall with little insulation behind it. Where the wall already holds insulation, the stiffness is the better reason to choose it, since a stiff panel stays flat along a long run of wall. Standard panel in a heavier gauge is the sensible choice for a small gable or a detached garage."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Vinyl siding on a Clinton house calls for a building permit, and the town's building department makes that call. We file the application ourselves as the contractor, with HIC #204634 on it, so the homeowner does not carry the form to the counter.",
+ "nearbyHeading": "Vinyl you can look at nearby",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "The closest vinyl job in our photo files is in Hudson, 6 miles east: olive-green vinyl across the whole exterior of a gambrel-roof house. It shows the finished wall, not a Clinton address."
+ },
+ "faqs": [
+  {
+   "q": "How do I know my vinyl has reached the end of its life?",
+   "a": "Press a thumbnail into a panel on the sunny side on a cold morning. If the edge cracks or chips, the vinyl has gone brittle and patching will not last."
+  },
+  {
+   "q": "Will new panels hold up in a 117 mph wind?",
+   "a": "The code figure is a design value, not a forecast. We check each product's published wind rating against it and nail to the spacing the maker requires."
+  },
+  {
+   "q": "Is foam-backed vinyl worth the extra cost?",
+   "a": "Ask for it priced as a separate line next to standard panel in the written estimate. The wall's existing insulation decides how much warmth it adds."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020 (town centre); 780 CMR 10th ed., Table 301.2(2); M.G.L. c. 142A."
+}

@@ -1,0 +1,38 @@
+{
+ "meta": "Exterior trim in West Boylston, MA: fascia, soffit, corner boards and casings in PVC or wood, built for snow and ice dams. Written estimate.",
+ "answer": "In West Boylston we rebuild fascia, soffit, corner boards, casings and porch parts. Cellular PVC goes where water sits, primed wood where the house calls for it, and the cause of the rot is dealt with before any new board goes up.",
+ "housesHeading": "Where trim fails under snow",
+ "houses": [
+  "Trim is where most exterior rot starts: fascia behind a gutter, the foot of a corner board, a sill that holds water. Roofs in this town add to that. The state code sets a ground snow load of 50 psf and a flat-roof design load of 35 psf, so roofs carry real weight for weeks.",
+  "Snow melts from the warm middle of a roof and refreezes at the cold eave, building an ice dam. The dam pushes water back under the shingles and into fascia and soffit, where it soaks rafter tails and plywood out of sight. Peeling paint in a line under the gutter and a sagging soffit panel are the usual signs.",
+  "We open before we price. Wrapped or painted-over trim hides its condition, and the honest number depends on how far the rot has run into the rafter tails or the framing. Old aluminium wrap deserves the same look, because it can cover rot for years."
+ ],
+ "materialHeading": "PVC for wet spots, wood for period parts",
+ "material": [
+  "Cellular PVC goes where water collects: fascia, corner-board bottoms, water tables and porch parts near the ground. Primed wood is used where a period casing calls for it, and a custom profile is matched or cut on site. Sills are pitched off the wall, and the soffit gets vents sized to the attic."
+ ],
+ "permitHeading": "Permit and historic review",
+ "permit": "Replacing trim like for like is generally ordinary repair, and the building department in town decides if a permit applies. West Boylston has no local historic districts. Two National Register districts, Bigelow Tavern and Oakdale Village, exist, but a listing alone does not restrict what an owner does with private money.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 33 miles east, a Palladian window needed a curved PVC casing that nobody sells. We cut it on site to fit the arch. It shows custom trim work, and it is not a West Boylston house."
+ },
+ "faqs": [
+  {
+   "q": "Why does fascia rot behind a gutter?",
+   "a": "Water spills or backs up behind the gutter and sits against the board. We fix the drainage along with the wood."
+  },
+  {
+   "q": "Can vents go into a soffit that has none?",
+   "a": "Yes, at the time the soffit is replaced, sized to the attic."
+  },
+  {
+   "q": "Does PVC trim ever need paint?",
+   "a": "Not for protection, since it is white through, only if you want a color."
+  }
+ ],
+ "sources": "780 CMR, 10th edition, Table 301.2(2); MACRIS inventory via MassGIS; National Park Service register FAQ; our own job records.",
+ "service": "exterior-trim",
+ "city": "west-boylston"
+}

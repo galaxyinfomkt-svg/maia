@@ -1,0 +1,26 @@
+{
+ "service": "clapboard-siding",
+ "city": "framingham",
+ "meta": "Clapboard siding in Framingham, MA: wood, fiber cement or vinyl lap for Greek Revival, Federal and later houses. Centre Common district rules explained.",
+ "answer": "Maia Construction installs and repairs clapboard siding in Framingham, in wood, fiber cement or a vinyl clapboard profile, and rebuilds the trim that frames it. We are registered in Massachusetts as HIC #204634 and work from Charlton, 34 road miles to the west.",
+ "housesHeading": "The clapboard houses of Framingham",
+ "houses": [
+  "Before the ranches came, Framingham was a set of villages, and their houses were clapboard. The state's historic inventory dates 457 of the city's surveyed entries to the 1800s. By style it counts 78 Greek Revival and 57 Federal buildings, the two that most depend on a smooth, narrow lap and sharp white trim. Around the Centre Common the old village core is intact, and Saxonville still has mill workers' housing that goes back to the 1820s.",
+  "Houses like these have usually been painted many times. Paint that thick cracks in a pattern like alligator skin, holds water, and finally lifts off in plates. At that stage the choice is between stripping the boards and replacing them. Stripping keeps the old-growth wood, which is better than anything sold now, and suits a wall where most boards are whole. Replacement suits a wall that is split and cupped throughout.",
+  "Some ranches and split-levels have wood lap too, often on the front only. On those the usual job is replacing tired wood lap that has been repainted for decades with something that will not need it."
+ ],
+ "materialHeading": "Which lap for which house",
+ "material": [
+  "On a Greek Revival or Federal house, wood clapboard or smooth fiber cement lap at the original exposure. Avoid embossed wood-grain textures on a period house: real clapboard was planed smooth, and fake grain is the first thing that gives a replacement away. On a mid-century house, fiber cement or a vinyl clapboard profile ends the repainting. In every case the corner boards and casings stay as real boards and are not swapped for vinyl channels."
+ ],
+ "permitHeading": "Local districts versus the National Register",
+ "permit": "Framingham's local historic districts on the state inventory include Framingham Centre Common and Jonathan Maynard. Inside one, new clapboards or trim visible from a public way can need a certificate from the commission under M.G.L. c. 40C. Saxonville, Concord Square and Irving Square are National Register districts, which does not by itself restrict a private owner. The building permit is a separate application on the city's OpenGov portal.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "Is stripping old paint safe?", "a": "On a house built before 1978 the paint probably contains lead. Federal lead-safe rules apply to removing or disturbing it. Get the method and the containment plan in writing from whoever does the work."},
+  {"q": "My house has wide aluminium siding. What is under it?", "a": "Very often the original clapboard, with the window trim cut back or boxed over. We open a small section to see before pricing, since sound clapboard under aluminium changes the whole plan."},
+  {"q": "Is there a clapboard job of yours near Framingham?", "a": "The closest clapboard-profile wall in our portfolio is in Woburn, 19 miles northeast, in vinyl with custom PVC trim. Our Framingham project is a Cape in standard vinyl lap."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); National Register of Historic Places; M.G.L. c. 40C; EPA RRP rule; our project records."
+}

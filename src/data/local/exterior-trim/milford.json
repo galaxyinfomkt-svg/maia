@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "milford",
+ "meta": "Exterior trim in Milford, MA: fascia, soffit and corner boards where snow and ice dams cause rot. Rebuilt in cellular PVC or primed wood.",
+ "answer": "Maia Construction rebuilds exterior trim on Milford houses: fascia, soffit, corner boards, casings and porch trim. Rotted wood goes out and cellular PVC or primed wood goes in, with the written estimate at no charge.",
+ "housesHeading": "Where Milford's winters get into the trim",
+ "houses": [
+  "Trim is where most exterior rot starts, and Milford's winters push water into it. The state code sets a ground snow load of 40 psf here, and NOAA's 1991-2020 averages count 137 frost nights a year, with 23 days that never rise above freezing. Snow melts on a warm roof, refreezes at the cold eave and backs up under the shingles. That is an ice dam, and it soaks the fascia and soffit from above.",
+  "Look for a soffit that has stained or begun to droop, a stripe of peeling paint just under the gutter, or a fascia board that gives under a thumb. A gutter hung on the board hides the damage, and the rot can advance for years before anyone sees it.",
+  "Lower down, the weak spot is the foot of a corner board that sits near the ground or a deck, and any window sill that lets water stand instead of running off."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house calls for it",
+ "material": [
+  "We use cellular PVC for the pieces that stay wet, meaning fascia, sills and the lowest foot of a corner board, and primed wood for period casings and shaped details that the house depends on. New soffit gets vents sized to the attic above it, and each sill is pitched so rain runs off the wall. A profile that is no longer sold gets cut by hand at the job."
+ ],
+ "permitHeading": "Permit for trim work",
+ "permit": "Like-for-like trim repair is generally an ordinary repair. Whether a permit applies is the building department's decision, and we ask before we start. Milford has no local historic district on record, so no commission review applies to a change of trim material.",
+ "nearbyHeading": "A porch and trim job",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 17 miles northwest of Milford, we rebuilt the front porch of a Dutch Colonial as part of a re-siding job, with new white trim."
+ },
+ "faqs": [
+  {
+   "q": "Do I have an ice dam problem?",
+   "a": "Water stains on the ceiling near an outside wall in winter, or icicles that form along only part of the roof edge, point that way."
+  },
+  {
+   "q": "Can soffit vents be added?",
+   "a": "Yes, when the soffit is replaced. We match the vent area to the attic."
+  },
+  {
+   "q": "Does PVC trim need paint?",
+   "a": "No. It is white all the way through, though it can be painted for color."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS 1991-2020; MassGIS; our project records."
+}

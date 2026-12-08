@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "grafton",
+ "meta": "Fiber cement siding in Grafton, MA: HardiePlank lap installed to spec, with clearances kept, flashed butt joints and the wall checked for flatness first.",
+ "answer": "Maia Construction installs James Hardie fiber cement siding on Grafton homes, factory-finished or primed for paint. The boards are heavy and rigid, so the wall is checked for flatness first and every joint and clearance follows the manufacturer's instructions.",
+ "housesHeading": "Where fiber cement fits in Grafton",
+ "houses": [
+  "A large part of Grafton is fairly young: the Census places 14 percent of its homes in the 1990s and 16 percent in the 2000s. On a house from those decades the original vinyl or builder-grade wood may be coming due for its first replacement, and fiber cement is the step up for an owner who wants the look of painted wood without the rot. With a median home value of $525,300, the walls are a large part of what a buyer sees from the curb.",
+  "The state inventory also counts 185 Ranch houses in town, the single most recorded style. A ranch has long, low walls that catch raking light early and late in the day. Fiber cement is stiff and shows every dip in the framing under that light, so the wall is checked for plane and shimmed where needed before the first board goes up.",
+  "Weight changes the install. A fiber cement board is far heavier than a vinyl panel, so it is nailed into framing, blind-nailed where the profile allows, and held clear of roofs, decks and grade so its edges never stand in water."
+ ],
+ "materialHeading": "Finish and joints",
+ "material": [
+  "ColorPlus boards come painted from the factory, which saves the first paint job and gives an even colour. Primed boards are painted on site and suit a custom shade. Either way, every cut edge is sealed, a flashing piece goes behind each butt joint, and boards are cut with dust control. The manufacturer's warranty depends on those details being done to its instructions."
+ ],
+ "permitHeading": "Permit and wind",
+ "permit": "Grafton's building department decides on the permit for a re-side, and we prepare and file the application. The 780 CMR design wind speed for the town is 119 mph, which is the exposure the fastening pattern has to answer to.",
+ "nearbyHeading": "Fiber cement in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Marlborough is 12 miles northeast. A new carriage house there was sided in HardiePlank. It shows fiber cement on new framing, the easier case; on an existing Grafton house the flatness check described above comes first."
+ },
+ "faqs": [
+  {"q": "Is fiber cement worth choosing over vinyl?", "a": "It takes more labour to install. In return it does not burn or rot, holds paint, and looks like wood up close. On a house you plan to keep, that often tips the balance."},
+  {"q": "Can fiber cement go on over my old siding?", "a": "It needs a flat, solid base and correct clearances, so the old siding normally comes off first."},
+  {"q": "Will fiber cement need painting?", "a": "ColorPlus boards need no paint at installation; primed boards are painted soon after they go up. Over the years any painted surface will want a fresh coat."}
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034) and median home value; Massachusetts Historical Commission inventory (MACRIS); 780 CMR 10th ed., Table 301.2(2); our project records."
+}

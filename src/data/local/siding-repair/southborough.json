@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "southborough",
+ "meta": "Siding repair in Southborough, MA: cracked or loose panels, leaks behind the wall and matching faded vinyl after 137 frost nights a year. Free estimate.",
+ "answer": "Maia Construction repairs Southborough siding by tracing the cause first and replacing only what has failed. Matching panels are taken from a wall nobody sees, and we tell you when replacing the wall is the wiser choice.",
+ "housesHeading": "What 137 frost nights do to a wall",
+ "houses": [
+  "NOAA's 1991-2020 averages for the town centre show 137 frost nights a year, in a range of 117 to 157 depending on the spot, plus 27 days that never climb above freezing and about 5 nights at or below zero Fahrenheit. A wall takes that cycle every winter, and the weakest panel on it is the one that gives.",
+  "Cold makes vinyl brittle. A crack that appears after a hard freeze says how stiff the whole panel has become, and one cracked panel is seldom the only one close to failing. A loose panel, a hole from a stone or a branch, and a gap at a corner are the usual repair calls.",
+  "Leaks deserve a second look. A stain on an inside wall frequently starts at a flashing failure a few feet from where it shows. We follow the water before we cut anything."
+ ],
+ "materialHeading": "Matching what is already up",
+ "material": [
+  "Sun-faded siding will not match new stock, even from the same maker. So we take matching panels from a wall nobody sees, such as behind a garage or under a porch, and put the new ones in that spot. Older vinyl may also be a profile that is no longer made, which limits the choices. If rot has gone too far, we say so and show the case for the whole wall. For an insurance claim we photograph both the damage and the finished repair."
+ ],
+ "permitHeading": "When a repair needs paperwork",
+ "permit": "Small ordinary repairs may be exempt from a permit, and the town's building department makes that call. A few panels and a flashing fix seldom change the answer; a large share of one wall can. After storm damage, ask the department before work begins, and we file the permit if one is needed.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can a single panel be swapped?",
+   "a": "If a matching one exists or can be taken from a hidden wall. With a discontinued profile, the choice is a visible patch or a bigger section."
+  },
+  {
+   "q": "The ceiling is stained but the siding looks fine.",
+   "a": "Water often enters at a window or roof edge and travels. We hunt for the flashing failure before touching the siding."
+  },
+  {
+   "q": "Will you document damage for my insurer?",
+   "a": "We photograph the damage and the repair, so you have a record to send."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "clinton",
+ "meta": "Entry, patio and storm doors in Clinton, MA: sill pan, long hinge screws and full casing, 27 road miles from our Charlton shop. HIC #204634.",
+ "answer": "Maia Construction replaces entry doors, sliding patio doors and storm doors in Clinton by fixing the opening first: a sill pan, a unit anchored to the framing and a threshold at the right height.",
+ "housesHeading": "Doors in houses built from the 1960s and 1970s",
+ "houses": [
+  "The Census puts 7% of Clinton's homes in the 1960s and 11% in the 1970s. A house of those decades can carry a sliding patio door or an entry door whose frame has settled out of square. Most door problems are opening problems: an unflashed sill, a threshold at the wrong height, framing that moved.",
+  "A new unit goes on a sill pan, fixed through to the framing with long screws at the hinges. Fiberglass holds its shape and does not dent or rust. An insulated steel door suits a covered entry. Sliding and French patio doors and storm doors are all part of the work.",
+  "An opening is never left unsecured overnight, so a replacement is planned to be finished and locked the same day it is opened. Storm doors are measured against the finished casing, not the old one, and the threshold height is set before the door is hung so the sweep meets it evenly."
+ ],
+ "materialHeading": "Fiberglass, steel or a storm door",
+ "material": [
+  "Fiberglass is the usual choice for an exposed front entry. Insulated steel fits a covered entry. Our records name a ProVia storm door and a Pella sliding door, so those are the brands we can say we have installed."
+ ],
+ "permitHeading": "Getting to Clinton and permit",
+ "permit": "The shop is in Charlton, 24 miles southwest, and the 27-mile drive up Route 70 and I-290 and across Route 20 takes about 46 minutes without traffic. Whether a door swap in the same opening needs a building permit is a decision for Clinton's building department, and we file when one applies.",
+ "nearbyHeading": "Doors in our files",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 28 miles southeast, a sliding patio door was replaced in a single day and a fiberglass entry door with sidelights was set and cased. It shows door work, not a Clinton house."
+ },
+ "faqs": [
+  {
+   "q": "Why does my door stick in summer?",
+   "a": "Often the framing has moved or the threshold sits too high; the fix is at the opening."
+  },
+  {
+   "q": "Can a slider be replaced in one day?",
+   "a": "Our Norfolk job did that, though each house differs."
+  },
+  {
+   "q": "Do you install storm doors?",
+   "a": "Yes."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); our project records."
+}

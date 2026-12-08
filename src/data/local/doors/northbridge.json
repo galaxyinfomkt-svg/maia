@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "northbridge",
+ "meta": "Front, back, patio and storm doors for Northbridge, MA homes: each threshold set on a pan and each frame anchored to the studs. Free written estimate.",
+ "answer": "Maia Construction hangs front, back, patio and storm doors in Northbridge, seating every threshold on a formed pan and anchoring each frame into the studs. Our shop is in Charlton, 19 road miles to the west, and the drive runs by Sutton Avenue and Oxford Road.",
+ "housesHeading": "Northbridge doorways and what goes wrong",
+ "houses": [
+  "A sticking or drafty door is usually a problem with the hole it hangs in. Water runs into the subfloor wherever a threshold lacks a pan beneath it, and studs that have sagged out of plumb make the door rub or let air in at one corner. The typical Northbridge house dates from 1973, old enough for the framing around an entry to have shifted.",
+  "Patio doors bring their own issues. A slider set onto a deck or slab needs its pan pitched to the outside and a threshold height that clears the deck boards, or meltwater runs inward across the floor.",
+  "Screws pass through each jamb into the studs, and the hinge side gets extra-long ones to stop sag. Foam and backer rod close the gap, then the inside casing is reset or renewed. No doorway is left open and unlocked at the end of a workday."
+ ],
+ "materialHeading": "Fiberglass, steel and storm doors",
+ "material": [
+  "A fiberglass slab stays true, shrugs off dents and cannot corrode, so it fits an entry exposed to the sky. Foam-filled steel makes sense under a porch roof. Storm doors give an extra barrier in January and screening in July; one Google review from a customer names the ProVia storm door we put in. Sliders and French doors for a deck go on that same written quote."
+ ],
+ "permitHeading": "Door permits and the contract",
+ "permit": "The Northbridge building department rules on whether swapping a door into an unchanged opening calls for a permit; making an opening wider alters structure, so plan on one. Above $1,000, state law calls for a signed agreement naming start and end dates and how payments are staged, along with our HIC #204634.",
+ "nearbyHeading": "Doors we installed in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Norfolk is 17 miles east of Northbridge. That house got a new slider to the patio plus a fiberglass front door flanked by sidelights, both foamed in and finished with complete casing."
+ },
+ "faqs": [
+  {"q": "How long is the drive from your shop to Northbridge?", "a": "About 36 minutes from Charlton with no traffic, using the Central Turnpike for part of the way."},
+  {"q": "Can a patio door be replaced without leaving the house open?", "a": "Yes. The old unit comes out and the new one goes in during the same visit, so the opening is closed before we leave."},
+  {"q": "Which slab material holds up on a door with no overhang?", "a": "Fiberglass, since rain and sun will not warp or corrode it. Steel is fine once a porch roof keeps it dry."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25035); M.G.L. c. 142A; Google review (July 2026); our project records."
+}

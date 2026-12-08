@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "leominster",
+ "meta": "Clapboard siding in Leominster, MA: Victorian, Queen Anne and Greek Revival houses, wood, fiber cement or vinyl profiles, and trim kept intact.",
+ "answer": "Maia Construction installs and restores clapboard on Leominster houses. Clapboard is a profile, so the question is which material carries it: primed wood, fiber cement lap or vinyl, laid at the right exposure with the trim repaired first.",
+ "housesHeading": "Leominster's clapboard houses",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 344 Leominster properties, 206 of them dated to the 1800s. The styles most recorded are Victorian Eclectic with 54, Queen Anne with 50, and Federal with 31, with Italianate, Greek Revival and Second Empire in the twenties.",
+  "Each of these has its own proportions. A Greek Revival front reads through its wide corner boards and frieze, while a Queen Anne house plays clapboard against brackets and window casings. Matching the exposure to what was there, and meeting each window head evenly, keeps those lines instead of flattening them.",
+  "The trim comes first. Old aluminum wrap can hide rot at corners, water tables and casings, so we open it, repair the wood, and only then lay the boards."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed wood, including cedar and pine, is the closest to the original and needs back-priming and paint. Fiber cement lap holds paint and shrugs off rot, though it is heavier. Vinyl clapboard is the lowest maintenance and works well where the trim is already sound. On a partial wall we match the existing exposure so new and old line up."
+ ],
+ "permitHeading": "Historic status and permits",
+ "permit": "Leominster has no local historic district, so the district commission certificate in M.G.L. c. 40C does not apply. Five National Register districts here, including Monument Square, do not restrict what a private owner does with private money. A building permit may still be needed, and the town's building department decides.",
+ "nearbyHeading": "Clapboard-profile work",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest job that lists clapboard is a Woburn ranch, 31 miles east of Leominster, with new vinyl siding, windows and curved PVC trim. It shows trim carpentry rather than an old clapboard wall."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep wood clapboard?",
+   "a": "Yes. We repair or replace boards and refresh the paint."
+  },
+  {
+   "q": "What is exposure?",
+   "a": "The visible height of each board. We match it to what is on the house."
+  },
+  {
+   "q": "Can you copy a missing profile?",
+   "a": "Often, in wood or PVC. We find the closest match and show you before ordering."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ."
+}

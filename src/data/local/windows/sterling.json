@@ -1,0 +1,38 @@
+{
+ "meta": "Window replacement in Sterling, MA: oil-heated houses, municipal electric and what it means for Mass Save, and fogged 1990s double-pane units.",
+ "answer": "In Sterling, Maia Construction measures every opening, orders the unit to fit and sets it on a sill pan. The town's electric service is municipal, which affects rebates. The estimate is free and written.",
+ "housesHeading": "Windows that fog and windows that leak",
+ "houses": [
+  "Double-pane windows from the 1990s fog when their seals fail, and 11% of Sterling's homes were built in that decade. A foggy pane cannot be cleaned or repaired. The gas has leaked out and moisture has moved in, so the unit has to be replaced.",
+  "Each opening is measured on its own, in three places. Where the frame and sill are sound, an insert saves your interior trim. If the sill is soft or the frame has racked, the better choice is to pull the whole frame. On older windows hung on cords, we insulate the empty weight pockets once the weights come out.",
+  "Only one opening is open at a time, so the house is never left exposed. We also check bedroom egress before we order."
+ ],
+ "materialHeading": "Heat, fuel and glass",
+ "material": [
+  "Census data for Sterling show 3,282 occupied homes, and 2,171 of them, 66%, heat with oil. Electricity heats 491, 15%, bottled gas 7% and wood 5%. A leaky window costs most where the fuel is oil, so in those houses a low-e double-pane unit with tight sealing at the frame is where the money does the most. Each wall's glass coating is picked by the direction it faces."
+ ],
+ "permitHeading": "Rebates, lead and permit",
+ "permit": "Sterling Municipal Light Department sells the town's electricity; Eversource supplies gas. Mass Save's sponsors are National Grid and Eversource, and towns on a municipal light plant are not covered on the electric side. Mass Save's 2026 offer is $75 a window, available only when single-pane windows give way to ENERGY STAR Most Efficient models following a Home Energy Assessment; terms change, so read masssave.com first. No federal credit applies to work done now; it ran only through the end of 2025. Taking out old sashes on a house built before 1978 is covered by the federal lead-safe rules. A building permit is part of the plan too.",
+ "nearbyHeading": "Windows in our photos",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window job we have photographed is a Woburn ranch, 31 miles east, with new windows and a bay window. No Sterling house is shown."
+ },
+ "faqs": [
+  {
+   "q": "Will I get a rebate in Sterling?",
+   "a": "It depends on your fuel and your current windows. Terms are on masssave.com; read them before you order."
+  },
+  {
+   "q": "Should I choose insert or full-frame windows?",
+   "a": "An insert works when the frame and sill are sound. We decide at the measure, opening by opening."
+  },
+  {
+   "q": "Can you replace just one window?",
+   "a": "Yes, and we will tell you if a neighbor window is likely to fail soon."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule.",
+ "service": "windows",
+ "city": "sterling"
+}

@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "ayer",
+ "meta": "Vinyl siding in Ayer, MA: standard and insulated panels for 1970s to 1990s houses, hung to move and flashed at every opening. Free written estimate.",
+ "answer": "Maia Construction puts vinyl siding on Ayer houses, standard or insulated, with housewrap and flashing under it. Estimates are written and cost nothing, and the crew that quotes the wall is the crew that hangs it.",
+ "housesHeading": "Houses of the late twentieth century",
+ "houses": [
+  "The Census puts the typical Ayer house at 1977. The 1970s, 1980s and 1990s each account for 11% or 12% of the town's homes, which makes that long stretch the heart of the stock. Houses from those years are often on their first siding, and after decades of sun the faded south wall and the cracked panel near the walkway are what bring people to call.",
+  "The wall is where the real work sits. Under the vinyl, a drainable wrap with taped seams carries water down and out. Every window and door gets flashing, and anywhere a roof ends against a wall gets a kick-out so runoff leaves the wall instead of running behind it.",
+  "State code assigns Ayer a design wind speed of 116 mph. Vinyl is built to take it only if it is installed loose: each panel hangs in its slots and slides a little as the temperature swings, and one nailed tight will buckle. That freedom of movement matters more than any other detail of the install."
+ ],
+ "materialHeading": "Standard or insulated",
+ "material": [
+  "Insulated panels have a foam backer that stiffens the vinyl and cuts a little heat loss through the wall. A house from the 1970s may have thin insulation inside, so there the foam pays the most; one from the 1990s probably has more, and a standard panel is often enough. We price the lines side by side and settle colour and profile against the trim before ordering."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "A re-siding job needs a building permit, and the town's building department decides what applies to your house. We file it as the contractor. Under M.G.L. c. 142A, any residential job over $1,000 needs a written contract with the dates, the payment schedule and our HIC number, 204634, and a deposit no higher than one-third of the price.",
+ "nearbyHeading": "Vinyl on a house like yours",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "In Hudson, 12 miles south of Ayer, a gambrel-roof home received olive-green vinyl over its whole exterior. It is the nearest vinyl job we have photographed."
+ },
+ "faqs": [
+  {"q": "How do I know vinyl is finished?", "a": "Brittle panels that crack under a light push, colour that has faded unevenly and corners lifting in wind. Any one of these on several walls means replacement."},
+  {"q": "Does the foam-backed panel need different flashing?", "a": "No. Both lines go over the same wrap and flashing, and the foam only changes the stiffness and warmth of the panel."},
+  {"q": "What is the road from your shop?", "a": "Charlton is 35 miles from Ayer as the crow flies and 44 by road, usually via I-290, I-190 and Route 20."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR Table 301.2(2); M.G.L. c. 142A; our project records."
+}

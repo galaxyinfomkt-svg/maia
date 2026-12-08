@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "blackstone",
+ "meta": "Fiber-cement siding in Blackstone, MA: HardiePlank board, clearances, flashed joints and paint finish on a New England wall. Free written estimate.",
+ "answer": "Fiber cement gives the look of painted wood without rot or fire risk, at the cost of extra weight. In Blackstone we hang it to the manufacturer's instructions, with the cuts made under dust control and the board held off roofs and ground.",
+ "housesHeading": "Heavy board and a snow-load town",
+ "houses": [
+  "The state code sets Blackstone's ground snow load at 40 pounds on every square of ground. Snow slides off steep roofs and piles at the base of walls, so fiber-cement board has to be kept clear of roofs, decks and grade. The clearance is a rule of the installation, not a suggestion, and it matters in a town that holds snow.",
+  "The board is heavier than vinyl, so it needs a straight, solid wall to carry it. Low sun across fiber cement shows every dip in the wall, and a wavy wall will look worse in this material than in vinyl. We check the wall for plane before we hang the first board.",
+  "Joints are the other place the job is won or lost. Butt joints get a gap and flashing, raw edges are sealed, and nails are hidden where the profile permits. Skip those steps and water reaches the sheathing."
+ ],
+ "materialHeading": "Factory-finished or primed",
+ "material": [
+  "The board arrives either factory-finished (ColorPlus) or primed and ready to paint. With a median home value of $404,400 in the Census data, many owners treat the exterior as an investment worth protecting, and factory finish holds its color longer than a site-applied coat. The manufacturer's warranty depends on installing to spec, which is another reason to hire a crew that follows the instruction sheet."
+ ],
+ "permitHeading": "Permit and dust",
+ "permit": "Whether a given job needs a permit is Blackstone's building department to decide, and the application goes in under our name, with our HIC registration on it. Saw cuts throw dust, so they are made with dust control. If the house is older than 1978, lead-safe rules cover any disturbed paint.",
+ "nearbyHeading": "Fiber-cement work you can look at",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "We have no Blackstone fiber-cement photographs yet. The nearest job shown is a new carriage house in Marlborough, 23 miles north, clad in HardiePlank."
+ },
+ "faqs": [
+  {
+   "q": "Will fiber cement need repainting?",
+   "a": "Primed board will, eventually. A factory finish lasts longer, though no coating lasts forever."
+  },
+  {
+   "q": "Is fiber cement a step up from vinyl?",
+   "a": "It is a different trade: rot-proof and paintable, but heavier and slower to hang."
+  },
+  {
+   "q": "Is it fireproof?",
+   "a": "It does not burn, which is a real advantage on houses close together."
+  }
+ ],
+ "sources": "US Census ACS 2020-24; 780 CMR Table 301.2(2); our project records. Maia project records."
+}

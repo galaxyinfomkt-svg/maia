@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "framingham",
+ "meta": "Siding repair in Framingham, MA: melted, cracked or wind-damaged vinyl, rotted clapboard and leaks around windows, matched as closely as the wall allows.",
+ "answer": "Maia Construction fixes damaged siding in Framingham without re-siding the house: single panels, a rotted run of clapboard, a leak at a window, a corner the wind opened. We trace the cause first and give you a written price for the repair. Call (508) 859-9880.",
+ "housesHeading": "The repairs Framingham houses need",
+ "houses": [
+  "Start with the mid-century wall. Many mid-century houses carry vinyl from a re-siding decades ago. The panels often outlast everything around them: the caulk at the J-channel, the trim coil over the window heads, the corner posts where two walls meet. Water gets in at those joints and travels, so the wet spot inside is seldom opposite the hole outside.",
+  "Winter then widens whatever has opened. Framingham's centre averages 137 nights of frost a year, with a recorded range from 117 to 157, but only about 25 days that stay frozen through. So the pattern here is thaw by day and freeze by night, over and over. Each cycle pumps a little more water into a gap and jacks it a little further apart.",
+  "A newer kind of damage is heat. Vinyl on a wall that faces a neighbour's energy-efficient windows, or sits beside a grill, can soften and sag into ripples. Replacing the panels fixes the look. Unless the source is dealt with, by screening the reflecting window or moving the grill, the new ones will do the same."
+ ],
+ "materialHeading": "Matching forty-year-old siding",
+ "material": [
+  "Old vinyl in a profile that is no longer made is the hard case. We look for the nearest current profile and, where the repair is in plain view, swap original panels in from the back of the house. For wood clapboard the repair is simple carpentry: new primed boards at the old exposure, painted in. We tell you beforehand how visible the result will be."
+ ],
+ "permitHeading": "Condominiums, rentals and permits",
+ "permit": "Framingham is a mixed city: 55% of homes are owner-occupied, and the Census counts 8,845 in buildings of five or more units. If yours is a condominium, the exterior is normally the association's, so check who must approve and pay before booking anyone. Minor repairs are ordinarily exempt from a building permit, and Inspectional Services at 150 Concord Street has the final word.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A corner of my siding blew off. Is the wall behind it at risk?", "a": "Yes, if it rains before it is covered. Housewrap that has been exposed and torn no longer sheds water. A temporary cover matters more than a fast permanent fix."},
+  {"q": "Will my insurer need anything from you?", "a": "Usually photos and an itemised estimate. We document the damage before touching it, during the repair and after."},
+  {"q": "The repair quote is close to half the cost of a new wall. What then?", "a": "Then compare the two honestly. If the rest of that wall is the same age and condition, doing the whole elevation once is often the better spend, and we will price both for you."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; US Census ACS 2020-24 (B25003, B25024)."
+}

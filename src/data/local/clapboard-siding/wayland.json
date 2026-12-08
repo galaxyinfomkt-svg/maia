@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "wayland",
+ "meta": "Clapboard siding in Wayland, MA: wood, fiber cement or vinyl lap for Colonial Revival, Federal and Greek Revival houses, with corner boards and casings.",
+ "answer": "Maia Construction installs and restores clapboard on Wayland houses, in primed wood, fiber cement lap or vinyl clapboard. Clapboard is a profile, so the material and the trim around it decide how the wall looks. A written estimate costs nothing.",
+ "housesHeading": "A town with 267 inventoried old buildings",
+ "houses": [
+  "The state's historic inventory lists 267 buildings in Wayland. Of those, 169 are dated to the 1800s, 26 to before 1800 and 56 to the first half of the 1900s, with the oldest recorded at 1645. The styles most often recorded are Colonial Revival (47), Federal (35), Greek Revival (26) and Colonial (24). In houses of these styles the corner boards, water table and casings set the proportions of the wall.",
+  "That makes exposure the first decision. On an old house the board is laid to a narrow reveal, and the courses are set out so they meet the window heads and sills evenly. A wider modern board changes the look from the street. We match the exposure on a partial wall and plan the courses on a whole one.",
+  "Trim comes next. On older clapboard houses, the corner boards, casings and water table are often the first parts to fail, and aluminum wrap installed decades ago can hide rot. We repair the trim before laying boards, not over it."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Primed pine or cedar clapboard is the honest answer for a house whose character is its wood, and it needs painting on a schedule. Fiber cement lap gives the painted-wood look with less upkeep and weighs more. Vinyl clapboard suits a house where upkeep is the main concern, and a wider profile is easier to read as clapboard than a thin one."
+ ],
+ "permitHeading": "Historic districts and the permit",
+ "permit": "Wayland has local historic districts, among them the Wayland Center Historic District and the Bow Road Historic District. A visible exterior change inside one can need a certificate from the commission before work starts. A National Register listing alone does not restrict what an owner does with private money. Outside a district, the building department decides whether a permit applies.",
+ "nearbyHeading": "Lap siding we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 13 miles northeast of Wayland, we re-sided a ranch in vinyl lap with new trim around its windows. It is vinyl, not wood clapboard, but it shows lap courses, corner posts and trim worked together on one house."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace clapboard on only one wall?",
+   "a": "Yes, and we match the exposure to the walls that stay. New wood looks brighter until it has been painted."
+  },
+  {
+   "q": "Is back-priming worth it?",
+   "a": "Yes. Wood boards are primed on the back and edges before they go up, so moisture does not enter from behind."
+  },
+  {
+   "q": "Is aluminum wrap on my trim a problem?",
+   "a": "It hides what is under it. If you see stains at the joints or soft spots, the wrap should come off to check."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

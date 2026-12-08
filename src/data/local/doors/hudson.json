@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "hudson",
+ "meta": "Entry and patio doors in Hudson, MA: fiberglass or steel, sill pans, thresholds, and sliders for the town's many multi-unit buildings. HIC #204634.",
+ "answer": "Maia Construction fits entry doors, sliders, French doors and storm doors in Hudson. Door trouble usually begins at the opening, so the sill, framing and threshold are put right before a new unit is hung.",
+ "housesHeading": "Many doors, many kinds of building",
+ "houses": [
+  "Hudson's housing counts show how varied its entries are. Of 8,858 homes, 4,769 are detached, 633 attached, 487 sit in two-family buildings and 749 in three- or four-family buildings. Buildings of five or more units hold 1,912 homes, and 308 are mobile homes. A single door job can mean a front door on a detached house or a shared entry on a small apartment building.",
+  "Multi-unit entries add a wrinkle: the door often opens onto a stoop or landing that belongs to everyone. Water that stands on that landing finds the threshold first. We check pitch, flashing and the sill before a new door goes in.",
+  "Cold is the other test. Hudson sees 5 nights a year at or below zero degrees Fahrenheit, and a threshold set off height or a hinge side that has dropped lets that air in. Long screws through the hinges and into the framing stop the slab sagging."
+ ],
+ "materialHeading": "Which door goes where",
+ "material": [
+  "Fiberglass keeps its shape, resists dents and rust, and fits an exposed front door. Insulated steel is for a covered entry. A pan goes under every threshold, and the frame is anchored into the studs. We also install patio sliders, French doors and storm doors. The storm-door brand in one of our customer reviews is ProVia, and Pella is the slider in our job photographs."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Putting a new door in the same opening is usually ordinary work, and the building department decides whether a permit applies. Changing the opening's size is different and needs review. Inside Hudson's Felton, Silas Historic District, a visible change to an entry may need commission review.",
+ "nearbyHeading": "Door work we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door photographs come from Norfolk, 23 miles southeast, where a patio slider and a fiberglass front door flanked by sidelights were replaced, both insulated and trimmed in full casing. It is not a Hudson job."
+ },
+ "faqs": [
+  {
+   "q": "Do you work on doors in apartment buildings?",
+   "a": "Yes, with the owner's approval. We never leave an opening unsecured overnight."
+  },
+  {
+   "q": "What makes a door stick in winter?",
+   "a": "The framing may have settled, or the threshold may sit off height. Both are opening problems, not door problems."
+  },
+  {
+   "q": "Fiberglass or steel?",
+   "a": "Fiberglass suits an exposed front door. Insulated steel suits a covered one."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); NOAA RCC-ACIS (1991-2020 normals); M.G.L. c. 40C; our project records."
+}

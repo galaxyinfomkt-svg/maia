@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "wayland",
+ "meta": "Siding repair in Wayland, MA: cracked or loose vinyl, soft clapboard, leaks that show up inside, and matching old panels. Written estimate, HIC #204634.",
+ "answer": "Maia Construction repairs damaged siding in Wayland without re-siding the whole house: a cracked panel, a rotted run of boards, a corner opened by wind, a stain on a ceiling that traces back to the wall. We find the cause first, then quote the repair in writing.",
+ "housesHeading": "What a Wayland winter does to a wall",
+ "houses": [
+  "Wayland's centre sees 132 nights a year with a frost, within a recorded range of 107 to 151, and about 48 inches of precipitation falls on it. Every one of those frosty nights can freeze water that got into a joint, and expanding ice widens the gap a little more. A hairline crack at a corner in October can be a hand-wide opening by March.",
+  "The symptom is rarely next to the cause. A brown stain on the inside of an exterior wall often comes from a failed flashing above or beside the spot, not from the siding at the stain. We trace the water upward from the damage, open the wall where needed, and show you what we find before quoting anything.",
+  "Storm damage gets its own treatment. When a limb or a gust takes out a panel, the housewrap beneath may be torn, and torn wrap no longer sheds water. A temporary cover goes on first if the weather is wet. We photograph the damage before touching it, which also helps if you are filing an insurance claim."
+ ],
+ "materialHeading": "Matching old siding to new",
+ "material": [
+  "Siding fades, so a new panel beside an old one rarely looks right. Where the profile is still made, we hang the replacement on a wall that is out of sight and move a faded original panel into the visible spot. Where it is discontinued, we say so and show the closest current profile. If the wood has rot that has spread, we tell you plainly when replacement of the whole wall is the better spend."
+ ],
+ "permitHeading": "Owners, associations and permits",
+ "permit": "Wayland is mostly owner-occupied, 88% by the Census, but 367 homes sit in buildings of five or more units, where the association usually controls the exterior and decides who pays. Small ordinary repairs can be exempt from a building permit, and the town's building department has the final say.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one cracked panel be swapped alone?",
+   "a": "Often yes, if the profile is still available and the neighbors have not faded far. We release the lock on the course above, slide the new panel in and snap it back."
+  },
+  {
+   "q": "The stain is on my ceiling, not the siding. Is that the wall?",
+   "a": "It can be. Water follows framing, so the entry point may be several feet away. We check the flashing around the nearest window or roof junction first."
+  },
+  {
+   "q": "How do I document damage for my insurer?",
+   "a": "Photos taken before the repair starts, an itemized estimate and photos after. We supply all three."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; US Census ACS 2020-24 (B25003, B25024)."
+}

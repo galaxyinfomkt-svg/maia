@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "marlborough",
+ "meta": "Clapboard siding in Marlborough, MA: wood, fiber cement or vinyl clapboard on Queen Anne, Italianate and Colonial Revival houses. Free written estimate.",
+ "answer": "Clapboard is a profile, not a material, and Maia Construction can supply it in primed wood, fiber cement or vinyl on Marlborough houses. We lay the exposure to meet window heads evenly and repair the trim before covering it.",
+ "housesHeading": "Clapboard on Marlborough's older streets",
+ "houses": [
+  "The state's historic inventory lists 1,217 Marlborough buildings. The styles recorded most often are Queen Anne with 179, Italianate with 126 and Colonial Revival with 121, and all three were typically finished in narrow-exposure clapboard with decorative trim.",
+  "On those houses the board is only half of the look. Corner boards, window casings and the water table at the base give the wall its lines. We repair that trim first and do not wrap it in aluminum, because old aluminum wrap can hide rot.",
+  "Where only part of a wall changes, the exposure of the new boards is matched to the old, and the courses are laid out to meet the heads of the windows evenly."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in a clapboard profile",
+ "material": [
+  "Primed pine or cedar, back-primed before it goes on, is the closest to an original wall. Fiber cement lap gives the same shadow line with less repainting. Vinyl clapboard is the lightest and cheapest route. The right one depends on how much original trim the house still has, and on whether the street rewards a close match."
+ ],
+ "permitHeading": "Monument Square and the National Register",
+ "permit": "Marlborough has one local historic district, Monument Square. There, an exterior change visible from a public way can need a certificate from the district commission before work starts. The National Register districts (Marlborough Center, Pleasant Street, West Main Street) do not restrict private owners by themselves. Outside the district, the building department decides on the permit.",
+ "nearbyHeading": "Clapboard-profile work nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed clapboard-profile work is a Woburn ranch, 22 miles northeast, with new vinyl siding and custom trim. It is a ranch, not an older house, so it shows the profile, not a period match."
+ },
+ "faqs": [
+  {
+   "q": "Can new clapboard match my old exposure?",
+   "a": "Yes. We measure the existing reveal and set the new courses to it."
+  },
+  {
+   "q": "Is my house in the historic district?",
+   "a": "Only Monument Square is a local district. Ask the town before planning work."
+  },
+  {
+   "q": "Which clapboard needs the least painting?",
+   "a": "Vinyl needs none, and fiber cement can come factory-finished."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

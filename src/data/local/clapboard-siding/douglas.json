@@ -1,0 +1,26 @@
+{
+ "service": "clapboard-siding",
+ "city": "douglas",
+ "meta": "Clapboard siding in Douglas, MA: wood, fiber cement lap or vinyl clapboard, exposure matched on Federal and Greek Revival houses, trim repaired first.",
+ "answer": "Clapboard work in Douglas, new walls and repairs alike, is something Maia Construction does in three materials: wood that arrives primed, fiber-cement lap, and vinyl in a clapboard profile. On the town's older houses we match the existing exposure and repair the trim before any board goes on.",
+ "housesHeading": "A Greek Revival and Federal town",
+ "houses": [
+  "Douglas has a deep stock of clapboard-era buildings. The Massachusetts Historical Commission inventory lists 434 entries for the town, 312 of them dated to the 1800s and 28 to before 1800, the oldest to 1740. No style appears more than Greek Revival, with 97 entries; Federal follows with 61. Both are clapboard styles: narrow courses, wide corner boards, a plain frieze under the eave.",
+  "The Census agrees on the scale, counting 22% of Douglas homes as built before 1940. On a wall of that age a carpenter laid out the courses to land evenly at the window heads, and the exposure, meaning the height of board left showing, is often tighter than a modern lap. A partial re-side that ignores the old spacing shows as a stripe across the wall.",
+  "Before boards, trim. Clapboards end against the corner boards, the casings and the water table, and if they are soft the new siding has nothing sound to meet. Where an earlier owner wrapped that trim in aluminium, we take the wrap off to see the wood. Rot goes unseen under that metal."
+ ],
+ "materialHeading": "One profile, three materials",
+ "material": [
+  "Clapboard is a shape, and it comes in three materials. Primed wood, pine or cedar, is the faithful choice for a Federal or Greek Revival front, and we prime the back of each board before it goes up. Lap siding in fiber cement throws the same shadow line and is immune to rot. Vinyl in this profile needs the least looking after and is the furthest from the original at close range."
+ ],
+ "permitHeading": "Historic listings and the permit",
+ "permit": "The state inventory behind our fact sheet lists no local historic district in Douglas; confirm with the town before assuming no review applies. Hayward Mill and Old Douglas Center are National Register districts, and being on the National Register does not, by itself, limit work an owner pays for privately. A building permit still applies, and on a pre-1978 house so does the federal lead-safe rule when old painted boards come off.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "Do you have clapboard work near Douglas to look at?", "a": "Our closest photographed job filed under clapboard is in Woburn, 43 miles northeast: a ranch re-sided in vinyl with PVC trim cut on site. It is not a wood clapboard restoration."},
+  {"q": "Can you match the spacing of my existing clapboards?", "a": "Yes. We measure the exposure on the wall that is staying and set the new courses to it."},
+  {"q": "Is it worth keeping wood clapboard that still holds paint?", "a": "Often. Sound boards that hold paint have life left in them. We replace the split and soft ones, re-nail the loose ones, and leave the rest."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); National Park Service, National Register FAQ; EPA RRP rule; our project records."
+}

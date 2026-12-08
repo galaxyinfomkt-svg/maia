@@ -1,0 +1,39 @@
+{
+ "service": "siding",
+ "city": "sudbury",
+ "meta": "Vinyl siding in Sudbury, MA: panels for the 1970s ranches and colonials on large lots, standard or foam-backed. Free written estimate. HIC #204634.",
+ "answer": "Maia Construction puts vinyl siding on Sudbury houses, in standard or foam-backed panels, over housewrap that drains and flashing at every opening. We come from the Charlton shop, and the estimate is written and free.",
+ "housesHeading": "The 1977 house and its wall",
+ "houses": [
+  "The Census gives Sudbury a typical year built of 1977, and 54% of the town's homes predate 1980. A house from the late 1970s may be on its first siding or its second. Either way, vinyl that has been up for decades can show it: chalky colour on the sunny side, edges that curl, and a panel that snaps when you press it.",
+  "Sudbury is a town of single-family houses. Of 6,497 homes, 84% are single-family, and 5,446 stand detached. A detached house has four walls in the weather, and each takes the sun differently, which is why one elevation of old vinyl can look much older than the others.",
+  "The state code sets Sudbury's design wind speed at 118 mph. We read the wind rating published for the panel and drive the nails to that maker's spacing, in the centre of each slot, so the panel can still move."
+ ],
+ "materialHeading": "Choosing the panel",
+ "material": [
+  "Standard vinyl in a heavier gauge is the sensible choice for most walls here. Foam-backed panel earns its cost where an older wall holds thin insulation, and on long straight runs where a stiffer panel lies flatter. On a 1970s wall, ask us to look at what is behind before deciding which one you need."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "A siding job needs a building permit, which we file with the Sudbury building department under HIC #204634. Under state law a written contract is required once the work passes $1,000, naming the start and completion dates and a payment schedule, with the deposit capped at one-third of the price.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have not photographed a Sudbury job yet. In Framingham, 7 miles south, a Cape-style house was re-clad in navy-blue vinyl, and that is the nearest finished example."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl be painted instead of replaced?",
+   "a": "It can, with paint made for vinyl, but paint does not cure brittleness. Press a thumbnail into a panel on the sunny side; if it cracks, the panel is finished."
+  },
+  {
+   "q": "Is the foam backing needed?",
+   "a": "Not everywhere. It matters on thin-walled older houses and on long flat walls."
+  },
+  {
+   "q": "Can the work be done one wall at a time?",
+   "a": "Yes, if the budget calls for it. The written scope sets the order, and the estimate says which walls come first, though new panels will not match old on the walls left for later."
+  }
+ ],
+ "derived": {},
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25024); 780 CMR Table 301.2(2); M.G.L. c. 142A; our project records."
+}

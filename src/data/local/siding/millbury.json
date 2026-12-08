@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "millbury",
+ "meta": "Vinyl siding in Millbury, MA: standard or foam-backed panel for 1950s and 1960s capes and ranches, fastened for a 118 mph design wind. HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Millbury houses, in standard or foam-backed panel, over drainable housewrap with taped seams. We are registered in Massachusetts as HIC #204634, and the written estimate is free.",
+ "housesHeading": "A town built around 1965",
+ "houses": [
+  "The Census puts the typical Millbury home at 1965, and the decade counts show why. Homes from the 1950s make up 11% of the town and homes from the 1960s another 15%, the largest post-war decade on the sheet. A cape or ranch of that age often has little insulation in its walls and can be on its second cladding already, aluminium or an early vinyl that has gone chalky and brittle.",
+  "Wind decides how the new wall is fastened. The state building code gives Millbury a design wind speed of 118 mph, and vinyl is a light material that depends entirely on its nailing hem and its locks. We compare the panel's published wind rating with that figure before ordering, then keep to the maker's nail spacing on every course, with extra care at gable ends and corners where gusts get a grip.",
+  "Vinyl also moves. One panel can grow or shrink by about a quarter inch between a January night and a July afternoon, so it is hung loose in its slots and never nailed tight."
+ ],
+ "materialHeading": "Foam-backed or standard panel",
+ "material": [
+  "On a mid-century wall the foam-backed panel earns its cost more readily than on a newer house, because the backer adds warmth to a wall that has little of its own and stiffens the panel against knocks. Standard panel remains a sound choice where the walls were insulated in a later renovation. Under either one goes the drainable wrap, flashing at each window and door, and kick-out flashing wherever a roof edge dies into a wall."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Plan on a building permit for a full siding job in Millbury. The town's building department makes the call, and we file the application as the contractor. State law also requires a written contract for any residential job over $1,000, with start and completion dates and a payment schedule.",
+ "nearbyHeading": "A full vinyl exterior in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Our vinyl job in Hudson, 17 miles northeast of Millbury, is a complete exterior in olive-green panel on a gambrel-roof house. The photographs show how courses, corners and window surrounds finish on a whole house."
+ },
+ "faqs": [
+  {"q": "Can vinyl go over the aluminium siding I have now?", "a": "We advise against it. Covering old siding hides whatever is wrong underneath and pushes the new wall out past the window and door casings. Taking the aluminium off lets us see the sheathing and wrap the house properly."},
+  {"q": "Does insulated vinyl take the place of wall insulation?", "a": "No. The foam backer helps and it stiffens the panel, but it is thin next to a filled wall cavity and it does not fill an empty one."},
+  {"q": "How do I get a price?", "a": "Call (508) 859-9880. We measure the house and write one scope that names the material and sets an agreed rate for hidden damage found once the old siding is off."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed., Table 301.2(2); M.G.L. c. 142A; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "dover",
+ "meta": "Exterior trim in Dover, MA: soffit, fascia, corner boards and casings rebuilt in PVC or primed wood, with snow load and ice dams in mind.",
+ "answer": "Maia Construction rebuilds the fascia, soffit, rake boards, corner boards and window casings on Dover houses. Where water collects we use cellular PVC; where the house calls for wood we use primed wood. Written estimates are free.",
+ "housesHeading": "Where winter hits the roof edge",
+ "houses": [
+  "Dover's building code figure for ground snow is 40 psf, with 35 psf for a flat roof, and that snow sits on a roof that sheds it unevenly. Meltwater runs down to the cold overhang and refreezes into an ice dam, and ice dams push water behind the fascia and up into the soffit. The first sign is usually paint blistering on the soffit or a dark line below the gutter.",
+  "The 1960s are the town's biggest decade, at 27% of homes, and houses of that period can carry a plain fascia and a flat plywood soffit. Trim like that fails where a gutter has been backing up, and a board that looks fine from the lawn can be soft under the gutter.",
+  "Lower down, corner boards and casings take splash and snow banked against the wall. The bottom foot of a board is the part that rots. A repair that stops one board short of the ground leaves the real damage in place."
+ ],
+ "materialHeading": "PVC and wood in the right places",
+ "material": [
+  "Cellular PVC goes where the board sits in water or touches the ground, and it can be painted for a color other than white. Wood remains the answer for a detail that has to match what is already there, primed on all sides. Soffit is vented to suit the attic."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Putting back like-for-like trim is often an ordinary repair, and Dover's building department says whether a permit applies. Changing the material or the profile can need one, and we file it.",
+ "nearbyHeading": "A porch and trim in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our trim photographs are from Worcester, 27 miles west of Dover. A Dutch Colonial lost its worn cedar shingles and gained a rebuilt front porch and white trim. It shows a porch and trim, not an eave."
+ },
+ "faqs": [
+  {
+   "q": "Do you need to take the gutter down?",
+   "a": "Yes. The gutter comes off while the fascia is replaced and goes back on the new board."
+  },
+  {
+   "q": "Can soffit vents be added later?",
+   "a": "When the soffit is replaced, yes. We size the vents to the attic."
+  },
+  {
+   "q": "Is PVC trim worth the extra over wood?",
+   "a": "At wet spots, yes, because it does not rot. For a decorative profile, wood may suit the house better."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); our project records."
+}

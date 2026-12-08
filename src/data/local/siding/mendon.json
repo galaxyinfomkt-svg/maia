@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "mendon",
+ "meta": "Vinyl siding in Mendon, MA: what a 1985-era house needs from a vinyl wall, insulated or standard panel, and wind. HIC #204634. Free written estimate.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding on Mendon houses over drainable housewrap, flashing every opening. The shop is in Charlton, 29 road miles off by Route 20 and Route 146. The estimate is free and written.",
+ "housesHeading": "Mendon's houses are mostly first-siding houses",
+ "houses": [
+  "The Census gives Mendon a typical build year of 1985, with 26% of homes from the 1980s and 20% from the 1990s. Those houses are mostly on their original siding. After about forty winters, vinyl of that age fades on the south wall, turns brittle at the edges and works loose where nails were set too snug.",
+  "The wall under the old siding is usually the easy part: sheathing on ordinary studs, flat, with no second layer hiding below. Where rot shows, it sits at predictable spots, such as the head of a window never flashed, or where a porch roof meets the wall with no kick-out.",
+  "Wind is the figure to check. Of Mendon's homes, 92% are single-family, and most stand free on their lots. The state code sets the design wind speed at 120 mph, and a gable end takes that head on. We compare the panel's published wind rating to that number and nail each course at the maker's spacing."
+ ],
+ "materialHeading": "Which vinyl for a Mendon house",
+ "material": [
+  "Walls built in the 1980s or later already hold some insulation, so the foam backer of insulated vinyl adds less warmth here than on a much older wall. What it adds is stiffness: the panel resists dents and lies flat along a long wall. A standard panel in a heavier gauge is a fair middle. Vinyl hangs loose in its slots, since a panel can change length by about a quarter inch between January and July."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Plan on a building permit for a siding job. The contractor should file it with Mendon's building department, and we do, with our HIC registration on the application. A written contract is needed for any residential job over $1,000. If the house was built before 1978, ask in writing how painted trim will be handled under the federal lead-safe rules.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not yet photographed a Mendon job for the site. The nearest vinyl project with pictures is 20 miles north in Hudson: a gambrel-roof home clad in olive-green vinyl, weather-tight and cleanly finished at the corners and openings."
+ },
+ "faqs": [
+  {
+   "q": "My vinyl is only faded. Can it be painted?",
+   "a": "Yes, with the right paint, but paint will not cure brittleness. On a cold day, press a thumbnail into a sunny-side panel. A crack means the vinyl is finished."
+  },
+  {
+   "q": "Is insulated vinyl worth it on a house built in the 1980s?",
+   "a": "It helps less than on an older wall, since there is already some insulation. It does make a stiffer, flatter panel, which is the better reason to choose it."
+  },
+  {
+   "q": "Do you remove the old siding?",
+   "a": "Yes. Old panels come off, beds and walkways stay covered, and a magnet sweep for nails closes the day."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25024); 780 CMR 10th ed., Table 301.2(2); M.G.L. c. 142A; EPA RRP rule, 40 CFR 745; our project records."
+}

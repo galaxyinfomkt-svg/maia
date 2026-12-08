@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "rutland",
+ "meta": "Siding repair in Rutland, MA: cracked vinyl, loose courses, leaks and storm damage, traced to the cause and patched to match. Call (508) 859-9880.",
+ "answer": "Maia Construction repairs cracked, loose and storm-damaged siding in Rutland, and tracks down the source of a leak before closing up the wall. Our Charlton shop is about 37 minutes away with no traffic, and a repair estimate costs nothing.",
+ "housesHeading": "Frost, thaw and the high ground",
+ "houses": [
+  "Rutland's long freeze is hard on siding. The 1991-2020 record for the town centre averages 143 frost nights a year, in a range from 125 to 162, and on about 7 nights the air drops to zero or below. Vinyl turns brittle in that cold; a hockey puck, a ladder rung or a slab of roof ice can crack a panel that would have bent in June.",
+  "Water works more slowly. About 49 inches of precipitation fall in an average year, part of it as snow that lies against the bottom courses and refreezes each night. A stain on an inside wall often traces to flashing several feet from where it shows, such as a missing kick-out at a roof edge, so the search starts above and beside the mark.",
+  "After a windstorm we walk the whole elevation, beyond the panel that fell. A course that has unlocked but stayed on the wall will let the next gust in."
+ ],
+ "materialHeading": "Making the patch match",
+ "material": [
+  "Sun-faded vinyl will never match a fresh panel from the supplier, and older profiles are often discontinued. The workable answer is to borrow: weathered panels come off a hidden wall, behind a deck or on the side facing the woods, to fill the visible gap, while the new stock goes where nobody compares it. Painted wood and fiber cement blend in once the repaired wall is repainted."
+ ],
+ "permitHeading": "Small repairs, insurance and rot",
+ "permit": "Routine patching is ordinarily exempt from a building permit, though a bigger repair may not be; the town's building department decides. For an insurance claim we photograph the damage before, during and after. If rot has spread past the patch, we will say so plainly and explain why replacement would be the better spend.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A panel cracked in the cold. Can one piece be swapped?", "a": "Usually, yes. The courses above are unlocked with a zip tool, the broken piece comes out, and a matched panel locks back into place."},
+  {"q": "Ice slid off the roof and tore the siding. What should we look at?", "a": "Check the gutter and fascia above the damage and the bottom courses where the ice landed. Text photos to (508) 859-9880 and we will tell you what we see."},
+  {"q": "Why does water get in behind siding that looks intact?", "a": "Siding sheds most rain but never all of it. If the wrap or the flashing behind it fails, water runs down inside the wall without any panel looking damaged."}
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages; 780 CMR."
+}

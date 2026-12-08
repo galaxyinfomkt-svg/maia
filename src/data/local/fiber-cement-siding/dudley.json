@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "dudley",
+ "meta": "Fiber cement siding in Dudley, MA: James Hardie plank installed to the maker's spec, with walls checked for flatness first. Free written estimate.",
+ "answer": "Maia Construction installs fiber-cement siding in Dudley, including James Hardie plank, to the manufacturer's written instructions. The board passes for painted wood from the street, will not rot and will not burn. It is also heavy and unforgiving of a wavy wall, so the framing is checked before the first course is hung.",
+ "housesHeading": "A long-term material for a town of owners",
+ "houses": [
+  "Fiber cement takes more labor to install than vinyl, so it suits people who plan to stay. Census figures show 73% of Dudley's homes are owner-occupied, and the median value of an owner-occupied home is $392,600.",
+  "The typical Dudley home was built in 1967, and 24% of the stock predates 1940. Age matters because fiber cement is rigid. Vinyl drapes over a wall that has bowed. A cement board bridges the hollow and shows it, and low morning or evening sun turns every dip into a shadow. Before ordering, we sight down each wall and plan where the surface has to be brought back into plane.",
+  "The other rules are about water. Boards stay clear of roofs, decks and the ground by the distances the manufacturer gives. Every butt joint gets flashing behind it and a small gap, and every cut edge is sealed before the board goes up. Nails are blind wherever the profile permits, and saw dust is controlled at the cut."
+ ],
+ "materialHeading": "Factory color or primed board",
+ "material": [
+  "There are two ways to buy HardiePlank: finished at the factory under the ColorPlus name, or primed and painted after it is on the wall. Factory finish gives an even coat on every board. Primed board gives any color you like. The manufacturer's warranty depends on installation to its specification, which is why the clearances and joint details above are not optional."
+ ],
+ "permitHeading": "Permit and what comes off first",
+ "permit": "Fiber cement going onto an existing house means the old siding comes off, and that is building-permit work filed with the town. If the old layer is asbestos-cement shingle, MassDEP rules govern its removal and disposal. Painted wood on a house built before 1978 brings in the federal lead-safe rule.",
+ "nearbyHeading": "HardiePlank on a carriage house in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "It is 28 miles northeast of Dudley. A new carriage house was sided in HardiePlank fiber cement. The building was new, so the photos do not show an older wall being trued first."
+ },
+ "faqs": [
+  {"q": "Will the weight of fiber cement strain an older Dudley frame?", "a": "No. A sound framed wall carries it. The weight matters for handling and fastening, so the boards are nailed the way the maker specifies."},
+  {"q": "Does the paint on fiber cement last?", "a": "Longer than on wood clapboard as a rule, since cement board stays nearly the same size wet or dry and the film is not stretched. Exposure and the finish chosen set the interval, so we do not put a number of years on it."},
+  {"q": "Can fiber cement go over my existing siding?", "a": "We do not recommend it. The board needs a flat, solid base and correct clearances at windows, and old siding underneath gives neither."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25034, B25035, median value); 310 CMR 7.15; EPA Renovation, Repair and Painting Rule; our project records. Building department not named: the town's website could not be opened on 2026-12-08."
+}

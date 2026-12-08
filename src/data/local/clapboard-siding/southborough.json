@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "southborough",
+ "meta": "Clapboard siding in Southborough, MA: wood, fiber cement or vinyl lap on a town with 770 inventoried buildings, corner boards and casings repaired first.",
+ "answer": "Maia Construction installs clapboard profile siding in Southborough in primed wood, fiber cement or vinyl, and repairs the corner boards, casings and water table before any board goes on.",
+ "housesHeading": "770 inventoried buildings, and the trim that dates them",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 770 buildings in Southborough: 391 dated to the 1800s, 20 earlier than 1800, and the oldest recorded at 1710. The style recorded most often is Greek Revival, 107 of them, ahead of Colonial Revival at 90. These are clapboard houses, and what makes them read as old is mostly the trim around the boards.",
+  "Clapboard is a profile, not a material. It can be primed pine or cedar, fiber cement lap or vinyl clapboard. Whichever you pick, corner boards, casings and the water table are repaired first, not wrapped in aluminum. Old aluminum wrap hides rot.",
+  "On a partial wall, the exposure of the new boards is matched to the old, and the courses are laid out to meet window heads evenly. A mismatch of a fraction of an inch shows from the road."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Primed wood is the original look and needs repainting on a cycle; wood boards are back-primed before they go up. Fiber cement lap gives the painted-wood line in a board that does not rot. Vinyl clapboard is the lightest-maintenance choice and gives up some of the shadow line. The right answer depends on how closely the house has to match its neighbors in the village and on the budget for repainting."
+ ],
+ "permitHeading": "Historic rules and the permit",
+ "permit": "The state's list for Southborough shows no local historic districts. It does show four National Register districts, including the Southborough Center Historic District. A National Register listing by itself does not restrict what a private owner does with private money; only a local district does. The town's building department decides on the permit.",
+ "nearbyHeading": "Siding and trim on a nearby job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The photographed job that lists clapboard among its work is in Woburn, 22 miles northeast. It is a ranch, so it shows new vinyl siding and shop-built PVC trim, not a nineteenth-century house, and does not show a period clapboard repair."
+ },
+ "faqs": [
+  {
+   "q": "Do you match clapboard exposure on a partial wall?",
+   "a": "Yes, and we lay the courses out to meet window heads evenly."
+  },
+  {
+   "q": "Should old trim be replaced or wrapped?",
+   "a": "Repaired first. Wrapping hides whatever is wrong underneath."
+  },
+  {
+   "q": "Does my old house need approval?",
+   "a": "Not from a local commission, since the town lists none. The building department decides on the permit."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; our project records."
+}

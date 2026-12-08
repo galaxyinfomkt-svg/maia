@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "holden",
+ "meta": "Door replacement in Holden, MA: fiberglass and steel entries, sliding and French patio doors and storm doors, set over a sill pan and fixed to the framing.",
+ "answer": "Maia Construction replaces entry, patio and storm doors in Holden, and each job starts at the rough opening: a pan flashed beneath the threshold, the jamb anchored into solid framing and extra-long screws at the hinge side. The drive from our Charlton shop is about 22 road miles, roughly 38 minutes via Route 20, I-290 and Salisbury Street.",
+ "housesHeading": "Entries that get used every day",
+ "houses": [
+  "Owners live in 85 percent of Holden's homes, and the front entry is the part of a house its owner touches most. A door that binds, leaks air or scrapes the floor is usually telling you about its frame: a sill that was never flashed, a threshold sitting at the wrong height, or studs that have shifted over the years.",
+  "The Census counts 294 single-family attached homes in town, such as townhouses and duplex halves. Their entries often sit side by side under one roofline, so a new door has to line up with its neighbor in height and trim, and an association may set the style or color.",
+  "Patio doors fail in their own way. A slider that grinds usually has worn rollers or a sagging sill, and water staining the floor inside points to a missing pan under the track. Replacing the unit means fixing that sill first."
+ ],
+ "materialHeading": "Fiberglass, steel and storm doors",
+ "material": [
+  "Fiberglass keeps its shape from January cold to August humidity and shrugs off dents and rust, so it suits an entry with no roof over it. An insulated steel slab makes sense where a porch keeps the weather off. Pella sliders show up in our project photos, and one Google review names a ProVia storm door we fitted. On an exposed entry a storm door also takes the first hit from wind."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Holden's building department settles whether a given door job needs a permit. Making an opening wider or narrower touches the structure, and any permit the town asks for is filed by us. State law requires a written contract on jobs above $1,000, listing start and finish dates, the payment schedule and our HIC registration, #204634.",
+ "nearbyHeading": "Entry and patio doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Norfolk lies about 32 miles southeast. On that job an old slider came out for a new patio door, and a fiberglass front door with sidelights went in, insulated and cased all around. Between them it covers both kinds of door described here."
+ },
+ "faqs": [
+  {
+   "q": "Cold air comes in under my door. Do I need a new one?",
+   "a": "Not always. A worn sweep or a threshold at the wrong height can be corrected. If the slab is warped or the frame racked, replacement is the lasting fix."
+  },
+  {
+   "q": "Will my house be left open while you work?",
+   "a": "No. We do not leave an opening unsecured overnight."
+  },
+  {
+   "q": "Can sidelights be added to my existing entry?",
+   "a": "That means widening the opening and changing the header, which the town's building department will want to review. It is priced after the framing has been checked."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); M.G.L. c. 142A; Google reviews; our project records."
+}

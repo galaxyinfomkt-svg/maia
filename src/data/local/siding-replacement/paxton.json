@@ -1,0 +1,30 @@
+{
+ "service": "siding-replacement",
+ "city": "paxton",
+ "meta": "Siding replacement in Paxton, MA: full tear-off to the sheathing, old layers and cement shingles dealt with, hidden damage priced at an agreed rate.",
+ "answer": "Maia Construction strips and re-sides houses in Paxton, taking every old layer off down to the sheathing before anything new goes on. Close to four in ten homes in town date from the 1950s and 1960s, an age at which the first siding is worn out and a second may be hiding it.",
+ "housesHeading": "What a 1950s or 1960s wall can be hiding",
+ "houses": [
+  "The Census dates 18 percent of Paxton's homes to the 1950s and 21 percent to the 1960s, 39 percent between them, and 67 percent of the town was standing before 1980. A house of that age has often been re-sided once already, and the common shortcut was to fasten the new material over the old. Stripping a wall here can turn up aluminum over wood clapboard, or vinyl over a gray cement shingle, sometimes two layers deep.",
+  "Asbestos-cement siding turns up under later cladding on mid-century houses, and MassDEP regulates how it is removed and disposed of. If a test hole shows it, that removal is planned and priced as its own line before the job is scheduled. Paint is the other regulated item: disturbing painted surfaces on a home built before 1978 comes under the federal lead-safe rule, so ask in writing how it will be handled.",
+  "Once the wall is bare, the sheathing, sills and band joists are checked board by board. Soft wood is cut out and replaced, photographed, and billed at the rate agreed in the contract. Then come drainable housewrap, flashing at each opening, and the new cladding."
+ ],
+ "materialHeading": "Deciding when to stop patching",
+ "material": [
+  "A first siding has reached the end when vinyl has gone brittle and cracks at a touch, when aluminum is dented and chalky, or when painted wood will no longer hold a fresh coat. Laying another skin over it is rarely something we recommend: it buries whatever is wet and pushes the wall out past the window casings."
+ ],
+ "permitHeading": "Permit and deposit",
+ "permit": "Expect a whole-house tear-off to need a building permit from the town's building department, which we file. Massachusetts law caps the deposit at one-third of the contract price, or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "A tear-off 7 miles away in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "On a Dutch Colonial in Worcester, 7 miles southeast of Paxton, worn cedar shingles came off and blue-gray vinyl went on. It was a cedar tear-off, so it does not show the layered aluminum or cement-shingle walls described above."
+ },
+ "faqs": [
+  {"q": "Can we stay in the house during a tear-off?", "a": "Yes. The work is outside. Each wall spends a short while wrapped but unsided, and the housewrap keeps the weather out."},
+  {"q": "How can I tell if there is a second layer under my siding?", "a": "Look where the siding meets a window or door casing. If the casing sits flush with the siding or behind it, something has been added on top. We confirm by removing one piece in a spot that does not show."},
+  {"q": "Can you replace only the worst walls this year?", "a": "We can. The scope then states exactly which walls are included and how the corners meet the walls left for later."}
+ ],
+ "derived": {"39": "18+21"},
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15 (MassDEP); EPA Renovation, Repair and Painting Rule; M.G.L. c. 142A; our project records."
+}

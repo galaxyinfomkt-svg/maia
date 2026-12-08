@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "blackstone",
+ "meta": "Vinyl siding in Blackstone, MA, 23 miles from our Charlton shop. How a 1967-era house takes a vinyl wall, insulated or standard. HIC #204634.",
+ "answer": "Blackstone is about 23 miles east of the Maia Construction shop in Charlton, 34 by road along Route 146 and Route 20. Our crew hangs insulated and standard vinyl on a wall prepared first, and you get the estimate in writing at no charge.",
+ "housesHeading": "A 1967 house and the vinyl it carries",
+ "houses": [
+  "The Census puts the typical Blackstone home at 1967, and 17% of the town's homes date from the 1960s. A house from that decade can already have been re-sided once, which means the question on many walls is what the second skin should be and how it is hung.",
+  "Hanging is the part that decides how long vinyl lasts. Heat and cold stretch and shrink vinyl, by about a quarter inch across one panel from a January night to a July afternoon. For that reason each nail sits centered in its slot and is left a hair proud. Panels nailed tight buckle, and old vinyl that has gone brittle will crack the first time someone tries to pull it.",
+  "Houses of the 1960s tend to have long, plain walls with few breaks, and a long plain wall is where a tight-nailed panel shows its ripple first. We also look at every opening and every place a roofline meets a wall, because that is where a missing kick-out flashing sends water down behind the panels."
+ ],
+ "materialHeading": "Insulated or standard vinyl on an older wall",
+ "material": [
+  "An insulated panel has foam glued behind it, so it is stiffer on the wall and takes the chill off it. The gain is largest on an older wall that has little insulation behind it, and a wall built in the 1960s is often in that group. Standard vinyl is the sensible choice when the walls are already well filled or when the plan is to keep the budget on windows and trim. We price both on the written estimate so the difference is a line you can read."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Whether a given job needs a permit is Blackstone's building department to decide, and the application goes in under our name, with our HIC registration on it. Massachusetts requires a written contract on any residential job over $1,000, listing start and completion dates, the payment schedule and the contractor's HIC number, with the deposit capped at one-third of the price unless special-order materials cost more.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "No Blackstone vinyl job is on our photo list yet. Closest on file is Framingham, 19 miles north: a Cape in navy-blue vinyl."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if my old vinyl is finished?",
+   "a": "Push a fingernail into a sun-facing panel when it is cold out. A crack means the plastic has aged out, and patching it will not hold."
+  },
+  {
+   "q": "Is insulated vinyl worth it on my house?",
+   "a": "The gain is biggest where the wall has thin insulation. It is a separate line on our quote, so the extra cost is visible."
+  },
+  {
+   "q": "Do you cover the trim when you re-side?",
+   "a": "Yes. Corner boards, casings and the drip edge are part of the written scope, because new panels on old trim defeat the point."
+  }
+ ],
+ "sources": "US Census ACS 2020-24; 780 CMR Table 301.2(2); our project records."
+}

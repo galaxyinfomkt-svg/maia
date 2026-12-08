@@ -1,0 +1,38 @@
+{
+ "meta": "Exterior trim in Westborough, MA: fascia, soffit, corner boards and sills, built to survive 136 frost nights a year. HIC #204634.",
+ "answer": "Exterior trim covers the fascia, soffit, corner boards, casings and sills where most exterior rot starts. Maia Construction rebuilds trim in Westborough, MA using cellular PVC where water sits and wood where the house calls for it.",
+ "housesHeading": "136 frost nights a year",
+ "houses": [
+  "NOAA's 1991 to 2020 averages count roughly 136 frost nights a year in Westborough, plus 29 days that never climb past freezing. Trim suffers from that cycle more than siding, because water sits in its joints, turns to ice and opens the joint a little further every winter.",
+  "The town also receives about 48 inches of precipitation a year. Water settles in low spots: the foot of a corner board, a sill that keeps a puddle, fascia behind a gutter that spills. Every sill we set slopes out and away from the wall, and joints that would hold water are sealed.",
+  "Ice dams are the other winter problem. They push meltwater up under the roofing edge and into the fascia and soffit, and the damage shows up months later as soft wood and peeling paint. When we rebuild a fascia, we look at the soffit venting and the attic ventilation it serves."
+ ],
+ "materialHeading": "PVC or wood",
+ "material": [
+  "We reach for cellular PVC at wet spots: sills, the base of a column, and fascia along a gutter. It cannot rot and will take paint. Where a profile is beyond what PVC mills, wood is the answer, and we cut special profiles on site to match old trim or fit an odd opening. Soffit venting is sized to the attic behind it so the new trim is not asked to hide a ventilation problem."
+ ],
+ "permitHeading": "Permit and paint",
+ "permit": "A few boards may not need a permit, while a rebuild around a porch or roof edge can; the building department makes the call and we file when it does. Old paint matters here: on a pre-1978 house, scraping and cutting painted trim brings in the EPA's lead-safe rules, and the plan for them belongs in writing.",
+ "nearbyHeading": "Trim work you can look at",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "No Westborough trim job is on our site yet. The closest with pictures is in Worcester, 10 miles west: a Dutch Colonial with a rebuilt front porch and fresh white trim."
+ },
+ "faqs": [
+  {
+   "q": "Why does my fascia keep rotting?",
+   "a": "Most often water from a spilling gutter or an ice dam sits behind it. We repair the water path along with the board."
+  },
+  {
+   "q": "Can you match old trim profiles?",
+   "a": "Yes. We match them from what is on the house or cut a custom profile on site."
+  },
+  {
+   "q": "Is PVC trim painted?",
+   "a": "It can be left as is or painted with an exterior paint rated for PVC. We agree the finish in the written scope."
+  }
+ ],
+ "service": "exterior-trim",
+ "city": "westborough",
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; M.G.L. c. 142A; our project records."
+}

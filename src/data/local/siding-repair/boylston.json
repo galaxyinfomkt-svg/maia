@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "boylston",
+ "meta": "Siding repair in Boylston, MA: loose panels, storm damage and matching old vinyl. We find the cause first and tell you when replacement is cheaper.",
+ "answer": "For a cracked, loose or stained wall in Boylston, we find the cause first and then replace only what has failed. Matching panels are borrowed from a hidden side of the house, and we say plainly when the damage has gone far enough that replacement is the better spend.",
+ "housesHeading": "Wind, storms and the panels that let go",
+ "houses": [
+  "The state building code gives Boylston a design wind speed of 117 mph. A house on an open lot takes that wind on its gable ends and eaves, and a panel that was nailed tight or has gone brittle is the first to lift. A loose panel is a repair, but a pattern of loose panels on one elevation points to a fastening or age problem across the whole wall.",
+  "A brown mark on an interior wall frequently traces to flashing that failed some distance away. We follow the water to where it gets in before replacing anything, since fresh siding over a leak only hides the next stain. Under a window, at a roof-to-wall joint or around a vent are the usual places to look.",
+  "Storm damage also comes with paperwork. We photograph the damage before touching it, which helps if you are making an insurance claim, and we keep the photographs with the estimate."
+ ],
+ "materialHeading": "Matching old vinyl",
+ "material": [
+  "Sun-faded siding will not match new stock. The honest fix is to lift sound panels from a side nobody sees, such as the wall behind a shed, and hang the new ones there. When the profile has been discontinued, as happens with older vinyl, that borrowed-panel approach is often the only way to get a close match."
+ ],
+ "permitHeading": "When a repair needs a permit",
+ "permit": "A few panels swapped is often exempt from a permit; a whole wall is not, and the town draws that line. If you are unsure, ask first. Where a pre-1978 house has painted surfaces that get disturbed, EPA lead-safe rules come into it, so get the handling plan in writing.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you fix one panel without redoing the wall?",
+   "a": "Yes, if the surrounding vinyl is sound. If the wall is brittle, new panels will crack the old ones as they go in, and we will say so."
+  },
+  {
+   "q": "There is a water mark on my ceiling. Is the siding to blame?",
+   "a": "Sometimes it is flashing higher up, not the panels. We find the entry point first."
+  },
+  {
+   "q": "Will repaired siding match the rest?",
+   "a": "New stock rarely matches faded panels exactly, so we borrow panels from a hidden side and place the new ones out of view."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); mass.gov licensing chart; EPA RRP rule (40 CFR 745)."
+}

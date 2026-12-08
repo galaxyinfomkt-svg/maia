@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "medway",
+ "meta": "Siding replacement in Medway, MA: when a tear-off beats a patch, what older Medway walls can hide, and how sheathing repairs are priced in writing.",
+ "answer": "A siding replacement in Medway means stripping every layer to the sheathing, repairing what shows, and cladding the wall again over fresh wrap. We also tell you when a repair would do, because the cheaper job is sometimes the right one.",
+ "housesHeading": "The older third of the town",
+ "houses": [
+  "The Census dates 19% of Medway homes to before 1940 and 32% to before 1960. On those houses a wall can carry a history: original wood, a later layer of shingle or aluminum, and then vinyl, each fastened over the one before.",
+  "That is the reason a tear-off quote carries a plan for what is hidden. When the layers are off, the sheathing is read board by board, and sills, band joists and corners are probed. Anything soft is photographed and fixed at the rate set in the written scope.",
+  "Laying panels over a tired wall hides these problems for a year or two and leaves the wall with no way to drain. We would recommend it only on a wall we have already opened and found sound."
+ ],
+ "materialHeading": "After the tear-off, a fresh start",
+ "material": [
+  "With the wall bare, drainable wrap goes on with taped seams and flashing at each window, door and roof meeting a wall. The choice of cladding then follows: vinyl, fiber cement, clapboard or cedar shingle, each described on its own page. We keep that decision apart from the sheathing work so that neither pushes the other."
+ ],
+ "permitHeading": "Permit, lead and asbestos",
+ "permit": "A full replacement generally needs a building permit, and we file it with the town's building department. For a house built before 1978, ask us how painted surfaces will be treated; federal lead-safe rules attach to them. Mid-century walls may hide asbestos-cement shingles, which MassDEP regulates, and if any appear the job pauses until disposal is sorted out.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "A split-level in Natick, 10 miles north of Medway, had its siding torn off and replaced with grey vinyl above the existing brick base. The photos show that finished wall, black shutters and white trim included, but not the sheathing beneath."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "Seldom. The sheathing has to be seen first."
+  },
+  {
+   "q": "What if the sheathing is rotten?",
+   "a": "You get photographs, and the repair is billed at the rate already in your scope."
+  },
+  {
+   "q": "Is the house usable during the work?",
+   "a": "Yes. The crew works outside and we clear nails and debris as we go."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP rule; M.G.L. c. 142A; our project records."
+}

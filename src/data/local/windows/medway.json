@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "medway",
+ "meta": "Window replacement in Medway, MA: gas, oil or electric heat, Mass Save terms for 2026, insert or full-frame, and lead rules. Free written estimate.",
+ "answer": "Each Medway window gets its own measurements and a flashed pan under the sill. The state of the frame picks insert or full frame, and the wall's compass direction picks the glass.",
+ "housesHeading": "Gas, oil and what the glass is worth",
+ "houses": [
+  "Of Medway's 4,744 occupied homes, utility gas heats 2,283 and oil heats 1,777, while electricity heats 479. Oil is the dearest of those to burn, so heat leaking through old glass costs the most in the oil-heated houses, and better glass pays back faster there.",
+  "A gas-heated house is usually well served by double-pane glass with a low-e coating, if the air sealing around it is careful. Triple pane deserves a price on the coldest, north-facing wall. Each wall is decided separately, and we confirm bedroom egress before ordering.",
+  "Windows from the 1980s may have sealed units that have started to fog, and houses older than that can have frames that have racked."
+ ],
+ "materialHeading": "Insert or full-frame replacement",
+ "material": [
+  "Where the existing frame holds up, the unit drops in as an insert and the inside casing stays. A rotten sill or racked frame sends the job to a full-frame replacement. In both, the opening gets a pan and foam seal, and any pockets left by old sash weights are filled with insulation."
+ ],
+ "permitHeading": "Rebates, energy code and permit",
+ "permit": "Both electricity and gas in Medway come from Eversource, a sponsor of Mass Save. This year the program pays $75 a window, but only for ENERGY STAR Most Efficient models that replace single-pane windows counted beforehand in a Home Energy Assessment; masssave.com has the current terms. Federal credit ended with work done in 2025. Medway adopted the stretch energy code in 2011, and window replacement generally needs a building permit, which we file. Disturbing paint on a house built before 1978 triggers federal lead-safe rules.",
+ "nearbyHeading": "Window work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window job on our site closest to Medway is a Woburn ranch, 26 miles northeast, with replacement windows, a bay window and curved PVC trim."
+ },
+ "faqs": [
+  {
+   "q": "Should the energy assessment come before the order?",
+   "a": "For the Mass Save amount, yes, since the old single-pane windows must be counted first."
+  },
+  {
+   "q": "Can I keep my interior trim?",
+   "a": "Often, with an insert, if the frame is sound."
+  },
+  {
+   "q": "Does a new window need to meet egress?",
+   "a": "In a bedroom, yes. We check before ordering."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER stretch code adoption list; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "maynard",
+ "meta": "Siding repair in Maynard, MA: cracked, loose and storm-damaged panels, tracing leaks, matching faded colour. Free written estimate from Maia Construction.",
+ "answer": "For Maynard houses we handle siding repair: panels that crack, hang loose or have a hole, wind and storm damage, and walls that leak into the house. Finding the water comes first. Matching stock is taken from a wall that is out of sight, and photographs support an insurance claim.",
+ "housesHeading": "Freeze, thaw and wind",
+ "houses": [
+  "In Maynard the 1991-2020 NOAA record shows 137 nights of frost in a typical year and 28 days when the temperature stays below freezing all day. Vinyl that has aged through that many winters can crack under a ladder foot, a shovel or a chunk of ice. Another 5 nights a year reach zero Fahrenheit or colder, and the brittlest panels go then.",
+  "Gusts lift the lower edge of a course. The code figure for design wind in Maynard is 118 mph, and wind that strong gets under any panel whose lock has let go. Such a panel was often pinned too tightly, or knocked out of place by an earlier repair, and re-hanging it may be all it needs.",
+  "A damp patch indoors seldom lies directly below the fault. The water may come in above a window two feet over, past a flashing that was never fitted, or at the line where a roof meets the wall, so we follow it upstream before pricing a thing."
+ ],
+ "materialHeading": "Matching old siding to new",
+ "material": [
+  "A new panel set beside sun-faded vinyl will always show. The workaround is a swap: take a matching panel from the back of the house, use it in the visible spot, and put the new one where no one looks. A profile that has gone out of production gets the nearest substitute, shown to you before it is ordered, with a frank note on how it will read. Where rot has spread beyond a patch, replacement is the better use of money, and the estimate will say so."
+ ],
+ "permitHeading": "Repair permits and claims",
+ "permit": "A small, ordinary repair may need no permit, which the town's building department decides. For storm damage that goes to your insurer, we take pictures of the panels and the wall under them before any work starts, and the written scope is set out so a claim can use it. Disturbing paint on siding from a house built before 1978 triggers the federal lead-safe rules.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one panel be swapped?",
+   "a": "Yes, if the profile is still sold and its neighbours are not brittle. The course above is unlocked, the panel replaced and the course snapped back."
+  },
+  {
+   "q": "Why does my siding rattle in the wind?",
+   "a": "A panel has come unlocked along its lower edge, or its nails have worked loose. It is re-hung so that it holds and can still move."
+  },
+  {
+   "q": "Is there a repair job photographed near Maynard?",
+   "a": "Not yet. Our nearest siding work with pictures is in Hudson."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR Table 301.2(2); EPA RRP rule; our project records."
+}

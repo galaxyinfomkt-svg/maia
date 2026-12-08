@@ -1,0 +1,29 @@
+{
+ "service": "siding-replacement",
+ "city": "framingham",
+ "meta": "Whole-house siding replacement in Framingham, MA. Tear-off to sheathing, asbestos and lead questions answered up front, new wrap and flashing.",
+ "answer": "Maia Construction replaces the siding on Framingham houses from the sheathing out: full tear-off, repairs, new housewrap and flashing, then vinyl, fiber cement, cedar or clapboard. We have finished replacements in Framingham and in Natick next door.",
+ "housesHeading": "What is under a 1966 house",
+ "houses": [
+  "The typical Framingham home dates from 1966 by the Census, and 73% of the city's 27,918 homes were built before 1980. That places most of them in the years when two materials were common: asbestos-cement shingle as siding, and lead in exterior paint. Removal of asbestos-cement siding is regulated by MassDEP. Lead-safe work rules are federal and apply to houses from before 1978. A serious estimate tells you which of the two the bidder expects to meet and how each is handled and disposed of.",
+  "Under the siding, a house of this period is usually sheathed in boards or early plywood, with building paper or nothing at all as the water barrier. When we strip it, the common finds are rot at the lower corners of windows, at the ends of the garage header, and along the bottom of the wall where a planting bed was built up against the siding.",
+  "Overhangs are the other place to look. Ranches and split-levels have wide, low soffits, and decades of roof-edge leaks show there first. If the soffit and fascia are failing, that work belongs in the same job."
+ ],
+ "materialHeading": "Deciding what to put back",
+ "material": [
+  "The wall system, meaning wrap and flashing, is not optional and is the same under any siding. The siding is a choice between cost and look: vinyl at the low end, fiber cement and wood above it. The trim is where a replacement either looks finished or looks cheap, so ask what happens at the corners, the windows and the eaves, and get it written into the scope."
+ ],
+ "permitHeading": "Permit and contract terms",
+ "permit": "The permit is applied for on Framingham's OpenGov portal. The contract must be in writing with dates and a payment schedule, and under M.G.L. c. 142A the deposit may not exceed one-third of the price unless special-order materials cost more.",
+ "nearbyHeading": "Two replacements you can see",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Framingham itself, a brown Cape was stripped and re-clad in navy vinyl and its porch rebuilt. Four miles east in Natick, a split-level was torn off and re-sided in grey vinyl above its original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {"q": "Can new siding go over asbestos shingles to avoid removal?", "a": "It has been done on many houses, and we do not recommend it. Nailing through the old shingles breaks them, and the wall behind stays uninspected. Removal done under the state's rules settles the question for good."},
+  {"q": "Our split-level has brick on the lower level. Does that stay?", "a": "Yes. On the Natick job the brick stayed and the new siding starts above it, with flashing at the joint."},
+  {"q": "Can insulation be added while the siding is off?", "a": "Yes, and it is the cheapest moment to arrange it. An insulated vinyl panel is the option that comes with the siding itself. Blown-in wall insulation is a separate trade, so raise it before the job is scheduled."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP rule; M.G.L. c. 142A; City of Framingham Inspectional Services; our project records."
+}

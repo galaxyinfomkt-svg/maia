@@ -1,0 +1,39 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "upton",
+ "meta": "Cedar shingle siding in Upton, MA: new walls, repairs and weaving in single shingles on old houses. Hand-coursed with stainless nails. Free estimate.",
+ "answer": "We hand-course red or white cedar shingles for Upton houses, and we also weave single shingles into an existing wall. Each shingle gets two stainless or hot-dipped nails, and the backs are given room to dry.",
+ "housesHeading": "Old shingle walls on Upton's earliest houses",
+ "houses": [
+  "Upton's inventory of historic buildings includes 38 dated before 1800, and the oldest recorded date is 1723. Houses that old were often shingled early and re-shingled many times since. If you own one, the wall in front of you may be several generations of work, with newer shingles beside older ones and a few runs that do not belong.",
+  "A wall like that does not always need to be stripped. Where the cedar is sound, damaged shingles can be woven in one at a time. New cedar looks lighter than weathered cedar for a season or two, then settles toward the same tone. If the wall is badly worn, a full re-course gives a clean start, and we show you the choice with photographs.",
+  "A shingle wall needs to dry from behind. Upton gets 49 inches of precipitation in an average year, and a wall that holds moisture on the back of the shingle will rot from the inside. We hang a rainscreen or breathable underlayment behind new cedar, and keep the first course clear of grade."
+ ],
+ "materialHeading": "Red cedar, white cedar and the finish",
+ "material": [
+  "Red cedar weathers from honey to silver-grey. White cedar is lighter and weathers to a softer grey. Either can be left natural or bought pre-finished. Joints are offset at least an inch and a half from the course below. Plain steel nails rust and streak the wall, which is why only stainless or hot-dipped ones go in."
+ ],
+ "permitHeading": "Permit and old walls",
+ "permit": "A re-shingled wall is a building-permit job for the Town of Upton's building department, and we file for it as the contractor. A repair of a few shingles may not need one. For a house built before 1978, old paint under the shingles can be subject to federal lead-safe rules, so ask in writing how it will be handled.",
+ "nearbyHeading": "Cedar work to look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "We have not yet photographed an Upton shingle job. The nearest cedar work is hand-coursed western red cedar on a gambrel-roofed addition in Reading, 35 miles northeast, with white trim and corner boards. It shows new shingle work rather than an old wall brought back."
+ },
+ "faqs": [
+  {
+   "q": "Can you add a few shingles to a weathered wall?",
+   "a": "Yes. Single shingles can be woven in. The new ones start lighter and blend as they age."
+  },
+  {
+   "q": "Should cedar be stained or left natural?",
+   "a": "Both work. Natural weathers to grey. Stain keeps the colour but needs recoating."
+  },
+  {
+   "q": "Why stainless nails?",
+   "a": "Plain steel rusts and stains the wall. Stainless and hot-dipped stay clean."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS 1991-2020 averages; EPA RRP rule, 40 CFR 745; our project records.",
+ "derived": {}
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "northborough",
+ "meta": "Vinyl siding in Northborough, MA: what a 1980 typical house needs from a vinyl wall, and how we hang it. HIC #204634. Written estimate at no charge.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding on Northborough houses, with a drainable housewrap behind it and flashing at every opening. The Census puts the typical home here at 1980, so the wall behind the panels is usually plywood or board sheathing on regular studs. The written estimate costs nothing.",
+ "housesHeading": "A 1980 house wears its first vinyl",
+ "houses": [
+  "The Census gives Northborough a typical year built of 1980, and 18% of its 6,108 homes date from the 1980s alone. A house of that age was often finished in vinyl or aluminium, and many carry that first skin still. After four decades of sun, the south and west walls show it: colour drained to chalk, panels bowed, ends cracked.",
+  "Behind a 1980s panel the wall is normally sheathed and framed square, which is the easy kind of job. The usual trouble is at the openings. We tape the seams of a drainable housewrap and flash every head, sill and roof-to-wall joint.",
+  "Roughly two-thirds of the town's homes predate the 1990s, so many original panels are old enough to have gone brittle. Pressing a thumbnail into a cold, sun-facing panel tells you quickly whether the vinyl still flexes."
+ ],
+ "materialHeading": "Insulated or standard vinyl",
+ "material": [
+  "Vinyl is a product with real choices inside it. Standard panel is the economical wall. Insulated vinyl has a foam backer that stiffens the panel and cuts the hollow sound, and it earns its place on a wall with little insulation behind it, such as a 1980 house that was never opened up. Either is hung loose in its slots. The state code gives Northborough a design wind speed of 118 mph, so on an exposed gable end we follow the maker's nailing schedule for that rating."
+ ],
+ "permitHeading": "Permit for a siding job",
+ "permit": "A full siding replacement generally needs a building permit from Northborough's building department, while small ordinary repairs can be exempt. The filing is ours, under our HIC registration.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not yet photographed a Northborough job for the site. The nearest vinyl project is 6 miles northeast in Hudson: a full exterior in olive-green vinyl on a gambrel-roof home, with the trim done at the same time."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if my vinyl has reached the end of its life?",
+   "a": "If a panel on the sunny side cracks under a thumbnail on a cold morning, or rattles in the wind, it has gone brittle and repairs will not hold."
+  },
+  {
+   "q": "Is insulated vinyl worth it on an older Northborough house?",
+   "a": "It makes the most difference where the wall has little insulation. The foam also stiffens the panel, so long walls lie flatter."
+  },
+  {
+   "q": "Will new vinyl match the siding on my garage?",
+   "a": "Not after years of sun. Colour fades and profiles are discontinued, so we tell you before we start which walls should be done together."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR Table 301.2(2); M.G.L. c. 142A; our project records."
+}

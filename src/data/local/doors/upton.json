@@ -1,0 +1,39 @@
+{
+ "service": "doors",
+ "city": "upton",
+ "meta": "Entry and patio door replacement in Upton, MA: sill pan, solid framing, fiberglass or insulated steel, sliders and storm doors. Free estimate from Maia.",
+ "answer": "We replace entry doors, sliding and French patio doors and storm doors in Upton. A door that sticks or leaks is usually telling you about the sill or the framing, so those get flashed and checked before any trim goes on.",
+ "housesHeading": "Doors on single-family houses and multi-family buildings",
+ "houses": [
+  "Of Upton's 3,055 homes, 82% are single-family, and 2,507 are detached. For those houses the door is usually an entry with a threshold, a patio slider at the back or a storm door over either. A few buildings are different: 9% of the town's homes sit in two to four family buildings, and the Census counts 154 homes in buildings of five or more units. Shared entries and landings need their own planning.",
+  "A bad door is rarely only a bad door. The sill may have gone in bare, or the house may have settled enough to leave the frame racked. Threshold height matters too. We open the wall, see what is under the old unit and repair it first.",
+  "Under each threshold goes a flashed pan, and the new unit is screwed through its frame into solid framing, with the longest screws at the hinge side. No opening is left unsecured when the crew goes home."
+ ],
+ "materialHeading": "Fiberglass, steel and the patio door",
+ "material": [
+  "For an exposed entry, fiberglass is a good everyday choice because it keeps its shape and will not dent or rust. Under a covered entry insulated steel is the better fit. On a sliding or French patio door the glass and the track are the decisions, and Pella is a brand we have installed. For storm doors, ProVia is one a customer named in a review. We help you choose by how the door will be used."
+ ],
+ "permitHeading": "Permit for doors",
+ "permit": "Putting a door into the same opening is often ordinary maintenance. Widening an opening, adding sidelights or changing a structural header is not, and the Town of Upton's building department decides. When a permit is needed, the contractor files it. For a house built before 1978, ask in writing how lead-safe rules will be handled when painted trim is disturbed.",
+ "nearbyHeading": "A door job to look at",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "We have not yet photographed a door job in Upton. The nearest is 15 miles east in Norfolk, where one day was enough to replace a sliding patio door, and a fiberglass entry door with sidelights was fitted, insulated at the frame and cased."
+ },
+ "faqs": [
+  {
+   "q": "Do you replace the frame too?",
+   "a": "If it is out of square or soft, yes. Otherwise the new unit goes into the existing frame."
+  },
+  {
+   "q": "Can you add sidelights?",
+   "a": "Yes, where the framing allows, and it may need a permit."
+  },
+  {
+   "q": "Is fiberglass or steel better for an entry?",
+   "a": "Fiberglass for an exposed door, insulated steel for a covered one."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); our project records; Google review, July 2026.",
+ "derived": {}
+}

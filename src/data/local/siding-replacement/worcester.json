@@ -1,0 +1,30 @@
+{
+ "service": "siding-replacement",
+ "city": "worcester",
+ "meta": "Full siding replacement in Worcester, MA: every layer off to the sheathing, repairs shown to you, then a new wall. What a 1951 house usually hides.",
+ "answer": "A siding replacement by Maia Construction takes every layer off a Worcester house down to the sheathing, repairs what is found, and builds the wall back with new housewrap, flashing and the siding you pick. The crew comes from Charlton, 12 miles to the southwest, and the estimate is free and written.",
+ "housesHeading": "What comes off a Worcester wall",
+ "houses": [
+  "The Census counts 85,876 homes in Worcester and gives 1951 as the typical year built. By decade, 41% date from before 1940 and another 18% from the 1940s and 1950s. Houses of that age have rarely kept one skin. The usual finding is original wood, then a mid-century layer over it, then whatever is showing today.",
+  "That mid-century layer deserves a careful look before anyone swings a bar. Asbestos-cement shingle was a common re-siding product, and where it is present its removal and disposal fall under MassDEP rules (310 CMR 7.15). With 75% of Worcester's homes built before 1980, and federal lead-safe rules covering painted surfaces on anything from before 1978, both questions belong in the estimate. Ask each bidder in writing how the two will be handled and what that costs.",
+  "With the wall open, we look at the sheathing and the base of the wall first. Water that entered at a window head or a porch roof decades ago shows as black boards and soft sills. We photograph it, show you, and repair it at the rate agreed in the contract before any new wrap covers it."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "Vinyl is the usual choice for cost and upkeep. Fiber cement suits a street front with period detail. Whichever you choose, the parts that make the wall last are the same: a drainable wrap, flashing at every opening, and kick-out flashing where a porch or lower roof meets the wall."
+ ],
+ "permitHeading": "Permit, contract and deposit",
+ "permit": "The permit is filed through the online portal of Worcester's Inspectional Services Department before work begins. Massachusetts law (M.G.L. c. 142A) requires a written contract for any job over $1,000 and caps the deposit at one-third of the price, or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "One we did in the city",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our Worcester before-and-after is a full replacement: a Dutch Colonial stripped of its failed cedar, re-clad, and given a rebuilt front porch and railings in the same job so the new wall and the new porch were detailed together."
+ },
+ "faqs": [
+  {"q": "Can you side over the old layer and save the tear-off?", "a": "It can physically be done, and we rarely advise it. The old layer hides the sheathing, and hidden damage is usually why the wall is failing."},
+  {"q": "What happens if you find rot?", "a": "You see it before it is covered. The contract sets a rate for sheathing and framing repair in advance, so the conversation on the day is about how much, not how expensive."},
+  {"q": "We own a three-decker. Is the process different?", "a": "The steps are the same and the staging is bigger. Porches are checked as part of the wall they attach to."}
+ ],
+ "derived": {"18": "8+10"},
+ "sources": "US Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP rule; M.G.L. c. 142A; our project records."
+}

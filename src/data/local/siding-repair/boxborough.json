@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "boxborough",
+ "meta": "Siding repair in Boxborough, MA: tracing leaks, replacing cracked panels with matching ones from a back wall, and when repair is no longer enough.",
+ "answer": "Maia Construction repairs loose, cracked and storm-damaged siding in Boxborough, and finds where the water gets in before replacing a panel. Matching pieces come from a back wall of your house. Estimates are written and free.",
+ "housesHeading": "Freeze-thaw on a Boxborough wall",
+ "houses": [
+  "NOAA's 1991-2020 averages show 136 frost nights a year in Boxborough, ranging from 114 to 156 across the town, with 5 nights a year at or below zero degrees Fahrenheit and 48 inches of precipitation. Cold cycles like that stress siding at the joints, and a panel that has lost its grip is the first sign.",
+  "A stain on a ceiling often traces to a flashing failure up the wall, not to the panel nearest it. We follow it up: window head, roof edge, the line where a porch or deck joins the wall. A repair that skips this step usually fails within a few seasons.",
+  "A hole from a ladder, a limb that came down in a storm, or a lifted run at a corner can be fixed in place, provided what sits behind it is dry."
+ ],
+ "materialHeading": "Panels that match",
+ "material": [
+  "Old vinyl fades, and the profile may be discontinued, so a new panel will not match the wall around it. We take sound panels from a spot nobody sees, such as behind the garage, and use them for the visible repair; the new panels go in the hidden spot. When rot has spread, we say plainly that replacing the wall is the sounder spend."
+ ],
+ "permitHeading": "Permit and insurance",
+ "permit": "A small repair can be exempt from a building permit, though the town's building department decides whether it is. If an insurer is involved after a storm, we photograph the damage and the finished work so you have records for the claim.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one panel be swapped?",
+   "a": "Yes, when the wall behind it is dry and a matching panel exists. Often we borrow one from a hidden side of the house."
+  },
+  {
+   "q": "Is the leak from the siding?",
+   "a": "Often the water enters elsewhere and travels. We trace it from the stain before touching anything."
+  },
+  {
+   "q": "When is replacement smarter than repair?",
+   "a": "When panels are failing in many places, or the wall under them is soft. We say so before you spend on a patch."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid 1991-2020; our project records."
+}

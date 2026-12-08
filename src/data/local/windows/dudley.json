@@ -1,0 +1,26 @@
+{
+ "service": "windows",
+ "city": "dudley",
+ "meta": "Window replacement in Dudley, MA: insert or full-frame units, glass chosen by wall, and the 2026 rebate facts for a town that heats mostly with oil.",
+ "answer": "Maia Construction replaces windows in Dudley with insert or full-frame units, each opening measured individually and flashed with a sill pan. More than half the town heats with oil, which shapes the choice of glass.",
+ "housesHeading": "Oil heat, electric heat and the glass",
+ "houses": [
+  "Of Dudley's 4,375 occupied homes, the Census counts 2,297 heated with fuel oil, 860 with electricity, 786 with utility gas and 180 with bottled gas. Oil is 53% of the town. In a house on delivered fuel or electric heat, warmth that leaks out through old glass and loose sashes is often costlier to replace than it would be on piped gas, and that is where a tighter window does the most good.",
+  "Glass is chosen wall by wall. A low-e coating that holds heat in suits the north and west sides. On a south wall, a coating that admits more winter sun can take some load off the boiler on a clear January day.",
+  "The frame decides the method. If the existing frame and sill are sound and square, an insert unit fits inside it and the interior trim stays untouched. If the sill is soft or the frame is out of square, the whole unit comes out and a full-frame window is installed. Older double-hungs that ran on sash cords have hollow weight pockets beside them, and once the cords are gone those pockets are insulated. A newer house has another fault to watch: 1990s insulated glass that has clouded between its two panes because the edge seal let go."
+ ],
+ "materialHeading": "Brands and fit",
+ "material": [
+  "Photo captions in our project gallery record Marvin and Pella windows on past jobs. Brand matters less than fit. Each opening is measured at three points, the unit is set on sill pan flashing, and the gap around it is sealed with low-expansion foam. Bedroom egress is confirmed before anything is ordered."
+ ],
+ "permitHeading": "Rebates, the ended tax credit and the permit",
+ "permit": "Dudley's electricity and gas both come from National Grid, which sponsors Mass Save. The program's 2026 window offer is narrow: $75 a window, paid only for ENERGY STAR Most Efficient units that take the place of single-pane glass, and only if a Home Energy Assessment recorded that glass beforehand. Terms change, so check masssave.com. The federal tax credit stopped with work completed by December 31, 2025, and a 2026 installation earns nothing from it. A building permit should be planned for, and pulling painted sashes from a pre-1978 house is lead-safe work under the federal rule.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "Will new windows pay for themselves in oil saved?", "a": "Not quickly, and nobody can promise a figure without measuring the house. New windows cut drafts, cold spots and condensation, and they trim the fuel bill."},
+  {"q": "Can windows be replaced in winter?", "a": "Yes. We finish and close each opening before touching the next, so only one hole in the house exists at any moment."},
+  {"q": "Is there a window job of yours I can see?", "a": "The nearest in our photographs is in Woburn, 50 miles northeast: replacement windows and a bay window on a ranch, done along with new siding."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility provider layers; masssave.com and irs.gov as recorded in the shared fact file (read 2026-12-08); EPA Renovation, Repair and Painting Rule; our project records. Building department not named: the town's website could not be opened on 2026-12-08."
+}

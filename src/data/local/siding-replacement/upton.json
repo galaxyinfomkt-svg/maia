@@ -1,0 +1,39 @@
+{
+ "service": "siding-replacement",
+ "city": "upton",
+ "meta": "Siding replacement in Upton, MA: full tear-off to the sheathing, hidden rot at an agreed rate, lead-safe questions for pre-1978 houses.",
+ "answer": "Replacing siding in Upton means every layer comes off down to the sheathing, so the wall can be checked before anything new goes on. We repair what we find at a rate agreed in writing beforehand and then re-clad with new wrap and flashing.",
+ "housesHeading": "What is behind the old siding on an Upton house",
+ "houses": [
+  "Census data puts 18% of Upton's homes before 1940 and 48% before 1980. The oldest houses have often been re-sided at least once, and old siding is sometimes fastened over earlier siding, sometimes two layers deep. We cannot know the count until the first course is off, which is why the estimate states a rate for hidden work instead of a guess.",
+  "On the older walls the likely finds are painted wood boards that no longer hold paint, aluminium panels, or asbestos-cement shingles from the mid-century. Behind them there can be board sheathing with gaps, soft sills and rot at the base of a wall. Each one is photographed, repaired and priced at the agreed rate before it is covered.",
+  "Covering over old siding is rarely a good plan. Trapped layers hide leaks, add weight, and leave window trim sitting deep in the wall. When siding has reached the end of its life, the honest answer is a tear-off, and that is the only version we put in writing."
+ ],
+ "materialHeading": "Choosing the new wall once the old one is gone",
+ "material": [
+  "With the wall open, the material is a free choice: vinyl, fiber cement, cedar shingle or primed clapboard. We weigh them against the street, the upkeep you want and the state of the framing. What does not change is the layer under it. New drainable housewrap goes on with taped seams, and flashing goes in at every window, door and roof meeting a wall before any siding is hung."
+ ],
+ "permitHeading": "Permit, lead paint and asbestos",
+ "permit": "A full replacement needs a building permit from the Town of Upton, which we file. For a house built before 1978, federal lead-safe rules apply when painted surfaces are disturbed, so ask any contractor, including us, to explain in writing how it will be handled. Asbestos-cement shingles are regulated by MassDEP for removal and disposal. If your siding is the old cement type, get it identified before the tear-off begins.",
+ "nearbyHeading": "A tear-off you can look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have not yet photographed a replacement in Upton. The closest full tear-off with pictures is 15 miles northeast in Natick, a split-level stripped and re-clad in grey vinyl over its original brick base. It shows the process end to end, though not an Upton wall."
+ },
+ "faqs": [
+  {
+   "q": "Can you put new siding over my old siding?",
+   "a": "We do not recommend it. A second layer hides leaks and moisture, and it makes it impossible to repair the sheathing underneath."
+  },
+  {
+   "q": "What happens if you find rot?",
+   "a": "We photograph it, show you, and repair it at the rate agreed in the written scope before the wall is covered."
+  },
+  {
+   "q": "How do I know if my old siding has asbestos?",
+   "a": "You cannot tell by looking. Flat, hard, grey cement shingles on a mid-century house are the usual suspects, and a lab test is the only way to know."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A; our project records.",
+ "derived": {}
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "medway",
+ "meta": "Vinyl siding in Medway, MA: what a 1976 typical house and its first vinyl need, how panels are hung, and what the quote should say. HIC #204634.",
+ "answer": "Vinyl siding for Medway houses comes from our Charlton shop, 39 road miles off by way of I-495, I-90 and Route 20. Panels are insulated or standard, hung over drainable wrap with flashed openings, and priced in a free written estimate.",
+ "housesHeading": "Medway's houses from the seventies on",
+ "houses": [
+  "The Census gives Medway a typical year built of 1976, and 54% of its homes predate 1980. A house from the mid-seventies is old enough that its first vinyl, if it has any, is now showing its years, and young enough that the wall behind it is usually plain sheathing on regular framing.",
+  "That is good news for a re-siding. Boards behind the panels are normally flat and the openings square, so the work is mostly about the skin: panels that have turned chalky, laps that have opened at the ends, corners that no longer hold their trim.",
+  "Medway is also a town of owners, 86% of homes by the Census. Someone who will live behind the wall for years usually cares more about how it ages than about the first-day look, and that shapes the panel choice below."
+ ],
+ "materialHeading": "Choosing a panel for a mid-century to 1980s wall",
+ "material": [
+  "A foam-backed panel makes the biggest difference on a 1950s or 1960s wall with thin insulation, and a smaller one on a house from the eighties onward. Everywhere it stiffens the panel, which helps on long runs. A standard panel in a heavier thickness is the economical alternative. Panels are always hung with room to move at each end, never nailed tight, because vinyl changes length with the weather."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Medway's building department decides whether new siding needs a permit, and for a full re-siding it generally does. We file as the contractor with our HIC registration. On any house built before 1978, ask us in writing how painted trim and surfaces will be handled during the work.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "The nearest vinyl job on our site is in Hudson, 19 miles northwest of Medway: olive-green vinyl on a gambrel-roof home, a full exterior. It shows color and finish on a different house shape than most of Medway's."
+ },
+ "faqs": [
+  {
+   "q": "How long should vinyl last on a Medway house?",
+   "a": "We do not put a number on it. What matters is condition: if a panel snaps when pressed on a cold sunny wall, the vinyl is spent."
+  },
+  {
+   "q": "Can I change the color?",
+   "a": "Yes, within the maker's range for the profile you pick. We bring samples out to hold against your trim and roof."
+  },
+  {
+   "q": "Is a deposit required?",
+   "a": "State rules cap a deposit at one-third of the price, or the cost of special-order materials if that is higher."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003); M.G.L. c. 142A; EPA RRP rule; our project records."
+}

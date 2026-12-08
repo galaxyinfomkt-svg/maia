@@ -1,0 +1,41 @@
+{
+ "service": "siding",
+ "city": "upton",
+ "meta": "Vinyl siding in Upton, MA: standard or insulated panels for 1980s to 2000s houses, wind rating and hanging details. Free written estimate. HIC #204634.",
+ "answer": "Maia Construction hangs standard and insulated vinyl siding in Upton, 24 road miles from our Charlton shop. Each wall gets drainable housewrap, taped seams and flashing at every window and door, and the written estimate is free.",
+ "housesHeading": "Upton's newer houses and what vinyl has to do on them",
+ "houses": [
+  "The typical Upton home was built in 1981, according to the Census, and the 1980s, 1990s and 2000s together account for 48% of the town's homes (15%, 17% and 16%). A house from those decades is usually wearing its first vinyl, if it has vinyl at all. After thirty or forty winters that first layer shows as faded south walls, panels that split under a cold hand, and corners where the pieces no longer lock.",
+  "Walls from these decades are typically plywood or OSB over regular studs, which tends to make them flat, and flat is what vinyl needs. Panels sit loose in their slots on purpose, because the material grows and shrinks with the seasons and a panel nailed tight buckles.",
+  "The state code sets a design wind speed of 119 mph for Upton. Panels on an open gable end take that wind straight on, so we compare the maker's published wind rating with the code figure before ordering, then fasten each course at the spacing that rating assumes."
+ ],
+ "materialHeading": "Standard or insulated vinyl for these walls",
+ "material": [
+  "Insulated vinyl carries a foam backer. By the 1980s the walls already hold insulation, so the stiffness matters more than the warmth here: an insulated panel lies flatter along a long wall and shrugs off a ladder or a thrown ball. Where the budget is tight, a standard panel in a heavier gauge is a sound middle choice."
+ ],
+ "permitHeading": "Permit and paperwork for vinyl",
+ "permit": "Plan on a building permit for a siding replacement. The Town of Upton's building department decides, and the application goes in under our name with our HIC registration. Massachusetts law requires a written contract with start and completion dates for any residential job over $1,000.",
+ "nearbyHeading": "A vinyl job you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not yet photographed an Upton job for the site. The closest full vinyl exterior in our records is 15 miles north in Hudson, a gambrel-roof home done in olive-green vinyl. It shows how the product finishes, though not the older-house conditions Upton also has."
+ },
+ "faqs": [
+  {
+   "q": "Is insulated vinyl worth it on a 1990s house?",
+   "a": "It can be, mainly for the stiffer panel. The foam adds some warmth, but a wall built then usually has insulation already."
+  },
+  {
+   "q": "How do I tell if my vinyl is finished?",
+   "a": "Press a thumbnail into a panel on the sunniest wall during cold weather. A crack or flaking means the vinyl is brittle."
+  },
+  {
+   "q": "Does vinyl siding need a permit in Upton?",
+   "a": "Plan on one. The town's building department makes the call, and we file it for you."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 142A; our project records.",
+ "derived": {
+  "48": "15+17+16"
+ }
+}

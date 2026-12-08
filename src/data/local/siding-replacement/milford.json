@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "milford",
+ "meta": "Siding replacement in Milford, MA: what comes off, what gets repaired behind it, and why the tear-off decides the job. Free written estimate.",
+ "answer": "A full siding replacement in Milford means every layer comes off down to the sheathing, the wall is repaired and wrapped, and new siding goes on. We write one scope with the material and an agreed rate for any hidden damage, and the estimate costs nothing.",
+ "housesHeading": "What is under Milford's old siding",
+ "houses": [
+  "The Census counts 64% of Milford's homes as built before 1980, and 35% before 1960. A wall that old has often been sided once, sometimes twice, so the visible layer may sit over an earlier one, and you only learn how many layers there are when the first course comes off.",
+  "That makes replacement a decision about the wall, not only the look. With the layers gone, the sheathing, sills and band joists can be seen and judged. Soft boards are replaced, damage is photographed, and each repair is priced against the rate in the written scope before work starts.",
+  "A house is ready for this when the first siding has run its course: brittle vinyl, dented and faded aluminum, asbestos-cement shingles, or painted wood that will not hold paint. Laying new over old is a poor bargain, because it traps whatever is behind it."
+ ],
+ "materialHeading": "Choosing the new wall",
+ "material": [
+  "Once the wall is bare, the new material is open: vinyl, fiber cement, wood clapboard or cedar shingle. The choice follows the house, the budget in the written scope and how much upkeep you want. Each option gets new drainable wrap and flashing at every opening, because that part of the work does not change with the finish."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "A tear-off needs a building permit, and we file it. On a home built before 1978, federal lead-safe rules apply whenever painted surfaces are disturbed, so ask any contractor in writing how it will be handled. Mid-century houses sometimes hide asbestos-cement shingles under later siding, and MassDEP regulates their removal and disposal. Any job over $1,000 needs a written contract with start and completion dates and the contractor's HIC number.",
+ "nearbyHeading": "A full replacement we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "The nearest complete tear-off in our photos is in Natick, 13 miles northeast of Milford: a split-level taken down and re-clad in grey vinyl over the original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can you just put new siding over what is there?",
+   "a": "Seldom wise. The old layer hides rot and leaks, and nothing behind it gets flashed or wrapped."
+  },
+  {
+   "q": "What happens if you find rot behind the siding?",
+   "a": "Work stops, the damage is photographed, and it is repaired at the rate already in your scope."
+  },
+  {
+   "q": "Do you haul away the old material?",
+   "a": "Yes. Removal is part of the job, and the yard is checked for nails before we leave."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); M.G.L. c. 142A; EPA RRP rule 40 CFR 745; 310 CMR 7.15."
+}

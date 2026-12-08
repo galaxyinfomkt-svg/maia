@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "ashland",
+ "meta": "Vinyl siding in Ashland, MA for houses built mostly in the 1980s and after: wind rating, panel choice, hanging. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Ashland houses, insulated or standard, over drainable wrap with flashing at every opening. The Census puts the typical Ashland home at 1984, so many walls are on their first vinyl. The estimate is free and written.",
+ "housesHeading": "A town whose houses date from the 1980s on",
+ "houses": [
+  "The Census puts the typical Ashland house at 1984. The 1980s are the largest decade in town at 20% of homes, with the 2000s at 15% and the 1990s at 13%. A wall from those years that still carries its original vinyl has had decades of sun on it. The signs are chalky colour on the south and west sides, panels that snap instead of flexing, and corner posts where the lock has let go.",
+  "Vinyl is made to slide. A panel can change length by about a quarter inch between a January night and a July afternoon, so it is hung on nails set loose in their slots, never driven tight. A wavy run on a warm day usually points to a nail that was.",
+  "Wind is the other local fact. The state code assigns Ashland a design wind speed of 119 mph, and an open gable end takes that load first. We read the maker's published wind rating for the panel against that figure and fasten every course at the spacing the maker lays down for it."
+ ],
+ "materialHeading": "Insulated or standard vinyl here",
+ "material": [
+  "Insulated vinyl carries a foam backer. The panel is stiffer and the wall a little warmer, which pays off most on an older wall with little insulation behind it. Ashland's wall stock is mixed: houses from the 1980s and later may have some insulation already, so the foam's main gift there is a flatter, tougher panel on long unbroken runs. The written estimate names the one we recommend and why."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Ashland's building department decides whether a given siding job needs a permit; small repairs can be exempt, a full re-side generally is not. We file it as the contractor, with HIC #204634 on the application, so the homeowner does not stand in line at the counter.",
+ "nearbyHeading": "Vinyl we have photographed nearby",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Three miles northeast in Framingham we re-sided a Cape-style home in navy-blue vinyl. It is the closest finished vinyl job with photographs, though it shows the finished colour and profile, not the install."
+ },
+ "faqs": [
+  {
+   "q": "My Ashland house is from the 1990s. Is its vinyl at the end?",
+   "a": "Not by age alone. Press a thumbnail into a panel on a sunny wall on a cold morning. A clean dent means it still flexes; a crack means it is spent."
+  },
+  {
+   "q": "Can a loose panel be nailed back?",
+   "a": "Nailed tight, it will only buckle the next hot afternoon. It has to be re-hung in its slot with room to move."
+  },
+  {
+   "q": "Does the foam-backed panel change the wind rating?",
+   "a": "The rating comes from the maker's data sheet for that profile and fastening pattern. We read it before we order."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed., Table 301.2(2); our project records."
+}

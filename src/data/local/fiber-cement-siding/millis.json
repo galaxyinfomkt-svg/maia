@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "millis",
+ "meta": "Fiber-cement siding in Millis, MA: HardiePlank boards, clearances, joint flashing and paint on homes that suit a painted-wood look. Free estimate.",
+ "answer": "Maia Construction installs fiber-cement siding in Millis, including HardiePlank. The boards are heavy, need gaps and flashing at the joints and a flat wall, and are installed to the manufacturer's written specification.",
+ "housesHeading": "Where fiber cement fits in Millis",
+ "houses": [
+  "Millis has a median home value of $603,500, and 83% of its homes are owner-occupied. Owners who plan to stay, and who want painted-wood looks without the rot, often look at fiber cement. It does not burn, rot or feed insects, and a good finish lasts.",
+  "It asks more of the wall than vinyl does. The boards are rigid and straight, so any dip in the sheathing is visible when low sun runs across it. Before we start we check the wall for plane and correct it.",
+  "Weight changes how the boards are carried and fastened, and the clearances are strict. Boards stay clear of roofs, decks and soil, each butt joint is gapped with flashing behind it, and cut edges are sealed. In Millis, with a ground-snow design load of 40 psf, keeping a board off a roof edge matters as much as keeping it off the soil."
+ ],
+ "materialHeading": "Factory-finished or field-painted",
+ "material": [
+  "ColorPlus boards arrive with a baked-on factory finish, which saves a coat of paint on site. Primed boards allow any colour and an easy repaint decades on. Cutting makes dust, so it is controlled at the saw. Fastening is blind where the profile allows, and the maker's specification is followed exactly, since the manufacturer's warranty is conditional on it."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "A full fiber-cement re-side goes through the town building department, and we file as your registered contractor. On a house built before 1978, ask us in writing how old paint will be handled while the existing siding comes off.",
+ "nearbyHeading": "Our fiber-cement job",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 16 miles northwest of Millis, a new carriage house is clad in HardiePlank. It is our only photographed fiber-cement job, so it shows new construction, not a retrofit on an older house."
+ },
+ "faqs": [
+  {
+   "q": "When will fiber cement need paint again?",
+   "a": "Eventually. A factory finish usually goes longer between repaints than paint applied on site."
+  },
+  {
+   "q": "Can it go over my vinyl?",
+   "a": "We strip the old siding first, because the wall under it must be flat and sound."
+  },
+  {
+   "q": "How does the price compare with vinyl?",
+   "a": "Your written estimate lists both so you can compare figures for your own house."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003); 780 CMR 10th ed. Table 301.2(2); our project records."
+}

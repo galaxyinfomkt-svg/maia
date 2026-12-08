@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "charlton",
+ "meta": "Siding repair in Charlton, MA: storm damage, cracked or missing panels, rot and leaks, fixed by the contractor based in town. Call (508) 859-9880.",
+ "answer": "For a loose, cracked or missing piece of siding in Charlton, Maia Construction is the contractor already in town: our shop is on Stoneybrook Road. We repair vinyl, wood, cedar and fiber cement, and we look for the reason the damage happened before we patch it.",
+ "housesHeading": "What breaks siding up here",
+ "houses": [
+  "Charlton is high ground. The town centre stands 885 feet above sea level, and its winters are long: the thirty-year record shows an average of 135 frost nights a year, never fewer than 113 and as many as 152, plus 38 days when the thermometer does not get above freezing at all. Vinyl stiffens in that cold. A branch, a snow shovel or a sheet of ice sliding off the roof can shatter a panel that would have flexed in summer.",
+  "Snow does slower damage low on the wall. Drifts sit against the first courses for weeks, melt by day and freeze again by night. On vinyl that loosens the starter strip. On wood or fiber cement it wets the bottom edge again and again until the paint lets go. When we are called for a problem at the base of a wall, we also look at the sill behind it, because the siding is rarely the only thing that got wet.",
+  "Then there are the storms. A gust that gets under one unlocked course will peel the ones above it. After wind damage we check the whole elevation for courses that have unzipped but not yet fallen."
+ ],
+ "materialHeading": "Getting the patch to disappear",
+ "material": [
+  "New vinyl never matches thirty-year-old vinyl. The honest way to hide a repair is to move panels: take weathered ones from the back of the house or behind a shrub for the place everyone sees, and fit the new stock where it will not be compared. Wood and fiber cement are easier, since they are painted, though one fresh board on a faded wall still shows until the wall is repainted."
+ ],
+ "permitHeading": "Insurance and permits",
+ "permit": "For storm damage we photograph every stage so you have a record for your insurer. A small repair is ordinarily exempt from a building permit. A larger one may not be, and Charlton's Building Inspectional Services at 37 Main Street decides which is which.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "Something is flapping on my house after a storm. What should I do tonight?", "a": "If you can reach it safely from the ground, tape the loose end flat so wind cannot get behind it. Do not climb. Call us in the morning on (508) 859-9880 and send a photo if you can."},
+  {"q": "Woodpeckers have put holes in my siding. Is that a repair?", "a": "Yes. Holes in wood or cedar are plugged or the board is replaced. Birds are often after insects in the wall, which is a separate problem to check."},
+  {"q": "When is a repair not worth doing?", "a": "When the same failure shows on several walls, or when the sheathing is soft beyond the patch. We will show you the photos and tell you plainly that replacement is the better use of the money."}
+ ],
+ "sources": "USGS elevation; NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; CMRPC Charlton Permitting Guide (2025)."
+}

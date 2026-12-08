@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "leominster",
+ "meta": "Exterior trim in Leominster, MA: fascia, soffit and corner boards in a freeze-heavy climate, with ice dams and snow load in mind. Free written estimate.",
+ "answer": "Maia Construction rebuilds rotted trim in Leominster with cellular PVC where water sits and wood where the house calls for it. We replace fascia, soffit, corner boards and sills, and match custom profiles when the house has them.",
+ "housesHeading": "Freeze, thaw and roof edges",
+ "houses": [
+  "Leominster's climate record gives the town 135 nights a year with frost and 33 days that never rise above freezing. Water that finds its way into trim freezes in the joint and pries it open a little more each cycle, so trim is where most exterior rot starts.",
+  "The roof edge is where it begins. Design snow load here is 60 psf on the ground and 35 psf for a flat roof, and a heavy snowpack above a cold eave feeds ice dams. The ice pushes meltwater behind the fascia and up under the shingles, and the fascia board and soffit take it first.",
+  "The signs are paint peeling in a line under the gutter, soffit panels that sag or stain, and a corner board dark at the bottom. Open it before pricing it."
+ ],
+ "materialHeading": "PVC where water sits, wood where it shows",
+ "material": [
+  "Cellular PVC takes the wet spots: the bottom of a corner board, the sill, the fascia behind a gutter. It does not rot, and sills are pitched away from the wall. On a period house, shaped or historic pieces go back in wood or are cut to match on site. New soffit is vented to suit the attic below it so that warm air stops feeding the dam."
+ ],
+ "permitHeading": "Permit for trim work",
+ "permit": "Like-for-like trim repair is often an ordinary repair, but the town's building department decides whether a permit applies. Leominster has no local historic district, so a change of trim material does not need a district commission certificate. On a house built before 1978, lead-safe rules apply when old paint is disturbed.",
+ "nearbyHeading": "Trim on a job we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 18 miles south, we replaced siding and rebuilt a front porch on a Dutch Colonial. The photos show the finished trim and porch, not the rot beneath it."
+ },
+ "faqs": [
+  {
+   "q": "Why does paint peel under my gutter?",
+   "a": "Usually from water or ice backed up behind it. We check the fascia and the roof edge together."
+  },
+  {
+   "q": "Can you copy a profile we cannot buy?",
+   "a": "Yes. We template the piece on site and cut it to match."
+  },
+  {
+   "q": "Is wood or PVC better?",
+   "a": "PVC where water sits, wood where the style of the house needs it. We decide board by board."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020 normals; 780 CMR Table 301.2(2); M.G.L. c. 40C; EPA RRP rule."
+}

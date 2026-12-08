@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "bolton",
+ "meta": "Vinyl siding in Bolton, MA: which panel suits a house from the late 1980s onward, wind rating for open lots, and a written estimate. HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Bolton houses from our shop in Charlton, 35 road miles away. Panels go over drainable housewrap with taped seams and flashing at every opening, and the written estimate is free.",
+ "housesHeading": "A town of houses from 1988",
+ "houses": [
+  "The Census puts the typical Bolton house at 1988, and 92% of the town's 2084 homes are single-family. That means the vinyl on a lot of Bolton walls is a first or second generation product from the years when vinyl panels were already common. A wall that old tends to show its age in the same way: chalky color on the sunny side, a panel lip that has gone brittle, corners that have pulled open.",
+  "Brittle is the word that matters when you are deciding what to do. Vinyl that has gone stiff will not take a new nail or a new panel without cracking, so a repair beside it often snaps the neighbor. When a whole elevation is in that state, hanging fresh panels over new wrap is a cleaner answer than patching.",
+  "Bolton sits 378 feet above sea level and the state code assigns it a design wind speed of 117 mph. Panels on a gable end, where wind gets under the lower edge, are the ones that rattle loose first. We read the wind rating published for the panel line and fasten each course the way the manufacturer's instructions require."
+ ],
+ "materialHeading": "Standard panel or foam-backed",
+ "material": [
+  "The foam-backed panel earns its cost on a long, plain wall where a thin standard panel would ripple in low sun. It also stiffens the lower lock, which helps in the wind described above. On a late-1980s or newer house the walls already hold insulation, so choose the foam backing for its rigidity first and for warmth second. A standard panel in a heavy gauge, hung loose in its slots rather than nailed tight, is a sound choice on smaller walls."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "New siding on a Bolton house is work the town's building department decides on, and we file the application as the contractor. Any job over $1,000 needs a written contract that carries our HIC registration number, the start and completion dates and a payment schedule. The deposit is capped at one-third of the price.",
+ "nearbyHeading": "Vinyl we have photographed nearby",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "In Hudson, 4 miles southeast of Bolton, we put olive-green vinyl on a gambrel-roof home from the roof edge to the foundation. The project page has the pictures."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if my vinyl has gone brittle?",
+   "a": "On a cold morning press a thumbnail against a panel on the sunniest wall. A clean crack means the material has aged out."
+  },
+  {
+   "q": "Will vinyl hold up in Bolton's wind?",
+   "a": "Panels carry a published wind rating, and the code figure for the town is 117 mph. We fasten to that rating and leave the panel free to slide."
+  },
+  {
+   "q": "Is the house left open while the panels are hung?",
+   "a": "The wall is wrapped and flashed as it is clad, so the sheathing is not left exposed to the weather."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25035); 780 CMR Table 301.2(2); M.G.L. c. 142A."
+}

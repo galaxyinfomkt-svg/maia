@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "norfolk",
+ "meta": "Siding replacement in Norfolk, MA: when a newer house needs a full tear-off, what bare sheathing shows, lead rules and a written scope.",
+ "answer": "Maia Construction replaces the siding on Norfolk houses by taking the old cladding down to the sheathing, repairing damage once the wall is open, and re-wrapping with flashing before the new siding goes up. Anything hidden is priced at a rate agreed in advance, in writing.",
+ "housesHeading": "Few old walls, some tired ones",
+ "houses": [
+  "Norfolk is not an old-house town in the Census numbers: 8% of homes predate 1940, 17% predate 1960 and 41% predate 1980. The largest single block is 1970s homes at 17%. That means the walls we strip here are often first-generation vinyl or wood from those decades, rather than layer upon layer of siding.",
+  "The reason to tear off a newer wall is usually failure, not age alone. Vinyl that has gone brittle, panels that no longer hold their lock, boards that will not hold paint. In those cases new cladding on top just hides the problem. A bare wall lets us see sheathing, sills and band joists and repair them where it counts.",
+  "The older houses in the 41% group raise two cautions. A pre-1978 painted wall brings federal lead-safe rules into the job. And a mid-century wall can have asbestos-cement shingles under whatever is on it now."
+ ],
+ "materialHeading": "After the old wall is gone",
+ "material": [
+  "Once the sheathing is sound, we wrap the house in drainable wrap with taped seams and flash every opening. A kick-out goes where a roof meets a wall. Your choice of cladding comes next. Vinyl, fiber cement, cedar and clapboard have their own pages, so this is only the sequence that comes before any of them."
+ ],
+ "permitHeading": "Lead, asbestos and what we file",
+ "permit": "The federal lead-safe rules reach any job that disturbs painted surfaces on a pre-1978 house, and you should ask a contractor in writing how it will be handled. Asbestos-cement shingles are regulated by MassDEP for removal and disposal. We file the building permit with the town's building department.",
+ "nearbyHeading": "A whole-house tear-off nearby",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "In Framingham, 12 miles northwest of Norfolk, we replaced the vinyl siding on a Cape-style house end to end, finishing in navy blue. It is the nearest photographed full replacement in Massachusetts."
+ },
+ "faqs": [
+  {
+   "q": "How do I tell whether I need a tear-off?",
+   "a": "Brittle vinyl, siding that has loosened from its locks, stains inside or paint that will not stay are the signs."
+  },
+  {
+   "q": "Will you stack new siding on the old?",
+   "a": "We rarely recommend it, since it buries whatever is wrong underneath."
+  },
+  {
+   "q": "How is hidden damage billed?",
+   "a": "At the rate in your written scope, with photographs of what we found."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A; our project records."
+}

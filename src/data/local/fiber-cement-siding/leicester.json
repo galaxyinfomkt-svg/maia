@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "leicester",
+ "meta": "Fiber cement siding in Leicester, MA: HardiePlank installed to spec on walls checked for plane, with snow clearances and flashed joints.",
+ "answer": "Maia Construction installs fiber cement siding in Leicester, including James Hardie's HardiePlank. The board looks like painted wood, does not rot and does not burn. It asks for a flat wall and careful clearances, and both depend on the house it is going onto.",
+ "housesHeading": "Older framing and a rigid board",
+ "houses": [
+  "The typical Leicester home dates from 1965 according to the Census, and about two-thirds of the housing, 67%, was built before 1980. Walls of that age have had decades to settle. Fiber cement is rigid, and in low morning or evening sun it shows every dip in the surface behind it. So we check each wall for plane once the old siding is off and correct what we find before the first board goes on.",
+  "The board is also heavy, far heavier than vinyl. Where the profile allows we blind-nail, so each course covers the nails of the one below it.",
+  "Clearances are the detail an upland winter tests. Fiber cement has to be kept clear of roofs, decks and the ground. The building code gives this town a ground snow load of 50 psf, and snow can lie against the base of a wall or on a porch roof under an upper wall for long stretches. We also seal every cut edge and put flashing behind every butt joint."
+ ],
+ "materialHeading": "Factory color or primed board",
+ "material": [
+  "Fiber cement comes factory-finished, which James Hardie sells as ColorPlus, or primed for painting on site. The Census puts the median home value in Leicester at $413,100, so the siding protects a large asset, and the manufacturer's warranty depends on the board being installed to specification. That is a good reason to ask any installer how joints, clearances and cut edges will be handled."
+ ],
+ "permitHeading": "Permit, dust and what comes off",
+ "permit": "Plan on a building permit, which we file with the town. We cut fiber cement with dust control. Removing old painted siding from a pre-1978 house falls under federal lead-safe rules, and asbestos-cement shingles found under old siding are regulated by MassDEP.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber cement job is a carriage house in Marlborough, 19 miles to the east, sided in HardiePlank. It was new construction, so it does not show the wall correction an older Leicester house can need."
+ },
+ "faqs": [
+  {"q": "Can fiber cement go over my old siding?", "a": "We do not recommend it. The board needs a flat, solid base and correct flashing at each opening, and neither can be confirmed with the old siding still in place."},
+  {"q": "Fiber cement or vinyl on a 1960s ranch?", "a": "It depends on what you want from the wall. Fiber cement gives the look of painted wood in a board that will not rot or burn. Vinyl is lighter and never needs paint. We can price the two on one scope."},
+  {"q": "Why do some fiber cement walls look wavy?", "a": "The framing behind them was not flat and nobody corrected it. The board follows the studs faithfully, and the sun picks out the dips late in the day."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25077); 780 CMR 10th ed., Table 301.2(2); EPA Renovation, Repair and Painting Rule; 310 CMR 7.15; our project records."
+}

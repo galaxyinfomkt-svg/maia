@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "leominster",
+ "meta": "Cedar shingle siding in Leominster, MA: new walls, patches and weaving on Federal-era and Queen Anne houses, laid by hand with stainless fasteners.",
+ "answer": "We lay cedar shingles by hand on Leominster walls, either a whole new elevation or single shingles woven into an old one. Two corrosion-proof nails hold each shingle, and the wall is built to let its backs breathe.",
+ "housesHeading": "Old walls that were shingled",
+ "houses": [
+  "Leominster's inventory dates 21 buildings to before 1800, and the oldest dated year recorded is 1720. Federal is the third most recorded style, at 31 buildings. Wood shingles were a common wall covering across the period, and some of the 50 Queen Anne houses on the list used shingle patterns for gables and upper floors.",
+  "Those walls fail in specific ways: a few shingles lost on a windward side, courses curling where nails rusted, and a gable gone dark where water sat. Because a single shingle can be woven into an existing wall, repair does not have to mean stripping the elevation.",
+  "New cedar looks pale beside the old. It takes a season or two to weather toward grey, so a patch is least visible on the least visible wall."
+ ],
+ "materialHeading": "Red or white cedar, left natural or finished",
+ "material": [
+  "Either species works, left bare to weather or bought pre-finished. Each course covers the joints of the one below by a wide margin, the bottom row stays off the ground, and breathable underlayment behind the shingles lets the wall dry. Plain steel nails would rust and streak, so they are out. The town sits 390 feet above sea level and 43 miles from the coast, so the wall sees rain and snow rather than salt spray, which suits cedar."
+ ],
+ "permitHeading": "Permit for shingle work",
+ "permit": "Recladding a wall generally needs a building permit, filed through the town's building department. Leominster has no local historic district, and a National Register listing alone does not limit what an owner does. Houses from before 1978 fall under federal lead-safe rules when painted surfaces are disturbed.",
+ "nearbyHeading": "Shingle work to see",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The nearest cedar job we photographed is in Reading, 33 miles east of Leominster: a gambrel-roofed addition in western red cedar, with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can single shingles be replaced?",
+   "a": "Yes. New ones slide in under the course above and are fastened with stainless nails."
+  },
+  {
+   "q": "Will new shingles look different?",
+   "a": "For a season or two, yes. They weather toward the old color."
+  },
+  {
+   "q": "Do shingles need paint?",
+   "a": "No. They can be left to weather, or finished if you prefer a set color."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission (MACRIS) via MassGIS; our project records; NPS National Register FAQ."
+}

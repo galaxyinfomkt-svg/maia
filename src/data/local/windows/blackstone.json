@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "blackstone",
+ "meta": "Window replacement in Blackstone, MA: insert or full-frame, fogged 1990s double-panes, oil-heated homes and 2026 rebate rules. Free written estimate.",
+ "answer": "In Blackstone we replace windows one opening at a time, each measured on its own and set on a flashed sill pan. A sound frame takes an insert and keeps your inside trim; a soft sill or racked frame calls for a full-frame unit.",
+ "housesHeading": "Fogged panes and ageing frames",
+ "houses": [
+  "Blackstone built 10% of its homes in the 1990s and 17% in the 1980s, according to the Census. Double-pane windows from the 1990s can fog when their seals fail, and the fog between the panes is a sign the unit is no longer sealed. Those windows often sit in frames that are still good, which is the case for an insert.",
+  "We take width and height at three points on each opening and order to the smallest reading. A frame that has dropped out of square will fight an insert forever, so we price a full frame instead. Bedrooms get an egress check before anything is ordered.",
+  "The crew finishes one opening before starting the next, which keeps every room closed in at night. Where old weight cords come out, the empty pockets get insulation."
+ ],
+ "materialHeading": "Glass and the heating bill",
+ "material": [
+  "Oil heats 53% of Blackstone's occupied homes, and gas heats 31%. Oil-heated homes lose a gallon at a time through bad glass, so a tighter unit saves on a fuel that you buy by the delivery. The coating on the glass is picked wall by wall, since a south elevation and a north one want different things. Marvin and Pella units appear in our job photographs."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "National Grid supplies the town's electricity and sponsors Mass Save. On the money side, Mass Save lists $75 a window in 2026, and only for single-pane units swapped for ENERGY STAR Most Efficient ones once a Home Energy Assessment has counted them; terms change, so read masssave.com first. Anything installed in 2026 falls outside the federal credit. If the house predates 1978, pulling the old sashes brings in the EPA lead-safe rules, so get the handling plan in writing. Whether a given job needs a permit is Blackstone's building department to decide, and the application goes in under our name, with our HIC registration on it.",
+ "nearbyHeading": "Window work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window photographs we have are from elsewhere. Woburn, 38 miles northeast, shows a ranch with replacement windows and a bay."
+ },
+ "faqs": [
+  {
+   "q": "Will the federal tax credit cover windows installed this year?",
+   "a": "It will not. That credit stopped with improvements made by December 31, 2025."
+  },
+  {
+   "q": "Does a fogged window need replacing?",
+   "a": "Moisture trapped inside the glass shows the edge seal let go. Sometimes only the glass unit is swapped, and a tired frame means the whole window."
+  },
+  {
+   "q": "Does my bedroom window have to meet a size rule?",
+   "a": "A sleeping room needs an opening big enough to escape through. We measure it first, since a smaller new unit could fail that test."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); masssave.com and irs.gov (read 2026-12-08); MassGIS utility layers; EPA RRP rule."
+}

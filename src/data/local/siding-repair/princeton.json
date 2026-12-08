@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "princeton",
+ "meta": "Siding repair in Princeton, MA: loose, cracked or wind-damaged panels, leaks traced to their cause, and matching old vinyl. Free written estimate.",
+ "answer": "Maia Construction repairs siding on Princeton houses by finding the cause first, then replacing only what has failed and matching it to the wall. Faded siding never matches new stock, so we borrow panels from a hidden side. When the wall is too far gone, we say so plainly.",
+ "housesHeading": "What a Princeton winter does to a wall",
+ "houses": [
+  "The climate record for Princeton shows 136 nights a year with frost, and the number swings from 116 in a mild year to 157 in a hard one. On 5 nights a year the temperature falls to zero or below. Siding that is already tired does not survive that cycling. Vinyl goes brittle in a hard freeze, and a panel that took a sharp blow in January will crack where a warm one would only dent.",
+  "That means most repairs begin with a symptom: a panel hanging loose after a storm, a hole where something struck it, a seam that has opened, a stain on an interior wall. A stain inside is often from a failed flashing a few feet away, not from the siding at all. We trace the water before we replace anything, because a new panel over an active leak fails the same way.",
+  "On the 45 days a year when the temperature never rises above freezing, there is little we can do outdoors, and a repair booked for deep winter may wait for a thaw. Temporary fixes are possible, and we say what they are."
+ ],
+ "materialHeading": "Matching what is already there",
+ "material": [
+  "Sun fades siding, and a new panel set beside an old one will show. We take matching panels from a hidden elevation, such as the back of a garage or a wall behind a shed, and put the new ones where they will not be seen. On older vinyl the profile is sometimes discontinued, and we tell you before we begin if no true match exists. If rot has spread far enough that repairs would be a repeating cost, we say plainly when replacement is the better use of your money, and you can decide with the facts in front of you."
+ ],
+ "permitHeading": "Insurance and permits",
+ "permit": "Small ordinary repairs can be exempt from a permit, and the town's building department decides. Where wind or a fallen limb caused the damage, we photograph it before and after so your insurer has a record. We do not deal with your claim for you, but the photos and a written scope are yours to hand over.",
+ "nearbyHeading": "Repair and matching",
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you fix one cracked panel?",
+   "a": "Yes, if a matching panel exists. We check the profile and colour first and tell you if the new one will show."
+  },
+  {
+   "q": "Why is there a stain on my ceiling below an outside wall?",
+   "a": "It often comes from a flashing failure higher up. We trace the water before touching the siding."
+  },
+  {
+   "q": "Is it worth repairing old vinyl?",
+   "a": "Sometimes. If the panels still flex and the wall is sound, a repair is cheaper than replacement. If they snap, the repair will not last."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages; our project records."
+}

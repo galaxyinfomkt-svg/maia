@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "worcester",
+ "meta": "Cedar shingle siding in Worcester, MA: repair and weaving on older walls, new red or white cedar, and an honest word on when cedar is finished.",
+ "answer": "Maia Construction installs and repairs red and white cedar shingle siding in Worcester, twelve miles northeast of our shop in Charlton. In a city this old the work usually starts with a shingle wall that is already there, so the first question is whether it can be repaired or has reached its end.",
+ "housesHeading": "How to judge an old Worcester shingle wall",
+ "houses": [
+  "The state's historic inventory records 368 Queen Anne buildings in the city, the style that put patterned shingles in gables and on upper storeys. Many of those walls were later painted or stained more than once, and paint changes how cedar ages: it traps water behind the film, and the shingle rots from the back while the face still looks sound.",
+  "So we check three things before pricing. First the butts: if the bottom edges are soft or curled along whole courses, patching will not hold. Second the nails: plain steel nails rust, streak the wall and finally let go. Third the wall behind: cedar laid tight against a non-breathing layer never dries, and at 484 feet up, the lowest courses stay wet longest.",
+  "When most of the wall is sound, we weave. Single shingles come out and new ones go in with the joints offset from the course below, so the repair is not a visible square. New cedar is lighter than its neighbours for a season or two, and a pre-stain narrows the gap."
+ ],
+ "materialHeading": "Red cedar, white cedar, or something else",
+ "material": [
+  "Red cedar is the darker, more stable shingle and takes a stain well. White cedar weathers to the silver-grey people picture on a New England house. Either one goes up on stainless or hot-dipped nails, two per shingle, over a layer that lets the backs dry."
+ ],
+ "permitHeading": "Historic districts and permits",
+ "permit": "Plan on a building permit from the Inspectional Services Department for re-shingling a whole house. In a local historic district such as Elm Park or Massachusetts Avenue, replacing shingles with the same material is the easy conversation with the commission. Changing to another material is the hard one.",
+ "nearbyHeading": "A Worcester cedar wall that could not be saved",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our photographed Worcester job is a case of cedar at its end. The shingles on that Dutch Colonial were worn through, and the owner chose vinyl for the replacement. Our nearest new cedar wall on record is in Reading, 40 miles northeast: western red cedar, hand-coursed on a gambrel addition and left to weather."
+ },
+ "faqs": [
+  {"q": "Can you match the fancy-cut shingles in my gable?", "a": "Often. Fancy-butt shingles in fish-scale and diamond patterns are still sold. Bring us one loose original and we will tell you whether it can be matched."},
+  {"q": "Should old cedar be painted again or stripped?", "a": "If the paint is peeling in sheets, the shingles under it are often holding water. On a house built before 1978 the old paint may contain lead, and federal lead-safe rules apply to disturbing it."},
+  {"q": "How do I know the shingles are finished?", "a": "Push a screwdriver into the butt of a shingle near the ground and one under a window. If both are soft, the wall is past weaving."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); USGS elevation; EPA RRP rule; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "fitchburg",
+ "meta": "Exterior trim in Fitchburg, MA: fascia, soffit, corner boards and porch trim rebuilt in PVC or wood, with venting matched to the attic.",
+ "answer": "Maia Construction rebuilds exterior trim in Fitchburg: fascia behind gutters, corner boards, soffit and porch parts. Cellular PVC goes where water collects, wood where the house needs it, and the estimate is written.",
+ "housesHeading": "Where the rain stops",
+ "houses": [
+  "Fitchburg takes about 46 inches of precipitation a year on the 1991 to 2020 averages. Trim is where that water lingers: a fascia behind a gutter, the foot of a corner board, a sill that holds a puddle. Rot here begins well before the siding shows any sign.",
+  "The Census puts 79% of the city's homes before 1980, and trim of those years was painted wood on a repaint cycle. Soft paint at a corner, a fascia that droops at the gutter or a stained soffit near the roof edge are the early signs.",
+  "Ice dams add to it. When ice builds along an eave it forces water up behind the fascia and into the soffit. We open the damaged section, learn how far the dampness ran, and rebuild with sills that pitch away from the wall."
+ ],
+ "materialHeading": "PVC or wood",
+ "material": [
+  "Cellular PVC does not rot, so it goes wherever water sits. Wood stays where the house calls for it, and special profiles are matched or cut on site. New soffit is vented to suit the attic. Porch trim follows the same split: PVC where it is wet, wood where its profile shows."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Small ordinary repairs can be exempt from a permit. If the work alters the roof edge or its venting, ask the town's building department; we handle the filing.",
+ "nearbyHeading": "A porch we rebuilt",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 22 miles south, we rebuilt the front porch of a Dutch Colonial while new vinyl went on the walls. It shows porch and trim work, not a fascia or soffit repair."
+ },
+ "faqs": [
+  {
+   "q": "How do I tell if my fascia is soft?",
+   "a": "Probe the board behind the gutter with a screwdriver tip. If it sinks in, replace it."
+  },
+  {
+   "q": "Does PVC trim get painted?",
+   "a": "It does not need paint. It takes paint when you want a color."
+  },
+  {
+   "q": "Does new trim stop ice dams?",
+   "a": "It repairs what they did. The cause is heat reaching the roof edge from the attic, a separate fix."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM, 1991-2020 averages; US Census ACS 2020-24 (B25034); our service notes and project records."
+}

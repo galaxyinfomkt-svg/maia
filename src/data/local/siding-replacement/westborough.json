@@ -1,0 +1,38 @@
+{
+ "meta": "Siding replacement in Westborough, MA: when to tear off, what is hiding under old layers, and how sheathing repairs are priced. HIC #204634.",
+ "answer": "Siding replacement means every layer comes off down to the sheathing, so the wall can be checked and repaired before new siding goes on. Maia Construction does the tear-off in Westborough, MA with our own crew and writes the rate for any hidden damage into the estimate.",
+ "housesHeading": "Older walls, more layers",
+ "houses": [
+  "The older end of Westborough's housing is where replacement decisions get made. By the Census count, 26% of the town's homes were built before 1960, and 13% before 1940. Houses from those years were often re-sided once or twice, and the newer siding was sometimes fastened right over the older one.",
+  "That layering is the reason we tear off instead of covering. Under one layer we find the sheathing, and under a second layer we can find rot that has been hidden for years. A cover-over buries damage and leaves the wall no better than before.",
+  "Replacement is the right call when the siding has reached the end of its life: brittle vinyl, aluminum that dents and chalks, painted wood that no longer holds paint, or cement shingles of the asbestos-bearing kind that turn up on mid-century houses. If only a few panels are failing, repair is the better spend, and we say so."
+ ],
+ "materialHeading": "What goes back on the wall",
+ "material": [
+  "The tear-off decides what is behind the wall; the material is a separate choice. Vinyl, fiber cement, wood clapboard and cedar shingle can all follow a tear-off, and the written scope names the one we agree on. Whatever goes on, it goes over new drainable wrap with flashing at every opening, and sheathing, sills and band joists that were repaired along the way."
+ ],
+ "permitHeading": "Permit, lead and asbestos",
+ "permit": "A full strip-off is permit work, and the contractor files it with the building department; for us that is routine. Old paint is the first concern: a house built before 1978 falls under the EPA's lead-safe renovation rules, and you should get the plan for it in writing. The second is asbestos-cement shingle, which MassDEP regulates (310 CMR 7.15). If we see it, it goes in the scope as a line of its own.",
+ "nearbyHeading": "A tear-off you can look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have not yet photographed a Westborough job for the site. The nearest tear-off with pictures is 14 miles east in Natick, a split-level stripped and re-sided in grey vinyl over the original brick base."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "We rarely recommend it. It hides damage and adds weight and thickness at every window and door."
+  },
+  {
+   "q": "What if you find rot under the old siding?",
+   "a": "The estimate carries an agreed rate for hidden damage. We photograph what we find and price it at that rate before we repair it."
+  },
+  {
+   "q": "How do I know it is replacement and not repair?",
+   "a": "If the cause is a few failed panels, repair is cheaper and we will say so. If the siding is brittle across whole walls, replacement is the honest answer."
+  }
+ ],
+ "service": "siding-replacement",
+ "city": "westborough",
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; M.G.L. c. 142A; our project records."
+}

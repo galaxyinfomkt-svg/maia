@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "northborough",
+ "meta": "Siding replacement in Northborough, MA: when to tear off, what we find under old siding, and how hidden damage is priced. HIC #204634.",
+ "answer": "A siding replacement in Northborough means every layer comes down to the sheathing, what is behind it gets repaired, and the wall starts again with fresh wrap and flashing. The scope and an agreed rate for hidden damage go into a written estimate at no charge, before any panel comes off.",
+ "housesHeading": "Half the town was built before 1980",
+ "houses": [
+  "The Census says 27% of Northborough's homes were built before 1960, and 49% before 1980. Those are the houses where a tear-off is a real decision. The first siding on a 1950s or 1960s house is often painted wood, asbestos-cement shingle or aluminium, and it may have been covered once already.",
+  "That is why we open a small test section before pricing. What lies under the last layer decides the job: sound sheathing, or boards stained dark around a window that has been leaking since the last owner.",
+  "On a house from the 1950s or 1960s, we also plan for lead and asbestos before the first piece comes off. Federal lead-safe rules reach any home built before 1978 where paint is disturbed, so ask any contractor in writing how it will be handled. MassDEP regulates asbestos-cement shingle removal and disposal."
+ ],
+ "materialHeading": "What goes back on",
+ "material": [
+  "Replacement is the moment to choose the material, and the tear-off is the same for all of them. Vinyl, fiber cement, cedar or a primed wood clapboard each go onto the same prepared wall: sheathing repaired, drainable wrap taped at the seams, flashing at every opening, and kick-out flashing where a roofline meets a wall. Siding laid over old siding hides the damage that caused the failure and traps moisture against it."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Re-siding a whole house generally needs a building permit from the town's building department, and we file it as the contractor. Inside a local historic district, an exterior change visible from a public way can need a commission certificate first. Northborough has one, the Meeting House Common Historic District, so check the address before choosing a material.",
+ "nearbyHeading": "A tear-off you can look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have not yet photographed a Northborough job for the site. The closest full tear-off is 15 miles east in Natick, a split-level stripped to the sheathing and re-clad in grey vinyl over the original brick base, with black shutters and white trim. It shows the finished wall, not what we found behind it."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "Rarely. It hides rot, adds weight and makes the window and door trim look sunk."
+  },
+  {
+   "q": "What happens if you find rot once the siding is off?",
+   "a": "Sheathing, sills and band joists are repaired, photographed and billed at the rate written into your estimate, so no surprise number appears."
+  },
+  {
+   "q": "How much can I be asked to pay up front?",
+   "a": "Massachusetts caps the deposit on a home improvement contract at one-third of the price, or the cost of special-order materials if that is higher."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; M.G.L. c. 40C; M.G.L. c. 142A; our project records."
+}

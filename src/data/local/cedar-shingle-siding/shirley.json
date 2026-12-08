@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "shirley",
+ "meta": "Cedar shingle siding in Shirley, MA: new walls and patch repairs for inland houses, laid so the wood can dry behind. Free written estimate.",
+ "answer": "Maia Construction puts cedar shingles on Shirley houses and mends worn shingle walls. Each shingle is nailed by hand over a layer that lets air reach its back, and a few new ones can be worked into a wall that is mostly sound.",
+ "housesHeading": "Shingles well inland",
+ "houses": [
+  "The coast is 38 miles from Shirley, so a shingle wall in town greys under rain and sun, without the salt that eats at walls on the shore. Cedar starts honey-coloured and moves toward silver, and the sunniest wall changes first.",
+  "The town gets 47 inches of precipitation in a year, and a shingle only lasts if it dries between storms. Laid flat against sheathing, a wall of shingles holds damp in the gap. We put a vented rainscreen or a breathable underlayment behind them, so air reaches the back of each shingle, and we stop the first course short of the soil.",
+  "The Historical Commission inventory lists 22 Craftsman buildings in Shirley, a style that often wears shingles on its gables and upper storeys. On a house like that the shingles are part of how it is read from the street, and a gable that has gone patchy is worth fixing course by course."
+ ],
+ "materialHeading": "Coursing, nails and cedar",
+ "material": [
+  "Each course covers the joints of the one below, with at least an inch and a half between them, so water cannot find a straight path to the sheathing. Two nails hold each shingle, and they are stainless or hot-dipped, because plain steel rusts and leaves black streaks down the wall. The cedar is red or white, bare or pre-finished. Fresh cedar looks pale beside old wall, so a repair stands out until the weather evens it."
+ ],
+ "permitHeading": "When shingles need a permit",
+ "permit": "A whole new wall of shingles counts as siding work, and we file the permit with Shirley's building department. Working in a handful of singles is repair, and the department says whether that is exempt. If the house predates 1978 and the wall was ever painted, ask in writing how the old surface will be handled before anything comes off.",
+ "nearbyHeading": "Shingle work to look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed shingle job is in Reading, 28 miles east of Shirley. An addition under a gambrel roof was clad in western red cedar, coursed by hand, with white corner boards and trim."
+ },
+ "faqs": [
+  {
+   "q": "Why do the new shingles look so pale?",
+   "a": "Fresh cedar has not weathered. Give it a couple of seasons and it moves toward the colour of its neighbours."
+  },
+  {
+   "q": "Should the wall be stained?",
+   "a": "That is a matter of taste. Bare cedar turns grey, and a pre-finished shingle holds its colour longer."
+  },
+  {
+   "q": "Can the bad shingles alone be replaced?",
+   "a": "Often, yes. Failed ones are cut out and new ones slid in and nailed in the pattern."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS, 1991-2020; our project records."
+}

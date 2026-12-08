@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "southborough",
+ "meta": "Cedar shingle siding in Southborough, MA: new walls, repairs and woven-in patches on Capes and Craftsman houses, hand-coursed with stainless nails.",
+ "answer": "Maia Construction builds and mends cedar shingle walls in Southborough, nailing each shingle by hand over an underlayment that lets the wall dry. A worn patch can be repaired one shingle at a time. Estimates are written and free.",
+ "housesHeading": "Capes and Craftsmen in the inventory",
+ "houses": [
+  "Among Southborough's inventoried buildings, 38 are recorded as Capes and 31 as Craftsman, and 270 are dated to the first half of the 1900s. Cedar shingle sits naturally on those shapes: the long gable wall of a Cape, the broad gable of a Craftsman, a small addition.",
+  "A shingle wall can be mended in a way a panel wall cannot. One worn shingle comes out and a new one is slid in beside its neighbors, with no need to open the whole course. The catch is color: fresh cedar looks pale for a while next to the old, and then the two settle together.",
+  "At 29 miles from the coast, Southborough sits in the inland band, so weathering is a matter of sun and rain, not salt. Bare cedar drifts from honey toward silver-grey, and a pre-finished shingle changes more slowly."
+ ],
+ "materialHeading": "How the wall is built",
+ "material": [
+  "The craft is in the coursing. Each joint is staggered by at least an inch and a half from the one under it, every shingle takes two nails, and the nails are stainless or hot-dipped because plain steel rusts and streaks the wall. Behind the shingles sits a rainscreen or breathable underlayment so the backs can dry, and the lowest course is held up off the ground. Red cedar or white cedar, bare or factory-finished, are both options."
+ ],
+ "permitHeading": "Permit and the old walls",
+ "permit": "Putting back shingles in the same place is ordinarily treated as repair. Re-cladding a full wall is a bigger step, and the building department of the town decides whether it needs a permit. On a house built before 1978 with painted surfaces, ask your contractor to explain in writing how lead-safe rules will be handled.",
+ "nearbyHeading": "Cedar shingle work you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "In Reading, 26 miles northeast, western red cedar was laid course by course on the addition to a gambrel-roofed house, with new white trim and corner boards to finish it. That job shows the coursing and the trim; it is not a Cape in Southborough."
+ },
+ "faqs": [
+  {
+   "q": "Can a few worn shingles be swapped out?",
+   "a": "Yes, singly. The new ones start lighter than the wall around them."
+  },
+  {
+   "q": "What is wrong with ordinary steel nails?",
+   "a": "They corrode and leave dark runs down the face of the wall."
+  },
+  {
+   "q": "Will the wall turn grey?",
+   "a": "Bare cedar does, slowly, from honey toward silver. Pre-finished stays closer to its first color."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS; our project records."
+}

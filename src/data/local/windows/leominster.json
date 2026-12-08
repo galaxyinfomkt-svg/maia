@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "leominster",
+ "meta": "Window replacement in Leominster, MA: glass by heating fuel, Mass Save terms for 2026, insert or full-frame, and lead rules. Free written estimate.",
+ "answer": "Windows in Leominster are measured one opening at a time, then flashed with a sill pan. A sound frame takes an insert, a soft sill calls for a full frame, and the glass is chosen by which way each wall faces.",
+ "housesHeading": "Heating fuel and the glass you buy",
+ "houses": [
+  "Of the 18,483 occupied homes, oil heats 6,729 and utility gas 6,287, with electricity heating 4,494. On an oil or electric bill, heat lost through a poor window costs more to replace than on a gas bill, which tilts the choice toward better glass.",
+  "A low-e double-pane unit with careful air sealing covers most gas-heated houses. On a north wall of an electric- or oil-heated home, triple pane can pay back. We specify per elevation, and bedroom egress is checked before any order.",
+  "The older stock matters too. Double-pane units from the 1990s and 2000s fog when the seals fail, and houses from the 1960s and 1970s can have frames that have gone off square."
+ ],
+ "materialHeading": "Insert or full-frame",
+ "material": [
+  "An insert keeps the interior casing when the frame and sill are sound. A full-frame removal is used when the sill is soft or the frame has racked. Either way, a pan under the sill, low-expansion foam and insulated weight pockets are standard, and we never leave two openings bare at once."
+ ],
+ "permitHeading": "Rebates, energy code and permit",
+ "permit": "National Grid supplies Leominster's electricity and gas and sponsors Mass Save. For 2026 the program lists $75 a window, but only when single-pane windows are swapped for ENERGY STAR Most Efficient models and were counted in a Home Energy Assessment first; masssave.com has the current terms. The federal credit covered only work finished by December 31, 2025. The town adopted the stretch energy code in 2013, and replacing windows generally needs a permit that we file. Houses from before 1978 fall under federal lead-safe rules.",
+ "nearbyHeading": "Window work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest photographed windows are on a Woburn ranch, 31 miles east: replacement windows, a bay and curved PVC trim around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Do I need the Home Energy Assessment first?",
+   "a": "For the Mass Save amount, yes, and it must come before the windows go in."
+  },
+  {
+   "q": "Insert or full-frame?",
+   "a": "We decide after measuring and probing the sill."
+  },
+  {
+   "q": "Will my window shrink?",
+   "a": "Inserts reduce the glass area a little. We check egress in bedrooms."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER stretch code adoption list; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule."
+}

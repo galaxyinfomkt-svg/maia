@@ -1,0 +1,38 @@
+{
+ "meta": "Clapboard siding in Sterling, MA: 564 inventoried historic buildings, Greek Revival and Federal houses, and the choice of wood, fiber cement or vinyl.",
+ "answer": "Clapboard names a board shape, and Sterling has many houses built around it. Maia Construction matches exposure and trim on older walls with vinyl, primed wood or fiber cement, and repairs the trim before covering it.",
+ "housesHeading": "Sterling's recorded old houses",
+ "houses": [
+  "The state's historic inventory (MACRIS) records 564 buildings in Sterling, 69 of them dated before 1800 and 240 to the 1800s. Greek Revival leads the recorded styles with 82 buildings and Federal follows with 69; Colonial Revival has 31 and Italianate 9. Those styles were drawn around clapboard: narrow boards, plain corner boards and deep casings.",
+  "On a wall like that, exposure, the width of board left showing, is part of the house's look. We measure it and lay out the courses to land evenly at the window heads, which is the detail that shows whether a wall was done carefully. On a partial wall the existing exposure is copied board for board.",
+  "Many older walls were wrapped in aluminum at some point, and the wrap hides rot. We pull it and repair the water table, casings and corner boards before new clapboard goes up; covering them again would bring the old problem back."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "A clapboard wall is defined by its shadow line, so the choice is which board carries it. Pine or cedar, primed, paints well and is the usual pick on an old house, with the backs primed too before the boards go up. Fiber cement lap throws the same shadow line and does not rot, at the cost of weight and a repaint. Vinyl needs the least upkeep and suits houses whose proportions are less strict. We hold each against the house rather than defaulting to one."
+ ],
+ "permitHeading": "Historic status and permits",
+ "permit": "The Sterling Center Historic District carries a National Register listing. That status alone puts no limit on what a homeowner does with their own money. The fact sheet lists no district at the town level, the kind that can require a commission certificate for visible changes. Ask Sterling's building department before work anyway; the permit is theirs to decide, and we file it as your contractor.",
+ "nearbyHeading": "Clapboard work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The closest job in our files that includes clapboard is a Woburn ranch, 31 miles east. It has vinyl siding plus curved PVC trim cut on site for a Palladian arch, so it shows trim detail rather than an old house."
+ },
+ "faqs": [
+  {
+   "q": "Will a historic district stop me from changing my siding?",
+   "a": "Sterling Center is a National Register district, which does not bind a homeowner. The town lists no local district, but check with the town's building department."
+  },
+  {
+   "q": "Can fiber cement stand in for wood clapboard?",
+   "a": "It gives a similar line and does not rot. It is heavier and needs repainting."
+  },
+  {
+   "q": "Will you keep my old corner boards?",
+   "a": "If they are sound, yes. We repair them first and replace them only where rot has gone through."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service National Register FAQ; our project records.",
+ "service": "clapboard-siding",
+ "city": "sterling"
+}

@@ -1,0 +1,419 @@
+{
+ "town": "Somerville",
+ "slug": "somerville",
+ "county": "Middlesex",
+ "zip": "02143",
+ "isShopTown": false,
+ "fromShop": {
+  "straightMiles": 48,
+  "direction": "east",
+  "roadMiles": 52,
+  "minutesNoTraffic": 74,
+  "mainRoads": [
+   "I-90",
+   "Route 20"
+  ]
+ },
+ "milesFromCoast": 8,
+ "exposureBand": "near-coastal",
+ "elevationFt": 104,
+ "housing": {
+  "homes": 37756,
+  "typicalYearBuilt": 1938,
+  "pctBuiltBefore1940": 59,
+  "pctBuiltBefore1960": 69,
+  "pctBuiltBefore1980": 80,
+  "pctOwnerOccupied": 34,
+  "pctSingleFamily": 10,
+  "pctIn2to4FamilyBuildings": 64,
+  "pctByDecade": {
+   "pre1940": 59,
+   "1940s": 4,
+   "1950s": 5,
+   "1960s": 5,
+   "1970s": 6,
+   "1980s": 4,
+   "1990s": 3,
+   "2000s": 3,
+   "2010s": 8,
+   "2020s": 2
+  },
+  "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+ },
+ "structures": {
+  "detached": 3959,
+  "attached": 1608,
+  "two": 10654,
+  "threeFour": 10189,
+  "fivePlus": 11294,
+  "mobile": 50,
+  "total": 37756
+ },
+ "heating": {
+  "occupiedHomes": 35715,
+  "homes": {
+   "gas": 24824,
+   "bottled": 1108,
+   "electric": 6905,
+   "oil": 2202,
+   "coal": 12,
+   "wood": 51,
+   "solar": 79,
+   "other": 180,
+   "none": 354
+  },
+  "pct": {
+   "gas": 70,
+   "bottled": 3,
+   "electric": 19,
+   "oil": 6,
+   "other": 1,
+   "none": 1
+  },
+  "source": "ACS 2020-2024 (B25040)"
+ },
+ "medianHomeValue": 911300,
+ "utilities": {
+  "electric": "Eversource Energy (NSTAR Electric)",
+  "gas": "Eversource Energy (NSTAR Gas), National Grid (Boston Gas)",
+  "municipalLightPlant": false,
+  "source": "MassGIS utility provider layers"
+ },
+ "energyCode": {
+  "base": false,
+  "stretch": "2012-01-01",
+  "specialized": "2023-07-01",
+  "source": "Mass. DOER adoption list, 2026-11-03"
+ },
+ "buildingCode": {
+  "groundSnowPsf": 40,
+  "flatRoofSnowPsf": 30,
+  "designWindMph": 119,
+  "source": "780 CMR 10th ed., Table 301.2(2)"
+ },
+ "historic": {
+  "inventoried": 1152,
+  "datedBefore1800": 8,
+  "dated1800s": 805,
+  "dated1900to1949": 297,
+  "oldestDatedYear": 1704,
+  "stylesMostRecorded": [
+   [
+    "Queen Anne",
+    168
+   ],
+   [
+    "Second Empire",
+    155
+   ],
+   [
+    "Italianate",
+    150
+   ],
+   [
+    "Colonial Revival",
+    137
+   ],
+   [
+    "Greek Revival",
+    64
+   ],
+   [
+    "Victorian Eclectic",
+    58
+   ]
+  ],
+  "localHistoricDistricts": [
+   "Aldersey - Summit Historic District",
+   "Bow Street Historic District",
+   "Campbell Park - Meacham Road Historic District",
+   "Central - Atherton - Spring - Summer Streets",
+   "Chester Street Historic District",
+   "Columbus Avenue - Warren Avenue Historic District",
+   "Dane Street Local Historic District",
+   "East Somerville Local Historic District",
+   "Everett Street Local Historic District",
+   "Flint Street Local Historic District",
+   "Florence - Myrtle Streets Local Historic District",
+   "Harvard Hill Historic District"
+  ],
+  "nationalRegisterDistricts": [
+   "Alewife Brook Parkway",
+   "Bow Street Historic District",
+   "Central - Atherton - Spring - Summer Streets",
+   "Middlesex Canal Historic and Archaeological District",
+   "Mount Vernon Street Historic District",
+   "Mystic Valley Parkway",
+   "Spring Hill Historic District",
+   "Westwood Road Historic District"
+  ],
+  "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+ },
+ "climate": {
+  "frostNightsPerYear": 99,
+  "frostNightsRange": [
+   71,
+   118
+  ],
+  "daysNeverAboveFreezing": 24,
+  "nightsAtOrBelowZeroF": 1,
+  "precipitationInches": 49,
+  "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+ },
+ "nearestTownsWeServe": [
+  {
+   "town": "Cambridge",
+   "miles": 1,
+   "direction": "southwest"
+  },
+  {
+   "town": "Medford",
+   "miles": 2,
+   "direction": "north"
+  },
+  {
+   "town": "Arlington",
+   "miles": 3,
+   "direction": "northwest"
+  },
+  {
+   "town": "Malden",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Belmont",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Brookline",
+   "miles": 4,
+   "direction": "south"
+  }
+ ],
+ "ourPhotographedJobs": [
+  {
+   "id": "woburn-ma-siding-windows",
+   "title": "Siding, Windows & Custom PVC Trim",
+   "town": "Woburn, MA",
+   "milesFromTownCentre": 7,
+   "direction": "northwest",
+   "shows": [
+    "siding",
+    "windows",
+    "exterior-trim",
+    "clapboard-siding"
+   ],
+   "whatWasDone": "Full exterior on a Woburn ranch — new vinyl siding, replacement windows, a bay window, and curved PVC trim cut on site to fit a Palladian arch.",
+   "url": "/projects/siding-windows-custom-pvc-trim-woburn-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "reading-ma-cedar",
+   "title": "Cedar Shingle Siding",
+   "town": "Reading, MA",
+   "milesFromTownCentre": 10,
+   "direction": "north",
+   "shows": [
+    "cedar-shingle-siding"
+   ],
+   "whatWasDone": "Hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards.",
+   "url": "/projects/cedar-shingle-siding-reading-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "natick-ma-siding",
+   "title": "Split-Level Siding Replacement",
+   "town": "Natick, MA",
+   "milesFromTownCentre": 15,
+   "direction": "southwest",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Full siding tear-off and replacement in grey vinyl over the original brick base, with black shutters and white trim.",
+   "url": "/projects/split-level-siding-replacement-natick-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "framingham-ma-siding",
+   "title": "Full Vinyl Siding Replacement",
+   "town": "Framingham, MA",
+   "milesFromTownCentre": 18,
+   "direction": "southwest",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Complete vinyl siding replacement on a Cape-style home — a striking navy-blue exterior that lifted both curb appeal and energy efficiency.",
+   "url": "/projects/full-vinyl-siding-replacement-framingham-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "norfolk-ma-doors",
+   "title": "Entry & Patio Door Installation",
+   "town": "Norfolk, MA",
+   "milesFromTownCentre": 22,
+   "direction": "southwest",
+   "shows": [
+    "doors"
+   ],
+   "whatWasDone": "Sliding patio door replaced in a single day and a fiberglass entry door with sidelights — each one set, insulated and finished with full casing.",
+   "url": "/projects/entry-and-patio-door-installation-norfolk-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "marlborough-ma-siding",
+   "title": "Carriage House Fiber-Cement Siding",
+   "town": "Marlborough, MA",
+   "milesFromTownCentre": 23,
+   "direction": "west",
+   "shows": [
+    "fiber-cement-siding"
+   ],
+   "whatWasDone": "HardiePlank fiber-cement siding on a new carriage house — durable, low-maintenance protection built for New England weather.",
+   "url": "/projects/carriage-house-fiber-cement-siding-marlborough-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "hudson-ma-siding",
+   "title": "Complete Exterior Siding",
+   "town": "Hudson, MA",
+   "milesFromTownCentre": 24,
+   "direction": "west",
+   "shows": [
+    "siding"
+   ],
+   "whatWasDone": "Full exterior siding installation in olive-green vinyl on a gambrel-roof home — weather-tight, energy-efficient and cleanly finished.",
+   "url": "/projects/complete-exterior-siding-hudson-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "atkinson-nh-siding",
+   "title": "Whole-House Siding Replacement",
+   "town": "Atkinson, NH",
+   "milesFromTownCentre": 31,
+   "direction": "north",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Failing cedar shakes and mismatched vinyl stripped off, then re-clad end to end in blue-grey vinyl siding with all-new trim and corner boards.",
+   "url": "/projects/whole-house-siding-replacement-atkinson-nh/",
+   "outOfState": true
+  },
+  {
+   "id": "worcester-ma-siding",
+   "title": "Cedar-to-Vinyl Siding Transformation",
+   "town": "Worcester, MA",
+   "milesFromTownCentre": 37,
+   "direction": "west",
+   "shows": [
+    "siding",
+    "siding-replacement",
+    "exterior-trim"
+   ],
+   "whatWasDone": "Worn cedar shingles replaced with blue-grey vinyl siding and a rebuilt front porch on a Dutch Colonial.",
+   "url": "/projects/cedar-to-vinyl-siding-transformation-worcester-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "manchester-nh-siding",
+   "title": "Vinyl Siding Replacement",
+   "town": "Manchester, NH",
+   "milesFromTownCentre": 46,
+   "direction": "northwest",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Two-family in Manchester, NH stripped of its old cement-shingle siding and re-clad in grey vinyl, with new white trim and a shingle-profile gable.",
+   "url": "/projects/vinyl-siding-replacement-manchester-nh/",
+   "outOfState": true
+  }
+ ],
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "15",
+  "18",
+  "19",
+  "20",
+  "22",
+  "23",
+  "24",
+  "30",
+  "31",
+  "34",
+  "37",
+  "40",
+  "46",
+  "48",
+  "49",
+  "50",
+  "51",
+  "52",
+  "58",
+  "59",
+  "64",
+  "69",
+  "70",
+  "71",
+  "74",
+  "79",
+  "80",
+  "90",
+  "99",
+  "104",
+  "118",
+  "119",
+  "137",
+  "150",
+  "155",
+  "168",
+  "180",
+  "297",
+  "354",
+  "780",
+  "805",
+  "1108",
+  "1152",
+  "1608",
+  "1704",
+  "1938",
+  "1991",
+  "2012",
+  "2020",
+  "2023",
+  "2024",
+  "2026",
+  "2202",
+  "3959",
+  "6905",
+  "02143",
+  "10189",
+  "10654",
+  "11294",
+  "24824",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "35715",
+  "37756",
+  "911300"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "hudson",
+ "meta": "Fiber-cement siding in Hudson, MA: HardiePlank on flat walls, with joints, clearances and paint explained. A Marlborough job is 3 miles away.",
+ "answer": "Maia Construction installs James Hardie fiber-cement siding on Hudson homes. The board does not rot or burn, it is heavier than vinyl, and it needs careful cutting and flashing. Our photographed fiber-cement job is in Marlborough, 3 miles south of Hudson.",
+ "housesHeading": "The newer houses are the flat ones",
+ "houses": [
+  "Fiber cement shows every dip in a wall in low sun, so flat walls are where it sits happiest. The Census dates 14% of Hudson's homes to the 1980s, 12% to the 2000s and 8% to the 2010s. Walls from those decades are generally sheathed in sheet goods and run straight, so a fiber-cement board has a flat plane to lie against.",
+  "Older walls can need more preparation. Where studs have settled, we check the wall with a straightedge and shim it before the boards go up. A board is stiff and does not follow a dip the way vinyl does.",
+  "A board this heavy needs fastening into the framing and not only the sheathing. We keep it clear of roofs, decks and grade, and each butt joint gets flashing behind it. Where a roofline meets the wall, the board stops short of the shingles so water can run off and the bottom edge stays dry. Those gaps are small, but they decide whether the paint lasts."
+ ],
+ "materialHeading": "Board, finish and cutting",
+ "material": [
+  "The boards come primed or factory-finished, and the finished kind is sold as ColorPlus. Cutting makes dust, so we cut with dust control, and cut edges are sealed before they go on the wall. Boards are blind-nailed where the profile allows. The manufacturer's warranty depends on installing to specification, which is why we follow it to the letter."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "A fiber-cement re-side needs a building permit, which we file for you. The town's building department decides what applies, and within Hudson's Felton, Silas Historic District a change in material can need commission review first.",
+ "nearbyHeading": "Fiber cement, 3 miles away",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 3 miles south of Hudson, we installed HardiePlank on a new carriage house. The photographs show the finish and the board lines on a new, flat building. They do not show a retrofit on an older Hudson wall."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Primed board does, and the factory-finished kind is already colored."
+  },
+  {
+   "q": "Is fiber cement heavier than vinyl?",
+   "a": "Yes, noticeably, which is why fastening and wall prep matter more."
+  },
+  {
+   "q": "Does it burn?",
+   "a": "No. It does not burn and it does not rot."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); M.G.L. c. 40C; our project records (marlborough-ma-siding)."
+}

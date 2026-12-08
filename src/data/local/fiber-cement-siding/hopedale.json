@@ -1,0 +1,38 @@
+{
+ "meta": "Fiber-cement siding in Hopedale, MA: weight, snow-load clearances, gapped joints and paint. HardiePlank experience. Free written estimate.",
+ "answer": "Maia Construction installs fiber-cement siding in Hopedale: James Hardie HardiePlank boards, cut with dust control, gapped and flashed at every butt joint, and kept clear of roofs and grade.",
+ "housesHeading": "Keeping the board clear of snow",
+ "houses": [
+  "Fiber cement does not rot or burn, and it holds paint well, but it must stay dry at the edges. Hopedale's design ground snow load is 40 psf and its flat roof load 35 psf under the state code. Snow slides off a pitched roof and lands against the wall, so the bottom of the board needs clearance from every roof it meets.",
+  "We hold the boards off roof surfaces by the manufacturer's stated gap, flash behind each butt joint and seal every cut edge. The bottom course stays above grade, decks and paths, and the wall below a valley gets extra attention because drainage concentrates there.",
+  "Fiber cement is heavier than vinyl and cannot hide a wavy wall. In low sun every dip in the sheathing shows, so we check the wall for plane before hanging and shim where it is needed."
+ ],
+ "materialHeading": "The board and the finish",
+ "material": [
+  "Fiber-cement boards come factory-finished (ColorPlus) or primed for painting on site. With a median home value of $466,100, many owners want the longest repaint cycle, and the factory finish gives that. Boards are blind-nailed where the profile permits. The manufacturer's warranty depends on installing to spec, which is how we install."
+ ],
+ "permitHeading": "Permit and dust",
+ "permit": "Fiber-cement siding needs a building permit that we file with the town's building department. Cutting it throws fine dust, so we cut with dust control away from the house. On a pre-1978 house, ask us in writing how any lead paint will be handled.",
+ "nearbyHeading": "Fiber cement you can look at",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "We have not yet photographed a Hopedale job. In Marlborough, 15 miles north, we put HardiePlank on a new carriage house, which shows the material on a clean wall."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement better than vinyl?",
+   "a": "It is a different product: heavier, paintable and not prone to cracking. Vinyl costs less to maintain in labor."
+  },
+  {
+   "q": "Does it need repainting?",
+   "a": "A primed board does, on the schedule of any painted wall. A factory finish lengthens it."
+  },
+  {
+   "q": "Can it go on any wall?",
+   "a": "It needs a flat wall and clear edges, so we check both first."
+  }
+ ],
+ "service": "fiber-cement-siding",
+ "city": "hopedale",
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); 780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020; MACRIS via MassGIS; Mass. DOER; our project records."
+}

@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "oxford",
+ "meta": "Siding repair in Oxford, MA: cracked, loose or missing panels, leaks and storm damage traced to the cause. Maia Construction is 14 minutes away.",
+ "answer": "Maia Construction repairs vinyl, wood, cedar and fiber cement siding in Oxford. Our shop is 6 road miles west in Charlton, about 14 minutes by Oxford Road and Charlton Street with no traffic. We look for the cause before we close the wall.",
+ "housesHeading": "Freeze, thaw and what they do to a wall",
+ "houses": [
+  "Oxford's weather record explains a good share of siding damage. The thirty-year averages show 144 frost nights a year, as few as 117 and as many as 163, and 32 days when the temperature never climbs above freezing. Six nights a year fall to zero or below. Add 49 inches of precipitation and a wall is soaked, frozen and thawed over and over each winter.",
+  "Cold shows first in vinyl. An old panel has lost much of its flex, and on a zero-degree morning a ladder foot, a hockey puck or a chunk of ice off the eave can punch straight through it. The hole is the damage you see. The cracked nail hem above it, which lets the next course sag, is easy to miss.",
+  "Water tends to show up somewhere other than where it got in. A stain on an interior wall or a swollen board is often fed by a flashing failure a few feet away: the head of a window, the end of a roofline with no kick-out, a light fixture mounted without a block. Replacing the stained piece without finding that entry point buys one season."
+ ],
+ "materialHeading": "Matching is the hard part",
+ "material": [
+  "Siding fades, so new stock does not match a weathered wall, and older vinyl profiles are often discontinued. The workable fix is to borrow sound panels from an elevation nobody studies, such as the back of a garage, set them where the damage was, and put the new panels in the hidden spot. Painted wood and fiber cement can be patched in place, with the repainting carried to a natural break such as a corner."
+ ],
+ "permitHeading": "Insurance, permits and lead",
+ "permit": "If a storm caused the damage, we photograph it before, during and after the repair so your insurer has a record. An ordinary small repair can be exempt from a building permit; Oxford's building department decides where that line falls. On a house built before 1978, cutting into painted siding brings in the federal lead-safe rules, even for a patch.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A piece of siding blew off and I still have it. Can it go back on?", "a": "Often, yes, if its nail hem and lock are intact. Keep it flat and out of the sun, and tell us which wall it came from."},
+  {"q": "Is one cracked panel urgent?", "a": "The crack is small, but it lets rain reach the housewrap and gives wind an edge to lift. It is worth fixing before winter, not after."},
+  {"q": "Why did my siding buckle in summer when it looked fine all winter?", "a": "It was probably nailed tight. Vinyl grows in heat, and a panel that cannot slide has nowhere to go but outward. Those courses can be taken down and rehung with room to move."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; EPA RRP rule, 40 CFR 745; distance and drive time from our route data."
+}

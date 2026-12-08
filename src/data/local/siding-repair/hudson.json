@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "hudson",
+ "meta": "Siding repair in Hudson, MA: loose panels, snow and ice damage, leaks traced to flashing, and matching old vinyl from a hidden wall. HIC #204634.",
+ "answer": "Maia Construction repairs siding in Hudson by finding the cause first: a stain inside is often a flashing failure a few feet away. We match replacement panels from a hidden wall, and we tell you plainly when the damage means replacement is the better spend.",
+ "housesHeading": "Snow, ice and the damage they leave",
+ "houses": [
+  "Hudson's code ground snow load is 50 pounds on the ground, and the flat-roof figure is 35. Snow that size slides off a steep roof in a sheet and lands on whatever sits below. Lower walls, porch roofs and the siding above them take that hit, and a cracked panel or a torn lap near the ground is a common result.",
+  "Water tells its own story. A brown stain on an interior ceiling is rarely under the spot where water got in. It runs along a rafter or a stud before it shows, so we start outside at the nearest opening, roof-to-wall joint or corner, and trace the path back.",
+  "Climate pushes the same repairs along. With 48 inches of precipitation a year, a small gap in flashing gets used again and again. A gap that lets in a little water each storm can rot the sheathing behind a perfectly good-looking panel."
+ ],
+ "materialHeading": "Matching what is already on the wall",
+ "material": [
+  "Faded siding never matches new stock. The usual fix is to take panels from a hidden wall, such as the back of the house, and use them where the damage is, then put the new panels in the hidden place. When the profile has been discontinued, that borrowing is the only way to get a close match. We photograph the damage and the repair for insurance claims, and we say so if rot has gone far enough that a repair would be money wasted."
+ ],
+ "permitHeading": "Permits for repairs",
+ "permit": "Small, ordinary repairs can be exempt from a building permit, and the town's building department decides where that line falls. A repair that grows into a wall of new siding may need one. If the house sits in the Felton, Silas Historic District, ask before changing anything visible from the street.",
+ "nearbyHeading": "Repair photographs",
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Is a loose panel an emergency?",
+   "a": "A flapping panel can tear off in the next wind and let water in behind it, so we treat it as one of the first calls to make."
+  },
+  {
+   "q": "Will a repaired section look different?",
+   "a": "It can, if the sun has faded the rest. Taking panels from a hidden wall keeps the difference out of sight."
+  },
+  {
+   "q": "Does insurance cover storm damage to siding?",
+   "a": "That depends on your policy. We document the damage in photographs so you have them for a claim."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); NOAA RCC-ACIS (1991-2020 normals); M.G.L. c. 40C."
+}

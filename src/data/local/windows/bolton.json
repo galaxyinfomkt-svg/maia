@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "bolton",
+ "meta": "Window replacement in Bolton, MA: fogged 1990s double-pane units, oil-heated houses, insert or full frame, and Mass Save terms for 2026. Free estimate.",
+ "answer": "Maia Construction replaces windows in Bolton houses. Each opening is measured on its own, and the choice between a pocket insert and a full-frame unit comes down to the condition of the sill. The written price is free.",
+ "housesHeading": "Windows from the 1990s are fogging now",
+ "houses": [
+  "The Census says 18% of Bolton's homes date from the 1990s and 15% from the 2000s. Double-pane windows from those years are at the age when the edge seal gives out. You see a cloudy film or beads of moisture trapped between the panes that no cloth will reach. The glass is not cracked, but it no longer insulates as designed.",
+  "Frames from those decades are normally square and solid, so a pocket insert can slide into the existing frame and the inside casing stays untouched. Press a screwdriver into the sill before deciding. If it sinks in, or if the frame has twisted so that a level shows a gap, the opening needs a full frame, and we say so in the quote instead of forcing an insert in.",
+  "Every opening gets its own tape-measure visit, at three heights and three widths, and the unit is ordered to the smallest figure. A pan goes under the sill and foam around the jamb. Bedrooms are checked for an opening large enough to exit through before anything is ordered."
+ ],
+ "materialHeading": "Glass for a house on delivered fuel",
+ "material": [
+  "Of 1976 occupied homes, the Census counts 1285 on oil, 313 on bottled gas and 283 on electric heat. That makes delivered fuel the norm in this town, so every degree that leaks through a window is a degree someone paid a truck to bring. The glass coating is picked wall by wall. Marvin and Pella are the two window makers whose names appear in our own job photographs."
+ ],
+ "permitHeading": "Rebate terms, old paint and permit",
+ "permit": "National Grid is Bolton's electric utility and Eversource its gas utility, and both sponsor Mass Save. The 2026 listing pays $75 per window, but only when single-pane windows come out in favor of ENERGY STAR Most Efficient models, and only after a Home Energy Assessment counts them. Check masssave.com for current terms. The federal credit covered work completed through December 31, 2025, so a 2026 install does not qualify. A house built before 1978 triggers federal lead-safe handling when old sashes are disturbed, and you should ask in writing how we will manage it. Expect a building permit, which we file.",
+ "nearbyHeading": "A job with windows, from nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 23 miles east of Bolton, a ranch had replacement windows and a bay put in alongside new vinyl siding. The photographs are of a ranch, not of a Bolton house."
+ },
+ "faqs": [
+  {
+   "q": "Can I fix a window that has fogged between the panes?",
+   "a": "The sealed glass unit is what has failed, so the glass is what gets replaced."
+  },
+  {
+   "q": "How do you decide between an insert and a full frame?",
+   "a": "A firm sill and a square frame allow an insert. A soft sill or a twisted frame means a full frame."
+  },
+  {
+   "q": "Is there still a federal credit for new windows?",
+   "a": "No. It ended for work done after December 31, 2025."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; project photo captions."
+}

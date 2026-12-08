@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "boxborough",
+ "meta": "Vinyl siding in Boxborough, MA: panels for 1970s and 1990s houses, 117 mph code wind, and the permit and written-contract rules. HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Boxborough houses, coming from our Charlton shop over I-290, I-495 and Route 20, 41 road miles. Each panel is left free to slide on its fasteners, over a drainable wrap with flashed openings. The estimate is written and costs nothing.",
+ "housesHeading": "Vinyl on a town built in two waves",
+ "houses": [
+  "Boxborough grew in two bursts. The Census puts 24% of its homes in the 1970s and 29% in the 1990s, and the typical year built is 1989. Siding from either decade has been through a long run of seasons, and vinyl of that age can crack under a light knock, show white stress lines at the nail slots, or bow where a panel was driven home too hard.",
+  "On a bare wall the sequence is wrap first, with taped seams, then flashing around each opening and a kick-out where a lower roof ends on the wall. Panels come last. They hang rather than clamp, because a panel gains and loses about a quarter inch of length across the seasons, a January night against a July afternoon.",
+  "The building code assigns Boxborough a design wind speed of 117 mph. It is a design figure, not a forecast. We use it to check each panel's published wind rating and to keep the maker's nail spacing at the gable ends, where wind loads the wall hardest."
+ ],
+ "materialHeading": "Which panel for which wall",
+ "material": [
+  "Foam-backed vinyl is stiffer and adds a little warmth. A 1970s wall with thin insulation gets the most from it. The 1990s houses already hold more insulation, so the case for foam there is a flatter face on long walls and a panel that resists dents. We write both into the estimate for comparison."
+ ],
+ "permitHeading": "Permit and written contract",
+ "permit": "Re-siding generally calls for a building permit from the town, and minor repairs can be exempt; the building department decides. We file as the contractor. Massachusetts law also wants a written contract for any home job over $1,000: start and finish dates, a payment schedule and our HIC registration, with the deposit held to a third of the price.",
+ "nearbyHeading": "Vinyl on a gambrel in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not photographed a Boxborough job. The nearest vinyl exterior we have is 7 miles south in Hudson: olive-green panels across a home with a gambrel roof, including its corners and roof edges."
+ },
+ "faqs": [
+  {
+   "q": "My vinyl is faded but not cracked. Must it go?",
+   "a": "Not necessarily. Faded vinyl can last if it is still flexible. Press a thumbnail into a panel on a cold sunny side; if it cracks, it is finished."
+  },
+  {
+   "q": "Is a foam backer worth it?",
+   "a": "It depends on the wall behind. Thin insulation behind the wall is where it earns its keep, though the stiffer panel helps anywhere."
+  },
+  {
+   "q": "Can you do just the front?",
+   "a": "You can, but an old wall beside a new one shows the age difference, especially where the colours have shifted."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 142A; our project records."
+}

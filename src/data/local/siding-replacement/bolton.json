@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "bolton",
+ "meta": "Siding replacement in Bolton, MA: when a tear-off beats a patch on 1960s and 1970s houses, what is found under old layers, and the written scope.",
+ "answer": "Maia Construction strips Bolton houses down to the sheathing before new siding goes on. Sheathing, sills and band joists that turn out to be damaged are repaired and photographed, and priced at the rate agreed in the written scope.",
+ "housesHeading": "Deciding on a full tear-off",
+ "houses": [
+  "The Census says 40% of Bolton's homes were built before 1980, and the 1960s and 1970s together account for 25% (10+15). Siding from those decades is at or past the end of its life. It may be painted wood that no longer holds paint, aluminium that dents and chalks, or asbestos-cement shingles that were put up as a lasting product and are now brittle.",
+  "A wall that old is often covered by a second skin. Someone added vinyl or aluminium over the first siding, and the two layers hold moisture between them. The only way to see the sheathing is to take every layer off. Covering over old siding is rarely a good idea, because you bury whatever problem sits underneath.",
+  "The tear-off is also when the framing speaks. Soft sheathing under a window, a rotted sill plate, or a band joist stained from a long-dead gutter show up when the wall is open. We photograph each one, repair it, and bill at the agreed rate, so a surprise does not turn into an argument."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "The decision about the new material comes after the tear-off, not before. Once the wall is bare and flat, vinyl, fiber cement, cedar shingle or primed wood lap can all go on, each over new drainable wrap and flashing at every opening. Pick the material by what the house is: a 1970s colonial and a 1960s ranch will not wear the same cladding the same way."
+ ],
+ "permitHeading": "Permit, lead and asbestos",
+ "permit": "A full re-side is work the town's building department decides on, and we file for it as the contractor. On a house built before 1978, federal lead-safe rules apply when painted surfaces are disturbed, so ask in writing how that will be handled. Asbestos-cement shingles, which turn up under later siding on mid-century houses, are regulated by MassDEP for removal and disposal. If your walls might have them, ask before work starts.",
+ "nearbyHeading": "A whole-house replacement nearby",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "In Framingham, 14 miles southeast of Bolton's center, a Cape-style home had its siding replaced with navy-blue vinyl. The photographs show the finished wall, not the tear-off."
+ },
+ "faqs": [
+  {
+   "q": "Why not put new siding over the old?",
+   "a": "It buries whatever is wrong underneath, and the extra layer keeps the wall from being flashed correctly."
+  },
+  {
+   "q": "What if you find rot?",
+   "a": "We photograph it, repair it, and charge the agreed rate written into the scope."
+  },
+  {
+   "q": "Could my old shingles contain asbestos?",
+   "a": "Mid-century houses can have asbestos-cement shingles. Ask before work starts so the removal is handled under the state rule."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule; 310 CMR 7.15; M.G.L. c. 142A; our Framingham job record.",
+ "derived": {
+  "25": "10+15"
+ }
+}

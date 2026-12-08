@@ -1,0 +1,26 @@
+{
+ "service": "windows",
+ "city": "worcester",
+ "meta": "Window replacement in Worcester, MA: insert or full-frame, old sash-weight openings, bays, and the honest 2026 rebate picture. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Worcester homes, measuring each opening separately and flashing each new unit with a sill pan. We work from Charlton, 14 road miles out, and we are registered with the state as HIC #204634. You get a written price per opening.",
+ "housesHeading": "Worcester openings, one at a time",
+ "houses": [
+  "The typical Worcester home was built in 1951 according to the Census, and a large share is far older, so the window we remove is frequently an original wood double-hung running on ropes and iron weights. Behind the casing on each side is a hollow pocket for those weights, open to the outdoors. Dropping a new insert into that frame without filling the pockets leaves two uninsulated chimneys beside every window. We take the weights out and insulate the pockets.",
+  "Old frames are also out of square. We measure width and height at three points each and order to the tightest, so the gap around the unit is even and can be sealed properly. Where the sill is soft or the frame has racked, an insert will never close right, and we quote a full-frame replacement in its place.",
+  "Bays need their own plan. A three-decker often carries one on every floor, made of several narrow double-hungs, and the angled mullions between them are where water gets in. We flash those joints and check the bay roof and skirt while the staging is up."
+ ],
+ "materialHeading": "Glass, heat and what the fuel bill says",
+ "material": [
+  "Of Worcester's 79,501 occupied homes, the Census counts 40,718 heated with utility gas and 22,805 with electricity. The electric-heat homes gain the most from better glass, because heat lost through the glass usually costs more to replace. For them a triple-pane unit on the north and west walls can make sense. For a gas-heated house, a good double-pane unit with a low-e coating and careful air sealing around the frame usually covers it. We specify glass by the direction each wall faces."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Worcester's electricity comes from National Grid and its gas from Eversource, both Mass Save sponsors. For 2026 Mass Save lists $75 per window only where single-pane windows are replaced with ENERGY STAR Most Efficient models after a Home Energy Assessment; check masssave.com for current terms. The federal credit ended with work done through December 31, 2025. Pulling old sashes on a house built before 1978 comes under federal lead-safe rules. The city's landlord guidance lists window replacement as work that needs a permit.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "Can you replace windows in an occupied apartment?", "a": "Yes. We close one opening before starting the next, so no room is left open, and floors and furniture near each window are covered while we work."},
+  {"q": "Do bedroom windows have to be a certain size?", "a": "Bedrooms need a window large enough to climb out of in a fire. A replacement that shrinks the clear opening can break that rule, so we check egress on every bedroom before ordering."},
+  {"q": "Do you have a Worcester window job to show?", "a": "Our photographed window work is elsewhere: the full exterior in Woburn, 36 miles northeast, included replacement windows and a bay."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25035, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; City of Worcester landlord guidance (2025)."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "dover",
+ "meta": "Vinyl siding in Dover, MA: panels for the 1960s and 1970s houses that fill the town, hung loose over drainable wrap. HIC #204634, free written estimate.",
+ "answer": "Dover is 44 road miles from our Charlton shop by I-90 and Route 20, and Maia Construction makes the drive to hang vinyl siding on its houses. Standard or foam-backed panels go over drainable wrap with taped seams, and the estimate is written and free.",
+ "housesHeading": "The 1960s house and its first vinyl",
+ "houses": [
+  "Dover's typical house dates from 1970, and the Census puts 27% of its homes in the 1960s alone, with another 13% from the 1980s. A house from those years can be on its first or second siding, with ordinary stud framing behind it. With 96% of homes single-family, nearly every wall belongs to a freestanding house with a roofline and sun exposure all its own.",
+  "On such a house the south and west faces age fastest. Panels that took thirty summers of sun go chalky, and the colors differ from the sheltered north side. Where old vinyl comes off, a strip that sat behind a shutter or downspout often shows how much the rest has faded. New panels are ordered together so the whole house changes color at once.",
+  "How a panel is hung matters as much as which one. A panel nailed tight cannot move, and the first hot week bows it. Each nail goes in the center of its slot and stops short of pinning the hem, so the panel can shift along the wall as the temperature moves."
+ ],
+ "materialHeading": "Choosing a panel for a 1970 wall",
+ "material": [
+  "A wall built around 1970 may hold only modest insulation, so foam-backed vinyl is worth a quote: it stiffens the face and adds some warmth. For a house from the 2010s, which Dover also has, standard vinyl in a heavier gauge is usually enough. A single written scope lists both so you can compare."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A full re-side needs a building permit, and the town's building department decides the details. We prepare the application and file it as the contractor, using our state HIC registration.",
+ "nearbyHeading": "Vinyl photographed in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Our nearest all-vinyl exterior in the photo set is in Hudson, 18 miles northwest of Dover: olive-green panels on a gambrel-roof house. It is a different house shape, but it shows the finished corners, window surrounds and trim."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl go over the siding I have now?",
+   "a": "We advise against it. A second layer hides what the wall is doing, and the new panels follow every bump. Taking the old skin off lets us inspect first."
+  },
+  {
+   "q": "What colors fade least?",
+   "a": "Any color fades over time. We bring samples to the wall so you can judge them in your own light."
+  },
+  {
+   "q": "Does vinyl make the house noisy in wind?",
+   "a": "Rattling usually points to a loose corner or a panel that was hung wrongly. We check the fixing and the locks."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25024); our project records."
+}

@@ -1,0 +1,400 @@
+{
+ "town": "Douglas",
+ "slug": "douglas",
+ "county": "Worcester",
+ "zip": "01516",
+ "isShopTown": false,
+ "fromShop": {
+  "straightMiles": 13,
+  "direction": "southeast",
+  "roadMiles": 18,
+  "minutesNoTraffic": 34,
+  "mainRoads": [
+   "Route 16",
+   "I-395",
+   "Oxford Road"
+  ]
+ },
+ "milesFromCoast": 45,
+ "exposureBand": "inland",
+ "elevationFt": 613,
+ "housing": {
+  "homes": 3497,
+  "typicalYearBuilt": 1986,
+  "pctBuiltBefore1940": 22,
+  "pctBuiltBefore1960": 26,
+  "pctBuiltBefore1980": 41,
+  "pctOwnerOccupied": 84,
+  "pctSingleFamily": 83,
+  "pctIn2to4FamilyBuildings": 7,
+  "pctByDecade": {
+   "pre1940": 22,
+   "1940s": 3,
+   "1950s": 1,
+   "1960s": 5,
+   "1970s": 10,
+   "1980s": 14,
+   "1990s": 19,
+   "2000s": 14,
+   "2010s": 7,
+   "2020s": 4
+  },
+  "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+ },
+ "structures": {
+  "detached": 2888,
+  "attached": 98,
+  "two": 102,
+  "threeFour": 151,
+  "fivePlus": 215,
+  "mobile": 23,
+  "total": 3497
+ },
+ "heating": {
+  "occupiedHomes": 3320,
+  "homes": {
+   "gas": 22,
+   "bottled": 588,
+   "electric": 302,
+   "oil": 1973,
+   "coal": 6,
+   "wood": 120,
+   "solar": 46,
+   "other": 243,
+   "none": 20
+  },
+  "pct": {
+   "gas": 1,
+   "bottled": 18,
+   "electric": 9,
+   "oil": 59,
+   "wood": 4,
+   "solar": 1,
+   "other": 7,
+   "none": 1
+  },
+  "source": "ACS 2020-2024 (B25040)"
+ },
+ "medianHomeValue": 470600,
+ "utilities": {
+  "electric": "National Grid (Massachusetts Electric)",
+  "gas": null,
+  "municipalLightPlant": false,
+  "source": "MassGIS utility provider layers"
+ },
+ "energyCode": {
+  "base": false,
+  "stretch": "2017-07-01",
+  "specialized": null,
+  "source": "Mass. DOER adoption list, 2026-11-03"
+ },
+ "buildingCode": {
+  "groundSnowPsf": 40,
+  "flatRoofSnowPsf": 35,
+  "designWindMph": 120,
+  "source": "780 CMR 10th ed., Table 301.2(2)"
+ },
+ "historic": {
+  "inventoried": 434,
+  "datedBefore1800": 28,
+  "dated1800s": 312,
+  "dated1900to1949": 80,
+  "oldestDatedYear": 1740,
+  "stylesMostRecorded": [
+   [
+    "Greek Revival",
+    97
+   ],
+   [
+    "Federal",
+    61
+   ],
+   [
+    "Victorian Eclectic",
+    56
+   ],
+   [
+    "Colonial Revival",
+    54
+   ],
+   [
+    "Colonial",
+    33
+   ],
+   [
+    "Italianate",
+    18
+   ]
+  ],
+  "localHistoricDistricts": [],
+  "nationalRegisterDistricts": [
+   "Hayward Mill Historic District",
+   "Old Douglas Center Historic District"
+  ],
+  "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+ },
+ "climate": {
+  "frostNightsPerYear": 132,
+  "frostNightsRange": [
+   108,
+   150
+  ],
+  "daysNeverAboveFreezing": 33,
+  "nightsAtOrBelowZeroF": 4,
+  "precipitationInches": 49,
+  "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+ },
+ "nearestTownsWeServe": [
+  {
+   "town": "Uxbridge",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Sutton",
+   "miles": 7,
+   "direction": "north"
+  },
+  {
+   "town": "Webster",
+   "miles": 7,
+   "direction": "west"
+  },
+  {
+   "town": "Oxford",
+   "miles": 8,
+   "direction": "northwest"
+  },
+  {
+   "town": "Dudley",
+   "miles": 9,
+   "direction": "west"
+  },
+  {
+   "town": "Northbridge",
+   "miles": 9,
+   "direction": "northeast"
+  }
+ ],
+ "ourPhotographedJobs": [
+  {
+   "id": "worcester-ma-siding",
+   "title": "Cedar-to-Vinyl Siding Transformation",
+   "town": "Worcester, MA",
+   "milesFromTownCentre": 15,
+   "direction": "north",
+   "shows": [
+    "siding",
+    "siding-replacement",
+    "exterior-trim"
+   ],
+   "whatWasDone": "Worn cedar shingles replaced with blue-grey vinyl siding and a rebuilt front porch on a Dutch Colonial.",
+   "url": "/projects/cedar-to-vinyl-siding-transformation-worcester-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "norfolk-ma-doors",
+   "title": "Entry & Patio Door Installation",
+   "town": "Norfolk, MA",
+   "milesFromTownCentre": 22,
+   "direction": "east",
+   "shows": [
+    "doors"
+   ],
+   "whatWasDone": "Sliding patio door replaced in a single day and a fiberglass entry door with sidelights — each one set, insulated and finished with full casing.",
+   "url": "/projects/entry-and-patio-door-installation-norfolk-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "framingham-ma-siding",
+   "title": "Full Vinyl Siding Replacement",
+   "town": "Framingham, MA",
+   "milesFromTownCentre": 23,
+   "direction": "northeast",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Complete vinyl siding replacement on a Cape-style home — a striking navy-blue exterior that lifted both curb appeal and energy efficiency.",
+   "url": "/projects/full-vinyl-siding-replacement-framingham-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "marlborough-ma-siding",
+   "title": "Carriage House Fiber-Cement Siding",
+   "town": "Marlborough, MA",
+   "milesFromTownCentre": 23,
+   "direction": "northeast",
+   "shows": [
+    "fiber-cement-siding"
+   ],
+   "whatWasDone": "HardiePlank fiber-cement siding on a new carriage house — durable, low-maintenance protection built for New England weather.",
+   "url": "/projects/carriage-house-fiber-cement-siding-marlborough-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "hudson-ma-siding",
+   "title": "Complete Exterior Siding",
+   "town": "Hudson, MA",
+   "milesFromTownCentre": 25,
+   "direction": "north",
+   "shows": [
+    "siding"
+   ],
+   "whatWasDone": "Full exterior siding installation in olive-green vinyl on a gambrel-roof home — weather-tight, energy-efficient and cleanly finished.",
+   "url": "/projects/complete-exterior-siding-hudson-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "natick-ma-siding",
+   "title": "Split-Level Siding Replacement",
+   "town": "Natick, MA",
+   "milesFromTownCentre": 26,
+   "direction": "northeast",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Full siding tear-off and replacement in grey vinyl over the original brick base, with black shutters and white trim.",
+   "url": "/projects/split-level-siding-replacement-natick-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "woburn-ma-siding-windows",
+   "title": "Siding, Windows & Custom PVC Trim",
+   "town": "Woburn, MA",
+   "milesFromTownCentre": 43,
+   "direction": "northeast",
+   "shows": [
+    "siding",
+    "windows",
+    "exterior-trim",
+    "clapboard-siding"
+   ],
+   "whatWasDone": "Full exterior on a Woburn ranch — new vinyl siding, replacement windows, a bay window, and curved PVC trim cut on site to fit a Palladian arch.",
+   "url": "/projects/siding-windows-custom-pvc-trim-woburn-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "reading-ma-cedar",
+   "title": "Cedar Shingle Siding",
+   "town": "Reading, MA",
+   "milesFromTownCentre": 46,
+   "direction": "northeast",
+   "shows": [
+    "cedar-shingle-siding"
+   ],
+   "whatWasDone": "Hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards.",
+   "url": "/projects/cedar-shingle-siding-reading-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "atkinson-nh-siding",
+   "title": "Whole-House Siding Replacement",
+   "town": "Atkinson, NH",
+   "milesFromTownCentre": 63,
+   "direction": "northeast",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Failing cedar shakes and mismatched vinyl stripped off, then re-clad end to end in blue-grey vinyl siding with all-new trim and corner boards.",
+   "url": "/projects/whole-house-siding-replacement-atkinson-nh/",
+   "outOfState": true
+  },
+  {
+   "id": "manchester-nh-siding",
+   "title": "Vinyl Siding Replacement",
+   "town": "Manchester, NH",
+   "milesFromTownCentre": 67,
+   "direction": "north",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Two-family in Manchester, NH stripped of its old cement-shingle siding and re-clad in grey vinyl, with new white trim and a shingle-profile gable.",
+   "url": "/projects/vinyl-siding-replacement-manchester-nh/",
+   "outOfState": true
+  }
+ ],
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "22",
+  "23",
+  "25",
+  "26",
+  "28",
+  "33",
+  "34",
+  "35",
+  "40",
+  "41",
+  "43",
+  "45",
+  "46",
+  "49",
+  "54",
+  "56",
+  "59",
+  "61",
+  "63",
+  "67",
+  "80",
+  "83",
+  "84",
+  "97",
+  "98",
+  "102",
+  "108",
+  "120",
+  "132",
+  "150",
+  "151",
+  "215",
+  "243",
+  "302",
+  "312",
+  "395",
+  "434",
+  "588",
+  "613",
+  "780",
+  "1740",
+  "1973",
+  "1986",
+  "1991",
+  "2017",
+  "2020",
+  "2024",
+  "2026",
+  "2888",
+  "3320",
+  "3497",
+  "01516",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "470600"
+ ]
+}

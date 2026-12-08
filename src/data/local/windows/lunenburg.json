@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "lunenburg",
+ "meta": "Window replacement in Lunenburg, MA: insert or full-frame, glass for oil-heated houses, and the 2026 Mass Save and tax-credit facts. Free written estimate.",
+ "answer": "Maia Construction does window replacement for Lunenburg houses. Every opening is taken on its own terms: sound frames get an insert and keep their interior casing, and rotted ones get a full-frame unit. The estimate arrives in writing, one line for each opening, at no charge.",
+ "housesHeading": "Heating oil and the glass that leaks it",
+ "houses": [
+  "Of Lunenburg's 4,744 occupied homes, the Census counts 2,424 heated with oil, which is 51% of the town. Gas heats 931 homes and electricity 488. In an oil-heated house, heat lost through glass and frame is fuel that has to be bought again, so a good window and a sealed frame are worth the most there.",
+  "The glass coating is picked wall by wall, according to which way each wall faces. On the cold sides of the house, triple glazing can be worth pricing when the fuel bill is what worries you. A well-sealed double glazed unit covers the other walls.",
+  "A double-pane unit that has fogged between the panes has a failed seal, and it is the unit, not the frame, that needs replacing."
+ ],
+ "materialHeading": "Insert or full-frame",
+ "material": [
+  "An insert goes inside the existing frame, so the casing indoors stays untouched, provided the frame and sill are in good condition. A full-frame job strips the opening to the studs, which is the answer for a spongy sill or a frame that has racked. Width and height are each measured in three places. Our job photos show Marvin and Pella windows. One opening is closed before the next is opened."
+ ],
+ "permitHeading": "Mass Save, the credit, and the permit",
+ "permit": "A window replacement should be permitted, and the town's building department decides the details. We file as the contractor. Lunenburg adopted the state's stretch energy code on July 1, 2014. Electricity here comes from Unitil, and gas from National Grid or Unitil. National Grid is a Mass Save sponsor; we cannot confirm Unitil's status, so check masssave.com for terms before you order. For 2026 Mass Save lists $75 a window, and only for swapping out single-pane windows for ENERGY STAR Most Efficient models that an assessment counted first. The federal tax credit covered improvements through the end of 2025.",
+ "nearbyHeading": "Windows we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The closest window project with photographs is in Woburn, 30 miles east. A ranch got new windows and a bay, plus curved PVC trim around a Palladian arch. It shows the work done on a bay, and not an oil-heated house."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace one window and leave the rest?",
+   "a": "Yes. Each opening is finished independently, so a single window can go in without touching the rest, though it will look clearer than its neighbours."
+  },
+  {
+   "q": "Do bedroom windows have to be a certain size?",
+   "a": "A bedroom window must be big enough to get out through in an emergency. A unit that makes the clear opening smaller can fail that test, so the size is confirmed before anything is ordered."
+  },
+  {
+   "q": "Is a tax credit available for windows this year?",
+   "a": "No. The federal credit stopped with 2025 work, which means windows put in during 2026 do not qualify."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08); our project records."
+}

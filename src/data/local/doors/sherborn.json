@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "sherborn",
+ "meta": "Entry doors, patio sliders and storm doors in Sherborn, MA: sill pans, flashed openings, fiberglass or insulated steel. Free written estimate.",
+ "answer": "Entry, patio, French and storm doors are what we fit in Sherborn. A door that misbehaves is usually telling you about its opening, so we examine the sill, threshold and framing before ordering a thing. Our estimate is on paper and free.",
+ "housesHeading": "Doors on detached houses",
+ "houses": [
+  "The Census counts 1,417 detached homes among Sherborn's 1,588, and 89% of homes are single-family. A house on its own lot has its own front, side and back entries and often a slider to a deck or patio, and each of them is the owner's to decide, with no shared hallway door in the picture.",
+  "A sticking or leaking door is usually a problem with the opening: a sill that was never flashed, framing that settled out of square, a threshold set at the wrong height. Swapping the slab alone would leave the cause in place. We open the sill area and look first.",
+  "The unit goes in on a sill pan and is fixed through to the framing, with long screws at the hinges. Nothing is left open to the night: before the crew leaves, the opening is closed and secured."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders and storm doors",
+ "material": [
+  "Fiberglass keeps its shape, shrugs off dents and does not rust. Insulated steel suits a covered entry. For a back wall there are sliding and French patio doors, and storm doors for entries that take the weather. Each unit is set, insulated and finished with full casing."
+ ],
+ "permitHeading": "Permit and lead",
+ "permit": "Whether a door swap needs a permit is up to Sherborn's building department. When the opening changes size, we ask before we order. Casings and thresholds on a house built before 1978 may carry old paint, and disturbing it brings in federal lead-safe rules, so ask in writing how that will be handled.",
+ "nearbyHeading": "Door work we have photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door photographs come from Norfolk, 9 miles from Sherborn: a sliding patio door replaced, and a fiberglass entry door with sidelights, each set and insulated with full casing. Neither is a Sherborn house."
+ },
+ "faqs": [
+  {
+   "q": "Why does my entry door stick in summer?",
+   "a": "Often the framing has settled, or the sill has swelled. We check the opening before suggesting a new door."
+  },
+  {
+   "q": "Do you install storm doors?",
+   "a": "Yes, along with entry doors, sliders and French doors."
+  },
+  {
+   "q": "Is my house secure while the old door is out?",
+   "a": "Yes. The opening is closed and secured before we leave."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); EPA RRP rule; our project records."
+}

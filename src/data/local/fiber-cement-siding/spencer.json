@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "spencer",
+ "meta": "Fiber cement siding in Spencer, MA: James Hardie plank on walls checked for flatness, joints flashed, clearances kept above snow and grade.",
+ "answer": "In Spencer, Maia Construction hangs fiber cement lap siding, James Hardie plank among it, on houses whose owners like painted wood but are tired of rot. Because the plank is stiff and heavy, we true the wall before the first course and put flashing behind each butt joint. A written estimate costs nothing.",
+ "housesHeading": "Which Spencer walls take the board well",
+ "houses": [
+  "Fiber cement is a long-horizon material, and Spencer's numbers suit that. The Census reports that 63% of the town's homes are lived in by their owners and puts the median value at $382,000. An owner who plans to stay is the one who gains from a board that does not rot, does not burn and still reads as painted wood from the road.",
+  "The board suits some walls here more readily than others. Homes from the 1950s and from the 1960s each make up 10% of the town's stock, and houses of those years often have straight, regular framing. That matters because fiber cement does not bend to follow a wall. In low morning or evening sun it shows every dip and crown behind it, so we run a straightedge over the sheathing and shim or plane before the first course.",
+  "Clearances are the other discipline. The board has to stop short of roof shingles, deck boards and the ground, and where snow can lie against the foundation for weeks, that gap keeps the lowest course out of meltwater. Cut ends are sealed, and butt joints are gapped with flashing behind each one."
+ ],
+ "materialHeading": "Finish and weight",
+ "material": [
+  "The first decision is finish. Factory-finished board arrives in its color, while primed board is painted on site in any color you choose. The second is weight: a plank is far heavier than a vinyl panel, so it is cut on the ground with dust control and the staging is planned around it. Its warranty depends on installing to the manufacturer's written instructions."
+ ],
+ "permitHeading": "Paperwork before the first plank",
+ "permit": "A fiber cement re-side needs a building permit in the ordinary course, and we file it as the contractor. State law also requires a written contract for work over $1,000, showing the payment schedule and our registration, HIC #204634. A deposit cannot exceed one-third of the price unless special-order material costs more.",
+ "nearbyHeading": "The Marlborough carriage house",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "We have one fiber cement project in our photo record: a carriage house in Marlborough, 24 miles east, built new and sided in HardiePlank. It shows the finished plank and its joints, not how an older wall is prepared."
+ },
+ "faqs": [
+  {
+   "q": "Can a house from before 1940 carry fiber cement?",
+   "a": "The frame carries it without trouble. What an old wall may lack is a flat surface, and furring strips can supply one before the planks go on."
+  },
+  {
+   "q": "Does it crack in hard frost?",
+   "a": "Planks set with the required gaps and kept clear of standing water handle freezing weather."
+  },
+  {
+   "q": "Do the gables have to be plank too?",
+   "a": "No. Lap on the main walls with a shingle-profile panel up in the gable is a familiar layout, and the seam where they meet is flashed."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25034); M.G.L. c. 142A; our project records."
+}

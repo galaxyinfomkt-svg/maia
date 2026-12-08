@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "webster",
+ "meta": "Siding repair in Webster, MA: cracked or loose vinyl, soft wood, storm damage and leaks traced to their source. Call Maia Construction, (508) 859-9880.",
+ "answer": "Loose, cracked, missing or leaking siding in Webster is repair work Maia Construction takes on in vinyl, wood, cedar and fiber cement. We trace the cause before patching, because the stain or gap you can see is often some distance from where water gets in.",
+ "housesHeading": "A long freezing season on the wall",
+ "houses": [
+  "Webster's climate record for 1991-2020 averages 143 nights a year at or below freezing, with the mildest year at 119 and the hardest at 160. On 30 days the temperature stays below freezing around the clock, and on about 6 nights it drops to zero Fahrenheit or lower. Siding spends a large part of the year cold, and cold changes how it fails.",
+  "Old vinyl loses its flex at those temperatures. Typical cold-weather failures are a panel cracked by a ladder, a ball or ice sliding off the eave, and a course that has come unhooked at a corner and rattles. Those are small jobs if the vinyl around them can still be unzipped without breaking, which we test on a hidden wall before promising a clean repair.",
+  "Freeze and thaw treat painted wood and cedar differently. Water enters at an open butt joint, a split or a failed caulk line, freezes, and widens the gap a little with each cycle. By spring the paint is lifting around the joint and the board end is soft. Replacing that board fixes the symptom. Finding out why water reached it, often a missing piece of flashing above, fixes the wall."
+ ],
+ "materialHeading": "Matching what is already there",
+ "material": [
+  "Faded siding does not match new stock out of the box, and many older vinyl profiles are no longer made. We bring samples to the wall. When nothing current fits, sound panels come off a side nobody sees for the visible repair, and the new material takes their place. Wood clapboards and cedar shingles can be woven in one at a time, and new cedar reads lighter than its neighbors for a season or two."
+ ],
+ "permitHeading": "Storm claims and when a permit applies",
+ "permit": "The state code rates Webster for a 119 mph design wind, and gusts well short of that can strip a course. For an insurance claim we photograph the damage before, during and after the repair. Ordinary small repairs can be exempt from a building permit, and the town's building department decides where that line falls.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Water is staining a ceiling near an outside wall. Is that the siding?",
+   "a": "It can be, but look higher first. Leaks like this often start at a window head, a roof-to-wall joint or a missing diverter flashing a few feet from the stain. We find the entry point before opening the wall."
+  },
+  {
+   "q": "Can a cracked vinyl panel be glued or caulked?",
+   "a": "As a stopgap to keep water out, yes. It will show, and caulk stops the panel from moving. Swapping the panel is the proper repair."
+  },
+  {
+   "q": "At what point does repair stop making sense?",
+   "a": "Once rot runs past the damaged area into the sheathing, or once panels are so brittle that each fix breaks its neighbor. Then we say so and price the larger job separately."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid at the town center), 1991-2020 averages; 780 CMR Table 301.2(2)."
+}

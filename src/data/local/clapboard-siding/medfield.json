@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "medfield",
+ "meta": "Clapboard siding in Medfield, MA: wood, fiber cement or vinyl clapboard for Colonial Revival, Greek Revival and Federal houses, trim repaired first.",
+ "answer": "Maia Construction installs and restores clapboard on Medfield houses, in primed wood, fiber cement lap or vinyl. We match the existing exposure, repair trim first and lay the courses so they land evenly at window heads. Estimates are free.",
+ "housesHeading": "A town of clapboard houses",
+ "houses": [
+  "The state inventory records 478 historic buildings in Medfield. Of those, 69 date from before 1800 and 231 from the 1800s, and the oldest carries the date 1650. Houses of that age are mostly clad in horizontal board.",
+  "The recorded styles explain why the profile matters. Colonial Revival leads with 48 buildings, then Greek Revival with 42 and Federal with 27. All three use a narrow, even reveal and plain corner boards, and the proportion of board to window belongs to the look. A wider exposure reads as wrong from the road.",
+  "Clapboard is a profile, not a material, so trim is the first job. Corner boards, casings and the water table are repaired before any board goes up, and old aluminium wrap is taken down because it hides rot. Wood boards are primed on the back, too."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "Pine or cedar, primed, is the choice where the house must look as it was built. Fiber cement lap throws the same shadow line and holds paint longer without rotting. Vinyl clapboard is the cheapest to maintain and fits a later addition or a wall nobody studies up close. On a partial wall we measure the reveal that exists and keep it."
+ ],
+ "permitHeading": "Local historic districts",
+ "permit": "Medfield lists local historic districts that include the Town Center, Clark - Kingsbury Farm and the John Metcalf district. Inside one, an exterior change visible from a public way can need a certificate from the district commission before work starts, and a switch of material is the kind of change that gets asked about. Ask the town whether your address falls inside one before you order.",
+ "nearbyHeading": "Clapboard profile work on file",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "A Woburn ranch, 22 miles north of Medfield, got a full new exterior, and our records list clapboard-profile siding in that work. The house is a ranch, not a period building."
+ },
+ "faqs": [
+  {
+   "q": "Can new boards copy the old reveal?",
+   "a": "Yes. We measure what is on the wall and hold that spacing, so new and repaired sections read as one."
+  },
+  {
+   "q": "Why is trim done before boards?",
+   "a": "Boards hung on a soft corner board or casing fail again."
+  },
+  {
+   "q": "Is vinyl clapboard wrong on an old house?",
+   "a": "Not on a later addition or a back wall. On the front of a period house, wood or fiber cement keeps the shadow line nearer the original."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; our project records."
+}

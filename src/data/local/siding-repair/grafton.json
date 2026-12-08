@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "grafton",
+ "meta": "Siding repair in Grafton, MA: cracked vinyl, wind-lifted courses, rotted boards and leaks, traced to the cause and matched to the wall. (508) 859-9880.",
+ "answer": "Maia Construction repairs damaged siding on Grafton homes: split or missing vinyl, wind-lifted courses, rotted wood boards and leaks that show up indoors. We find out why the damage happened before replacing anything, then match the patch to the surrounding wall as closely as the material allows.",
+ "housesHeading": "Grafton weather and the damage it leaves",
+ "houses": [
+  "NOAA's 1991-2020 record for the town centre averages 136 nights a year below freezing, in a range of 114 to 156. On about 30 days the air never climbs above 32 degrees, and roughly 5 nights fall to zero or below. Cold vinyl turns rigid, so a knock that a summer panel would absorb, a ladder foot or ice sliding from the eaves, can split it in January.",
+  "Water is the other culprit. Grafton receives about 49 inches of precipitation a year, rain and melted snow combined. A ceiling stain or a soft spot beside a window frequently traces back to flashing a few feet away: a missing kick-out where a roof meets the wall, or a window head with no drip cap. Patching the siding without fixing that leaves the leak exactly where it was.",
+  "Wind damage tends to begin low. Once one course unlocks, the next gust can unzip the courses above it. After a storm, the whole elevation should be checked for panels that have come unhooked but have not yet dropped."
+ ],
+ "materialHeading": "Making the patch blend in",
+ "material": [
+  "Faded siding will not match a fresh carton, even under the same colour name. The workable approach is to borrow weathered pieces from a side of the house nobody looks at, such as behind a deck or a garage, use them where the damage is visible, and put the new stock in the hidden spot. Older vinyl profiles are often discontinued, which makes that swap the only clean option. If rot has spread across several walls, we will say plainly that replacement is the better spend."
+ ],
+ "permitHeading": "Insurance and permits",
+ "permit": "Storm repairs are photographed before, during and after, so your insurance adjuster has a record. Small, ordinary repairs can be exempt from a building permit; for larger ones, Grafton's building department decides where the line falls.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A section of siding blew off in last night's wind. Is the wall open to rain?", "a": "If the housewrap underneath is intact, the wall is protected for a short while. If you can see bare sheathing or insulation, cover it from the ground if you can do so safely and call (508) 859-9880."},
+  {"q": "Why is my repaired panel a different shade from the rest of the wall?", "a": "New vinyl has not spent years in the sun. Trading it for an older piece from a shaded wall usually clears up the mismatch."},
+  {"q": "Can one rotted clapboard be replaced on its own?", "a": "Yes. The board is cut out, the sheathing behind it is checked, and a new primed board is fitted and painted to blend with the boards beside it."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid at the town centre), 1991-2020 averages; 780 CMR."
+}

@@ -1,0 +1,29 @@
+{
+ "service": "windows",
+ "city": "paxton",
+ "meta": "Window replacement in Paxton, MA: insert or full-frame, fogged 1990s glass, air sealing for oil-heated homes and the thin 2026 rebate picture.",
+ "answer": "In Paxton, Maia Construction replaces windows one opening at a time, each sized separately and each seated on a sill pan. Oil heats 68 percent of the town's homes, so tight frames and good glass show up in how often the tank is filled.",
+ "housesHeading": "An oil-heated town with no gas company",
+ "houses": [
+  "Of Paxton's 1,720 occupied homes, the Census counts 1,173 heated with fuel oil. Another 204 use electricity and 200 bottled gas, and the state's utility maps show no gas company serving the town. Much of the gain from a replacement comes from closing the gap around the frame with low-expansion foam, as much as from the glass.",
+  "The typical house here dates from 1967. Where windows were already changed in the 1990s, those double-pane units are reaching the age at which seals fail and the glass fogs between the panes. A sound frame and sill can take an insert, which leaves the interior trim alone. A soft sill or a racked frame calls for a full-frame unit, and we say so in the quote.",
+  "Every opening is measured across and top to bottom in three places, and its unit is ordered to that size. Glass coatings are picked wall by wall according to the sun each one gets. Bedrooms are checked for egress."
+ ],
+ "materialHeading": "Double pane, triple pane and the fuel bill",
+ "material": [
+  "For a house on oil or bottled gas, a double-pane unit with a low-e coating, installed tight, is the baseline. The 204 homes on electric heat have the stronger case for triple-pane glass, at least on the walls that take the wind. Marvin and Pella units appear in our job photos, and we can price more than one line for the same opening."
+ ],
+ "permitHeading": "Rebates, the lead rule and the permit",
+ "permit": "Paxton's electricity comes from the Paxton Municipal Light Department. Towns served by a municipal light plant are not covered on the electric side of Mass Save, so do not count on the $75 per window that Mass Save lists for 2026; ask the light department what it offers and check masssave.com for current terms. The federal credit ended with improvements made through December 31, 2025. Old sashes pulled from a pre-1978 house are covered by the federal lead-safe rule. We file the building permit that window replacement should be expected to need.",
+ "nearbyHeading": "Windows we replaced in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window work is in Woburn, 41 miles east of Paxton: a ranch that received replacement windows and a new bay along with siding and trim. It says nothing about heating bills."
+ },
+ "faqs": [
+  {"q": "Will new windows lower my oil use?", "a": "They cut drafts and heat loss through the glass. How much oil that saves depends on the rest of the house, and we do not quote a savings figure."},
+  {"q": "Can windows be replaced in winter?", "a": "Yes. We finish and close each opening before starting on the next."},
+  {"q": "My windows from the 1990s are fogged. Can only the glass be changed?", "a": "Sometimes the sealed glass can be replaced in a sound sash. When the sash or frame is worn as well, a replacement window is the better repair."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25035, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA Renovation, Repair and Painting Rule; our project records."
+}

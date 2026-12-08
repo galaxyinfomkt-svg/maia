@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "mendon",
+ "meta": "Exterior trim in Mendon, MA: fascia, soffit, corner boards and sills where freeze-thaw and ice dams start rot. PVC or wood. Free written estimate.",
+ "answer": "Maia Construction replaces rotted fascia, soffit, corner boards, casings and sills on Mendon houses. We use cellular PVC where water sits and wood where the house calls for it. The estimate is free and written, and we file the permit when the scope needs one.",
+ "housesHeading": "Why trim fails first in Mendon",
+ "houses": [
+  "Trim is where most exterior rot begins, and Mendon's winters are hard on it. NOAA's 1991-2020 averages put the town at about 137 frost nights a year, with 25 days that never rise above freezing and about 50 inches of precipitation. Every one of those freeze-thaw cycles pushes water into any joint that holds it: fascia behind a gutter, the bottom of a corner board, a sill that lies flat.",
+  "Ice dams do the rest. Snow melting off a warm roof refreezes at the cold eave and backs water up under the shingles, into the soffit and behind the fascia. On a house with weak attic venting the damage shows first at the roof edge, long before a stain reaches the ceiling. When we replace soffit and fascia, we match the venting to the attic so the roof edge stays cold and dry.",
+  "The same water finds the lower trim. Corner boards soak at the base where snow piles against them, and a sill without enough slope holds water against the window frame. We pitch sills away from the wall and flash the heads, so the water leaves instead of settling."
+ ],
+ "materialHeading": "PVC where water sits, wood where it belongs",
+ "material": [
+  "Cellular PVC does not rot and takes paint, so it is the sensible choice at the bottom of corners, on sills, and behind gutters. Wood still makes sense where the house calls for it, such as profiles that match the original millwork. Custom profiles can be matched or cut on site, and we repair trim before wrapping anything, since old aluminum wrap hides rot underneath."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Replacing a small section of trim can be exempt from a permit, while larger scopes involving a porch or a roof edge are not, so the town's building department decides. We file as the contractor when one is needed. A written contract is required for residential work over $1,000. On a house built before 1978, painted trim is exactly what the federal lead-safe rules cover, so ask in writing how it will be handled.",
+ "nearbyHeading": "Trim work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Mendon job. The nearest trim work with pictures is 33 miles northeast in Woburn, where curved PVC trim was cut on site to fit a Palladian arch on a ranch. It shows the PVC trim and fitting, not a rot repair."
+ },
+ "faqs": [
+  {"q": "Why is my fascia board rotting?", "a": "It is usually water from a gutter or an ice dam sitting behind it. We replace the board and fix the cause."},
+  {"q": "Is PVC trim better than wood?", "a": "It is better where water sits, such as sills and the base of corner boards. Wood remains the choice where the original profile matters."},
+  {"q": "Can you match a custom profile?", "a": "Yes. We match a profile or cut it on site to fit the opening."}
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid 1991-2020; M.G.L. c. 142A; EPA RRP rule, 40 CFR 745; our project records."
+}

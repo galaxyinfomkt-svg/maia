@@ -1,0 +1,41 @@
+{
+ "service": "siding",
+ "city": "webster",
+ "meta": "Vinyl siding in Webster, MA: standard or insulated panels hung to move, on single-family houses and two- to four-family buildings. Free written estimate.",
+ "answer": "Vinyl siding in Webster goes on single houses and on two- to four-family buildings, and Maia Construction's own crew hangs both. Our Charlton shop is 10 road miles off. The price comes in writing at no charge.",
+ "housesHeading": "Tall walls and long runs",
+ "houses": [
+  "Webster is split between two kinds of building. Out of 8,229 homes in the Census, 4,329 are detached houses, about 53 percent, and 2,529 are apartments in buildings of two, three or four units. That second group matters for vinyl. A wall two or three stories tall, running the full depth of a lot, is one long field of panels, and any flaw in the layout can be read from the sidewalk.",
+  "So on a long wall we decide where the lap joints land before the first course goes up, staggering them so they never stack into a line. A tall building also has more windows on each elevation and more porch roofs running into walls. All of those spots get flashing, with a diverter at the roof edge to turn water into the gutter.",
+  "Then comes wind. Webster's figure in the state code is a 119 mph design speed. What holds vinyl against it is the nail hem and the interlock from course to course. We center each nail in its slot, drive it straight and stop just short of snug, so the panel still slides sideways. Skimp on nails and that course is the first to leave in a gale."
+ ],
+ "materialHeading": "Standard or insulated panel",
+ "material": [
+  "Standard vinyl, picked in a thicker gauge, stays flatter over a long run. Insulated vinyl carries foam on its back, which stiffens it and adds some warmth; the payoff is largest where the old wall cavity is nearly empty. Both grow and shrink with temperature, roughly a quarter inch per panel from midwinter to midsummer, and we leave that room at every channel."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "A re-side here needs a building permit unless Webster's building department says otherwise, and the filing is ours to do. For work above $1,000, Massachusetts wants the agreement in writing, with our HIC number, both dates and the payment schedule on it.",
+ "nearbyHeading": "A vinyl job to look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "No Webster vinyl job of ours has been photographed so far. One to judge product and finish by is 29 miles northeast in Hudson, where a house with a gambrel roof was clad in olive-green vinyl. It is one house, not a three-story wall."
+ },
+ "faqs": [
+  {
+   "q": "Is vinyl on a three-family hung any differently?",
+   "a": "Same product, same method. Access is what changes: staging to reach the top floor, and more openings and porch connections to flash."
+  },
+  {
+   "q": "Is insulated vinyl worth it on my house?",
+   "a": "That hangs on what is inside the wall. An empty cavity gains real warmth from the foam. A filled one mostly gains a stiffer panel."
+  },
+  {
+   "q": "Why does my current vinyl ripple in summer?",
+   "a": "It was nailed tight. Vinyl that cannot slide bows between fasteners as it warms. Rehanging it loose works only while the material is still supple enough to unzip without cracking."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR Table 301.2(2); M.G.L. c. 142A; our project records.",
+ "derived": {
+  "2529": "1068+1461"
+ }
+}

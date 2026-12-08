@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "marlborough",
+ "meta": "Siding replacement in Marlborough, MA: full tear-off to the sheathing on pre-1940 and 1960s houses, with hidden damage priced in writing. HIC #204634.",
+ "answer": "Replacing siding in Marlborough means taking every layer off to the sheathing, repairing what is behind it at an agreed rate, and re-wrapping the wall. Maia Construction puts the scope and that rate in one written estimate.",
+ "housesHeading": "What comes off an older Marlborough wall",
+ "houses": [
+  "Marlborough has two big groups of older housing. The Census shows 21% of homes built before 1940 and another 15% in the 1960s, and 30% of all homes predate 1960. Walls from those generations tend to carry more than one skin of siding: wood clapboard, then asbestos-cement shingle or aluminum put over it, sometimes vinyl on top of that.",
+  "Each layer is a place to hide a leak. Water finds its way behind the outer layer, runs down, and sits on sheathing or a sill that nobody has seen in decades. That is why the decision to replace starts with a look at the oldest part of the wall, usually the lowest course and the area under windows.",
+  "A 1960s wall is often thinner than it looks and a pre-1940 wall may be board sheathing with gaps. We open the wall, photograph what we find, and price any sheathing, sill or band-joist repair at the rate already agreed in writing, so the number does not move unseen."
+ ],
+ "materialHeading": "Choosing the new skin after tear-off",
+ "material": [
+  "Once a wall is bare, any siding is on the table: vinyl, fiber cement, cedar or wood clapboard. The choice follows the house. A first siding at the end of its life, such as brittle vinyl, aluminum, or painted wood that no longer holds paint, is the clearest case for a full replacement. Covering over the old layer is rarely something we recommend."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "A full replacement needs a building permit from the town's building department. Federal lead-safe rules apply when painted surfaces are disturbed on a home built before 1978, so ask any contractor in writing how it will be handled. Asbestos-cement shingles turn up under later siding on mid-century houses, and their removal and disposal are regulated by MassDEP.",
+ "nearbyHeading": "A replacement we photographed nearby",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "The closest photographed replacement is in Framingham, 8 miles southeast: a Cape-style house stripped and re-clad in navy-blue vinyl. It shows the finished wall, not the tear-off."
+ },
+ "faqs": [
+  {
+   "q": "Can the new siding go over my old siding?",
+   "a": "We rarely recommend it. Covering hides rot and adds weight and thickness at every window and door."
+  },
+  {
+   "q": "What if you find rot after the tear-off?",
+   "a": "The estimate carries an agreed rate for hidden damage. We photograph it and price it at that rate."
+  },
+  {
+   "q": "How do I know if there is asbestos under mine?",
+   "a": "We cannot tell by looking. If a mid-century house has old shingle siding, a lab test comes before removal."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A; our project records."
+}

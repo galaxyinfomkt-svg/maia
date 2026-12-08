@@ -1,0 +1,38 @@
+{
+ "meta": "Clapboard siding in West Boylston, MA: wood, fiber cement or vinyl lap for Greek Revival and Federal houses, with corner boards and casings repaired first.",
+ "answer": "Clapboard is a profile, not a material, and Maia Construction installs it in primed wood, fiber cement or vinyl in West Boylston. On older houses we repair the trim first, match the exposure on partial walls and meet the window heads evenly.",
+ "housesHeading": "Clapboard on a town with old roots",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 216 West Boylston buildings, the oldest dated 1730. The most recorded style is Greek Revival, with 44 entries, followed by Federal with 14, and both were built to wear lapped boards. Many of those walls now wear vinyl or aluminium over their original clapboard.",
+  "When a wall is repaired rather than replaced, exposure decides how it looks. Boards are laid so the reveal matches the existing wall, and the courses are laid out to meet the window heads evenly instead of ending in a thin sliver. A mismatch of half an inch in reveal reads from the street.",
+  "On these houses the boards are rarely the first thing to go. The trim is: corner boards, casings and the water table are repaired before any siding goes up, not wrapped in aluminium. Old aluminium wrap hides rot, and new boards over rotted trim fail early."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Primed wood in pine or cedar is the closest match to an original wall, and boards are back-primed so they hold paint. Fiber cement lap gives the painted-wood look without the rot, and vinyl clapboard is the lowest-maintenance route. Each has its own page for the details. The choice here is about how closely a wall must match the house next to it and how much repainting you want to do."
+ ],
+ "permitHeading": "Permit and old houses",
+ "permit": "Re-siding with clapboard needs a building permit, and the town's building department decides the details. West Boylston has no local historic district. Two National Register districts are named in the state inventory, but a listing by itself does not limit what an owner does with private money. Houses built before 1978 call for a written answer on lead-safe handling.",
+ "nearbyHeading": "Clapboard work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed job that includes clapboard is a full exterior in Woburn, 33 miles east, where vinyl siding, windows and custom trim were done together. It does not show wood clapboard on a Greek Revival, so treat it as an example of the finished wall only."
+ },
+ "faqs": [
+  {
+   "q": "Can clapboard be repaired in sections?",
+   "a": "Yes. Individual boards can be spliced in, matched to the exposure of the wall."
+  },
+  {
+   "q": "Is fiber cement a good clapboard substitute?",
+   "a": "It reproduces the lap profile and does not rot, but it is heavier and needs different fastening."
+  },
+  {
+   "q": "Should old aluminium wrap come off?",
+   "a": "Often yes. It can hide rot in the trim behind it."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service National Register FAQ; EPA RRP rule; our project records.",
+ "service": "clapboard-siding",
+ "city": "west-boylston"
+}

@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "grafton",
+ "meta": "Clapboard siding in Grafton, MA for Greek Revival, Federal and Italianate homes: primed wood, fiber cement or vinyl lap, with the trim repaired first.",
+ "answer": "Maia Construction puts up and restores clapboard on Grafton houses, in primed wood, fiber cement or vinyl. On an older home the corner boards and casings get fixed before a single board is hung, and courses are spaced to meet the window heads.",
+ "housesHeading": "Grafton's clapboard houses",
+ "houses": [
+  "The Massachusetts Historical Commission has inventoried 1,310 buildings and sites in Grafton. Its most recorded styles include 161 Greek Revival, 77 Federal and 52 Italianate buildings, all three normally clad in clapboard. Of the dated entries, 38 go back before 1800.",
+  "On houses like these the profile is part of the design. New boards on a partly damaged wall copy the exposure of the old ones exactly. When a whole wall is redone, course spacing is worked out so a board edge lands right at each window head, with no skinny strip left over. A patch that ignores the old exposure shows from the street.",
+  "A Greek Revival facade depends on its trim: broad corner boards, a water table at the base, deep casings. Decades ago much of that was wrapped in aluminium, and the wrap can hide rot. It is opened and repaired first, so new clapboard meets sound wood."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Clapboard is a shape, not a material. Primed pine or cedar is the traditional board, primed on its back as well so moisture behind cannot cup it. Fiber cement will not rot and takes paint like wood. Vinyl needs the least upkeep, though its thinner shadow line reads differently on a detailed old facade."
+ ],
+ "permitHeading": "The Grafton Common district",
+ "permit": "The state inventory lists the Grafton Common Historic District as a local historic district. Within a local district, an exterior change visible from a public way can require a certificate from the district commission before work starts, so check with the town that your address is inside or outside the line. Grafton's National Register districts, Fisherville and the Blackstone Canal among them, do not on their own restrict a private owner spending private money. The building permit is filed with Grafton's building department.",
+ "nearbyHeading": "Clapboard profile in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Woburn sits 33 miles northeast. That ranch got vinyl siding, replacement windows and curved PVC trim shaped around a Palladian arch. It shows clapboard-profile vinyl and fresh trim on a mid-century house, not wood boards restored on a historic one."
+ },
+ "faqs": [
+  {
+   "q": "Should I replace my clapboard or just repaint it?",
+   "a": "If the boards hold paint and only a few are split, repair and repaint. If paint lets go within a season or two across whole walls, the boards or the moisture behind them are the problem."
+  },
+  {
+   "q": "Can new clapboard match the old on part of a wall?",
+   "a": "The existing boards are measured for exposure and thickness, and new stock is picked to match as closely as available profiles allow."
+  },
+  {
+   "q": "Does vinyl clapboard need approval in a historic district?",
+   "a": "In a local historic district, a change of wall material seen from the street normally goes to the commission. Ask the town first."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

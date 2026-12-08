@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "marlborough",
+ "meta": "Exterior trim in Marlborough, MA: fascia, soffit, corner boards and sills in a town with ice dams and long freezes. Cellular PVC or wood. HIC #204634.",
+ "answer": "Maia Construction rebuilds exterior trim in Marlborough: fascia, soffit, corner boards, casings and porches. Trim is where most exterior rot starts, so we repair it first and choose PVC where water sits.",
+ "housesHeading": "Where Marlborough weather finds the trim",
+ "houses": [
+  "Marlborough averages 48 inches of precipitation a year, 29 days that never get above freezing, and 5 nights at or below zero Fahrenheit. That sequence is hard on trim. Rain soaks the ends of boards, a freeze locks the water in, and the next thaw pushes it deeper.",
+  "The weak points are repeatable. Fascia behind a gutter stays wet. The bottom of a corner board takes splash and snow. A sill that is flat holds a puddle. Ice dams, which form when melting roof snow refreezes at the eave, push water behind the fascia and into the soffit.",
+  "We look at those spots first on any house, then check that soffit venting matches the attic above it, since a hot, damp attic makes ice dams worse. Rotten trim is cut out, and the wall behind it is dried and checked before anything new goes on."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house calls for it",
+ "material": [
+  "Cellular PVC does not rot, so it goes on the fascia, the corner board bases and the sills that stay wet. Wood suits a house whose profiles are original and visible, and we can match or cut a custom profile on site. Sills are pitched away from the wall. Old aluminum wrap on trim often hides rot, so we open it before deciding."
+ ],
+ "permitHeading": "Historic districts and permits",
+ "permit": "Trim replacement may need a building permit, and Marlborough's building department decides. Inside a local historic district, an exterior change visible from a public way can need a certificate from the district commission before work starts. The town has one such district, Monument Square.",
+ "nearbyHeading": "Trim work to look at",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The nearest photographed trim is in Worcester, 14 miles southwest: a Dutch Colonial where cedar gave way to vinyl and a front porch was rebuilt with white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace just the fascia?",
+   "a": "Yes, when the rest of the trim is sound. We check the soffit behind it for water."
+  },
+  {
+   "q": "Why does my trim keep rotting at the bottom?",
+   "a": "Splash, snow and a flat end grain. PVC and a pitched sill address that."
+  },
+  {
+   "q": "Do you do porch trim?",
+   "a": "Yes, including columns, rails and ceilings under the porch roof."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; MACRIS via MassGIS; M.G.L. c. 40C; our project records."
+}

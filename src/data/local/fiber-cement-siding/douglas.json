@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "douglas",
+ "meta": "Fiber-cement siding in Douglas, MA: James Hardie plank set clear of snow, roofs and grade, joints flashed, wall checked for plane first.",
+ "answer": "In Douglas, Maia Construction hangs fiber-cement plank, James Hardie among it, on houses whose owners like painted clapboard and are tired of rot. It is a dense board that hides nothing, so we true up the wall and put flashing behind each joint.",
+ "housesHeading": "What the board asks of a Douglas house",
+ "houses": [
+  "The Census puts the median home value in Douglas at $470,600. On a house worth that, siding is a long-term decision, and fiber cement is the material to weigh against vinyl for an owner who intends to stay. It does not rot or burn, it takes paint the way wood does, and from the road it reads as clapboard.",
+  "Its demands are about water at the edges. The code's ground snow load for Douglas is 40 psf, so snow can lie deep against a wall and on the lower roofs that meet it. So the plank is held back from the soil, from deck surfaces and from roofing, with flashing carrying water past the gap. A plank left sitting in a snowbank or on a wet roof draws moisture in through its cut end, and the paint lets go.",
+  "It also tells the truth about the framing. Low winter sun along a long wall picks out every dip between studs, and a board this stiff will not hide them the way vinyl can. Before the first course we sight the wall and correct it where it wanders."
+ ],
+ "materialHeading": "Factory colour or primed board",
+ "material": [
+  "Hardie plank comes two ways: factory-finished in ColorPlus, or primed for paint on site. The factory coat is the sturdier start; primed board is the route to a custom colour. Either way each field cut is sealed, a gap and a strip of flashing go behind each butt joint, and where the profile permits the nails sit out of sight beneath the next course. Hardie ties its warranty to installation by its written instructions."
+ ],
+ "permitHeading": "Permit and dust",
+ "permit": "Re-siding in fiber cement calls for a building permit, filed by us with the town. Cutting the board makes dust, so we cut with dust control. If painted siding is coming off a pre-1978 house first, federal lead-safe rules cover that part of the work.",
+ "nearbyHeading": "HardiePlank on a carriage house in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The HardiePlank work we have photographed stands in Marlborough, 23 miles northeast of Douglas, on a carriage house built from scratch. A re-side of an existing house it is not."
+ },
+ "faqs": [
+  {"q": "Will the walls of an older Douglas house carry fiber cement?", "a": "Weight is rarely the limit. What an old wall must offer is a flat face and solid sheathing to take the nails, and both are checked once the existing siding is off."},
+  {"q": "Can fiber cement be combined with another siding on the same house?", "a": "Yes. Plank below with a shingle pattern up in the gable is one arrangement. The joint between the two needs its own flashing."},
+  {"q": "Why does fiber cement take more labour than vinyl?", "a": "The planks are heavy and are cut with dust control, and each joint, clearance and cut edge adds a step that vinyl does not need."}
+ ],
+ "sources": "US Census ACS 2020-24 (median home value); 780 CMR 10th ed., Table 301.2(2); EPA RRP rule, 40 CFR 745; our project records (projects.ts)."
+}

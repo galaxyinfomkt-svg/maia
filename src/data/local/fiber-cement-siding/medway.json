@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "medway",
+ "meta": "Fiber-cement siding in Medway, MA: HardiePlank on 1980s and 1990s houses, joints, clearances and paint, for a town with a $617,300 median home value.",
+ "answer": "Fiber-cement siding in Medway gives the look of painted wood without the rot, and it weighs more than vinyl. Clearances, flashed joints and paint choice are settled before the first board goes up.",
+ "housesHeading": "A premium wall on a newer house",
+ "houses": [
+  "Medway's Census median home value is $617,300, among the higher figures we serve. On a house at that value, a board that keeps paint well and holds its lines is easier to justify than on a cheaper one.",
+  "The 1980s account for 20% of homes here, and the 1990s for 16%, so much of the stock was built with plywood or OSB sheathing on straight framing. Straight walls suit fiber cement, which shows any dip when low sun rakes across it.",
+  "Boards go on with gaps at butt joints, flashing behind them, and a clear distance to roofs, decks and soil. Cuts are made with dust control, and every cut edge is sealed before the board is hung. A wall that gets a heavy board should be checked for plane first, because the board will show whatever the wall hides."
+ ],
+ "materialHeading": "Factory color or paint on site",
+ "material": [
+  "Factory-finished board such as ColorPlus is a baked color with one fewer step on site. Primed board is painted after hanging, which gives free choice of color and an easy repaint later. Sealed cut ends and hidden nails are the same either way, and the maker's warranty depends on following its install instructions. Repainting a primed wall is a recurring job for the owner; a factory finish pushes it later but does not remove it."
+ ],
+ "permitHeading": "Permit and paint",
+ "permit": "A recladding generally requires a building permit from the town's building department, which we file. If the existing wall carries paint from before 1978, ask us in writing how it will be handled.",
+ "nearbyHeading": "HardiePlank we installed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 16 miles northwest of Medway, we used HardiePlank on a new carriage house. It is a good look at the product, but it is a new building and not a recladding of an older house."
+ },
+ "faqs": [
+  {
+   "q": "Is it heavier than vinyl?",
+   "a": "Yes, so the wall must be sound before it is loaded."
+  },
+  {
+   "q": "Does fiber cement need paint?",
+   "a": "Primed board does, right after install. Factory color delays the first repaint."
+  },
+  {
+   "q": "Can boards touch soil?",
+   "a": "No. They stay clear of grade, roofs and decks."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25077); James Hardie product practice; our project records."
+}

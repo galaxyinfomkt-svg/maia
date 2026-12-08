@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "douglas",
+ "meta": "Door installation in Douglas, MA: fiberglass and steel entry doors, sliding and French patio doors, storm doors, each set on a flashed sill.",
+ "answer": "For Douglas homes, Maia Construction fits front and side entry doors, sliders, French patio doors and storm doors. A pan goes under each sill and the frame is screwed into the studs. On clear roads we are about 34 minutes away in Charlton.",
+ "housesHeading": "Detached houses, several doors each",
+ "houses": [
+  "Douglas is a town of single houses. The Census counts 2,888 detached homes among 3,497, with 83% of all homes single-family and 84% owner-occupied. A detached house commonly has several exterior doors, each facing its own weather: a front entry, a side or mudroom door, a slider to the deck, perhaps one from the garage.",
+  "A complaint about a door is frequently a complaint about the opening. The door that binds in humid weather and whistles in a cold snap is often set in framing that sagged out of square long ago. Rot at a threshold often means nobody flashed beneath it. Before we order, we check the opening for level, plumb and square and look under the old sill.",
+  "Snow raises the stakes at the threshold. With drifts against the house in winter, a sill set too low takes meltwater straight under the door. Where a slider opens onto a deck, the joint between deck and door sill needs flashing, or the rim of the house stays wet."
+ ],
+ "materialHeading": "Fiberglass, steel and the storm door",
+ "material": [
+  "For an entry that takes the weather head on, fiberglass is the fit: freeze and thaw leave it true, and it neither dents nor rusts. Insulated steel belongs beneath a porch roof or inside a breezeway. For a storm door we have fitted ProVia, which a customer mentioned in a Google review in July 2026. Hinges get long screws that reach the framing."
+ ],
+ "permitHeading": "Same opening or a new one",
+ "permit": "A new door in the old opening may count as ordinary repair in the building department's eyes. Enlarging that opening, or making one where there was wall, should be expected to need a permit. We ask the town and file what is required. On a house from before 1978, removing a painted frame comes under the federal lead-safe rule.",
+ "nearbyHeading": "Entry and patio doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 22 miles east of Douglas, the job was a pair of doors: a new patio slider, and a fiberglass front door flanked by sidelights. Each was insulated at the frame and cased all round."
+ },
+ "faqs": [
+  {"q": "My front door shows daylight at one corner. New door or a fix?", "a": "Check the hinges first. Long screws through the top hinge into the framing can pull a sagging door back. If the frame itself has racked, a new pre-hung unit set square is the lasting answer."},
+  {"q": "Can a slider be changed to French doors?", "a": "Often, in the same rough opening or close to it. We measure the opening and the swing room inside before promising it."},
+  {"q": "Will the house be left open overnight?", "a": "No. We do not leave an opening unsecured overnight. If a unit cannot be finished that day, the old door stays in or the opening is closed up solid."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); EPA RRP rule, 40 CFR 745; Google review, July 2026 (reviews.ts); our project records."
+}

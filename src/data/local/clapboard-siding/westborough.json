@@ -1,0 +1,38 @@
+{
+ "meta": "Clapboard siding in Westborough, MA: wood, fiber cement or vinyl in a lap profile, with the trim done right. 721 inventoried historic homes. HIC #204634.",
+ "answer": "Clapboard is a profile, not a material: it can be primed wood, fiber cement lap or vinyl. Maia Construction helps Westborough, MA owners choose among them and repairs the trim first, so the new boards are not wrapped over old rot.",
+ "housesHeading": "Westborough's older houses are clapboard houses",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 721 historic properties in Westborough. Of the dated ones, 496 are from the 1800s and 60 from before 1800, and the oldest is from 1699. Italianate leads the recorded styles with 153, followed by Greek Revival with 118 and Federal with 63. All three are traditionally lap-sided houses, so clapboard here is original equipment, not decoration.",
+  "On a house like that, the profile is part of the look. Exposure, the reveal at the corner boards and the way boards meet window heads are what tells you the house is old. We lay out the courses so they meet window heads evenly, and on a partial wall we match the exposure already on the house.",
+  "Four districts in town are on the National Register: Lyman School for Boys, Vintonville, West Main Street and the Westborough State Hospital. The state's data lists no local historic districts in town."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in a lap profile",
+ "material": [
+  "Primed wood, usually pine or cedar, is what the house was built with, and it is back-primed before it goes up. Fiber cement lap gives the same shadow line without the repainting, and vinyl clapboard costs the least to maintain. Whatever the choice, the trim comes first: corner boards, casings and the water table are repaired before the siding, and we do not wrap them in aluminum, which hides rot."
+ ],
+ "permitHeading": "Historic listings and permits",
+ "permit": "A National Register listing by itself does not restrict what a private owner does with private money; local historic districts do, and the state data lists none in Westborough. A building permit is still needed for re-siding, and we file it with the town's building department as the contractor.",
+ "nearbyHeading": "Clapboard-profile work nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not photographed a Westborough clapboard job. The nearest job on our list that shows clapboard is a Woburn ranch, 28 miles northeast, with new vinyl siding, windows and curved PVC trim cut on site."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep wood clapboard on an old house?",
+   "a": "Yes, and on a house with original boards it is often the right choice. We repair the boards that can be saved and replace the ones that cannot."
+  },
+  {
+   "q": "Will vinyl clapboard look right on a Greek Revival?",
+   "a": "It can look close if the trim is done correctly. The trim detail matters more than the board."
+  },
+  {
+   "q": "Do you remove aluminum wrap over trim?",
+   "a": "Yes. It tends to hide rot, so we take it off and repair what is under it."
+  }
+ ],
+ "service": "clapboard-siding",
+ "city": "westborough",
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; M.G.L. c. 142A; our project records."
+}

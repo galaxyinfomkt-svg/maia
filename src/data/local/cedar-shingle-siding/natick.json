@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "natick",
+ "meta": "Cedar shingle siding in Natick, MA: Queen Anne gables, red or white cedar, stainless fasteners and a wall that can dry. Free written estimate.",
+ "answer": "Maia Construction lays cedar shingles in Natick one course at a time, on corrosion-proof fasteners and a backing that gives the wall a way to dry. A damaged section can be renewed, and new pieces worked into the old.",
+ "housesHeading": "Shingles inland",
+ "houses": [
+  "Natick is about 20 miles inland, so rain and frost reach it but sea salt mostly does not. Cedar suits that setting. It sheds water, then dries out between storms, as long as the wall behind it is not sealed shut.",
+  "The state inventory lists 49 Queen Anne buildings in town, a style fond of shingled gables and decorative bands. Matching a staggered or fish-scale band takes patience on site, so we set out the courses to the original pattern instead of to a straight line.",
+  "The foot of a shingled wall takes the worst of it. We hold the lowest course up above the ground, because splash and snowmelt otherwise creep up into the wood."
+ ],
+ "materialHeading": "Red or white cedar, natural or finished",
+ "material": [
+  "Either red or white cedar can be used, bare or factory-finished; you decide. In the coursing, every vertical joint sits at least an inch and a half away from the one below, and a pair of stainless or hot-dipped nails holds each shingle, since ordinary steel rusts and leaves streaks. Fresh cedar stands out pale against an aged wall until it weathers, going from honey toward silver-grey."
+ ],
+ "permitHeading": "Paperwork for a shingled wall",
+ "permit": "The building permit is requested from the town's building department by us, as your contractor. Where a pre-1978 house has painted parts we will disturb, such as trim beside the shingles, get the lead-safe plan in writing. Inside a local historic district, a visible change in siding material may need a certificate before work starts.",
+ "nearbyHeading": "Cedar work we can show",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our closest photographed cedar job is in Reading, 21 miles northeast of Natick. It is an addition with a gambrel roof, shingled by hand in western red cedar, and finished with white corner boards and trim."
+ },
+ "faqs": [
+  {
+   "q": "Can a few shingles be patched?",
+   "a": "Yes, one shingle at a time can be worked into the old courses. The new ones will look paler for a while."
+  },
+  {
+   "q": "Will it turn grey?",
+   "a": "Bare cedar fades to grey over the years. Stain, or a factory finish, slows that."
+  },
+  {
+   "q": "Does a shingle wall need a rainscreen?",
+   "a": "We advise one, or a breathable underlayment, because the shingles last longer when their backs can dry."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; MassGIS coastline distance; M.G.L. c. 40C; our project records."
+}

@@ -1,0 +1,30 @@
+{
+ "service": "windows",
+ "city": "douglas",
+ "meta": "Window replacement in Douglas, MA: insert or full-frame, fogged 1990s double-panes, glass chosen for an oil-heated town. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Douglas, as inserts where the frame and sill are sound and full-frame where they are not. Every opening is measured on its own and set over a sill pan. With oil heating 59% of the town's homes, what the glass loses is paid for by the gallon.",
+ "housesHeading": "Delivered fuel and thirty-year-old glass",
+ "houses": [
+  "Heat is bought the hard way here. No gas utility is mapped for Douglas, and the Census counts only 22 of its 3,320 occupied homes on utility gas. Oil heats 1,973 of them, bottled gas 588, electricity 302 and wood 120. Heat leaking past an old sash here is fuel bought by the tank or the cord.",
+  "The age of the houses says what kind of window is failing. The typical Douglas home dates from 1986, and 33% of the town was built in the 1980s and 1990s, the years of the early double-pane unit. Those fog between the panes when the edge seal gives out. If the frame is square and the sill hard, an insert replacement solves it and leaves the interior trim alone.",
+  "The oldest houses in town are a different job. Their double-hungs ran on cords and weights, and the pockets that held the weights are empty channels beside each opening. We insulate them once the cords are out."
+ ],
+ "materialHeading": "Glass by elevation",
+ "material": [
+  "Glass is chosen wall by wall. A low-e double-pane unit suits most elevations; on a north or west wall of a house heated by electricity or bottled gas, triple-pane can earn its place. Douglas adopted the state's stretch energy code on July 1, 2017, so a house permitted after that date was built to a tighter standard than its older neighbours."
+ ],
+ "permitHeading": "Rebate, tax credit and permit",
+ "permit": "National Grid supplies the town's electricity and sponsors Mass Save. The 2026 rebate is narrow: $75 per window, limited to single-pane windows that a Home Energy Assessment counted first and that give way to ENERGY STAR Most Efficient models. Check masssave.com for current terms. Nothing installed in 2026 earns the federal credit, which stopped at December 31, 2025. Expect a building permit, and lead-safe handling on a pre-1978 house.",
+ "nearbyHeading": "Windows and a bay in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The one window job we have on camera is 43 miles northeast in Woburn: a ranch that got replacement windows, a bay, and PVC trim curved on site around a Palladian arch."
+ },
+ "faqs": [
+  {"q": "Insert or full-frame: how do you decide?", "a": "By the sill and the frame. We probe the sill for soft wood and measure the opening at three points each way. Soft or racked means full-frame."},
+  {"q": "Will a replacement window make my bedroom opening smaller?", "a": "An insert takes a little off the clear opening. Bedrooms need a window a person can escape through, so we check egress on each one before ordering."},
+  {"q": "Can windows be replaced in a Douglas winter?", "a": "Yes. The record shows about 4 nights a year at or below zero here. We close each opening before starting the next."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25040); MassGIS utility layers; Mass. DOER adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08); NOAA RCC-ACIS, 1991-2020; EPA RRP rule.",
+ "derived": {"33": "14+19"}
+}

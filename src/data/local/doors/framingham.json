@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "framingham",
+ "meta": "Door installation in Framingham, MA: entry doors with sidelights, patio sliders and storm doors. See our Norfolk job, 12 miles away. Free estimate.",
+ "answer": "Maia Construction replaces entry doors, patio doors and storm doors in Framingham. We repair the opening first, set the new unit on a flashed sill pan and finish the casing inside and out. Our nearest photographed door project is in Norfolk, 12 miles southeast of the city.",
+ "housesHeading": "Slab-level entries and worn sliders",
+ "houses": [
+  "Framingham's ranches and split-levels sit close to the ground. The front door often opens from a concrete stoop only a step above the lawn, and a slider at the back opens to a patio at nearly the same level as the floor. Low thresholds are convenient and they are hard on doors. Rain splashes back off the concrete, snow lies against the sill, and there is little height for water to drain away.",
+  "So on these houses we look down before we look at the door. Is the stoop pitched away from the house or toward it? Is the sill sitting on wood that has been wet for years? A split-level's main entry also lands on a half-flight of stairs inside, which leaves no room to raise the threshold, so the flashing under it has to be right the first time.",
+  "The city has 14,534 detached houses by the Census count, and also 8,845 homes in buildings of five or more units, where the unit door may open to a shared hall and the outer doors belong to the association. If you are in a condominium, find out which doors are yours to change."
+ ],
+ "materialHeading": "Units that suit these openings",
+ "material": [
+  "Mid-century entries are often a door with one sidelight. A modern fiberglass door with matching sidelights fits the same rough opening and seals far better. For the back, a new slider on a proper sill pan ends the fogging and sticking. A storm door is worth adding at a front entry with no overhang. The swing and hinge side are confirmed in writing before the order is placed."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A replacement in the existing opening is normally a minor job, and Inspectional Services at 150 Concord Street decides whether a permit is needed. Altering the opening does require one. Applications are made on the city's OpenGov portal.",
+ "nearbyHeading": "Entry and patio doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "That job covered the kinds of door most Framingham houses have: a fiberglass entry with sidelights, black outside and white inside, and a kitchen slider replaced in a single day with the interior casing completed before we left."
+ },
+ "faqs": [
+  {"q": "It hardly ever drops below zero here. Do I need an insulated door?", "a": "Framingham's centre averages 4 nights a year at zero or colder, but the heating season is long. An insulated slab and tight weatherstrip matter every one of those months."},
+  {"q": "Can the sidelight be removed to fit a wider door?", "a": "Often. The rough opening is already wide enough."},
+  {"q": "My slider is hard to move. Repair or replace?", "a": "Clean the track and check the rollers first. If the track is worn into grooves or the glass has fogged, replacement is the lasting answer."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); NOAA RCC-ACIS, 1991-2020 averages; City of Framingham Inspectional Services; our project records."
+}

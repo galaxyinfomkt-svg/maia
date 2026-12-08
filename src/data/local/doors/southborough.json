@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "southborough",
+ "meta": "Entry, patio and storm door installation in Southborough, MA: thresholds, sliders and fiberglass or steel entries. Free written estimate.",
+ "answer": "Maia Construction replaces entry doors, sliding and French patio doors and storm doors in Southborough. If the opening is the problem, it is corrected before the new unit goes in. Estimates are written and free.",
+ "housesHeading": "3,319 detached houses and their entries",
+ "houses": [
+  "The Census counts 3,319 detached houses among Southborough's 3,908 homes, and 88% of homes are owner-occupied. A detached house can have a front entry, a side door off the garage and a slider onto a deck, and each of those faces its own weather.",
+  "Before choosing a door, look at what holds it. A door that scrapes, a draft along the bottom, or a soft spot at the threshold tends to trace back to a sill that was never flashed, a frame that has drifted out of square, or a threshold set too high or too low. A fine new slab in a bad opening fails the way the old door did.",
+  "On a replacement we take the old unit out down to the rough opening and look. A rotted sill is rebuilt first. The new door then goes in secured into the framing, with long screws on the hinge side so the weight of the door does not pull it out of line."
+ ],
+ "materialHeading": "Fiberglass, steel or a slider",
+ "material": [
+  "Fiberglass keeps its shape and will not dent or rust, which suits an entry that gets rain and low sun. Insulated steel is a fair match for a covered entry. Patio doors come as a slider or as a French pair, and a storm door can be added over an entry. A pan under the sill catches water that gets past the threshold, and the opening is closed up before the crew leaves each day."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Changing a door can still call for a building permit, and the town's building department says whether yours does. We file it as the contractor. The written contract names the unit, the finish and the schedule, so nothing rests on memory.",
+ "nearbyHeading": "Doors we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Norfolk is 16 miles southeast. There a sliding patio door was swapped in one day, and a fiberglass entry with sidelights was set, insulated and trimmed with full casing. Both door types are shown there, though not in Southborough."
+ },
+ "faqs": [
+  {
+   "q": "Why does my front door scrape at the bottom?",
+   "a": "The frame may have shifted out of square, or the threshold may be off. We check the opening, since a new slab will not fix that."
+  },
+  {
+   "q": "Fiberglass or steel?",
+   "a": "Fiberglass on an exposed entry, insulated steel under a porch roof."
+  },
+  {
+   "q": "Can a storm door be added to my entry?",
+   "a": "Yes, over a new door or an existing one."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); our project records."
+}

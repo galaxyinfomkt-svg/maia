@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "wayland",
+ "meta": "Door replacement in Wayland, MA: front entries, patio sliders and storm doors, planned around 27 days a year that never get above freezing.",
+ "answer": "Maia Construction swaps front doors, patio sliders and storm doors in Wayland. A door only works as well as the opening around it, so the sill and framing get inspected before a unit is picked. The price is written down and the estimate is free.",
+ "housesHeading": "Twenty-seven days below freezing",
+ "houses": [
+  "In an average year Wayland has 27 days when the thermometer never gets above freezing, and 4 nights that reach zero Fahrenheit or below. On those days a door is under real strain. Rubber seals go stiff, a threshold that sits slightly high lets cold air pour across the floor, and the bottom track of a slider fills with ice-melt grit that stops it rolling.",
+  "Wayland has plenty of mid-century houses, and a front door or a patio slider on one of them may be decades old. Rot at the bottom of the frame and settled framing are the usual hidden finds. Hanging a new leaf in a bad opening only repeats the old complaint, so the first job is looking at what the old door was sitting in.",
+  "For the replacement we open the sill, set the threshold on a waterproof pan, and secure the frame to the studs through the jambs. The old door is never left as an open hole at day's end."
+ ],
+ "materialHeading": "Fiberglass, steel or glass",
+ "material": [
+  "Fiberglass is the choice where a door gets daily use and weather, since it keeps its shape and does not dent. Insulated steel can suit a porch-covered entry. For the back of the house, a sliding or French door brings in light and opens onto a deck or patio, and a storm door can sit in front of a front entry that takes weather. Sidelights and a transom are trimmed with full casing."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A new door in an existing opening can still need a permit, and the town's building department decides. Tell us if the opening will change size, because that is when the answer is most likely to be yes.",
+ "nearbyHeading": "Door photographs from Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door photographs come from Norfolk, 17 miles south of Wayland. A patio slider and a front entry with sidelights were swapped there, each insulated and finished with full casing. Norfolk is not Wayland, but the pictures show our trim work at a door."
+ },
+ "faqs": [
+  {
+   "q": "My front door sticks only in humid weather. Is that the door?",
+   "a": "Often it is the opening, not the leaf, and shaving the door treats only the symptom. We look at the frame before suggesting a replacement."
+  },
+  {
+   "q": "Will a storm door help an older entry?",
+   "a": "It can cut drafts at a door you do not want to change, particularly one facing north or west."
+  },
+  {
+   "q": "Can a slider be swapped for French doors?",
+   "a": "If the opening and the framing above it allow it, yes. We check the header before quoting."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; our project records."
+}

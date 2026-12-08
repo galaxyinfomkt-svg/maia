@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "millis",
+ "meta": "Exterior trim in Millis, MA: fascia, soffit, corner boards and casings rebuilt in cellular PVC or primed wood where snow and rain sit. Free estimate.",
+ "answer": "Maia Construction rebuilds rotted exterior trim in Millis, from fascia and soffit to corner boards, casings and porch pieces, in cellular PVC or primed wood. We open the area before we price it.",
+ "housesHeading": "Trim in a wet town at 176 feet",
+ "houses": [
+  "Millis stands 176 feet above sea level and takes about 49 inches of precipitation a year. The state code assumes 40 psf of snow on the ground and 35 psf on a flat roof. All of that lands on trim first, since fascia, rakes and soffits form the roof's edge and every window sill is a ledge.",
+  "The signs are easy to read from the yard. Paint that peels in a line under the gutter means water is running over or behind the fascia. A soffit that bows or has dark streaks points to a roof-edge leak. The foot of a corner board that has gone soft shows it has been drawing water up from the ground for years.",
+  "Trim also fails from behind. Aluminum wrapped over old wood can look fine and hide rot for a decade, so we remove a section to see before we quote."
+ ],
+ "materialHeading": "Which trim material and why",
+ "material": [
+  "Cellular PVC is our choice for fascia, rakes, corner-board feet and sills, because it cannot rot. Primed wood stays on the face of a period house where its profile is part of the look. Sills slope away from the wall, and soffit vents are matched to the attic. If the profile is not sold, we copy it and cut it on site."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Like-for-like trim repair is generally ordinary work; the town building department decides whether your job needs a permit. Trim painted before 1978 can hold lead, so ask us in writing how dust and paint chips will be contained and cleaned.",
+ "nearbyHeading": "A porch and trim job we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 24 miles west of Millis, a Dutch Colonial had its front porch rebuilt as part of a re-side from cedar shingles to blue-grey vinyl. The photographs show the porch and new trim but not a fascia replacement."
+ },
+ "faqs": [
+  {
+   "q": "Do I have to replace all of the trim?",
+   "a": "No. We replace only what is damaged and the pieces that tie into it."
+  },
+  {
+   "q": "Will PVC match painted wood?",
+   "a": "Once painted, it reads as painted wood from the street."
+  },
+  {
+   "q": "What does a soft corner board mean?",
+   "a": "Water has been getting in at the foot of it, so we check the siding and framing beside it."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS climate normals 1991-2020; 780 CMR 10th ed. Table 301.2(2); EPA RRP rule; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "franklin",
+ "meta": "Replacement windows in Franklin, MA: insert or full-frame, 1990s fogged units, heating fuel and Mass Save in 2026, and egress. Free written estimate.",
+ "answer": "Franklin windows get replaced one opening at a time by Maia Construction, each measured, set on a sill pan and sealed. Every window is quoted as insert or full-frame, and we lay out the 2026 Mass Save rules before you decide.",
+ "housesHeading": "Franklin's fogged double-panes",
+ "houses": [
+  "The 1990s are 20% of Franklin's homes, the largest decade in town. Windows from those years are double-pane units whose sealed edges are now failing, and the sign is a milky film or beads of moisture between the sheets of glass that no cleaning removes. A failed seal means the unit no longer insulates like double glass, even if the frame still looks fine.",
+  "If the frame and sill have held up, an insert keeps your inside casing and goes in cleanly. If the sill has softened or the frame has drifted, that opening is priced as a full-frame job. Three readings of width and height per window set the order size, always the smallest, so the gap is even and sealable.",
+  "A room is never left open: one window is closed up before the next is removed. We also check bedroom egress, because a replacement with a smaller clear opening can break the rule that someone must be able to climb out in a fire."
+ ],
+ "materialHeading": "Glass chosen by wall and by fuel",
+ "material": [
+  "Franklin's 12,370 occupied homes split on heating fuel: 7,435 use gas, 2,425 oil and 1,981 electricity. Where electricity heats the house, better glass saves the most, and a triple-pane unit on the north wall is worth asking about. Gas and oil houses are usually well served by a good double-pane with the right coating for each elevation, plus careful sealing around the frame."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Franklin buys electricity from National Grid and gas from Eversource, and both sponsor Mass Save. This year the program offers $75 a window for ENERGY STAR Most Efficient replacements of single-pane glass, after a Home Energy Assessment; terms change, so confirm at masssave.com. Federal credit money went only to work completed by the end of 2025. Houses predating 1978 fall under lead-safe work rules when old sashes come out, and we apply for the building permit.",
+ "nearbyHeading": "A window job we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Woburn is 30 miles northeast of Franklin. A ranch there received replacement windows and a bay in a full exterior makeover, our closest photographed window work."
+ },
+ "faqs": [
+  {
+   "q": "My window is cloudy between the panes. Is it dirt?",
+   "a": "No. Haze trapped between two sheets of glass means the sealed edge has failed, and the glass unit or the window needs replacing."
+  },
+  {
+   "q": "How do I decide between insert and full-frame?",
+   "a": "A healthy frame and sill allow an insert. A soft sill or crooked opening calls for a full frame."
+  },
+  {
+   "q": "Will Mass Save pay for all my windows?",
+   "a": "No, only single-pane replacements with qualifying models after the assessment. See masssave.com for the current rules."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule."
+}

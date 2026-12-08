@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "holliston",
+ "meta": "Cedar shingle siding in Holliston, MA: hand-coursed shingles, weaving into old walls, weathering and nail choice. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction lays cedar shingles by hand on Holliston houses, new walls and repairs alike. Joints are offset, each shingle gets two stainless or hot-dipped nails, and the back of the wall can dry. The written estimate is free.",
+ "housesHeading": "Shingles on very old and newer walls",
+ "houses": [
+  "Holliston's oldest dated building goes back to 1660, and the state inventory lists 29 buildings dated before 1800. Of the 353 inventoried, 245 date from the 1800s. A town with that many old buildings has walls of many ages, and shingles show up both as the original skin on some and as a later overlay on others.",
+  "On a wall that already has cedar, the usual job is weaving. A damaged shingle is cut out and a single new one slipped in, nailed so the nail head is covered by the course above. New cedar is lighter than weathered cedar, and a patch looks bright for a season or two before it greys in. We tell you that before we start, so the patch does not come as a surprise.",
+  "Where a whole wall needs replacing, the shingles are hand-coursed from the bottom, with each joint offset at least an inch and a half from the course below. The first course is held clear of the ground so it does not wick up water."
+ ],
+ "materialHeading": "Cedar, nails and how it ages",
+ "material": [
+  "Red or white cedar both work, natural or pre-finished. Natural cedar weathers from honey to silver-grey, and a finish slows that. Each shingle takes two stainless or hot-dipped nails, because plain steel rusts and leaves black streaks. A rainscreen or breathable underlayment lets the backs dry, which matters in a town with 49 inches of yearly precipitation."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Replacing a whole shingle wall is work the town's building department can require a permit for, and we file it as the contractor. Patching a few shingles is usually an ordinary repair. There is no local historic district in Holliston, so no commission needs to approve a cedar wall.",
+ "nearbyHeading": "Cedar we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "In Reading, 28 miles northeast of Holliston, we laid western red cedar shingles on a gambrel-roofed addition and finished it with white trim and corner boards. It is the nearest cedar job we have photographed, and it is not a Holliston house."
+ },
+ "faqs": [
+  {
+   "q": "Will a new shingle match the old ones?",
+   "a": "Not at first. New cedar is lighter, and it takes a season or two to weather toward the older shingles."
+  },
+  {
+   "q": "Why stainless nails?",
+   "a": "Plain steel nails rust and stain the cedar. Stainless or hot-dipped nails do not."
+  },
+  {
+   "q": "Can a few damaged shingles be replaced?",
+   "a": "Yes. They can be cut out and single shingles woven in without taking down the wall."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS 1991-2020; our project records."
+}

@@ -1,0 +1,29 @@
+{
+ "service": "clapboard-siding",
+ "city": "holden",
+ "meta": "Clapboard siding in Holden, MA: wood, fiber-cement lap or vinyl clapboard for Greek Revival and Federal houses, with corner boards and casings fixed first.",
+ "answer": "Maia Construction restores and replaces clapboard walls on Holden's older houses, choosing among primed wood, fiber-cement lap and vinyl clapboard to suit each building. Corner boards, casings and the water table are repaired first, so the new boards meet trim that is sound.",
+ "housesHeading": "Greek Revival fronts and the exposure line",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 379 buildings and sites in Holden, 199 of them dated to the 1800s. Greek Revival is the style it records most often, with 72 entries, and Federal and Colonial Revival follow with 37 each. A Greek Revival house wears clapboard against wide, flat corner boards and a deep frieze under the eaves, and the board exposure is part of that look.",
+  "On a partial wall, new boards must carry the same exposure as the old ones or the courses will miss each other at the corners. On a full re-side, the exposure is laid out so a course lands evenly at the window heads and along the sill line, which keeps the wall reading as original.",
+  "Older clapboard houses often hide trouble under aluminum. Trim wrapped in coil stock decades ago can be rotten inside, and removing the wrap is the only way to find out. Sound boards are kept; soft ones are replaced with a matching profile."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar clapboard is the true match on an inventoried house, back-primed so it does not cup. Fiber-cement lap holds paint well and will not rot, which suits a wall that faces the weather. Vinyl clapboard asks the least upkeep, though its thinner shadow line reads differently from wood up close. The house itself, and any district rules, usually narrow the choice."
+ ],
+ "permitHeading": "Historic districts and the permit",
+ "permit": "The inventory data names two local historic districts in Holden: Boyden Road and Holden Center. Inside them, a change of siding material visible from a public way can need a certificate from the district commission before work starts. Eagleville is listed on the National Register only, and that listing by itself does not limit what an owner does with private funds. A building permit is still needed for re-siding.",
+ "nearbyHeading": "Clapboard profile and custom trim in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Woburn is about 37 miles east. On a ranch there, new vinyl siding went up with replacement windows, a bay and curved PVC trim cut on site for a Palladian arch. It shows a clapboard profile in vinyl with custom trim; it does not show wood clapboard on an older house."
+ },
+ "faqs": [
+  {"q": "Is my house in a local historic district?", "a": "Check your address with the town's historical commission. If it sits in the Boyden Road or Holden Center district, plan on commission review before settling on a material."},
+  {"q": "Can new wood clapboard be mixed with my old boards?", "a": "Yes, when the profile and exposure match. Old boards are often thicker than modern stock, so a few may need shimming to keep the face flat."},
+  {"q": "Should the aluminum stay on my trim?", "a": "Take it off before re-siding. Aluminum wrap can trap water against the wood, and the trim underneath should be inspected and mended while the wall is open."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "southborough",
+ "meta": "Fiber-cement siding in Southborough, MA: HardiePlank boards, joints, clearances and finishes. Written estimate at no cost.",
+ "answer": "Maia Construction installs fiber-cement siding in Southborough, including James Hardie HardiePlank. Boards are cut with dust control, joints are flashed, and the wall is checked for plane before the first board goes up.",
+ "housesHeading": "A median home value of $821,100",
+ "houses": [
+  "The median home value in the Census figures for Southborough is $821,100, and 3,319 of the town's 3,908 homes are detached houses. On a house that valuable, fiber cement is the board owners weigh against wood: it looks like painted wood and does not rot or burn.",
+  "It is heavier than vinyl, so handling and fastening differ. Boards are cut with dust control, kept clear of roofs, decks and grade, and blind-nailed where the profile allows. Every cut edge is sealed before it goes on the wall. The weight also means more hands on a long wall and a careful plan for staging, so a board is never forced into place.",
+  "Flat walls matter. Fiber cement shows every dip in low sun, so we check the wall for plane before hanging and shim where the framing has settled. Each butt joint is gapped and flashed behind, so water that gets past a seam drains out instead of soaking into the wall. Paint matters as much as the board: a missed edge or a thin coat is where a painted wall fails first."
+ ],
+ "materialHeading": "Primed or factory-finished",
+ "material": [
+  "HardiePlank arrives factory-finished, in the ColorPlus line, or primed for paint on site. Factory finish saves ladder time after the boards are up; primed board accepts any color. Either way, the maker's warranty depends on installation to spec, which is why clearances and fastening follow it to the letter."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A new cladding over a whole house generally needs a building permit, and the building department of the town decides. We file as the contractor and put our HIC registration on the application.",
+ "nearbyHeading": "HardiePlank we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, three miles northwest, HardiePlank went onto a new carriage house. Because it is new construction, it shows the board and the finish, but not a tear-off on an older Southborough house."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need paint?",
+   "a": "Primed board is painted after it is hung. Factory-finished board arrives with its color on."
+  },
+  {
+   "q": "Why does flatness matter?",
+   "a": "A hard board shows dips in raking sun, so we check the wall before hanging."
+  },
+  {
+   "q": "Does the warranty come automatically?",
+   "a": "No. It depends on installing to the maker's spec."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); our project records (Marlborough job)."
+}

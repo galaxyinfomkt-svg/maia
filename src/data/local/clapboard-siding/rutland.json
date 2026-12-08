@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "rutland",
+ "meta": "Clapboard siding in Rutland, MA: wood, fiber-cement or vinyl lap laid out to the window heads, with trim repaired first on Federal and older houses.",
+ "answer": "Maia Construction puts up new clapboard and brings back worn clapboard in Rutland, choosing between primed wood boards, fiber-cement lap and vinyl clapboard. On an older home the corner boards, casings and water table get fixed before any new course is nailed, and the reveal is planned so the courses line up with the window heads.",
+ "housesHeading": "Rutland's older houses",
+ "houses": [
+  "A small old core survives in Rutland. Nine percent of homes date from before 1940. The state's historic inventory for the town holds 23 entries, four dated before 1800 and the oldest to 1717, and the styles it records include Federal and Colonial Revival, two of each, with single Greek Revival and Georgian examples. Clapboard is the wall those houses were built with.",
+  "On such a house the trim carries the style. Corner boards, window casings and the sill board along the foundation set its proportions, and aluminium wrapping from some past renovation may be concealing rot. Those pieces are opened up, repaired or remade first, and only then is the clapboard run against them.",
+  "Reveal is the other detail. Where only part of a wall is redone, each new board copies the exposure of its old neighbours. Where a whole side is redone, the spacing is worked out ahead so a course ends flush at every window top and no thin strip has to be ripped to fit."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Wood is the original: pine or cedar, primed on both faces so moisture cannot cup the board, then painted again every several years. Fiber-cement lap throws an identical shadow line, keeps paint longer and will not rot. Vinyl clapboard weighs least and never needs a brush, but its thin bottom edge looks different at arm's length. On a Federal or Georgian front, the closer the board comes to wood, the more of its character the house keeps."
+ ],
+ "permitHeading": "Permit and historic status",
+ "permit": "Re-siding needs a building permit, which we pull from Rutland's building department. MACRIS, the state's historic inventory, shows no local historic district and no National Register district for Rutland; still, ask the town before touching an older house, because inside a local district any change seen from the street can need a certificate first. National Register status by itself puts no limits on an owner spending private money.",
+ "nearbyHeading": "Lap siding and custom trim in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "For clapboard we can point to Woburn, 41 miles east, where a ranch was re-clad in vinyl lap siding and curved PVC trim was cut in place to follow a Palladian arch. The photos show vinyl clapboard, not wood."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace just one wall of clapboard?",
+   "a": "Yes, as long as the new boards copy the thickness and reveal already on the house. Painted wood blends in once that wall is repainted."
+  },
+  {
+   "q": "Is there original clapboard under our aluminium siding?",
+   "a": "Sometimes. A small test opening shows whether boards survive under it and are worth repairing."
+  },
+  {
+   "q": "Do wood clapboards need priming on the back?",
+   "a": "Yes. Back-priming slows moisture moving through the board, which keeps it from cupping and helps the paint last."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "mendon",
+ "meta": "Fiber-cement siding in Mendon, MA: weight, clearances, joints and paint on flat walls. HardiePlank work, free written estimate, HIC #204634.",
+ "answer": "Fiber-cement board reads as painted wood but does not rot or burn. On Mendon houses we hang it with dust control, gapped and flashed joints, and the board held up off roofs and grade. The written estimate is free.",
+ "housesHeading": "Detached houses and long straight walls",
+ "houses": [
+  "Mendon is a town of detached houses: the Census counts 2,056 of its 2,240 homes as single-family detached. That means long, exposed walls on every side, and the board itself is the thing to judge. Fiber cement weighs more than vinyl, so the wall has to carry it, and every dip in the sheathing shows in low sun, which is why each wall is checked for plane before the first board goes up.",
+  "The installation rules are about clearances and joints. The board stays off roofs, decks and grade so it cannot wick moisture, each butt joint is gapped and flashed behind, and every cut edge is sealed. Where the profile allows, nails are driven out of sight. Saws run with dust control, since the dust is a hazard to breathe.",
+  "Paint is the other half of the decision. Factory-finished boards (ColorPlus) arrive with the color baked on, while primed boards are painted on site. Warranty coverage rests on following the maker's specification, so we keep to the clearance and fastening rules even where nobody would see a shortcut."
+ ],
+ "materialHeading": "HardiePlank, and when it is the right board",
+ "material": [
+  "Our fiber-cement job with pictures is James Hardie HardiePlank on a carriage house in Marlborough. The board suits an owner who wants painted-clapboard looks without the repainting and rot of wood, and who accepts a heavier, stiffer product that needs more careful carpentry. It is a poor fit for a wall that is out of plane or one that cannot be kept clear of grade."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "A fiber-cement re-clad is a siding job and calls for a building permit, filed by the contractor with Mendon's building department under our HIC registration. Any residential job over $1,000 needs a written contract with start and completion dates, a payment schedule and a deposit capped at one-third of the price. For houses built before 1978, ask in writing how lead-safe rules will be met when old paint is disturbed.",
+ "nearbyHeading": "Fiber cement you can look at",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "We have not yet photographed a Mendon job. Our fiber-cement project with pictures is 17 miles north in Marlborough, HardiePlank on a new carriage house built for New England weather. It is a new outbuilding, not an older house."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement heavier than vinyl?",
+   "a": "Yes, by a good margin. The wall has to be checked for plane, and the board carried and fastened with care."
+  },
+  {
+   "q": "Does it need painting?",
+   "a": "Factory-finished boards arrive painted, while primed boards are painted after hanging."
+  },
+  {
+   "q": "Does the warranty depend on how it is installed?",
+   "a": "Yes, on installing to the maker's specification, which is how we work."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); M.G.L. c. 142A; EPA RRP rule; our Marlborough project record (HardiePlank)."
+}

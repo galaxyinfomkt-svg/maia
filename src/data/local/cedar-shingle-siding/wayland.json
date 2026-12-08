@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "wayland",
+ "meta": "Cedar shingle siding in Wayland, MA: hand-coursed new walls, shingle repair and weaving on Colonial and Cape houses. Written estimate, HIC #204634.",
+ "answer": "Maia Construction lays and repairs cedar shingle siding in Wayland, laying each shingle by hand over a layer that lets the wall dry, using nails that will not rust. Whole elevations are reclad, and a handful of damaged shingles can be swapped in an old wall. The estimate is written and free.",
+ "housesHeading": "Shingle walls in a house-proud town",
+ "houses": [
+  "Wayland's median home value is $978,400, and in that range of value a house can justify siding chosen for how it looks and ages. Cedar shingle is that kind of siding.",
+  "The town's records go back a long way. The state inventory dates 26 buildings to before 1800 and its oldest entry to 1645, and it lists 24 as Colonial. Houses in that tradition were shingled and clapboarded long before vinyl existed, so a cedar wall can sit naturally on a house of that period. Where a shingled addition meets an old clapboard wall, the two courses need to land on the same lines.",
+  "Because Wayland is 21 miles from the coast and stands at 117 feet, its shingles are weathered by sun, frost and rain more than by salt spray. Fresh cedar is pale beside a wall that has aged for decades, and the color shifts from honey toward grey as it weathers, so a patch stands out for a while. A pre-finished shingle narrows the difference."
+ ],
+ "materialHeading": "Red cedar, white cedar and how they are fastened",
+ "material": [
+  "Red cedar and white cedar both make sound shingle walls. Two nails hold each shingle, and every joint lands at least an inch and a half away from the one beneath. Ordinary steel nails rust and leave dark streaks on a light wall, so we use stainless or hot-dipped ones. The backs need to dry, which is why there is a breathable layer behind them, and the lowest course is held up off the ground."
+ ],
+ "permitHeading": "Permit and district review",
+ "permit": "A new shingle wall calls for a permit application, which we send in; what applies is for the town's building department to say. Swapping a few shingles in place is ordinary upkeep. Inside a local historic district such as the Wayland Center Historic District, a visible change of material can need commission approval first.",
+ "nearbyHeading": "Cedar we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar pictures were taken in Reading, 17 miles northeast of Wayland, on an addition with a gambrel roof, where western red cedar was coursed by hand beside white trim and corner boards. They show an addition, not a whole house."
+ },
+ "faqs": [
+  {
+   "q": "Will new cedar match my old shingles?",
+   "a": "Not at first, since the old wall has had years of sun. A pre-finished shingle or a stain can bring the two closer."
+  },
+  {
+   "q": "Can a few damaged shingles be replaced?",
+   "a": "Yes. Each new one is slid up under the course above, so the rest of the wall stays untouched."
+  },
+  {
+   "q": "Does cedar need a coating?",
+   "a": "No. It can be left to turn grey on its own or be stained; the choice is about looks."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25077); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; our project records."
+}

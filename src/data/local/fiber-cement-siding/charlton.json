@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "charlton",
+ "meta": "Fiber cement siding in Charlton, MA: James Hardie boards on detached houses, snow clearance at grade, and when it beats vinyl. Written estimate.",
+ "answer": "Maia Construction installs James Hardie fiber cement siding in Charlton, the town where our shop is. It is the material to look at if you want a painted-wood look on a house you intend to keep, and it has to be installed to the manufacturer's written details or its warranty does not apply.",
+ "housesHeading": "Detached houses, snow and the bottom course",
+ "houses": [
+  "Charlton is a town of free-standing houses. The Census counts 4,286 detached single-family homes out of 5,197. That suits fiber cement: the boards are long and heavy, and a free-standing house can be staged and cut for on every side.",
+  "The detail that decides how the wall ages here is at the ground. The building code assigns Charlton a ground snow load of 50 psf. Fiber cement must not sit in it. A board whose bottom edge rests in meltwater draws the water up into the cut. So we hold the first course off the grade, off deck boards and off lower roofs by the clearances James Hardie publishes, and seal the bottom edge before the board is hung.",
+  "On a house from the 1980s or 1990s the sheathing is usually flat enough to take the boards without furring. What we do check is the windows. Builder windows of that period often have a nailing fin and little else behind the trim, and fiber cement is unforgiving of a leak there, so each opening gets flashing tape and a head flashing before any board goes near it."
+ ],
+ "materialHeading": "Is it worth it over vinyl here?",
+ "material": [
+  "The Census puts the median value of an owner-occupied Charlton home at $427,500. Fiber cement costs more than vinyl on the same wall and takes longer to hang, so it has to earn the difference. It does that in three situations: you dislike the look of vinyl seams and corner posts, the house backs onto woods and you want a wall that will not burn or feed insects, or you are planning to stay long enough that repainting once beats re-siding twice."
+ ],
+ "permitHeading": "Paperwork",
+ "permit": "Plan on a permit from Building Inspectional Services at 37 Main Street, which we file. The estimate names the board, the exposure, the finish and the clearances.",
+ "nearbyHeading": "The nearest one we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our fiber cement project with pictures is in Marlborough, 26 miles to the northeast: HardiePlank on a newly built carriage house. There is no Charlton fiber cement job on the site yet."
+ },
+ "faqs": [
+  {"q": "Factory colour or paint on site?", "a": "Factory-finished boards arrive painted on the face and edges and carry the maker's finish warranty. Primed boards cost less up front and let you choose any colour, but the first paint job is then yours to arrange."},
+  {"q": "Does fiber cement crack in the cold?", "a": "Not from cold alone. Cracks come from nails placed too near an edge or driven too hard. We blind-nail where the profile allows it and follow the fastener pattern where it does not."},
+  {"q": "Is the dust a problem?", "a": "Cutting fiber cement releases silica dust, so we cut outdoors with dust control, downwind of the house and away from open windows."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25077); 780 CMR Table 301.2(2); James Hardie installation requirements; our project records."
+}

@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "stow",
+ "meta": "Siding repair in Stow, MA: cracked panels, leaks, storm damage and matching new pieces to old. Free written estimate.",
+ "answer": "In Stow we begin a siding repair by working out how the damage came about, and replace only what actually failed. Matching pieces are borrowed from a wall that is out of view. If the wall is past saving, we tell you so rather than patching it.",
+ "housesHeading": "Cold, and what it does to cladding",
+ "houses": [
+  "Cold is the local factor: Stow's record shows 136 frost nights a year, 29 days that never get above freezing and 5 nights at or below zero. Aged vinyl turns brittle, and in a hard freeze a weak panel breaks under a shovel, a ladder foot or a thrown stone.",
+  "A stain inside is not proof that the siding is guilty. Water can enter at a failed flashing and travel along framing to a place a few feet away, so the leak and the stain may be far apart. We trace the source before touching a panel, because new siding over a live leak just hides it.",
+  "Colour fades, so new stock never matches weathered vinyl. We lift sound panels from an elevation nobody sees, use them on the wall that shows, and put the new ones where they are out of sight. Old vinyl may also be a discontinued profile, which turns a small job into a larger one."
+ ],
+ "materialHeading": "Borrow, match or replace",
+ "material": [
+  "Repair means keeping the profile the wall already has: matched from stock if it is still sold, borrowed if not. Rot that has reached the wall changes the question, and we say plainly when replacement is the better use of your money. After a storm we photograph the damage, so you hold a record for your insurer."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Small ordinary repairs can be exempt, with Stow's building department deciding where the exemption ends; we ask it before any job that reaches into the wall. The EPA's lead-safe renovation rule covers homes built before 1978 whenever painted surfaces are disturbed, so ask us in writing how that will be handled.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Why would a panel crack with no impact?",
+   "a": "Cold vinyl is stiff, and a panel that is already fatigued can split from the stress of the wall around it."
+  },
+  {
+   "q": "Can the new panel be hidden?",
+   "a": "On a faded wall it would show, so the new ones go on a side nobody sees and the sound ones come to the front."
+  },
+  {
+   "q": "Do I get photos for my insurer after a storm?",
+   "a": "Yes. We photograph the damage and describe the repair."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; EPA RRP rule; our project records."
+}

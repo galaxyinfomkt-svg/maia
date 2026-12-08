@@ -1,0 +1,38 @@
+{
+ "meta": "Clapboard siding in Hopkinton, MA: wood, fiber cement or vinyl lap on Greek Revival and Italianate houses. Free written estimate. HIC #204634.",
+ "answer": "Clapboard is a profile, not a material, and Hopkinton has a deep stock of houses built for it. We install it in primed wood, fiber cement or vinyl, matching exposure to the original and repairing the trim first.",
+ "housesHeading": "Greek Revival and Italianate walls",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 635 Hopkinton buildings, 512 of them dated to the 1800s. The styles recorded most are Greek Revival, at 282, and Italianate, at 150. Both were built to be clad in narrow horizontal boards, with corner boards, wide casings and a water table framing each wall.",
+  "That framing is the point. On a clapboard house the boards are the filler; the trim does the architecture, so we repair corner boards, casings and the water table first and never wrap them in aluminum. Where old wrap has gone over them, it usually hides rot.",
+  "Exposure matters too. We match the reveal of the existing boards on partial walls and lay out the courses to meet window heads evenly, so a line of clapboard does not hit a window sash halfway."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in the clapboard profile",
+ "material": [
+  "Primed pine or cedar is correct on an older house and in a historic district, but it needs back-priming and a paint schedule. Fiber cement lap gives a painted-wood look without the rot. Vinyl clapboard costs the least to maintain but sits flatter, with less shadow line. We bring a sample of each to the wall."
+ ],
+ "permitHeading": "Local historic districts",
+ "permit": "Hopkinton has two local historic districts, Hopkinton Center and Woodville. Inside one, a change to the exterior visible from a public way can need a certificate from the district commission before work starts. Check with the town before ordering anything. A National Register listing alone does not restrict a private owner.",
+ "nearbyHeading": "Clapboard and trim we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest job whose photos show clapboard is in Woburn, 26 miles northeast: vinyl on a ranch with curved PVC trim cut on site around a Palladian arch. It is a ranch, not a Greek Revival house."
+ },
+ "faqs": [
+  {
+   "q": "Can I switch to vinyl clapboard in a historic district?",
+   "a": "That is for the commission to decide, so ask before you order."
+  },
+  {
+   "q": "Do old boards need to be replaced?",
+   "a": "Not always. Sound boards can be repaired and repainted."
+  },
+  {
+   "q": "Why repair the trim first?",
+   "a": "It frames the wall and is where water gets in."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service; our project records.",
+ "service": "clapboard-siding",
+ "city": "hopkinton"
+}

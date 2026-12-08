@@ -1,0 +1,39 @@
+{
+ "service": "windows",
+ "city": "hudson",
+ "meta": "Window replacement in Hudson, MA: insert or full-frame, glass by heating fuel, and Mass Save with a municipal electric utility. HIC #204634.",
+ "answer": "Hudson windows turn on two things: what the house burns and who sells it electricity. Maia Construction swaps the units one opening at a time, and because the town runs its own light plant, Mass Save may not reach the electric side, so ask us before you count on a rebate.",
+ "housesHeading": "Heating fuel tells you what glass will pay back",
+ "houses": [
+  "Census figures for Hudson list 8,362 occupied homes: 5,216 on utility gas, 1,811 on electricity and 918 on oil. A watt-hour or a gallon that leaks out through old glass is dearer in an electric or oil house than in a gas one, so better glass tends to repay itself there first.",
+  "Gas heats 62% of Hudson homes, and for those a double-pane unit with a low-e coating and a sealed frame usually does the job. Triple-pane glass is worth pricing on the coldest walls, the north and west sides, of an electric-heat house.",
+  "Before anything is ordered we take width and height in three places on every opening and order to the smallest. A soft sill or a frame that has racked means an insert will not seat, and then the quote becomes a job that pulls the whole frame. Bedroom windows also get an egress check."
+ ],
+ "materialHeading": "Insert or full-frame",
+ "material": [
+  "An insert goes into a sound frame and sill and leaves the interior trim alone. The other route strips the frame back to the rough opening, then rebuilds it with a sill pan and low-expansion foam. Open weight pockets are insulated once the old cords are out. Our job photographs show Pella and Marvin units."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Eversource supplies Hudson's gas. The power comes from Hudson Light and Power, a municipal department, and towns on a municipal light plant are not covered by Mass Save on the electric side. Mass Save's 2026 offer is $75 a window, and only for swapping single-pane windows for ENERGY STAR Most Efficient models once a Home Energy Assessment is done; terms change, so read masssave.com before ordering. The federal credit ended with improvements made on December 31, 2025. Plan on a building permit; we file it. Paint disturbed on a house built before 1978 falls under the federal lead-safe rules.",
+ "nearbyHeading": "Window work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The only window job we have photographed is a Woburn ranch, 22 miles east, where new windows and a bay window went in with the siding. Nothing we have on file shows windows in Hudson."
+ },
+ "faqs": [
+  {
+   "q": "Does Mass Save pay for windows in Hudson?",
+   "a": "Possibly not on the electric side, because the town has a municipal light plant. Check masssave.com and call the utility before ordering."
+  },
+  {
+   "q": "Are the 2026 tax credits available?",
+   "a": "No. The federal credit covered improvements through December 31, 2025."
+  },
+  {
+   "q": "Do you close up each window the same day?",
+   "a": "Each opening is finished and closed before the next one is started, so no room stays open to the weather."
+  }
+ ],
+ "derived": {},
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

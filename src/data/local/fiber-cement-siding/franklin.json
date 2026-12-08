@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "franklin",
+ "meta": "Fiber-cement siding in Franklin, MA: HardiePlank boards, clearances, joint flashing and paint for houses that justify a painted-wood look. Free estimate.",
+ "answer": "Franklin homes can have fiber-cement siding, including James Hardie HardiePlank, installed by Maia Construction. The boards are heavy, need clearances and flashed joints, and need a wall flat enough to show no dips in low sun.",
+ "housesHeading": "Why fiber cement belongs on some Franklin houses",
+ "houses": [
+  "The Census puts Franklin's median home value at $611,700, and 78% of homes are owner-occupied. At that value, owners often want a wall that looks like painted wood, holds its colour and does not rot, burn or warp. Fiber cement answers all of that, and it is cut and fastened more like masonry than hung like plastic.",
+  "The wall has to be right first. Fiber cement shows every dip in a wall when low sun rakes across it, so we check the wall for plane and plane it where needed, and a wall with a sag in its framing will show it. The boards weigh more than vinyl, and the crew carries and hangs them with that in mind.",
+  "Clearances matter more than most owners expect. A board never touches a roof, deck or soil, each butt joint is gapped with flashing behind it, and every cut edge gets sealed before it goes up."
+ ],
+ "materialHeading": "Primed or factory-finished",
+ "material": [
+  "Primed boards are painted on site, or ColorPlus boards arrive finished at the factory. Factory finish skips a coat of field painting and is baked on in controlled conditions. Primed boards allow a wider colour range and an easy repaint decades from now. Dust control at the saw, blind nailing where the profile permits, and the maker's installation specification followed to the letter: the manufacturer warranty depends on it."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Re-siding a house in fiber cement is filed with the town building department, which we do as your registered contractor. Houses predating 1978 may have lead in their old paint, so ask us in writing how that is dealt with as the old siding comes off.",
+ "nearbyHeading": "Our fiber-cement job",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Marlborough is 20 miles northwest of Franklin. HardiePlank covers a new carriage house there, the single fiber-cement job we have photographed, and it shows a flat new wall, not an older house."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need repainting?",
+   "a": "Eventually. Factory-finished boards go longer before a repaint than a field-painted wall."
+  },
+  {
+   "q": "Is it more expensive than vinyl?",
+   "a": "Your written estimate shows both, with real figures for your house."
+  },
+  {
+   "q": "Can it go on an old wall?",
+   "a": "Only after the wall is checked. Old sheathing that is soft or wavy has to be fixed first."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003); evidenced HardiePlank job in our project records."
+}

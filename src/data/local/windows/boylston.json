@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "boylston",
+ "meta": "Window replacement in Boylston, MA: glass choices for oil-heated houses, old frames, and an honest look at 2026 rebates. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Boylston with a tape measure first: each opening is sized separately and priced on one written estimate. Our own crew does the work, and the shop is in Charlton, 26 road miles away.",
+ "housesHeading": "Heating oil and the cost of a leaky frame",
+ "houses": [
+  "Oil heats 1,196 of the 1,966 occupied homes in Boylston, according to the Census. Anyone who fills an oil tank knows what a draughty frame costs, because the fuel is bought by the gallon and the heat that leaks out around a sash is paid for again at the next delivery. A tight frame and better glass are where the saving starts.",
+  "Houses from the 1990s and earlier may carry double-pane units whose seals have failed, so a haze sits between the panes and cannot be wiped off. Older wood sashes on cords leave hollow weight pockets beside the frame, open to the cold. Each of those openings is sized on its own, at three points, since frames settle and no two measure alike.",
+  "The decision between an insert and a full frame turns on the sill. A sound sill and a square frame let the new unit slide in and keep your interior trim. A soft sill or racked frame means the whole frame comes out, and we say so on the estimate before ordering a single unit."
+ ],
+ "materialHeading": "Glass chosen wall by wall",
+ "material": [
+  "For a house burning oil, the north and west walls are where better glass is worth a hard look, and triple-pane can earn its price there. South-facing glass can take a coating that lets in winter sun. Marvin and Pella are the brands we have photographed on our jobs, and we price from those when they suit the opening."
+ ],
+ "permitHeading": "Rebates, lead paint and the permit",
+ "permit": "Boylston has its own municipal light plant, and towns served that way fall outside Mass Save on the electric side. Mass Save's 2026 offer is a rebate of $75 for each single-pane window swapped for an ENERGY STAR Most Efficient model, once a Home Energy Assessment has counted the old ones; terms move, so confirm at masssave.com. The federal tax credit stopped at December 31, 2025, so 2026 installs do not earn it. Removing old sash from a house built before 1978 triggers EPA lead-safe rules, and a building permit is the normal expectation for this work.",
+ "nearbyHeading": "Window work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Boylston window job. The nearest is a Woburn ranch, 29 miles east, with replacement windows and a bay window installed alongside new siding."
+ },
+ "faqs": [
+  {
+   "q": "Can windows go in during the cold months?",
+   "a": "Yes. The crew works room by room, so only one opening is ever exposed at a time."
+  },
+  {
+   "q": "How do I choose between insert and full-frame?",
+   "a": "We look at the sill and the frame. Solid wood means an insert; soft or crooked means a full frame."
+  },
+  {
+   "q": "Is there money back for new windows this year?",
+   "a": "There can be, with strings attached. Read the rebate terms above and check with Mass Save before you sign."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule (40 CFR 745); our project records."
+}

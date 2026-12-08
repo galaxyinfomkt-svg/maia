@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "stow",
+ "meta": "Window replacement in Stow, MA: oil-heated homes, sash pockets, insert or full-frame, and Mass Save on a municipal light plant. Free written estimate.",
+ "answer": "In Stow, each replacement window is ordered to its own opening, a pan goes under every sill, and bedroom windows are checked for egress first. The estimate is written and free.",
+ "housesHeading": "Old sash, and glass from the 1990s",
+ "houses": [
+  "By the Census, 22% of Stow's homes predate 1940, 7% were built in the 1990s and 13% in the 2000s. Wood double-hungs from the oldest group can hold iron weights in hollow pockets beside the frame, and those pockets want insulating once the cords go. Glass from the 1990s can fog if its seal gives out.",
+  "A sound frame around failed glass can take an insert, which leaves the interior trim alone. If the sill is soft or the frame is no longer square, an insert will not seat properly, and a full-frame replacement is the answer.",
+  "The next opening is not started until the previous one is closed up, so the house stays tight against the weather."
+ ],
+ "materialHeading": "Glass choice and the heating bill",
+ "material": [
+  "Oil heats 1,376 of Stow's 2,773 occupied homes, which is 50%. Gas heats 610, electricity 445 and bottled gas 296. Glass lets heat out, and for an oil-heated house that heat is bought again by the delivery, so the coating is chosen for the sun each elevation gets. A gas-heated house may need less glass upgrade and more care at the frame."
+ ],
+ "permitHeading": "Rebates, light plant and permit",
+ "permit": "Stow's electricity comes from Hudson Light and Power, a municipal light plant, and towns served that way are not covered on the electric side of Mass Save; gas comes from Eversource, a sponsor. The 2026 Mass Save rebate is $75 a window and is tied to single-pane glass replaced with ENERGY STAR Most Efficient units once a Home Energy Assessment has counted them; masssave.com has current terms for your address. The federal credit ended with work done by December 31, 2025. Stow adopted the stretch energy code in 2016, and replacement windows are permit work that we file. Homes built before 1978 fall under the EPA's lead-safe renovation rule when painted sashes come out.",
+ "nearbyHeading": "Window work we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our window photographs come from Woburn, 18 miles from Stow: a ranch whose windows were replaced, bay window included, alongside new vinyl siding and custom PVC trim."
+ },
+ "faqs": [
+  {
+   "q": "Does Mass Save apply if my power comes from Hudson?",
+   "a": "Not on the electric side, since a municipal light plant is outside the program. Check masssave.com for the gas side and current terms."
+  },
+  {
+   "q": "Can I still claim the federal window credit?",
+   "a": "No. It applied to work through December 31, 2025."
+  },
+  {
+   "q": "Is there a size rule for bedroom windows?",
+   "a": "Yes: large enough to climb out of in a fire. We check each bedroom before ordering."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Mass. DOER stretch code list; EPA RRP rule."
+}

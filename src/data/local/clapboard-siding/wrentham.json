@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "wrentham",
+ "meta": "Clapboard siding in Wrentham, MA: matching exposure on old Greek Revival, Federal and Colonial Revival houses in wood, fiber cement or vinyl.",
+ "answer": "Maia Construction repairs and replaces clapboard on Wrentham's older houses in primed wood, fiber cement lap or vinyl clapboard. The exposure is matched to the existing courses and laid out to meet the window heads evenly. Trim is repaired before it is covered.",
+ "housesHeading": "The old houses on Wrentham's inventory",
+ "houses": [
+  "The Massachusetts Historical Commission's inventory lists 335 buildings in Wrentham. Of those with a date, 42 predate 1800, 162 are from the 1800s and 89 from the early 1900s, and the oldest is dated 1600. The most recorded style is Greek Revival with 77 entries, then Colonial Revival with 32 and Federal with 28.",
+  "Houses like those were built with wood clapboard, a profile of overlapping horizontal boards. Clapboard is a profile, not a material, and today it comes three ways: wood, fiber cement lap and vinyl clapboard. The reveal, the corner boards and the water table are what make a Greek Revival front read as one, so they are the first thing to match.",
+  "The trim is repaired before the boards go on: corner boards, casings and the water table. Old aluminium wrapped around them hides rot, so we open it and look rather than wrap again."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "Primed wood is closest to the original and the one that takes paint the way old boards do, and wood boards are back-primed before they go up. Fiber cement lap keeps the straight shadow lines and does not rot. Vinyl clapboard is the lightest to maintain. We choose with you by the house, the budget and how much painting you want to take on."
+ ],
+ "permitHeading": "Historic status and permits",
+ "permit": "Wrentham has no local historic district in the state's records, so no commission reviews exterior changes to a private house here. The one National Register district, Wrentham State School, does not restrict what a private owner does with private money on its own. A building permit may still apply to a siding change, and the town's building department decides.",
+ "nearbyHeading": "Clapboard-profile vinyl in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest listed clapboard-profile job is 30 miles north in Woburn, a ranch with new vinyl siding and custom PVC trim. It shows the profile and the trim work, not an old wood house."
+ },
+ "faqs": [
+  {
+   "q": "Can clapboard be matched on one wall?",
+   "a": "Yes, when the reveal can be measured and matched. The courses must line up with the windows, so we lay out from the window heads."
+  },
+  {
+   "q": "Do I have to keep wood clapboard on an old house?",
+   "a": "Nothing in town review requires it, since Wrentham has no local historic district. The choice is yours; it changes the look and the upkeep."
+  },
+  {
+   "q": "Is old aluminium siding worth keeping?",
+   "a": "If the trim is sound beneath it, sometimes. Aluminium wrap often hides rot, so we check before deciding."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; our project records."
+}

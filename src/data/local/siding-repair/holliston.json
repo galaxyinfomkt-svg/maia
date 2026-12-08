@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "holliston",
+ "meta": "Siding repair in Holliston, MA: storm damage, leaks behind panels, loose vinyl, and matching faded siding from a hidden wall. Free written estimate.",
+ "answer": "Maia Construction repairs Holliston siding by finding the cause first, then replacing only what failed. Matching panels are taken from a hidden wall so new pieces go out of sight. When rot has gone too far, we say plainly that replacement is the better spend.",
+ "housesHeading": "Finding the cause behind the symptom",
+ "houses": [
+  "Holliston is an inland town, but the state code still sets its design wind at 120 mph. A panel that has lost its grip at the lower edge will lift and flap, and one gust can crack a section on a gable end. Wind-lifted vinyl is usually a fastening or a lock problem rather than a bad panel, and we check the panels above and beside it before replacing a single one.",
+  "The town also gets about 49 inches of precipitation a year, and most of what comes through a wall comes through a flashing, not through the siding itself. A stain on an interior ceiling is often from a failure a few feet away: a window head, a roof-to-wall joint with no kick-out. If we patch the panel and leave the flashing, the stain comes back.",
+  "Matching is the hard part of a repair. Faded siding never matches new stock, and on older vinyl the profile may be discontinued. So we borrow matching panels from an elevation nobody sees, a back wall or the side by the garage, and put the new ones where they will not be noticed. We also photograph the damage for an insurance claim."
+ ],
+ "materialHeading": "What a repair uses",
+ "material": [
+  "A repair uses the same material that is already on the wall: a replacement panel, a length of trim, a patch of housewrap behind it. When the damage has spread past a few courses or the sheathing is soft, we say so and quote the work as replacement instead."
+ ],
+ "permitHeading": "When a repair needs a permit",
+ "permit": "Small, ordinary repairs can be exempt, and Holliston's building department decides where that line falls. For a repair that opens a wall or touches sheathing, we ask the department before starting. If the house was built before 1978 and painted surfaces will be disturbed, the federal lead-safe rules apply, and you should ask in writing how it will be handled.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you fix one cracked panel?",
+   "a": "Yes, if a matching panel exists. Where it does not, we take one from a hidden wall and put the new panel there."
+  },
+  {
+   "q": "A stain showed up on my ceiling. Is it the siding?",
+   "a": "Often it is a flashing a few feet from the stain. We open the wall at the likely source before deciding what to repair."
+  },
+  {
+   "q": "Will you document storm damage for my insurer?",
+   "a": "Yes. We photograph each damaged area and give you a written description."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS 1991-2020; EPA RRP rule; our repair process."
+}

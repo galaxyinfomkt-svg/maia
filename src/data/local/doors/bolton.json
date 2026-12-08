@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "bolton",
+ "meta": "Entry and patio doors in Bolton, MA: threshold leaks, fiberglass or steel, sliders on decks and storm doors. Free written estimate.",
+ "answer": "Maia Construction hangs entry, patio and storm doors in Bolton, working from our shop 35 road miles away. A door that sticks or leaks is usually telling you about the opening, so the sill and framing get attention before the new unit.",
+ "housesHeading": "Where Bolton's door problems start",
+ "houses": [
+  "The Census counts 95% of Bolton's homes as owner-occupied and 92% as single-family. A single-family house typically has at least a front entry and a back door or slider, and each threshold ages on its own schedule. The front door takes weather and the back slider takes deck traffic.",
+  "When a door drags on the floor, lets daylight in at the bottom or leaves a damp patch after rain, the slab is rarely the culprit. Look at what sits below it: whether a pan was ever laid under the threshold, whether the framing has dropped on one side, whether the sill was set too high or too low. A new slab hung in the same bad opening will repeat the old trouble in a year.",
+  "The Census also shows that 15% of homes are from the 2000s and 14% from the 2010s. A sliding glass door onto a deck is a typical feature of houses from those decades. If the deck was bolted to the house without good flashing at the ledger, water can run into the slider's sill. We check that line when the old unit comes out."
+ ],
+ "materialHeading": "Fiberglass, steel, slider or French",
+ "material": [
+  "A fiberglass door keeps its shape, resists dents and does not rust, which makes it a sensible pick for an entry that takes rain and sun. Insulated steel suits a porch or covered stoop. On the back of the house the choice is between a slider and a pair of French doors, and a storm door can be added over a good entry. We choose the unit to fit what the opening can support."
+ ],
+ "permitHeading": "Permit, paint and security",
+ "permit": "Whether a swap of one door for another needs a permit is for the town's building department to say, and a new or widened opening certainly does. We file when it is required. A house built before 1978 may have lead paint on its casings, so ask us in writing how that is handled. The house is closed up at the end of each day we work.",
+ "nearbyHeading": "A doors job, from farther out",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 26 miles southeast of Bolton, we swapped a sliding patio door and fitted a fiberglass entry door with sidelights, each insulated and cased on the inside."
+ },
+ "faqs": [
+  {
+   "q": "Why is there water under my door after rain?",
+   "a": "Usually no pan sits under the threshold, or the threshold is at the wrong height."
+  },
+  {
+   "q": "Can any entry take a storm door?",
+   "a": "Most can. The width of the casing and the swing of the door decide it."
+  },
+  {
+   "q": "Is the inside casing part of the job?",
+   "a": "Yes. The new unit is insulated around its frame and cased on the inside."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024, B25034); EPA RRP rule; our Norfolk job record."
+}

@@ -1,0 +1,38 @@
+{
+ "meta": "Siding replacement in Hopedale, MA: what comes off, what hides behind it, and how sheathing repairs are priced. Free written estimate.",
+ "answer": "A siding replacement in Hopedale means every layer comes off down to the sheathing, what is behind it gets repaired, and the wall is wrapped and flashed anew. Maia Construction puts the scope, the material and the rate for hidden damage into one estimate.",
+ "housesHeading": "What sits behind a Hopedale wall",
+ "houses": [
+  "The typical Hopedale home was built in 1959, and 51% of the town's homes predate 1960. Of those, 35% are older than 1940. Houses that old have been re-sided at least once, and the new layer was often fastened over the old one, so a wall can hide two skins before the sheathing shows.",
+  "That is why a replacement starts with the tear-off. Once the old layers are off we see the board underneath: diagonal boards on the oldest houses, plywood on the newer ones, and rot at sills and band joists where water sat for decades. Each repair is photographed and priced at the rate agreed in writing, so a surprise behind the wall is a documented line, not a negotiation.",
+  "We steer owners away from siding new over old. It buries moisture and hides the very damage the job is meant to find. The right time to replace is when the siding is at the end of its life: brittle, loose, or painted wood that no longer holds paint."
+ ],
+ "materialHeading": "Choosing the new wall",
+ "material": [
+  "Replacement is the moment to choose any material, not only the one that came off. Vinyl, fiber cement, cedar shingle and clapboard profiles all go over the same prepared sheathing. We lay out the options against your budget and the look of the street, and the choice goes into the written scope with the product named."
+ ],
+ "permitHeading": "Permit and hazards",
+ "permit": "Stripping and re-siding a house needs a building permit, and the contractor files it with Hopedale's building department. If the house was built before 1978, ask in writing how lead paint will be handled. Asbestos-cement shingles also turn up under later siding on mid-century houses, and MassDEP regulates their removal.",
+ "nearbyHeading": "A tear-off you can look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have not yet photographed a Hopedale job for the site. In Natick, 14 miles northeast, a split-level was taken down and finished again in grey vinyl over its brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can the new siding go over the old?",
+   "a": "We rarely advise it, since covering hides rot and traps moisture."
+  },
+  {
+   "q": "What if rot shows up after the tear-off?",
+   "a": "Sheathing, sills and band joists are repaired and photographed one by one, and charged at the rate agreed in the written scope."
+  },
+  {
+   "q": "How do I know my siding is at the end of life?",
+   "a": "Brittle panels, repeated repairs, or paint that peels within a season are the signs."
+  }
+ ],
+ "service": "siding-replacement",
+ "city": "hopedale",
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); 780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020; MACRIS via MassGIS; Mass. DOER; our project records."
+}

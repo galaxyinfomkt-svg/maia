@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "sutton",
+ "meta": "Cedar shingle siding in Sutton, MA: red or white cedar laid by hand over a wall that can dry, plus single-shingle repairs woven into old walls.",
+ "answer": "For Sutton homes Maia Construction lays cedar shingle walls, red or white, by hand, and patches existing ones shingle by shingle. Behind the cedar goes a layer that lets it dry, and the nails are stainless or hot-dipped.",
+ "housesHeading": "Inland hill country and a shingle wall",
+ "houses": [
+  "Sutton centre stands 668 feet up and 43 miles inland. That geography spares cedar the salt air it meets on the shore. What it gets here is cold and damp in long stretches: the climate record shows roughly 137 frost nights a year and 49 inches of rain and melted snow. A shingle soaked in the afternoon and frozen by midnight has to dry from the back as well as the front.",
+  "The layer beneath the cedar does that work. Either a rainscreen mat or an underlayment that breathes keeps air moving behind each shingle, and the wall sheds its moisture both ways. The lowest course stops short of the soil, since winter piles snow at the foot of a wall.",
+  "Coursing is hand work. No joint may fall within an inch and a half of the joint under it, and two nails hold each shingle. Ordinary steel is ruled out for those nails because it rusts and stains the wall."
+ ],
+ "materialHeading": "Red or white, bare or finished",
+ "material": [
+  "Both red and white cedar are at home on a New England wall, finished at the mill or left as they come. Unfinished, the wood turns from honey toward silver-grey over the years. Mill-finished shingles hold a single colour. A patch will stand out pale against its weathered surroundings through its first season or two, which is worth knowing before a repair on the front of the house."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Re-shingling counts as siding work, which normally means a building permit; Sutton's building department rules on it and the filing is ours. Stripping painted siding from a pre-1978 house first brings the lead-safe rules into play, so get the method in writing.",
+ "nearbyHeading": "The one shingle wall in our photographs",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "It stands in Reading, 42 miles northeast: an addition under a gambrel roof, shingled in western red cedar, trimmed in white. That is a long way from Sutton, and we have no closer cedar to show."
+ },
+ "faqs": [
+  {
+   "q": "A few shingles have split. Does the wall need redoing?",
+   "a": "No. Split ones are pulled individually and replacements slipped into the same courses, leaving their neighbours where they are."
+  },
+  {
+   "q": "How long until a repair stops showing?",
+   "a": "Give it a season or two. Fresh cedar starts pale and greys down to meet the wall around it."
+  },
+  {
+   "q": "Why not nail shingles directly to the wrapped sheathing?",
+   "a": "Because their backs would stay wet. A drainage mat or breathing underlayment between the two gives the cedar an air path."
+  }
+ ],
+ "sources": "USGS elevation; NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; EPA RRP rule; our project records."
+}

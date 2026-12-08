@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "medfield",
+ "meta": "Door installation in Medfield, MA: fiberglass entries, sliding patio doors and storm doors set on flashed sills. Free written estimate, HIC #204634.",
+ "answer": "Medfield homeowners can hire Maia Construction to replace front doors, patio sliders and French doors, and to hang storm doors. We inspect the opening for water damage and for squareness before giving a number, and the number is written down at no cost.",
+ "housesHeading": "Mostly free-standing houses, so three doors to think about",
+ "houses": [
+  "Medfield is overwhelmingly a town of free-standing houses. The Census counts 3,912 detached homes among 4,820, and 86% of households own where they live. A house like that tends to have three outside doors with three different jobs: the front entry that meets the street, a glass door to the deck or patio, and a side or garage door that sees most of the foot traffic.",
+  "Most door trouble starts in the opening. Water gets past an unflashed sill into the framing, a settled floor leaves the frame out of square, and a threshold set too high or too low lets in drafts and snow. A door that binds only in the cold months is usually reporting a wet opening.",
+  "Cold is hard on seals. The town centre averages 3 nights a year at or below zero degrees, and every gap in the weatherstripping shows itself on those nights. A patio door fails first: the rollers wear flat and the glass unit can lose its seal. We replace the unit and look over the opening on the same visit."
+ ],
+ "materialHeading": "Fiberglass, steel or glass",
+ "material": [
+  "For an entry that faces the weather we lean toward fiberglass, which keeps its shape and will not dent or rust. Insulated steel suits a covered entry or a side door. A patio opening takes a slider where floor space is tight and a French door where a tighter seal matters more. Each unit sits on a flashed sill pan, is fixed through to the framing and has long screws at the hinges. A storm door goes on last. No opening is left unsecured overnight."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Swapping a door inside its existing opening is usually treated as ordinary repair. Cutting a new opening, or widening the old one, is another matter, and Medfield's building department decides which case you have. When a permit is required, we file it.",
+ "nearbyHeading": "A door job 5 miles away",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 5 miles south of Medfield, a sliding patio door and a fiberglass entry with sidelights were replaced. Each was insulated, set and finished with full casing."
+ },
+ "faqs": [
+  {"q": "Do sidelights leak more than a plain door?", "a": "Not when the sill is flashed. The pan beneath the threshold and the joints of the frame are what keep sidelights dry."},
+  {"q": "Is a storm door worth adding?", "a": "On an exposed entry it shields the door behind it from weather. We hang storm doors in the same visit as the entry."},
+  {"q": "Is the inside casing included?", "a": "Yes. We case the new door on the inside, so no gap is left for you to patch."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); NOAA RCC-ACIS, 1991-2020 averages; our project records."
+}

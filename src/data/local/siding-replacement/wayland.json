@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "wayland",
+ "meta": "Siding replacement in Wayland, MA: what comes off old houses, sheathing repair at an agreed rate, and the 1978 lead rule. Free written estimate.",
+ "answer": "Replacing siding on a Wayland house means taking every layer off to the sheathing, fixing what is hidden behind it, and starting again with fresh wrap and flashing. Maia Construction writes one scope with an agreed rate for hidden damage. Call (508) 859-9880 for a written estimate.",
+ "housesHeading": "Old walls, and what is under them",
+ "houses": [
+  "About 19% of Wayland's homes date from before 1940 and 47% from before 1960, according to the Census, so nearly half the town is old enough that its walls may already have been re-sided once. On those houses the original wood covering may still be there under a later layer of aluminum or vinyl.",
+  "The tear-off is where the job is won or lost. Stripped to the sheathing, a wall shows its real condition: boards that went soft behind a downspout, a sill plate that wicked up moisture, a band joist that was never flashed. Each of these is photographed and handled at the rate agreed in the written scope, so a surprise does not turn into an argument.",
+  "Age also changes how the debris is treated. Of Wayland's homes, 69% were built before 1980, and the federal lead-safe rule covers painted surfaces disturbed on any house built before 1978. Ask any contractor, us included, how lead-safe work will be handled, and ask for the answer in writing. Asbestos-cement shingles also turn up under later siding on mid-century houses, and their removal is regulated by the state."
+ ],
+ "materialHeading": "Deciding between new siding and another round of repairs",
+ "material": [
+  "A replacement makes sense when the siding is at the end of its life: brittle vinyl, aluminum that dents and chalks, painted wood that no longer holds paint. Covering over the old wall is rarely a good idea, because it buries the problems. The new material is a separate choice, priced on top of the same tear-off."
+ ],
+ "permitHeading": "Permit for a full re-side",
+ "permit": "Plan on a permit for a tear-off and re-side. Wayland's building department decides what applies, and we prepare the application and file it as the contractor.",
+ "nearbyHeading": "A tear-off in a nearby town",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 6 miles south of Wayland, we stripped a split-level to the sheathing and re-sided it in grey vinyl, stopping the new panels above the original brick base. It shows the sequence: old siding off, wall inspected, new siding on, black shutters and white trim finishing it."
+ },
+ "faqs": [
+  {
+   "q": "How do I know the old siding is at the end of its life?",
+   "a": "Look for panels that crack when pressed, walls that have been repainted repeatedly, and stains inside. If the same problem keeps returning, a re-side is usually cheaper than another repair."
+  },
+  {
+   "q": "What happens if you find rot?",
+   "a": "We stop, photograph it, and repair it at the agreed rate in your written scope. You see the picture before the work is billed."
+  },
+  {
+   "q": "Can the work be done in sections?",
+   "a": "Yes, wall by wall is possible, but the sheathing and wrap are only fully checked once the whole house is stripped."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A; our project records."
+}

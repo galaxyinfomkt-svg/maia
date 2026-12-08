@@ -1,0 +1,38 @@
+{
+ "meta": "Entry and patio door installation in Hopedale, MA: houses, attached units and apartment buildings, sill pans and thresholds. Free written estimate.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Hopedale. Each unit goes in over a flashed pan and is fixed through to the framing, because the opening is where most doors fail.",
+ "housesHeading": "Doors across Hopedale's building types",
+ "houses": [
+  "Hopedale has 2,336 homes in mixed building types. The Census counts 1,283 detached, 602 attached, and 264 in buildings of five or more units, so an entry may be a freestanding front door or a shared stoop in a row. Fifty-five percent of homes are single-family, and 12% sit in two to four family buildings.",
+  "In a multi-family building the common mistake is a door hung on a settled frame. A threshold that has dropped out of level lets water under the door and into the floor. We open up the sill, correct the framing, and set the unit level.",
+  "On a patio slider, the tracks and the sill flashing are where leaks start. We pan the sill and test the slider before leaving, and the opening is closed and locked at the end of each day."
+ ],
+ "materialHeading": "Fiberglass, steel or glass",
+ "material": [
+  "Fiberglass keeps its shape and resists dents and rust, which suits a front door out in the weather. Insulated steel fits a covered entry. For a patio opening, Pella sliders are a unit we have installed. The choice goes in the written scope, with the hardware named."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Replacing an exterior door in the same opening is often ordinary work, but changing its size can require a building permit. We confirm with the town's building department and file as the contractor. If the casing is painted and the house predates 1978, ask us in writing how lead paint will be handled.",
+ "nearbyHeading": "Door work you can look at",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "We have not yet photographed a Hopedale job. In Norfolk, 11 miles east, we replaced a sliding patio door and installed a fiberglass entry door with sidelights, each set, insulated and cased."
+ },
+ "faqs": [
+  {
+   "q": "Why does my door stick?",
+   "a": "Usually the frame has settled out of square. We correct the framing instead of planing the door."
+  },
+  {
+   "q": "Do you install storm doors?",
+   "a": "Yes, alongside entry and patio doors."
+  },
+  {
+   "q": "Can you replace a patio slider with French doors?",
+   "a": "Often yes. The opening, header and framing decide it, and we check them at the estimate."
+  }
+ ],
+ "service": "doors",
+ "city": "hopedale",
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); 780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020; MACRIS via MassGIS; Mass. DOER; our project records."
+}

@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "charlton",
+ "meta": "Cedar shingle siding in Charlton, MA: new red or white cedar walls, repairs woven into old ones, and how cedar behaves at 885 feet. Free written estimate.",
+ "answer": "Maia Construction lays cedar shingle siding by hand in Charlton, where we are based, in red or white cedar, natural or pre-finished. Cedar is slow work and it costs more than vinyl or fiber cement.",
+ "housesHeading": "Two kinds of cedar job in Charlton",
+ "houses": [
+  "The first kind is old. Charlton has a small stock of very early buildings: the state's historic inventory dates 35 of its surveyed entries to before 1800, the oldest to 1726, and Federal is the style recorded most often. Where one of those early buildings carries shingles, the work is repair. We pull the failed shingles, check the boards behind them, and weave new cedar into the old courses so the wall keeps its lines.",
+  "The second kind is new. A good share of Charlton went up after 1980, and on those houses cedar is a choice, often for one part of the building: a gable, a dormer, a porch wall, the front that faces the road. Shingling the feature and siding the rest in another material gives the look where it counts and keeps the budget in reach.",
+  "Either way the enemy is water that cannot leave. The centre of town sits 885 feet above sea level and averages 49 inches of precipitation a year. Cedar nailed tight over plastic wrap stays wet on the back, cups and splits. We put a rainscreen or a breathable underlayment behind every shingle wall and keep the first course well clear of the ground."
+ ],
+ "materialHeading": "Natural, stained or pre-finished",
+ "material": [
+  "Left bare, cedar weathers from a honey tone toward silver-grey, unevenly at first and quickest on the wall that takes the weather. If you want one even colour from the first day, pre-finished shingles are finished at the mill and carry the manufacturer's finish warranty. Whichever you pick, the nails are stainless or hot-dipped, two to a shingle, and the joints are offset at least an inch and a half from those in the course beneath."
+ ],
+ "permitHeading": "Northside and the building permit",
+ "permit": "Charlton's local historic district is Northside, listed on the state inventory in three areas. A house inside it may need the district commission's approval for a visible change of wall material before work begins. Building permits are handled by Building Inspectional Services at 37 Main Street.",
+ "nearbyHeading": "Seeing our cedar work",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Honestly, it is a drive. Our photographed cedar wall is in Reading, 52 miles northeast: western red cedar on a gambrel-roofed addition, with white corner boards and a shingled entry portico. The project page shows the coursing up close."
+ },
+ "faqs": [
+  {"q": "How long before new cedar matches the old wall?", "a": "A season or two in most light. We can pre-stain new shingles toward the weathered tone so a repair is less obvious while it catches up."},
+  {"q": "Can cedar go straight over my old siding?", "a": "No. Shingles need a flat nailing base and air behind them. The old layer comes off first."},
+  {"q": "Is cedar a fire worry next to woods?", "a": "It is wood, and it burns. If that concerns you, fiber cement shingle panels give a similar pattern in a board that does not."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); USGS elevation; NOAA RCC-ACIS, 1991-2020 averages; our project records."
+}

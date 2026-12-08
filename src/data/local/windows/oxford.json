@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "oxford",
+ "meta": "Window replacement in Oxford, MA: insert or full-frame for a town heated mostly by oil, with the 2026 Mass Save terms stated plainly. HIC #204634.",
+ "answer": "Window replacement in Oxford is something Maia Construction does one opening at a time, as an insert or as a full-frame unit, whichever the old frame allows. A pan goes under each sill and low-expansion foam seals the gap around the unit. The estimate is free, in writing, and itemized by opening.",
+ "housesHeading": "An oil town with aging glass",
+ "houses": [
+  "Oxford is an oil town. Of 4,977 occupied homes, the Census counts 2,862 heated with fuel oil, 58% of the total, and another 1,039 with electricity. Only 200 use utility gas. With oil or electric heat every draft is paid for by the gallon or the kilowatt-hour, so the air seal around a new window matters as much as its glass.",
+  "The typical house here dates from 1972. A window of that age can be single glass in a wood or aluminum sash with a storm panel outside it. Others were changed long ago for early insulated glass, and units from the 1990s are the ones now clouding as their edge seals give out.",
+  "The frame decides the method. A square frame with a hard sill can take an insert, and the trim indoors stays put. A spongy sill or a racked opening calls for full-frame work. Width is taken at three heights and height at three places across before anything is ordered. In bedrooms the clear opening is checked too, so the replacement still lets a person climb out."
+ ],
+ "materialHeading": "Picking glass for each side of the house",
+ "material": [
+  "Since January 1, 2020 Oxford has been a stretch-code town. For replacement work the sensible baseline is two panes and a low-e coating selected by the direction a wall faces. Where the heat is electric, a third pane on the coldest walls can earn its keep."
+ ],
+ "permitHeading": "What help is left in 2026",
+ "permit": "Mass Save shows $75 a window for 2026, on narrow terms: the windows coming out must be single-pane and recorded in a Home Energy Assessment beforehand, and the ones going in must carry the ENERGY STAR Most Efficient mark. Check masssave.com for current terms. National Grid, Oxford's electric utility, is one of the program's sponsors. Federal help is over; the tax credit applied only to improvements made by the end of 2025. Pulling sashes from a house older than 1978 disturbs old paint, which puts the job under the federal renovation rule on lead. The building permit is ours to file.",
+ "nearbyHeading": "Our photographed window job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Woburn, 44 miles to the northeast, is where it is: new windows and a bay went into a ranch while its whole exterior was redone. Nothing closer to Oxford is on the site yet."
+ },
+ "faqs": [
+  {
+   "q": "Should I replace all the windows at once?",
+   "a": "No. Openings that are fogged, rotted or painted shut come first. Each is priced separately, so you can decide in stages."
+  },
+  {
+   "q": "Will I lose glass area with an insert?",
+   "a": "A little, since the new frame sits inside the old one. Full-frame keeps more glass."
+  },
+  {
+   "q": "How long is a room open to the weather?",
+   "a": "Only for the time one window takes. We finish and seal an opening before touching the one beside it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035, B25040); MassGIS utility layers; Mass. DOER stretch code adoption list; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule."
+}

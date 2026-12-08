@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "holliston",
+ "meta": "Vinyl siding in Holliston, MA: insulated or standard panels on 1960s walls, hung to move, with housewrap and flashing. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Holliston houses, insulated or standard, over taped drainable housewrap with flashing at every opening. Our shop is in Charlton, 39 road miles away by I-90, I-495 and Route 20. The estimate is written and free.",
+ "housesHeading": "A vinyl wall on a house from the 1960s",
+ "houses": [
+  "The Census puts the typical Holliston house at 1966, and the 1960s are the largest single decade in town at 24% of the homes. Walls from that period were often built with little insulation by present standards, so the choice between a plain vinyl panel and a foam-backed one is a real decision on many Holliston houses, not a sales upgrade.",
+  "Vinyl is a product that moves, and Holliston's weather works it hard. The town averages 139 frost nights a year. A panel can change length by about a quarter inch between a January night and a July afternoon, so it is hung on slotted holes with each nail left a hair loose. A panel nailed tight cannot slide, and it buckles. Vinyl is also brittle in the cold, which is why cutting and handling in winter are done more slowly.",
+  "Behind the panel the work is the same on any age of house: drainable housewrap with the seams taped, flashing at every window and door, and kick-out flashing where a roofline meets a wall. Those details are what keep the vinyl from being blamed for a leak it did not cause."
+ ],
+ "materialHeading": "Insulated or standard vinyl here",
+ "material": [
+  "Insulated vinyl has a foam backer that stiffens the panel and adds a little warmth to the wall. That counts most on an older wall with little insulation, which is the situation a 1960s house is often in. On a wall that was already insulated well, the foam mostly buys a flatter, stiffer panel. We price both against your elevations so you can see the difference."
+ ],
+ "permitHeading": "Contract and permit",
+ "permit": "Holliston's building department decides whether a siding job needs a permit, and we file the application as the contractor. Any residential job over $1,000 needs a written contract with start and completion dates, a payment schedule and our HIC registration number, and the deposit is capped at one-third of the price. Our number is HIC #204634.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Five miles north of Holliston, in Framingham, we replaced the siding on a Cape-style house with navy-blue vinyl. The photographs show the finished walls and the trim around them, and no Holliston job yet."
+ },
+ "faqs": [
+  {
+   "q": "How long does vinyl last on a Holliston house?",
+   "a": "There is no single figure. The better test is physical: on a cold morning press a thumbnail into a panel on the sunniest wall. If it cracks, it has reached the end."
+  },
+  {
+   "q": "Will the new panels look wavy?",
+   "a": "Waves come from nailing tight or from a crooked wall behind. We hang panels loose and check the wall for plane before the first course goes up."
+  },
+  {
+   "q": "Is foam-backed vinyl worth it on my house?",
+   "a": "It tends to be worth most on an older wall with little insulation. Ask us to price both for your elevations."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); NOAA RCC-ACIS 1991-2020; M.G.L. c. 142A; our project records."
+}

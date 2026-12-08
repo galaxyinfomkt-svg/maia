@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "marlborough",
+ "meta": "Siding repair in Marlborough, MA: loose panels, leaks, storm damage and matching old siding on owner and rental houses. Free written estimate.",
+ "answer": "Maia Construction repairs siding in Marlborough by finding the cause first, since a stain inside is often a flashing failure a few feet away. Matching panels come from a hidden wall, and we say plainly when replacement is the better spend.",
+ "housesHeading": "Repairs on houses with several households",
+ "houses": [
+  "In Marlborough, 22% of homes are in buildings of two to four units, and only 56% of homes are owner-occupied. A repair on those buildings often involves a landlord, a neighbor sharing the wall, or an insurance adjuster, so we document what we find with photographs the owner can pass along.",
+  "The town has 136 frost nights in an average year by NOAA's 1991-2020 numbers. Water that gets behind a loose panel freezes, expands and widens the gap, so a small crack in January can be a lifted corner by March. Most repair calls start as a panel that rattles or a stain that appears on a ceiling.",
+  "Matching is the hard part. Faded siding never matches new stock, and older vinyl profiles are often discontinued. We borrow good panels from a hidden elevation, such as the back of a garage, and put the new ones where nobody looks."
+ ],
+ "materialHeading": "When a repair is the right answer",
+ "material": [
+  "A few damaged panels on a sound wall are a repair. Soft sheathing, a wall that is brittle across its whole length, or panels we cannot match anywhere are not. In those cases we will say so and quote the replacement instead of selling a patch that will not last. The written estimate lists each repair and its cause."
+ ],
+ "permitHeading": "Permits for small repairs",
+ "permit": "Small ordinary repairs can be exempt from a building permit, while larger siding work is not. Ask Marlborough's building department before work starts, and we will tell you which side of that line the job falls on. On a house built before 1978, ask in writing how lead-safe rules will be handled.",
+ "nearbyHeading": "Siding work close to Marlborough",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have not photographed a repair job in Marlborough, and the nearest siding work with pictures does not show one. It is a Natick split-level, 12 miles southeast, with finished grey vinyl over a brick base: useful for judging a clean result, not for judging a patch."
+ },
+ "faqs": [
+  {
+   "q": "A panel blew off in a storm. Is that a repair?",
+   "a": "Usually yes. We check the sheathing under it and the neighboring panels' nailing."
+  },
+  {
+   "q": "Will my insurer want photos?",
+   "a": "Often. We photograph the damage and the repair for a claim."
+  },
+  {
+   "q": "Why is there a stain on my ceiling below a clean wall?",
+   "a": "A flashing at a window or roof edge can leak a few feet from where the water shows."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); NOAA RCC-ACIS 1991-2020; EPA RRP rule; our project records."
+}

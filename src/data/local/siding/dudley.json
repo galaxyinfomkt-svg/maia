@@ -1,0 +1,30 @@
+{
+ "service": "siding",
+ "city": "dudley",
+ "meta": "Vinyl siding in Dudley, MA: standard or insulated panel for detached houses and two- to four-family buildings, hung for a 119 mph design wind.",
+ "answer": "Maia Construction hangs standard and insulated vinyl siding on Dudley houses, from single-family homes to the town's two-, three- and four-family buildings. Panels go over drainable housewrap with flashing at every opening. The estimate is free and written, and our state registration is HIC #204634.",
+ "housesHeading": "Tall walls, long walls and a 119 mph wind figure",
+ "houses": [
+  "The Census counts 4,474 homes in Dudley. Of those, 3,128 are detached houses, 369 are in two-family buildings and 574 are in buildings of three or four units. That puts 943 homes in two- to four-family buildings, which are usually taller and carry more wall per side than a ranch.",
+  "Vinyl grows and shrinks with temperature. A single panel can change length by about a quarter inch between a January night and a July afternoon, which is why it hangs loose in its nail slots instead of being pinned. Pin panels tight along the side of a two-family and they buckle in the first hot spell.",
+  "Height brings wind. The state building code assigns Dudley a design wind speed of 119 mph, and upper stories and gable ends catch more of it than a low wall does. We compare the panel's published wind rating with that figure and follow the maker's nailing schedule for it."
+ ],
+ "materialHeading": "Standard or insulated panel",
+ "material": [
+  "Insulated vinyl has a foam backer fitted to the panel. It is stiffer, lies flatter and adds some warmth to the wall. It earns its place mostly on an older wall with little insulation in it, and 42% of Dudley's homes date from before 1960. On a newer house, a standard panel in a heavier gauge is often the more sensible buy."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Plan on a building permit for a siding job in Dudley. That decision belongs to the town's building department, and the application is ours to file. State law requires a written contract for any residential job over $1,000 and caps the deposit at one-third of the price, or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "Vinyl on a Dutch Colonial in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our closest photographed vinyl job is 16 miles northeast of Dudley, in Worcester. Worn cedar shingles on a Dutch Colonial gave way to blue-grey vinyl, and the front porch was rebuilt. It is a single-family house, so it does not show a multi-family wall."
+ },
+ "faqs": [
+  {"q": "Does vinyl crack in a Dudley winter?", "a": "Cold makes vinyl stiffer, and old vinyl goes brittle with age, so an aged panel can crack from a knock that a new one would absorb."},
+  {"q": "My building has two units and two owners. Can one half be sided alone?", "a": "It can, but the new panels will not match the weathered ones beside them, and the line between the halves needs a trim detail both owners accept."},
+  {"q": "What goes behind the panels?", "a": "A drainable housewrap with taped seams, flashing at every window and door, and kick-out flashing wherever a roofline runs into a wall."}
+ ],
+ "derived": {"943": "369+574"},
+ "sources": "US Census ACS 2020-24 (B25024, B25034); 780 CMR 10th ed., Table 301.2(2); M.G.L. c. 142A; our project records. Building department not named: the town's website could not be opened on 2026-12-08."
+}

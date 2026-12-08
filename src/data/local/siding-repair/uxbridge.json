@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "uxbridge",
+ "meta": "Siding repair in Uxbridge, MA: cracked vinyl, wind-lifted courses, leaks and storm damage traced to the cause and patched to blend. Call (508) 859-9880.",
+ "answer": "Maia Construction fixes cracked, loose and storm-torn siding on Uxbridge homes, and we trace the cause before covering the damage. Vinyl, wood, cedar and fiber cement are all repaired by our own crew. Call (508) 859-9880 and send a photo of the damage.",
+ "housesHeading": "How Uxbridge winters break siding",
+ "houses": [
+  "Uxbridge averages 136 frost nights a year in the 1991-2020 record, from 118 in a mild winter to 157 in a hard one. On 24 days the air never climbs above freezing, and about 4 nights a year reach zero Fahrenheit or lower. Cold vinyl loses its give, so a ladder foot, a hockey puck or a slab of roof ice can split a panel that would have bent in June.",
+  "Water is the second culprit. Around 50 inches of precipitation falls in an average year, rain and snowmelt together. A brown mark on an inside wall often starts a few feet from where it shows, at a window head or a roof-to-wall joint with no kick-out flashing, so we follow the stain outward before replacing anything.",
+  "Wind lifts siding from the bottom. Once one course unlocks, gusts work the courses above it loose, and a whole run can hang by its top edge. After a storm we check the entire wall, including panels that look fine but have slipped out of their lock."
+ ],
+ "materialHeading": "Making the repair blend in",
+ "material": [
+  "Faded vinyl never matches a fresh panel from the same line, and many older profiles are discontinued. The workaround is a swap: borrow weathered panels from a hidden side of the house for the visible gap, then fit the new stock where nobody compares it. Wood and fiber cement can be painted to blend, though repainting the full wall gives the cleanest result."
+ ],
+ "permitHeading": "Permits and insurance photos",
+ "permit": "Small ordinary repairs are often exempt from a building permit, but the town's building department makes that call; larger repairs can need one, and we file it. For storm damage we photograph the wall before, during and after the work so your insurer has a clear record.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A panel cracked in a cold snap. Can it wait until spring?", "a": "An open crack lets water and wind behind the wall. If you can reach it safely from the ground, tape it flat, then call us rather than waiting for warm weather."},
+  {"q": "Can you match siding that is no longer made?", "a": "Often from your own house, by moving panels off a hidden wall. When that is not possible, we show you the options and say so plainly."},
+  {"q": "When does a repair stop making sense?", "a": "When the same damage appears on several walls or the sheathing is soft past the patch. At that point we show you the photos and say replacement is the better use of the money."}
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages; 780 CMR."
+}

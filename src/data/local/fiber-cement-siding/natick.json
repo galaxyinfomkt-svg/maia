@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "natick",
+ "meta": "Fiber-cement siding in Natick, MA: HardiePlank clearances from grade and roofs, joints, snow and rain, and primed or factory-finished boards.",
+ "answer": "Maia Construction installs fiber-cement siding in Natick, including James Hardie HardiePlank. The boards look like painted wood, do not rot or burn, and weigh more than vinyl, so we cut them with dust control and install to the maker's specification.",
+ "housesHeading": "Where rain and snow meet the board",
+ "houses": [
+  "Natick gets 48 inches of precipitation in a year, and the state code sets ground snow at 40 psf and a flat roof at 35. Snow slides from roofs and banks against walls, which keeps lower boards wet. Fiber cement tolerates that, but only if the board stays clear of roofs, decks and the ground.",
+  "Behind every butt joint the board is gapped and flashed, the cut edges are sealed, and the nails are hidden wherever the profile permits. Those are the points the manufacturer's warranty depends on, so we follow the published installation instructions on site.",
+  "A flat, hard board shows every dip in a wall when the sun is low. The plane of the wall is checked before the first board goes up, and we tell you where it falls short."
+ ],
+ "materialHeading": "Primed or factory-finished",
+ "material": [
+  "Boards arrive either primed, for painting after install, or factory-finished in ColorPlus. The factory finish saves a coat on site, and a primed board leaves any colour open to you later. Cutting is done with dust control, and blind nailing keeps heads out of sight where the profile allows."
+ ],
+ "permitHeading": "Permit and the written contract",
+ "permit": "We file the building permit at the town's building department as contractor. A contract above the state's threshold is written, with start and completion dates, a payment schedule and our HIC registration number. The deposit is capped at one-third of the price, or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "Fiber cement on a job nearby",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our HardiePlank photos come from Marlborough, 11 miles northwest of Natick, where it went onto a newly built carriage house. That is an outbuilding, not an older house of the kind found in Natick."
+ },
+ "faqs": [
+  {
+   "q": "Is it much heavier than vinyl?",
+   "a": "Yes, noticeably. We check the wall and the fastening before we start."
+  },
+  {
+   "q": "Does it need paint?",
+   "a": "A primed board does. A factory-finished board arrives coloured."
+  },
+  {
+   "q": "Can the boards reach the ground?",
+   "a": "No. They are kept clear of grade, decks and roofs."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; 780 CMR Table 301.2(2); M.G.L. c. 142A; James Hardie job record (our Marlborough project)."
+}

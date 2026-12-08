@@ -1,0 +1,38 @@
+{
+ "meta": "Vinyl siding in Berlin, MA: insulated or standard panels for 1990s, 2000s and 2010s houses. Written estimate, HIC #204634.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding in Berlin over a drainable housewrap with taped seams and flashing at every opening. Most of Berlin's houses are young enough that the question is the panel, not the wall behind it. The estimate is written and costs nothing.",
+ "housesHeading": "Berlin's houses are young, and the panel matters more than the wall",
+ "houses": [
+  "The Census puts Berlin's typical year built at 1992. Another 19% of the homes date to the 2000s and 17% to the 2010s, so a large part of the town is under thirty-five years old. Houses of that age have framing that is flat and square, sheathing that is usually sound, and one layer of siding, not two.",
+  "That is good news for a vinyl job, because the work is mostly about how the panel is hung. Vinyl moves with temperature, and a panel can change length by about a quarter inch between a January night and a July afternoon. Panels are hung loose in their slots, not nailed tight, or they buckle on the first warm week.",
+  "On a house from the 1990s or later, rot is most likely at openings: under a window sill that was never flashed, or where a garage roof meets a wall with no kick-out flashing. We open those spots as the old panels come off and flag anything we find in the written scope."
+ ],
+ "materialHeading": "Insulated or standard vinyl for a newer house",
+ "material": [
+  "A wall built in the 1990s or later already has insulation in the cavity, so the foam backer adds less warmth here than it would on an older house. What it does add is stiffness: the panel lies flatter on long walls and resists a thrown ball or a string trimmer. A heavier standard panel is a reasonable choice on a budget, and insulated vinyl suits a wall that faces the weather."
+ ],
+ "permitHeading": "Permit for a siding job",
+ "permit": "Plan on a building permit for a siding replacement. The town's building department decides what it needs, and we file the application as the contractor, with our HIC registration on it. Berlin's rules are set by the town, so we confirm the current process before work starts.",
+ "nearbyHeading": "Vinyl we have photographed nearby",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Hudson is 4 miles east of Berlin. There we installed olive-green vinyl over the full exterior of a gambrel-roof home. The photographs show the finished wall and trim detail."
+ },
+ "faqs": [
+  {
+   "q": "My house is from the 1990s. Is the siding really at the end of its life?",
+   "a": "Not always. Press a thumbnail into a panel on the sunniest wall on a cold day. If it cracks, the vinyl is brittle. If it flexes, fading alone is not a reason to replace it."
+  },
+  {
+   "q": "Is insulated vinyl worth it on a newer house?",
+   "a": "It helps most on a wall with little insulation. On a newer wall the main gain is a stiffer, flatter panel."
+  },
+  {
+   "q": "Will you match my existing color?",
+   "a": "Not on a faded wall. A matching panel is usually borrowed from a hidden side and the new ones go out of sight."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); our project records.",
+ "service": "siding",
+ "city": "berlin"
+}

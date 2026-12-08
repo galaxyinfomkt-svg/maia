@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "oxford",
+ "meta": "Entry, patio and storm doors in Oxford, MA: openings squared, sill pans under every threshold, fiberglass or steel. Maia Construction, 6 miles away.",
+ "answer": "Maia Construction fits front and side entry doors, patio sliders, French doors and storm doors for Oxford homeowners. We come from Charlton, 6 road miles and about 14 minutes to the west, and no opening is left unsecured overnight.",
+ "housesHeading": "How many doors a building has",
+ "houses": [
+  "Housing type decides the door job before any catalog does. The Census counts 3,702 detached single-family houses in Oxford, 355 homes in two-family buildings, 244 in three- and four-family buildings and 585 in buildings of five units or more. A detached house has a front entry, a side or kitchen door and often a slider to a deck. A two-family adds a second front door and a rear stair, each with its own threshold to the weather.",
+  "On an older multi-family building, the trouble is usually in the opening. Decades of settling pull a frame out of square, so the door rubs at the head and shows daylight at the latch. The unit comes out, the rough opening is squared and shimmed, and the new frame is fixed through to the framing with long screws at the hinges.",
+  "On a detached house the weak point is more often the sill. A threshold set with no pan under it lets water into the subfloor each time rain blows against the door, and a slider onto a deck is the hardest case because snow piles against it. A sill pan goes under every threshold we set, and the threshold height is checked against the floor inside and the deck outside."
+ ],
+ "materialHeading": "Fiberglass, steel and the storm door",
+ "material": [
+  "Fiberglass keeps its shape in wet and cold and will neither dent nor rust, so it is the safe choice where an entry stands open to the weather. Insulated steel suits a door sheltered by a porch roof. Without that shelter a storm door is worth having; one of our Google reviews mentions a ProVia storm door."
+ ],
+ "permitHeading": "Permits and the ended tax credit",
+ "permit": "Putting a new door into the opening that is already there can count as an ordinary repair. Making that opening wider, or cutting one where there was none, is different work, and Oxford's building department decides. The federal energy credit stopped with improvements made through December 31, 2025, so a door fitted in 2026 earns no federal credit.",
+ "nearbyHeading": "A door job to look at",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Norfolk is 28 miles east of Oxford. There a patio slider was changed and a fiberglass front door with sidelights went in, both insulated and cased."
+ },
+ "faqs": [
+  {
+   "q": "My door sticks in summer and leaks air in winter. New door or repair?",
+   "a": "That depends on what has moved. If the gap around the door is uneven, the frame is out of square and a new slab will stick the same way."
+  },
+  {
+   "q": "Can a slider be replaced with a French door?",
+   "a": "Yes, when the opening width suits. The sill pan is renewed, and the swing has to clear furniture inside or the deck outside."
+  },
+  {
+   "q": "Do you replace a storm door by itself?",
+   "a": "Yes. It is a small job and Oxford is 6 miles from our shop."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); irs.gov (read 2026-12-08); Google reviews; distance and drive time from our route data; our project records."
+}

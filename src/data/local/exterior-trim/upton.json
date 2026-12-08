@@ -1,0 +1,39 @@
+{
+ "service": "exterior-trim",
+ "city": "upton",
+ "meta": "Exterior trim in Upton, MA: fascia, soffit, corner boards and casings, ice-dam damage and PVC where water sits. Free written estimate.",
+ "answer": "We repair and replace soffit, fascia, corner boards, casings and porch trim on Upton houses. Cellular PVC goes where water sits and wood where the house calls for it, and every sill is pitched away from the wall.",
+ "housesHeading": "Where snow and ice attack an Upton house first",
+ "houses": [
+  "Trim is where exterior rot usually begins, and Upton's winters push it along. The state code sets a ground snow load of 40 psf here, and 35 psf for flat roofs. Snow that heavy sits on a roof edge long enough to melt from below, freeze at the eave and push water back under the shingles. That is an ice dam, and the damage it does shows first in the fascia and soffit.",
+  "The town averages 27 days a year when the temperature never climbs above freezing, so a wet board here does not dry out for weeks at a time. It swells, then freezes, then splits. The places to look are the fascia behind a gutter, the bottom foot of a corner board and any sill that holds water on its top edge.",
+  "There are about 5 nights a year at or below zero, and cold like that is hard on caulk and paint at trim joints. A hairline gap at a casing in January is a path for moisture by March."
+ ],
+ "materialHeading": "Cellular PVC or wood",
+ "material": [
+  "Cellular PVC does not absorb water, which makes it the practical choice for fascia, rake boards, water tables and anywhere the board sits near grade or a roof. Wood is still right where the house calls for it, such as a historic profile or a painted porch detail. In both cases we pitch sills away from the wall, match soffit venting to the attic, and cut custom profiles on site when a stock one will not fit."
+ ],
+ "permitHeading": "Permit for trim work",
+ "permit": "Replacing a few boards is ordinary maintenance that the Town of Upton's building department may not require a permit for. Rebuilding a porch or replacing fascia and soffit around the whole house is more likely to. Ask us and we will tell you where the line falls for your job and file the application where one is needed.",
+ "nearbyHeading": "Trim and porch work to look at",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "We have not yet photographed an Upton trim job. In Worcester, 12 miles northwest, we replaced worn cedar on a Dutch Colonial and rebuilt its front porch. The pictures show the porch and trim work, though they do not show fascia or soffit."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace fascia without taking down the gutters?",
+   "a": "Not properly. The gutters come off, the board is replaced, and the gutters go back with new fasteners."
+  },
+  {
+   "q": "How do I know if ice dams are damaging my trim?",
+   "a": "Look for stained or peeling soffit, dark streaks below the eave and icicles hanging from one stretch of roof."
+  },
+  {
+   "q": "Is PVC trim painted?",
+   "a": "It can be left as it comes or painted with a paint made for vinyl and PVC."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); NOAA RCC-ACIS 1991-2020 averages; our project records.",
+ "derived": {}
+}

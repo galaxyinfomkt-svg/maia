@@ -1,0 +1,38 @@
+{
+ "meta": "Exterior trim in Hopedale, MA: fascia, soffit, corner boards and sills, and where ice dams and wet years start the rot. Free written estimate.",
+ "answer": "Maia Construction repairs and replaces exterior trim in Hopedale: fascia, soffit, corner boards, casings and porch parts. We use cellular PVC where water sits and wood where the house calls for it, and we pitch every sill away from the wall.",
+ "housesHeading": "Where Hopedale trim fails first",
+ "houses": [
+  "Trim is where most exterior rot begins, and Hopedale's climate feeds it. The town averages 50 inches of precipitation a year, and the bottom of a corner board sits in the splash zone of every one of them. Fascia behind a gutter holds damp, and a sill without pitch holds water against the window.",
+  "Cold adds ice. The town averages 4 nights a year at or below zero, and after a snowy stretch melted roof water refreezes at the eave. An ice dam pushes that water behind the fascia and into the soffit, where it soaks the rafter tails you cannot see from the ground. A soffit stained brown at one corner is the common first clue.",
+  "Porches take the same punishment from below. Posts, skirts and steps stay wet, and the paint line fails first. We probe suspect boards with a tool rather than judge by color, because paint can look sound over soft wood."
+ ],
+ "materialHeading": "PVC or wood",
+ "material": [
+  "Cellular PVC does not rot, so we use it at sills, corner-board bottoms and anywhere water collects. Wood is still the right call where the house wants a milled profile or a traditional look. Custom profiles are matched or cut on site. Soffit venting is matched to the attic so the roof can dry."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Replacing trim in kind is often minor work, but changing the profile or the fascia and soffit assembly can pull a permit. We check with the town's building department first. On older houses, ask in writing how lead paint will be handled during removal.",
+ "nearbyHeading": "Trim work you can look at",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "We have not yet photographed a Hopedale job. In Worcester, 16 miles northwest, a Dutch Colonial got new siding and a rebuilt front porch, which shows our trim and porch finish."
+ },
+ "faqs": [
+  {
+   "q": "Why is my fascia peeling?",
+   "a": "Water behind a gutter or an ice dam is the usual cause. We find the source before replacing the board."
+  },
+  {
+   "q": "Can you wrap my trim in aluminum?",
+   "a": "We repair trim first. Wrapping hides rot, so we only cover sound boards."
+  },
+  {
+   "q": "Can you match an old profile?",
+   "a": "Yes, either from stock or by cutting it on site."
+  }
+ ],
+ "service": "exterior-trim",
+ "city": "hopedale",
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); 780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020; MACRIS via MassGIS; Mass. DOER; our project records."
+}

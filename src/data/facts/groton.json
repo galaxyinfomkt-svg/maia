@@ -1,0 +1,397 @@
+{
+ "town": "Groton",
+ "slug": "groton",
+ "county": "Middlesex",
+ "zip": "01450",
+ "isShopTown": false,
+ "fromShop": {
+  "straightMiles": 39,
+  "direction": "northeast",
+  "roadMiles": 48,
+  "minutesNoTraffic": 71,
+  "mainRoads": [
+   "I-190",
+   "I-290",
+   "Route 20"
+  ]
+ },
+ "milesFromCoast": 35,
+ "exposureBand": "inland",
+ "elevationFt": 332,
+ "housing": {
+  "homes": 3818,
+  "typicalYearBuilt": 1988,
+  "pctBuiltBefore1940": 17,
+  "pctBuiltBefore1960": 25,
+  "pctBuiltBefore1980": 36,
+  "pctOwnerOccupied": 89,
+  "pctSingleFamily": 80,
+  "pctIn2to4FamilyBuildings": 8,
+  "pctByDecade": {
+   "pre1940": 17,
+   "1940s": 2,
+   "1950s": 6,
+   "1960s": 5,
+   "1970s": 7,
+   "1980s": 17,
+   "1990s": 27,
+   "2000s": 10,
+   "2010s": 8,
+   "2020s": 1
+  },
+  "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+ },
+ "structures": {
+  "detached": 3049,
+  "attached": 223,
+  "two": 196,
+  "threeFour": 77,
+  "fivePlus": 273,
+  "mobile": 0,
+  "total": 3818
+ },
+ "heating": {
+  "occupiedHomes": 3705,
+  "homes": {
+   "gas": 912,
+   "bottled": 386,
+   "electric": 260,
+   "oil": 1982,
+   "coal": 11,
+   "wood": 47,
+   "other": 107
+  },
+  "pct": {
+   "gas": 25,
+   "bottled": 10,
+   "electric": 7,
+   "oil": 53,
+   "wood": 1,
+   "other": 3
+  },
+  "source": "ACS 2020-2024 (B25040)"
+ },
+ "medianHomeValue": 743400,
+ "utilities": {
+  "electric": "Groton Electric Light Department, National Grid (Massachusetts Electric)",
+  "gas": "National Grid (Boston Gas)",
+  "municipalLightPlant": false,
+  "source": "MassGIS utility provider layers"
+ },
+ "energyCode": {
+  "base": false,
+  "stretch": "2019-07-01",
+  "specialized": null,
+  "source": "Mass. DOER adoption list, 2026-11-03"
+ },
+ "buildingCode": {
+  "groundSnowPsf": 60,
+  "flatRoofSnowPsf": 35,
+  "designWindMph": 116,
+  "source": "780 CMR 10th ed., Table 301.2(2)"
+ },
+ "historic": {
+  "inventoried": 591,
+  "datedBefore1800": 66,
+  "dated1800s": 304,
+  "dated1900to1949": 148,
+  "oldestDatedYear": 1660,
+  "stylesMostRecorded": [
+   [
+    "Victorian Eclectic",
+    93
+   ],
+   [
+    "Federal",
+    83
+   ],
+   [
+    "Greek Revival",
+    81
+   ],
+   [
+    "Colonial Revival",
+    55
+   ],
+   [
+    "Italianate",
+    14
+   ],
+   [
+    "Colonial",
+    13
+   ]
+  ],
+  "localHistoricDistricts": [
+   "Groton Historic District #1",
+   "Groton Historic District #2",
+   "Groton Historic District #3",
+   "Groton Inn"
+  ],
+  "nationalRegisterDistricts": [],
+  "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+ },
+ "climate": {
+  "frostNightsPerYear": 144,
+  "frostNightsRange": [
+   125,
+   166
+  ],
+  "daysNeverAboveFreezing": 31,
+  "nightsAtOrBelowZeroF": 6,
+  "precipitationInches": 47,
+  "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+ },
+ "nearestTownsWeServe": [
+  {
+   "town": "Ayer",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Shirley",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Littleton",
+   "miles": 7,
+   "direction": "southeast"
+  },
+  {
+   "town": "Westford",
+   "miles": 7,
+   "direction": "east"
+  },
+  {
+   "town": "Harvard",
+   "miles": 8,
+   "direction": "south"
+  },
+  {
+   "town": "Lunenburg",
+   "miles": 8,
+   "direction": "west"
+  }
+ ],
+ "ourPhotographedJobs": [
+  {
+   "id": "hudson-ma-siding",
+   "title": "Complete Exterior Siding",
+   "town": "Hudson, MA",
+   "milesFromTownCentre": 15,
+   "direction": "south",
+   "shows": [
+    "siding"
+   ],
+   "whatWasDone": "Full exterior siding installation in olive-green vinyl on a gambrel-roof home — weather-tight, energy-efficient and cleanly finished.",
+   "url": "/projects/complete-exterior-siding-hudson-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "marlborough-ma-siding",
+   "title": "Carriage House Fiber-Cement Siding",
+   "town": "Marlborough, MA",
+   "milesFromTownCentre": 18,
+   "direction": "south",
+   "shows": [
+    "fiber-cement-siding"
+   ],
+   "whatWasDone": "HardiePlank fiber-cement siding on a new carriage house — durable, low-maintenance protection built for New England weather.",
+   "url": "/projects/carriage-house-fiber-cement-siding-marlborough-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "woburn-ma-siding-windows",
+   "title": "Siding, Windows & Custom PVC Trim",
+   "town": "Woburn, MA",
+   "milesFromTownCentre": 23,
+   "direction": "southeast",
+   "shows": [
+    "siding",
+    "windows",
+    "exterior-trim",
+    "clapboard-siding"
+   ],
+   "whatWasDone": "Full exterior on a Woburn ranch — new vinyl siding, replacement windows, a bay window, and curved PVC trim cut on site to fit a Palladian arch.",
+   "url": "/projects/siding-windows-custom-pvc-trim-woburn-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "reading-ma-cedar",
+   "title": "Cedar Shingle Siding",
+   "town": "Reading, MA",
+   "milesFromTownCentre": 24,
+   "direction": "east",
+   "shows": [
+    "cedar-shingle-siding"
+   ],
+   "whatWasDone": "Hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards.",
+   "url": "/projects/cedar-shingle-siding-reading-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "framingham-ma-siding",
+   "title": "Full Vinyl Siding Replacement",
+   "town": "Framingham, MA",
+   "milesFromTownCentre": 24,
+   "direction": "south",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Complete vinyl siding replacement on a Cape-style home — a striking navy-blue exterior that lifted both curb appeal and energy efficiency.",
+   "url": "/projects/full-vinyl-siding-replacement-framingham-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "natick-ma-siding",
+   "title": "Split-Level Siding Replacement",
+   "town": "Natick, MA",
+   "milesFromTownCentre": 26,
+   "direction": "southeast",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Full siding tear-off and replacement in grey vinyl over the original brick base, with black shutters and white trim.",
+   "url": "/projects/split-level-siding-replacement-natick-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "atkinson-nh-siding",
+   "title": "Whole-House Siding Replacement",
+   "town": "Atkinson, NH",
+   "milesFromTownCentre": 27,
+   "direction": "northeast",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Failing cedar shakes and mismatched vinyl stripped off, then re-clad end to end in blue-grey vinyl siding with all-new trim and corner boards.",
+   "url": "/projects/whole-house-siding-replacement-atkinson-nh/",
+   "outOfState": true
+  },
+  {
+   "id": "manchester-nh-siding",
+   "title": "Vinyl Siding Replacement",
+   "town": "Manchester, NH",
+   "milesFromTownCentre": 27,
+   "direction": "north",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Two-family in Manchester, NH stripped of its old cement-shingle siding and re-clad in grey vinyl, with new white trim and a shingle-profile gable.",
+   "url": "/projects/vinyl-siding-replacement-manchester-nh/",
+   "outOfState": true
+  },
+  {
+   "id": "worcester-ma-siding",
+   "title": "Cedar-to-Vinyl Siding Transformation",
+   "town": "Worcester, MA",
+   "milesFromTownCentre": 27,
+   "direction": "southwest",
+   "shows": [
+    "siding",
+    "siding-replacement",
+    "exterior-trim"
+   ],
+   "whatWasDone": "Worn cedar shingles replaced with blue-grey vinyl siding and a rebuilt front porch on a Dutch Colonial.",
+   "url": "/projects/cedar-to-vinyl-siding-transformation-worcester-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "norfolk-ma-doors",
+   "title": "Entry & Patio Door Installation",
+   "town": "Norfolk, MA",
+   "milesFromTownCentre": 36,
+   "direction": "south",
+   "shows": [
+    "doors"
+   ],
+   "whatWasDone": "Sliding patio door replaced in a single day and a fiberglass entry door with sidelights — each one set, insulated and finished with full casing.",
+   "url": "/projects/entry-and-patio-door-installation-norfolk-ma/",
+   "outOfState": false
+  }
+ ],
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "31",
+  "35",
+  "36",
+  "39",
+  "47",
+  "48",
+  "53",
+  "55",
+  "60",
+  "66",
+  "71",
+  "77",
+  "80",
+  "81",
+  "83",
+  "89",
+  "93",
+  "107",
+  "116",
+  "125",
+  "144",
+  "148",
+  "166",
+  "190",
+  "196",
+  "223",
+  "260",
+  "273",
+  "290",
+  "304",
+  "332",
+  "386",
+  "591",
+  "780",
+  "912",
+  "1660",
+  "1982",
+  "1988",
+  "1991",
+  "2019",
+  "2020",
+  "2024",
+  "2026",
+  "3049",
+  "3705",
+  "3818",
+  "01450",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "743400"
+ ]
+}

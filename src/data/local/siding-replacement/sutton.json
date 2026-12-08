@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "sutton",
+ "meta": "Siding replacement in Sutton, MA: full tear-off to the sheathing, hidden layers, lead and asbestos rules on older houses, repairs at an agreed rate.",
+ "answer": "A siding replacement in Sutton starts with a tear-off to bare sheathing, continues with repairs to whatever the old wall concealed, and ends with fresh wrap, flashing and cladding. Maia Construction's own crew does it under a single written scope agreed in advance.",
+ "housesHeading": "What may be under the wall you see",
+ "houses": [
+  "Close to half of Sutton's homes, 47% by the Census count, predate 1980, and 23% predate 1960. On houses of that age the visible siding is frequently a second skin. Vinyl or aluminium often went straight over an earlier wall, occasionally over two, and nobody learns what is underneath until the first course is pulled.",
+  "Age also sets the rules. A pre-1978 house may carry lead paint, and federal lead-safe requirements start the moment painted surfaces are disturbed; have the contractor put the handling method on paper. The 1950s and 1960s, which account for 17% of the town, are the decades whose houses can hide asbestos-cement shingles under later siding. MassDEP regulates how those are taken off and disposed of, so the matter is resolved ahead of the final price.",
+  "Bare sheathing can finally be inspected, along with sills and band joists. Anything soft is cut away and renewed, photographed on discovery and charged at the rate the scope set. Going over the old wall forfeits that look, which is why we seldom advise it."
+ ],
+ "materialHeading": "Choosing the new wall",
+ "material": [
+  "This is a decision about the wall before the product. The signs that siding is finished: vinyl that snaps, aluminium dented and chalky, asbestos-cement cracking, wood that sheds its paint. After the strip, anything can go back on, from vinyl to fiber cement, clapboard or cedar. All of them rely on what lies behind: wrap that drains, and flashing round each window and door."
+ ],
+ "permitHeading": "Permit, contract and deposit",
+ "permit": "Stripping a whole house needs a permit; the building department in Sutton sets the particulars and filing is the contractor's job. State law wants the contract in writing with a start date, a finish date and the payment stages, and holds the deposit to one-third unless special-order materials run higher.",
+ "nearbyHeading": "Tear-offs we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 23 miles northeast, a split-level lost all its old siding and gained grey vinyl over its brick lower storey. Nearer by, 8 miles north in Worcester, worn cedar shingles gave way to vinyl."
+ },
+ "faqs": [
+  {
+   "q": "What will hidden damage cost me?",
+   "a": "The quantity cannot be known with the wall closed; the unit rate can, and it is fixed in the scope. Photographs of every repair back up the bill."
+  },
+  {
+   "q": "Is going over the existing siding cheaper?",
+   "a": "On day one, yes. The buried layer keeps concealing damp, and the new surface copies every wave in it."
+  },
+  {
+   "q": "My house is from the 1970s. Does the lead rule apply?",
+   "a": "The cut-off is 1978, so most of that decade falls inside. With an uncertain build date, assume lead until a test says otherwise."
+  }
+ ],
+ "derived": {
+  "17": "7+10"
+ },
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule; 310 CMR 7.15; M.G.L. c. 142A; our project records."
+}

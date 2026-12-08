@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "maynard",
+ "meta": "Siding replacement in Maynard, MA: full tear-off on pre-1940 and mid-century houses, repairs to what is hidden, and a written scope. Free estimate.",
+ "answer": "Maia Construction replaces siding in Maynard by stripping each wall to the sheathing, repairing what the old cladding hid, and wrapping and flashing the wall before new siding goes on. The scope is in writing, hidden damage has an agreed rate, and the estimate is free.",
+ "housesHeading": "Old houses hide their layers",
+ "houses": [
+  "The Census puts 34% of Maynard's homes before 1940, and 44% before 1960. Old walls are where a tear-off shows what earlier owners did. Wood boards can have been covered with a second material, and some walls carry two layers. Nothing about what is under the surface can be known from the street.",
+  "What we look for once the siding is off: sheathing that has gone soft behind a window, sills that held water, a band joist rotted where the deck was attached, and old paper that no longer sheds anything. Each is repaired, photographed and billed at the rate agreed in the scope, so no one is arguing about price with a wall open.",
+  "We do not recommend siding over siding. It seals in whatever damage is there, and the wall behind can never be flashed properly."
+ ],
+ "materialHeading": "When replacing is the right call",
+ "material": [
+  "Maynard's median home value is $527,400, so the exterior is a large part of what a buyer is paying for. Replace when the first siding is finished: vinyl so brittle it snaps, aluminium dented and chalked, painted wood that will no longer hold paint, or asbestos-cement shingle. When the damage is local, a repair costs less and we will tell you. The cladding that goes on after the tear-off, vinyl, fiber cement, clapboard or cedar, is a separate decision with its own page."
+ ],
+ "permitHeading": "Permit, lead and asbestos",
+ "permit": "A full replacement needs a building permit from the town, filed by the contractor. Painted siding on a house built before 1978 is covered by federal lead-safe rules when it is disturbed, so ask in writing how the job will handle it. Asbestos-cement shingle turns up under later siding on mid-century houses and is regulated by MassDEP for removal and disposal; if one of your walls has it, the scope is revised in writing before work continues.",
+ "nearbyHeading": "A replacement we photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "In Framingham, 11 miles south, a Cape-style house had its siding replaced end to end in navy vinyl. It is the closest full replacement with pictures, and it shows the finished wall, not the layers that came off."
+ },
+ "faqs": [
+  {
+   "q": "How do you price a job when you cannot see behind the siding?",
+   "a": "We write the scope for what is visible, and set an agreed rate for any rot we find. Repairs are photographed before they are covered."
+  },
+  {
+   "q": "Can I reuse the old trim?",
+   "a": "Sometimes. It is judged after the siding is off, and replaced only where it is soft."
+  },
+  {
+   "q": "Will the house be left open overnight?",
+   "a": "No. Each wall is wrapped before we leave it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25077); EPA RRP rule; 310 CMR 7.15; our project records."
+}

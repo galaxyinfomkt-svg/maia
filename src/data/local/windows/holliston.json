@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "holliston",
+ "meta": "Replacement windows in Holliston, MA: insert or full-frame, fogged 1990s units, heating fuel, and the 2026 Mass Save terms. Free estimate.",
+ "answer": "Maia Construction replaces windows in Holliston homes, measuring each opening on its own and flashing every new unit with a sill pan. Insert or full-frame depends on the sill and frame. Our price is written per opening.",
+ "housesHeading": "Measuring one opening at a time",
+ "houses": [
+  "Every opening is measured at three points, because houses settle and the frame is rarely square. An insert replacement keeps the interior trim when the frame and sill are sound. Full-frame replacement is for a soft sill or a frame out of square, and it costs more because the trim comes off.",
+  "Windows installed in the 1990s are now old enough to fail. Double-pane units from that decade fog when the seal goes, and the Census shows 8% of Holliston's homes were built then, so there is a layer of houses where the first windows are overdue. Older homes may still have single-pane sash, and those open the question of weight pockets: when the cords are gone, the hollow beside the frame is insulated so it does not stay a cold chimney.",
+  "Bedrooms get a check before anything is ordered. A bedroom window must be large enough to climb out of in a fire, and a replacement that shrinks the clear opening can break that rule."
+ ],
+ "materialHeading": "Glass chosen for the heat source",
+ "material": [
+  "In Holliston, 58% of households heat with gas, 27% with oil and 12% with electricity, according to the Census. Heat from oil and electricity usually costs more than gas, so those homes gain more from a better window. We choose a glass coating for each elevation: more solar gain on the north, less on the west."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Holliston is a stretch energy code town, adopted 2015-01-01, which affects how replacement units are rated. Eversource serves the town for electricity and gas, and is a Mass Save sponsor. For 2026 Mass Save lists $75 per window only where single-pane windows are replaced with ENERGY STAR Most Efficient models after a Home Energy Assessment; check masssave.com for current terms. The federal credit ended for work done through December 31, 2025. On houses built before 1978, lead-safe rules apply.",
+ "nearbyHeading": "Windows we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 24 miles northeast of Holliston, we replaced the windows on a ranch and added a bay window and a curved PVC trim piece for a Palladian arch. It is the nearest window job in our photographs, not a Holliston house."
+ },
+ "faqs": [
+  {
+   "q": "Insert or full-frame?",
+   "a": "An insert works when the frame and sill are sound. A soft sill or an out-of-square frame calls for full-frame."
+  },
+  {
+   "q": "Do you leave windows open overnight?",
+   "a": "No. One opening is closed before the next is opened."
+  },
+  {
+   "q": "Why is my double-pane window foggy?",
+   "a": "The seal has failed and moisture is inside the glass. The unit has to be replaced."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); Mass. DOER adoption list (2026-11-03); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule."
+}

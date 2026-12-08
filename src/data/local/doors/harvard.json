@@ -1,0 +1,39 @@
+{
+ "service": "doors",
+ "city": "harvard",
+ "meta": "Entry, patio and storm doors in Harvard, MA: opening repair first, sill pan, threshold height, fiberglass or insulated steel. Written estimate.",
+ "answer": "In Harvard, Maia Construction replaces entry doors, sliding and French patio doors and storm doors. We repair the rough opening before the new unit goes in, and the written estimate is free.",
+ "housesHeading": "Old openings and new ones",
+ "houses": [
+  "Harvard homes run from before 1940, which is 16% of them, to the 2010s and 2020s, which add 10% and 2%. The openings differ. Older frames have had decades to settle, and a door that sticks there is usually reacting to the frame. Newer houses have square openings, and a failing door is more often a defect in the unit or its flashing.",
+  "We look at the opening before ordering anything: an unflashed sill, a frame out of square, a threshold at the wrong height. A pan goes under the threshold, and long screws at the hinges tie the unit to the framing. That sequence matters more than which slab you choose.",
+  "The town has 31 days a year that never get above freezing and five nights at or below zero. A door that leaks cold air on those days is nearly always an air gap at the threshold, not a thin slab."
+ ],
+ "materialHeading": "Fiberglass, steel or sliding",
+ "material": [
+  "Fiberglass keeps its shape and does not dent or rust, which suits an exposed entry. Insulated steel works under a porch roof. Sliding and French patio doors, and storm doors, are hung to the same rules. A ProVia storm door we installed is named in a customer review from July 2026."
+ ],
+ "permitHeading": "Lead-safe rules and permit",
+ "permit": "If your house was built before 1978, taking out a door disturbs painted jambs and casings, and the EPA's lead-safe rules apply. Ask in writing how the contractor will handle it. A permit may also be needed; the town decides and we file it.",
+ "nearbyHeading": "Doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door photographs are from Norfolk, 29 miles southeast: a sliding patio door and a fiberglass entry door with sidelights, insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "The door binds in humid weather. Replace it?",
+   "a": "Check the frame first. A swelling slab in a square frame is different from a racked frame."
+  },
+  {
+   "q": "Can a storm door go over my existing entry?",
+   "a": "Yes. A ProVia storm door is one we have installed."
+  },
+  {
+   "q": "Will my entry be open at night?",
+   "a": "No. An opening is never left unsecured overnight."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); NOAA RCC-ACIS, 1991-2020 averages; EPA RRP rule, 40 CFR 745; reviews.ts July 2026; our project records.",
+ "derived": {}
+}

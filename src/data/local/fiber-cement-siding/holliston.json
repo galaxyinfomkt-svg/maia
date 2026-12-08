@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "holliston",
+ "meta": "Fiber-cement siding in Holliston, MA: HardiePlank on single-family houses, clearances, joints and paint. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction installs James Hardie fiber-cement siding in Holliston, kept clear of roofs and grade, flashed behind every butt joint and cut with dust control. It looks like painted wood and does not rot. The written estimate is free.",
+ "housesHeading": "Single-family houses and a heavier board",
+ "houses": [
+  "Holliston is a town of single-family houses. The Census counts 4,707 detached homes among 5,884, and 80% of the housing is single-family. A detached house has four walls to maintain, and fiber cement is often chosen by owners who want the look of painted wood without re-scraping it every few years.",
+  "The board is heavier than vinyl, and that shapes the job. It is cut with dust control. Boards are kept clear of roofs, decks and grade so they cannot wick water, and every butt joint is gapped and flashed. Cut edges are sealed. Where the profile allows, the boards are blind-nailed.",
+  "Fiber cement also shows the wall. In low sun every dip and bow behind a flat board is visible, so the wall is checked for plane before installation and straightened where needed. Holliston's older houses, with walls that have settled over decades, are where this matters most."
+ ],
+ "materialHeading": "Factory finish or primed",
+ "material": [
+  "Boards come factory-finished or primed for paint on site. On a house valued around the town median of $650,300, a factory finish is the choice for owners who want to skip a paint cycle. James Hardie's warranty depends on installing to specification, which is why clearances and fastening are not shortcuts we take."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A full re-siding is work that normally needs a permit from Holliston's building department, and we file it as the contractor. Because the boards weigh more than vinyl, the department may ask about wall framing on a larger job. Our HIC registration number goes on the contract and the application.",
+ "nearbyHeading": "HardiePlank we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 12 miles northwest of Holliston, we put HardiePlank on a new carriage house. It shows the product on a small outbuilding and not on an older detached house like those in Holliston."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "A factory-finished board holds its colour for years but is not maintenance-free. Primed board is painted on site."
+  },
+  {
+   "q": "Is it harder to install than vinyl?",
+   "a": "It is heavier and more particular about gaps and clearances. The crew cuts it with dust control."
+  },
+  {
+   "q": "Can it go on an old wall?",
+   "a": "Yes, if the wall is flat and sound. We check it first and straighten where needed."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034); James Hardie job record, Marlborough, MA; our project records."
+}

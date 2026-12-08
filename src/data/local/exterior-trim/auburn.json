@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "auburn",
+ "meta": "Exterior trim in Auburn, MA: fascia and soffit damaged by ice dams, corner boards, sills and casings rebuilt in cellular PVC or primed wood.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Auburn houses: fascia, soffit, rakes, corner boards, casings and porch parts. Wood that has rotted is cut out, and the replacement is cellular PVC in wet locations or primed wood where the design needs it. You get a written estimate at no charge.",
+ "housesHeading": "A 35 psf roof and what hangs under it",
+ "houses": [
+  "Two snow figures apply to Auburn in the state building code: 50 psf on the ground and 35 psf for a flat roof. They are written for engineers sizing rafters, yet they also say how much frozen weight a porch roof or a low-slope addition carries each winter, and trim hangs directly beneath. When that load thaws by day and refreezes by night at the roof edge, water backs up and finds the fascia and the soffit.",
+  "The evidence arrives late. By spring there is a stripe of peeling paint below the gutter line, a brown ring on a soffit panel, or a gutter leaning forward because its hangers no longer bite. Aluminum cladding over a fascia conceals all of this and keeps the wood underneath damp.",
+  "Nearer the ground, trim rots where it stays wet. Snow shoveled against a corner board soaks its end grain. A sill that has lost its slope ponds water at the casing joint. We test such spots with an awl, since paint can look whole over soft wood."
+ ],
+ "materialHeading": "Plain boards in PVC, shaped ones copied",
+ "material": [
+  "Auburn's entries in the state historic inventory include 40 buildings recorded as Victorian Eclectic and 8 as Queen Anne, and both styles lean on ornament: turned posts, scrollwork, molded cornices. A decayed ornamental piece is reproduced from a surviving one. Flat stock on a mid-century house goes back in cellular PVC, sills get their pitch restored, and replacement soffit is vented to suit the attic."
+ ],
+ "permitHeading": "Permits and old paint",
+ "permit": "Auburn's building department decides when trim work needs a permit; replacing boards in kind is ordinarily a small repair, and rebuilding a porch is more likely to need one. If the house predates 1978, the federal lead-safe rule covers scraping and cutting its painted trim. Get the handling plan in writing.",
+ "nearbyHeading": "A trim piece cut on site",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The trim job we have photographed is 40 miles northeast, in Woburn, on a ranch with a Palladian window. No stock casing fits that arch, so the curve was cut from PVC at the house. It illustrates custom fabrication and says nothing about snow damage."
+ },
+ "faqs": [
+  {
+   "q": "My gutter is leaning away from the roof. Gutter or trim?",
+   "a": "Look at the fascia first. Hangers need firm wood, and a board kept wet behind a gutter stops holding them."
+  },
+  {
+   "q": "Will new soffit vents stop my ice dams?",
+   "a": "They help the attic stay cold, which is half of the cure. The other half is insulation at the attic floor, interior work we do not take on."
+  },
+  {
+   "q": "My porch roof is nearly flat. Does its trim need anything special?",
+   "a": "It needs a drip edge that throws water clear, and PVC for the boards directly beneath, since a low-slope roof holds snow longest."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; EPA Renovation, Repair and Painting Rule; our project records. Building department not named: the town's website refused the connection on 2026-12-08."
+}

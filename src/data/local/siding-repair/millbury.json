@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "millbury",
+ "meta": "Siding repair in Millbury, MA: cracked or loose panels, storm damage, leaks traced to their source, repairs matched to faded siding. (508) 859-9880.",
+ "answer": "When siding fails on a Millbury house, Maia Construction mends it in whatever it is made of, be that vinyl, painted wood, cedar or fiber cement, and looks for what caused the failure before patching. Our shop in Charlton is 14 road miles away by Route 20, about 24 minutes on a clear road.",
+ "housesHeading": "Cold first, then water",
+ "houses": [
+  "Cold is the first cause to rule in or out. Over the 1991-2020 period Millbury's town centre logged 140 frost nights in an average year, ranging from 119 to 162, and 30 days on which it stayed at or under freezing around the clock. Older vinyl is brittle in that cold, so a knock from a ladder, a ball or falling ice that would only dent a panel in August can split it in February.",
+  "Water is the second. Millbury receives about 48 inches of precipitation in an average year, and a wall sheds nearly all of it unless one detail fails. A stain on an inside wall is often fed by a flashing fault a few feet from where it shows: above a window head, at the end of a roof-to-wall joint, behind a light fixture. We trace the path before we touch the siding, because a new panel over a wet path is a short-lived repair.",
+  "Water that enters a cracked board or an unsealed joint by day freezes at night and pries the gap wider, which is how a small split in autumn can become a loose course by spring."
+ ],
+ "materialHeading": "Making old and new agree",
+ "material": [
+  "Matching is the hard part. Sun shifts the colour of all siding, so a fresh panel next to a weathered one shows at once, and some early vinyl patterns have gone out of production. A common answer is a swap: weathered pieces come off a side of the house that faces nothing, go where the repair will be seen, and the fresh stock takes their place out of view. Wooden and fiber-cement patches get new boards, and the paint is carried across to a corner or a casing so no edge shows mid-wall."
+ ],
+ "permitHeading": "Permits and storm claims",
+ "permit": "A minor repair of the ordinary kind may not need a building permit at all. Millbury's building department is the judge of that, and patching that spreads to a whole wall is another matter. After a storm, we photograph the damage as found, the wall once opened and the completed repair, a set your insurer can use.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A panel has come unhooked but is not broken. Is that urgent?", "a": "It is worth fixing soon. An unlocked course gives wind a place to start, and the courses above depend on it."},
+  {"q": "Can siding be repaired in winter?", "a": "Yes, with care. Cold vinyl is cut and handled gently because it cracks more easily, and caulks and paints have temperature limits."},
+  {"q": "When would you tell me not to repair?", "a": "If the sheathing is soft over a broad area, or an identical failure turns up on wall after wall, patching wastes money. You will hear that from us directly, with photographs."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid at the town centre), 1991-2020 averages; our own route measurement from the Charlton shop."
+}

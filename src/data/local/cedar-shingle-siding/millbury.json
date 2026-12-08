@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "millbury",
+ "meta": "Cedar shingle siding in Millbury, MA: red or white cedar laid by hand, single shingles woven into old walls, and what an inland climate does to cedar.",
+ "answer": "In Millbury, Maia Construction lays new shingle walls in red or white cedar and patches existing ones a shingle at a time. The courses are set by hand, and the wall behind is built so the wood can dry after rain.",
+ "housesHeading": "Inland cedar: damp is the enemy",
+ "houses": [
+  "Millbury sits inland, 42 miles from the coast at 418 feet, so cedar here is spared salt and the hardest sea wind. Its enemy is damp that does not leave. About 48 inches of precipitation fall in an average year, and a shingle wall on the shaded side of a house, or behind shrubs, can stay wet for days. Cedar that dries between rains lasts; cedar that stays wet darkens, grows moss and in time goes soft at the butts.",
+  "That is why the layer behind the shingles counts as much as the shingles. A vented mat or a breathable underlayment goes between cedar and sheathing so the backs can dry, and the bottom course stops short of the ground. Side joints are staggered by an inch and a half or more from those in the course beneath, so no seam lines up to let water through.",
+  "Shingle walls have a place in the town's building record as well. The state inventory lists 36 Victorian Eclectic and 20 Queen Anne buildings in Millbury, styles that often carried patterned shingles in gables and upper storeys, and 11 bungalows, a type frequently shingled from sill to eave. On houses like those, cedar is a repair in kind."
+ ],
+ "materialHeading": "Red or white, bare or finished",
+ "material": [
+  "Red cedar is the richer, darker wood; white cedar is paler. Either can be left natural or ordered pre-finished. Left bare, a wall moves from honey to silver-grey, and unevenly at first: faster where sun and rain reach it, slower under the eaves. Each shingle takes two nails, stainless or hot-dipped; ordinary steel bleeds rust down the face."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Re-shingling a house should be planned with a building permit, which we file with the town's building department. Any residential job over $1,000 also needs a written contract that carries our registration, HIC #204634.",
+ "nearbyHeading": "Our cedar wall in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "For photographs of our cedar work, look at the Reading project, 40 miles northeast. An addition with a gambrel roof was shingled in western red cedar and finished with white trim and corner boards. Being a new wall, it has no weaving into old shingles to show."
+ },
+ "faqs": [
+  {"q": "Will new shingles match my weathered wall?", "a": "Not at first. For a season or two the new wood stands out paler, then it greys toward the rest."},
+  {"q": "Can a few damaged shingles be replaced?", "a": "Yes. Single shingles are cut out and new ones woven in without disturbing the courses around them."},
+  {"q": "Do I have to stain cedar?", "a": "No. Bare cedar weathers and lasts if it can dry. A stain or a factory finish evens the colour and slows the greying, so it comes down to the look you want."}
+ ],
+ "sources": "USGS elevation; NOAA RCC-ACIS, 1991-2020 averages; Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 142A; our project records."
+}

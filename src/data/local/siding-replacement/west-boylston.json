@@ -1,0 +1,38 @@
+{
+ "meta": "Siding replacement in West Boylston, MA: full tear-off to the sheathing, what 1950s walls hide, hidden repairs at an agreed rate. Written estimate.",
+ "answer": "A full replacement in West Boylston means every layer comes off down to the sheathing, so we see the wall before we close it. Maia Construction repairs what is rotted at an agreed rate written into the scope, then wraps and flashes the wall again.",
+ "housesHeading": "What comes off a 1950s wall",
+ "houses": [
+  "The Census counts 44% of West Boylston's homes as built before 1960, and 23% of the whole stock dates from the 1950s alone. Houses of that vintage have often been sided more than once. Newer siding is frequently fastened over an earlier layer, sometimes two deep, so a tear-off can reveal wood shingles, asbestos-cement shingles or the original painted boards.",
+  "The reason to strip to the sheathing is what sits behind. Rot collects quietly in sheathing, sills and band joists wherever a window lacked flashing or a roof meets a wall. Each repair is photographed when found and charged at the rate agreed beforehand, so a surprise is documented, not argued over. Covering old siding with new is rarely something we recommend, because the problems stay hidden underneath.",
+  "Replacement fits a wall whose first siding has run out its life. It is the wrong call for one failed corner, which is a repair."
+ ],
+ "materialHeading": "Choosing the new wall",
+ "material": [
+  "A tear-off opens the question of material. Vinyl, fiber cement and wood clapboard can all go on the same prepared wall, and each has its own page. What replacement settles is the layer beneath: drainable housewrap with taped seams and flashing at every opening."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "A whole-house replacement needs a building permit, and the building department in town decides the particulars. On a house built before 1978, federal lead-safe rules apply when painted surfaces are disturbed, so ask any contractor in writing how it will be handled. Asbestos-cement shingles under later siding fall under MassDEP rules for removal and disposal.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our nearest full tear-off with pictures is in Natick, 23 miles east. The old siding came off, and grey vinyl went up over the original brick base, with black shutters and white trim. That is not a West Boylston house."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding be put over the old?",
+   "a": "We rarely advise it. Covering hides moisture damage and thickens every window and door return."
+  },
+  {
+   "q": "What if rot shows up once the siding is off?",
+   "a": "It is photographed and repaired at the rate written into your scope, so the cost is known before work begins."
+  },
+  {
+   "q": "Could my old shingles contain asbestos?",
+   "a": "Mid-century cement shingles sometimes do. Testing is how you know, and disposal is state-regulated."
+  }
+ ],
+ "sources": "ACS 2020-24 table B25034; EPA lead-safe rule, 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A; our own job records.",
+ "service": "siding-replacement",
+ "city": "west-boylston"
+}

@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "northbridge",
+ "meta": "Fiber-cement siding in Northbridge, MA: HardiePlank installed with snow clearances, flashed butt joints and sealed cuts on a wall checked for flatness.",
+ "answer": "Maia Construction installs fiber-cement siding, including James Hardie HardiePlank, on Northbridge homes. The boards look like painted wood and will not rot, and they go up with the clearances, joint flashing and sealed cut edges the maker's instructions call for.",
+ "housesHeading": "Where fiber cement fits in Northbridge",
+ "houses": [
+  "Seventy percent of Northbridge homes are lived in by their owners, according to the Census, and the median home value is $448,600. Owners planning to stay often weigh fiber cement against vinyl because it holds paint for years and keeps a straight face on a sunny wall. It is heavier and slower to hang, so installation costs more.",
+  "Snow sits against walls here. The code gives Northbridge a ground snow load of 40 psf, and drifts can stay banked against the base of a wall for weeks. Fiber cement has to stay clear of the ground, of roof surfaces and of decks by the gaps the manufacturer specifies, because a board standing in meltwater wicks it up through the cut end.",
+  "The wall behind it matters as well. Low winter sun raking across a wide board exposes every dip in the sheathing, so the wall is checked for plane first and shimmed where needed. Butt joints get flashing behind them, and every cut end is sealed before the board goes up."
+ ],
+ "materialHeading": "Factory colour or primed",
+ "material": [
+  "HardiePlank comes with a factory-baked ColorPlus finish or primed for painting on site. Factory colour saves the first paint job; primed board lets you pick any paint and repaint to match later. The manufacturer's warranty depends on the board being installed to its specification, which is why clearances and joints get so much attention."
+ ],
+ "permitHeading": "Permit and dust control",
+ "permit": "A fiber-cement re-side needs a building permit from the Northbridge building department, and we file it as the contractor. Cutting the board releases silica dust, so cuts are made with dust control and the work area is kept clean. If painted siding comes off a house built before 1978, ask in writing how lead-safe rules will be applied.",
+ "nearbyHeading": "Fiber cement in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Marlborough is 15 miles north. There we sided a new carriage house in HardiePlank, so the photos show the board on fresh framing; they do not show fiber cement going onto an older house."
+ },
+ "faqs": [
+  {"q": "Is fiber cement worth the extra cost over vinyl?", "a": "It costs more up front and needs paint eventually unless factory-finished. In return it does not rot, does not burn and keeps a crisp, flat wall."},
+  {"q": "Can fiber cement go on a house with uneven walls?", "a": "Yes, once the wall is brought into plane. Shims or furring correct the dips so the boards do not show waves."},
+  {"q": "Does it have to be painted?", "a": "ColorPlus boards arrive finished. Primed boards should be painted soon after installation to protect them."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25003); 780 CMR 10th ed., Table 301.2(2); James Hardie installation instructions; our project records."
+}

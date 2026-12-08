@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "lunenburg",
+ "meta": "Siding repair in Lunenburg, MA: cracked, loose and storm-damaged panels, tracing leaks, matching old colour. Free written estimate from Maia Construction.",
+ "answer": "Maia Construction repairs siding in Lunenburg: cracked or loose panels, holes, wind damage and the leaks that show up as stains inside. We find the cause first, borrow matching panels from a hidden wall where we can, and photograph the damage for an insurance claim.",
+ "housesHeading": "What a New England winter does to a panel",
+ "houses": [
+  "NOAA's 1991-2020 averages give Lunenburg 138 nights a year with frost and 34 days that never rise above freezing. Vinyl panels grow brittle at those temperatures, and a ladder, a snow shovel or a thrown ice chunk will crack one that would have flexed in July. The average also includes 6 nights at or below zero Fahrenheit, which is when the weakest panels fail.",
+  "Wind is the other cause. The state code sets a design wind speed of 115 mph for the town, and a gable end or a loose course at a corner is where a gust gets underneath. Panels that lift at a bottom lock are usually the ones nailed too tight or never reseated after a prior repair.",
+  "A stain on an interior wall is seldom where the water entered. It often traces back to a missing flashing a few feet up the wall, so we follow the water before we replace anything."
+ ],
+ "materialHeading": "Matching what is already there",
+ "material": [
+  "Faded siding never matches new stock, so for a small repair we borrow panels from a wall nobody sees, such as behind a shed or under a rear deck, and put the new ones in their place. Where the old profile is discontinued, we show you the closest available and say plainly how it will read from the street. If rot has gone far enough that repair would cost more than it saves, we say so and point you to replacement."
+ ],
+ "permitHeading": "Small repairs and insurance claims",
+ "permit": "Small, ordinary repairs can be exempt from a building permit, and the town's building department decides. If the damage is from a storm and goes to your insurer, tell us first: we photograph each panel and the wall behind it, and write the scope in the form a claim needs. Pulling painted siding on a house built before 1978 comes under the federal lead-safe rules.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one cracked panel be replaced alone?",
+   "a": "Yes, if the profile is still made and the neighbouring panels are not brittle. We unzip the course above, swap the panel and relock it."
+  },
+  {
+   "q": "My siding is loose but not cracked. What happened?",
+   "a": "Usually it was nailed tight and has pulled free, or a wind gust unlocked the bottom edge. We re-hang it so it can move."
+  },
+  {
+   "q": "Do you have a Lunenburg repair job to show?",
+   "a": "No repair job is photographed on our site. Our nearest photographed siding work is in Hudson."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR Table 301.2(2); EPA RRP rule; our project records."
+}

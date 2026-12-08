@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "stow",
+ "meta": "Fiber-cement siding in Stow, MA: HardiePlank installed to spec, flashed at every joint, sealed at every cut. Written estimate, HIC #204634.",
+ "answer": "James Hardie fiber-cement siding on a Stow house gives boards that read as painted wood, do not rot and do not burn. We hang them clear of roofs, decks and grade, with flashing behind each butt joint. The written estimate costs nothing.",
+ "housesHeading": "Low upkeep with a wood look",
+ "houses": [
+  "Stow's median home value is $729,600 in the Census estimate. An owner re-siding at that level is often weighing low upkeep against a wood look, and fiber cement is the board that offers both, at a heavier weight than vinyl.",
+  "Weight is only half of it. A low raking light picks out every dip in a flat board wall, so the wall is checked for plane before anything is hung, and on an older house that means shimming where the framing has moved.",
+  "The building code sets Stow's design wind speed at 117 mph. Fastener pattern is not a place to improvise at that figure: we follow the maker's spacing and blind-nail where the profile allows, because the manufacturer's warranty depends on a spec install."
+ ],
+ "materialHeading": "Finishes and joints",
+ "material": [
+  "ColorPlus boards arrive painted, while primed boards are painted once they are up. Every cut edge is sealed either way. Butt joints are gapped, with flashing behind them, because rigid board lets water in at a joint, and the lowest course is held off roofs, decks and grade."
+ ],
+ "permitHeading": "Permit and dust",
+ "permit": "A complete re-siding needs a permit through Stow's building department, and we file it. Cutting fiber cement throws dust, so it is cut with dust control. On a house built before 1978, federal lead-safe rules apply wherever painted surfaces are disturbed, and you should ask in writing how that will be handled.",
+ "nearbyHeading": "Fiber cement we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 7 miles south of Stow, HardiePlank went onto a new carriage house. It shows the board on a small outbuilding. It is not a Stow address, and it is not an older main house."
+ },
+ "faqs": [
+  {
+   "q": "Will fiber cement need repainting?",
+   "a": "A primed board gets its paint after hanging, and that paint will need renewing in time. A ColorPlus board arrives with its finish already on."
+  },
+  {
+   "q": "Can it be used on an old, uneven wall?",
+   "a": "Yes, after the wall is checked and shimmed. Stiff board shows what lies behind it."
+  },
+  {
+   "q": "Why does it stay off roofs and decks?",
+   "a": "Water that stands against a board is what the clearance prevents, so it is kept clear of anything that holds water."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25077); 780 CMR Table 301.2(2); EPA RRP rule; our project records."
+}

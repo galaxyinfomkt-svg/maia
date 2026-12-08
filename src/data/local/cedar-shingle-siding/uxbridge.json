@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "uxbridge",
+ "meta": "Cedar shingle siding in Uxbridge, MA: red or white cedar laid by hand over a wall that dries, plus single shingles woven into older walls.",
+ "answer": "Maia Construction lays red and white cedar shingles on Uxbridge homes and repairs existing shingle walls by weaving in single shingles. Every course is nailed by hand with stainless or hot-dipped fasteners over a wall built to dry.",
+ "housesHeading": "Shingle walls on Uxbridge houses",
+ "houses": [
+  "The oldest dated building in the state's Uxbridge inventory goes back to 1720, and 21 surveyed entries predate 1800. Houses of that era wore shingles and clapboard side by side, and a shingled wall still sits comfortably on a Colonial or a rear wing.",
+  "The town centre lies at 248 feet. Inland at that height shingles are spared salt spray, but a wall shaded by trees or a neighbouring house stays damp after rain and can grow moss and mildew. A rainscreen mat or breathable underlayment behind the courses lets the back of each shingle dry out between storms.",
+  "Shingle repairs tend to be local: a few split butts under a downspout, a patch opened by a woodpecker. Single shingles can be woven into the old courses, with joints offset at least an inch and a half from the course below. The new cedar will look lighter than the wall for a season or two before it weathers toward the same grey."
+ ],
+ "materialHeading": "Species, nails and finish",
+ "material": [
+  "Red or white cedar can be left natural, weathering from honey to silver-grey, or ordered pre-finished. Plain steel nails rust and streak the face, so each shingle gets two stainless or hot-dipped galvanized nails. The first course stays clear of the soil so the butts are not drawing up ground moisture."
+ ],
+ "permitHeading": "Permit and district review",
+ "permit": "Re-shingling a whole wall in Uxbridge usually means a building permit from the town's building department, which we file. A house inside the Uxbridge Common and Center Historic District also needs the commission's review before a visible change of wall material; ask the town to confirm the boundary for your address.",
+ "nearbyHeading": "Our cedar job in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Reading is 41 miles northeast. There we hand-coursed western red cedar on a gambrel-roofed addition and finished it with new white trim and corner boards. It shows new shingle work; it does not show a repair woven into an old wall."
+ },
+ "faqs": [
+  {"q": "Why do my repair shingles look so orange?", "a": "Fresh cedar is lighter than weathered cedar. After a season or two of sun and rain it moves toward the grey of the wall around it."},
+  {"q": "Do shingles need space behind them?", "a": "They need a way to dry. A rainscreen mat or breathable underlayment lets moisture escape instead of soaking into the back of each shingle."},
+  {"q": "Should we choose red or white cedar?", "a": "Both suit Uxbridge. The choice comes down to colour and finish, so we bring samples to hold against your trim."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; USGS elevation; M.G.L. c. 40C; our project records."
+}

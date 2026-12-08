@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "clinton",
+ "meta": "Window replacement in Clinton, MA: gas, oil and electric homes, 2026 Mass Save terms and the expired federal credit. Free written estimate. HIC #204634.",
+ "answer": "In Clinton, Maia Construction swaps windows opening by opening, taking three measurements on each and setting a sill pan under every new unit. We say what the 2026 rebates do and do not cover.",
+ "housesHeading": "Heating fuel decides what glass is worth",
+ "houses": [
+  "Census figures put Clinton at 6,758 occupied homes. Utility gas heats 2,803 of them (41%), oil 1,923 (28%) and electricity 1,510 (22%), and another 472 use bottled gas. A house heated by oil or electric resistance pays more for every point of heat lost through glass than a gas house does, so the gains from better glass are largest there.",
+  "Every opening gets width and height at three points, and we order to the tightest figure. If frame and sill are sound, an insert keeps your interior trim; a soft sill or a frame out of square pushes the job to full-frame. In old double-hungs, the open weight pockets get insulation once the cords come out.",
+  "Double-pane units from the 1990s fog when their seals fail. Only 4% of Clinton's homes date from the 1990s, against 13% from the 1980s, so the fogging question comes up on a minority of houses and is worth checking by eye on each one."
+ ],
+ "materialHeading": "Glass and brands we can name",
+ "material": [
+  "Which glass coating goes where is decided per elevation: one that favors heat gain on a shaded wall, another where the sun is strong. In our job photographs the units are Pella and Marvin. Every bedroom opening is checked for egress."
+ ],
+ "permitHeading": "Rebates and permit",
+ "permit": "National Grid supplies both electricity and gas in Clinton, and it sponsors Mass Save. The 2026 Mass Save offer is $75 per window, but only for single-pane windows replaced with ENERGY STAR Most Efficient models that a Home Energy Assessment has counted first; read masssave.com for current terms. The federal credit stopped at the end of 2025. Replacing windows takes a permit from the building department, and Clinton is on the state's base energy code.",
+ "nearbyHeading": "Windows in our files",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our only window photographs are from Woburn, 27 miles east, a ranch that got new windows plus a bay window. They show the work and are not a Clinton address."
+ },
+ "faqs": [
+  {
+   "q": "Is there still a federal tax credit for windows?",
+   "a": "No. It covered only improvements made through the end of 2025."
+  },
+  {
+   "q": "Do I have to replace every window at once?",
+   "a": "No. We close one opening before opening the next, and can phase the work."
+  },
+  {
+   "q": "What is the difference between insert and full-frame?",
+   "a": "An insert slips into the existing frame and leaves your trim alone; full-frame takes the frame out when the sill or frame has gone bad."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040, B25034); MassGIS utility layers; masssave.com; irs.gov; Mass. DOER adoption list."
+}

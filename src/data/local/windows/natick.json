@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "natick",
+ "meta": "Window replacement in Natick, MA: how the heating fuel shapes the glass, insert or full-frame, Mass Save in 2026 and the ended federal credit.",
+ "answer": "Maia Construction puts new windows into Natick homes. Every opening is measured in three places, every unit rests on a flashed sill pan, and every opening is priced separately in writing.",
+ "housesHeading": "Openings that differ from one another",
+ "houses": [
+  "With age, frames go out of square, so we never assume two openings match. An insert unit leaves the inside trim alone when the frame and sill are in good shape. Where the sill has gone soft or the frame has racked, the whole frame comes out.",
+  "An older sash that ran on cords and iron weights leaves a hollow channel beside each jamb. We fill those channels with insulation after the cords are removed. A 1990s double-pane unit with a failed seal clouds up between the panes, which is reason enough to replace it.",
+  "Work goes one opening at a time, so no room stands open to the weather. Bedrooms are checked for egress before the order is placed."
+ ],
+ "materialHeading": "Glass and the fuel bill",
+ "material": [
+  "The Census counts 15,287 occupied Natick homes: 7,470 heat with gas, 3,603 with electricity and 3,465 with oil. Where the fuel is oil or electricity, the glass has more to save. We pick the coating by compass side. In a gas-heated house, careful sealing around the frame can matter more than one more pane."
+ ],
+ "permitHeading": "Mass Save, the old credit and lead",
+ "permit": "Natick's electricity comes from Eversource and its gas from Eversource or National Grid, which puts the town inside Mass Save. The 2026 listing is $75 for each window, and only for single-pane windows replaced with ENERGY STAR Most Efficient models that a Home Energy Assessment counted first; masssave.com has the current terms. The federal credit stopped covering work after December 31, 2025. Where a house predates 1978, request our lead-safe method in writing. A building permit should be expected, and we file it.",
+ "nearbyHeading": "Window work we can show",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "No Natick window job has been photographed yet. The nearest is a Woburn ranch, 17 miles northeast, where we installed replacement windows and a bay and cut curved PVC trim to follow an arch."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my interior trim?",
+   "a": "Often, with an insert, as long as the frame and sill are in good order. If either is not, the job becomes full-frame work, priced on its own."
+  },
+  {
+   "q": "Is the federal tax credit still on?",
+   "a": "No. It applied to work through December 31, 2025."
+  },
+  {
+   "q": "Do you check egress?",
+   "a": "Yes. A sleeping room needs an opening large enough to escape through, and a unit with a smaller clear opening can break that, so we measure before we order."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

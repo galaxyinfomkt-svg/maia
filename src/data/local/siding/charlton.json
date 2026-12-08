@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "charlton",
+ "meta": "Vinyl siding in Charlton, MA from the contractor on Stoneybrook Road. What 1980s and 2000s houses on open lots need from a vinyl wall. HIC #204634.",
+ "answer": "Charlton is our home town: the Maia Construction shop is at 13 Stoneybrook Rd. We hang insulated and standard vinyl over a drainable housewrap, with the trim, soffit and fascia included, and we put the price in writing at no charge.",
+ "housesHeading": "Charlton's houses are young, and that changes the job",
+ "houses": [
+  "Charlton's housing is young. According to the Census, 22% of its homes were built in the 1980s and another 19% in the 2000s, and the typical year built is 1985. A house from those decades is usually still wearing its first siding, and after thirty or forty winters that first siding is where the trouble shows: panels faded on the south side, cracked where a mower threw a stone, loose at the corners.",
+  "The good news on a house this age is behind the panels. The wall is normally plywood or OSB on regular studs, flat and square, and there is seldom a second layer hiding under the first. Where rot does turn up, it tends to be in predictable places: under windows that were never flashed, and where a garage or porch roof dies into a wall with no kick-out flashing.",
+  "Wind is the local factor. Charlton's houses mostly stand alone on their lots, and the state code gives the town a design wind speed of 118 mph. A panel on an exposed gable end takes that wind full on. We check the panel's published wind rating against the code figure and nail every course at the spacing the maker requires for it."
+ ],
+ "materialHeading": "Which vinyl for a Charlton house",
+ "material": [
+  "A house from the 1980s or later already has insulation in its walls, so the foam-backed panel adds less warmth here than it would on an older wall. Its real advantage on these houses is stiffness: an insulated panel resists impact and lies flatter on long, unbroken walls. Standard panel in a heavier gauge is the sensible middle."
+ ],
+ "permitHeading": "The permit office",
+ "permit": "Charlton's Building Inspectional Services office is at 37 Main Street. We file the application as the contractor, with our HIC registration on it.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "We have not yet photographed a Charlton job for the site. The nearest vinyl project with before-and-after pictures is 12 miles northeast in Worcester, a Dutch Colonial that went from worn cedar to blue-grey vinyl with white trim."
+ },
+ "faqs": [
+  {"q": "My vinyl is only faded. Can it be painted?", "a": "It can, with the right paint, but paint will not fix brittleness. Press a thumbnail into a panel on the sunny side on a cold day. If it cracks, the vinyl is done."},
+  {"q": "Can you match and replace one wall?", "a": "Sometimes. On a thirty-year-old house the profile is often discontinued and the colour has shifted, so a single new wall will show."},
+  {"q": "Do you take the old siding away?", "a": "Yes. A container sits on site for the tear-off, the beds and walkways are covered, and the yard is swept with a magnet for nails before we leave."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR Table 301.2(2); CMRPC Charlton Permitting Guide (2025); our project records."
+}

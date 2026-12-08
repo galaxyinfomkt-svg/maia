@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "norfolk",
+ "meta": "Window replacement in Norfolk, MA: oil-heated homes and glass choice, insert or full-frame, Mass Save 2026 and the ended federal credit.",
+ "answer": "Maia Construction fits new windows in Norfolk homes. We take three measurements across each opening, seat each unit in a flashed pan at the sill, and write a separate price for every opening.",
+ "housesHeading": "Measuring houses that were built to be square",
+ "houses": [
+  "Norfolk's homes are newer, so most frames are close to square, but we still treat each opening on its own. An insert leaves the casing indoors untouched where the frame and its sill are in good order. Rot at the sill or a frame that has racked moves the job to a full-frame unit.",
+  "A window from the 1990s, when 12% of the town's homes were built, is typically a double-pane unit. When its seal fails it clouds between the glass, and no cleaning removes it. That is a sound reason to replace even if the frame is good.",
+  "The crew works through the house one opening after another, so no room is ever left exposed. Every bedroom is checked for egress before we order."
+ ],
+ "materialHeading": "Oil heat and the glass",
+ "material": [
+  "Of 3,453 occupied homes in Norfolk, the Census shows 2,177 on oil, 648 on gas and 177 on electricity. Oil is the dominant fuel here, so heat that stays inside is money that stays in the house. The coating on the glass is picked wall by wall, and sealing the gap around the frame matters as much as the glass."
+ ],
+ "permitHeading": "Mass Save, the lapsed credit and lead",
+ "permit": "Eversource delivers both electricity and gas to Norfolk, and Eversource sponsors Mass Save. Its 2026 line for windows is $75 each, and only where a single-pane window comes out for an ENERGY STAR Most Efficient one that a Home Energy Assessment recorded first. Terms are on masssave.com. Federal credit rules covered installs only up to the end of 2025. If the house is older than 1978, request our lead-safe approach in writing. Count on a building permit; we handle the filing.",
+ "nearbyHeading": "Window work we can show",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "No Norfolk window job is on our site yet. For pictures, the closest is the ranch in Woburn, 26 miles north, with its replacement windows, a bay and arch-shaped PVC trim."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep the inside trim?",
+   "a": "Usually, if you choose an insert and the frame and sill are sound."
+  },
+  {
+   "q": "Does the federal credit still apply?",
+   "a": "No. It stopped with work done in 2025."
+  },
+  {
+   "q": "Is a bedroom window checked for escape?",
+   "a": "Yes. If the clear opening shrinks, the room may fail the egress rule, which is why we measure first."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

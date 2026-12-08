@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "fitchburg",
+ "meta": "Entry, patio and storm doors in Fitchburg, MA: sill pan, correct threshold, fiberglass or insulated steel, one opening at a time. Written estimate.",
+ "answer": "Entry, patio and storm doors in Fitchburg start with the hole in the wall, not the slab that goes in it. Maia Construction squares and flashes the rough opening first, then sets the new unit, and the estimate is written.",
+ "housesHeading": "Many units, many front doors",
+ "houses": [
+  "Fitchburg counts 2,314 homes in two-unit buildings and 3,205 in buildings of three or four units. Each of those units has its own entry, often off a shared porch, and those doors see hard daily use. They also tend to sit in openings that have moved over a long time.",
+  "A sticking door is more often a framing problem than a slab problem. Common causes are a sill that was never flashed, a frame that has sagged out of square and a threshold set too high or too low. Hang a new slab in that hole and it sticks again. So we repair the rough opening, set a pan below the threshold and drive long screws through the hinge side.",
+  "Fitchburg logs 35 days a year when the air never gets above freezing. On those days a gap under the door or a warped slab lets the cold straight in. Good weatherstripping over a correctly set threshold keeps the entry tight."
+ ],
+ "materialHeading": "Fiberglass, steel or a slider",
+ "material": [
+  "Fiberglass holds its shape and does not dent or rust. Insulated steel suits an entry under a roof. Sliding and French patio doors follow the same sequence, and a storm door is the last piece to go on. One customer review, from July 2026, names the ProVia storm door we hung."
+ ],
+ "permitHeading": "Lead-safe rules and permit",
+ "permit": "Pulling a door from a house built before 1978 disturbs painted jambs and casings, which brings in the federal EPA lead-safe rules. Put the question to any contractor in writing: how will it be handled? Whether a door swap needs a building permit is the town's call, and we do the paperwork.",
+ "nearbyHeading": "Doors we have installed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door photographs come from Norfolk, 40 miles southeast: a sliding patio door, plus a fiberglass entry door with sidelights, both insulated and cased."
+ },
+ "faqs": [
+  {
+   "q": "My door sticks every summer. Is it the door?",
+   "a": "Often the frame has moved and the slab is fine. We look at framing and threshold before replacing anything."
+  },
+  {
+   "q": "Do you do sliders and storm doors?",
+   "a": "Yes, and French patio doors too."
+  },
+  {
+   "q": "Is the opening left unsecured at night?",
+   "a": "No, never."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); NOAA RCC-ACIS, 1991-2020 averages; EPA RRP rule, 40 CFR 745; reviews.ts July 2026; our project records."
+}

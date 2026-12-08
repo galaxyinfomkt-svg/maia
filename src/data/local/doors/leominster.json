@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "leominster",
+ "meta": "Entry, patio and storm doors in Leominster, MA: thresholds, sliders and fiberglass entries for houses and multi-unit buildings. Free written estimate.",
+ "answer": "We install entry doors, sliders, French doors and storm doors in Leominster, coming from the Charlton shop 35 road miles away. A door that drags or leaks usually has a problem in the opening, so the sill and framing get our attention before the new slab does.",
+ "housesHeading": "Entrances on every kind of building",
+ "houses": [
+  "Leominster has 956 attached homes and 250 mobile homes besides its detached houses and multi-unit buildings, so entrances run from a single front door to shared stair landings. Each opening sets its own rules, and a unit that fits on paper may not fit a settled frame.",
+  "Every opening has its own story, and we look at it before quoting. The usual faults are a sill with no flashing, a threshold set at the wrong height and framing that has drifted off square. A door that sticks in summer and leaks in winter is often fighting its opening.",
+  "On a landing shared by several units, we keep the egress path clear and work from the owner's written sign-off. A pan goes under every threshold, and the frame is screwed through into the studs. Nothing is left unlocked overnight."
+ ],
+ "materialHeading": "Fiberglass, steel or storm",
+ "material": [
+  "Fiberglass keeps its shape, resists dents and does not rust, so it suits an exposed front entry. Insulated steel is the choice under a porch roof. Sliders and French doors are sized to the opening, and a storm door can go over an entry that is already sound. Pella is one of the sliding door makers we have installed, and ProVia one of the storm door makers."
+ ],
+ "permitHeading": "Permit and lead rules",
+ "permit": "A new door in a new or altered opening needs a building permit, and the town's building department decides about a like-for-like swap. Doors in a house from before 1978 fall under federal lead-safe rules when painted casing is disturbed. For an exterior door in a shared building, the owner of record signs.",
+ "nearbyHeading": "Door work to see",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our nearest photographed door job is in Norfolk, 36 miles southeast of Leominster: a sliding patio door and a fiberglass entry with sidelights, each insulated and trimmed with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace a patio slider?",
+   "a": "Yes. The opening is measured first, then the new unit is set on a pan and fixed to the framing."
+  },
+  {
+   "q": "Do you install storm doors?",
+   "a": "Yes, including over an entry door that is already new."
+  },
+  {
+   "q": "Why does my door drag?",
+   "a": "Usually because the frame has settled. We check the opening before touching the door."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); our project records; reviews."
+}

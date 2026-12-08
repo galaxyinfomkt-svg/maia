@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "webster",
+ "meta": "Entry, patio and storm doors in Webster, MA, set on flashed sills and fastened to the framing, for single houses and two- to four-family buildings.",
+ "answer": "Maia Construction fits entry doors, patio sliders, French doors and storm doors in Webster. The Charlton shop is 10 road miles away, about 21 minutes by Route 31 and Route 197 without traffic. Every unit goes on a flashed sill and is screwed through to the framing.",
+ "housesHeading": "A short drive and a lot of doors",
+ "houses": [
+  "Door work is the job where distance counts, because a house cannot be left open. An opening is never left unsecured overnight, and with the shop 21 minutes away, a missing part or a different thickness of shim is a short round trip.",
+  "Webster's building mix multiplies the number of doors. The Census counts 1,068 homes in two-family buildings and 1,461 in three- and four-family buildings, next to 4,329 detached houses. Each apartment has its own entry, and often a second door to a rear porch or stair. A hall door is sheltered; an upper porch door can take wind and driven rain head on.",
+  "On an older building the opening is commonly the real problem. Frames settle out of square, thresholds end up at the wrong height after new flooring or porch decking, and sills that were never flashed rot from below. So the opening is checked with a level and a probe before anything is ordered."
+ ],
+ "materialHeading": "Fiberglass, steel and glass",
+ "material": [
+  "Fiberglass holds its shape through wet and cold and does not dent or rust, which makes it the usual pick for an exposed entry. Insulated steel is a sound choice under a porch roof. For the back of the house there are sliding and French patio doors, and we fit storm doors, ProVia units among them, over entries that face the weather."
+ ],
+ "permitHeading": "Permits, tenants and old paint",
+ "permit": "A like-for-like swap in an unchanged opening can count as ordinary repair. Widening one or cutting a fresh one is structural and takes a permit. Webster's building department decides, and we file when one is required. Removing a painted frame from a building that predates 1978 is covered by federal lead-safe rules. In a rental, settle with tenants beforehand when each entry will be out of use.",
+ "nearbyHeading": "Doors we photographed in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 29 miles east of Webster, we replaced a sliding patio door and installed a fiberglass entry door with sidelights, each finished with full casing. That project does not include an upper-floor porch door."
+ },
+ "faqs": [
+  {
+   "q": "My door sticks in summer and leaks air in winter. Do I need a new one?",
+   "a": "Possibly only an adjustment. A door that binds with the seasons is often hanging in an opening that has moved. Long screws through the hinges into the framing and a reset strike can cure it."
+  },
+  {
+   "q": "Can a storm door go on any entry?",
+   "a": "On most of them. It needs a flat, sound casing to mount to and enough clearance for the handle."
+  },
+  {
+   "q": "Will my home be open overnight?",
+   "a": "No. The old unit comes out and the new one goes in and locks before we leave."
+  }
+ ],
+ "sources": "Road distance and drive time from our shop (site data); US Census ACS 2020-24 (B25024); EPA Renovation, Repair and Painting Rule; our project records."
+}

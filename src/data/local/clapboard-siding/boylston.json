@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "boylston",
+ "meta": "Clapboard siding in Boylston, MA: wood, fiber cement or vinyl in the clapboard profile for Federal and Greek Revival houses. Free written estimate.",
+ "answer": "Clapboard is a profile, not a material, and Maia Construction installs it in primed wood, fiber cement or vinyl in Boylston. On older houses the trim comes first: corner boards, casings and water table are repaired before any board goes up.",
+ "housesHeading": "Old houses, old profiles",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 66 Boylston properties, and Federal is the most recorded style with 15, followed by Greek Revival with 7. Both were built to be clad in narrow clapboards laid in even courses. The exposure, meaning the amount of each board left showing, is part of the look.",
+  "On a partial wall we copy the existing exposure, and on a full wall we space the courses so they land evenly at the window heads. A run that lands halfway up a window sash looks wrong from the street, and no fix after the fact hides it. On a whole wall, we work from the existing layout when it is sound.",
+  "Trim is repaired first. Aluminum wrapped around old casings can conceal rot, so we strip it and inspect the wood beneath before anything new covers it. Wood boards get primer on their backs as well, which keeps damp from creeping in behind."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "Primed pine or cedar comes closest to the original look and takes paint well, though it asks for repainting. Fiber cement lap keeps its paint longer and cannot rot. Vinyl clapboard needs the least upkeep, and suits a house where the profile matters more than the grain. We price the options side by side on the written estimate."
+ ],
+ "permitHeading": "Historic district rules",
+ "permit": "Boylston has a local historic district, the Boylston Historic District. Within a local district, an exterior change seen from the street can require a commission certificate before work begins. A National Register listing alone places no limit on an owner spending private money; the local district does. Find out whether your address falls inside it before you pick a material.",
+ "nearbyHeading": "Clapboard work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not photographed a clapboard job in Boylston. The nearest project that shows clapboard profile is a Woburn ranch, 29 miles east, with new siding and custom PVC trim. It is a ranch, not a Federal house, so it shows the profile only."
+ },
+ "faqs": [
+  {
+   "q": "Is clapboard the same as wood siding?",
+   "a": "No. Clapboard is a profile. It can be wood, fiber cement or vinyl."
+  },
+  {
+   "q": "Can I change materials in the historic district?",
+   "a": "It can need a certificate from the district commission, so check before you order."
+  },
+  {
+   "q": "Do you repair the trim first?",
+   "a": "Yes. Rotten trim under new boards only hides the next failure."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ."
+}

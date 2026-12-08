@@ -1,0 +1,41 @@
+{
+ "service": "siding",
+ "city": "wayland",
+ "meta": "Vinyl siding in Wayland, MA: insulated or standard panels for 1950s and 1960s houses, hung over drainable wrap. Written estimate, MA HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Wayland houses, in standard or foam-backed panels over drainable housewrap with taped seams. Our shop is in Charlton, 40 road miles away by I-90 and Route 20. The estimate is written and free.",
+ "housesHeading": "A town of 1950s and 1960s walls",
+ "houses": [
+  "The typical Wayland house was built in 1962. The Census puts 20% of the town's homes in the 1950s and 15% in the 1960s, so 35% come from just those two decades. That is the era of ranches, split-levels and early garrison colonials, and the walls were framed with modest insulation and finished with whatever siding was current: painted wood, aluminum, or the first vinyl.",
+  "Where the first vinyl is still on the wall, it has usually gone chalky and brittle, and the edges of old panels snap when the lock is pulled apart. New panels go on the opposite way: nailed in the center of the slot, with the nail left proud of the hem so the panel can slide, because vinyl grows and shrinks with the weather.",
+  "Mid-century houses also have plenty of openings for their size: a picture window, a slider, a bay, a garage door. Every one of them needs the wrap lapped shingle-style over the flashing, then trim coil or J-channel over that."
+ ],
+ "materialHeading": "Foam-backed or standard for a 1962 wall",
+ "material": [
+  "Foam-backed vinyl earns its cost on the older end of that range, where the wall cavity may hold little insulation because the backer adds warmth and stiffens the panel so long walls lie flat. On a house from the later 1960s with newer insulation blown in, a heavier standard panel can be the sensible choice. We price both on one written scope."
+ ],
+ "permitHeading": "Permit and who files it",
+ "permit": "Plan on a building permit for a re-side in Wayland. The town's building department decides what needs one, and we file it for you as the contractor, with our state HIC registration number on the application.",
+ "nearbyHeading": "A vinyl job to look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "The closest vinyl project we have photographed is a Cape in Framingham, 6 miles southwest of Wayland, re-sided in navy blue. It is a Cape rather than a ranch, but the photos show how we treat corners and window surrounds."
+ },
+ "faqs": [
+  {
+   "q": "Can new vinyl go over my old aluminum siding?",
+   "a": "We do not recommend it. Hiding old siding also hides what is wrong with the wall beneath it, and new panels will follow every dent. Taking the old skin off lets us see the sheathing first."
+  },
+  {
+   "q": "Is insulated vinyl worth it on a 1960s house?",
+   "a": "It can be, if the walls were never upgraded. We can ask what is inside the cavity when a section is open, and recommend from what we see."
+  },
+  {
+   "q": "Will you match the trim color to the new panels?",
+   "a": "Trim is chosen with the siding color on the same estimate, so the two are agreed before anything is ordered."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); our project records.",
+ "derived": {
+  "35": "20+15"
+ }
+}

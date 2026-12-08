@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "dudley",
+ "meta": "Entry, patio and storm doors in Dudley, MA, installed on a flashed sill pan and fixed to the framing. Our shop is 15 minutes away on Route 31.",
+ "answer": "Front entries, sliders, French patio doors and storm doors are the door work Maia Construction does in Dudley. Our shop in Charlton is 7 road miles north on Route 31, about 15 minutes away. Each unit sits on a sill pan, is fixed through to the framing and is cased.",
+ "housesHeading": "Why a short drive matters for a door",
+ "houses": [
+  "A door is the one exterior job where the house stands open while the work is done, and an opening is never left unsecured overnight. Being 15 minutes up Route 31 helps with what comes first: measuring the rough opening and checking the sill.",
+  "Most complaints about a door are about the opening. A door that sticks in summer, shows daylight at a corner or lets water onto the floor usually has framing that settled out of square, a threshold at the wrong height or a sill that was never flashed. In a town where the Census dates 42% of homes to before 1960, settled openings are to be expected, and a new slab in a crooked old frame carries the fault forward.",
+  "Dudley's building mix adds a second pattern. About 70% of homes are single-family, but 369 are in two-family buildings and 574 in buildings of three or four units. Buildings like those often have a common front entry that takes more traffic than a private one, and an insulated steel door under a covered porch is often the practical choice there."
+ ],
+ "materialHeading": "Fiberglass, steel, patio and storm doors",
+ "material": [
+  "Fiberglass holds its shape and does not dent or rust, a sound pick for an exposed entry. At the back of the house we fit sliding and French patio doors; a Pella sliding door appears in our project photos. A storm door adds a second seal for the roughly 6 nights a year when Dudley drops to zero or below, and a customer review from July 2026 mentions a ProVia storm door we installed."
+ ],
+ "permitHeading": "Permit, contract and lead paint",
+ "permit": "A like-for-like door swap may be treated as an ordinary repair, while widening an opening or cutting a new one is framing work that needs a building permit. The town's building department decides. On a pre-1978 house, removing a painted frame and casing falls under the federal lead-safe rule.",
+ "nearbyHeading": "Entry and patio doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "This photographed job is 31 miles east of Dudley. The job combined a replacement slider at the patio with a new fiberglass front door flanked by sidelights, both insulated and fully cased. It does not show a shared multi-family entry."
+ },
+ "faqs": [
+  {"q": "My door frame is rotted at the bottom. Do I need a whole new door?", "a": "Often yes. Rot at the foot of a jamb usually starts at an unflashed sill. The new unit goes on a sill pan so the cause is removed with the damage."},
+  {"q": "Can a single door be widened or given sidelights?", "a": "Yes, but the header above has to suit the wider opening, which makes it framing work with a permit."},
+  {"q": "Why do the hinge screws matter?", "a": "Short screws hold only the jamb. Long screws at the hinges reach the framing, which keeps a heavy door from sagging."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034); NOAA RCC-ACIS, 1991-2020 averages; M.G.L. c. 142A; EPA Renovation, Repair and Painting Rule; our reviews and project records. Building department not named: the town's website could not be opened on 2026-12-08."
+}

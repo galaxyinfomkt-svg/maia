@@ -1,0 +1,30 @@
+{
+ "service": "siding",
+ "city": "framingham",
+ "meta": "Vinyl siding in Framingham, MA for ranches, split-levels and Capes. See the navy Cape we re-sided in the city. MA HIC #204634. Free written estimate.",
+ "answer": "Maia Construction installs vinyl siding in Framingham, including the navy-blue Cape pictured on our projects page. The crew travels 34 road miles from Charlton on I-90 and Route 9, about 51 minutes without traffic, and every quote is written and free.",
+ "housesHeading": "Ranches, split-levels and Capes",
+ "houses": [
+  "Framingham filled in after the Second World War. Census figures put 19% of its homes in the 1950s, 18% in the 1960s and 15% in the 1970s, which is more than half the city in three decades, and much of that building was ranch and split-level houses. A ranch has long unbroken walls at eye level, so every seam and every wave in a vinyl panel is on show in a way it would not be two storeys up.",
+  "That makes layout the skill. On a long wall we plan where the panel laps fall so they are staggered and face away from the usual line of sight. We also check the wall with a string line once the old siding is off, because a sag between studs that nobody noticed under aluminium will print straight through new vinyl.",
+  "Split-levels add a second issue: materials meet. Some have a brick or masonry lower level with a framed upper level that overhangs it. The joint between the two needs a proper flashing and a clean starter line, or water runs behind the brick. On the split-level we re-sided in neighbouring Natick, the vinyl was stopped deliberately above the original brick base so the two read as a planned band."
+ ],
+ "materialHeading": "Panel choices for a mid-century house",
+ "material": [
+  "Wider profiles suit a ranch better than narrow ones, since they echo the broad horizontal lines of the house. A stiffer panel, either insulated or a heavier standard grade, keeps those long walls flat. Houses of this period often have thin wall insulation, so the foam-backed panel is worth pricing. Framingham's design wind speed under the state code is 119 mph, so ask to see the wind rating of whatever panel you are offered."
+ ],
+ "permitHeading": "Permit through OpenGov",
+ "permit": "Framingham moved its permitting online to the OpenGov portal on July 1, 2025. The building permit for siding is applied for there with Inspectional Services, whose office is at 150 Concord Street. We file it under our HIC registration.",
+ "nearbyHeading": "The Framingham Cape",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Our Framingham project took a tired brown Cape to navy-blue vinyl with white trim on the dormers, the porch and every window. The porch was rebuilt in the same job."
+ },
+ "faqs": [
+  {"q": "Is aluminium siding worth keeping?", "a": "If it is dented, chalking or has been painted more than once, replacing it is usually the better money."},
+  {"q": "Does dark vinyl fade or warp?", "a": "Dark colours absorb more heat. Current dark panels are made to cope with it, but they must be hung with the full expansion gap, and reflected sun from a neighbour's low-e windows can still distort any vinyl."},
+  {"q": "Can you side the house and leave my brick alone?", "a": "Yes. We flash the line where the framed wall meets the masonry and start the siding above it."}
+ ],
+ "derived": {"52": "19+18+15"},
+ "sources": "US Census ACS 2020-24 (B25034); 780 CMR Table 301.2(2); City of Framingham Inspectional Services; our project records."
+}

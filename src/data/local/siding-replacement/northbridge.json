@@ -1,0 +1,30 @@
+{
+ "service": "siding-replacement",
+ "city": "northbridge",
+ "meta": "Siding replacement in Northbridge, MA: full tear-off to the sheathing, repairs priced in writing, then new wrap, flashing and the cladding you choose.",
+ "answer": "Maia Construction replaces siding on Northbridge homes by stripping every layer down to the sheathing, repairing what is behind it at a rate agreed in writing, and re-cladding over new wrap and flashing. The new wall can be vinyl, fiber cement, clapboard or cedar.",
+ "housesHeading": "Which Northbridge walls are due",
+ "houses": [
+  "Census figures put the typical Northbridge home's construction year at 1973. A quarter of the housing predates 1940, and the 1950s and 1960s together added another 19 percent. Those mid-century decades are when asbestos-cement shingles were common, and they can still turn up under aluminium or vinyl applied later. Their removal and disposal fall under MassDEP rules, so they are identified before a tear-off is scheduled.",
+  "The town kept growing afterwards: 14 percent of homes date from the 1980s and 13 percent from the 1990s. Plenty of those were clad in vinyl from the start, and first-generation vinyl of that age can go chalky and brittle, cracking at the nails in a cold snap. Once a wall reaches that state, patching only moves the problem a few feet along.",
+  "Old siding is often nailed over an even older layer, sometimes two deep. Taking everything off is the only way to see the sheathing, the sills and the band joist. Each soft spot is photographed and repaired at the unit rate written into the scope, so hidden damage does not turn into a surprise invoice."
+ ],
+ "materialHeading": "Choosing the next wall",
+ "material": [
+  "Because the old cladding comes off entirely, the replacement need not be the same material. A 1990s colonial can trade tired vinyl for fiber cement, and an older house can return to wood clapboard where its trim supports it. The decision rests on the upkeep you will accept, the look the house was built with, and how flat the wall turns out to be once it is bare."
+ ],
+ "permitHeading": "Permit, lead and asbestos",
+ "permit": "A full re-side is work the town's building department expects a permit for, and we file it before the old siding comes off. In Northbridge 56 percent of homes were built before 1980; on any house older than 1978 with painted siding or trim, federal lead-safe rules apply, so ask in writing how dust and debris will be contained. Asbestos-cement shingles carry their own state regulations.",
+ "nearbyHeading": "Our replacement in Framingham",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Framingham is 15 miles northeast. A Cape-style house there had its siding replaced completely in navy-blue vinyl, and the project page documents the finished result on every wall."
+ },
+ "faqs": [
+  {"q": "Can new siding go over what is there now?", "a": "It is rarely the right call. Covering a wall hides rot, traps moisture and adds thickness that throws off the trim around windows and doors."},
+  {"q": "What happens if asbestos shingles are under my vinyl?", "a": "Work on that wall stops and the shingles are handled under MassDEP rules before anything else. You are told before any price changes."},
+  {"q": "Do I need to be home during the tear-off?", "a": "No, but someone should be reachable. Sheathing or framing repairs are shown to you in photos before the wall is closed up."}
+ ],
+ "derived": {"19": "10+9"},
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP rule (40 CFR 745); our project records."
+}

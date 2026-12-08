@@ -1,0 +1,29 @@
+{
+ "service": "siding-replacement",
+ "city": "douglas",
+ "meta": "Siding replacement in Douglas, MA: full tear-off to the sheathing, hidden damage repaired and photographed, new wrap and flashing. HIC #204634.",
+ "answer": "When siding in Douglas is past saving, Maia Construction takes all of it off, layer by layer, mends the sheathing underneath and closes the house in again with fresh wrap, flashing and cladding. The typical house here dates from 1986, and its first siding is reaching the age where that decision comes up.",
+ "housesHeading": "Two generations of Douglas walls",
+ "houses": [
+  "The Census gives 1986 as the typical year built for Douglas, and that single figure hides two different towns. 41% of the homes predate 1980, and more than half of those, 22% of all homes, were standing before 1940.",
+  "On the newer house the tear-off is often a single layer: first-generation vinyl that snaps in the hand, or wood whose paint peels as fast as it is renewed. What matters is what the first builder left behind it. Sheathing under the windows, the band joist where a deck is attached and the bottom of each wall are the places we expect to open carefully.",
+  "On the older house, expect more than one layer. Old siding is often fastened over earlier siding, sometimes two deep, and asbestos-cement shingles turn up under later cladding on mid-century walls. Their removal and disposal are regulated by MassDEP, so it pays to know that layer is there before the wall is opened."
+ ],
+ "materialHeading": "A bare wall takes any material",
+ "material": [
+  "With the wall stripped, the choice of cladding is open again. Vinyl, fiber cement, cedar shingle and wood clapboard all go over the same repaired sheathing and drainable wrap. We seldom advise going over existing siding: any damp underneath gets sealed in, and the added thickness pushes the wall out past the window trim."
+ ],
+ "permitHeading": "Permit, lead paint and the deposit",
+ "permit": "Expect a building permit for work on this scale, and expect your contractor to be the one who files it. If the house went up before 1978, the old paint may hold lead and federal lead-safe rules apply to the tear-off; get the containment plan on paper. By state law the deposit cannot exceed one-third of the price, or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "Tear-off on a split-level in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 26 miles to the northeast, a split-level lost all its old siding and gained grey vinyl, with the brick at its base left as built."
+ },
+ "faqs": [
+  {"q": "How do I know my Douglas house needs replacement and not a patch?", "a": "Look for the same failure on more than one wall: panels that crack at a touch, paint peeling soon after a repaint, boards soft along the bottom edge. A pattern like that means the siding is finished."},
+  {"q": "Suppose the sheathing turns out to be rotten. Then what?", "a": "You see photographs first. The fix is charged at a rate the written scope set before work began, and sills, band joists and sheathing are sound again before wrap covers them."},
+  {"q": "What should the contract for a re-side say?", "a": "In Massachusetts any residential job over $1,000 needs a written contract. Ours names the start and completion dates, the payment schedule, the material spec and our registration number, HIC #204634."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); M.G.L. c. 142A; EPA RRP rule, 40 CFR 745; 310 CMR 7.15; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "milford",
+ "meta": "Vinyl siding in Milford, MA: insulated or standard panels for houses from the 1970s and 1980s, hung to move with the weather. Free written estimate.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding on Milford houses, working from our Charlton shop, 34 road miles away by I-90, I-495 and Route 20. Our registration is Massachusetts HIC #204634, and the written estimate costs nothing.",
+ "housesHeading": "Milford's 1970s and 1980s houses and their first vinyl",
+ "houses": [
+  "Milford's typical home dates to 1971, according to the Census, and 16% of the town's homes come from the 1970s with another 12% from the 1980s. Houses of that age often still carry their first vinyl or an early aluminum, and old panels turn brittle. Tap a sun-baked panel with a knuckle on a cold morning: a sharp crack instead of a dull flex tells you it has aged out.",
+  "Vinyl expands and contracts, so every panel is left free to slide. Nailed hard to the wall, it has nowhere to go, and that is a common reason an older Milford wall ripples in July.",
+  "Behind the panels go drainable housewrap with taped seams, flashing at each window and door, and kick-out flashing where a roof dies into a wall. Those hidden layers decide whether a wall dries out after water gets in, which matters more than the color on the sample card."
+ ],
+ "materialHeading": "Foam-backed or standard panel",
+ "material": [
+  "A foam backer stiffens the panel and warms the wall a little. On a 1970s wall with thin insulation it is money well spent, and it keeps long runs flat. Where a wall is already well insulated, a thicker standard panel is a sensible middle. We bring both to the estimate on a sample board so you can compare them by hand."
+ ],
+ "permitHeading": "Permit for new siding",
+ "permit": "Plan on a building permit for new siding. Milford's building department decides what applies at your address, and small ordinary repairs can be exempt. Our HIC registration goes on the application and we handle the filing, so the paperwork is not left to you.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "No Milford job is photographed for the site yet. The closest vinyl job with pictures is 11 miles northeast in Framingham, a Cape-style home re-sided in navy-blue vinyl."
+ },
+ "faqs": [
+  {
+   "q": "Is my faded vinyl just tired, or finished?",
+   "a": "Fading alone is cosmetic. Cracks, chalky residue on your fingers and panels that snap under light pressure mean the material is done."
+  },
+  {
+   "q": "Can new vinyl go over the old?",
+   "a": "We rarely recommend it, since it hides what is behind the panels and the wall cannot be flashed properly. The tear-off page covers that decision."
+  },
+  {
+   "q": "Will foam-backed panels look different?",
+   "a": "From the street the profile looks the same. You feel the difference in thickness at the edge of a sample."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); our company records (HIC #204634); 780 CMR."
+}

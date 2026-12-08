@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "spencer",
+ "meta": "Siding replacement in Spencer, MA: full tear-off to the sheathing on pre-1940 houses and 1970s homes, hidden layers, repairs priced at an agreed rate.",
+ "answer": "Maia Construction replaces siding in Spencer by taking every old layer off down to the sheathing, repairing what is found, and re-cladding over new housewrap and flashing. What comes off varies a great deal between the town's pre-1940 houses and its 1970s ones. We start with a free written estimate.",
+ "housesHeading": "Two kinds of tear-off in one town",
+ "houses": [
+  "The Census puts the typical Spencer home at 1968, but that middle figure hides two different groups. 29% of the town's homes were built before 1940, and another 17% went up in the 1970s, the busiest single decade since. A tear-off on one group has little in common with a tear-off on the other.",
+  "On a pre-1940 house the siding you see is often not the first. Vinyl or aluminium was commonly fastened over wood clapboard, sometimes two layers deep. Asbestos-cement shingles also turn up beneath later siding on houses re-sided in the middle of the century, and their removal and disposal are regulated by MassDEP. We open a small test area before pricing, so the layers are known and written into the scope.",
+  "A 1970s house is simpler and has its own weak points. It is usually on its first siding, now about half a century old: aluminium that has chalked and dented, or early vinyl gone brittle. Behind it the sheathing is normally sound except where water had a path: below window corners, at a deck ledger, and where a lower roof meets a wall with no kick-out flashing."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "With the wall bare, any material is possible, and the wall itself should drive the choice. An old frame with board sheathing and uneven studs is forgiving under vinyl or wood clapboard and less so under a rigid board."
+ ],
+ "permitHeading": "Lead paint and the permit",
+ "permit": "68% of Spencer's homes predate 1980, so the federal lead-safe rule for houses built before 1978 is likely to apply when painted wood comes off. Ask any contractor to put in writing how the paint debris will be contained. The building permit is filed before the first board is pulled.",
+ "nearbyHeading": "A tear-off we photographed in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "The closest match to a Spencer house of the 1970s in our photographed work is a split-level in Natick, 33 miles east. The old siding was torn off and replaced in grey vinyl above the original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old to save the tear-off?",
+   "a": "It is rarely a good idea. Covering hides whatever is wrong behind, leaves windows and doors recessed, and gives fasteners less to bite into."
+  },
+  {
+   "q": "What happens if you find rot once the wall is open?",
+   "a": "You see it before it is fixed. Sheathing, sills and band joists are photographed, and the repair is priced at the rate already set in the contract."
+  },
+  {
+   "q": "How do I know my siding is at the end of its life?",
+   "a": "Vinyl that cracks under light pressure in cold weather, aluminium that dents and chalks, painted wood that sheds new paint within a couple of seasons."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP rule; our project records."
+}

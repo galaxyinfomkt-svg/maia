@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "northbridge",
+ "meta": "Clapboard siding in Northbridge, MA: wood, fiber cement or vinyl lap laid to the house's exposure, with corner boards and casings repaired first.",
+ "answer": "Maia Construction puts up and mends clapboard on Northbridge houses in wood boards, fiber cement planks or vinyl made in a clapboard shape, spacing the rows to suit the trim already on the walls. Estimates are free and in writing.",
+ "housesHeading": "Clapboard on Northbridge's older houses",
+ "houses": [
+  "Northbridge has 452 places on the statewide historic survey kept by MHC. One goes back to 1775, and 204 carry nineteenth-century dates. Greek Revival leads with 76 entries; Queen Anne follows with 58, then Federal with 11. A Greek Revival front leans on wide, plain boards at its corners and eaves, and each course has to die into them without a gap.",
+  "That means the reveal of the old boards gets measured first. Where only part of a wall is redone, the new rows copy the existing reveal exactly. On a whole wall, the spacing is worked out so a course meets the top of every window cleanly, with no slim strip squeezed in over the head casing.",
+  "Repairs to the wood around the siding come before any boards are hung: corners, casings and the water table. Covering soft trim with aluminium only hides the decay, and the rot behind old metal on a house this age may have been working for decades."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "The same profile comes in three materials. Pine or cedar, primed on the back as well as the face, stays truest to an old house on the survey. Fiber cement planks keep paint longer and will not decay. Vinyl in a clapboard pattern needs the least care, yet its thinner shadow line and its corner posts read differently on an antique front than on a 1990s home."
+ ],
+ "permitHeading": "Historic districts and the permit",
+ "permit": "One local historic district appears in the state records for Northbridge: the Whitinsville - Downtown Crossroads Historic District. For a house within a local district, a visible exterior change can require approval from the district commission ahead of the work, so have the town check your property first. National Register status alone, which covers four districts here including Linwood and Rockdale Common Housing, places no limit on private work.",
+ "nearbyHeading": "Lap siding and trim in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Woburn sits 34 miles to the northeast. We re-sided a ranch there in vinyl lap boards and cut curved PVC trim on site for a Palladian arch. The photos show trim around lap siding, not wood clapboard on an antique house."
+ },
+ "faqs": [
+  {
+   "q": "My house is on the state survey. Am I limited in what I can put on it?",
+   "a": "The survey listing on its own sets no rule. Only a local historic district can, so have the town confirm your address first."
+  },
+  {
+   "q": "Can new boards be blended into one section of an old wall?",
+   "a": "When the reveal and profile can be copied, yes. Each new board is primed on every face, then painted along with the rest of the wall."
+  },
+  {
+   "q": "Is it worth taking off the aluminium covering my trim?",
+   "a": "On an older home, usually. The wood underneath can need repair, and the original moulding can then be restored or reproduced."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

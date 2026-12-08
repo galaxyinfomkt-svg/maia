@@ -1,0 +1,41 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "ashland",
+ "meta": "Fiber-cement siding in Ashland, MA: HardiePlank board, clearances, joint flashing and paint on newer homes. Free written estimate, HIC #204634.",
+ "answer": "Fiber-cement siding gives Ashland homeowners a painted-wood look that does not rot or burn. It is heavier than vinyl, so the wall must be flat and the cuts made with dust control. We have installed HardiePlank on a carriage house in Marlborough.",
+ "housesHeading": "Where fiber cement fits in town",
+ "houses": [
+  "The Census puts the median Ashland home value at $611,700. At that level a siding choice is a long-term decision, and fiber cement is the board built for it: it does not rot, does not burn, and takes paint. It is also heavy, so every wall we hang it on is checked for plane first, since the board shows each dip in low sun.",
+  "Newer houses are a natural fit. The 2000s account for 15% of Ashland's housing and the 2010s and 2020s another 10%. Those walls can be expected to be flatter and plumber than older ones, which is what rigid board needs, and the lap can be fastened to spec without a lot of corrective framing.",
+  "The installation rules are firm. The board is kept clear of roofs, decks and grade, each butt joint is gapped and flashed behind, cut edges are sealed, and where the profile allows, nails are blind. Cutting is done with dust control. The manufacturer's warranty depends on installing to those specifications."
+ ],
+ "materialHeading": "Factory finish or primed",
+ "material": [
+  "Fiber cement comes factory-finished in baked-on colour, the ColorPlus option, or primed for paint on site. Factory finish gets the colour on faster; primed board lets you pick any colour but adds a painting step. The estimate names which one is in the scope."
+ ],
+ "permitHeading": "Permit and weight",
+ "permit": "A full re-side with fiber cement normally means a permit from Ashland's building department, which we file as the contractor. Check the stated terms of any manufacturer warranty against how the wall will be installed, because the warranty depends on following the spec.",
+ "nearbyHeading": "HardiePlank we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 7 miles northwest, we installed HardiePlank on a new carriage house. It shows the finished board but is a new outbuilding, not a re-sided older home."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need paint?",
+   "a": "Primed board needs finish paint. Factory-finished board comes coloured and needs recoating much later."
+  },
+  {
+   "q": "Is it harder to install than vinyl?",
+   "a": "Yes. It is heavy and must be cut with dust control, which is why we plan the wall carefully first."
+  },
+  {
+   "q": "Will it work on a 2000s house?",
+   "a": "Usually well, since those walls tend to be flat. We check the plane before we quote."
+  }
+ ],
+ "derived": {
+  "10": "9+1"
+ },
+ "sources": "US Census ACS 2020-24 (B25034); our project records."
+}

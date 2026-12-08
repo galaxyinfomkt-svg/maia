@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "holden",
+ "meta": "Cedar shingle siding in Holden, MA: new red or white cedar walls and woven repairs on old shingled houses, hand-coursed over a wall that can dry.",
+ "answer": "In Holden, Maia Construction lays new cedar shingle walls in western red or eastern white cedar and mends old ones, knitting single replacement shingles into a weathered wall when only a patch has failed. Each course goes on by hand, with corrosion-resistant nails.",
+ "housesHeading": "Shingle walls on Holden's oldest houses",
+ "houses": [
+  "Shingled walls have a long history in town. The state inventory dates 36 Holden buildings to before 1800, the oldest to 1733, and records 30 in the Colonial style. On houses of that age a shingled side or rear elevation is part of the original character, and repairs should keep its coursing and weathered tone.",
+  "The town centre sits at roughly 823 feet, high enough that wind pushes rain and snow at a wall from more than one side. Cedar copes with that water as long as the back of each shingle can dry. On a north face under trees, shingles nailed flat to the sheathing stay damp, cup and gather moss, so new cedar goes over a rainscreen mat or a breathable underlayment.",
+  "Patchwork is a large part of cedar work. A split or missing shingle is slipped out and a new one fitted, its edges kept well off the joints in the row beneath so water never finds a straight path down. Keep the lowest row up out of soil and mulch, or it draws moisture into the wall."
+ ],
+ "materialHeading": "Red or white cedar, bare or finished",
+ "material": [
+  "Red cedar stays flat and stable; white cedar turns a paler grey as it ages. Each can be installed raw, coated with stain on site, or bought with a mill-applied finish. Fresh shingles are noticeably lighter than an old wall, and a patch on a weathered house reads as new for a season or two until the tones meet."
+ ],
+ "permitHeading": "District review before changing cedar",
+ "permit": "If the house sits inside the Boyden Road or Holden Center local historic district, swapping cedar for another material on a visible wall can require the commission's certificate first. Ask the commission whether in-kind shingle repair needs review before ordering. Larger jobs need a building permit, filed by the contractor.",
+ "nearbyHeading": "Cedar shingles in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Reading lies about 40 miles east. There, an addition with a gambrel roof was shingled course by course in western red cedar and given new white trim and corner boards. The job shows new cedar on an addition; it does not show repair work knitted into an old wall."
+ },
+ "faqs": [
+  {
+   "q": "Do cedar shingles have to be stained?",
+   "a": "No. Raw cedar turns from a warm tan to a soft grey over time. Stain or a factory coat evens out the color and slows the change."
+  },
+  {
+   "q": "What causes dark streaks running down my shingles?",
+   "a": "Often ordinary steel fasteners that have corroded and bled into the wood. Stainless or hot-dipped galvanized nails avoid it, and the worst-stained shingles can be replaced."
+  },
+  {
+   "q": "Will patched shingles match a wall that has turned grey?",
+   "a": "Not at first. They arrive pale and drift toward the color of the old wall with time in the weather."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; USGS elevation; M.G.L. c. 40C; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "boxborough",
+ "meta": "Siding replacement in Boxborough, MA: tear-off to the sheathing, hidden damage priced at an agreed rate, lead-safe and asbestos questions.",
+ "answer": "Maia Construction strips Boxborough walls to the sheathing first. What the old cladding was hiding gets seen, photographed and priced at a rate fixed in writing, and we do not usually advise cladding over the top.",
+ "housesHeading": "Is the wall finished?",
+ "houses": [
+  "The Census counts 46% of Boxborough's homes as built before 1980, and 11% of them in the 1960s. Walls that old have often seen a siding change already, and sometimes the earlier layer was left on while the next one was fastened over it. Nobody can say what the bottom skin looks like until it comes off.",
+  "The marks of a first siding at the end of its life are vinyl gone brittle, aluminium dented and chalky, boards made of cement shingle, and painted wood that will not hold paint. A sunburned strip or one cracked panel points to repair instead, which costs less.",
+  "Once the wall is bare we look closely at the sheathing, the sills and the band joists. Soft or stained pieces are cut out and swapped, each with a photograph, and billed at the rate in your scope. New wrap and opening flashing are installed before a single board of cladding."
+ ],
+ "materialHeading": "What goes back on",
+ "material": [
+  "Bare sheathing is open to vinyl, fiber cement, cedar shingles or primed clapboard. Each carries different upkeep and weight and presents differently from the street. We set the options against photos of your own house so the decision rests on something you can see."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "Under the siding of a house built before 1978 there may be lead paint. When painted surfaces are disturbed, federal EPA rules on lead-safe work apply, so put your question to any contractor in writing. Asbestos-cement shingles found beneath later cladding on a mid-century house fall under MassDEP rules for removal and disposal. A building permit generally applies, and we file it.",
+ "nearbyHeading": "A whole-house job in Framingham",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have no photographed Boxborough tear-off. In Framingham, 15 miles south, we replaced the vinyl on a Cape-style home end to end and finished it in navy blue. The pictures show the finished walls and not the stripping."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "Seldom a good idea: the old layer conceals rot, adds weight, and keeps the openings from being flashed properly."
+  },
+  {
+   "q": "What if the wall is rotted underneath?",
+   "a": "We replace the bad sections, photograph them and bill at the rate in your estimate."
+  },
+  {
+   "q": "Is the old siding hauled away?",
+   "a": "Yes, it goes off site with us, and the grounds are checked before we leave."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule 40 CFR 745; 310 CMR 7.15; our project records."
+}

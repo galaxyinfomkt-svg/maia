@@ -1,0 +1,405 @@
+{
+ "town": "Waltham",
+ "slug": "waltham",
+ "county": "Middlesex",
+ "zip": "02451",
+ "isShopTown": false,
+ "fromShop": {
+  "straightMiles": 41,
+  "direction": "northeast",
+  "roadMiles": 45,
+  "minutesNoTraffic": 63,
+  "mainRoads": [
+   "I-90",
+   "Route 20"
+  ]
+ },
+ "milesFromCoast": 14,
+ "exposureBand": "near-coastal",
+ "elevationFt": 63,
+ "housing": {
+  "homes": 26728,
+  "typicalYearBuilt": 1961,
+  "pctBuiltBefore1940": 28,
+  "pctBuiltBefore1960": 49,
+  "pctBuiltBefore1980": 69,
+  "pctOwnerOccupied": 50,
+  "pctSingleFamily": 37,
+  "pctIn2to4FamilyBuildings": 33,
+  "pctByDecade": {
+   "pre1940": 28,
+   "1940s": 6,
+   "1950s": 15,
+   "1960s": 11,
+   "1970s": 9,
+   "1980s": 9,
+   "1990s": 7,
+   "2000s": 8,
+   "2010s": 6,
+   "2020s": 1
+  },
+  "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+ },
+ "structures": {
+  "detached": 9898,
+  "attached": 2328,
+  "two": 2921,
+  "threeFour": 3217,
+  "fivePlus": 8310,
+  "mobile": 42,
+  "total": 26728
+ },
+ "heating": {
+  "occupiedHomes": 25498,
+  "homes": {
+   "gas": 13624,
+   "bottled": 736,
+   "electric": 5993,
+   "oil": 4830,
+   "wood": 21,
+   "other": 93,
+   "none": 201
+  },
+  "pct": {
+   "gas": 53,
+   "bottled": 3,
+   "electric": 24,
+   "oil": 19,
+   "none": 1
+  },
+  "source": "ACS 2020-2024 (B25040)"
+ },
+ "medianHomeValue": 748700,
+ "utilities": {
+  "electric": "Eversource Energy (NSTAR Electric)",
+  "gas": "National Grid (Boston Gas)",
+  "municipalLightPlant": false,
+  "source": "MassGIS utility provider layers"
+ },
+ "energyCode": {
+  "base": false,
+  "stretch": "2012-07-01",
+  "specialized": null,
+  "source": "Mass. DOER adoption list, 2026-11-03"
+ },
+ "buildingCode": {
+  "groundSnowPsf": 40,
+  "flatRoofSnowPsf": 30,
+  "designWindMph": 119,
+  "source": "780 CMR 10th ed., Table 301.2(2)"
+ },
+ "historic": {
+  "inventoried": 907,
+  "datedBefore1800": 21,
+  "dated1800s": 548,
+  "dated1900to1949": 268,
+  "oldestDatedYear": 1700,
+  "stylesMostRecorded": [
+   [
+    "Colonial Revival",
+    147
+   ],
+   [
+    "Queen Anne",
+    93
+   ],
+   [
+    "Greek Revival",
+    80
+   ],
+   [
+    "Italianate",
+    80
+   ],
+   [
+    "Second Empire",
+    46
+   ],
+   [
+    "Federal",
+    33
+   ]
+  ],
+  "localHistoricDistricts": [],
+  "nationalRegisterDistricts": [
+   "American Waltham Watch Company Historic District",
+   "Boston Manufacturing Company Historic District",
+   "Central Square Historic District",
+   "Charles Street Workers' Housing Historic District",
+   "East Main Street Historic District",
+   "Fernald, Walter E. State School",
+   "Lawton Place Historic District",
+   "Lyman Street Historic District",
+   "Metropolitan State Hospital",
+   "Moody Street Historic District",
+   "North Lexington Street Historic District",
+   "Piety Corner Historic District"
+  ],
+  "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+ },
+ "climate": {
+  "frostNightsPerYear": 129,
+  "frostNightsRange": [
+   107,
+   150
+  ],
+  "daysNeverAboveFreezing": 27,
+  "nightsAtOrBelowZeroF": 3,
+  "precipitationInches": 48,
+  "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+ },
+ "nearestTownsWeServe": [
+  {
+   "town": "Belmont",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Newton",
+   "miles": 3,
+   "direction": "southeast"
+  },
+  {
+   "town": "Watertown",
+   "miles": 3,
+   "direction": "east"
+  },
+  {
+   "town": "Weston",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Arlington",
+   "miles": 5,
+   "direction": "northeast"
+  },
+  {
+   "town": "Lexington",
+   "miles": 5,
+   "direction": "north"
+  }
+ ],
+ "ourPhotographedJobs": [
+  {
+   "id": "woburn-ma-siding-windows",
+   "title": "Siding, Windows & Custom PVC Trim",
+   "town": "Woburn, MA",
+   "milesFromTownCentre": 8,
+   "direction": "northeast",
+   "shows": [
+    "siding",
+    "windows",
+    "exterior-trim",
+    "clapboard-siding"
+   ],
+   "whatWasDone": "Full exterior on a Woburn ranch — new vinyl siding, replacement windows, a bay window, and curved PVC trim cut on site to fit a Palladian arch.",
+   "url": "/projects/siding-windows-custom-pvc-trim-woburn-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "natick-ma-siding",
+   "title": "Split-Level Siding Replacement",
+   "town": "Natick, MA",
+   "milesFromTownCentre": 9,
+   "direction": "southwest",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Full siding tear-off and replacement in grey vinyl over the original brick base, with black shutters and white trim.",
+   "url": "/projects/split-level-siding-replacement-natick-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "framingham-ma-siding",
+   "title": "Full Vinyl Siding Replacement",
+   "town": "Framingham, MA",
+   "milesFromTownCentre": 11,
+   "direction": "southwest",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Complete vinyl siding replacement on a Cape-style home — a striking navy-blue exterior that lifted both curb appeal and energy efficiency.",
+   "url": "/projects/full-vinyl-siding-replacement-framingham-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "reading-ma-cedar",
+   "title": "Cedar Shingle Siding",
+   "town": "Reading, MA",
+   "milesFromTownCentre": 12,
+   "direction": "northeast",
+   "shows": [
+    "cedar-shingle-siding"
+   ],
+   "whatWasDone": "Hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards.",
+   "url": "/projects/cedar-shingle-siding-reading-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "marlborough-ma-siding",
+   "title": "Carriage House Fiber-Cement Siding",
+   "town": "Marlborough, MA",
+   "milesFromTownCentre": 16,
+   "direction": "west",
+   "shows": [
+    "fiber-cement-siding"
+   ],
+   "whatWasDone": "HardiePlank fiber-cement siding on a new carriage house — durable, low-maintenance protection built for New England weather.",
+   "url": "/projects/carriage-house-fiber-cement-siding-marlborough-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "hudson-ma-siding",
+   "title": "Complete Exterior Siding",
+   "town": "Hudson, MA",
+   "milesFromTownCentre": 17,
+   "direction": "west",
+   "shows": [
+    "siding"
+   ],
+   "whatWasDone": "Full exterior siding installation in olive-green vinyl on a gambrel-roof home — weather-tight, energy-efficient and cleanly finished.",
+   "url": "/projects/complete-exterior-siding-hudson-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "norfolk-ma-doors",
+   "title": "Entry & Patio Door Installation",
+   "town": "Norfolk, MA",
+   "milesFromTownCentre": 18,
+   "direction": "south",
+   "shows": [
+    "doors"
+   ],
+   "whatWasDone": "Sliding patio door replaced in a single day and a fiberglass entry door with sidelights — each one set, insulated and finished with full casing.",
+   "url": "/projects/entry-and-patio-door-installation-norfolk-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "worcester-ma-siding",
+   "title": "Cedar-to-Vinyl Siding Transformation",
+   "town": "Worcester, MA",
+   "milesFromTownCentre": 30,
+   "direction": "west",
+   "shows": [
+    "siding",
+    "siding-replacement",
+    "exterior-trim"
+   ],
+   "whatWasDone": "Worn cedar shingles replaced with blue-grey vinyl siding and a rebuilt front porch on a Dutch Colonial.",
+   "url": "/projects/cedar-to-vinyl-siding-transformation-worcester-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "atkinson-nh-siding",
+   "title": "Whole-House Siding Replacement",
+   "town": "Atkinson, NH",
+   "milesFromTownCentre": 32,
+   "direction": "north",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Failing cedar shakes and mismatched vinyl stripped off, then re-clad end to end in blue-grey vinyl siding with all-new trim and corner boards.",
+   "url": "/projects/whole-house-siding-replacement-atkinson-nh/",
+   "outOfState": true
+  },
+  {
+   "id": "manchester-nh-siding",
+   "title": "Vinyl Siding Replacement",
+   "town": "Manchester, NH",
+   "milesFromTownCentre": 44,
+   "direction": "north",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Two-family in Manchester, NH stripped of its old cement-shingle siding and re-clad in grey vinyl, with new white trim and a shingle-profile gable.",
+   "url": "/projects/vinyl-siding-replacement-manchester-nh/",
+   "outOfState": true
+  }
+ ],
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24",
+  "27",
+  "28",
+  "30",
+  "32",
+  "33",
+  "37",
+  "40",
+  "41",
+  "42",
+  "44",
+  "45",
+  "46",
+  "48",
+  "49",
+  "50",
+  "53",
+  "63",
+  "69",
+  "80",
+  "90",
+  "93",
+  "107",
+  "119",
+  "129",
+  "147",
+  "150",
+  "201",
+  "268",
+  "548",
+  "736",
+  "780",
+  "907",
+  "1700",
+  "1961",
+  "1991",
+  "2012",
+  "2020",
+  "2024",
+  "2026",
+  "2328",
+  "2921",
+  "3217",
+  "4830",
+  "5993",
+  "8310",
+  "9898",
+  "02451",
+  "13624",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "25498",
+  "26728",
+  "301.2",
+  "748700"
+ ]
+}

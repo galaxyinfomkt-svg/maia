@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "franklin",
+ "meta": "Siding replacement in Franklin, MA: when the whole wall should come off, what the tear-off finds, and sheathing repair. Free written estimate.",
+ "answer": "A full siding replacement in Franklin takes every layer off to the sheathing, with repairs and new wrap and flashing before any siding goes back. Maia Construction uses its own crew and prices hidden damage at an agreed rate.",
+ "housesHeading": "The 41% built before 1980",
+ "houses": [
+  "The Census says 41% of Franklin homes date from before 1980, and 23% from before 1960. Those are the walls where a replacement is usually the right answer rather than a repair. Their first siding is long past its life, and a second layer was often fastened straight over it, so the number of layers is only learned once the top one is off.",
+  "The tear-off is where the estimate becomes real. Sheathing behind the old siding tells its own story: dark stains at the base of a wall, soft spots under a window, a corner where the boards have gone to pulp. We photograph each repair as we find it and price it at the rate set in your written scope, so a surprise is a line item you have already agreed how to price.",
+  "Franklin is far from our shop, 41 road miles by I-90, I-495 and Route 20, so we plan a replacement as a sequence: materials delivered, a container set, and the crew on site until the wall is closed in, with each opening covered before the crew leaves it."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "Replacement is the point at which to choose a material. Vinyl is the usual pick on a plain, flat wall, fiber cement suits those wanting a painted finish, and cedar or clapboard suit houses with period character; each has a page of its own here. What stays constant is the underlayer: drainable wrap with taped seams, and flashing around windows, doors and wherever a roof meets a wall."
+ ],
+ "permitHeading": "Contract and permit",
+ "permit": "By Massachusetts law, home improvement work above $1,000 needs a written contract giving start and finish dates, a payment schedule and the contractor's HIC number, and the deposit may not exceed a third of the price. The building permit is ours to file. Where the old siding is asbestos-cement shingle, removal is state-regulated, so find out who does it before signing. Houses built before 1978 raise a lead question as well; put it to us in writing.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Natick sits 14 miles north of Franklin. A split-level there was torn down to its brick base and re-clad in grey vinyl with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "We rarely recommend it. Covering hides rot and traps water, and the wall ends up thicker and harder to flash."
+  },
+  {
+   "q": "How will I learn what is under the old siding?",
+   "a": "Photographs of each repair, priced at the rate in your written scope."
+  },
+  {
+   "q": "Do I need to be home for the tear-off?",
+   "a": "No, but we will want to agree access to the yard and to the driveway for the container."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); M.G.L. c. 142A; 310 CMR 7.15; EPA RRP rule; our project records."
+}

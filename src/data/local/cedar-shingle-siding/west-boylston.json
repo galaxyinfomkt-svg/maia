@@ -1,0 +1,38 @@
+{
+ "meta": "Cedar shingle siding in West Boylston, MA: hand-coursed new walls, repair and weaving, stainless fasteners, and how cedar weathers. Written estimate.",
+ "answer": "We hand-course cedar shingles in West Boylston: new walls, additions and repairs. Each shingle takes two stainless or hot-dipped nails over a breathable underlayment, and single shingles can be woven into a wall that is already up.",
+ "housesHeading": "Shingle walls in an old town",
+ "houses": [
+  "Shingles are a New England wall, and the state inventory shows how old West Boylston's stock is: 41 buildings dated before 1800 and 120 from the 1800s. Houses of that age often carry shingles on a gable, a porch wall or a rear ell, put up at different dates by different hands.",
+  "A repair needs a plan for color. Fresh cedar looks lighter than the old, and it takes a season or two to settle toward honey or silver. Single shingles can be woven in without disturbing the courses around them, and the patch reads for a while before it blends.",
+  "The good test of a shingle wall is the course line. Joints are offset at least an inch and a half from the course below, so no seam lines up with another, and the first course sits clear of grade. A wall laid carelessly shows wavy courses within a few years."
+ ],
+ "materialHeading": "Cedar, nails and underlayment",
+ "material": [
+  "Species is red or white cedar, in natural or pre-finished form. Fastening matters more than species: plain steel rusts and stains the wood, so we use stainless or hot-dipped nails, two to a shingle. Behind them goes a rainscreen or breathable underlayment, which lets the backs dry and keeps a cedar wall sound for decades."
+ ],
+ "permitHeading": "Permit and rules",
+ "permit": "A new shingle wall or re-siding calls for a building permit, which the town's inspectors rule on. Swapping a handful of shingles can count as ordinary repair. No local historic district applies in West Boylston, so no commission review comes into it.",
+ "nearbyHeading": "Cedar we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar job with pictures is in Reading, 36 miles east. Western red cedar shingles were coursed by hand on an addition with a gambrel roof, finished with new trim and corner boards. It shows the craft; it is not a West Boylston house."
+ },
+ "faqs": [
+  {
+   "q": "Will fresh shingles match old ones?",
+   "a": "Not at first. They weather toward the old color over a season or two."
+  },
+  {
+   "q": "Natural or pre-finished cedar?",
+   "a": "Natural goes to silver-grey; pre-finished keeps a chosen color longer."
+  },
+  {
+   "q": "Can I replace just a few shingles?",
+   "a": "Yes, they are woven in without taking the wall apart."
+  }
+ ],
+ "sources": "MACRIS inventory via MassGIS; our own job records.",
+ "service": "cedar-shingle-siding",
+ "city": "west-boylston"
+}

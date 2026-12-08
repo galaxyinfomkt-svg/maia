@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "medway",
+ "meta": "Exterior trim in Medway, MA: fascia, soffit, corner boards and sills facing freeze and thaw, with ice-dam damage handled at the roof edge. Free estimate.",
+ "answer": "Exterior trim on Medway houses is rebuilt here with cellular PVC on the wet spots and primed wood on the pieces that define the house. That takes in fascia, soffit, corner boards, sills and casings, with odd profiles cut to fit at the house.",
+ "housesHeading": "Where Medway trim rots first",
+ "houses": [
+  "Medway sees 137 nights a year with frost and 22 days that stay below freezing from dawn to dusk. Trim that takes in water cycles through that freeze, and each cycle pries the joint further open. That is why most exterior rot starts at trim: the bottom of a corner board, a sill, a fascia behind a gutter.",
+  "The roof edge is where winter does the damage. Medway's design snow load is 40 psf on the ground and 35 psf on a flat roof. Snow that melts over a heated attic refreezes at a cold eave, backs water up under the shingles and soaks the fascia and soffit.",
+  "Look for paint lifting in a line below the gutter, soffit panels that stain or bow, and corner boards dark at the foot."
+ ],
+ "materialHeading": "Which board goes where",
+ "material": [
+  "Cellular PVC goes where water collects, since it cannot rot. Wood stays on the details that make the house what it is. Sills slope outward, and vents in the soffit are sized for the attic above them, which keeps the roof edge cold and gives ice less to grow on. When nobody sells the profile, we cut it ourselves on site."
+ ],
+ "permitHeading": "Permit for trim",
+ "permit": "Medway's building department rules on whether a trim swap needs a permit; a straight replacement is often handled as ordinary repair. No local historic district exists in town, so no commission has to clear a new trim material. Scraping or cutting old paint on a house from before 1978 brings in the federal lead-safe rules.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "A Palladian window in Woburn, 26 miles northeast of Medway, needed a curved casing, so the arch was templated on site and cut in PVC. The photos show that trim work on a ranch."
+ },
+ "faqs": [
+  {
+   "q": "Why is my fascia peeling?",
+   "a": "Often because a gutter or an ice dam keeps it wet. We open it and look."
+  },
+  {
+   "q": "Can missing brackets or casings be copied?",
+   "a": "Yes, in wood or PVC, cut to the original profile."
+  },
+  {
+   "q": "Does soffit need vents?",
+   "a": "It should, sized to the attic. We add them when the soffit is replaced."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020 normals; 780 CMR Table 301.2(2); M.G.L. c. 40C; EPA RRP rule; our project records."
+}

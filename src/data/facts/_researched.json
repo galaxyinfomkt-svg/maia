@@ -1,0 +1,24 @@
+{
+ "_note": "Facts that cannot be computed and were read by a person or agent on the town's own website (or a source the town publishes). One entry per town, each with URL and date. fatos.py merges these into the town's fact sheet under 'researched'. A town with no entry here gets NO permit-office sentence beyond 'the town's building department'.",
+ "worcester": {
+  "permitOffice": "City of Worcester Inspectional Services Department, 25 Meade Street. Building permit applications are taken through the city's online permit portal. Work can start only after the permit is issued.",
+  "source": "https://www.worcesterma.gov/building-zoning/building-permits",
+  "checked": "2026-12-08",
+  "profile": "Three-deckers: wooden houses with a bay window on each floor and rear porches, built on narrow lots; neighbourhoods named in the source: Quinsigamond Village, Vernon Hill, Union Hill, Shrewsbury Street. The city spreads over hills.",
+  "profileSource": "https://en.wikipedia.org/wiki/Triple-decker ; https://en.wikipedia.org/wiki/Worcester,_Massachusetts (read 2026-11-17, PR 2)"
+ },
+ "framingham": {
+  "permitOffice": "City of Framingham Inspectional Services, 150 Concord Street. Online permitting moved to the city's OpenGov portal on July 1, 2025.",
+  "source": "https://www.framinghamma.gov/3604/Construction-Permits",
+  "checked": "2026-12-08",
+  "profile": "After World War II much of the new housing was split-level and ranch houses. Saxonville grew as a mill village; some mill-worker housing there dates to the 1820s. South Framingham became the commercial centre after the railroad arrived. Cochituate is NOT part of Framingham (it is a village of Wayland).",
+  "profileSource": "https://en.wikipedia.org/wiki/Framingham,_Massachusetts ; https://en.wikipedia.org/wiki/Saxonville_Historic_District (read 2026-11-17, PR 2)"
+ },
+ "charlton": {
+  "permitOffice": "Town of Charlton Building Inspectional Services, 37 Main Street.",
+  "source": "https://cmrpc.org/1-31-25-charlton-permitting-guide-final-copy (CMRPC, Charlton Permitting Guide, 2025-01-31)",
+  "checked": "2026-12-08",
+  "profile": "Northside Village Historic District on Stafford Road: thirteen buildings, most older than 1850, including the 1797 Rider Tavern. Charlton Center Historic District along Main Street between Mugget Hill Road and Masonic Home Road, with Federal and Gothic Revival houses and a 1905 Colonial Revival town hall. Population grew about 44 percent in the 1970s and 42 percent in the 1980s.",
+  "profileSource": "https://en.wikipedia.org/wiki/Charlton,_Massachusetts ; https://en.wikipedia.org/wiki/Northside_Village_Historic_District (read 2026-11-17, PR 2)"
+ }
+}

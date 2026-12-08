@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "bellingham",
+ "meta": "Clapboard siding in Bellingham, MA: wood, fiber cement or vinyl lap for a town with 124 inventoried historic houses. Free written estimate, HIC #204634.",
+ "answer": "Clapboard is a profile, not a material, and in Bellingham it matters because the state inventory records 124 historic buildings, the oldest dated 1702. We lay wood, fiber cement or vinyl clapboard and repair the trim before any boards go on.",
+ "housesHeading": "Colonial Revival and Greek Revival walls",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 124 Bellingham properties: 15 dated before 1800, 73 from the 1800s and 30 from the first half of the 1900s. The styles recorded most often are Colonial Revival with 23, Greek Revival with 17 and Federal with 11. Those are clapboard styles, and a repair or re-side has to sit comfortably beside what is already there.",
+  "Exposure, the strip of each board left showing, is matched on partial walls and laid out so the courses meet window heads evenly. On a Greek Revival front the proportions of boards, corner boards and water table are part of the design.",
+  "Trim comes first. We repair it rather than wrapping it, because old aluminium wrap hides rot, and wood boards are back-primed before they are hung."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Primed pine or cedar clapboard looks right on an old house and takes paint, but it needs repainting over the years. Fiber cement lap gives a painted look with far less rot risk. Vinyl clapboard asks the least of you and suits a house whose trim carries the period detail. We set the three against the style of your house."
+ ],
+ "permitHeading": "Historic rules and the permit",
+ "permit": "Inside a local historic district, an exterior change visible from a public way can need a certificate from the district commission first. The state inventory data we use lists no local historic district and no National Register district in Bellingham, so we do not expect that step, though the town's building department can confirm it. A National Register listing alone would not restrict a private owner. The re-side itself needs a building permit.",
+ "nearbyHeading": "Clapboard-profile work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Nothing in Bellingham has been photographed yet. In Woburn, about 32 miles northeast, we re-sided a ranch in vinyl and cut curved PVC trim on site to fit a Palladian arch. It shows a lap profile and trim work, but it is not a historic house."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the exposure of my old boards?",
+   "a": "Yes. We measure the reveal on the existing wall and lay new boards to it."
+  },
+  {
+   "q": "Should aluminium wrap come off my trim?",
+   "a": "Often. It can hide rot, and we repair what is underneath first."
+  },
+  {
+   "q": "Is my house historic?",
+   "a": "The state inventory can be searched by address through MACRIS. An inventory entry alone restricts nothing; a local historic district would."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "shirley",
+ "meta": "Siding replacement in Shirley, MA: every layer off down to the sheathing, rot repaired at an agreed rate, new wrap and flashing. Free written estimate.",
+ "answer": "When siding on a Shirley house has reached the end of its life, Maia Construction strips every layer to the sheathing, repairs whatever the wall has been hiding at a rate agreed in advance, and clads it again. The written scope names the new material up front.",
+ "housesHeading": "What is under Shirley's old siding",
+ "houses": [
+  "The Census says 44% of Shirley's homes went up before 1980. A house that old may already have had its siding changed, and the earlier owner may have nailed the new layer over the old one. Only the tear-off shows whether a wall carries one layer or two.",
+  "The real scope sits behind the siding. Water reaches the sheathing around windows first, then sills and band joists. Whatever we find is repaired and photographed, and charged at the rate written into the agreement, so a surprise in the wall is not a negotiation halfway through.",
+  "Some walls are simply finished: vinyl gone brittle, aluminium with nothing left of its coating, painted wood that will not hold paint any more. Putting a new skin over those is rarely the answer."
+ ],
+ "materialHeading": "Any material, not only the old one",
+ "material": [
+  "Stripped walls give you a free choice of material, and it need not match what came off. Vinyl, fiber cement, cedar shingle or primed clapboard can all go on once the wall is flat and wrapped. The one thing we advise against is laying new over old, which buries rot and carries every bulge of the old wall into the new."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "A replacement needs a building permit, and we file it with the Shirley building department. Federal lead-safe rules cover painted surfaces disturbed on a house built before 1978, so put the question to any contractor, ourselves included, and ask for the reply in writing. Houses of the 1950s and 1960s can hide asbestos-cement shingles beneath later siding, and MassDEP regulates their removal.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "A split-level in Natick, 24 miles southeast of Shirley, shows the sequence: the old siding torn off, then grey vinyl hung above the original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Could the new go straight over the old?",
+   "a": "It could, but we rarely advise it. Any fault underneath stays there, out of sight."
+  },
+  {
+   "q": "What happens if you uncover rot?",
+   "a": "It is repaired, photographed and charged at the agreed rate."
+  },
+  {
+   "q": "How many layers come off?",
+   "a": "Every one, to the sheathing."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; MassDEP 310 CMR 7.15; 780 CMR; our project records."
+}

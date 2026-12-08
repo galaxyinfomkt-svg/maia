@@ -1,0 +1,39 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "milford",
+ "meta": "Cedar shingle siding in Milford, MA: hand-coursed new walls, repairs and weaving on houses as old as 1722. Stainless nails, breathable backing.",
+ "answer": "Maia Construction builds and mends cedar shingle walls in Milford: new hand-coursed shingles, single shingles worked into an old wall, and full re-shingling. The estimate is written and free.",
+ "housesHeading": "Shingle walls and Milford's oldest houses",
+ "houses": [
+  "Milford's oldest recorded house dates to 1722, and the state inventory lists 17 buildings dated before 1800. Houses of that age were often shingled, and cedar remains the right wall for a Colonial Revival, which the inventory counts at 50 in town. A shingle wall is worked course by course, and a practiced eye can read how it was repaired over the years.",
+  "Rainfall is a factor. NOAA's averages put Milford at about 50 inches of precipitation a year. Cedar tolerates that if the backs of the shingles can dry, so we hang them over a rainscreen or breathable underlayment and keep the first course off the ground.",
+  "On a worn wall we can slip single shingles in, working from the bottom of the damaged area upward. Fresh cedar is paler than weathered cedar, and the contrast softens within a season or two, so a patch reads as a patch for a while and then blends.",
+  "This is also the wall where a poor nailing pattern shows soonest. Splits, curling and rust streaks trace back to fasteners, spacing or a wall that cannot breathe, and we look for those before we quote a repair."
+ ],
+ "materialHeading": "Red or white cedar, and how it ages",
+ "material": [
+  "You can choose red or white cedar, natural or pre-finished. Each course is staggered so no joint lines up within an inch and a half of the one below, and every shingle is held by a pair of stainless or hot-dipped nails, since ordinary steel streaks the face. Unfinished cedar goes from honey to silver-grey."
+ ],
+ "permitHeading": "Permit and review",
+ "permit": "Re-shingling a wall calls for a building permit, which we file with Milford's building department. The town has no local historic district on record, so no commission has to clear a shingle wall before work starts.",
+ "nearbyHeading": "A cedar job we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar job with pictures is in Reading, 34 miles northeast of Milford: western red cedar coursed by hand on a gambrel-roofed addition, finished with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can a few bad shingles be replaced?",
+   "a": "Yes, one at a time, without stripping the wall around them."
+  },
+  {
+   "q": "Why does new cedar look so light?",
+   "a": "It has not weathered yet. Expect it to darken over a season or two."
+  },
+  {
+   "q": "Why stainless nails?",
+   "a": "Ordinary steel rusts and leaves dark streaks down the shingles."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS 1991-2020; our project records."
+}

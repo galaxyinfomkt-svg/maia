@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "lunenburg",
+ "meta": "Siding replacement in Lunenburg, MA: tear-off to the sheathing, hidden layers on 1950s houses, and what to expect at an older wall. Free written estimate.",
+ "answer": "Maia Construction replaces siding on Lunenburg houses by taking every layer off down to the sheathing, repairing what is hidden, and re-wrapping the wall before any new cladding goes on. The scope is written, with an agreed rate for hidden damage, and the estimate costs nothing.",
+ "housesHeading": "What is under the first layer",
+ "houses": [
+  "Of Lunenburg's homes, 37% were built before 1960, and 18% date from the 1950s alone. Houses from the post-war years are where a tear-off holds surprises. Wood clapboard or shingle was often covered later with aluminium, asbestos-cement shingle or vinyl, and sometimes with two of these in turn. We do not know what a wall holds until it is open, so the estimate says as much and sets a rate for repairs.",
+  "A further 12% predate 1940. On those walls the original board sheathing may be spaced boards rather than sheets, and sills can be soft where decades of water ran down behind the cladding. Sheathing, sills and band joists that are rotted get cut out and replaced, photographed and billed at the agreed rate.",
+  "Covering the old siding is the shortcut that rarely pays. It buries moisture damage and leaves new cladding sitting on a surface that is no longer flat."
+ ],
+ "materialHeading": "Deciding whether to replace",
+ "material": [
+  "The median home value in Lunenburg is $463,900, which makes the siding a large share of what the house is worth to a buyer. Replacement is the right call when the first siding is at the end of its life: brittle vinyl, aluminium that is dented and chalking, asbestos-cement shingle, or painted wood that no longer holds paint. If a few panels or one wall have failed, repair is the smaller job, and we say so. New cladding can be vinyl, fiber cement, clapboard or cedar; each has its own page."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "A full replacement needs a building permit, and we file it. Tearing off siding that has been painted on a house built before 1978 falls under the federal lead-safe rules, so ask any contractor in writing how it will be handled. Asbestos-cement shingle is regulated by MassDEP for removal and disposal, and a mid-century wall is where it turns up; if a wall shows it, the work stops and the estimate is revised in writing before anything is disturbed.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 29 miles southeast, a full tear-off and replacement in grey vinyl was finished over the original brick base, with black shutters and white trim. It shows the lower wall where brick meets siding, and nothing about older sheathing."
+ },
+ "faqs": [
+  {
+   "q": "Who pays if the sheathing is rotten?",
+   "a": "The written scope sets an agreed rate for hidden damage before work begins, so a repair is priced from that rate and photographed, not negotiated on the day."
+  },
+  {
+   "q": "Can I keep the old trim?",
+   "a": "Often yes, if it is sound. We check it once the siding is off."
+  },
+  {
+   "q": "Why not put new siding over the old?",
+   "a": "Because the wall under it cannot be inspected or flashed. Water that gets behind the cladding has nowhere to go but into the sheathing."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25077); EPA RRP rule; 310 CMR 7.15; M.G.L. c. 142A; our project records."
+}

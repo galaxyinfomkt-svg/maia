@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "rutland",
+ "meta": "Exterior trim in Rutland, MA: fascia, soffits, corner boards and porch trim rebuilt in PVC or wood where snow and ice dams do the damage.",
+ "answer": "Maia Construction rebuilds fascia, soffits, corner boards, window casings and porch trim on Rutland homes, in cellular PVC where water sits and in wood where the house calls for it. The first step is finding where the water got in.",
+ "housesHeading": "Snow load and the roof edge",
+ "houses": [
+  "The state code tables assign Rutland a ground snow load of 50 psf, and 35 psf for a flat roof, figures written for heavy snow that stays. Snow resting on a roof melts from the attic side, refreezes at the cold eave and builds an ice dam. Water held back by that dam creeps under the shingles and into the fascia board and the soffit below it.",
+  "That is why trim gives out first at the roof edge and at the base of a wall. A fascia rots behind the gutter where nobody looks; a corner board soaks up meltwater from the bottom; a window sill laid flat holds water against the casing. New siding beside any of these, with the trim left alone, only buries the problem.",
+  "Soffit vents are part of the cure. Air drawn in at the eave and out at the ridge keeps the roof deck colder, so less snow melts into dams. When a soffit is replaced, its venting is matched to the attic above it."
+ ],
+ "materialHeading": "PVC, wood and porches",
+ "material": [
+  "Cellular PVC does not rot, which makes it the choice for fascia, sills and the lowest piece of a corner board. A porch column base or a decorative casing on an older house can still be wood, primed on every face. Where a profile is no longer made, the piece can be cut on site to match. Sills are pitched so water runs away from the wall instead of into the joint."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Trim repair is often ordinary maintenance, while rebuilding a porch or reframing an eave can need a permit; the town's building department decides. Of Rutland's homes, 44 percent date from before 1980, and on anything finished before 1978, cutting or scraping old painted trim brings in the EPA lead-safe rule.",
+ "nearbyHeading": "A porch rebuilt in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Ten miles southeast in Worcester, the front porch of a Dutch Colonial was rebuilt while its worn cedar shingles gave way to blue-grey vinyl. The photos show the finished porch and trim, not the framing behind them."
+ },
+ "faqs": [
+  {
+   "q": "Should rotten fascia just be wrapped in aluminium?",
+   "a": "Wrapping hides the rot and traps water against it. The rotten board comes out and a sound one, often PVC, goes in."
+  },
+  {
+   "q": "Ice dams keep forming over the same window. Is that a trim problem?",
+   "a": "Partly. The trim takes the damage, but the cause is heat escaping into the roof. Better soffit venting helps; attic insulation and air sealing belong in that conversation too."
+  },
+  {
+   "q": "Can you match an old moulding profile?",
+   "a": "Yes. If the profile is no longer sold, it can be cut from stock on site to fit against the original."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-2024 (B25034); EPA RRP rule, 40 CFR 745; our project records."
+}

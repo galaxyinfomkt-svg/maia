@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "rutland",
+ "meta": "Fiber-cement siding in Rutland, MA: HardiePlank lap board hung with clearances, flashed joints and a wall checked flat before the first course.",
+ "answer": "Maia Construction installs fiber-cement siding, including James Hardie HardiePlank, on Rutland homes. The board looks like painted wood, does not rot, and goes up with the clearances, flashed joints and sealed cut edges its maker calls for.",
+ "housesHeading": "Wind, weight and flat walls",
+ "houses": [
+  "The state building code sets a design wind speed of 116 mph for Rutland, upland country where wind-driven rain reaches the joints of any cladding. Fiber cement is heavy and rigid, so it does not rattle or lift the way a thin panel can, but its butt joints are where water tries to enter. Each joint is gapped and backed by a strip of flashing.",
+  "The board also reveals every flaw in the framing. Low winter sun rakes across a wall and makes any dip or bulge throw a shadow. Before the first course goes on, the wall is checked for plane and shimmed or corrected where it needs it.",
+  "Clearances matter on a house with decks, a garage roof or deep snow. Fiber cement is held clear of roofing, deck boards and the ground, because a cut edge sitting in water wicks it up. Edges cut on site are sealed, and boards are blind-nailed wherever the profile allows."
+ ],
+ "materialHeading": "Factory colour or paint on site",
+ "material": [
+  "Boards come either primed, for painting after installation, or factory-finished with the colour baked on at the plant, as with ColorPlus. The factory finish saves a paint job and holds its colour; primed board leaves the paint choice open. Either way, the manufacturer's warranty depends on installation to its written specification. All cutting is done with dust control."
+ ],
+ "permitHeading": "Permit and the contract",
+ "permit": "A new fiber-cement exterior needs a building permit from the town's building department, which we file under HIC #204634. Ask for the board line, profile and finish to be written into the contract along with the hidden-damage rate, so the scope you sign is the scope that gets built.",
+ "nearbyHeading": "HardiePlank on a carriage house in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our fiber-cement photos are from Marlborough, 20 miles east: HardiePlank siding on a new carriage house. Since it was new construction, the photos show no tear-off and no older framing."
+ },
+ "faqs": [
+  {"q": "Is fiber cement worth it over vinyl on a windy lot?", "a": "It is heavier and stiffer, so it handles gusts without flexing, and it does not burn. It also takes more labour to hang and needs paint over time unless factory-finished."},
+  {"q": "Can fiber cement run down to a roof?", "a": "Only with a gap. The board stops short of roof shingles and deck surfaces so it never sits in water."},
+  {"q": "Will the joints show?", "a": "Joints are staggered from course to course and backed with flashing, so from the street the wall reads as continuous lap."}
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); James Hardie installation requirements; our project records."
+}

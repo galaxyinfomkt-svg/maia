@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "oxford",
+ "meta": "Exterior trim in Oxford, MA: fascia, soffit, corner boards and Greek Revival cornices repaired in wood or cellular PVC. Free written estimate.",
+ "answer": "On Oxford houses Maia Construction repairs and renews exterior trim: fascia and soffit, rake boards, corner boards, the casings around windows and doors, and porch parts. Rot is cut out, its cause is corrected, and the new piece is cellular PVC or primed wood depending on where it sits.",
+ "housesHeading": "Snow country at the roof edge",
+ "houses": [
+  "Oxford's ground snow load in the state code is 50 psf, the figure roofs are designed to. Snow that lingers on a roof melts from underneath, trickles to the unheated overhang and refreezes. The resulting ice dam backs meltwater up beneath the roofing, where it finds the fascia first and the soffit next.",
+  "That is why trim rot so often starts out of sight. The fascia board behind a gutter stays wet on its back face long after the front has dried. A corner board wicks water up from its bottom cut. Paint peeling in a line under the gutter, or a soffit panel that sags, tells you where to look.",
+  "Oxford also has trim worth keeping. The state's historic inventory records 73 Greek Revival buildings in town. Their character is nearly all trim: a deep frieze under the eave, wide corner boards shaped as pilasters, a heavy entry surround. Wrapping those in aluminum flattens the profiles and hides rot, so on such a house the sound wood is repaired and only the failed sections are renewed."
+ ],
+ "materialHeading": "Choosing PVC or wood, piece by piece",
+ "material": [
+  "Cellular PVC cannot rot, so it suits the wet positions: fascia, the lower end of a corner board, a sill nosing, the skirt of a porch. Wood still makes sense for molded profiles on a period front, where a new piece has to take paint like its neighbors. When soffit is renewed, its venting is sized to the attic above it."
+ ],
+ "permitHeading": "Repairs, permits and old paint",
+ "permit": "Replacing trim like for like is ordinarily a repair, and Oxford's building department decides if a given job needs a permit. Greek Revival houses were built long before 1978, so sanding or cutting their painted trim comes under the federal lead-safe rules. Ask in writing how dust and chips will be contained.",
+ "nearbyHeading": "A rebuilt porch in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The job is 11 miles north, on a Dutch Colonial. The headline there was vinyl replacing worn cedar shingles, and the front porch was rebuilt as part of the same job."
+ },
+ "faqs": [
+  {
+   "q": "Can fascia be replaced without taking the gutters down?",
+   "a": "No. The gutter is fastened through the fascia, so it comes off, the board is replaced, and the gutter is rehung on the new one."
+  },
+  {
+   "q": "Why does the same corner board keep rotting?",
+   "a": "Its bottom end is sitting in splash or touching a deck or step. The cure is a gap below it and PVC for at least the lower section."
+  },
+  {
+   "q": "Does an ice dam mean my trim is already damaged?",
+   "a": "Not always. Once the ice has gone, look for stains on the soffit and paint lifting on the fascia. If either shows, the board should be opened."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); EPA RRP rule, 40 CFR 745; our project records."
+}

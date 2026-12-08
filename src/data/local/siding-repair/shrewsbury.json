@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "shrewsbury",
+ "meta": "Siding repair in Shrewsbury, MA: cracked vinyl, loose courses, leaks and storm damage, with the cause traced first and the patch blended in.",
+ "answer": "Maia Construction repairs cracked, loose and missing siding in Shrewsbury and traces the leak or impact behind it before closing the wall. We work on vinyl, wood, cedar and fiber cement, and we say so plainly when a repair is no longer worth the money.",
+ "housesHeading": "How Shrewsbury winters break siding",
+ "houses": [
+  "The NOAA record for the town centre averages 134 frost nights a year, from 113 in a mild winter to 154 in a hard one. On 33 days a year the air never gets above freezing, and about 5 nights drop to zero or below. Vinyl turns brittle in that cold, so an icicle falling from the eaves or a snowblower's thrown chunk can split a course in February that would have flexed in June.",
+  "Leaks follow their own route. A brown stain on an inside wall is often traced to failed flashing several feet away, at a window head or where a roof edge meets the siding. Patching the panel closest to the stain fixes nothing if the water enters somewhere else, so the first visit is spent following the path back to its source.",
+  "Wind leaves a pattern too. Once one course comes unlocked, the courses above it can unzip without falling and show only as a slight ripple. After a storm we walk every side of the house, not only the side with the gap."
+ ],
+ "materialHeading": "Making a patch hard to spot",
+ "material": [
+  "Sun fades every siding, and fresh stock from the supply yard will not match a wall that has weathered for years. The workable answer is to borrow: lift a sound weathered panel from a side nobody looks at, use it on the visible spot, and put the new piece where it will never be compared. Older vinyl profiles are often discontinued, which can make borrowing the only route to an exact match."
+ ],
+ "permitHeading": "Insurance and the paperwork",
+ "permit": "Small, ordinary repairs can be exempt from a building permit, while larger ones may not be; Shrewsbury's building department makes that call. For storm claims we photograph the damage, the opened wall and the finished repair, so your insurer has a record of each stage.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A section of siding is hanging after a storm. Is it urgent?", "a": "Wind can get behind a loose course and strip more, so call soon. Stay off the ladder; a photo taken from the ground helps us bring the right material."},
+  {"q": "Can you match siding that is no longer made?", "a": "Often, by moving panels from a hidden wall to the visible one. When there is not enough to borrow, we lay out the options before ordering anything."},
+  {"q": "At what point should I replace instead?", "a": "When the same failure appears on more than one side, or the sheathing behind the damage is soft. Repairs then keep coming back, and we will tell you so."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; 780 CMR; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "bellingham",
+ "meta": "Window replacement in Bellingham, MA: oil, gas and electric heated homes, 2026 Mass Save terms, insert or full-frame. Free written estimate, HIC #204634.",
+ "answer": "Heating oil warms 43% of Bellingham's occupied homes and gas another 37%, so the glass in a replacement window affects the fuel bill as well as comfort. Maia Construction measures each opening alone and flashes each new unit with a pan beneath it.",
+ "housesHeading": "Heat, fuel and the window",
+ "houses": [
+  "The Census records how Bellingham's 6,346 occupied homes are heated: oil in 2,713, gas in 2,347 and electricity in 846. A house on oil pays for every bit of heat that slips out through a pane, and that is the clearest case for upgrading glass.",
+  "Each opening gets three width and three height readings. If the frame and sill are sound, an insert keeps the interior trim; if the sill is spongy or the frame has racked, a full-frame unit is the honest answer. Under each unit goes a sill pan, and low-expansion foam fills the gap. Old weight pockets get insulated once the cords are gone.",
+  "We close one opening before starting the next. Double-pane units from the 1990s fog when their seals fail, which is a frequent reason for the first call."
+ ],
+ "materialHeading": "Glass chosen by direction",
+ "material": [
+  "The coating is chosen wall by wall, since a south elevation and a north one want different things. Marvin and Pella units appear in our job photographs. Before any unit is ordered we check egress at bedroom windows."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Eversource and National Grid supply Bellingham, and both sponsor Mass Save. For 2026 the program lists $75 per window only where single-pane windows come out for ENERGY STAR Most Efficient models, counted in a Home Energy Assessment first; check masssave.com for current terms. The federal credit covered work through December 31, 2025, so it does not apply to windows installed this year. A window replacement calls for a building permit from the town. On a house built before 1978, ask in writing how lead paint will be handled.",
+ "nearbyHeading": "Window work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window job is a Woburn ranch, 32 miles northeast, with replacement windows and a bay."
+ },
+ "faqs": [
+  {
+   "q": "Insert or full-frame?",
+   "a": "Insert when frame and sill are sound; full-frame when the sill is soft or the frame is out of square."
+  },
+  {
+   "q": "My 1990s double-pane is cloudy. Can it be fixed?",
+   "a": "Fog means the seal has failed, and the glass cannot be re-sealed. The unit is replaced."
+  },
+  {
+   "q": "Can I still claim the federal credit?",
+   "a": "Not for 2026 installs. It covered improvements made through December 31, 2025."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our project records."
+}

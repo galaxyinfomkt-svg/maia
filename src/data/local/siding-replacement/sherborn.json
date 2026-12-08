@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "sherborn",
+ "meta": "Siding replacement in Sherborn, MA: all layers stripped to the sheathing, rot repaired at an agreed rate, new wrap and flashing. Free written estimate.",
+ "answer": "Replacing siding on a Sherborn house with Maia Construction means stripping every layer to the sheathing, fixing what is behind it, and building the wall back up with fresh wrap and flashing. Hidden damage is billed at a rate written into the scope beforehand. The estimate is free.",
+ "housesHeading": "Layers on older walls",
+ "houses": [
+  "In Sherborn, 35% of homes were built before 1960. A house that old can be on its second or third wall covering, and newer siding is sometimes fastened over older, two layers deep. Covering over is seldom wise, because the wall under it cannot be inspected and water that gets in stays in.",
+  "So the tear-off runs to the sheathing. Once the wall is bare, the sheathing, the sills and the band joists get a look, and soft areas are repaired, photographed and charged at the agreed rate. A rotted board then appears as a line on the scope and not as a surprise on the invoice.",
+  "Replacement is the decision once the cladding has run its course: vinyl that has turned brittle, aluminium, asbestos-cement shingles, or old paint that will no longer hold. Repair stops making sense when the failures outnumber the sound pieces."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "With the wall bare, the choice is open. Vinyl, fiber cement, cedar shingle and clapboard each have a page of their own, and the right one follows the house and the upkeep you want. What does not change is the layer behind it: new drainable wrap goes up first, and every opening is flashed before any cladding touches the wall."
+ ],
+ "permitHeading": "Permit, asbestos and lead",
+ "permit": "Stripping and re-siding a house is permit work in Sherborn, and the town's building department decides the details. We file as the contractor. Mid-century houses can hide asbestos-cement shingles under later siding, and MassDEP regulates their removal and disposal, so that question is settled before any tear-off begins. On a house built before 1978, the federal lead-safe rules apply wherever painted surfaces are disturbed. Ask how it will be handled, in writing.",
+ "nearbyHeading": "A full replacement nearby",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "In Framingham, 4 miles from Sherborn, a Cape-style home lost all its old siding and came back in navy-blue vinyl. It is the closest whole-house replacement we have photographed, and it is not a Sherborn address."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "We rarely recommend it. Covering hides the wall, and what you cannot see cannot be repaired or flashed."
+  },
+  {
+   "q": "Will the price move once the wall is open?",
+   "a": "Only through the agreed rate for hidden damage, which sits in the written scope before we start. A soft sill is counted and photographed."
+  },
+  {
+   "q": "How can I tell my cladding has reached its end?",
+   "a": "Vinyl that cracks when pressed, paint that fails soon after a repaint, or old shingles that may contain asbestos are the usual signs."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP rule; our project records."
+}

@@ -1,0 +1,26 @@
+{
+ "service": "clapboard-siding",
+ "city": "worcester",
+ "meta": "Clapboard siding in Worcester, MA in wood, fiber cement or vinyl, with corner boards and casings rebuilt. What the six local historic districts change.",
+ "answer": "Clapboard is the narrow horizontal lap that most of Worcester's nineteenth-century houses were built with, and Maia Construction installs it in primed wood, fiber cement and vinyl profiles. Our crew drives in from Charlton on Route 20 and I-290, and the written estimate costs nothing.",
+ "housesHeading": "Where clapboard is the original wall",
+ "houses": [
+  "The Census puts 41% of the city's homes before 1940, and of the dated entries in the state's historic inventory for Worcester, 1,278 were built in the 1800s. Among them are 133 buildings recorded as Second Empire, the mansard-roofed style. On the wood-framed houses among them the boards are only half the wall. The other half is trim: corner boards, a water table at the base, wide casings and a frieze under the eaves.",
+  "A lot of that trim is hidden. At some point many of these houses had their casings and corner boards wrapped in aluminium coil, and under it the wood kept getting wet. We take the wrap off before we price the trim, because what is underneath decides whether a board is repaired, replaced in wood or rebuilt in PVC.",
+  "Exposure is the other detail that gives a house its age. Old Worcester clapboard often shows less to the weather than the boards sold now, and a patch laid at the modern exposure reads as a stripe across the wall. We measure the existing courses and lay the new ones to match."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl profile",
+ "material": [
+  "Wood clapboard, back-primed before it goes up, is the closest to original and will need paint again. Fiber cement in a clapboard exposure looks nearly the same from the sidewalk and holds paint far longer. Vinyl clapboard costs least and never needs paint, but it reads differently up close. On a house whose trim is the point, we lean toward wood or fiber cement and say why."
+ ],
+ "permitHeading": "Six local historic districts",
+ "permit": "Worcester's local historic district areas on the state inventory are Crown Hill, Elm Park Neighborhood, Elm Street, Lincoln Estate-Elm Park, Massachusetts Avenue and Montvale. Inside them, changing clapboards or trim that can be seen from a public way can need a certificate from the commission under M.G.L. c. 40C before any work starts. The city has many more National Register districts, but that listing by itself does not restrict a private owner.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "Can you replace only the rotted boards?", "a": "Yes, when the rest of the wall holds paint. We match the exposure and the board thickness so the new section disappears after painting. If boards are split on every elevation, patching stops making sense, and we will tell you."},
+  {"q": "Is there lead paint under my clapboards?", "a": "On a house built before 1978 assume there may be. Federal lead-safe rules cover work that disturbs old paint. Ask every bidder, us included, to put in writing how the old boards will be removed, contained and disposed of."},
+  {"q": "Do you have a clapboard job in Worcester I can see?", "a": "Not a photographed one yet. The nearest clapboard-profile wall in our portfolio is in Woburn, 36 miles northeast."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; EPA RRP rule."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "sudbury",
+ "meta": "Entry and patio doors in Sudbury, MA: new doors in openings that are flashed, plumb and sealed against the cold. Free written estimate.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Sudbury. The first look goes under the door, to the sill and framing, because no door performs better than the opening around it.",
+ "housesHeading": "Where the cold meets the sill",
+ "houses": [
+  "On the climate record for the town centre, Sudbury has 26 days in an average year when the air never climbs above freezing, plus 4 nights at or below zero Fahrenheit. The sill takes the worst of it. Meltwater freezes along the threshold, ice locks a slider in its track, and the frame contracts around the slab.",
+  "When an entry misbehaves, the door is rarely at fault. Water past an unflashed sill soaks the framing under it. A settled frame can leave the top corner binding. A threshold a little high or low opens a slot at the floor that no weatherstrip fills.",
+  "We therefore strip back to the sill and examine the framing before a door is ordered. In many cases the work beneath the door matters more than the door."
+ ],
+ "materialHeading": "Which door, which opening",
+ "material": [
+  "A door that faces weather does well in fiberglass, which never rusts and holds its shape. Insulated steel is a good fit under cover. Patio units are screwed through the frame into the studs, with longer screws at the hinges, and the threshold rests on a pan that drains outward. The storm door comes last. At the end of every working day the opening is closed and secure."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Permit rules we can cite exist for siding and windows, not doors, so before pricing a door we ask Sudbury's building department. A painted frame in a house predating 1978 brings the federal lead-safe rules to the casing we disturb, and our plan for it is available in writing.",
+ "nearbyHeading": "Doors we have set",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Norfolk, 19 miles south of Sudbury, is where we photographed our door work: a patio slider was swapped out and a fiberglass entry door with sidelights installed, with every unit insulated and cased."
+ },
+ "faqs": [
+  {
+   "q": "My front door swells and sticks in humid months. Is it the door?",
+   "a": "Quite possibly the frame has moved. We check how the opening sits before blaming the slab."
+  },
+  {
+   "q": "Will a new patio door fit the hole the old one left?",
+   "a": "Generally, if the rough opening is square and the sill is solid."
+  },
+  {
+   "q": "When is the storm door installed?",
+   "a": "After the main door is hung and sealed, so it can be fitted to it."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, 1991-2020; EPA RRP rule; our project records."
+}

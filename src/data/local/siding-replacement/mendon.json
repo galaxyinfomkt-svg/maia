@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "mendon",
+ "meta": "Siding replacement in Mendon, MA: when to tear off instead of patching, what we find under old layers, and where the money goes. Free written estimate.",
+ "answer": "Replacing the siding on a Mendon house means taking every layer down to the sheathing, repairing what is behind it, and re-cladding with new wrap and flashing. We work from Charlton, 29 road miles away, and our estimate is free and written.",
+ "housesHeading": "The older Mendon houses decide this question",
+ "houses": [
+  "The older stock is where a full replacement is worth discussing. The Census counts 9% of homes as built before 1940 and 22% before 1960. On those walls a second layer is common, and painted wood that no longer holds paint is the usual reason an owner is looking at the question at all.",
+  "The tear-off is the honest part of the estimate. When the layers come off we see the sheathing, sills and band joists. Soft spots are repaired and photographed, then charged at the rate set in the written scope before work starts, so rot never arrives as a surprise invoice. A mid-century house may also hide asbestos-cement shingles under later siding, which is regulated.",
+  "Over-cladding is rarely the right answer here. It buries moisture damage, thickens the wall at every window and door, and blocks new wrap and flashing where water enters. A full replacement is plainly right for brittle vinyl, aluminum, asbestos-cement and wood that no longer holds paint."
+ ],
+ "materialHeading": "Weighing the cost against the house",
+ "material": [
+  "The Census puts Mendon's median home value at $616,000, and siding is among the largest single spends on the outside of a house of that value. That argues for doing the wall once and properly: remove everything, repair the frame, hang drainable wrap with taped seams, and flash every opening before any new material goes on. The choice of vinyl, fiber cement or cedar comes after that."
+ ],
+ "permitHeading": "Permit, lead and asbestos",
+ "permit": "A full re-clad calls for a building permit, filed by the contractor with Mendon's building department. Residential work over $1,000 needs a written contract with a payment schedule and a deposit capped at one-third of the price. Where old paint is disturbed on a house built before 1978, federal lead-safe rules apply, and you should ask in writing how that will be handled. Asbestos-cement removal and disposal come under MassDEP.",
+ "nearbyHeading": "A tear-off you can look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have not yet photographed a Mendon job. The nearest complete tear-off with pictures is 16 miles northeast in Natick, where a split-level was re-clad in grey vinyl over its original brick base, finished with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "Rarely a good idea. It hides rot, thickens the wall at every opening, and rules out proper flashing."
+  },
+  {
+   "q": "How is rot found behind the siding handled?",
+   "a": "We repair it, photograph it and charge the rate in the scope, so you see the damage and the price first."
+  },
+  {
+   "q": "How do I know if my siding has asbestos?",
+   "a": "Cement shingles on a mid-century house are the usual sign. We do not test or remove it; a lab test comes first, and MassDEP regulates removal."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25077 median value as listed in the town fact sheet); 310 CMR 7.15; M.G.L. c. 142A; EPA RRP rule; our project records."
+}

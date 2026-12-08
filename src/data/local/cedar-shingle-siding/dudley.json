@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "dudley",
+ "meta": "Cedar shingle siding in Dudley, MA: red or white cedar laid by hand over a wall that can dry, plus repairs woven into existing shingle walls.",
+ "answer": "Maia Construction installs red and white cedar shingles in Dudley and repairs existing shingle walls by weaving new shingles into the old courses. Every shingle is hand-coursed with two stainless or hot-dipped nails over a rainscreen or a breathable underlayment.",
+ "housesHeading": "Inland hill country is kind to cedar, on one condition",
+ "houses": [
+  "Dudley is 53 miles from the coast, and its town center stands 591 feet above sea level. Cedar here is spared salt spray. What it gets is water: about 48 inches of precipitation in an average year, along with 141 frost nights. A shingle that soaks and then freezes, over and over, cups and splits early. One that dries between storms weathers slowly from honey to silver-grey.",
+  "So the condition is drying. Shingles need air at their backs, which is the job of a rainscreen mat or a breathable underlayment between cedar and sheathing. The first course has to stay clear of soil, mulch and deck boards, because butts that sit in splash or snow stay wet longest. North walls and walls under trees dry last.",
+  "Cedar suits particular houses. The state inventory records 11 Capes in Dudley, the house type most associated with a shingled wall. Shingle also works on gable ends, dormers and additions where an exact match to older siding cannot be had."
+ ],
+ "materialHeading": "Red or white cedar, bare or finished",
+ "material": [
+  "Western red cedar is the darker wood. White cedar is paler and weathers to a light silver. Either can be left bare, stained or ordered pre-finished. Fasteners matter as much as the wood: plain steel nails rust and streak the wall black, so only stainless or hot-dipped galvanized nails are used. Joints are offset at least an inch and a half from the course below."
+ ],
+ "permitHeading": "When cedar work needs a permit",
+ "permit": "Shingling a house or an addition is siding work, so plan on a building permit filed with the town's building department. Weaving a handful of replacement shingles into a wall is a small ordinary repair of the kind that can be exempt. If painted or stained shingles on a house built before 1978 are being stripped, the federal lead-safe rule covers the removal.",
+ "nearbyHeading": "Red cedar on a gambrel addition",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The cedar job we have photographed is in Reading, 53 miles northeast of Dudley. Western red cedar shingles were hand-coursed on a gambrel-roofed addition, with new white trim and corner boards. It shows new work on an addition, not a repair to an old wall."
+ },
+ "faqs": [
+  {"q": "Can new shingles be blended into my old wall?", "a": "Yes, single shingles can be woven in. New cedar is lighter than weathered cedar for a season or two, and then the patch fades into the wall."},
+  {"q": "Should I stain cedar or leave it bare?", "a": "Bare cedar turns silver-grey and asks the least upkeep. Stain holds a chosen color but has to be renewed. Pre-finished shingles arrive already coated."},
+  {"q": "How close to the ground can shingles go?", "a": "They should stop short of soil, mulch and paving so the bottom course can dry. Where the grade has crept up against the wall, lowering it is better than leaving cedar buried."}
+ ],
+ "sources": "USGS elevation; NOAA RCC-ACIS (PRISM grid at the town center), 1991-2020 averages; Massachusetts Historical Commission inventory (MACRIS); our project records. Building department not named: the town's website could not be opened on 2026-12-08."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "wrentham",
+ "meta": "Entry doors, patio sliders and storm doors in Wrentham, MA: flashed sills, correct thresholds, units fixed to the framing. Free written estimate.",
+ "answer": "Maia Construction replaces entry doors, sliding and French patio doors and storm doors in Wrentham. The sill, threshold and framing are checked before the new unit goes in, because most door trouble starts in the opening.",
+ "housesHeading": "Owner-occupied homes and shared walls",
+ "houses": [
+  "The Census counts 82% of Wrentham homes as owner-occupied, so most door decisions here belong to the person living behind the door. Another 283 of the town's 4,636 homes are attached units, where an entry may share a landing and an outside change may need a neighbour or association to agree.",
+  "NOAA's averages give Wrentham 23 days a year that never climb above freezing. On such a day a threshold set too high or low, or a sill with no pan beneath it, announces itself as a draft, a puddle or a sweep frozen to the sill.",
+  "A door that drags or will not latch has usually settled with its framing. We square the opening first, set the unit, fix it through to the framing and drive long screws into the hinge side. Nothing about this changes when the door is a slider: the track and threshold sit on a flashed, level sill."
+ ],
+ "materialHeading": "Fiberglass, steel, slider or storm",
+ "material": [
+  "Fiberglass keeps its shape and will not dent or rust, while insulated steel suits an entry under a roof. A sliding or French door brings tracks and a wide threshold of its own. A storm door adds a second layer over the entry: a ProVia storm door is named in a customer review, and Pella appears on our patio-door photos. We help you pick by exposure, use and budget, and the choice goes on your written scope."
+ ],
+ "permitHeading": "Permit and overnight security",
+ "permit": "Swapping a door can need a building permit, and the town's building department decides; we file it as the contractor. No opening is left unsecured overnight, so if a unit is not finished by evening it is closed up and locked until we return.",
+ "nearbyHeading": "Our Norfolk entry and patio doors",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The Norfolk job is 4 miles north of Wrentham's centre. A sliding patio door was swapped there, and a fiberglass entry door with sidelights was set, insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Why does my door stick when the weather turns?",
+   "a": "Usually the framing has settled out of square, or the threshold sits at the wrong height. The fault is in the opening."
+  },
+  {
+   "q": "Do you fit storm doors too?",
+   "a": "Yes, along with entry doors and sliding and French patio doors."
+  },
+  {
+   "q": "Is the opening left unlocked while you work?",
+   "a": "No. It is closed and secured each evening."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); NOAA RCC-ACIS 1991-2020; reviews and project records."
+}

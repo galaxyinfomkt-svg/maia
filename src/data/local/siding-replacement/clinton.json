@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "clinton",
+ "meta": "Siding replacement in Clinton, MA: full tear-off to the sheathing on houses mostly built before 1980. Lead, asbestos, written scope. HIC #204634.",
+ "answer": "Replacing the siding on a Clinton house means every layer comes off down to the sheathing, the wall behind it is repaired, and only then does new siding go on. Maia Construction prices hidden damage at an agreed rate before the first panel is pulled.",
+ "housesHeading": "Clinton houses are old enough for the tear-off to matter",
+ "houses": [
+  "Census figures put 72% of Clinton's homes before 1980 and 54% before 1960, with a typical year built of 1956. Houses of that age are on their second or third generation of cladding, and at that point replacement is a decision about the wall, not a change of color.",
+  "The tear-off settles the estimate. Old siding is often nailed over earlier siding, sometimes two layers deep, and each layer hides what the wall has been doing. With everything off down to the sheathing, soft sills and band joists get repaired, and any extra carpentry is charged at the rate written into the contract beforehand, so a surprise arrives with its price already agreed.",
+  "Two regulated materials come with houses from this period. Federal EPA lead-safe rules apply whenever painted surfaces are disturbed on a home built before 1978, so ask any contractor in writing how that will be handled. Asbestos-cement shingles also turn up beneath later siding on houses from the 1950s, which were 12% of Clinton's stock, and their removal and disposal are regulated by MassDEP."
+ ],
+ "materialHeading": "Choosing the new material after the wall is open",
+ "material": [
+  "Covering over old siding is rarely a good idea, because it buries rot and adds weight and thickness at every window and door. Once the sheathing is bare, the choice of what goes back up is a separate step: vinyl, fiber cement, cedar shingle or a clapboard profile all go onto the same prepared wall with new drainable wrap and flashing."
+ ],
+ "permitHeading": "Permit and written contract",
+ "permit": "A full re-siding in Clinton needs a building permit from the town's building department, filed by the contractor. State law also requires a written contract for any home improvement over $1,000, showing start and completion dates, a payment schedule and the HIC number. The deposit is capped at one-third of the price, or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "A tear-off job on file",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 12 miles southwest of Clinton's centre, worn cedar shingles on a Dutch Colonial came off and blue-grey vinyl went on, with a rebuilt front porch. It shows a tear-off and re-clad; it is not a Clinton address."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over what is already on the house?",
+   "a": "It is rarely recommended. Rot, moisture and old fasteners stay hidden under the new layer, and the added depth complicates every window and door."
+  },
+  {
+   "q": "What if the tear-off shows rotted sheathing?",
+   "a": "It is repaired and priced at the rate agreed in the contract before work starts, with photographs of what was found."
+  },
+  {
+   "q": "My house was built before 1978. Does that change anything?",
+   "a": "Yes. Ask in writing how lead-safe practice will be handled, since the federal rule covers painted surfaces disturbed on homes of that age."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); EPA 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A."
+}

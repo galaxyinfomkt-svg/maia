@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "medway",
+ "meta": "Entry, patio and storm door installation in Medway, MA: sill pans, sliders, fiberglass entries and apartment landings. Free written estimate.",
+ "answer": "Medway entry doors, sliders, French doors and storm doors get a pan under the threshold and fasteners that reach the framing. A Norfolk entry and patio job sits 4 miles from the town centre, close enough to go and look at.",
+ "housesHeading": "Entrances, one opening at a time",
+ "houses": [
+  "Medway has 182 attached homes, 162 two-family and 180 three- or four-unit buildings, and 385 homes in structures of five or more. Doors in those buildings are not all private front doors: some are shared landings where egress and the owner's sign-off matter.",
+  "The slab itself is rarely the culprit. Water gets under a sill nobody flashed, a threshold ends up too high or too low, or a frame shifts. If a door drags in August and lets in air in February, the opening is usually answering for it.",
+  "Each of those buildings has its own mix of owners, tenants and shared stairs. The opening gets inspected first. Then comes the pan, the unit fixed to the studs, and long screws through the hinges. By evening the opening is closed and secured, and for apartments the owner of record signs off on shared landings."
+ ],
+ "materialHeading": "Fiberglass, steel and patio doors",
+ "material": [
+  "A fiberglass entry slab stays straight and shrugs off dents and rust, so it is the usual pick for a front door that takes weather. Insulated steel is for a doorway under a porch roof. Patio units, whether sliding or French, are ordered to the measured opening. Pella appears in our sliding door photos and ProVia in a customer's review of a storm door."
+ ],
+ "permitHeading": "Permit and lead",
+ "permit": "Cutting a new or wider opening calls for a building permit. Medway's building department can tell you whether a straight swap does as well. On a pre-1978 house, painted casing that we disturb brings in the EPA's lead-safe rules.",
+ "nearbyHeading": "A door job close to Medway",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 4 miles southeast of Medway, a sliding patio door was replaced and a fiberglass entry door with sidelights installed, each insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can a patio slider be swapped?",
+   "a": "Yes. The opening is measured, and the new slider sits on a pan."
+  },
+  {
+   "q": "Do you install storm doors?",
+   "a": "Yes, on new entries and on old ones."
+  },
+  {
+   "q": "Why won't my door latch?",
+   "a": "Often the frame has shifted, so the opening comes first."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); our project records; reviews."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "fitchburg",
+ "meta": "Cedar shingle walls in Fitchburg, MA: new coursing, woven-in repairs and finish choices for gabled Victorian houses. Written estimate.",
+ "answer": "Maia Construction courses cedar shingles by hand on Fitchburg houses and weaves single shingles into walls that have worn in patches. Fasteners are stainless or hot-dipped, and a layer behind lets the wood dry.",
+ "housesHeading": "Gables and bays in the Victorian stock",
+ "houses": [
+  "The state inventory records 113 Queen Anne buildings in Fitchburg, more than any other style, and 68 under Victorian Eclectic. Both styles are assembled from gables, projecting bays and turned corners, and every change of direction forces the shingle courses to be worked out again. That is where a wall of cedar costs the most effort.",
+  "On a new wall the rule is that a vertical joint never lines up closer than an inch and a half with the joint below it, and each shingle takes two stainless or hot-dipped nails. Bare steel nails corrode and bleed dark streaks onto the cedar. Behind the shingles runs a rainscreen or a breathable underlayment, and the lowest course is held clear of grade.",
+  "A wall that has failed in only one corner does not need stripping. Individual shingles can be woven in, course by course. The new wood shows lighter than the old for a season or two before weathering evens it out."
+ ],
+ "materialHeading": "Red or white cedar, bare or pre-finished",
+ "material": [
+  "Red and white cedar are both on offer, bare or pre-finished. Bare shingles weather from honey to silver-grey, and that slow change is part of why people choose them. Pre-finished shingles hold a chosen shade longer. Where a shingled gable sits over a lapped wall, the finish is chosen by how you want the two to look together in a few years."
+ ],
+ "permitHeading": "Deposit and permit",
+ "permit": "Massachusetts caps the deposit on a home-improvement contract at one-third of the price, or at the cost of special-order materials if that is higher; the schedule of payments goes in your contract. Any building permit the town asks for is filed by us.",
+ "nearbyHeading": "Hand-coursed cedar we have photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar photographs are from Reading, 35 miles east: western red cedar coursed by hand on a gambrel-roofed addition, with new white trim and corner boards. It is an addition, not a Victorian gable."
+ },
+ "faqs": [
+  {
+   "q": "Will a patch match its neighbors?",
+   "a": "Not at first. New cedar reads lighter than weathered cedar until a season or two has passed."
+  },
+  {
+   "q": "Can a single bad spot be redone?",
+   "a": "Often. Shingles are woven in individually, leaving the surrounding wall alone."
+  },
+  {
+   "q": "Why insist on stainless fasteners?",
+   "a": "Plain steel corrodes and stains the wood. Stainless or hot-dipped does not."
+  }
+ ],
+ "sources": "MACRIS inventory via MassGIS; M.G.L. c. 142A; our service notes and project records."
+}

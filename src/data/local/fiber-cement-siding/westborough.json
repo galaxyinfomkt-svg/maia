@@ -1,0 +1,38 @@
+{
+ "meta": "Fiber-cement siding in Westborough, MA: HardiePlank, clearances, joint flashing, flat walls. Homes at a median of $685,300. HIC #204634.",
+ "answer": "Fiber-cement siding looks like painted wood, does not rot and does not burn. Maia Construction installs HardiePlank in Westborough, MA, kept clear of roofs and grade and flashed behind every butt joint.",
+ "housesHeading": "Where fiber cement fits",
+ "houses": [
+  "The Census puts Westborough's median home value at $685,300. At that value, owners often weigh materials by how long they last, and that is where fiber cement has an argument. It does not rot, does not burn and holds paint well.",
+  "The 1990s houses are a good fit for this material. They account for 15% of the town's homes, and their walls tend to be flat and square. Low sun exposes every dip in a wall, so a flat one is a good place to start, and the plane of any wall is checked before board goes on.",
+  "The material is also heavier than vinyl and takes more labor. Boards are cut with dust control, and that is part of why the estimate is higher than a vinyl one."
+ ],
+ "materialHeading": "Installing it to spec",
+ "material": [
+  "We use James Hardie's HardiePlank, which we installed on a Marlborough carriage house. Boards stay clear of roofs, decks and grade, and flashing sits behind every butt joint, with cut edges sealed. Warranty coverage depends on installing to spec, and that is how we hang it. Factory-finished ColorPlus or primed board are both options."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Fiber-cement re-siding calls for a building permit, which we file with the town's building department as the contractor. The contract is in writing, with the material spec, start and completion dates and a payment schedule, as Massachusetts law requires for any residential job over $1,000.",
+ "nearbyHeading": "Fiber cement you can look at",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The nearest fiber-cement project with pictures is 6 miles northeast in Marlborough: HardiePlank on a new carriage house. It is a small outbuilding, so it shows the material and not a whole-house job."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement better than vinyl?",
+   "a": "It is different. It looks like painted wood and does not melt or rot, but it is heavier and costs more to install."
+  },
+  {
+   "q": "Do you paint it?",
+   "a": "It arrives primed or factory-finished, and it needs repainting eventually like any painted wall."
+  },
+  {
+   "q": "Does it need special cutting?",
+   "a": "Yes, with dust control, and the cut edges are sealed."
+  }
+ ],
+ "service": "fiber-cement-siding",
+ "city": "westborough",
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; M.G.L. c. 142A; our project records."
+}

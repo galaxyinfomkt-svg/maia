@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "sudbury",
+ "meta": "Fiber-cement siding in Sudbury, MA: HardiePlank for single-family houses, installed with the clearances and flashing the board needs. Free estimate.",
+ "answer": "Maia Construction installs fiber-cement siding on Sudbury houses. The board is heavier than vinyl, will not rot or burn, and holds a painted finish. It has to be installed carefully, and we follow the maker's specification.",
+ "housesHeading": "Board for a town of owners",
+ "houses": [
+  "Sudbury's housing is mostly detached and mostly owner-occupied. The Census counts 90% of homes as owner-occupied and 84% as single-family, and puts the median home value at $988,900. People who plan to stay in houses at that value often want a wall that will outlast vinyl, and fiber cement is the board for it.",
+  "The same board shows every flaw in the wall behind it. In low afternoon sun, a bowed stud or a patch of uneven sheathing throws a visible shadow across the boards. We check the wall for plane before any course goes up, and shim or plane the framing where it is out.",
+  "Boards are also heavy, and they are cut on site. That is why saws have dust control, and why the crew handles each piece carefully."
+ ],
+ "materialHeading": "Joints, gaps and finish",
+ "material": [
+  "Each board stays clear of roofs, decks and the ground, with a gap left at the bottom. Behind every butt joint goes flashing, and freshly cut edges are sealed against water. Where the profile allows, nails are hidden under the next course. Boards are bought factory-finished (ColorPlus) or primed for paint on site, and the manufacturer's warranty depends on installation to specification."
+ ],
+ "permitHeading": "Permit and brand",
+ "permit": "A change of siding material needs a building permit, and we file it with Sudbury's building department. HardiePlank is the only fiber-cement brand we can show on a finished job of ours, so it is the only one we name.",
+ "nearbyHeading": "Fiber cement on site",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 7 miles west of Sudbury, HardiePlank fiber-cement siding was installed on a new carriage house, a plain building that shows the board at its simplest."
+ },
+ "faqs": [
+  {
+   "q": "Does the board come painted?",
+   "a": "Both ways are available: primed for paint on site, or factory-finished."
+  },
+  {
+   "q": "Is fiber cement harder to install than vinyl?",
+   "a": "It is heavier and more demanding, so the install is slower and the specifications matter more."
+  },
+  {
+   "q": "What does the maker's warranty require?",
+   "a": "That the board is installed to the maker's specification. We install it that way."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); manufacturer installation requirements; our project records."
+}

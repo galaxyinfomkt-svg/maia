@@ -1,0 +1,41 @@
+{
+ "service": "clapboard-siding",
+ "city": "stow",
+ "meta": "Clapboard siding in Stow, MA: wood, fiber cement or vinyl lap on older houses, with the trim repaired first. Free written estimate.",
+ "answer": "In Stow, clapboard can be primed wood, fiber-cement lap or vinyl, and in each case the trim is repaired first. When one wall is redone, we copy the neighbouring exposure and set the courses to land evenly under the window heads. Our estimate costs nothing and arrives in writing.",
+ "housesHeading": "A town of old wood houses",
+ "houses": [
+  "Stow has 412 buildings in the state inventory. Of these, 348 are dated before 1950, split into 30 before 1800, 153 in the 1800s and 165 between 1900 and 1950, and the earliest is from 1669. For the older ones, clapboard is likely what the house was built with.",
+  "Greek Revival tops the recorded styles at 50, followed by Federal at 47 and Italianate at 17. The look of those houses sits in their trim: corner boards, casings, the water table. We fix those before laying boards. Metal wrap over them, if present, is opened first because it can conceal rot.",
+  "Redoing one side only is the awkward case. New courses must follow the exposure of the old ones around the corner and meet the window heads evenly, or the line shows from the road."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "Clapboard names a profile, and three materials can carry it. Primed pine or cedar boards are back-primed before they go up. Fiber-cement lap copies the profile with less upkeep, and vinyl clapboard asks the least of the owner. The right choice depends on the house, the trim it carries and how much repainting you will accept."
+ ],
+ "permitHeading": "Permits, and no historic district on file",
+ "permit": "In the state data we use, Stow has no local historic district and no National Register district, so a siding change on a private house is a matter for the town's building department and not for a district commission. It is worth confirming that with the department before work starts. A National Register listing alone would not restrict private owners anyway, though a local district would. On a house built before 1978, removing painted clapboard brings in the federal lead-safe rules.",
+ "nearbyHeading": "The closest job in our records",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Woburn, 18 miles away, has the nearest job in our records that includes clapboard-style siding. It is a vinyl re-cladding of a ranch, with replacement windows and custom PVC trim, so it is no guide to a period wood wall."
+ },
+ "faqs": [
+  {
+   "q": "Can one wall be replaced to match the others?",
+   "a": "We follow the exposure of the courses beside it. Paint and colour can differ until the wall is repainted."
+  },
+  {
+   "q": "Is metal wrap over my trim a problem?",
+   "a": "It can be, because water that gets behind it stays there. We open it up before we price."
+  },
+  {
+   "q": "Is there a historic review in Stow?",
+   "a": "Not in the state data we use. Ask the building department to confirm for your street before you order."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; EPA RRP rule; our project records.",
+ "derived": {
+  "348": "30+153+165"
+ }
+}

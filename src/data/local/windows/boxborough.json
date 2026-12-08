@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "boxborough",
+ "meta": "Window replacement in Boxborough, MA: insert or full-frame, electric-heat homes on a municipal light plant, Mass Save limits and lead rules.",
+ "answer": "Boxborough window replacement from Maia Construction starts with a separate measurement of every opening, and each new unit is set on a sill pan. Sound frames get an insert that keeps interior trim; a soft sill or a racked frame gets a full-frame unit.",
+ "housesHeading": "Openings from the 1970s and 1990s",
+ "houses": [
+  "The Census counts 24% of Boxborough homes from the 1970s and 29% from the 1990s. A 1990s double-pane unit with a failed seal fogs between the glass. A 1970s window may be early double glazing or plain single glass, set in a frame that has shrunk or racked.",
+  "Frames are rarely square, so we measure each opening at three points. Where the sill has gone soft or the frame is out of square, an insert will not seat, so the quote becomes a full-frame job.",
+  "We close up one opening before starting the next, so no room stands open."
+ ],
+ "materialHeading": "Glass and what heats the house",
+ "material": [
+  "The Census lists 901 Boxborough homes heated by oil, 710 by electricity, 542 by gas and 60 by bottled gas. Electric heat is the costliest to replace, so better glass on exposed walls pays back most in those 710 homes. The coating is chosen by direction: more sun let in on the north, less on the south and west. Marvin and Pella are the window brands named in our job photos."
+ ],
+ "permitHeading": "Rebates, utility and permit",
+ "permit": "Boxborough's electricity comes from Littleton Electric Light & Water Department, a municipal light plant, and the electric side of Mass Save does not reach such towns; gas is National Grid, a Mass Save sponsor. Mass Save's 2026 listing of $75 per window is limited to single-pane windows replaced by ENERGY STAR Most Efficient models, with the old windows logged during a Home Energy Assessment beforehand; masssave.com has the current terms. The federal credit applied to work through December 31, 2025, and stopped there. Expect a building permit, and note that the stretch energy code has been in force since July 2020.",
+ "nearbyHeading": "Windows in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window work is 19 miles east in Woburn: new windows and a bay on a ranch house, done in the same visit as the vinyl and a curved PVC casing."
+ },
+ "faqs": [
+  {
+   "q": "Is there a rebate this year?",
+   "a": "On the electric side, probably not, since the town's light plant sits outside Mass Save. Check masssave.com. The federal credit has ended."
+  },
+  {
+   "q": "Insert or full-frame?",
+   "a": "Sound frames take an insert and keep your trim. Soft sills and racked frames need full-frame."
+  },
+  {
+   "q": "Is there a rule for bedroom windows?",
+   "a": "Bedrooms need an opening big enough to climb out through, and we confirm that before we order."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Mass. DOER adoption list; EPA RRP rule; our project records."
+}

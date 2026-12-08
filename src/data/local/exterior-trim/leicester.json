@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "leicester",
+ "meta": "Exterior trim repair in Leicester, MA: fascia, soffits, corner boards, sills and porch trim rebuilt in PVC or wood by Maia Construction of Charlton.",
+ "answer": "Maia Construction repairs and replaces exterior trim in Leicester: fascia, soffits, corner boards, window and door casings, and porch parts. Trim is where most exterior rot begins, and in a town with a heavy snow load the roof edge is the first place we look.",
+ "housesHeading": "Snow on the roof, water at the eaves",
+ "houses": [
+  "The state building code sets Leicester's ground snow load at 50 pounds for every square foot, and at 35 for a flat roof. A lot of snow can sit on roofs here, and it leaves by melting. When meltwater refreezes at the cold edge of the roof, an ice dam forms, and water is pushed behind the fascia and into the soffit.",
+  "That is why fascia behind a gutter is the classic failure. The board stays wet on its hidden face while the paint on the visible face still looks fine. Soffits show it next, as stained or sagging panels. When we replace a soffit we match the venting to the attic above it.",
+  "Lower on the house, look at the foot of each corner board and at the window sills. A sill that has lost its pitch holds a puddle against the casing. Leicester is a town of detached houses, 3,632 of its 4,296 homes, so the usual house has eaves, corners and casings on all four sides and no shared wall to shorten the list."
+ ],
+ "materialHeading": "PVC where it stays wet, wood where it shows",
+ "material": [
+  "We use cellular PVC where water sits: fascia, the lower lengths of corner boards, sills and porch skirts. We use wood where the house calls for it, such as a wide casing or a molded profile on an older front, and we can match an existing profile or cut one on site. Whichever material is chosen, sills are set pitched away from the wall."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Replacing trim like for like is ordinary repair, and small repairs of that kind can be exempt from a permit. Leicester's building department decides. Trim on a house built before 1978 may carry lead paint, so federal lead-safe rules apply when it is cut or scraped.",
+ "nearbyHeading": "A rebuilt porch in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our Worcester project, 6 miles to the east, was mainly a siding job on a Dutch Colonial, and it included rebuilding the front porch. The photos do not show a fascia or soffit repair."
+ },
+ "faqs": [
+  {"q": "My gutters are pulling away from the house. Is that a trim problem?", "a": "It can be. Gutters hang from the fascia, and a fascia that has gone soft will not hold a fastener. We take the gutter down and replace the board before anything is rehung."},
+  {"q": "Can you wrap my old wood trim in aluminum?", "a": "We would sooner repair it. Wrap hides the wood, and rot that starts underneath goes unseen until it is advanced."},
+  {"q": "Is porch trim part of this service?", "a": "Yes. Porch trim fails for the same reason as the rest: wood kept wet where two parts meet. We replace what is soft, keep what is sound and match the profiles."}
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-24 (B25024); EPA Renovation, Repair and Painting Rule; our project records."
+}

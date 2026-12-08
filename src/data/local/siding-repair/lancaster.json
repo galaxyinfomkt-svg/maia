@@ -1,0 +1,29 @@
+{
+ "service": "siding-repair",
+ "city": "lancaster",
+ "meta": "Siding repair in Lancaster, MA: loose panels, cracks, stains and matching after freeze-thaw winters. Free written estimate from Maia Construction.",
+ "answer": "Siding repair in Lancaster starts with the cause: a loose panel, a crack or a stain on a ceiling is often a failure somewhere else on the wall. Maia Construction finds the source, replaces what is damaged and matches it from a hidden elevation.",
+ "housesHeading": "What Lancaster winters do to a damaged panel",
+ "houses": [
+  "NOAA's grid at the town centre averages 137 frost nights a year, and 29 days when the temperature never rises above freezing. A crack or a lifted edge in a panel takes in water on a mild afternoon and holds it through the next freeze. The ice then pries the gap wider. A small repair left over a winter can turn into a stained wall by spring.",
+  "The coldest stretch matters too. Lancaster sees about 5 nights a year at or below zero, and that is when old vinyl is most brittle. A panel that bends on a summer day will snap if it is hit by ice off a roof or by a ladder in January. Repairs done in cold weather are possible, but we handle the panel more slowly and cut it with care.",
+  "A stain on an interior wall or ceiling is often from a flashing failure a few feet away from where it shows. We trace the water before we cut anything, because swapping a panel does not stop a leak that comes from the window head above it."
+ ],
+ "materialHeading": "Matching what is already on the wall",
+ "material": [
+  "Faded siding never matches new stock. The sun has changed the color of the original, and the maker may have dropped the profile years ago. Our fix is to borrow matching panels from a hidden elevation, such as the back of a garage or a side wall behind shrubs, and use the new ones in that spot out of sight. If the old profile is gone and no wall can spare panels, we tell you so, and we say plainly when rot has gone far enough that replacement is the better spend."
+ ],
+ "permitHeading": "Permits and insurance",
+ "permit": "Small ordinary repairs can be exempt from a permit, but the town's building department decides; if the repair grows to a whole wall, a permit is likely. For storm damage we photograph the work, so your insurer has pictures of the damage and of the repair.",
+ "nearbyHeading": "Siding work close to Lancaster",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Our closest photographed job is in Hudson, 7 miles southeast. It does not show siding-repair work: it was a full vinyl installation on a gambrel-roof house, so it shows our finish and not a patch."
+ },
+ "faqs": [
+  {"q": "Is a cracked panel urgent?", "a": "Over a winter, yes. A crack takes in water that freezes and widens it, so a small fix now can prevent a larger one."},
+  {"q": "Can one panel be replaced without redoing the wall?", "a": "Yes, when the profile can still be sourced or borrowed from a hidden side. The match is judged in daylight, not under a lamp."},
+  {"q": "What do you need for an insurance claim?", "a": "Dated photographs of the damage and of the finished repair, which we take as part of the job."}
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; 780 CMR; our project records."
+}

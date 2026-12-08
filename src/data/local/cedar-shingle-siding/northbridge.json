@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "northbridge",
+ "meta": "Cedar shingle siding in Northbridge, MA: red or white cedar hand-coursed over a wall that dries, plus single shingles woven into existing walls.",
+ "answer": "Maia Construction installs and repairs cedar shingle walls in Northbridge, hand-coursing red or white cedar with stainless or hot-dipped nails over a wall that can dry. Single damaged shingles can be woven into an existing wall.",
+ "housesHeading": "Cedar on Northbridge houses",
+ "houses": [
+  "Northbridge gets about 49 inches of precipitation in an average year, and the town centre sits 309 feet above sea level. Cedar copes with that much rain as long as the back of each shingle can dry. Over a rainscreen mat or a breathable underlayment, water that gets past the face drains away instead of soaking the butts from behind.",
+  "Shingles suit many of the town's older houses. Queen Anne is the second most recorded style in the state inventory for Northbridge, an era when builders often mixed shingled gables and upper storeys with clapboard below. Repairing those sections keeps the pattern the house was built with.",
+  "Each course goes on by hand, with the joints offset at least an inch and a half from the course beneath. Two nails hold every shingle, stainless or hot-dipped, since plain steel rusts and streaks the face. The bottom course stays clear of the soil so splash and snowmelt do not keep it wet."
+ ],
+ "materialHeading": "Red or white, natural or pre-finished",
+ "material": [
+  "Western red cedar is stable and resists decay; white cedar starts paler and weathers to a silver-grey. Left natural, either one drifts from honey toward grey over a few seasons. Pre-finished shingles arrive stained or primed and keep a set colour longer. Where new shingles are woven into an old wall, expect them to look lighter for a season or two."
+ ],
+ "permitHeading": "Permit and historic review for shingle work",
+ "permit": "Re-shingling a whole wall falls under the building permit the town's building department issues, while swapping a few damaged shingles is ordinarily a repair. If the house sits inside the Whitinsville - Downtown Crossroads local district, changing a wall from clapboard to shingle, or back, is the kind of visible change the commission reviews; check the address with the town first.",
+ "nearbyHeading": "Cedar we shingled in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Reading lies 38 miles northeast of Northbridge. A gambrel-roofed addition there got hand-coursed western red cedar with new white trim and corner boards, so the photos show fresh shingle courses meeting painted trim."
+ },
+ "faqs": [
+  {"q": "Can you replace a handful of split shingles?", "a": "Yes. The damaged ones are cut out, new ones slipped in and nailed under the course above. They look brighter at first and catch up as they weather."},
+  {"q": "Should new cedar shingles be painted?", "a": "A solid paint film can hold moisture in the wood. A stain or a pre-finished shingle lets cedar breathe and is easier to renew."},
+  {"q": "How soon will new shingles turn grey?", "a": "It depends on sun and exposure. A south wall greys faster than a shaded north one, and pre-finished shingles hold their colour longer than bare ones."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; USGS elevation; Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; our project records."
+}

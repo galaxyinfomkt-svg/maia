@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "southborough",
+ "meta": "Siding replacement in Southborough, MA: tear-off to the sheathing on houses built before 1980, hidden damage, lead and asbestos rules. Free estimate.",
+ "answer": "Maia Construction strips Southborough houses back to the sheathing, repairs what is bad underneath, and re-clads with the siding the owner picks. Any hidden damage is priced at a rate set in the written scope before work starts.",
+ "housesHeading": "Half of the town predates 1980",
+ "houses": [
+  "The Census puts 49% of Southborough's homes before 1980 and 27% before 1960. Re-siding those houses means taking off something older than the vinyl most people picture: wood clapboard, shingles, aluminum from an old remodel, and on some mid-century walls asbestos-cement shingles. What is on the wall sets the labor, and what is behind it sets the surprises.",
+  "Everything comes off down to the sheathing. Siding is often nailed over earlier siding, so a wall can hold two layers, and that may explain a wall that looks lumpy from the street. Stripping it all is the only way to see the wall we are about to close in.",
+  "With the wall bare, sheathing, sills and band joists get inspected. Bad wood is replaced and photographed, and billed at the figure written into your scope, so a surprise arrives as a line item with a picture next to it."
+ ],
+ "materialHeading": "Decide the tear-off first, then the cladding",
+ "material": [
+  "Tear-off and cladding are separate choices. Once the wall is bare we hang new drainable wrap with taped seams, flash each opening, and install the cladding you picked: vinyl, fiber cement, cedar or clapboard. Going over old siding is rarely advised, because it buries the very wall that needs checking. The time to replace is when the first siding is spent: vinyl gone brittle, aluminum, asbestos-cement, or painted wood that will no longer hold a coat."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "Federal EPA lead-safe rules reach any home built before 1978 where painted surfaces are disturbed, so ask each contractor in writing how it will be handled. MassDEP regulates the removal and disposal of asbestos-cement shingles under 310 CMR 7.15; if we find them we stop and tell you first. Whether a permit applies is the town's building department to say, and we file as the contractor.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Natick is 9 miles east. A split-level there was stripped completely, then re-clad in grey vinyl over its original brick base, with black shutters and white trim. That job shows a whole-wall tear-off and the finished look; it says nothing about what a Southborough wall hides."
+ },
+ "faqs": [
+  {
+   "q": "Could new siding just go over the old?",
+   "a": "It can be done, but we seldom advise it. The sheathing stays hidden, and any moisture already in the wall stays with it."
+  },
+  {
+   "q": "What if rot turns up?",
+   "a": "You get a photograph first, then the repair, then a charge at the rate in your scope."
+  },
+  {
+   "q": "Does my house's age change the work?",
+   "a": "Yes. A house from before 1978 brings lead-safe rules into play, and some mid-century walls hide asbestos-cement shingles."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; our project records."
+}

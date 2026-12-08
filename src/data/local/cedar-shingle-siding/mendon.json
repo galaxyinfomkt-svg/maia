@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "mendon",
+ "meta": "Cedar shingle siding in Mendon, MA: hand-coursed new walls, weaving in repairs, and how cedar weathers. Free written estimate from Maia Construction.",
+ "answer": "We lay cedar shingle walls by hand in Mendon, on a ventilated rainscreen so the backs dry, fastened with stainless nails. Single shingles can also be woven into an existing wall. The written estimate is free.",
+ "housesHeading": "Cedar on a house that gets 50 inches of precipitation",
+ "houses": [
+  "NOAA's averages give Mendon about 50 inches of precipitation a year, and that figure shapes the install. A shingle wall sheds water well only if its backs can dry. With no gap, wet shingles and wet sheathing press together all winter, and the wall is lost before the face shows it.",
+  "Behind the shingles we put a rainscreen or breathable underlayment, and the first course sits clear of grade. Each shingle is held by two corrosion-proof nails, because plain steel rusts and streaks the face black in a few years.",
+  "Repairs are different: a worn shingle can be replaced without opening the wall. New cedar reads lighter than its neighbours and needs a season or two to catch up. On a wall left natural, the shift from honey to silver-grey belongs to the material, and we explain it first."
+ ],
+ "materialHeading": "Red or white, natural or pre-finished",
+ "material": [
+  "Red cedar starts warm and weathers to silver-grey, as does white cedar. Pre-finished shingles keep their color longer and skip a staining step; natural shingles ask for nothing and go grey unaided. The choice is about the look you want in five years."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Laying a new shingle wall counts as a siding job, so plan on a building permit that we file with Mendon's building department. Fixing a few single shingles may fall below the permit line, and the department decides. Over $1,000, the law requires a written contract. If the house predates 1978, ask us in writing how old painted surfaces will be treated.",
+ "nearbyHeading": "Cedar work you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "We have not yet photographed a Mendon cedar wall. The nearest cedar job with pictures is 37 miles northeast in Reading, where western red cedar was coursed by hand on a gambrel-roofed addition with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Will new shingles match my weathered cedar?",
+   "a": "Not right away. New cedar is lighter and takes a season or two to move toward the older wall."
+  },
+  {
+   "q": "Why stainless nails?",
+   "a": "Ordinary steel rusts and stains the wood, while stainless or hot-dipped nails stay clean."
+  },
+  {
+   "q": "Can you swap out only a few shingles?",
+   "a": "Yes. They are woven into the existing courses."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid 1991-2020; M.G.L. c. 142A; EPA RRP rule; our project records."
+}

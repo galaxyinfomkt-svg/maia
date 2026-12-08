@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "dover",
+ "meta": "Cedar shingle siding in Dover, MA: new shingle walls, repair and weaving for Colonial and Cape houses. Written estimate, HIC #204634.",
+ "answer": "Maia Construction lays cedar shingles on Dover houses by hand, and repairs or weaves into walls that already have them. The work goes over a layer that lets the wall breathe, and the estimate is written and free.",
+ "housesHeading": "Cedar on million-dollar houses",
+ "houses": [
+  "Dover's median home value is $1,340,300, and houses at that level often carry the kind of cladding that shows. Cedar shingle is one of those materials, a wall that looks hand-built because it is. The inventory dates 32 Dover buildings to before 1800 and its oldest to 1685, so old wood-clad houses are part of the town.",
+  "Shingle walls reward careful layout. Each course has to run level, the joints between shingles have to avoid lining up with the course below, and the corners need to be woven or capped neatly. A short run of shingles added to an old wall, for example on a dormer or an addition, shows its seams unless the exposure matches the original.",
+  "The site matters less than people expect. Dover stands at 170 feet and 18 miles from the coast, a long way inland, so weathering comes mostly from sun and rain. New cedar looks pale against old and turns honey, then silver-grey; a pre-finished shingle shortens the wait."
+ ],
+ "materialHeading": "Species, nails and ventilation",
+ "material": [
+  "Red cedar and white cedar are both used. Shingles are nailed twice with stainless or hot-dipped fasteners, because ordinary steel nails rust and run down the wall. A breathable layer behind them lets the backs dry, which is how a cedar wall lasts, and the lowest course is kept off the soil."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A new shingle wall comes under a building permit that we apply for; Dover's building department decides on the rest. The state list shows no local historic district in town, but ask the department to confirm for your street.",
+ "nearbyHeading": "Shingles in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar photographs are from Reading, 21 miles northeast of Dover. The job was western red cedar on a gambrel-roofed addition with white trim and corner boards, so it shows an addition rather than a full house."
+ },
+ "faqs": [
+  {
+   "q": "Can I match one old shingle wall with new cedar?",
+   "a": "You can match the exposure and the pattern, but the color will differ at first."
+  },
+  {
+   "q": "Should cedar be stained?",
+   "a": "It is optional. Many owners leave it to weather, and others stain for an even color from the start."
+  },
+  {
+   "q": "Can a loose area be repaired without re-shingling the wall?",
+   "a": "Yes. Single shingles can be replaced in place."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25077); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; our project records."
+}

@@ -1,0 +1,39 @@
+{
+ "meta": "Cedar shingle siding in Hopkinton, MA: new walls, repairs and weaving into old ones, and how cedar weathers. Free written estimate. HIC #204634.",
+ "answer": "Maia Construction installs and repairs cedar shingle walls in Hopkinton, hand-coursed with stainless nails and a gap behind so the backs can dry. We also weave single shingles into an existing wall.",
+ "housesHeading": "Old shingle walls in a town with 1670 on its record",
+ "houses": [
+  "The state inventory lists 32 Hopkinton buildings dated before 1800, and the oldest dated year is 1670. A house that old has probably worn wood shingle at some point, and many of the Federal-style houses, 54 in the inventory, were built for it.",
+  "Shingles on a wall like that are measured in coats of paint and decades of weathering. A new shingle is a pale honey, and next to weathered cedar it looks like a patch for a season or two. We tell you so before weaving it in, then it silvers to match.",
+  "Hand-coursing means laying each shingle to a line, with joints offset at least an inch and a half from the course below, and two fasteners per shingle.",
+  "Where a wall meets a roof, the shingles are cut to a tight line, and a step flashing runs behind each course so water drains over the shingle face and not under it."
+ ],
+ "materialHeading": "Nails, underlayment and species",
+ "material": [
+  "Stainless or hot-dipped nails only, since plain steel rusts and stains the face. A rainscreen or breathable underlayment lets the backs dry, and the first course stays clear of grade. Red or white cedar, natural or pre-finished, weathers from honey to silver-grey. Because cedar is a natural product, shingle thickness and grain vary box to box, and we mix from several bundles on each course so the wall reads evenly from the street. Pre-finished shingles arrive stained on all faces, which holds color longer on a north wall that stays damp."
+ ],
+ "permitHeading": "Permit and district review",
+ "permit": "Re-shingling a wall is work to plan a building permit for, and the town's building department decides what it needs. In Hopkinton Center or Woodville, the two local historic districts, exterior changes visible from a public way can need a certificate from the district commission first.",
+ "nearbyHeading": "Cedar we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The cedar job we can show is in Reading, 29 miles northeast: hand-coursed western red cedar on a gambrel-roofed addition with white corner boards. It is a new addition, not a restoration."
+ },
+ "faqs": [
+  {
+   "q": "Will new cedar match my old wall?",
+   "a": "Not at first. It is lighter until weather catches up."
+  },
+  {
+   "q": "Can single shingles be replaced?",
+   "a": "Yes, one at a time."
+  },
+  {
+   "q": "Do shingles need paint?",
+   "a": "No, they can weather bare or come pre-finished."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; our project records.",
+ "service": "cedar-shingle-siding",
+ "city": "hopkinton"
+}

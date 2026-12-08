@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "southborough",
+ "meta": "Window replacement in Southborough, MA: insert or full-frame on oil-heated houses, fogged double-pane units, 2026 Mass Save terms. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Southborough houses. Each opening is measured on its own and fitted with a flashed sill pan. You get a written estimate at no cost.",
+ "housesHeading": "What heats the house decides what the glass is worth",
+ "houses": [
+  "Of Southborough's 3,777 occupied homes, the Census counts 1,963 heated with oil, 1,131 with utility gas and 272 with electricity. With oil at 52%, a leaky window can show up as a larger fuel delivery, so the glass and the seal matter here.",
+  "Look at the glass in the sun. A double-pane unit from the 1990s that has gone cloudy between the panes has lost its seal, and no cleaning will fix it. We take three measurements across each opening and order to the smallest. Where frame and sill are sound, an insert leaves your interior trim alone; where the sill is soft or the frame has racked, the whole frame comes out.",
+  "A bedroom window has to open wide enough to climb through, so that is checked before anything is ordered. On an older sash window, the hollow pockets that held the weights get insulated once the cords are gone."
+ ],
+ "materialHeading": "Glass chosen for each wall",
+ "material": [
+  "A south wall and a north wall ask different things of glass, so the coating is chosen per elevation instead of one spec for the whole house. Each opening gets a flashed sill pan and low-expansion foam around the frame, and no room is left open: one window is closed up before the next comes out. On an oil-heated house it is reasonable to start with the north and west walls."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "The electric company here is National Grid and the gas company is Eversource, and both are Mass Save sponsors. Mass Save's 2026 window rebate is $75 a window, available only when single-pane windows come out and ENERGY STAR Most Efficient models go in after a Home Energy Assessment; check masssave.com for current terms. Installs dated 2026 miss the federal credit, which covered work through December 31, 2025. If the house predates 1978, ask in writing how federal lead-safe rules will be handled. The state's list shows the stretch energy code in Southborough dating from 2017, so ask the building department which energy-code rules apply to your units.",
+ "nearbyHeading": "Windows in a job we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Woburn is 22 miles northeast. A ranch there received replacement windows, a new bay window and fresh siding, which is the nearest of our window jobs with photographs. It is not a Southborough house."
+ },
+ "faqs": [
+  {
+   "q": "Will my rooms sit open to the weather?",
+   "a": "No. One opening is closed before the next is started, and floors near each window are covered."
+  },
+  {
+   "q": "Insert or full frame?",
+   "a": "An insert when frame and sill are sound; a full frame when the sill is soft or the frame is racked."
+  },
+  {
+   "q": "Is there a size rule for bedroom windows?",
+   "a": "Yes, a person must be able to climb out in a fire. Egress is checked before we order."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08); EPA RRP rule."
+}

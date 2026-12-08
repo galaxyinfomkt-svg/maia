@@ -1,0 +1,30 @@
+{
+ "service": "siding",
+ "city": "douglas",
+ "meta": "Vinyl siding in Douglas, MA: standard or insulated panels, hung loose enough to move through 132 frost nights a year. Free written estimate.",
+ "answer": "Maia Construction installs vinyl siding on Douglas homes, standard or foam-backed, over a drainable housewrap with flashing at every opening. Our crew drives 18 road miles from the shop in Charlton, by Route 16 and I-395.",
+ "housesHeading": "A town built in the vinyl decades",
+ "houses": [
+  "Douglas built late. The Census puts 14% of its 3,497 homes in the 1980s, 19% in the 1990s and another 14% in the 2000s, which makes 47% of the town in three decades. Vinyl was a common cladding in New England through those years, so a house of that age can still be wearing its first panels, by now chalky and brittle.",
+  "Cold shapes how vinyl goes up here. Over the 1991-2020 record Douglas averaged 132 frost nights a year, 4 of them at zero or colder. Between such a night and a July afternoon a panel grows roughly a quarter inch, so each one hangs from the middle of its slot with the nail head left a little proud. Panels nailed tight have nowhere to go and buckle on the first hot day.",
+  "Wind is the other number. The state building code sets a design wind speed of 120 mph for Douglas. A wall of vinyl holds by its locks, so the starter strip at the bottom and the finish course under the soffit get the most care."
+ ],
+ "materialHeading": "Standard panel or insulated",
+ "material": [
+  "The choice within vinyl is standard or insulated. The insulated kind has a layer of foam on its back, which makes a stiffer panel and a warmer wall. It pays back soonest where the old wall cavity is poorly insulated. The fuel matters too: the Census counts 1,973 of 3,320 occupied Douglas homes heated with oil, 59%, and heat kept in the wall is oil not burned. On a well-insulated house from the 1990s a standard panel is often enough."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Siding a whole house in vinyl takes a building permit, and filing it is our task. Your contract will show HIC #204634, the dates the work begins and ends, and how payments fall due.",
+ "nearbyHeading": "Vinyl on a gambrel in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Our Hudson job, 25 miles north of Douglas, is a gambrel-roof home sided throughout in olive-green vinyl. It is a full-house installation, a fair picture of what a mid-tone panel looks like across whole walls."
+ },
+ "faqs": [
+  {"q": "Can vinyl be installed during a Douglas winter?", "a": "It can, with care. Cold vinyl is stiff and cracks more easily, and a panel hung in January has to be given room to lengthen by July."},
+  {"q": "What goes behind the vinyl?", "a": "Housewrap that drains, its seams taped. Flashing around all openings, plus a kick-out piece wherever a roof edge ends against siding. The panels turn away most rain yet are no seal, so the layer behind them does the real work."},
+  {"q": "My house has no gas line and burns oil. Is the insulated panel worth it?", "a": "It helps most where the wall is thin on insulation. We would look at what is in the wall before recommending the foam-backed panel."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; 780 CMR 10th ed., Table 301.2(2); our project records.",
+ "derived": {"47": "14+19+14"}
+}

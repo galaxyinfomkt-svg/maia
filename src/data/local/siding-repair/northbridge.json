@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "northbridge",
+ "meta": "Siding repair in Northbridge, MA: cracked, loose or missing panels, leaks traced to flashing, and patches blended with weathered stock. Free estimate.",
+ "answer": "When a Northbridge house has a cracked, loose or missing piece of siding, Maia Construction finds what caused it, repairs the vinyl, wood, cedar or fiber cement, and blends the patch so it is hard to pick out. Call (508) 859-9880 and send a photo.",
+ "housesHeading": "Cold-season damage in Northbridge",
+ "houses": [
+  "Northbridge averages 137 frost nights a year in the 1991-2020 record, with a low of 119 and a high of 156. On 29 days of a typical winter the temperature stays below freezing all day, and about 5 nights reach zero Fahrenheit or colder. Cold vinyl loses its give: a ladder, a thrown ball or a slab of roof ice can crack a panel in January that would have flexed in June.",
+  "Water causes the quieter failures. A brown mark on an inside ceiling is often traced to flashing a few feet from where it shows, such as a missing kick-out where a roof edge meets the siding or a window head with no drip cap. Fixing the panel without the flashing only resets the clock.",
+  "Loose courses after a storm deserve a look along the whole elevation. Once one lock lets go, the courses above it can unzip partway and hang there, ready to come off in the next gust."
+ ],
+ "materialHeading": "Matching siding that has aged",
+ "material": [
+  "Faded vinyl will not match a fresh box from the supplier, and some older profiles are no longer made. The workaround is to borrow sound panels from a wall few people see, such as behind a deck or beside the garage, fit them where the damage was, and put the new stock in that hidden spot. Painted wood and fiber cement blend once the repaired section is primed and painted to the wall colour."
+ ],
+ "permitHeading": "Small repairs, storms and the permit",
+ "permit": "A small, ordinary repair can be exempt from a building permit; a larger section may not be, and the Northbridge building department makes that call. For storm damage, each stage is photographed so you have a record for the insurance claim. If a repair disturbs paint on a house built before 1978, ask how lead-safe rules will be followed.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A panel blew off in the wind. Can I put it back myself?", "a": "If it is intact and reachable from the ground, it can sometimes be snapped back under the course above. If it cracked or the lock tore, the panel needs replacing."},
+  {"q": "Why is my repaired spot a different colour?", "a": "New vinyl starts brighter than panels that have spent years in the sun. Swapping in a weathered panel from a hidden wall is the usual fix."},
+  {"q": "At what point is repair the wrong choice?", "a": "When the same damage shows on several walls, or the sheathing behind the patch is soft. In that case we say so and show you the photos."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; EPA RRP rule (40 CFR 745); 780 CMR."
+}

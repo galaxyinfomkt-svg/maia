@@ -1,0 +1,35 @@
+{
+ "meta": "Siding repair in Sterling, MA: leaks, cracked and loose panels, storm damage and matching old siding, in a town with 136 frost nights a year.",
+ "answer": "Maia Construction repairs siding in Sterling by finding what failed first, then fixing it and matching the wall as closely as stock allows. When rot has gone too far, we say replacement is the better spend. Photo documentation is available for insurance.",
+ "housesHeading": "What a Sterling winter does to a wall",
+ "houses": [
+  "Sterling averages 136 frost nights a year, with a recorded range of 116 to 160, and the NOAA figures count 34 days that never rise above freezing. Water that gets behind a cracked panel stays liquid only until dark. It freezes overnight, expands, and by morning the crack is wider. A break noticed in January can be a wet wall by spring.",
+  "The same record shows about 47 inches of precipitation a year and about 5 nights at or below zero Fahrenheit. Cold at that level makes older vinyl brittle. A panel that would flex under a snow shovel in July cracks in January.",
+  "A stain on an interior wall is often a flashing failure a few feet from where the water appears. We trace it from the stain up the wall, because a patch laid over a live leak only moves the problem somewhere else."
+ ],
+ "materialHeading": "Matching what is already there",
+ "material": [
+  "Faded siding never matches new stock. When one panel has to be replaced, we take matching panels from a hidden elevation, such as a back wall, and put the new ones there, where the color difference cannot be seen from the street. On older vinyl the profile may be discontinued, and when no honest match exists we say so before starting. We also say plainly when rot has gone far enough that replacing the wall is the better use of your money."
+ ],
+ "permitHeading": "Permit and insurance",
+ "permit": "Small ordinary repairs can be exempt from a building permit, and Sterling's building department is the office to ask. A repair that grows into a whole wall will need one, and we file it as your contractor. If a storm caused the damage, we photograph the wall before and after for your insurer.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Is a cracked panel urgent in Sterling?",
+   "a": "With 136 frost nights a year, yes. Water gets behind the crack and freezes, so a small fix now costs less than a wet wall later."
+  },
+  {
+   "q": "Can you replace just one panel?",
+   "a": "Yes, if a matching one can be found or borrowed from a hidden side."
+  },
+  {
+   "q": "When do you recommend replacement over repair?",
+   "a": "When rot has spread past a few panels or the profile cannot be matched. We show you the damage first."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages; our project records.",
+ "service": "siding-repair",
+ "city": "sterling"
+}

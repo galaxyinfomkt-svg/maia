@@ -1,0 +1,39 @@
+{
+ "service": "exterior-trim",
+ "city": "holliston",
+ "meta": "Exterior trim in Holliston, MA: fascia, soffit, corner boards and porch trim rebuilt in PVC or wood, with snow and ice dam damage in mind.",
+ "answer": "Maia Construction rebuilds exterior trim on Holliston houses: fascia, soffit, corner boards, casings and porch details. Cellular PVC goes where water sits, and wood goes where the house calls for it. The written estimate is free.",
+ "housesHeading": "Where snow sends the water",
+ "houses": [
+  "Trim is where most exterior rot starts, and in Holliston the usual cause is snow. The state code sets a ground snow load of 40 psf and a flat-roof load of 35. Snow that melts at the warm part of a roof and refreezes at the eave is an ice dam, and it pushes water backwards under shingles, behind the fascia and into the soffit.",
+  "The warning signs are on the outside. Paint peeling in a line under the gutter, a soffit panel that sags or stains, a fascia board that is soft near the corners. If a gutter has been on for decades, the board behind it can be rotten before anything shows. We open a section before pricing.",
+  "Other trim fails where water sits: the bottom of a corner board against a roof or deck, a sill that is flat instead of pitched, a column base on a porch. Fixing the rot is one task and fixing why it happened is another. Sills are pitched away from the wall, and soffit vents are matched to the attic so moisture does not build up behind the new board.",
+  "Holliston is also 87% owner-occupied, and for an owner, trim is the cheap place to stop a bigger problem. Left alone, wet trim lets water into the wall framing, and that is a much larger bill."
+ ],
+ "materialHeading": "PVC where water sits, wood where it matters",
+ "material": [
+  "Cellular PVC does not rot and takes paint, so it is the choice for fascia, rake boards and the lower parts of corners. Wood stays where the house calls for it, such as a profile that has to match an original. Custom shapes are matched or cut on site."
+ ],
+ "permitHeading": "Permit and review",
+ "permit": "Like-for-like trim repair is often an ordinary repair, and Holliston's building department decides if a permit applies. The town has no local historic district, so no commission reviews exterior changes, though two areas are on the National Register, and that listing does not by itself limit what an owner does with private money.",
+ "nearbyHeading": "A trim job on the books",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 20 miles west of Holliston, worn cedar shingles on a Dutch Colonial came off for blue-grey vinyl, and the front porch was rebuilt at the same time. The photographs show the porch and its trim, not a Holliston house."
+ },
+ "faqs": [
+  {
+   "q": "Why is the board behind my gutter rotten?",
+   "a": "Gutters that back up or ice dams that push water under the roof edge soak the fascia from behind. It can rot for years before the paint shows it."
+  },
+  {
+   "q": "Do I need new soffit vents?",
+   "a": "If the old soffit has none, new soffit is the time to add them. We match the vent area to the attic."
+  },
+  {
+   "q": "Can trim be replaced without redoing the siding?",
+   "a": "Often yes. We cut the new pieces to fit and seal the joints so the old siding stays in place."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-24 (B25003); National Park Service National Register FAQ; MACRIS via MassGIS."
+}

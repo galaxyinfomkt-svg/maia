@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "maynard",
+ "meta": "Vinyl siding in Maynard, MA: panels for 1960s ranches and capes, hung to move with the seasons. Free written estimate from Maia Construction, HIC #204634.",
+ "answer": "Maia Construction puts vinyl siding on Maynard houses, working from Charlton, about 39 road miles away by I-290, Route 62 and Route 20, or 59 minutes with no traffic. The wall is wrapped and flashed before the panels go up, and the written estimate is free.",
+ "housesHeading": "What a 1963 house asks of vinyl",
+ "houses": [
+  "By the Census the typical Maynard home dates to 1963, and 69% of the town's homes were built before 1980. Vinyl suits that mid-century middle of the stock: ranches, capes and split-levels with plain, rectangular walls and few ornaments to work around. Many of them still wear a first coat of siding that has had sixty winters to fade and go brittle.",
+  "Houses on their own lots are the bulk of the work. Maynard counts 3,053 detached homes among 4,956, and 62% of the housing is single-family. On a detached house all four walls take weather, so the south and west sides tend to show the damage first, and we price the wall by wall instead of treating the house as one block.",
+  "The panel is only half of the system. Behind it go a drainable wrap with taped seams, and flashing over every window and door, and where a lower roof meets a wall, a kick-out piece that steers water into the gutter instead of down the wall."
+ ],
+ "materialHeading": "Standard panel or foam-backed",
+ "material": [
+  "Both come in the same profiles and colour range. The foam-backed panel is stiffer and adds a little warmth, which counts on a 1960s wall that was built to the lighter standards of its day. A standard panel in a heavier gauge is the plainer option where the walls are already well insulated. Panels are fixed to slide in their slots, because vinyl grows and shrinks and a panel nailed tight will buckle."
+ ],
+ "permitHeading": "Contract terms to expect",
+ "permit": "Siding calls for a building permit from the town, and the contractor should be the one to file it; we do. A residential job above $1,000 must have a written contract showing start and completion dates, a payment schedule and the contractor's HIC number, which for us is 204634. A deposit may not exceed one-third of the price, except where special-order materials cost more.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "No Maynard job is photographed yet. The nearest vinyl project on the site is in Hudson, 7 miles southwest, where a whole gambrel-roof house was clad in olive-green vinyl."
+ },
+ "faqs": [
+  {
+   "q": "What does faded vinyl tell me?",
+   "a": "Faded colour alone is cosmetic. Chalk that rubs off on your hand, or a corner that cracks when you press it in cold weather, says the plastic itself is ageing."
+  },
+  {
+   "q": "Is foam-backed vinyl worth the difference?",
+   "a": "On a wall with thin insulation, yes, for the stiffness and the added warmth. It does not stand in for insulation inside the wall."
+  },
+  {
+   "q": "Do you leave the old siding up?",
+   "a": "No. We take it off, check what is behind it and wrap the wall before new panels go on. The tear-off is described on the replacement page."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25024); M.G.L. c. 142A; our project records."
+}

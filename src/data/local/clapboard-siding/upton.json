@@ -1,0 +1,39 @@
+{
+ "service": "clapboard-siding",
+ "city": "upton",
+ "meta": "Clapboard siding in Upton, MA: wood, fiber cement or vinyl clapboard for Greek Revival and Federal houses, with trim repaired first. Free written estimate.",
+ "answer": "Clapboard is a profile, not a material, and in Upton we install it in primed wood, fiber cement or vinyl. The trim is repaired before any board goes on, because old aluminium wrap on a clapboard house often hides rot.",
+ "housesHeading": "Upton's inventoried houses and the clapboard they wear",
+ "houses": [
+  "The Massachusetts Historical Commission has inventoried 401 Upton properties, and 255 of them date from the 1800s. Greek Revival is the most recorded style at 98 entries, ahead of Federal at 28 and Italianate at 25. Those houses were built to be clad in narrow horizontal boards with flat corner boards and plain casings, and that proportion is what a new wall should keep.",
+  "Many such houses were later wrapped in aluminium or vinyl, and the trim under that wrap often did not survive. Before we price new boards, we pull a few pieces of the old wrap and check the corner boards, window casings and water table behind it. Rotted trim is repaired first. Laying new clapboard against failing trim only seals the problem in.",
+  "Exposure matters on a house like this. The visible width of each board is matched on partial walls, and rows are laid out so they meet window heads evenly rather than ending in a sliver."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar is the traditional answer, and wood boards are back-primed before they go up. Fiber cement lap gives the same shadow line with less repainting. Vinyl clapboard is the lowest-maintenance of the three, with a thinner shadow. We lay out each option for your house, including how the profile will sit against the existing trim, and recommend by the look of the street and how much painting you want to do."
+ ],
+ "permitHeading": "Historic districts and permits",
+ "permit": "Upton has no local historic district, according to the state inventory. The Upton Center Historic District is on the National Register, and a Register listing by itself does not restrict what a private owner does with private money. A building permit still applies to a re-siding, and the Town of Upton's building department handles it. If you are unsure, ask the department whether your street is covered before you pick a profile.",
+ "nearbyHeading": "Clapboard-style work to look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed an Upton clapboard job. The nearest clapboard-profile work is a ranch in Woburn, 31 miles northeast, with vinyl siding and custom PVC trim cut to fit a Palladian arch. It does not show a historic wood wall."
+ },
+ "faqs": [
+  {
+   "q": "Can new clapboard match my old boards?",
+   "a": "Closely, yes. We match the exposure and profile, and trim details are cut to suit."
+  },
+  {
+   "q": "Will I have to paint wood clapboard?",
+   "a": "Yes, on a regular schedule. If you want less upkeep, fiber cement or vinyl clapboard is the alternative."
+  },
+  {
+   "q": "Is my house in a historic district?",
+   "a": "According to the state inventory, Upton has none at the local level. Confirm with the town building department."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; our project records.",
+ "derived": {}
+}

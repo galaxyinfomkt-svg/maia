@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "bellingham",
+ "meta": "Exterior trim in Bellingham, MA: fascia, soffit, corner boards and sills where frost and ice dams start the rot. Free written estimate, HIC #204634.",
+ "answer": "Bellingham sees frost on 133 nights a year, and ice can back up beneath the eaves. Maia Construction repairs or replaces sills, corner boards, soffit and fascia, using cellular PVC for the wet spots and wood where the house wants it.",
+ "housesHeading": "Frost, ice and where trim fails first",
+ "houses": [
+  "NOAA's 1991 to 2020 averages give Bellingham about 50 inches of precipitation, 133 freezing nights and 23 days when the high stayed at or below freezing. Water gets into trim through a small gap, freezes at night, and opens the gap a little wider each cycle.",
+  "Rot on a house mostly starts at the trim: a fascia hidden by the gutter, the foot of a corner board, a sill that holds water. Ice dams force meltwater back beneath the lowest shingles, into the soffit and the fascia behind it, so a stain along the eaves is worth a look before spring.",
+  "Each fix is specific to the spot. Sills slope outward, off the wall. Soffit vents are sized to the attic behind them. Odd profiles are cut or matched in the field, so the new piece lines up with the old."
+ ],
+ "materialHeading": "PVC for wet spots, wood for period detail",
+ "material": [
+  "Cellular PVC never rots, so it belongs at the foot of a corner board, on a sill and behind the gutter. Wood is still the right call where an older house's detail has to be matched. The written scope says which is which; we do not use one material everywhere."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Ordinary maintenance on trim may not need a permit; rebuilding a porch or altering the roofline can. The building department decides, and we ask before starting. Scraping or cutting painted trim on a house from before 1978 falls under the federal lead-safe rules, so get a written answer on how it will be handled.",
+ "nearbyHeading": "Trim and porch photos",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "We have no Bellingham trim job in the gallery yet. In Worcester, about 21 miles northwest, we rebuilt a front porch on a Dutch Colonial and trimmed it in white; the job also replaced worn cedar shingles with vinyl."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if my fascia is rotten?",
+   "a": "Press a screwdriver tip into the bottom edge behind the gutter. If it sinks in, the board is gone."
+  },
+  {
+   "q": "Can ice dams be stopped by trim work?",
+   "a": "Trim alone does not, because ice dams come from heat escaping into the attic, but sound soffit venting helps and rotten trim lets the water in."
+  },
+  {
+   "q": "Can you reproduce an old trim pattern?",
+   "a": "Yes. The new piece is cut or matched to the old one on site."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020; our project records."
+}

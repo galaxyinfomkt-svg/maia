@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "lunenburg",
+ "meta": "Exterior trim in Lunenburg, MA: fascia, soffit, corner boards and casings rebuilt in PVC or wood where snow, ice and meltwater sit. Free written estimate.",
+ "answer": "Maia Construction restores the exterior trim on Lunenburg houses, meaning fascia, soffit, corner boards, window and door casings and porch details. Soft wood is cut out and replaced in PVC or primed lumber, with sills that slope away from the wall. Pricing is in writing and costs nothing.",
+ "housesHeading": "Where Lunenburg's snow ends up",
+ "houses": [
+  "State code designs for 60 psf of ground snow in Lunenburg, and 35 psf on a flat roof; NOAA's yearly average is 46 inches of precipitation. All of it ends up at the roof edge. Fascia and soffit take the first hit, which is why exterior rot so often starts in the trim.",
+  "Ice dams are the usual route. Snow melts over a warm part of the roof, refreezes at the eave and backs water up under the shingles and behind the fascia board. The signs are a brown stain on the soffit, paint lifting in a line under the gutter, and a fascia board that gives when a screwdriver is pressed against it.",
+  "Rot also climbs from below. Splash and standing water get to the bottom of a corner board, a flat sill and the casing beneath a porch roof."
+ ],
+ "materialHeading": "PVC where water sits, wood where it belongs",
+ "material": [
+  "Cellular PVC takes the wet spots: the fascia under a gutter, the lowest foot of a corner board, sills and porch skirts. It will not rot and accepts paint when you want a colour. Wood is used where the house needs a shaped casing or moulding that PVC cannot copy. New soffit is vented to suit the attic, because a warm attic is what starts roof snow melting at the eave. A one-off profile can be traced and cut at the house."
+ ],
+ "permitHeading": "Lead-safe work on older trim",
+ "permit": "Disturbing painted trim on a house built before 1978 brings in the federal lead-safe rules. Ask any contractor, us included, in writing how dust will be contained and cleaned up. Whether a like-for-like repair needs a permit is for the town's building department to say.",
+ "nearbyHeading": "A porch and trim we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our nearest photographed trim work is in Worcester, 23 miles south: a Dutch Colonial where worn cedar came off, vinyl went on, and the front porch was rebuilt. The pictures show the porch and new trim, not a roof-edge repair."
+ },
+ "faqs": [
+  {
+   "q": "Why is there a brown stain on my soffit?",
+   "a": "Water is getting in from above, commonly at an ice dam or a failed roof edge. We open the soffit to find how far it has spread."
+  },
+  {
+   "q": "Does the soffit need vents?",
+   "a": "Yes, the attic needs air moving through it. When we replace soffit we size the vents to the attic, so the roof stays cold enough to keep snow from melting at the eaves."
+  },
+  {
+   "q": "Is PVC trim worth it?",
+   "a": "On the low and wet spots, yes. It will not rot, so the same board does not have to come off again."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020; EPA RRP rule; our project records."
+}

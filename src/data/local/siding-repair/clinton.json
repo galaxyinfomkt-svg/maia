@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "clinton",
+ "meta": "Siding repair in Clinton, MA: loose panels, storm damage, leaks and color matching on one-family and multi-unit buildings. HIC #204634.",
+ "answer": "Siding repair in Clinton starts with finding what is wrong behind the panel, then replacing only what has failed. Maia Construction matches the profile where it can and says plainly when the wall has gone too far for a patch.",
+ "housesHeading": "Repairs on Clinton's one-family and multi-unit buildings",
+ "houses": [
+  "In Clinton 40% of homes are single-family houses and 30% are in buildings of two to four units. The Census structure counts add 1,067 homes in three- and four-unit buildings and 1,639 in buildings of five or more. A great many walls here are shared among households, and a repair has to be scoped for the building, not for one apartment.",
+  "A stain on a ceiling is often a flashing failure a few feet from where the water shows up. On a three-decker that can mean following a leak from a second-floor kitchen up to a roof edge and sideways to a corner. The cause is found first, because a new panel over an active leak only buys a season.",
+  "Faded siding never matches new stock. When a few panels must be replaced, matching ones are taken from a hidden elevation, and the new ones go on the wall nobody sees from the street. Older vinyl profiles are often discontinued, which is another reason the hidden-wall swap matters."
+ ],
+ "materialHeading": "When a repair stops being a repair",
+ "material": [
+  "A loose panel, a hole from a ladder or a few storm-cracked courses are repair work. Soft sheathing under the damage, or panels brittle across the whole wall, are not. We say plainly when rot has gone far enough that replacement is the better spend, and the written estimate shows both numbers side by side."
+ ],
+ "permitHeading": "Do small repairs need a permit?",
+ "permit": "Small, ordinary repairs can be exempt from a building permit, but the Clinton building department decides what counts, so ask before assuming. Where the work is larger than a patch, the contractor files. For an insurance claim, dated photographs of the damage are taken before anything is touched.",
+ "nearbyHeading": "Vinyl work in the area",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Our photo files hold no repair job from Clinton. The closest vinyl work is in Hudson, 6 miles east, where a gambrel-roof house was re-sided in olive-green vinyl. That job does not show siding repair at all; it shows a complete re-siding."
+ },
+ "faqs": [
+  {
+   "q": "A ceiling stain showed up after rain. Is it the siding?",
+   "a": "Often the water enters at a window flashing or a roof-to-wall joint and runs inside the wall. We trace it from the outside first."
+  },
+  {
+   "q": "Can one damaged panel be swapped without it showing?",
+   "a": "Usually, if a matching panel can be borrowed from a back wall. The replacement then goes where it will not be seen."
+  },
+  {
+   "q": "Do you document storm damage for the insurer?",
+   "a": "Yes, we photograph the damage and write up the repair scope so you can send both with the claim."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034)."
+}

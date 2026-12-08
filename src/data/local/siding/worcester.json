@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "worcester",
+ "meta": "Vinyl siding for Worcester houses and three-deckers, hung by a Charlton crew 14 road miles away. MA HIC #204634. Free written estimate: (508) 859-9880.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding on Worcester houses, working out of our Charlton shop 14 road miles away by Route 20 and I-290. We are a registered Massachusetts Home Improvement Contractor (HIC #204634), and every estimate is free and in writing.",
+ "housesHeading": "What a Worcester house asks of vinyl",
+ "houses": [
+  "Start with height. The Census counts 21,346 Worcester homes in buildings of three or four units, which here mostly means the three-decker. Siding one takes staging on four sides, three storeys of corners, and a stack of bays on the front that has to be wrapped panel by panel. The layout takes longer than on a two-storey colonial, and our quote says so.",
+  "Then there is what sits under the current siding. A Worcester wall has usually worn more than one exterior, and the layer we uncover may be wood clapboard, aluminium or asbestos-cement shingle. We strip to the sheathing instead of hanging new panels over the old, because vinyl follows whatever it is nailed to. A wavy wall under the panels stays a wavy wall.",
+  "The state building code (780 CMR) sets Worcester's design wind speed at 117 mph. Before you sign for any vinyl, ask for the panel's published wind rating and hold it against that number. The rating only applies when the panel is hung the way it was tested: nails centred in the slots, driven straight, and left loose enough for the course to slide."
+ ],
+ "materialHeading": "Insulated panel or standard?",
+ "material": [
+  "Much of Worcester was built before wall insulation was common, so the foam-backed panel earns its extra cost here more often than it does in a newer suburb. The backer also stiffens the panel, which helps it lie flat over old board sheathing. If your walls were blown full of insulation at some point, standard panel over a drainable housewrap is usually the sensible buy."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Building permits in Worcester come from the Inspectional Services Department at 25 Meade Street, which takes applications through the city's online portal. We file as the contractor, and work starts only once the permit is issued.",
+ "nearbyHeading": "A Worcester house we re-sided in vinyl",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The Dutch Colonial on our projects page is in Worcester. Its cedar shingles were past saving, so blue-grey vinyl went on in their place, with white trim wrapping the gambrel, the porch columns and the window surrounds."
+ },
+ "faqs": [
+  {"q": "My house is inside a Worcester historic district. Can it take vinyl?", "a": "Possibly not without approval. Worcester has six local historic district areas on the state inventory, Crown Hill and Montvale among them. Inside one, a visible change of siding can need a certificate from the commission before work starts (M.G.L. c. 40C)."},
+  {"q": "Do you replace the trim, soffit and fascia as well?", "a": "Yes. They are part of every vinyl job we quote, because a new wall hung against rotted fascia fails at the roofline first."},
+  {"q": "What does the written estimate cover?", "a": "One scope: tear-off, housewrap and flashing, the panel line and colour, the trim, and an agreed rate for any rotted sheathing found once the wall is open."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR Table 301.2(2); Massachusetts Historical Commission inventory; City of Worcester Inspectional Services; our project records."
+}

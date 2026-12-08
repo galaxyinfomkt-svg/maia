@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "blackstone",
+ "meta": "Siding replacement in Blackstone, MA: full tear-off, layers, sheathing repair and what to expect on houses built before 1960. Free written estimate.",
+ "answer": "In Blackstone a full replacement strips every layer to the sheathing. The bare wall is repaired and photographed, then wrapped, flashed and re-clad. Going over the old siding is seldom the right call.",
+ "housesHeading": "39% of Blackstone's homes predate 1960",
+ "houses": [
+  "According to the Census, 39% of Blackstone's homes were built before 1960, and 62% before 1980. That is a lot of walls that have had decades to collect layers. Old siding is often fastened over earlier siding, sometimes two deep, and you do not know what the wall holds until it is opened.",
+  "The first job is to decide whether the wall has reached the end of its first siding. Brittle vinyl, aluminium, asbestos-cement shingles and painted wood that no longer holds paint all point to replacement. Where a house has only a few bad panels, a repair is the cheaper honest answer and we say so.",
+  "With the old cladding gone, what lies beneath gets fixed. Sheathing, sills and band joists are repaired and photographed, and charged at the rate agreed in the estimate, so a surprise behind the siding is a known number and not an argument."
+ ],
+ "materialHeading": "Choosing the new material after the tear-off",
+ "material": [
+  "The bare wall is the point at which to choose a material, since each one goes on the same prepared surface. Vinyl, fiber cement, cedar shingle and wood clapboard all work on a Blackstone house, and each has its own page. The question here is narrower: is the wall sound under the old cladding, and have we seen it before pricing it."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "Whether a given job needs a permit is Blackstone's building department to decide, and the application goes in under our name, with our HIC registration on it. A house from before 1978 puts tear-off under the EPA's lead-safe rules for disturbed paint, so get each contractor's handling plan in writing. Mid-century houses sometimes hide asbestos-cement shingles beneath newer siding, and MassDEP regulates how they are taken out and disposed of.",
+ "nearbyHeading": "A tear-off you can look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Nothing in Blackstone is photographed yet. For a tear-off, look at Natick, 21 miles northeast: a split-level taken down to the wall and re-clad in grey vinyl, the brick base left as it was."
+ },
+ "faqs": [
+  {
+   "q": "Can the new siding go over the old?",
+   "a": "Seldom a good idea. A second skin buries rot, holds moisture and blocks proper flashing at windows and doors."
+  },
+  {
+   "q": "What if the crew finds rot under the siding?",
+   "a": "It is photographed and repaired, then billed at the rate already written into your estimate. The picture reaches you before the invoice does."
+  },
+  {
+   "q": "How do I know my house has asbestos shingles?",
+   "a": "You often cannot tell by looking. If the siding is a rigid, flat shingle on a mid-century house, we stop and ask you to have it tested before anyone removes it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24; 780 CMR Table 301.2(2); our project records. EPA RRP rule, 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A."
+}

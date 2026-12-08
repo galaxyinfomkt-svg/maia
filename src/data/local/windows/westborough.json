@@ -1,0 +1,38 @@
+{
+ "meta": "Replacement windows in Westborough, MA: measured per opening, flashed, with Mass Save and stretch-code context. HIC #204634.",
+ "answer": "Maia Construction replaces windows in Westborough, MA by measuring every opening individually, flashing the sill and closing one opening before opening the next. The estimate is free and written.",
+ "housesHeading": "Heating fuel and what a window costs you",
+ "houses": [
+  "Westborough's heating mix is gas in 49% of occupied homes, electric in 26% and oil in 20%. A leaky window costs a household more where the fuel is oil or electric resistance, and that is where new glass tends to show up on the bill soonest.",
+  "Double-pane units from the 1990s are a separate case. Fog between the panes means a failed seal, not a draft, and the unit cannot be repaired.",
+  "The state's stretch energy code has applied in Westborough since July 1, 2018. It sets the performance bar for new construction and additions, and the town's building department confirms what applies to a window replacement."
+ ],
+ "materialHeading": "Insert or full-frame",
+ "material": [
+  "No two openings are alike, so we measure each one at its top, middle and bottom. If the frame and sill are sound, an insert unit slips in and the inside casing stays. A soft sill or a frame out of square means taking the whole frame out. Foam goes in low-expansion, a pan sits under the sill, and old weight pockets get insulated. Our job photos show Marvin and Pella units. Bedrooms are checked for egress."
+ ],
+ "permitHeading": "Rebates and permit",
+ "permit": "Two money questions come up. The federal home-improvement credit ended with work done through December 31, 2025, so a 2026 install does not qualify. Mass Save advertises $75 a window this year, but only for single-pane units swapped for ENERGY STAR Most Efficient ones, counted in a Home Energy Assessment first; masssave.com has the current terms. National Grid supplies the electricity here and is a Mass Save sponsor. The permit is ours to file.",
+ "nearbyHeading": "Window work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Westborough window job. The nearest with pictures is 28 miles northeast in Woburn: replacement windows and a bay window on a ranch, together with new siding."
+ },
+ "faqs": [
+  {
+   "q": "Can I get a tax credit for new windows?",
+   "a": "Not for windows installed in 2026. The federal credit ended with improvements made through December 31, 2025."
+  },
+  {
+   "q": "Are my fogged windows a draft?",
+   "a": "No. Fog between the panes means the seal has failed."
+  },
+  {
+   "q": "Do you leave openings open overnight?",
+   "a": "No. One opening is closed before the next is opened."
+  }
+ ],
+ "service": "windows",
+ "city": "westborough",
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; M.G.L. c. 142A; our project records."
+}

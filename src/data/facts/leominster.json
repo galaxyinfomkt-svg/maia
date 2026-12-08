@@ -1,0 +1,400 @@
+{
+ "town": "Leominster",
+ "slug": "leominster",
+ "county": "Worcester",
+ "zip": "01453",
+ "isShopTown": false,
+ "fromShop": {
+  "straightMiles": 29,
+  "direction": "north",
+  "roadMiles": 35,
+  "minutesNoTraffic": 52,
+  "mainRoads": [
+   "I-190",
+   "I-290",
+   "Route 12"
+  ]
+ },
+ "milesFromCoast": 43,
+ "exposureBand": "upland",
+ "elevationFt": 390,
+ "housing": {
+  "homes": 19255,
+  "typicalYearBuilt": 1967,
+  "pctBuiltBefore1940": 23,
+  "pctBuiltBefore1960": 41,
+  "pctBuiltBefore1980": 64,
+  "pctOwnerOccupied": 62,
+  "pctSingleFamily": 47,
+  "pctIn2to4FamilyBuildings": 29,
+  "pctByDecade": {
+   "pre1940": 23,
+   "1940s": 6,
+   "1950s": 13,
+   "1960s": 12,
+   "1970s": 11,
+   "1980s": 16,
+   "1990s": 8,
+   "2000s": 7,
+   "2010s": 4,
+   "2020s": 1
+  },
+  "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+ },
+ "structures": {
+  "detached": 8983,
+  "attached": 956,
+  "two": 2003,
+  "threeFour": 1934,
+  "fivePlus": 5129,
+  "mobile": 250,
+  "total": 19255
+ },
+ "heating": {
+  "occupiedHomes": 18483,
+  "homes": {
+   "gas": 6287,
+   "bottled": 409,
+   "electric": 4494,
+   "oil": 6729,
+   "wood": 262,
+   "solar": 5,
+   "other": 158,
+   "none": 139
+  },
+  "pct": {
+   "gas": 34,
+   "bottled": 2,
+   "electric": 24,
+   "oil": 36,
+   "wood": 1,
+   "other": 1,
+   "none": 1
+  },
+  "source": "ACS 2020-2024 (B25040)"
+ },
+ "medianHomeValue": 380400,
+ "utilities": {
+  "electric": "National Grid (Massachusetts Electric)",
+  "gas": "National Grid (Boston Gas)",
+  "municipalLightPlant": false,
+  "source": "MassGIS utility provider layers"
+ },
+ "energyCode": {
+  "base": false,
+  "stretch": "2013-07-01",
+  "specialized": null,
+  "source": "Mass. DOER adoption list, 2026-11-03"
+ },
+ "buildingCode": {
+  "groundSnowPsf": 60,
+  "flatRoofSnowPsf": 35,
+  "designWindMph": 115,
+  "source": "780 CMR 10th ed., Table 301.2(2)"
+ },
+ "historic": {
+  "inventoried": 344,
+  "datedBefore1800": 21,
+  "dated1800s": 206,
+  "dated1900to1949": 100,
+  "oldestDatedYear": 1720,
+  "stylesMostRecorded": [
+   [
+    "Victorian Eclectic",
+    54
+   ],
+   [
+    "Queen Anne",
+    50
+   ],
+   [
+    "Federal",
+    31
+   ],
+   [
+    "Italianate",
+    26
+   ],
+   [
+    "Greek Revival",
+    23
+   ],
+   [
+    "Second Empire",
+    23
+   ]
+  ],
+  "localHistoricDistricts": [],
+  "nationalRegisterDistricts": [
+   "Cluett Peabody and Company",
+   "Monument Square Historic District",
+   "Reed, W. S. Toy Company - Wachusett Shirt Company Historic District",
+   "Wachusett Shirt Company",
+   "Whitney, F. A. Carriage Company Complex District"
+  ],
+  "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+ },
+ "climate": {
+  "frostNightsPerYear": 135,
+  "frostNightsRange": [
+   112,
+   161
+  ],
+  "daysNeverAboveFreezing": 33,
+  "nightsAtOrBelowZeroF": 5,
+  "precipitationInches": 46,
+  "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+ },
+ "nearestTownsWeServe": [
+  {
+   "town": "Fitchburg",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Lunenburg",
+   "miles": 5,
+   "direction": "north"
+  },
+  {
+   "town": "Lancaster",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Shirley",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Sterling",
+   "miles": 6,
+   "direction": "south"
+  },
+  {
+   "town": "Clinton",
+   "miles": 8,
+   "direction": "southeast"
+  }
+ ],
+ "ourPhotographedJobs": [
+  {
+   "id": "hudson-ma-siding",
+   "title": "Complete Exterior Siding",
+   "town": "Hudson, MA",
+   "milesFromTownCentre": 13,
+   "direction": "southeast",
+   "shows": [
+    "siding"
+   ],
+   "whatWasDone": "Full exterior siding installation in olive-green vinyl on a gambrel-roof home — weather-tight, energy-efficient and cleanly finished.",
+   "url": "/projects/complete-exterior-siding-hudson-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "marlborough-ma-siding",
+   "title": "Carriage House Fiber-Cement Siding",
+   "town": "Marlborough, MA",
+   "milesFromTownCentre": 16,
+   "direction": "southeast",
+   "shows": [
+    "fiber-cement-siding"
+   ],
+   "whatWasDone": "HardiePlank fiber-cement siding on a new carriage house — durable, low-maintenance protection built for New England weather.",
+   "url": "/projects/carriage-house-fiber-cement-siding-marlborough-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "worcester-ma-siding",
+   "title": "Cedar-to-Vinyl Siding Transformation",
+   "town": "Worcester, MA",
+   "milesFromTownCentre": 18,
+   "direction": "south",
+   "shows": [
+    "siding",
+    "siding-replacement",
+    "exterior-trim"
+   ],
+   "whatWasDone": "Worn cedar shingles replaced with blue-grey vinyl siding and a rebuilt front porch on a Dutch Colonial.",
+   "url": "/projects/cedar-to-vinyl-siding-transformation-worcester-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "framingham-ma-siding",
+   "title": "Full Vinyl Siding Replacement",
+   "town": "Framingham, MA",
+   "milesFromTownCentre": 24,
+   "direction": "southeast",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Complete vinyl siding replacement on a Cape-style home — a striking navy-blue exterior that lifted both curb appeal and energy efficiency.",
+   "url": "/projects/full-vinyl-siding-replacement-framingham-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "natick-ma-siding",
+   "title": "Split-Level Siding Replacement",
+   "town": "Natick, MA",
+   "milesFromTownCentre": 27,
+   "direction": "southeast",
+   "shows": [
+    "siding",
+    "siding-replacement"
+   ],
+   "whatWasDone": "Full siding tear-off and replacement in grey vinyl over the original brick base, with black shutters and white trim.",
+   "url": "/projects/split-level-siding-replacement-natick-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "woburn-ma-siding-windows",
+   "title": "Siding, Windows & Custom PVC Trim",
+   "town": "Woburn, MA",
+   "milesFromTownCentre": 31,
+   "direction": "east",
+   "shows": [
+    "siding",
+    "windows",
+    "exterior-trim",
+    "clapboard-siding"
+   ],
+   "whatWasDone": "Full exterior on a Woburn ranch — new vinyl siding, replacement windows, a bay window, and curved PVC trim cut on site to fit a Palladian arch.",
+   "url": "/projects/siding-windows-custom-pvc-trim-woburn-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "reading-ma-cedar",
+   "title": "Cedar Shingle Siding",
+   "town": "Reading, MA",
+   "milesFromTownCentre": 33,
+   "direction": "east",
+   "shows": [
+    "cedar-shingle-siding"
+   ],
+   "whatWasDone": "Hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards.",
+   "url": "/projects/cedar-shingle-siding-reading-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "manchester-nh-siding",
+   "title": "Vinyl Siding Replacement",
+   "town": "Manchester, NH",
+   "milesFromTownCentre": 36,
+   "direction": "northeast",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Two-family in Manchester, NH stripped of its old cement-shingle siding and re-clad in grey vinyl, with new white trim and a shingle-profile gable.",
+   "url": "/projects/vinyl-siding-replacement-manchester-nh/",
+   "outOfState": true
+  },
+  {
+   "id": "norfolk-ma-doors",
+   "title": "Entry & Patio Door Installation",
+   "town": "Norfolk, MA",
+   "milesFromTownCentre": 36,
+   "direction": "southeast",
+   "shows": [
+    "doors"
+   ],
+   "whatWasDone": "Sliding patio door replaced in a single day and a fiberglass entry door with sidelights — each one set, insulated and finished with full casing.",
+   "url": "/projects/entry-and-patio-door-installation-norfolk-ma/",
+   "outOfState": false
+  },
+  {
+   "id": "atkinson-nh-siding",
+   "title": "Whole-House Siding Replacement",
+   "town": "Atkinson, NH",
+   "milesFromTownCentre": 38,
+   "direction": "northeast",
+   "shows": [
+    "siding-replacement"
+   ],
+   "whatWasDone": "Failing cedar shakes and mismatched vinyl stripped off, then re-clad end to end in blue-grey vinyl siding with all-new trim and corner boards.",
+   "url": "/projects/whole-house-siding-replacement-atkinson-nh/",
+   "outOfState": true
+  }
+ ],
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "18",
+  "21",
+  "23",
+  "24",
+  "26",
+  "27",
+  "29",
+  "31",
+  "33",
+  "34",
+  "35",
+  "36",
+  "38",
+  "41",
+  "43",
+  "46",
+  "47",
+  "50",
+  "52",
+  "54",
+  "60",
+  "62",
+  "64",
+  "100",
+  "112",
+  "115",
+  "135",
+  "139",
+  "158",
+  "161",
+  "190",
+  "206",
+  "250",
+  "262",
+  "290",
+  "344",
+  "390",
+  "409",
+  "780",
+  "956",
+  "1720",
+  "1934",
+  "1967",
+  "1991",
+  "2003",
+  "2013",
+  "2020",
+  "2024",
+  "2026",
+  "4494",
+  "5129",
+  "6287",
+  "6729",
+  "8983",
+  "01453",
+  "18483",
+  "19255",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "380400"
+ ]
+}

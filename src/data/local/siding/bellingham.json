@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "bellingham",
+ "meta": "Vinyl siding in Bellingham, MA: insulated or standard panels for a housing stock with a typical build year of 1973. Free written estimate, HIC #204634.",
+ "answer": "The typical Bellingham house dates from 1973, so a vinyl job here is mostly a question of what the panel adds to an older wall. Maia Construction hangs insulated or standard vinyl over a drainable wrap, and you get the scope and the material in writing before work begins.",
+ "housesHeading": "A 1973 house and what its vinyl has to do",
+ "houses": [
+  "The Census puts the typical year built in Bellingham at 1973, and 62% of the town's 6,691 homes went up before 1980. Walls from those years can hold less insulation than a wall framed today. That is an inference from the build date and not a measurement of any one house, but it is why the panel choice counts for more here than on a new street.",
+  "Vinyl is hung loose. A panel can change length by about a quarter inch between a January night and a July afternoon, so each nail sits centered in its slot and is never driven home. Panels nailed tight buckle in the first warm spell, and the fastening pattern on an old wavy wall usually tells us why it ripples.",
+  "Behind the panel goes a drainable wrap with taped seams, flashing at every opening, and kick-out flashing wherever a roofline ends against a wall. On a house of this age the wrap is the layer most likely to be thin or missing, which makes it the layer we fuss over."
+ ],
+ "materialHeading": "Insulated or standard for these walls",
+ "material": [
+  "Insulated vinyl has a foam backer that makes the panel stiffer and the wall a little warmer. Where the wall behind holds little insulation, the foam pays for itself, and a 1973 house is a fair candidate. Where the wall is already well filled, the stiffness still helps on long runs, though a standard panel is a sound choice. We bring both profiles and the colors to the house."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "A siding job calls for a building permit. The town's building department rules on each application, and we file it ourselves under our HIC registration. Because the work is over $1,000, state law also gives you a written contract with start and completion dates and a payment schedule, and it caps the deposit.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "No Bellingham job has been photographed yet. The closest vinyl project with pictures is a Cape-style home in Framingham, about 14 miles from the town centre, done in navy blue."
+ },
+ "faqs": [
+  {
+   "q": "Is insulated vinyl worth it on an older house?",
+   "a": "It depends on the wall behind it. With little insulation there, the foam backer helps. With plenty, the gain is mostly a flatter, stiffer panel."
+  },
+  {
+   "q": "Why do some vinyl walls ripple?",
+   "a": "Usually panels nailed tight so they cannot slide, or a wall that was never flat. We find out which before recommending anything."
+  },
+  {
+   "q": "Can I pick any color?",
+   "a": "Any the maker offers in the profile you choose. We hold samples against your trim in daylight."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); M.G.L. c. 142A; our project records."
+}

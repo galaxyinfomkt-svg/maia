@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "fitchburg",
+ "meta": "Clapboard in Fitchburg, MA: choosing between wood, fiber-cement and vinyl lap on older houses, and how historic districts affect the choice.",
+ "answer": "Maia Construction lays clapboard on Fitchburg houses in primed wood, fiber-cement lap or vinyl, and repairs the corner boards, casings and water table before a single board goes up. Exposure is matched wherever a wall is only partly redone.",
+ "housesHeading": "Older houses and their lapped walls",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 836 buildings in Fitchburg, and of those with a recorded date, 493 come from the 1800s. Among styles, it counts 109 Greek Revival and 52 Federal. Houses of those periods were clad in lapped boards, and the width of the reveal and the way boards meet the corners are part of how they read from the street.",
+  "Clapboard names a profile, not a material. The same lapped look comes in primed pine or cedar, in fiber-cement lap and in vinyl clapboard. When a wall is only partly redone, the new exposure has to match the old or the join shows. On a whole wall, the courses are laid out so they meet the window heads evenly.",
+  "Trim is dealt with first. The corner boards, casings and water table are repaired before the boards go on, and wood boards are primed on the back. Old aluminum wrap over trim conceals rot, so we take it off instead of covering it again."
+ ],
+ "materialHeading": "Wood, lap or vinyl",
+ "material": [
+  "Wood gives the closest likeness to an original wall. Fiber-cement lap reads as painted wood without the rot. Vinyl clapboard keeps the lapped look under a different surface. We set the three beside each other in your written scope, for your wall and its trim."
+ ],
+ "permitHeading": "Historic districts",
+ "permit": "Fitchburg has one local historic district, Monument Park. Inside such a district, an exterior change visible from a public way can need a commission certificate before work starts. The city also has National Register districts at Academy Street, Crocker Field, Monument Park and Moran Square; a National Register listing alone does not restrict what an owner does with private money.",
+ "nearbyHeading": "The nearest clapboard-tagged job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our records tag one photographed job for clapboard work: a ranch in Woburn, 34 miles east, with new vinyl, replacement windows and curved PVC trim. A ranch is not a period house, so it cannot show how a Greek Revival wall would be handled."
+ },
+ "faqs": [
+  {
+   "q": "Is clapboard the same as wood siding?",
+   "a": "No. It describes a profile, and the boards can be wood, fiber cement or vinyl."
+  },
+  {
+   "q": "Can you swap just the damaged boards?",
+   "a": "Yes, when the exposure can be matched and the trim beneath is sound."
+  },
+  {
+   "q": "Do you cover old trim with metal?",
+   "a": "No. Trim is repaired first, because a wrap hides decay."
+  }
+ ],
+ "sources": "MACRIS inventory via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

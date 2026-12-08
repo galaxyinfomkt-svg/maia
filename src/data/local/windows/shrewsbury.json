@@ -1,0 +1,29 @@
+{
+ "service": "windows",
+ "city": "shrewsbury",
+ "meta": "Window replacement in Shrewsbury, MA: insert or full-frame, flashed and sealed opening by opening, plus the 2026 rebate facts for a SELCO town.",
+ "answer": "Maia Construction replaces windows in Shrewsbury homes one opening at a time, measuring each at three points and closing it before the next comes out. Every window gets its own written price. We are registered as Massachusetts Home Improvement Contractor HIC #204634 and hold a five-star average across 21 Google reviews.",
+ "housesHeading": "What Shrewsbury windows ask for",
+ "houses": [
+  "With 21 percent of the town built in the 1990s, plenty of houses still have their first double-pane units, and that generation is at the age when edge seals give out and the glass fogs between the panes. Where the frame and sill are sound, an insert replacement goes in and the interior casing stays put.",
+  "Where the sill has gone soft or the frame has racked out of square, an insert will not seat properly, so a full-frame replacement is quoted instead. Each new unit sits on a sill pan and is sealed with low-expansion foam, and bedroom windows are checked for escape size before anything is ordered.",
+  "About 31 percent of homes here were built before 1960, and some still run old double-hungs on cords and weights. Once the cords are cut, the empty weight pockets beside the frame are filled with insulation instead of being left as open cavities."
+ ],
+ "materialHeading": "Glass, fuel and brands",
+ "material": [
+  "Shrewsbury heats with a mix. Of 14,708 occupied homes, the Census counts 7,147 on utility gas, 3,459 on electricity and 3,425 on fuel oil. The fuel and the direction each wall faces guide the glass coating chosen for each elevation, and you see that choice in the written quote. Marvin and Pella are brands that appear in our job photos."
+ ],
+ "permitHeading": "Rebates, credit and permit",
+ "permit": "Electricity in town comes from Shrewsbury Electric and Cable Operations, a municipal light plant, so the electric side of Mass Save does not cover Shrewsbury; gas comes from Eversource, a Mass Save sponsor. For 2026, Mass Save lists $75 per window only where single-pane windows, first counted in a Home Energy Assessment, give way to ENERGY STAR Most Efficient units; check masssave.com for current terms. The federal credit covered work through December 31, 2025, so 2026 installs do not qualify. The town adopted the state stretch energy code in 2018, and we file the building permit.",
+ "nearbyHeading": "Window work in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest photographed window job is a ranch in Woburn, 31 miles northeast, where replacement windows and a new bay went in as part of a full exterior."
+ },
+ "faqs": [
+  {"q": "My windows are foggy between the panes. Must they go?", "a": "Fog inside a sealed unit means the seal has failed. The window still opens and closes, but it no longer insulates as built, and replacement is the fix."},
+  {"q": "Will a window be left open overnight?", "a": "No. Each opening is finished and closed before the next one is removed."},
+  {"q": "Will my interior trim be kept?", "a": "With an insert, yes: the inside casing and stool stay where they are. A full-frame job removes them, and they are reset or replaced."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Mass. DOER energy code adoption list; Google reviews; our project records."
+}

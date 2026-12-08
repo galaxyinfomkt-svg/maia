@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "dover",
+ "meta": "Door replacement in Dover, MA: front entries, patio sliders and storm doors, planned for 24 days a year that stay below freezing.",
+ "answer": "Maia Construction replaces entry doors, patio sliders and storm doors in Dover. Most door trouble starts at the opening, so we examine the sill and framing before choosing a unit. The estimate is written and free.",
+ "housesHeading": "Three nights below zero",
+ "houses": [
+  "Dover has about 24 days a year when it never gets above freezing and 3 nights at or below zero Fahrenheit. Those are the hours a door is tested: a worn seal admits a line of cold, and a patio slider's bottom track fills with ice and grit.",
+  "With 98% of Dover homes owner-occupied, a door is usually changed on the owner's say-so, but the opening it sits in deserves a second look. In a house that has settled over decades, a frame can lean, and a threshold can end up at the wrong height. A new leaf hung in a leaning frame will stick the same way the old one did.",
+  "We lift the sill first and put in a pan. The frame is secured through to the studs, with long screws at the hinges. The opening is not left open overnight."
+ ],
+ "materialHeading": "Fiberglass, steel and glass",
+ "material": [
+  "A fiberglass entry door keeps its shape and does not dent or rust. Insulated steel suits an entry under a roof. For the back, a sliding or French door gives light and access, and a storm door adds a second barrier at an exposed entry. Sidelights get full casing."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Replacing a door in the same opening may still need a permit, and Dover's building department decides. We file one when it applies.",
+ "nearbyHeading": "Door work in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door photographs were taken in Norfolk, 9 miles south of Dover: a patio slider and a fiberglass front door with sidelights, set, insulated and finished with full casing. It is not a Dover job."
+ },
+ "faqs": [
+  {
+   "q": "My door sticks in summer. What causes it?",
+   "a": "Humidity swells wood doors, but a frame out of square is just as likely. We look at the opening."
+  },
+  {
+   "q": "Can I keep my existing frame?",
+   "a": "If it is square and sound, yes. We check it first."
+  },
+  {
+   "q": "Can the storm door stay when the entry door changes?",
+   "a": "Often. We check that it still fits the new frame and swings clear of the new door."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; US Census ACS 2020-24 (B25003); our project records."
+}

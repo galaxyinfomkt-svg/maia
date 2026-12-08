@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "franklin",
+ "meta": "Cedar shingle siding in Franklin, MA: new walls, repairs and weaving on Craftsman and Queen Anne houses. Stainless nails, rainscreen, written estimate.",
+ "answer": "Maia Construction lays new cedar shingle walls and repairs old ones in Franklin, shingle by shingle. Stainless fasteners, a ventilated backing layer and offset joints keep the wall dry, and the estimate is free.",
+ "housesHeading": "Where shingle walls appear in Franklin",
+ "houses": [
+  "The state inventory records 26 Queen Anne houses and 21 Craftsman houses in Franklin, and 21 recorded buildings are dated before 1800. Shingle is part of the vocabulary of those styles, on whole walls, gables, bays and porch aprons. The oldest dated building in the inventory goes back to 1710, so a few walls here are very old indeed.",
+  "Cedar on an exposed wall wears in familiar ways. Shingles curl at the butt, split along the grain, and turn dark where water sits or moss settles on the north side. A wall that is simply grey is not failing, because that is how weathered cedar looks; it fails when the shingles are loose, split or soft.",
+  "On a Franklin house the job is more often repair than a whole new wall. A shingle that has split can be replaced, a patch of badly worn courses can be rebuilt, and the surrounding wall can stay as it is."
+ ],
+ "materialHeading": "Stainless nails and a rainscreen",
+ "material": [
+  "Both red and white cedar are used, either natural or pre-finished. Each shingle gets a pair of stainless or hot-dipped nails, and each joint sits well clear of the joint below it. A breathable layer or rainscreen behind lets the back of the shingle dry, and the lowest course stays above the ground. Fresh cedar looks pale against the old wall for a season or two before it settles toward silver. Mild steel nails would rust and run, so none are used."
+ ],
+ "permitHeading": "Permit questions",
+ "permit": "Replacing shingles like for like is generally treated as ordinary maintenance; building a new shingle wall or re-siding a whole house is a permit matter that goes through the town building department. Where the trim beside the shingles is pre-1978 paint, ask us for a written plan for lead-safe work.",
+ "nearbyHeading": "A shingle job we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "In Reading, 34 miles northeast of Franklin, hand-laid western red cedar covers the walls of a gambrel-roofed addition, finished with new white corner boards and trim. It is the nearest cedar job we photographed."
+ },
+ "faqs": [
+  {
+   "q": "Can I replace just a few shingles?",
+   "a": "Yes. The course above is lifted, the new shingle slides in, and a fastener goes where the next course covers it."
+  },
+  {
+   "q": "Does cedar last in New England weather?",
+   "a": "It does when air can reach the back and the bottom edge stays off the soil. A dry cedar wall can last for decades."
+  },
+  {
+   "q": "Do I need to stain it?",
+   "a": "No. Left alone, cedar greys; a finish keeps the warm colour longer."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; our project records."
+}

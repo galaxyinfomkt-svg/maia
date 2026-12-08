@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "stow",
+ "meta": "Entry doors, patio sliders and storm doors in Stow, MA: sill pans, flashed openings, fiberglass or insulated steel. Free written estimate.",
+ "answer": "Stow homeowners can have us replace an entry door, a patio slider, French doors or a storm door. Before ordering, we look at what the door sits in, because a door that rubs or lets in drafts is usually pointing at the sill, the threshold or the framing. Estimates are free and written.",
+ "housesHeading": "Doors in a town of mixed housing",
+ "houses": [
+  "The Census lists 2,820 homes in Stow. Of these, 2,248 are detached, and 80% are single-family. The remainder sit in attached houses, two-family buildings, buildings of three or four units, and 265 homes in buildings with five or more. On a detached house the front door is yours to choose; in a shared building, the first question is who owns the opening.",
+  "At a failing door we usually find a tired opening more often than a worn-out slab. The pan under the sill may have been left out, the frame may have shifted and no longer sit square, or the threshold may be set too high or too low. A new slab dropped into that opening repeats the fault.",
+  "The order of work matters. A pan goes under the threshold, the frame is anchored into the structure, and long screws pass through the hinge side. At the end of the visit the opening is shut tight."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders and storm doors",
+ "material": [
+  "Fiberglass is the pick for a door that must keep its shape: it is hard to dent and cannot rust. A steel unit with insulation inside suits a covered entry. Patio doors come as sliders or in French pairs, and a storm door goes over an entry that sees weather. Every unit is set, insulated and cased to match."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "The building department in Stow rules on whether a door swap needs a permit. If the new door means a different opening size, we raise it with the department before ordering. A house from before 1978 may carry old paint on its casing and threshold, and removing it triggers the federal lead-safe rules, so request the handling plan in writing.",
+ "nearbyHeading": "Door work we have photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Norfolk, 24 miles away, is where we photographed our door work: a sliding patio door in place of the old one, and a fiberglass entry door framed by sidelights. Both were insulated and cased. Neither is a Stow address."
+ },
+ "faqs": [
+  {
+   "q": "What makes an entry door drag?",
+   "a": "Often the frame has dropped or the sill has swollen. The opening is examined before a new door is suggested."
+  },
+  {
+   "q": "Can a storm door go over an existing entry?",
+   "a": "Yes. Storm doors are among the products we fit."
+  },
+  {
+   "q": "Who decides on a shared entry in a multi-unit building?",
+   "a": "The owner of the opening, which in a building with several homes may not be the resident. We confirm that before quoting."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); EPA RRP rule; our project records."
+}

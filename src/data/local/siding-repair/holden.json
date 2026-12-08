@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "holden",
+ "meta": "Siding repair in Holden, MA: cracked, loose or storm-torn vinyl, wood, cedar and fiber cement, with weathered panels moved so the patch blends in.",
+ "answer": "Maia Construction repairs cracked, loose and storm-damaged siding in Holden on vinyl, wood, cedar and fiber cement. Before a new piece goes in, we trace why the old one failed, since a stain or a leak often starts at flashing a few feet away from the visible damage.",
+ "housesHeading": "Cold that cracks, thaw that loosens",
+ "houses": [
+  "Holden's winters are hard on brittle siding. NOAA's 1991-2020 averages for the town centre show 131 frost nights a year, ranging from 111 to 153, and 42 days when the air stays below freezing from morning to night. On about 4 nights a year it reaches zero Fahrenheit or lower. Aged vinyl loses its give at those temperatures, so a ladder knocked against it or a slab of ice off the eave can split it outright.",
+  "Repeated thawing is the quieter problem. Meltwater runs down the wall by day and refreezes in the laps overnight, pushing a loose course a little further out with each cycle. On painted wood, that same water soaks the end grain at butt joints and corners, which is where peeling and soft spots tend to begin.",
+  "Wind damage spreads past the obvious hole. A course that unlocks lets the next gust lift the rows above it, so after a storm the whole elevation is checked for panels that have pulled free of their lock without falling yet."
+ ],
+ "materialHeading": "Making the repair disappear",
+ "material": [
+  "Matching is the hard part of any repair. Faded vinyl will not match fresh stock from the same line, and many older profiles are discontinued. The practical answer is to borrow weathered panels from a hidden wall, such as behind a deck or a shed, use them where the repair shows, and fit the new panels where nobody compares them. Painted wood or fiber cement can be matched with paint, though a fresh board still stands out until the wall is repainted."
+ ],
+ "permitHeading": "Permits and insurance records",
+ "permit": "Small ordinary repairs are often exempt from a building permit, and the town's building department makes the call on anything larger. For storm or impact damage, each stage is photographed so you have a record to send your insurer. When the damage covers several walls or the sheathing behind it is soft, we tell you plainly that replacement is the better spend.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A panel cracked in the cold. Can it wait until spring?", "a": "A single crack can usually wait if no water reaches the wall. Tape it from the ground if you can do so safely. A gap that lets snowmelt run behind the siding should be closed sooner."},
+  {"q": "Why does a repair look darker than the rest of the wall?", "a": "The new vinyl has not faded yet. Ask for panels to be swapped in from a hidden wall so the patch on the front is weathered material."},
+  {"q": "Can you fix only the side the storm hit?", "a": "Yes. The repair stays on the damaged elevation and is photographed for your claim. Unlocked courses found on the walls next to it are noted separately."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; 780 CMR."
+}

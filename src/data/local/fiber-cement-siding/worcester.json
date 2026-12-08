@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "worcester",
+ "meta": "James Hardie fiber cement siding in Worcester, MA: what an older wall needs before the boards go up, and when the cost makes sense. Free written estimate.",
+ "answer": "We install James Hardie fiber cement lap, panel and shingle siding in Worcester, a 23-minute drive from our Charlton shop when the roads are clear. Fiber cement gives an old Worcester house the look of fresh painted clapboard on a board that does not rot or burn, and it asks more of the wall behind it than vinyl does.",
+ "housesHeading": "Old walls and heavy boards",
+ "houses": [
+  "Fiber cement is rigid. Hang it on a wall that bows and the low sun of a winter afternoon will show every dip. That matters in Worcester, where the Census dates 59% of homes to before 1960. Walls that age were sheathed in boards, not plywood, and they have had more than sixty years to move. So the first job after tear-off is a straightedge, and the estimate carries a line for furring or re-sheathing the sections that need it.",
+  "Weight is the second thing. A fiber cement board is far heavier than a vinyl panel, and on a three-storey wall every board is carried up the staging by hand.",
+  "Water is the third. Worcester's centre averages 48 inches of precipitation a year, and the record from 1991 to 2020 shows anywhere from 115 to 162 nights of frost. A board that soaks up water at an unsealed cut and then freezes will shed its paint from that edge. We seal every cut, flash behind every butt joint, and hold the boards clear of roofs, decks and the ground by the distance James Hardie specifies."
+ ],
+ "materialHeading": "When fiber cement is the right spend in Worcester",
+ "material": [
+  "The median owner-occupied home in Worcester is valued at $374,400 (Census), and fiber cement costs more than vinyl on the same wall. It is easiest to justify where the street side of the house carries detail worth showing: a Queen Anne gable, a Colonial Revival front. One option is fiber cement on the front with vinyl on the sides and rear."
+ ],
+ "permitHeading": "Before work starts",
+ "permit": "The building permit is filed with the city's Inspectional Services Department through its online portal. If the house is in a local historic district, ask the commission about material before you choose one. It decides, not us.",
+ "nearbyHeading": "Our nearest fiber cement job",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The closest one we have photographed is 14 miles northeast in Marlborough: a new carriage house clad in HardiePlank so it would match the main house for years without repainting. We have no photographed fiber cement job inside Worcester yet."
+ },
+ "faqs": [
+  {"q": "Can fiber cement go on a three-decker?", "a": "Yes. Expect more staging time than vinyl, and expect us to check the porches and bays first: boards must not sit against a porch roof or deck."},
+  {"q": "Will the manufacturer's warranty apply to my house?", "a": "Only if the boards are installed to James Hardie's written instructions. Ask any installer, including us, to show you the clearance and joint-flashing details in the estimate before you sign."},
+  {"q": "Does fiber cement need painting?", "a": "Eventually. It holds paint far longer than wood because the board does not swell and shrink the way wood does. Factory finish carries its own finish warranty from the manufacturer."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25077); NOAA RCC-ACIS, 1991-2020; James Hardie installation requirements; our project records."
+}

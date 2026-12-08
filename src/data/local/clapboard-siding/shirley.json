@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "shirley",
+ "meta": "Clapboard siding in Shirley, MA: restoring or replacing it on 1800s houses in wood, fiber cement or vinyl, trim repaired first. Free written estimate.",
+ "answer": "Maia Construction restores and replaces clapboard on the older houses of Shirley. The board can be primed wood, fiber cement lap or vinyl, and the corner boards and casings are mended first, so the new courses sit true against them.",
+ "housesHeading": "The old village houses set the profile",
+ "houses": [
+  "The Massachusetts Historical Commission inventory records 411 buildings in Shirley. Of those, 223 are dated to the 1800s, 39 to before 1800 and 101 to the first half of the twentieth century, and the oldest is from 1720. Clapboard is the wall these houses were built with.",
+  "The recorded styles tell you what the boards have to do. Greek Revival is the most common with 57 entries, then Colonial Revival with 49, and Italianate and Federal with 44 each. All of them rely on a tight reveal to the weather, plain corner boards and casings, and courses that land evenly at the window heads. Get the reveal wrong and a street can read it from across the road.",
+  "The word names a shape, not a substance. On an old wall the trim is dealt with first: the corner boards, casings and water table are repaired or renewed before a course is hung. Metal wrap laid over tired trim looks tidy and hides what the water is doing behind it."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar comes closest to an old wall, if the backs are primed too and the lowest course stays off the soil. Fiber cement lap will not rot. Vinyl clapboard never needs painting. When only part of a wall is renewed, the reveal copies the boards next to it."
+ ],
+ "permitHeading": "Historic districts and the permit",
+ "permit": "Shirley has a local historic district, the Shirley Center Local Historic District. Inside a local historic district, a change to the exterior that is visible from a public way can need a certificate from the commission before work starts. The Shirley Center Historic District, Shirley Shaker Village and the Shirley Village Historic District are on the National Register, but a listing by itself does not restrict what a private owner does with private money.",
+ "nearbyHeading": "Nearest clapboard-profile work",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest job of ours tagged for clapboard-profile work is in Woburn, 26 miles east: a ranch with new vinyl siding and a curved PVC trim piece cut on site. A ranch is not a period house, so the job shows our trim work and nothing about an 1800s wall."
+ },
+ "faqs": [
+  {
+   "q": "Can only the damaged boards be replaced?",
+   "a": "Yes, provided the new board copies the reveal and profile around it. Cut ends of wood are primed first."
+  },
+  {
+   "q": "Why start with the trim?",
+   "a": "Rot in a corner board will keep spreading beneath the new boards."
+  },
+  {
+   "q": "Does clapboard have to be painted?",
+   "a": "Primed wood and primed fiber cement need paint. Factory-finished fiber cement and vinyl clapboard arrive coloured."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

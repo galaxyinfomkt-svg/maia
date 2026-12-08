@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "medfield",
+ "meta": "Fiber cement siding in Medfield, MA: James Hardie lap boards on flat walls, gapped, flashed and sealed. Free written estimate from our own crew.",
+ "answer": "Maia Construction hangs fiber cement lap siding on Medfield houses, including James Hardie boards. Cutting is done with dust control, the boards are held off roofs and soil, and every joint is flashed. Our own crew does the work, and the estimate is free.",
+ "housesHeading": "A board for the long hold",
+ "houses": [
+  "The Census puts Medfield's median home value at $911,100, and that figure is the case for fiber cement. On a house at that value the siding is a decision for decades, and a board that does not rot, will not burn and keeps its paint is easy to defend. It is a heavier product than vinyl, and the installation has to be right for the board to last.",
+  "Medfield also has newer walls. The Census puts 10% of homes in the 1990s and 9% in the 2000s, and framing from those years is typically flat and square. That suits fiber cement, which shows every dip in a wall when low sun rakes across it. We sight the wall for plane before any board goes up and fix what is out, because long lines of lap siding cannot hide a bow.",
+  "Clearances are where installation goes wrong. The board stays off roofs, decks and the ground so it cannot wick water, and every cut edge is sealed because a raw edge is where moisture enters. Dust control is part of the cutting, so none of it ends up in your beds or lungs."
+ ],
+ "materialHeading": "Primed or factory-finished",
+ "material": [
+  "Boards arrive primed, to be painted on site, or factory-finished in the ColorPlus line, cured under controlled conditions so the wall needs one coat fewer. Our evidence for the brand is local: we installed James Hardie HardiePlank on a carriage house in Marlborough. Every butt joint is gapped and flashed behind, and boards are blind-nailed wherever the profile allows. The manufacturer's warranty depends on installing to its specification, and that is how we hang it."
+ ],
+ "permitHeading": "Permit and energy code",
+ "permit": "Re-siding with any material calls for a building permit, which we file with Medfield's building department as the contractor. The town is on the state's stretch energy code, adopted in 2017, so ask the department what it expects of an exterior wall once it is opened up.",
+ "nearbyHeading": "Fiber cement we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 17 miles northwest of Medfield, HardiePlank went onto a new carriage house. It is an outbuilding and not a main house, which makes it a plain view of the board and its finish."
+ },
+ "faqs": [
+  {"q": "How heavy is it next to vinyl?", "a": "Noticeably heavier. It needs a sound wall behind it and more hands to hang, so we check the wall before we order."},
+  {"q": "Why seal the cut ends?", "a": "A cut end is bare. Sealing it keeps water from soaking into the board."},
+  {"q": "Does it need repainting?", "a": "A primed board gets painted after it is hung. ColorPlus arrives finished, and like any painted wall it will eventually want a fresh coat."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25077); Mass. DOER stretch code list (2026-11-03); James Hardie job record, Marlborough; our project records."
+}

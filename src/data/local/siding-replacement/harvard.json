@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "harvard",
+ "meta": "Siding replacement in Harvard, MA: houses from the 1970s and 1980s with their first siding, tear-off to sheathing, and the asbestos rule.",
+ "answer": "Maia Construction replaces siding in Harvard by removing every layer to the sheathing, fixing what is behind, and then wrapping and flashing the wall again. Hidden damage is billed at a rate agreed in the written scope.",
+ "housesHeading": "First siding, now at the end of its life",
+ "houses": [
+  "A typical Harvard home was built in 1975, says the Census. Roughly one home in six dates from each of the 1960s, 1970s and 1980s, and 59% were built before 1980. A house from those decades can still be in its original cladding: vinyl gone brittle, wood that will not hold paint, or aluminum.",
+  "The important question is what sits behind it. We strip to bare sheathing before treating any number as final. Rot found in sheathing, sills or band joists is photographed and charged at the rate fixed in your scope, so that rate is settled before the wall is opened.",
+  "The 16% of homes built before 1940 are a separate case. Their walls can hold earlier siding under the latest, sometimes in two layers. Putting a new skin over the old is rarely sound, because it buries the wall's condition and stacks seams on seams."
+ ],
+ "materialHeading": "What goes back on",
+ "material": [
+  "With the wall bare, any finish can follow: vinyl, fiber cement, cedar shingle or clapboard. Preparation is common to all, with new drainable wrap, flashing at openings, and kick-out flashing where a roofline ends at a wall. Each material has its own page. What changes from one to the next is the face of the wall, and the order in which the new layers go up stays the same."
+ ],
+ "permitHeading": "Permit and asbestos",
+ "permit": "We file the building permit for a full replacement. Mid-century houses can hide asbestos-cement shingles under later siding, and MassDEP regulates its removal and disposal under 310 CMR 7.15. If you suspect that material, say so before work begins.",
+ "nearbyHeading": "A full replacement with photographs",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "The nearest full replacement we have photographed is in Framingham, 17 miles southeast: a Cape-style home re-sided in navy vinyl."
+ },
+ "faqs": [
+  {
+   "q": "Is the old siding left on?",
+   "a": "No. Covering is rarely recommended, so it comes off, and the sheathing underneath gets inspected before anything new is hung."
+  },
+  {
+   "q": "What if the boards behind are rotten?",
+   "a": "Each repair is photographed and billed at the rate written in your scope."
+  },
+  {
+   "q": "Is a 1970s house too young for replacement?",
+   "a": "Not when the first siding has gone brittle or will not hold paint. Condition counts more than the calendar."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; our service notes and project records."
+}

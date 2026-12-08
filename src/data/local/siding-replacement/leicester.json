@@ -1,0 +1,30 @@
+{
+ "service": "siding-replacement",
+ "city": "leicester",
+ "meta": "Siding replacement in Leicester, MA: full tear-off to the sheathing, hidden layers and rot dealt with in writing. Maia Construction, free estimate.",
+ "answer": "Maia Construction strips and replaces siding on Leicester houses, taking every layer down to the sheathing so the wall can be inspected and repaired before anything new goes on. The age of a house tells us what we may uncover.",
+ "housesHeading": "What each building period hides",
+ "houses": [
+  "Census figures spread the town's 4,296 homes unevenly across the decades. 26% were built before 1940, 17% in the 1950s and 14% in the 1970s, with smaller shares in between and a later group of 12% from the 2000s. Each period raises its own question at tear-off.",
+  "On the pre-1940 houses the original wall is wood, and it may have been covered more than once. Old siding is often fastened over earlier siding, sometimes two layers deep. Paint on those early layers comes under the federal lead-safe rules that apply to any home built before 1978. Ask your contractor in writing how that paint will be handled.",
+  "Mid-century houses are where asbestos-cement shingles turn up, either as the visible siding or hidden under later vinyl or aluminum. Their removal and disposal are regulated by MassDEP. On a 1970s house the first siding may only now be reaching the end of its life: aluminum that has lost its finish, or painted wood that no longer holds paint.",
+  "Once the wall is bare we repair sheathing, sills and band joists where they are soft, photograph each spot and charge it at the rate agreed in the written scope."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "A tear-off is the one moment when the material is a free choice, because nothing old constrains it. Vinyl, fiber cement, wood clapboard and cedar shingle all go over the same repaired and wrapped wall. What we rarely recommend is laying new siding over the old, which hides the very sheathing the job was meant to expose."
+ ],
+ "permitHeading": "Permit and deposit rules",
+ "permit": "A full tear-off and re-side is permit work, and we file with Leicester's building department. The written contract Massachusetts requires for jobs over $1,000 caps the deposit at one-third of the price, or at the cost of special-order materials if that is higher.",
+ "nearbyHeading": "A change of material in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "On a Dutch Colonial in Worcester, 6 miles east of Leicester, worn cedar shingles came off and blue-grey vinyl went on, and the front porch was rebuilt during the same job."
+ },
+ "faqs": [
+  {"q": "How can I know what is under my siding before work starts?", "a": "Often you cannot know for certain. We compare the wall thickness at windows and doors and write the scope so that anything hidden is charged at an agreed rate."},
+  {"q": "Is it time to replace, or can I keep patching?", "a": "Vinyl that cracks at a touch, aluminum with its finish gone and wood that will not hold paint are all at the end of their service. Damage confined to one wall of otherwise sound siding is a repair."},
+  {"q": "Does a newer Leicester house ever need a tear-off?", "a": "It can. Siding from the 2000s is old enough by now for installation mistakes to show, such as buckled courses or stains below a window."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA Renovation, Repair and Painting Rule; 310 CMR 7.15; M.G.L. c. 142A; our project records."
+}

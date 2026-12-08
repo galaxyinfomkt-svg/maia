@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "paxton",
+ "meta": "Cedar shingle siding in Paxton, MA: red or white cedar coursed by hand over a wall that can dry, plus weave-in repairs to existing shingle walls.",
+ "answer": "Maia Construction installs and repairs cedar shingle walls in Paxton, in red or white cedar, coursed by hand. On this hill the question for cedar is how fast a wall dries after rain and snow, so every wall we shingle has a drainage layer behind it.",
+ "housesHeading": "Cedar on a wet inland hill",
+ "houses": [
+  "Paxton is 50 miles from the coast, so salt air is absent here. Water is the issue instead. The climate record shows about 50 inches of precipitation a year at the town center, and part of it arrives as snow that lies against walls and on the shrubs beside them. A shingle that gets wet and then dries out ages well. One that stays damp on its back face cups, darkens and in time goes soft at the butt.",
+  "So the wall is built to breathe. Under the shingles goes a rainscreen mat or a breathable underlayment, which leaves an air path for the backs to dry. The first course stays clear of the ground and of any step or deck. Joints in each course are offset at least an inch and a half from the joints beneath, so no seam lines up to funnel water inward.",
+  "Fasteners count as much. Each shingle takes two nails, stainless or hot-dipped galvanized, placed where the following course covers them. Plain steel rusts and streaks the wall."
+ ],
+ "materialHeading": "Red cedar, white cedar and the gray to come",
+ "material": [
+  "Red cedar starts out a warm honey color and white cedar is paler. Left bare, cedar turns silver-gray, and a shaded wall under trees can change more slowly and less evenly than a sunny one. For a repair, expect new cedar to look lighter than its neighbors for a season or two before it blends in."
+ ],
+ "permitHeading": "Permit and the historic district",
+ "permit": "Shingling a whole wall or a whole house is work to plan a permit for, and the town's building department decides. Swapping cedar for a different material, or the reverse, on a house inside Paxton's local historic district can need the district commission's certificate when the wall can be seen from a public way.",
+ "nearbyHeading": "Our cedar job is in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar work is a long way off: Reading, 44 miles east of Paxton. A gambrel-roofed addition there was shingled by hand in western red cedar. It is a new wall on an addition, so it does not show a weave-in repair."
+ },
+ "faqs": [
+  {"q": "Some shingles on my south wall have curled. Do they all have to go?", "a": "Often not. Curled or split shingles can be pulled singly and new ones slipped in under the course above. If the curling covers the whole wall, trapped moisture behind it is the likelier cause."},
+  {"q": "Will snow piled against the wall hurt cedar?", "a": "A drift that sits for weeks keeps the bottom courses wet. Holding the first course off the ground helps, and so does shoveling the pile back from the wall when you clear a path."},
+  {"q": "Red or white cedar: which should I pick?", "a": "Both are used on walls. Red is darker when new, white is lighter, and both weather toward gray."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; M.G.L. c. 40C; MACRIS via MassGIS; our project records."
+}

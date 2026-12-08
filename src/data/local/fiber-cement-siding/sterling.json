@@ -1,0 +1,38 @@
+{
+ "meta": "Fiber-cement siding in Sterling, MA: HardiePlank installed to spec on houses with a median value of $498,800. Free written estimate.",
+ "answer": "Maia Construction installs fiber-cement siding in Sterling with dust control, clearances from roofs and grade, and flashing behind every joint. It is heavier than vinyl and holds paint.",
+ "housesHeading": "A board for houses worth protecting",
+ "houses": [
+  "The Census puts the median home value in Sterling at $498,800. At that price, the exterior is a large part of what an owner is protecting, and many want a wall that reads as painted wood but will not rot. That is the case for fiber cement, and it is also the reason the installation details matter more than the product name.",
+  "The board is heavy, so we ask first what the wall behind it is made of and whether it is flat. Low afternoon sun rakes across a wall and shows every dip, which is why we hold a straightedge to the sheathing before the first board goes up. Rigid boards cannot follow a wavy wall.",
+  "The 2010s account for 7% of the town's stock and the 2020s for 2%. Their walls tend to be straight, and they are the easiest place to start. On a house from the 1980s or earlier, a straightedge check tells us whether shimming is needed first."
+ ],
+ "materialHeading": "How the board is installed",
+ "material": [
+  "We keep every board clear of roof shingles, deck surfaces and the ground, with a gap at each butt joint that is flashed behind. Cut edges get sealed, because that is where moisture finds a way in, and we cut outside with dust control instead of in the driveway. Where the profile allows, boards are blind-nailed so no fastener head shows. You choose between a factory-applied color finish and primed boards that a painter finishes after the install. The maker's warranty depends on following its instructions, which is why we build to them."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Plan on a building permit for a siding job. The decision is Sterling's building department's to make, and we file the application as your contractor, with our HIC registration number on it. Houses built before 1978 are covered by the federal lead-safe rules whenever painted surfaces are disturbed, so ask us in writing how that part will be handled.",
+ "nearbyHeading": "Fiber cement you can look at",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The photographed job is a Marlborough carriage house, 12 miles southeast, with James Hardie HardiePlank. It shows the board and finish, not a Sterling house."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement a good fit for a house in the $498,800 range?",
+   "a": "It is a common choice when the owner wants painted-wood looks without the rot. It costs more to install than vinyl and weighs more, so we confirm the wall can carry it before quoting."
+  },
+  {
+   "q": "Do I have to repaint it?",
+   "a": "Eventually, yes. A factory color finish defers that job but does not remove it, and primed boards are painted once after install."
+  },
+  {
+   "q": "Can fiber cement go next to my existing vinyl?",
+   "a": "On a different wall, yes. Mixing materials on one wall rarely looks right, and we say so when we see it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); our project records; James Hardie evidenced on our Marlborough job.",
+ "service": "fiber-cement-siding",
+ "city": "sterling"
+}

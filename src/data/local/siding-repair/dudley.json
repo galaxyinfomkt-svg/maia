@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "dudley",
+ "meta": "Siding repair in Dudley, MA: cracked, loose or missing panels, leaks and storm damage traced to the cause. Our shop is 7 road miles up Route 31.",
+ "answer": "Maia Construction repairs vinyl, wood, cedar and fiber-cement siding in Dudley, 7 road miles south of our Charlton shop. We trace a crack, a loose course or a stain to its cause first, then fix both. Call (508) 859-9880 for a free written estimate.",
+ "housesHeading": "Cold-weather damage and where it shows",
+ "houses": [
+  "Dudley averages 141 frost nights a year in the thirty-year climate record, with as few as 118 and as many as 156. On 32 days the temperature stays below freezing from morning to night, and about 6 nights a year reach zero or lower. Aged vinyl is brittle in deep cold, so a ladder leaned on it, a stray ball or ice dropping from a gutter can snap a panel clean across.",
+  "Freeze and thaw work on painted materials in another way. Water enters an unsealed end or a hairline gap by day, freezes after dark and opens the gap a little further. With well over a hundred such nights in a typical year, a small paint failure on a wood board or a missing bead of sealant at a fiber-cement joint does not stay small. Swollen board ends and nails backing out are the signs.",
+  "A stain on an inside wall is the symptom that misleads people. The wet spot is often several feet from the place water gets in, because it travels along framing before it shows. The source is frequently a failed flashing above a window or at a roof-to-wall joint, and new siding in front of the stain fixes nothing until that is put right."
+ ],
+ "materialHeading": "Matching what is already there",
+ "material": [
+  "Weathered siding does not match new stock, and older vinyl profiles are often discontinued. Where a repair sits in plain view, the usual answer is to borrow matching panels from a hidden elevation and install the new ones there. Painted wood and fiber cement are matched by profile and exposure, then painted."
+ ],
+ "permitHeading": "Permits and insurance claims",
+ "permit": "Small ordinary repairs can be exempt from a building permit. The town's building department decides where the line falls. For storm damage we document the work in photographs you can pass to your insurer. On a house built before 1978, a repair that disturbs painted siding comes under the federal lead-safe rule, so ask in writing how the paint will be handled.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A panel cracked in January. Does it have to wait until spring?", "a": "No. A cracked or missing panel leaves the wrap behind it exposed, and it is better closed soon. Vinyl can be replaced in winter with careful handling."},
+  {"q": "Can you find a match for vinyl that is no longer made?", "a": "Often not. Then original panels are moved from a side nobody sees to the damaged spot, and the nearest new profile takes their place."},
+  {"q": "How do I know a repair is enough?", "a": "If the damage has one cause and the wall around it is sound, a repair is the right spend. If rot has spread into the sheathing or the same fault shows on several sides, we will say plainly that replacement makes more sense."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid at the town center), 1991-2020 averages; EPA Renovation, Repair and Painting Rule. Building department not named: the town's website could not be opened on 2026-12-08."
+}
