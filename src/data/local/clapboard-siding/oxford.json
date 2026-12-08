@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "oxford",
+ "meta": "Clapboard siding in Oxford, MA: wood, fiber cement or vinyl lap for Greek Revival and Federal houses, with exposure and trim matched. HIC #204634.",
+ "answer": "In Oxford, Maia Construction hangs new clapboard and patches old, working in primed wood, in fiber cement lap or in a vinyl clapboard panel. Where a house already wears clapboard, the exposure is copied, and the corner boards, casings and water table are repaired ahead of the first new board.",
+ "housesHeading": "Clapboard on Oxford's oldest streets",
+ "houses": [
+  "Oxford's older buildings are well documented. The Massachusetts Historical Commission inventory lists 258 entries in town: 22 dated before 1800, the earliest to 1713, and 193 from the 1800s. Greek Revival accounts for 73 of them and Federal for 32. Both styles were designed around narrow painted clapboard.",
+  "Clapboard is a profile, and the number that defines it is the exposure, the height of board left showing in each course. Early houses often have a tight exposure, and it can be graduated so the courses widen as they climb. A patch laid at a wider spacing stands out from the street. On a partial wall the old spacing is measured and copied, and the courses are laid out to land evenly on the window heads.",
+  "The trim frames the clapboard and often decides how long it lasts. Boards butt into corner boards and casings, and if those are rotten, or wrapped in aluminum that conceals rot, new clapboards end up nailed to a failing edge. The trim is put right first."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in one profile",
+ "material": [
+  "Primed pine or cedar is the like-for-like choice and the easiest to weave into an old wall; each board is primed on the back as well as the face before it is hung. Fiber cement lap gives a similar shadow line with less repainting and suits a whole elevation better than a patch. Vinyl clapboard is the low-upkeep route for a house whose original trim has already gone."
+ ],
+ "permitHeading": "What the historic listings mean for your siding",
+ "permit": "The Oxford Main Street Historic District is on the National Register. That listing places no limit, by itself, on what an owner does to a private house with private money. Review power belongs to local historic districts, and the state data we work from records none in Oxford; the town can confirm that for your address. We file the building permit.",
+ "nearbyHeading": "A clapboard-profile job to look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed example is 44 miles northeast in Woburn, and it is vinyl in a clapboard profile on a ranch, not wood on an antique house. What it does show is trim made to suit: a curved PVC casing cut on site for an arched window."
+ },
+ "faqs": [
+  {
+   "q": "A few boards are split. Does the whole wall need redoing?",
+   "a": "No. Individual boards come out and replacements go in at matching spacing. Fresh paint on a handful of boards will show until the wall is repainted."
+  },
+  {
+   "q": "My clapboards will not hold paint. Why?",
+   "a": "Moisture is often coming from behind: boards that were never back-primed, a damp wall cavity, or trim that leaks at its ends. Another coat will not cure it."
+  },
+  {
+   "q": "Does being on the state inventory limit my siding choices?",
+   "a": "The inventory is a record, not a regulation. It is still a good reason to keep the original profile and exposure."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; M.G.L. c. 40C; our project records."
+}

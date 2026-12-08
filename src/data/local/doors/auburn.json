@@ -1,0 +1,41 @@
+{
+ "service": "doors",
+ "city": "auburn",
+ "meta": "Door installation in Auburn, MA: entry, patio and storm doors for single-family and two- to four-family houses, set on a flashed, level sill.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Auburn, from a shop 8 miles to the southwest in Charlton. We correct the opening first, then set the unit on a sill pan and fasten it through to the framing. The estimate is free and in writing.",
+ "housesHeading": "A town with more than one kind of front door",
+ "houses": [
+  "Auburn is mainly single-family, but the Census also counts 238 homes in two-unit buildings, 409 in buildings of three or four units, and 300 attached houses that share a side wall. That makes 647 households in two- to four-family buildings, 11% of the town. Each such building has several exterior doors doing different work, and they wear at different rates. The rear door that sees the trash and the dog every day is often the first to fail.",
+  "A door that drags or shows daylight past the weatherstrip is usually reporting on the opening and not on the slab. The jamb has gone out of square, or water got under an unflashed sill and the threshold dropped. Hanging a new slab in that frame only postpones the problem, so the old unit comes out to the rough opening and the sill is repaired and leveled.",
+  "Winter finds whatever is left. Auburn averages 33 days a year that stay below freezing and about 6 nights at zero or colder, and on those nights a worn sweep shows as frost along the inside edge of the sill. ProVia is a storm door brand we have installed."
+ ],
+ "materialHeading": "Fiberglass, steel and glass",
+ "material": [
+  "Fiberglass suits an entry that faces the weather: it keeps its shape and does not dent or rust. Insulated steel suits an entry under a porch roof. At the back, a slider saves floor space and a French door gives a wider clear opening."
+ ],
+ "permitHeading": "Permits, lead paint and rented units",
+ "permit": "Auburn's building department decides when a door needs a permit. A same-size swap is commonly treated as ordinary repair; widening an opening or cutting a new one is structural. In a house built before 1978, cutting out an old painted frame comes under the federal lead-safe rule. For a rented unit, tell us who holds the keys, because an opening is never left unsecured overnight.",
+ "nearbyHeading": "Door work in our photographs",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door photographs come from Norfolk, 27 miles east of Auburn: a sliding patio door, and a fiberglass entry door with sidelights, both finished with full casing. It is a single-family house, with no multi-family entry to show."
+ },
+ "faqs": [
+  {
+   "q": "I own a two-family. Can both units get the same door?",
+   "a": "Yes, and doing them together keeps hardware and finish in agreement. Each opening is still measured separately, because two doors in one building are seldom the same size after decades of settling."
+  },
+  {
+   "q": "Why is there ice on the inside of my threshold?",
+   "a": "Warm indoor air is reaching cold metal. The usual causes are a flattened sweep, a threshold with no thermal break, or a gap under the sill."
+  },
+  {
+   "q": "Can a slider replace a hinged patio door?",
+   "a": "Usually, if the header spans the width. We measure the rough opening first."
+  }
+ ],
+ "derived": {
+  "647": "238+409"
+ },
+ "sources": "US Census ACS 2020-24 (B25024); NOAA RCC-ACIS, 1991-2020 averages; EPA Renovation, Repair and Painting Rule; Google review, July 2026 (ProVia storm door); our project records. Building department not named: the town's website refused the connection on 2026-12-08."
+}

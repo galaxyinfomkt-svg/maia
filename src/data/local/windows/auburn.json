@@ -1,0 +1,35 @@
+{
+ "service": "windows",
+ "city": "auburn",
+ "meta": "Window replacement in Auburn, MA: insert or full-frame units for oil- and electric-heated homes, fogged double-pane glass, and the 2026 rebate rules.",
+ "answer": "Maia Construction replaces windows in Auburn homes, as inserts where the old frame and sill are sound and as full-frame units where they are not. Each opening is measured by itself and each unit sits on a sill pan. We are registered in Massachusetts as HIC #204634, and written estimates are free.",
+ "housesHeading": "What the oil tank has to do with your windows",
+ "houses": [
+  "Auburn heats with oil. Of 6,829 occupied homes, the Census counts 3,805 on fuel oil, 1,160 on electricity and 1,124 on utility gas. Delivered fuel and electric heat are usually the costlier means of making up what escapes through glass and around a frame, so tighter windows can earn their cost back sooner here than in a gas-heated house.",
+  "With a typical build year of 1963, many Auburn windows are likely on their second generation: original wood sashes were often traded for double-pane units in the 1980s or 1990s, and double-pane glass of that era fogs between the panes once its edge seal fails. A fogged unit will not clear. When the frame around it is square and the sill is hard, an insert replacement fits inside the old frame and the interior trim stays as it is.",
+  "Houses that kept their first sashes have a hollow weight pocket on either side of the frame. Once the cords and weights are out, those pockets are packed with insulation. An opening whose sill takes a screwdriver is quoted as full-frame."
+ ],
+ "materialHeading": "Glass by compass point",
+ "material": [
+  "The glass coating is chosen wall by wall. A south wall can use a coating that admits winter sun; north and west walls want the lowest heat loss on offer, and in an electric-heated home a triple-pane unit on those sides can be worth the extra. Bedrooms get an egress check before anything is ordered."
+ ],
+ "permitHeading": "Mass Save, the tax credit and the permit",
+ "permit": "National Grid supplies Auburn's electricity and Eversource its gas mains, and both sponsor Mass Save. The 2026 window incentive is narrow: $75 a window, and only for single-pane windows swapped for ENERGY STAR Most Efficient models once a Home Energy Assessment has counted them. Terms change, so read masssave.com before planning around it. The federal tax credit covered work finished by December 31, 2025, and does not reach a 2026 installation. Auburn adopted the state's stretch energy code on July 1, 2013. Plan on a building permit, which we file, and on a pre-1978 house the removal of old painted sashes falls under federal lead-safe rules.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "I heat with oil. Is there any rebate for my windows?",
+   "a": "Possibly. Mass Save is sponsored by the electric and gas utilities, not by fuel dealers, and Auburn's electric utility is one of the sponsors. A Home Energy Assessment is the way to learn what your house qualifies for."
+  },
+  {
+   "q": "Can windows be replaced in the middle of winter?",
+   "a": "Yes. Each opening is closed before another is started."
+  },
+  {
+   "q": "Is there an Auburn window job I can look at?",
+   "a": "Not among our photographs yet. The window work we have pictures of is 40 miles northeast in Woburn, where a ranch received replacement windows and a bay."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040, B25035); MassGIS utility provider layers; Mass. DOER stretch code adoption list (2026-11-03); masssave.com and irs.gov (as recorded in our fact files, 2026-12-08); EPA RRP rule. Building department not named: the town's website refused the connection on 2026-12-08."
+}

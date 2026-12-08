@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "oxford",
+ "meta": "Fiber cement siding in Oxford, MA: lap siding that looks like painted wood and does not rot, installed to the maker's clearances and joint details.",
+ "answer": "For Oxford homes Maia Construction installs fiber cement siding, a board with the look of painted wood that will not rot or burn. It weighs more than vinyl, is cut with dust control, and goes up to the manufacturer's rules on clearances, joints and fastening. Estimates are free and written.",
+ "housesHeading": "A long-term siding for a town of owners",
+ "houses": [
+  "Two Census figures frame the choice in Oxford. Owners live in 83% of the town's homes, and the median home is valued at $374,900. Fiber cement asks for more labor than vinyl when it goes up and pays that back slowly, in a wall that does not rot and in paint that holds. That trade suits an owner who expects to stay, and it is worth weighing against the value of the house.",
+  "The board is unforgiving about the wall behind it. Vinyl floats over small dips; fiber cement lies tight to the framing and shows every hollow and hump when the sun is low. Older framing is seldom perfectly flat, so the wall is checked for plane after the tear-off and the worst spots are corrected before the first course.",
+  "Clearances are the other discipline. The board has to stay off roof surfaces, decks, steps and the ground, because an edge that sits in snow or standing water takes up moisture. Every butt joint gets flashing behind it, every cut edge is sealed, and the nails are hidden under the next course wherever the profile allows."
+ ],
+ "materialHeading": "Pre-finished or painted on site",
+ "material": [
+  "Fiber cement comes two ways: with a factory finish, which James Hardie calls ColorPlus, or primed for painting on site. The factory finish arrives ready, which takes the weather out of the painting schedule. Primed board allows any color. Whichever you choose, the manufacturer's warranty depends on the installation following its written instructions, so ask to see them."
+ ],
+ "permitHeading": "The permit and the contract",
+ "permit": "Re-siding in fiber cement needs the same building permit as any other siding job, and the town's building department in Oxford decides what must be submitted. We file it. The written contract that state law requires for jobs over $1,000 should name the product line, the finish and the trim material.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber cement job is 22 miles northeast of Oxford: HardiePlank lap siding on a newly built carriage house. It is new construction, so it shows the finished board and joints well but says nothing about tear-off on an older house."
+ },
+ "faqs": [
+  {
+   "q": "Will my older frame take the weight?",
+   "a": "Yes. The framing carries it without trouble. The weight matters to the crew and to the fastening, which has to land in solid wood."
+  },
+  {
+   "q": "Does the paint last longer than on wood?",
+   "a": "Generally yes, since the board does not move with moisture the way a wood clapboard does. We will not name a number of years; that depends on the finish and the exposure."
+  },
+  {
+   "q": "Can fiber cement go on the front of the house only?",
+   "a": "It can, but the corners need planning, since the board is thicker than vinyl and the two materials meet at a corner board."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25077); M.G.L. c. 142A; James Hardie installation requirements; our project records."
+}

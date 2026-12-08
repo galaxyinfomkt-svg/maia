@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "webster",
+ "meta": "Fiber-cement siding in Webster, MA, including James Hardie plank: flat walls, gapped and flashed joints, correct clearances. Free written estimate.",
+ "answer": "Fiber cement gives a Webster house the look of painted wood without the rot, and Maia Construction installs it, James Hardie plank included. It is a heavy, exacting board, so the written scope spells out clearances, joint treatment and how flat the wall must be.",
+ "housesHeading": "What a 1962 wall asks of a rigid board",
+ "houses": [
+  "By the Census median, the typical Webster home went up in 1962, and owners live in 60 percent of the town's homes. Someone planning to stay is who fiber cement suits: it will not rot or burn, and it takes paint the way wood does. The same survey puts the median home value at $361,500, so the siding choice concerns a substantial asset and a long-lived cladding deserves a look.",
+  "Age shows up as waves in the wall. Studs from the middle of the last century are seldom perfectly in plane, and old sheathing boards can cup. Vinyl floats over that. Fiber cement follows every dip, and low afternoon sun rakes across the laps and shows each one. Before boards go up we run a straightedge over the wall and shim or plane where it is needed.",
+  "Weight is the other difference. A fiber-cement plank weighs far more than a vinyl panel, which matters on any wall above the first story, where each board is carried up staging. Heavy boards also need solid fastening, so we find the studs through the old sheathing and nail into framing."
+ ],
+ "materialHeading": "Factory color or primed board",
+ "material": [
+  "The board arrives one of two ways. Factory-finished, which James Hardie sells as ColorPlus, it comes already colored. Primed, it is painted after it is up, in any color. Installation does not change: a gap and a strip of flashing behind each butt joint, sealer on each cut end, nails tucked under the course above where the profile permits. We hold the bottom edge off roofs, decks and soil so it can dry."
+ ],
+ "permitHeading": "Dust, installation spec and the permit",
+ "permit": "Sawing fiber cement throws fine dust, so cutting is done with dust control and kept away from open windows. The manufacturer ties its warranty to its own installation instructions, and those clearances come straight from them. Re-siding in this material takes a building permit from the town's building department, which we apply for.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "For photographs, see our Marlborough job, 26 miles to the northeast: HardiePlank on a newly built carriage house. New framing is flat framing, so that project says nothing about straightening an old wall."
+ },
+ "faqs": [
+  {
+   "q": "Could the boards be nailed over the siding I have now?",
+   "a": "No. Old layers come off first, because fiber cement wants a flat, solid backing with proper flashing behind it."
+  },
+  {
+   "q": "How often will it need repainting?",
+   "a": "Less often than wood siding, since the board moves less under its paint. We will not put a year count on it; the finish maker publishes that."
+  },
+  {
+   "q": "Is my old house strong enough for it?",
+   "a": "Yes, framing takes the load easily. Where weight matters is in lifting and fastening the boards, and in trim, which has to be thick enough to stand proud of them."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035, B25003, median home value); James Hardie installation requirements; our project records."
+}

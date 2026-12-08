@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "oxford",
+ "meta": "Vinyl siding in Oxford, MA: what houses from the 1950s, 1970s and 1980s need from a new vinyl wall, standard or insulated. Free written estimate.",
+ "answer": "For a vinyl siding job in Oxford, Maia Construction comes over from Charlton, the shop town. Every panel hangs on its nails with room to slide, and behind it goes a housewrap that drains, taped at the seams, plus flashing around each window and door. The written estimate is free.",
+ "housesHeading": "Three building waves, three kinds of wall",
+ "houses": [
+  "Oxford was not built in one go. The Census puts 16% of its homes in the 1950s, 14% in the 1970s and 18% in the 1980s, with only 4% from the decade in between. Each wave sheathed its walls differently, and vinyl follows whatever lies under it.",
+  "A 1950s house is often sheathed in boards, which hold a nail well but give a wavier surface than sheet goods, and its wall cavities can be thinly insulated. Houses from the 1970s and 1980s more often have plywood or a soft fiberboard under the siding. Fiberboard will not hold a siding nail, so on those walls every fastener has to reach a stud.",
+  "Wind is the code item. In the state table Oxford is listed at 119 mph for design wind, and a vinyl panel only meets its published wind rating at the nail spacing the maker prints. Nails are driven shy of tight on purpose. From January cold to July heat one panel grows by roughly a quarter of an inch, and vinyl that is pinned has nowhere to go except outward, in ripples."
+ ],
+ "materialHeading": "Standard or insulated panel",
+ "material": [
+  "Foam-backed vinyl is stiffer and adds some warmth. It pays on the 1950s houses, where the cavity may be nearly empty, and it bridges the unevenness of board sheathing. A 1980s house already has insulated walls, so a thicker standard panel is usually enough there, and the difference is better spent on flashing, such as a kick-out at each spot where a roof edge dies into a wall."
+ ],
+ "permitHeading": "Who files the permit",
+ "permit": "Residing a whole house in Oxford should be assumed to need a building permit, and the decision rests with the town's building department. We file it. Our state registration, HIC #204634, belongs on the contract together with the dates and the payment schedule; Massachusetts requires that in writing once a home improvement job passes $1,000.",
+ "nearbyHeading": "A navy-blue Cape in Framingham",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "No Oxford vinyl job is on the site so far. For a finished example, see the Cape in Framingham, 26 miles northeast, where the siding was replaced throughout in navy-blue vinyl."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl be installed in winter?",
+   "a": "It can. Cold vinyl is brittle, so it is cut with more care, and each panel is given extra room at the ends because it will grow when summer arrives."
+  },
+  {
+   "q": "My house has aluminum siding. Can vinyl go straight over it?",
+   "a": "We rarely recommend it. Anything left underneath hides the condition of the sheathing and pushes the new wall out past the window and door trim."
+  },
+  {
+   "q": "How can I tell if vinyl was nailed too tight?",
+   "a": "Push a course sideways with your hand. It should slide a little in its slots. Panels that cannot move show ripples on a hot afternoon."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2); M.G.L. c. 142A; our project records."
+}

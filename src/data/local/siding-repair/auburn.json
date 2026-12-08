@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "auburn",
+ "meta": "Siding repair in Auburn, MA: cracked vinyl, loose courses, peeling boards and leaks traced to their source. 9 road miles from our shop. (508) 859-9880.",
+ "answer": "For a cracked, loose or missing piece of siding in Auburn, Maia Construction is 9 road miles away in Charlton, about 16 minutes up Route 20 on a clear road. We repair vinyl, wood, cedar and fiber cement, and we find where the water or wind got in before closing the wall.",
+ "housesHeading": "140 frost nights a year, and what they do",
+ "houses": [
+  "Auburn's thirty-year climate record averages 140 frost nights a year, with a low of 114 and a high of 164, plus 33 days when the temperature does not rise above freezing at all. Cold of that order takes the give out of vinyl. A panel that shrugged off a ladder or a hockey puck in August splits along its nail hem or star-cracks at the point of impact in January, and older vinyl, already hardened by sun, goes first.",
+  "Freeze and thaw treat painted siding differently. Water enters an open butt joint or slips behind a failed bead of caulk, freezes, and lifts the paint from the board edge. A season later the bare edge is drinking rain. The symptom is a patch of peeling paint or one cupped board while everything else on that side looks fine.",
+  "A stain on an inside wall is the call that most needs tracing. The entry point is often a flashing failure a few feet from the stain: the head of a window, or a missing kick-out where a lower roof ends against the wall. We open the wall along the likely path until the wet sheathing stops, and the flashing is corrected first."
+ ],
+ "materialHeading": "Matching what is already on the house",
+ "material": [
+  "Sun-faded siding does not match stock from the supplier, and many older vinyl profiles have been discontinued. The workable method is a swap: matching panels are borrowed from a side of the house nobody studies and used where the repair shows, and the new panels fill the place the old ones came from. On painted wood or fiber cement the board is replaced in kind."
+ ],
+ "permitHeading": "Storm claims and permits",
+ "permit": "The state code gives Auburn a design wind speed of 118 mph, and a gust that unlocks one course exposes the next. After a storm we photograph the damage as found and at the finish, so your insurer has a record. Small ordinary repairs can be exempt from a building permit. Auburn's building department makes that call.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "A panel blew off overnight. Is the wall safe until you get here?",
+   "a": "The housewrap behind it sheds rain for a short while, though it is not meant to face weather. Keep the panel if you find it, photograph the gap, and call (508) 859-9880."
+  },
+  {
+   "q": "Can one cracked vinyl panel be replaced without taking the wall apart?",
+   "a": "Yes. A zip tool unlocks the course above, the damaged panel is unnailed and a replacement locks in."
+  },
+  {
+   "q": "At what point do you advise against a repair?",
+   "a": "When probing shows rot running past the patch into the sheathing, or when one fault repeats around the whole house. We show you the photographs and say that replacement is the better spend."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid at the town center), 1991-2020 averages; 780 CMR 10th ed., Table 301.2(2); road distance from our shop at 13 Stoneybrook Rd, Charlton. Building department not named: the town's website refused the connection on 2026-12-08."
+}

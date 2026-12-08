@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "auburn",
+ "meta": "Vinyl siding in Auburn, MA: standard or insulated panel for 1950s and 1960s houses, hung to move and nailed for a 118 mph wind zone. HIC #204634.",
+ "answer": "Maia Construction installs vinyl siding on Auburn homes, in standard panel and in foam-backed insulated panel, over drainable housewrap with flashing at each opening. The typical Auburn house dates from 1963, and that age decides most of the choices below. Estimates are free and written.",
+ "housesHeading": "Long, low houses and a material that moves",
+ "houses": [
+  "The Census puts the typical Auburn home at 1963, and the busiest single decade of building was the 1950s, which produced 21% of the town's 7,029 homes. Houses of that generation are often long and low: a ranch, a Cape with a breezeway, a garage tucked under one end. For vinyl that means long horizontal runs with few interruptions, and a long run is where the material's one habit shows. A panel can change length by about a quarter inch between a January night and a July afternoon.",
+  "So vinyl is hung, never pinned. Each fastener sits mid-slot with a little play under the head. Fasten a ranch's front wall hard on a mild spring day and it ripples in the first hot week.",
+  "Wind is the other number to respect. The state building code assigns Auburn a design wind speed of 118 mph, and 73% of the homes here are single-family houses, many with gable ends open to the weather. A vinyl panel's published wind rating is tied to a nailing schedule and holds only when that spacing is followed. The gable gets the schedule printed for the code speed."
+ ],
+ "materialHeading": "Insulated or standard panel",
+ "material": [
+  "Oil is the heating fuel in 56% of Auburn's occupied homes, and a wall framed around 1960 often holds thin insulation by current measure. Both facts favor the foam-backed panel more here than on a newer house: the backer stiffens the panel and adds some warmth across the studs, though it is no substitute for filling the cavities. Where the walls have already been blown full, a standard panel in a heavier gauge is the reasonable pick."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Plan on a building permit for a full re-side. Auburn's building department decides what a given job requires, and we file the application as the contractor, with HIC #204634 on it.",
+ "nearbyHeading": "Vinyl we installed five miles north",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our closest photographed vinyl job is in Worcester, 5 miles north of Auburn's center: a Dutch Colonial whose worn cedar shingles gave way to blue-grey vinyl, along with a rebuilt front porch. No Auburn job has been photographed yet."
+ },
+ "faqs": [
+  {
+   "q": "Will new vinyl lower my oil bill?",
+   "a": "A foam-backed panel and new taped housewrap make some saving likely. We will not put a figure on it, because the attic, the windows and the boiler count for more than the cladding does."
+  },
+  {
+   "q": "Can vinyl be installed during an Auburn winter?",
+   "a": "Yes, with care. Cold vinyl is brittle, so it is cut with a fine blade, and the gaps at the panel ends are left wider because the panel will grow when summer arrives."
+  },
+  {
+   "q": "Are soffit and fascia part of a vinyl job?",
+   "a": "They can be. The written scope lists them as separate lines."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25024, B25040); 780 CMR 10th ed., Table 301.2(2); our project records. Building department not named: the town's website refused the connection on 2026-12-08."
+}

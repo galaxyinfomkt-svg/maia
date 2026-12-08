@@ -1,0 +1,29 @@
+{
+ "service": "siding-replacement",
+ "city": "oxford",
+ "meta": "Siding replacement in Oxford, MA: when to strip a wall, what hides under older layers, and how sheathing repairs are priced. HIC #204634.",
+ "answer": "Maia Construction replaces siding in Oxford by stripping every layer down to the sheathing, repairing what is found there, and re-cladding in the material you choose. In a town where the Census dates 61% of homes to before 1980, the tear-off is the part of the job that needs the most planning.",
+ "housesHeading": "What may be under an Oxford wall",
+ "houses": [
+  "The typical Oxford home was built in 1972, and the older stock runs deep: 43% of homes predate 1960 and 19% predate 1940. On walls that old, siding is often fastened over earlier siding, sometimes two layers deep, because covering was always cheaper than stripping.",
+  "Age also decides which rules ride along with the dumpster. Asbestos-cement shingles turn up under later siding on mid-century houses, and their removal and disposal are regulated by MassDEP, so they should be identified before a wall is opened and not halfway through. On a house built before 1978, scraping or cutting painted wood falls under the federal lead-safe renovation rules. Ask every contractor bidding the job to state in writing how both will be handled.",
+  "Once the wall is bare, the sheathing, sills and band joists are checked. Soft spots are photographed and repaired at a rate agreed in the written scope before work began, so hidden damage changes the invoice by a known amount. New drainable wrap follows, with flashing at each window and door."
+ ],
+ "materialHeading": "Deciding when, and with what",
+ "material": [
+  "Replacement is due when the first siding reaches the end of its life: vinyl gone brittle, dented aluminum, wood that sheds paint a season after it was applied. If the failure is on one wall and the rest is sound, a repair is the better spend. The new cladding can be vinyl, fiber cement or cedar. The tear-off and the wall preparation are the same for all three."
+ ],
+ "permitHeading": "Permit, contract and deposit",
+ "permit": "Stripping and re-siding a house is permit work. The building department in Oxford decides what the application needs, and we file it. Because the job will be over the $1,000 threshold in state law, the contract must be written, with dates and a payment schedule, and the deposit cannot exceed one-third of the price unless special-order materials cost more.",
+ "nearbyHeading": "A full tear-off in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "It is 29 miles to the northeast, on a split-level. The old siding came off completely and grey vinyl went on above the original brick base, with white trim and black shutters."
+ },
+ "faqs": [
+  {"q": "How will I know what hidden damage costs before you start?", "a": "You will know the rate, not the total. The written scope sets the price for sheathing and framing repair, and each repair is photographed before it is closed in."},
+  {"q": "Is it ever right to side over the old layer?", "a": "Rarely. Covering hides the sheathing, buries old flashing mistakes and leaves the windows sunk into a thicker wall."},
+  {"q": "What tells me the siding is past repairing?", "a": "The same fault on several walls, vinyl that breaks instead of bending, paint that will not stay on, or sheathing that feels soft when you press beside a window."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP rule, 40 CFR 745; M.G.L. c. 142A; our project records."
+}

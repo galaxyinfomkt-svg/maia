@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "webster",
+ "meta": "Exterior trim in Webster, MA: fascia and soffit damaged by ice, corner boards, casings and porch parts rebuilt in cellular PVC or primed wood.",
+ "answer": "Exterior trim on a Webster house, meaning the fascia, soffits, rake and corner boards, casings and porch parts, is what Maia Construction repairs or replaces. New parts are cellular PVC or primed wood, shaped to match the old.",
+ "housesHeading": "Snow, ice and the roof edge",
+ "houses": [
+  "Start with the code book. For Webster it lists 50 pounds of ground snow on each square foot, and 35 on a flat roof. Those are rafter numbers, but the eaves feel them too. A snowpack thaws against the warm roof deck, trickles to the unheated overhang and turns to ice. Meltwater ponds above that ridge of ice and works in under the roofing, in back of the fascia and down onto the soffit.",
+  "Evidence arrives in spring or summer: paint letting go along the fascia's lower edge, a stained or drooping soffit, a gutter hanging loose because its fasteners have nothing solid to bite. Our estimate begins on a ladder with a probe, at the eaves, the rake ends and the feet of the corner boards.",
+  "Greek Revival is the style the state historic inventory records most often here, at 90 buildings. Its trim is broad and plain: wide pilasters at the corners, a deep frieze below the eave, cornice returns on the gable. Broad boards cup and split as they age, and each flat ledge holds water unless it is sloped and capped."
+ ],
+ "materialHeading": "PVC where it stays wet, wood where it shows",
+ "material": [
+  "PVC goes wherever trim stays damp, because it cannot rot: fascia behind a gutter, the bottom of a corner board, sills, water tables. Wood is still right when an old profile must be copied exactly or an owner wants original material, and we prime all its faces before it is nailed up. New soffits are vented in proportion to the attic."
+ ],
+ "permitHeading": "Permits and the Register listings",
+ "permit": "Replacing trim in kind is normally plain repair; a bigger rebuild such as a porch may need a permit, and that ruling belongs to the building department. The Main Street Historic District and the municipal buildings in Webster are National Register listings, which on their own do not bind a private owner spending private money. Disturbing painted trim on a pre-1978 house is subject to federal lead-safe rules.",
+ "nearbyHeading": "A porch rebuilt in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "15 miles north in Worcester, the front porch of a Dutch Colonial was rebuilt while we re-sided the house. The house is not Greek Revival, and the project does not show an eave repaired after ice."
+ },
+ "faqs": [
+  {
+   "q": "Aluminum covers my fascia. Is the wood underneath still good?",
+   "a": "Push on the metal beside the gutter hangers and at each seam. If it gives, looks wavy or shows stains, water has been getting in and the cover should be pulled."
+  },
+  {
+   "q": "Can trim be replaced while the siding stays?",
+   "a": "Often, yes. Fascia, soffit and rakes are independent of the siding. Corner boards and casings are not, so some courses beside them get loosened and refitted."
+  },
+  {
+   "q": "Will new gutters stop my fascia from rotting?",
+   "a": "Not by themselves. The rotted board is replaced first, then a drip edge is lapped into the gutter."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; EPA Renovation, Repair and Painting Rule; our project records."
+}

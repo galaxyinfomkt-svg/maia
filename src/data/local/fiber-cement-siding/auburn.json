@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "auburn",
+ "meta": "Fiber cement siding in Auburn, MA: HardiePlank lap siding installed to the maker's clearances, with walls checked for flatness before the first board.",
+ "answer": "Maia Construction installs fiber cement siding in Auburn: a cement-based board that looks like painted wood, does not rot and does not burn. We have installed James Hardie's HardiePlank, and we follow the maker's clearances and joint details because the product warranty depends on them. Estimates are written and free.",
+ "housesHeading": "A board for owners who plan to stay",
+ "houses": [
+  "Eight in ten Auburn homes are lived in by their owners, 80% by the Census count, and the median home value is $400,000. Those two figures describe the household fiber cement suits: one that will be in the house long enough to care how the wall looks many winters from now. The board costs more to buy and more to hang than vinyl, and it returns the crisp look of painted wood without wood's appetite for scraping.",
+  "The board is heavy, and weight shapes the whole installation. It is carried on edge, cut with dust control, and blind-nailed where the profile allows. Flashing goes behind every butt joint, and cut edges are sealed. The siding stops short of the ground, roof surfaces and decks, because a raw edge left sitting in water or snow will soak it up.",
+  "Flatness is the catch on an older house. Fiber cement is stiff and smooth-faced, so low sun rakes across it and shows each dip in the framing. On an Auburn house that has settled, or one that was added to in stages, the bare wall is checked with a straightedge after tear-off and the studs are shimmed or planed before the first board."
+ ],
+ "materialHeading": "Factory color or primed board",
+ "material": [
+  "The board comes two ways. Factory-finished ColorPlus arrives in its final color and needs only touch-up at the cuts. Primed board is painted on the wall after installation, which opens up any color. Auburn averages 49 inches of precipitation a year, and with either finish it is the sealed edges and flashed joints that keep the paint on."
+ ],
+ "permitHeading": "Permit and what the contract must say",
+ "permit": "Changing the cladding on a whole house is permit work, and we file with Auburn's building department. The contract states the product line, the exposure and the finish, along with the dates and payment schedule that Massachusetts requires on any residential job over $1,000. The deposit cannot exceed one-third of the price unless special-order material costs more.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The fiber cement job in our photographs is a new carriage house in Marlborough, 18 miles northeast, sided in HardiePlank. It shows the finished board on fresh, flat framing, not the wall-straightening an older Auburn house may need."
+ },
+ "faqs": [
+  {
+   "q": "How often does fiber cement need repainting?",
+   "a": "Less often than wood as a rule, because the board does not swell and shrink the way wood does. The maker's finish terms are in its product literature, which we hand you."
+  },
+  {
+   "q": "Can fiber cement go over my existing siding?",
+   "a": "No. It needs a flat, solid wall and correct clearances, which old cladding cannot give."
+  },
+  {
+   "q": "Is it a sensible choice near a grill or a wood stove vent?",
+   "a": "The board itself does not burn. Clearances for stoves and vents are set by their makers and by code."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, median home value); NOAA RCC-ACIS, 1991-2020 averages; M.G.L. c. 142A; our project records. Building department not named: the town's website refused the connection on 2026-12-08."
+}

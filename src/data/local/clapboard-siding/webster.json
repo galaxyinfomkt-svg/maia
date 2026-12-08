@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "webster",
+ "meta": "Clapboard siding in Webster, MA: wood, fiber cement or vinyl in a lapped profile, matched to the exposure and trim of nineteenth-century houses.",
+ "answer": "Clapboard in Webster comes in primed wood, fiber cement lap or vinyl, and Maia Construction installs and repairs all three. On an older house we copy the exposure already on the wall and mend corner boards, casings and water table before a new board is nailed.",
+ "housesHeading": "A nineteenth-century town in lapped boards",
+ "houses": [
+  "The Massachusetts Historical Commission inventory holds 370 entries for Webster. Of those with a date, 237 are from the 1800s, 6 are older, and the earliest is recorded at 1718. Greek Revival is the style named most, with 90 entries, then Colonial Revival with 37 and Italianate with 22. Each of those styles was drawn around the horizontal line of a lapped board.",
+  "Exposure, meaning how much of each board shows, gives such a wall its scale. When part of a wall is replaced, the new courses have to land at the old spacing and meet the window heads and sills evenly, or the patch reads as a patch from across the street.",
+  "Trim carries what remains of the style. A Greek Revival front depends on its corner boards and frieze, an Italianate on its window hoods. Those parts are repaired first, so the new clapboards have something sound and straight to butt against."
+ ],
+ "materialHeading": "Three materials, one profile",
+ "material": [
+  "Primed wood, pine or cedar, is the original and the easiest to match on a partial wall; we prime the back of each board as well as the face. Fiber cement lap gives the same painted look without rot. Vinyl clapboard needs the least upkeep, though its channels sit differently against old casings than a butted board does. With 30 percent of Webster's homes built before 1940, the choice often turns on how much original trim survives."
+ ],
+ "permitHeading": "No local district on the state list",
+ "permit": "The state data we work from shows no local historic district in Webster, the kind where a commission must approve visible exterior changes. Confirm your address with the town. The Main Street Historic District is a National Register listing, a status that by itself places no restriction on a private owner using private money. Old paint on a pre-1978 wall brings the federal lead-safe rules with it. Plan on a building permit for a full wall or more.",
+ "nearbyHeading": "The closest thing in our photo record",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The photographed job we file under clapboard is in Woburn, 48 miles to the northeast: a ranch re-sided in vinyl, with PVC trim curved on site to fit a Palladian arch. It does not show painted wood clapboard on a nineteenth-century house."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace only the rotted clapboards?",
+   "a": "Yes. A bad board is cut free and a back-primed one slipped in at matching exposure. Once painted, a careful repair is hard to find."
+  },
+  {
+   "q": "Aluminum siding covers my clapboard. Is the wood underneath worth saving?",
+   "a": "Sometimes. We pull a section in an inconspicuous spot and look before anyone decides."
+  },
+  {
+   "q": "Why does the paint keep peeling in one area?",
+   "a": "Peeling that returns quickly in one place points to moisture behind the boards. That has to be solved before the next coat, or the new paint fails the same way."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); M.G.L. c. 40C; National Park Service, National Register FAQ; EPA Renovation, Repair and Painting Rule; our project records."
+}

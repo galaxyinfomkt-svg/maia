@@ -1,0 +1,26 @@
+{
+ "service": "clapboard-siding",
+ "city": "dudley",
+ "meta": "Clapboard siding in Dudley, MA: wood, fiber cement or vinyl lap for Greek Revival and Federal houses, with corner boards and casings repaired first.",
+ "answer": "In Dudley, Maia Construction hangs new clapboard and patches old walls, working in primed wood, fiber-cement lap or vinyl. On an older house the existing course exposure is matched, and corner boards, casings and the water table are put right before a single new board is nailed.",
+ "housesHeading": "A town with 472 inventoried buildings",
+ "houses": [
+  "The Massachusetts Historical Commission's inventory holds 472 entries for Dudley. Of those with a date, 17 are from before 1800, the oldest from 1726, and 296 are from the 1800s. Greek Revival is the style recorded most often, with 71 entries, and Federal accounts for 32 more. Both styles were designed around a clapboarded wall.",
+  "On a Greek Revival house the clapboard is one part of a composition. Wide corner boards stand in for columns, a deep frieze runs under the eave, and the courses between them are narrow and even. Replace those courses at a wider exposure and the front loses its scale. So the first measurement on a house like this is the exposure of the existing boards, and the layout is set so the courses meet window heads evenly.",
+  "A good deal of old clapboard is now under something else. Where aluminum or vinyl was laid over wood decades ago, the trim was often wrapped in aluminum in the same visit, and wrap hides rot. Before pricing new clapboard we look under that wrap, because corner boards, casings and water table are repaired first."
+ ],
+ "materialHeading": "Three materials, one profile",
+ "material": [
+  "Clapboard is a shape, and three materials come in it. Pine or cedar, primed, is what these houses were built with; each board is back-primed before hanging and has to be kept painted. Fiber-cement lap holds paint longer and does not rot, at more weight. Vinyl clapboard needs no paint but has visible laps and its own trim pieces. On the street side of an early house, wood or fiber cement keeps the shadow lines closest to the original."
+ ],
+ "permitHeading": "National Register listings and the permit",
+ "permit": "The state inventory shows three National Register districts in Dudley: Black Tavern, Dudley Hill and Stevens Linen Works. Being listed on the National Register places no limit, by itself, on what an owner does to a private house with private funds. A local historic district would, and the inventory data lists none here. A building permit still applies to re-siding, and the federal lead-safe rule applies when painted clapboard on a pre-1978 house is disturbed.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "Can you replace a few rotted clapboards without redoing the wall?", "a": "Yes. Individual boards are cut out and new ones slipped in at the same exposure, primed on every face, then painted with the rest of the wall."},
+  {"q": "Why is the paint peeling on my clapboards after only a few years?", "a": "Paint that fails early usually points to moisture coming from behind: a damp wall cavity, boards never primed on the back, or a bottom course with no gap under it."},
+  {"q": "Do you have a clapboard job I can look at?", "a": "Not in wood. Our photographed project in Woburn, 50 miles northeast, shows vinyl lap siding with custom PVC trim."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; M.G.L. c. 40C; EPA Renovation, Repair and Painting Rule; our project records. Building department not named: the town's website could not be opened on 2026-12-08."
+}

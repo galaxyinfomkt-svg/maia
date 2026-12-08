@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "auburn",
+ "meta": "Siding replacement in Auburn, MA: full tear-off to the sheathing on houses that often carry two layers, hidden damage priced at an agreed rate.",
+ "answer": "Replacing siding in Auburn starts with learning how many layers are on the wall. Maia Construction strips all of them to the sheathing, repairs what lies underneath at a rate agreed beforehand, and re-clads in the material you choose. The written estimate costs nothing.",
+ "housesHeading": "Seven in ten Auburn homes predate 1980",
+ "houses": [
+  "By the Census count, 70% of Auburn's homes went up before 1980 and 47% before 1960. Age like that seldom means a single layer of siding. A house from the 1950s may still wear its original cladding beneath something added a generation later, and the 20% built before 1940 can carry two earlier skins under the one you see. Every added layer pushed the wall face further out past the window casings, which is why the windows of a covered-over house look sunk into it.",
+  "On a mid-century house the buried layer is sometimes asbestos-cement shingle. Its removal and disposal are regulated by MassDEP under 310 CMR 7.15, so it should be identified before a tear-off is priced and not discovered on the first morning. Lifting a loose corner during the estimate visit often settles the question.",
+  "Once the wall is bare, the sheathing reports on the decades behind it. Old boards are often sound except below windows, behind downspouts and along the sill. Soft sections are cut out, photographed and billed at the rate written into the contract. Then come drainable wrap and new flashing around all openings."
+ ],
+ "materialHeading": "Cover it or strip it",
+ "material": [
+  "Laying new siding over old is rarely something we recommend. It hides whatever is rotting, buries the window trim deeper and leaves new flashing with nothing flat to seal against. A bare, repaired wall can take any cladding: vinyl, fiber cement, cedar shingle or wood clapboard, and the choice may differ between the street side and the back."
+ ],
+ "permitHeading": "Lead paint and the permit",
+ "permit": "A re-side calls for a building permit from Auburn's building department, which we file. Federal lead-safe rules apply when painted surfaces are disturbed on a house built before 1978, so ask any contractor, in writing, how the old painted siding and trim will be handled.",
+ "nearbyHeading": "A tear-off on a mid-century house",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 26 miles east, we stripped a split-level and re-clad it in grey vinyl above the original brick base, with black shutters and white trim. The split-level is a house form from the same decades as much of Auburn's stock."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell that my siding is past repairing?",
+   "a": "The signs are vinyl gone brittle, aluminum that is chalky and dented, and painted wood that will not hold a new coat. One of those on a single wall is a repair. The same condition on all four sides is the end of that siding's life."
+  },
+  {
+   "q": "What happens to the price if you find rot?",
+   "a": "Nobody can see through siding, so the contract sets a rate for hidden damage before we start. If sheathing, a sill or a band joist needs work, you receive photographs and a count of what was replaced."
+  },
+  {
+   "q": "Can we live in the house during the tear-off?",
+   "a": "Yes. Expect noise and a container in the driveway."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15 (MassDEP); EPA Renovation, Repair and Painting Rule; our project records. Building department not named: the town's website refused the connection on 2026-12-08."
+}

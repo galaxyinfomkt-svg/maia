@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "webster",
+ "meta": "Window replacement in Webster, MA: insert or full-frame units chosen by how the house is heated, with the 2026 Mass Save terms stated plainly.",
+ "answer": "Window replacement in Webster starts with how the house is heated and what shape each opening is in. Maia Construction (HIC #204634) fits inserts where the old frame is sound and full-frame units where it is not, and writes the estimate free.",
+ "housesHeading": "Three fuels, three window conversations",
+ "houses": [
+  "The Census finds fuel oil in 2,758 of the town's 7,677 occupied homes, utility gas in 2,197 and electricity in 2,163: shares of 36, 29 and 28 percent. No single fuel dominates, so the glass that suits one house can be the wrong priority next door.",
+  "Where the heat is electric, a window's losses tend to cost the most to make up, and that is where triple glazing on the north and west walls can be argued for. Where it is oil or gas, double glazing with a low-emissivity coating does most of the work, and the bigger win is often the air seal between the new unit and the rough framing.",
+  "Then the opening. The median Webster home dates from 1962, and a house that old or older may still run its wood sashes on cords and iron weights. We empty those pockets and pack them with insulation. Insulated glass from the 1990s that has hazed between the panes has lost its seal; cleaning cannot reach it, so the unit is swapped."
+ ],
+ "materialHeading": "Insert or full-frame",
+ "material": [
+  "An insert slips inside the old frame and leaves the room-side casing alone, which works when that frame is square and its sill is hard. A sill soft enough to take a screwdriver, or a frame gone out of square, means stripping to the rough opening and rebuilding with pan flashing at the sill and minimal-expansion foam around the unit. Bedroom egress is confirmed before ordering."
+ ],
+ "permitHeading": "Mass Save, the tax credit and lead",
+ "permit": "Both the electric and the gas service in Webster come from National Grid, one of the Mass Save sponsors. The 2026 window rebate is narrow: $75 a window, single-pane originals only, ENERGY STAR Most Efficient replacements only, and the old windows have to be logged in a Home Energy Assessment first. Current terms are at masssave.com. Nothing installed in 2026 earns the federal credit, which ended with work done by December 31, 2025. Pulling sashes from a pre-1978 house triggers federal lead-safe rules. We file the building permit.",
+ "nearbyHeading": "Windows we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The only window job in our photo record is 48 miles northeast in Woburn, where a ranch got replacement windows and a bay. No sash-weight opening is shown there."
+ },
+ "faqs": [
+  {
+   "q": "I heat with oil. Will new windows pay for themselves?",
+   "a": "No promise from us on payback. The saving depends on what is there now. If the oil bill is the whole point, have a Home Energy Assessment rank windows against insulation and air sealing."
+  },
+  {
+   "q": "Is winter a bad time to replace windows?",
+   "a": "It is workable. Each opening is finished and closed before another is started."
+  },
+  {
+   "q": "My windows are old double-pane. Does the Mass Save rebate cover them?",
+   "a": "Not as the 2026 terms read; the rebate is for single-pane originals."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040, B25035); MassGIS utility provider layers; masssave.com and irs.gov as recorded in the shared fact file (read 2026-12-08); EPA Renovation, Repair and Painting Rule; our project records."
+}

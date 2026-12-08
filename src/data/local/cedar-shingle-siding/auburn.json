@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "auburn",
+ "meta": "Cedar shingle siding in Auburn, MA: red or white cedar coursed by hand over a wall that can dry, plus single-shingle repairs woven into old walls.",
+ "answer": "Maia Construction puts up new cedar shingle walls in Auburn and mends old ones, in red cedar or white. The courses are laid by hand. A few failed shingles can be woven out and replaced, or one whole side stripped and redone. Estimates are free and written.",
+ "housesHeading": "Cedar 46 miles from the sea",
+ "houses": [
+  "Auburn's center sits 610 feet up and 46 miles from the coast. Shingles here are spared the salt air and sea wind that turn a seaside wall silver quickly, so inland cedar weathers more slowly and less evenly. The south side goes grey first. The north side, and any wall behind trees, stays honey-brown longer and then darkens, because it is slow to dry.",
+  "Drying is the whole question. The town averages 49 inches of precipitation a year, and a shingle wetted on its face must be able to give that water up from behind as well. Hence the air space, a rainscreen mat or a breathable underlayment, between shingle and sheathing. The bottom course stops above the soil and above any deck or lower roof, where splash would keep the butts soaked.",
+  "Then come the nails. Two per shingle, stainless or hot-dipped, hidden by the course above. Ordinary steel rusts and bleeds dark streaks down the cedar. Each vertical gap is kept an inch and a half or more to one side of the gap below it."
+ ],
+ "materialHeading": "Red or white, bare or finished",
+ "material": [
+  "Red cedar is the darker and more even of the two woods, and white cedar is paler. Either may be hung raw and allowed to turn, or bought pre-finished. In a repair the old wall dictates: species and exposure are copied, and the fresh patch stays lighter than its surroundings for a season or two."
+ ],
+ "permitHeading": "Permit and painted trim",
+ "permit": "Re-shingling a house is permit work, filed by us with Auburn's building department, while replacing a handful of shingles is normally an ordinary repair. Bare cedar raises no lead question. The painted trim around it can, on a house built before 1978, and the federal lead-safe rule applies when that paint is disturbed.",
+ "nearbyHeading": "Our cedar wall in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The cedar in our photographs is in Reading, 44 miles northeast: western red cedar coursed by hand on a gambrel-roofed addition, with new white trim and corner boards. It is new work on an addition and does not show a woven repair."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace only the shingles that have curled or split?",
+   "a": "Yes. The bad one is split out, its hidden nails are cut, and a new shingle is slid up into the gap. It is slow work, and nothing around it is disturbed."
+  },
+  {
+   "q": "The lowest courses are black and soft. Why only there?",
+   "a": "Splash and snow. Rain bouncing off the ground or a deck, and snow lying against the house, keep the bottom courses wet long after the upper ones have dried."
+  },
+  {
+   "q": "Should I stain the shingles or let them go grey?",
+   "a": "Both are sound choices. Bare cedar asks for the least attention and will not weather evenly on every side. A semi-transparent stain keeps the color uniform and has to be renewed."
+  }
+ ],
+ "sources": "USGS elevation; distance to the coast from MassGIS; NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; EPA Renovation, Repair and Painting Rule; our project records. Building department not named: the town's website refused the connection on 2026-12-08."
+}

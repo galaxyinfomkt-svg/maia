@@ -1,0 +1,30 @@
+{
+ "service": "siding-replacement",
+ "city": "dudley",
+ "meta": "Siding replacement in Dudley, MA: full tear-off to the sheathing in a town where 67% of homes predate 1980. Layers, rot and old paint dealt with.",
+ "answer": "Maia Construction replaces siding in Dudley by stripping every layer to the sheathing, repairing what is found and re-cladding in the material you choose. Two-thirds of the town's homes were built before 1980, so what lies under the visible siding matters as much as what goes on.",
+ "housesHeading": "What is likely under a Dudley wall",
+ "houses": [
+  "Dudley's housing went up in waves. Census figures put 24% of its homes before 1940, 4% in the 1940s, 14% in the 1950s, 12% in the 1960s and 13% in the 1970s. That is 67% before 1980. The age of the house is the first clue to what a tear-off will uncover.",
+  "On the pre-1940 houses the first siding was wood, and later owners often covered it instead of removing it. Siding fastened over earlier siding is common, sometimes two layers deep, and the middle layer of a mid-century re-side can be asbestos-cement shingle. It has to be identified before anyone starts pulling boards.",
+  "Houses from the 1950s through the 1970s are more often on their first or second siding: aluminum, early vinyl gone brittle, or painted wood that no longer holds paint. Here the surprises tend to sit low on the wall and under windows, where water has reached the sheathing, the sill or the band joist. Once the wall is bare, damaged wood is repaired, photographed and priced at the rate agreed in the contract before new wrap goes on."
+ ],
+ "materialHeading": "Choosing the new wall",
+ "material": [
+  "Replacement is the moment to change material, since the wall is stripped anyway. Any of them starts from sound sheathing, drainable wrap and flashing at each opening. Going over the old siding to skip the tear-off is rarely worth it, because it buries whatever is wrong underneath."
+ ],
+ "permitHeading": "Lead paint, asbestos and the permit",
+ "permit": "A full re-side needs a building permit, which we file with the town. On a house built before 1978, disturbing painted siding falls under the federal EPA lead-safe rule; ask any contractor, us included, to state in writing how the paint will be handled. Removal and disposal of asbestos-cement shingle are regulated by MassDEP.",
+ "nearbyHeading": "A full tear-off in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 34 miles northeast, a split-level had its siding torn off in full and replaced in grey vinyl above the original brick base. The photos do not show a multi-layer strip of the kind an older Dudley house can need."
+ },
+ "faqs": [
+  {"q": "How can I tell if my house has more than one layer of siding?", "a": "Look at how far the siding stands out from the window casings. Trim that sits flush with the siding usually means a layer was added over the original."},
+  {"q": "Is it worth replacing the siding on one wall only?", "a": "When one side has failed and the others are sound, yes. When the same failure is starting on every side, going wall by wall leaves siding of mixed ages."},
+  {"q": "What happens if you find rot after the price is agreed?", "a": "The written scope includes an agreed rate for hidden damage. Rotted wood is photographed, shown to you and repaired at that rate."}
+ ],
+ "derived": {"67": "24+4+14+12+13"},
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA Renovation, Repair and Painting Rule; our project records. Building department not named: the town's website could not be opened on 2026-12-08."
+}

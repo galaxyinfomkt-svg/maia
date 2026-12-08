@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "oxford",
+ "meta": "Cedar shingle siding in Oxford, MA: red or white cedar hung by hand over a wall that can dry, plus repairs and weaving on existing shingle walls.",
+ "answer": "Maia Construction installs and repairs cedar shingle siding in Oxford. Shingles are coursed by hand, fixed with two stainless or hot-dipped nails each, and set over a rainscreen or breathable underlayment so their backs can dry. We work from our shop in Charlton.",
+ "housesHeading": "Inland cedar ages differently",
+ "houses": [
+  "Oxford sits 49 miles from the coast at 509 feet. Cedar here misses the salt air and steady sea wind that turn a seaside shingle wall an even silver. Inland, the color change depends on each wall's exposure: the south side bleaches, the courses under the eaves can stay honey-brown longer, and a shaded north side can darken. If you want one uniform gray, plan on a finish.",
+  "The inland problem is drying. Oxford averages 144 frost nights a year, and a shingle that goes into those nights wet is stressed along its grain each time. The defense is air behind the shingle. A rainscreen mat or a breathable underlayment gives the back of each course a way to dry, and the first course is kept clear of the ground.",
+  "Nails matter as much as wood. Plain steel rusts and leaves a dark streak down the wall below each nail, and the stain does not wash out. Joints are offset at least an inch and a half from the joints in the course below, so water that enters one gap meets solid wood underneath."
+ ],
+ "materialHeading": "Red cedar, white cedar and the finish",
+ "material": [
+  "Both species are hung the same way, and either can be left natural or ordered pre-finished. A factory finish is the surer route to an even color on an inland house. For repairs, single shingles can be woven into an existing wall; expect the new ones to look lighter than their neighbors for a season or two before they blend."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Shingling a house or an addition is siding work, so expect a building permit; the Oxford building department decides, and we file as the contractor. Where painted shingles or trim have to be stripped first and the house dates from before 1978, ask in writing how the lead paint will be handled.",
+ "nearbyHeading": "Cedar we have photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar example is a long way from Oxford: 48 miles northeast, in Reading. Western red cedar shingles were coursed by hand on a gambrel-roofed addition and finished with new white trim and corner boards."
+ },
+ "faqs": [
+  {"q": "How many shingles can be replaced before the wall should be redone?", "a": "There is no fixed count. If the damaged shingles are scattered and the rest are still thick at the butt, weaving works. If they are thin, cupped and curling across the wall, patching only postpones the job."},
+  {"q": "Should the bottom course touch my deck or the ground?", "a": "No. Cedar that touches a wet surface soaks water up through its end grain. A clear gap lets it dry."},
+  {"q": "Is cedar a poor choice for a shaded lot?", "a": "It asks more of the wall. Shade keeps shingles damp, which invites moss and mildew, so the drying gap behind them matters even more."}
+ ],
+ "sources": "USGS elevation; NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; EPA RRP rule, 40 CFR 745; our project records."
+}

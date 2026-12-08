@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "dudley",
+ "meta": "Exterior trim in Dudley, MA: fascia, soffit, corner boards, casings and porch trim repaired or rebuilt in cellular PVC or wood. Free written estimate.",
+ "answer": "Maia Construction repairs and rebuilds the trim on Dudley houses, from the fascia and soffit at the eave to rakes, corner boards, opening casings and porch parts. Rotted pieces come out and go back in cellular PVC where water sits, or in primed wood where the house calls for it.",
+ "housesHeading": "Snow at the eave, ornament on the porch",
+ "houses": [
+  "The building code sets Dudley's ground snow load at 50 psf. Snow on a roof becomes a trim problem at the eave. Heat from the house melts the underside of the pack, the water runs down to the cold overhang and freezes, and the ice dam that forms pushes meltwater back behind the fascia and into the soffit. Stained or sagging soffit in spring is what that leaves.",
+  "Fascia is the hardest piece to judge from the ground because the gutter hides it. Wood behind a gutter can be soft for its full length while the painted face below still looks fine. The same is true at the foot of a corner board, where splash keeps the end grain wet.",
+  "Dudley also has trim that was made to be looked at. The state's historic inventory records 64 buildings here as Victorian Eclectic, 29 as Colonial Revival and 12 as Italianate, styles that carry turned porch posts, brackets, wide casings and shaped cornices. A rotted piece is copied from a sound one, in wood or in PVC cut to the same section."
+ ],
+ "materialHeading": "PVC or wood, piece by piece",
+ "material": [
+  "Cellular PVC does not rot, so it goes where water lingers: fascia, the bottom of corner boards, sills, porch skirts and anything near the ground. Wood stays where the house calls for it and where it will be kept painted and dry. New sills are pitched away from the wall. When a soffit is replaced, its venting is matched to the attic."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Replacing trim like for like is generally an ordinary repair. The town's building department decides if a permit applies to a larger rebuild, such as a porch. Old trim on a house built before 1978 may carry lead paint, and taking it off falls under the federal lead-safe rule.",
+ "nearbyHeading": "Curved PVC trim in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our clearest trim example is 50 miles northeast, in Woburn. A ranch there has a Palladian arch over a window, and the curved casing for it was cut from PVC on site to fit. It does not show a period porch."
+ },
+ "faqs": [
+  {"q": "Can the gutters stay up while the fascia is replaced?", "a": "No. Gutter hangers are screwed into the fascia, so the run is taken down first and rehung once the new board is in."},
+  {"q": "Should old wood trim be wrapped in aluminum?", "a": "Only over sound wood. Wrap laid over rot hides it and lets it continue."},
+  {"q": "Will PVC look wrong on an old house?", "a": "Painted, it reads as wood from the street. The profile matters more than the material, which is why shaped pieces are matched to the originals."}
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; EPA Renovation, Repair and Painting Rule; our project records. Building department not named: the town's website could not be opened on 2026-12-08."
+}

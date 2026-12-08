@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "webster",
+ "meta": "Siding replacement in Webster, MA: tear-off to the sheathing, stacked layers, asbestos-cement and lead questions answered before work starts.",
+ "answer": "Replacing siding in Webster can mean dealing with more than one layer. Maia Construction takes walls down to bare sheathing, fixes what is found there at a pre-agreed rate, and puts back whichever material you pick.",
+ "housesHeading": "What decades of re-siding leave behind",
+ "houses": [
+  "The Census dates 30 percent of Webster's homes to before 1940, 48 percent to before 1960 and 66 percent to before 1980. A wall that old has often been re-sided at least once, and earlier owners tended to fasten the new layer over the old one. Vinyl over asbestos-cement shingle over original wood clapboard is a sequence that can turn up on a single wall.",
+  "Stacked siding buries window and door casings deeper with every round, so openings end up recessed and the flashing behind them is unknown until exposed. Asbestos-cement shingles, a mid-century product, come under MassDEP rules for removal and disposal, and that is settled before a tear-off is scheduled. Painted wood on anything built before 1978 brings in the federal lead-safe rules; get the handling method from your contractor in writing.",
+  "The newer part of the housing stock raises a different question. Another 24 percent of homes date from the 1980s and 1990s, and a house of that age can still be wearing its first vinyl or aluminum. There the decision is about condition: panels that crack in the cold, color that has chalked away, wood that sheds its paint."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "A bare, repaired wall will take any cladding, from vinyl or fiber cement to cedar shingle or wood clapboard. Stripping it is also the moment to fix what new siding alone cannot: housewrap that drains, flashing at each opening, and trim built out so windows stand proud of the wall again. Going over old siding one more time is a route we argue against, because it hides the sheathing."
+ ],
+ "permitHeading": "Paperwork before the container arrives",
+ "permit": "A full re-side is permit work, filed by us with Webster's building department. Massachusetts caps a home improvement deposit at one-third of the price, or at the cost of special-order materials when that is higher. Hidden damage gets photographed as it appears and is billed at the rate written into the scope.",
+ "nearbyHeading": "A tear-off in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "On a Dutch Colonial 15 miles north of Webster, worn cedar shingles came off and blue-grey vinyl went on, with the front porch rebuilt along the way. We do not offer it as a case of asbestos-cement removal."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell how many layers are on my house?",
+   "a": "Compare the window casings with the siding. Siding that sits nearly flush with the casing, or in front of it, suggests more than one layer."
+  },
+  {
+   "q": "Do we have to move out while the walls are stripped?",
+   "a": "No, everything happens outside. Expect noise, a dumpster out front and tarps over the plantings beside the walls."
+  },
+  {
+   "q": "What happens if rot turns up under the siding?",
+   "a": "Work stops there while we photograph it and show you. Sheathing, sills and band joists are then repaired at the agreed rate before new siding covers them."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA Renovation, Repair and Painting Rule; M.G.L. c. 142A; our project records.",
+ "derived": {
+  "24": "13+11"
+ }
+}
