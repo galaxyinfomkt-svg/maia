@@ -62,7 +62,7 @@ const BAND_HOOK: Record<ExposureBand, string> = {
 /* Real neighbourhood names, kept only where someone wrote them down. */
 const NEIGHBOURHOODS: Record<string, string[]> = {
   marlborough: ['East Marlborough', 'West Marlborough', 'Downtown', 'Millham', 'Ward Park'],
-  framingham: ['Nobscot', 'Saxonville', 'Downtown Framingham', 'Framingham Centre', 'Cochituate'],
+  framingham: ['Nobscot', 'Saxonville', 'Downtown Framingham', 'Framingham Centre'],
   natick: ['Natick Center', 'South Natick', 'East Natick', 'West Natick', 'Walnut Hill'],
   worcester: ['Main South', 'Burncoat', 'Greendale', 'Tatnuck Square', 'Indian Lake', 'College Hill'],
   hudson: ['Downtown Hudson', 'Lake Boon', 'Gates Pond', 'Fort Meadow'],
@@ -383,6 +383,12 @@ function jobLines(jobs: NearbyJob[], town: string): string[] {
   });
 }
 
+/** geo.ts ends long trips with "a run our crews make regularly", which we
+    cannot back with a count of jobs. The distance alone is the fact. */
+function plainDrive(drive: string): string {
+  return drive.replace(', a run our crews make regularly', '');
+}
+
 /* ═══════════════════════════════ CITY × SERVICE ═══════════════════════ */
 
 export interface ServiceCityContent {
@@ -421,7 +427,7 @@ export function getServiceCityContent(service: Service, city: City): ServiceCity
 
   const placement = isHome
     ? `${city.name} is where our shop is: 13 Stoneybrook Road, ${city.zip}. A ${service.shortName} job here is on our own doorstep, ${g.milesFromCoast} miles from the coast, in ${g.county} County.`
-    : `${city.name} (${city.zip}) is in ${g.county} County, ${g.drive}. Of the 109 towns we serve it is the ${ordinal(shopRank)} closest to the shop and sits ${g.milesFromCoast} miles from salt water, ${BAND_LABEL[g.exposure]}. ${tripLine(city.name, city.slug)}`;
+    : `${city.name} (${city.zip}) is in ${g.county} County, ${plainDrive(g.drive)}. Of the 109 towns we serve it is the ${ordinal(shopRank)} closest to the shop and sits ${g.milesFromCoast} miles from salt water, ${BAND_LABEL[g.exposure]}. ${tripLine(city.name, city.slug)}`;
 
   const climate = `${firstSentence(service.exposureNotes[g.exposure])} ${elevationLine(city.name, city.slug)} ${
     g.exposure === 'coastal' || g.exposure === 'near-coastal'
@@ -530,13 +536,11 @@ export function getCityContent(city: City): CityContent {
       : `Siding, trim, windows and doors for ${city.name} homes, ${g.milesFromHQ} miles ${g.direction} of our Charlton shop.`,
     placement: isHome
       ? `${city.name} is home: the shop is at 13 Stoneybrook Road (${city.zip}), in ${g.county} County, ${g.milesFromCoast} miles from the coast.`
-      : `${city.name} (${city.zip}) is in ${g.county} County, ${g.drive}. It is the ${ordinal(shopRank)} closest of the 109 towns we serve, and ${g.milesFromCoast} miles from the coast. The towns next to it are ${neighbours
+      : `${city.name} (${city.zip}) is in ${g.county} County, ${plainDrive(g.drive)}. It is the ${ordinal(shopRank)} closest of the 109 towns we serve, and ${g.milesFromCoast} miles from the coast. The towns next to it are ${neighbours
           .map((n) => `${n.name} (${n.miles} mi)`)
           .join(', ')}. ${tripLine(city.name, city.slug)}`,
     climate: `${BAND_STORY[g.exposure]} ${elevationLine(city.name, city.slug)} ${
-      g.exposure === 'inland' || g.exposure === 'upland'
-        ? `${city.name}, ${g.milesFromCoast} miles from salt water, is in that group.`
-        : `${city.name}, ${g.milesFromCoast} miles from the water, is in that group.`
+      `${city.name} is ${g.milesFromCoast} miles from salt water.`
     }`,
     housing: homesParagraph(city.name, city.slug),
     neighbours,
@@ -562,10 +566,6 @@ export function getCityContent(city: City): CityContent {
       {
         q: `Which towns near ${city.name} do you serve?`,
         a: `All of its neighbours: ${neighbours.map((n) => `${n.name} (${n.miles} mi)`).join(', ')}, plus the rest of our 109-town area.`,
-      },
-      {
-        q: `Are you licensed to work in ${city.name}?`,
-        a: `Yes. Maia Construction is a Massachusetts Home Improvement Contractor, HIC #${HIC_NUMBER}, insured, and we pull the ${city.name} permit ourselves.`,
       },
     ],
     title: `Siding Contractor in ${city.name}, MA | Maia Construction`,
