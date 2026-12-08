@@ -12,8 +12,10 @@ export const ADDRESS = {
   state: 'MA',
   zip: '01507',
   full: '13 Stoneybrook Rd, Charlton, MA 01507',
-  lat: 42.1348,
-  lng: -71.9698,
+  // The shop itself (13 Stoneybrook Rd), as pinned on the Google Business
+  // Profile, not the centre of Charlton, which is about 3 miles south.
+  lat: 42.17939,
+  lng: -71.96935,
 };
 
 // Service-specific photos

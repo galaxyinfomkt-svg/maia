@@ -109,7 +109,7 @@ export default function VideoGallery({
         {/* CTA */}
         <div className="text-center mt-12">
           <a
-            href="https://www.youtube.com/@maiaconstruction"
+            href="https://www.youtube.com/@maiaconstruction581"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center px-8 py-4 bg-red-600 text-white rounded-full font-bold hover:bg-red-700 transition-all"

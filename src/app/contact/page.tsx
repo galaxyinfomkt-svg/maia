@@ -4,6 +4,8 @@ import { Hero } from '@/components/sections';
 import { ContactForm } from '@/components/forms';
 import { JsonLd } from '@/components/seo';
 import ProofLine from '@/components/ProofLine';
+import { cities } from '@/lib/cities';
+import { TOWN_COUNT } from '@/lib/site-facts';
 import { SITE_NAME, PHONE, PHONE_LINK, ADDRESS, BUSINESS_HOURS, IMAGES, LOGO_URL, HIC_NUMBER } from '@/lib/constants';
 
 export const metadata: Metadata = {
@@ -20,6 +22,9 @@ export const metadata: Metadata = {
     canonical: 'https://maiaconstruction.com/contact',
   },
 };
+
+/** The six towns closest to the shop, from the data (never a typed list). */
+const nearestCities = [...cities].sort((a, b) => a.distance - b.distance).slice(0, 6);
 
 export default function ContactPage() {
   const contactSchema = {
@@ -53,10 +58,6 @@ export default function ContactPage() {
     {
       q: 'Are you licensed and insured?',
       a: `Absolutely. Maia Construction is fully licensed (MA HIC #${HIC_NUMBER}) and insured to work throughout Massachusetts. We carry comprehensive liability and workers' compensation insurance.`,
-    },
-    {
-      q: 'What warranty do you offer?',
-      a: 'We stand behind our work with a comprehensive warranty on both materials and labor. Specific warranty terms vary by product and are detailed in your contract.',
     },
     {
       q: 'Do you handle permits?',
@@ -131,7 +132,7 @@ export default function ContactPage() {
                   <div>
                     <h3 className="text-xl font-bold text-slate-900 mb-1">Location</h3>
                     <p className="text-gray-600">{ADDRESS.full}</p>
-                    <p className="text-gray-500 text-sm mt-1">Serving all of Massachusetts</p>
+                    <p className="text-gray-500 text-sm mt-1">Serving {TOWN_COUNT} Massachusetts towns</p>
                   </div>
                 </div>
 
@@ -154,17 +155,24 @@ export default function ContactPage() {
               <div className="mt-12 bg-slate-100 rounded-2xl p-8">
                 <h3 className="text-xl font-bold text-slate-900 mb-4">Service Area</h3>
                 <p className="text-gray-600 mb-4">
-                  We proudly serve over 100 cities throughout Massachusetts, including:
+                  Our crew works in {TOWN_COUNT} Massachusetts towns. The closest to our Charlton shop:
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  {['Marlborough', 'Framingham', 'Worcester', 'Natick', 'Hudson', 'Shrewsbury'].map((city) => (
-                    <span key={city} className="px-3 py-1 bg-white rounded-full text-sm text-slate-700 border border-slate-200">
-                      {city}
-                    </span>
+                  {nearestCities.map((city) => (
+                    <Link
+                      key={city.slug}
+                      href={`/cities/${city.slug}/`}
+                      className="inline-flex min-h-11 items-center px-3 py-1 bg-white rounded-full text-sm text-slate-700 border border-slate-200 hover:border-amber-400"
+                    >
+                      {city.name}
+                    </Link>
                   ))}
-                  <span className="px-3 py-1 bg-amber-400 rounded-full text-sm text-slate-900 font-semibold">
-                    + 100 more
-                  </span>
+                  <Link
+                    href="/cities/"
+                    className="inline-flex min-h-11 items-center px-3 py-1 bg-amber-400 rounded-full text-sm text-slate-900 font-semibold"
+                  >
+                    + {TOWN_COUNT - nearestCities.length} more
+                  </Link>
                 </div>
               </div>
             </div>

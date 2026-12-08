@@ -8,6 +8,7 @@ import { services, getServiceBySlug } from '@/lib/services';
 import { cities } from '@/lib/cities';
 import { SITE_NAME, PHONE, SITE_URL, HIC_NUMBER , heroPhotoFor } from '@/lib/constants';
 import { AVERAGE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews';
+import { TOWN_COUNT } from '@/lib/site-facts';
 
 const BeforeAfter = dynamic(() => import('@/components/sections/BeforeAfter'), {
   loading: () => <div className="py-24 bg-slate-900" />,
@@ -112,7 +113,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
             in Massachusetts
           </>
         }
-        subtitle={`${service.shortDescription} Our own crew, from Charlton to 109 towns.`}
+        subtitle={`${service.shortDescription} Our own crew, from Charlton to ${TOWN_COUNT} towns.`}
         backgroundImage={heroPhotoFor(`service/${service.slug}`)}
       />
 
@@ -233,7 +234,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
 
       <ServicesSection title="Our other services" subtitle="Everything on the outside of the house, from the siding to the trim." exclude={service.slug} />
 
-      <CTASection title={`Free ${service.name.toLowerCase()} estimate`} subtitle={`We come to you anywhere in our 109 towns. Call ${PHONE} or request a quote.`} />
+      <CTASection title={`Free ${service.name.toLowerCase()} estimate`} subtitle={`We come to you anywhere in our ${TOWN_COUNT} towns. Call ${PHONE} or request a free written estimate.`} />
     </>
   );
 }

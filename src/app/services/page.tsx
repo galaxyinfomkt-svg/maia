@@ -6,6 +6,8 @@ import { JsonLd } from '@/components/seo';
 import { services } from '@/lib/services';
 import { cities } from '@/lib/cities';
 import { SITE_NAME, IMAGES, SITE_URL, HIC_NUMBER, PHONE } from '@/lib/constants';
+import { TOWN_COUNT } from '@/lib/site-facts';
+import { AVERAGE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews';
 
 export const metadata: Metadata = {
   title: `Siding, Trim, Windows & Doors in Massachusetts | Maia Construction`,
@@ -48,7 +50,7 @@ export default function ServicesPage() {
 
       <Hero
         title="Expert Home Exterior Services"
-        subtitle="Transform your home with premium siding, energy-efficient windows, and secure doors — backed by industry-leading warranties"
+        subtitle="Every kind of siding, the trim that ties it together, and the windows and doors set into it, installed by our own crew"
         badge="MA Licensed & Insured"
         backgroundImage={IMAGES.generalContractor2}
         showCTA={false}
@@ -71,7 +73,7 @@ export default function ServicesPage() {
                   <div className="relative h-[400px] rounded-2xl overflow-hidden shadow-2xl">
                     <Image
                       src={service.image}
-                      alt={`Professional ${service.name.toLowerCase()} installation in Massachusetts by Maia Construction - licensed contractor serving Marlborough, Framingham, Worcester MA`}
+                      alt={`${service.name} in Massachusetts by Maia Construction, a licensed contractor based in Charlton`}
                       fill
                       className="object-cover"
                     />
@@ -176,16 +178,16 @@ export default function ServicesPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto aeo-answer">
             <h2 className="text-3xl font-bold text-slate-900 mb-6">
-              Home Improvement Services in Massachusetts
+              Siding, Trim, Window and Door Services in Massachusetts
             </h2>
             <p className="text-lg text-gray-600 mb-6">
-              <strong>{SITE_NAME}</strong> offers comprehensive home exterior services across Massachusetts.
-              As a licensed contractor (MA HIC #{HIC_NUMBER}) with a perfect 5.0-star rating, we specialize
+              <strong>{SITE_NAME}</strong> does exterior work only, in {TOWN_COUNT} Massachusetts towns.
+              As a licensed contractor (MA HIC #{HIC_NUMBER}) rated {AVERAGE_RATING} on Google from {GOOGLE_REVIEW_COUNT} reviews, we specialize
               in <Link href="/services/siding" className="text-amber-600 hover:underline font-semibold">siding installation</Link> (vinyl and James Hardie fiber cement),{' '}
               <Link href="/services/windows" className="text-amber-600 hover:underline font-semibold">ENERGY STAR window replacement</Link>,{' '}
               <Link href="/services/doors" className="text-amber-600 hover:underline font-semibold">premium door installation</Link>, and{' '}
               <Link href="/services/exterior-trim" className="text-amber-600 hover:underline font-semibold">exterior trim</Link>.
-              Every project includes free estimates, transparent pricing, and 25-50 year manufacturer warranties.
+              Every project starts with a free written estimate that states the scope and the price.
             </p>
           </div>
         </div>

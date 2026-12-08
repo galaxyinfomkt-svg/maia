@@ -6,7 +6,8 @@ import Link from 'next/link';
 import { HeroWithForm, CTASection, WhyChooseUs, ReviewsHighlight } from '@/components/sections';
 import { JsonLd, organizationSchema, websiteSchema } from '@/components/seo';
 import { services } from '@/lib/services';
-import { GOOGLE_REVIEW_COUNT } from '@/lib/reviews';
+import { GOOGLE_REVIEW_COUNT, AVERAGE_RATING } from '@/lib/reviews';
+import { TOWN_COUNT } from '@/lib/site-facts';
 import { SITE_NAME, HIC_NUMBER, PHONE, SITE_URL, PHONE_LINK, SOCIAL_LINKS, ADDRESS, BUSINESS_HOURS, EMAIL, REAL_PHOTOS, SERVICE_PHOTOS } from '@/lib/constants';
 
 export const metadata: Metadata = {
@@ -56,17 +57,16 @@ export default function HomePage() {
 
       {/* ========== SECTION 1: HERO WITH FORM ========== */}
       <HeroWithForm
-        badge={`109 towns · 5.0 on Google · HIC #${HIC_NUMBER}`}
+        badge={`${TOWN_COUNT} towns · ${AVERAGE_RATING} on Google · HIC #${HIC_NUMBER}`}
         title={
           <>
-            Professional{' '}
             <span className="bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 bg-clip-text text-transparent">
               Siding, Windows & Doors
             </span>{' '}
-            Contractor in Massachusetts
+            for Massachusetts Homes
           </>
         }
-        subtitle={`Siding, trim, windows and doors, installed by our own crew. Licensed and insured, working out of Charlton and serving 109 towns.`}
+        subtitle={`Installed by our own crew from Charlton, across ${TOWN_COUNT} towns. ${AVERAGE_RATING} from ${GOOGLE_REVIEW_COUNT} Google reviews. Free written estimate.`}
       />
 
       {/* ========== SECTION 2: GOOGLE REVIEWS BAR ========== */}
@@ -149,31 +149,31 @@ export default function HomePage() {
               </h2>
               <div className="space-y-5 text-gray-300 leading-relaxed">
                 <p>
-                  Founded by <strong className="text-amber-400">Marcos</strong>, {SITE_NAME} is a premier siding, window, and door contractor based in Charlton, Massachusetts. With over a decade of hands-on experience in the construction industry, Marcos and his team have built a reputation for delivering exceptional craftsmanship, honest pricing, and reliable service to homeowners across the state.
+                  Founded by <strong className="text-amber-400">Marcos</strong>, {SITE_NAME} is a siding, window and door contractor based in Charlton, Massachusetts. The work is done by our own crew, and every job starts with a free written estimate that puts the scope and the price on paper.
                 </p>
                 <p>
                   Under Marcos&apos;s leadership, our team specializes in <strong>exterior home improvement</strong> — the first line of defense for every Massachusetts home. From complete siding replacements to energy-efficient window upgrades, we ensure that every installation is precise, durable, and built to withstand New England&apos;s demanding climate for decades.
                 </p>
                 <p>
-                  Beyond our core services, we offer comprehensive general contracting including structural repairs, trim work, and full exterior renovations. Whether you&apos;re protecting your family from harsh winters, boosting your home&apos;s curb appeal, or increasing property value, Marcos and the {SITE_NAME} team have the expertise to get the job done right.
+                  We work on the outside of the house only: siding, exterior trim, windows and doors. We do not do interior remodelling, kitchens, bathrooms or additions, so the crew stays on the work it does every week.
                 </p>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-8">
                 <div className="text-center">
-                  <p className="text-3xl font-bold text-amber-400">109</p>
-                  <p className="text-sm text-gray-400">Cities Served</p>
+                  <p className="text-3xl font-bold text-amber-400">{TOWN_COUNT}</p>
+                  <p className="text-sm text-gray-400">Towns Served</p>
                 </div>
                 <div className="text-center">
-                  <p className="text-3xl font-bold text-amber-400">19</p>
-                  <p className="text-sm text-gray-400">5-Star Reviews</p>
+                  <p className="text-3xl font-bold text-amber-400">{GOOGLE_REVIEW_COUNT}</p>
+                  <p className="text-sm text-gray-400">Google Reviews</p>
                 </div>
                 <div className="text-center">
-                  <p className="text-3xl font-bold text-amber-400">100%</p>
-                  <p className="text-sm text-gray-400">Licensed & Insured</p>
+                  <p className="text-3xl font-bold text-amber-400">{AVERAGE_RATING}</p>
+                  <p className="text-sm text-gray-400">Google Rating</p>
                 </div>
                 <div className="text-center">
-                  <p className="text-3xl font-bold text-amber-400">24hr</p>
-                  <p className="text-sm text-gray-400">Response Time</p>
+                  <p className="text-3xl font-bold text-amber-400">Free</p>
+                  <p className="text-sm text-gray-400">Written Estimates</p>
                 </div>
               </div>
               <div className="mt-8 inline-flex items-center gap-3 bg-amber-400/10 border border-amber-400/30 rounded-xl px-6 py-3">
@@ -251,7 +251,7 @@ export default function HomePage() {
               Get Your <span className="text-amber-500">Free Estimate</span> Today
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Ready to start your project? Contact us for a free, no-obligation estimate. We respond within 24 hours.
+              Ready to start your project? Contact us for a free, no-obligation written estimate.
             </p>
             <div className="w-24 h-1 bg-gradient-to-r from-amber-400 to-yellow-300 mx-auto mt-6" />
           </div>
@@ -300,7 +300,7 @@ export default function HomePage() {
                     <p className="text-xs text-gray-500">HIC #{HIC_NUMBER}</p>
                   </div>
                   <div className="bg-slate-50 p-3 rounded-lg text-center">
-                    <p className="font-bold text-slate-900">5-Star</p>
+                    <p className="font-bold text-slate-900">{AVERAGE_RATING} on Google</p>
                     <p className="text-xs text-gray-500">{GOOGLE_REVIEW_COUNT} Reviews</p>
                   </div>
                   <div className="bg-slate-50 p-3 rounded-lg text-center">
@@ -308,8 +308,8 @@ export default function HomePage() {
                     <p className="text-xs text-gray-500">Estimates</p>
                   </div>
                   <div className="bg-slate-50 p-3 rounded-lg text-center">
-                    <p className="font-bold text-slate-900">Warranty</p>
-                    <p className="text-xs text-gray-500">25-50 Years</p>
+                    <p className="font-bold text-slate-900">Our Own</p>
+                    <p className="text-xs text-gray-500">Crew</p>
                   </div>
                 </div>
               </div>
@@ -329,7 +329,7 @@ export default function HomePage() {
                 />
               </div>
               <p className="text-center text-gray-500 text-sm">
-                Serving all of Central Massachusetts — We come to you for free estimates!
+                Serving {TOWN_COUNT} Massachusetts towns from Charlton. We come to you for free estimates.
               </p>
             </div>
           </div>

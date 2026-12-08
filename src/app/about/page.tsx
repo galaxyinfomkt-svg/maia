@@ -4,7 +4,8 @@ import Link from 'next/link';
 import { Hero, CTASection } from '@/components/sections';
 import { JsonLd } from '@/components/seo';
 import { SITE_NAME, IMAGES, PHONE, ADDRESS, LOGO_URL, HIC_NUMBER, SITE_URL } from '@/lib/constants';
-import { GOOGLE_REVIEW_COUNT } from '@/lib/reviews';
+import { GOOGLE_REVIEW_COUNT, AVERAGE_RATING } from '@/lib/reviews';
+import { TOWN_COUNT, COUNTY_COUNT, LEGAL_NAME } from '@/lib/site-facts';
 
 export const metadata: Metadata = {
   title: `About ${SITE_NAME} | Since 2015 | 500+ Projects | 5.0★ Google Rating`,
@@ -13,20 +14,12 @@ export const metadata: Metadata = {
     'about Maia Construction',
     'Massachusetts contractor history',
     'family owned contractor MA',
-    'Marlborough home improvement company',
     'trusted contractor Massachusetts',
   ],
   alternates: {
     canonical: 'https://maiaconstruction.com/about',
   },
 };
-
-const milestones = [
-  { year: '2015', title: 'Founded', description: 'Marcos Alves founded Maia Construction with a vision for quality craftsmanship.' },
-  { year: '2017', title: 'Expanded Services', description: 'Added comprehensive window and door installation services.' },
-  { year: '2020', title: '500+ Projects', description: 'Completed over 500 successful home improvement projects.' },
-  { year: '2024', title: '109 Towns', description: 'Now serving 109 towns across Middlesex, Worcester, Norfolk and Essex counties.' },
-];
 
 export default function AboutPage() {
   const organizationSchema = {
@@ -74,13 +67,12 @@ export default function AboutPage() {
               <div className="w-24 h-1 bg-gradient-to-r from-amber-400 to-yellow-300 mb-8" />
               <div className="space-y-4 text-gray-600 text-lg">
                 <p>
-                  Founded by Marcos Alves in 2015, Maia Construction began with a simple mission:
-                  to provide Massachusetts homeowners with quality craftsmanship they can trust.
+                  Maia Construction was founded by Marcos with a simple mission: to give
+                  Massachusetts homeowners exterior work they can trust, at a price agreed in writing.
                 </p>
                 <p>
-                  What started as a small siding installation business has grown into a
-                  comprehensive home improvement company serving over 100 communities
-                  across the state.
+                  We are a siding, window and door contractor based at {ADDRESS.full}. Our own crew
+                  works in {TOWN_COUNT} towns across Worcester, Middlesex, Norfolk and Essex counties.
                 </p>
                 <p>
                   Our team combines traditional craftsmanship with modern techniques and
@@ -98,14 +90,14 @@ export default function AboutPage() {
               <div className="relative h-[500px] rounded-2xl overflow-hidden shadow-2xl">
                 <Image
                   src={IMAGES.hero}
-                  alt="Maia Construction team completing a siding installation project in Marlborough Massachusetts - licensed contractor HIC #204634 serving 109 Massachusetts towns"
+                  alt="Finished siding job by Maia Construction, a licensed Massachusetts contractor (HIC #204634) based in Charlton"
                   fill
                   className="object-cover"
                 />
               </div>
               <div className="absolute -bottom-6 -left-6 bg-amber-400 text-slate-900 p-6 rounded-2xl shadow-lg">
-                <p className="text-4xl font-bold">10+</p>
-                <p className="font-semibold">Years Experience</p>
+                <p className="text-2xl font-bold">HIC #{HIC_NUMBER}</p>
+                <p className="font-semibold">Massachusetts registered</p>
               </div>
             </div>
           </div>
@@ -163,47 +155,15 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Timeline Section */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-slate-900 mb-4">Our Journey</h2>
-            <div className="w-24 h-1 bg-gradient-to-r from-amber-400 to-yellow-300 mx-auto" />
-          </div>
-
-          <div className="max-w-4xl mx-auto">
-            {milestones.map((milestone, index) => (
-              <div
-                key={index}
-                className="flex gap-8 mb-12 last:mb-0"
-              >
-                <div className="flex flex-col items-center">
-                  <div className="w-16 h-16 bg-amber-400 rounded-full flex items-center justify-center text-slate-900 font-bold text-lg">
-                    {milestone.year}
-                  </div>
-                  {index < milestones.length - 1 && (
-                    <div className="w-0.5 h-full bg-amber-200 mt-4" />
-                  )}
-                </div>
-                <div className="flex-1 pb-8">
-                  <h3 className="text-2xl font-bold text-slate-900 mb-2">{milestone.title}</h3>
-                  <p className="text-gray-600">{milestone.description}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Stats Section */}
       <section className="py-24 bg-slate-900">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             {[
-              { number: '500+', label: 'Projects Completed' },
-              { number: '109', label: 'Towns Served' },
-              { number: '10+', label: 'Years Experience' },
-              { number: '5.0', label: 'Star Rating' },
+              { number: String(TOWN_COUNT), label: 'Towns Served' },
+              { number: String(COUNTY_COUNT), label: 'Counties' },
+              { number: AVERAGE_RATING, label: 'Google Rating' },
+              { number: String(GOOGLE_REVIEW_COUNT), label: 'Google Reviews' },
             ].map((stat, index) => (
               <div key={index}>
                 <p className="text-5xl md:text-6xl font-bold text-amber-400 mb-2">{stat.number}</p>
@@ -219,21 +179,20 @@ export default function AboutPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto aeo-answer aeo-speakable">
             <h2 className="text-3xl font-bold text-slate-900 mb-6">
-              About {SITE_NAME} — Massachusetts Home Improvement Contractor
+              About {SITE_NAME}: Massachusetts Siding, Window and Door Contractor
             </h2>
             <p className="text-lg text-gray-600 mb-4">
-              {SITE_NAME} is a family-owned home improvement company founded in 2015 by Marcos, based in
-              Charlton, Massachusetts. Licensed under MA HIC #{HIC_NUMBER} and fully insured, we have
-              completed over 500 projects across Massachusetts. Our services include{' '}
+              {SITE_NAME} is a family-owned siding, window and door contractor founded by Marcos and based at{' '}
+              {ADDRESS.full}. The business is registered in Massachusetts as {LEGAL_NAME}, Home Improvement
+              Contractor #{HIC_NUMBER}, and insured. Our services include{' '}
               <Link href="/services/siding" className="text-amber-600 hover:underline font-semibold">professional siding installation</Link>,{' '}
               <Link href="/services/windows" className="text-amber-600 hover:underline font-semibold">energy-efficient window replacement</Link>,{' '}
               <Link href="/services/doors" className="text-amber-600 hover:underline font-semibold">premium door installation</Link>, and{' '}
               <Link href="/services/exterior-trim" className="text-amber-600 hover:underline font-semibold">exterior trim</Link>.
             </p>
             <p className="text-gray-600 mb-6">
-              We are certified installers for James Hardie, CertainTeed, and Alside, and all our window
-              installations meet ENERGY STAR standards. With a 5.0-star Google rating from {GOOGLE_REVIEW_COUNT}
-              reviews, we are committed to quality craftsmanship and customer satisfaction. Call{' '}
+              The installation is done by our own crew, and every estimate is free and written. We hold
+              a {AVERAGE_RATING}-star Google rating from {GOOGLE_REVIEW_COUNT} reviews. Call{' '}
               <a href="tel:+15088599880" className="text-amber-600 font-semibold">{PHONE}</a>{' '}
               or <Link href="/contact" className="text-amber-600 hover:underline font-semibold">request a free estimate online</Link>.
             </p>

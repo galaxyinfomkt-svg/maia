@@ -46,7 +46,7 @@ export default function TermsPage() {
               <li>Siding installation and replacement (vinyl, fiber cement, James Hardie)</li>
               <li>Window installation and replacement (energy-efficient, ENERGY STAR certified)</li>
               <li>Door installation and replacement (entry doors, storm doors, patio doors)</li>
-              <li>General contracting and exterior renovation</li>
+              <li>Exterior trim, soffit and fascia</li>
             </ul>
             <p className="text-gray-600 mb-8">
               All services are subject to a separate written contract between {SITE_NAME} and the homeowner,

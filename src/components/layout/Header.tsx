@@ -39,7 +39,7 @@ export default function Header() {
               <div className="relative w-24 h-14 sm:w-28 sm:h-16 lg:w-32 lg:h-[76px]">
                 <Image
                   src="/images/logo-header.webp"
-                  alt={`${SITE_NAME} logo - Licensed siding, windows and doors contractor in Marlborough Massachusetts - HIC #204634 - serving 109 Massachusetts towns`}
+                  alt={`${SITE_NAME} logo`}
                   fill
                   sizes="(max-width: 640px) 96px, (max-width: 1024px) 112px, 128px"
                   className="object-contain"

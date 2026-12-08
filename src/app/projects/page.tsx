@@ -5,7 +5,9 @@ import Link from 'next/link';
 import { Hero, CTASection } from '@/components/sections';
 import { JsonLd } from '@/components/seo';
 import { SITE_NAME, SITE_URL, IMAGES } from '@/lib/constants';
-import { projects, galleryPhotos } from '@/lib/projects';
+import { projects, galleryPhotos, detailedProjects } from '@/lib/projects';
+import { TOWN_COUNT } from '@/lib/site-facts';
+import { AVERAGE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews';
 import { CITY_GEO } from '@/lib/project-geo';
 
 const BeforeAfter = dynamic(() => import('@/components/sections/BeforeAfter'), {
@@ -29,8 +31,8 @@ const orderedProjects = [
 ];
 
 export const metadata: Metadata = {
-  title: '500+ Projects Completed | Before & After Photos | MA Contractor',
-  description: `See 500+ real before & after transformations — siding, windows & doors across Massachusetts. ★5.0 rated craftsmanship. View our portfolio and get inspired for your home!`,
+  title: 'Siding, Window & Door Projects: Before & After Photos',
+  description: `Real before and after photos of siding, window and door jobs by Maia Construction, each named by town. Licensed MA HIC #204634.`,
   alternates: {
     canonical: 'https://maiaconstruction.com/projects',
   },
@@ -91,20 +93,20 @@ export default function ProjectsPage() {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-              <p className="text-5xl font-bold text-amber-400 mb-2">500+</p>
-              <p className="text-white/80">Projects Completed</p>
+              <p className="text-5xl font-bold text-amber-400 mb-2">{detailedProjects.length}</p>
+              <p className="text-white/80">Jobs Documented Here</p>
             </div>
             <div>
-              <p className="text-5xl font-bold text-amber-400 mb-2">109</p>
-              <p className="text-white/80">Cities Served</p>
+              <p className="text-5xl font-bold text-amber-400 mb-2">{TOWN_COUNT}</p>
+              <p className="text-white/80">Towns Served</p>
             </div>
             <div>
-              <p className="text-5xl font-bold text-amber-400 mb-2">10+</p>
-              <p className="text-white/80">Years Experience</p>
+              <p className="text-5xl font-bold text-amber-400 mb-2">{GOOGLE_REVIEW_COUNT}</p>
+              <p className="text-white/80">Google Reviews</p>
             </div>
             <div>
-              <p className="text-5xl font-bold text-amber-400 mb-2">5.0</p>
-              <p className="text-white/80">Star Rating</p>
+              <p className="text-5xl font-bold text-amber-400 mb-2">{AVERAGE_RATING}</p>
+              <p className="text-white/80">Google Rating</p>
             </div>
           </div>
         </div>
@@ -246,7 +248,7 @@ export default function ProjectsPage() {
               >
                 <Image
                   src={service.image}
-                  alt={`${service.name} installation services in Marlborough Massachusetts - Maia Construction professional ${service.name.toLowerCase()} contractor serving 100+ MA cities`}
+                  alt={`${service.name} by Maia Construction, a Massachusetts contractor based in Charlton`}
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-500"
                 />

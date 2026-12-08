@@ -1,5 +1,13 @@
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import { PHONE, PHONE_LINK, SITE_NAME } from '@/lib/constants';
+import { TOWN_COUNT } from '@/lib/site-facts';
+
+// The 404 used to go out with the home page's title and two robots tags.
+export const metadata: Metadata = {
+  title: 'Page not found',
+  robots: { index: false, follow: true },
+};
 
 export default function NotFound() {
   return (
@@ -78,7 +86,7 @@ export default function NotFound() {
 
         {/* SEO-friendly content */}
         <p className="text-white/60 text-sm mt-8">
-          {SITE_NAME} — Massachusetts Licensed Contractor serving 109 towns
+          {SITE_NAME}: licensed Massachusetts contractor serving {TOWN_COUNT} towns
         </p>
       </div>
     </section>

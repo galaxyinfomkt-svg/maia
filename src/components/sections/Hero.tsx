@@ -42,7 +42,7 @@ export default function Hero({
       {/* Background */}
       <Image
         src={backgroundImage || IMAGES.hero}
-        alt="Massachusetts home exterior renovation by Maia Construction - professional siding, windows and doors installation in Marlborough MA"
+        alt="Finished siding job by Maia Construction, a Massachusetts siding, window and door contractor based in Charlton"
         fill
         sizes="100vw"
         className="object-cover"

@@ -8,6 +8,8 @@ import Analytics from '@/components/Analytics';
 import { SITE_NAME, SITE_URL, PHONE, ADDRESS, HIC_NUMBER, LOGO_URL, OG_IMAGE, OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT } from '@/lib/constants';
 
 import Script from "next/script";
+import { TOWN_COUNT } from '@/lib/site-facts';
+import { AVERAGE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews';
 const inter = Inter({
   subsets: ['latin'],
   variable: '--font-inter',
@@ -19,7 +21,7 @@ export const metadata: Metadata = {
     default: `Siding Contractor MA | Windows, Doors & Exterior | ${SITE_NAME}`,
     template: `%s | ${SITE_NAME}`,
   },
-  description: `Siding contractor in Massachusetts: vinyl, fiber cement, cedar, clapboard, trim, windows and doors. 5.0 from 21 Google reviews. Licensed HIC #${HIC_NUMBER} & insured. FREE estimates. Call ${PHONE}`,
+  description: `Siding contractor in Massachusetts: vinyl, fiber cement, cedar, clapboard, trim, windows and doors. ${AVERAGE_RATING} from ${GOOGLE_REVIEW_COUNT} Google reviews. Licensed HIC #${HIC_NUMBER} & insured. FREE estimates. Call ${PHONE}`,
   icons: {
     icon: '/images/logo-200.png',
     shortcut: '/images/logo-200.png',
@@ -27,13 +29,11 @@ export const metadata: Metadata = {
   },
   keywords: [
     'siding installation Massachusetts',
-    'siding contractor Boston MA',
     'vinyl siding installation Worcester',
     'fiber cement siding Massachusetts',
     'window replacement Massachusetts',
     'energy efficient windows MA',
     'door installation contractor MA',
-    'entry door replacement Boston',
     'home improvement Massachusetts',
     'exterior contractor Charlton MA',
     'exterior renovation New England',
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: SITE_NAME,
     title: `${SITE_NAME} | Siding Contractor in Massachusetts`,
-    description: 'Siding, trim, windows and doors across 109 Massachusetts towns. 500+ projects, 5.0 on Google, licensed HIC #204634.',
+    description: `Siding, trim, windows and doors across ${TOWN_COUNT} Massachusetts towns. ${AVERAGE_RATING} on Google (${GOOGLE_REVIEW_COUNT} reviews), licensed HIC #${HIC_NUMBER}.`,
     images: [
       {
         url: OG_IMAGE,
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: `${SITE_NAME} | Siding, Windows & Doors in Massachusetts`,
-    description: 'Licensed Massachusetts exterior contractor (HIC #204634). Siding, windows and doors, installed by our own crews. Free written estimates.',
+    description: `Licensed Massachusetts exterior contractor (HIC #${HIC_NUMBER}). Siding, windows and doors, installed by our own crew. Free written estimates.`,
     images: [OG_IMAGE],
   },
   robots: {

@@ -6,19 +6,12 @@ import { cities, getCitiesByCounty } from '@/lib/cities';
 import { services } from '@/lib/services';
 import { JsonLd } from '@/components/seo';
 import { SITE_NAME } from '@/lib/constants';
+import { COUNTY_COUNT } from '@/lib/site-facts';
+import { AVERAGE_RATING } from '@/lib/reviews';
 
 export const metadata: Metadata = {
-  title: 'Service Areas: 109 Massachusetts Towns | Maia Construction',
-  description: `Find us near you! Serving 109 Massachusetts towns — Boston, Worcester, Framingham, Natick, Marlborough & more. ★5.0 rated, same-day estimates across 5 counties. Call for FREE quote!`,
-  keywords: [
-    'contractor near me Massachusetts',
-    'siding installation Boston',
-    'window replacement Worcester',
-    'door contractor Framingham',
-    'home improvement Natick MA',
-    'Middlesex County contractor',
-    'Worcester County home improvement',
-  ],
+  title: `Service Areas: ${cities.length} Massachusetts Towns`,
+  description: `The ${cities.length} Massachusetts towns Maia Construction serves from its Charlton shop, for siding, trim, windows and doors. Licensed MA HIC #204634. Free written estimates.`,
   alternates: {
     canonical: 'https://maiaconstruction.com/cities',
   },
@@ -62,20 +55,20 @@ export default function CitiesPage() {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-              <p className="text-5xl font-bold text-amber-400 mb-2">{cities.length}+</p>
-              <p className="text-white/80">Cities Served</p>
+              <p className="text-5xl font-bold text-amber-400 mb-2">{cities.length}</p>
+              <p className="text-white/80">Towns Served</p>
             </div>
             <div>
-              <p className="text-5xl font-bold text-amber-400 mb-2">5</p>
+              <p className="text-5xl font-bold text-amber-400 mb-2">{COUNTY_COUNT}</p>
               <p className="text-white/80">Counties Covered</p>
             </div>
             <div>
-              <p className="text-5xl font-bold text-amber-400 mb-2">25</p>
-              <p className="text-white/80">Mile Radius</p>
+              <p className="text-5xl font-bold text-amber-400 mb-2">{AVERAGE_RATING}</p>
+              <p className="text-white/80">Google Rating</p>
             </div>
             <div>
-              <p className="text-5xl font-bold text-amber-400 mb-2">Same Day</p>
-              <p className="text-white/80">Estimates</p>
+              <p className="text-5xl font-bold text-amber-400 mb-2">Free</p>
+              <p className="text-white/80">Written Estimates</p>
             </div>
           </div>
         </div>
@@ -101,7 +94,7 @@ export default function CitiesPage() {
                     <div className="relative h-48 rounded-xl overflow-hidden mb-4">
                       <Image
                         src={service.image}
-                        alt={`${service.name} services available in 109 Massachusetts towns - professional installation`}
+                        alt={`${service.name} by Maia Construction, available in ${cities.length} Massachusetts towns`}
                         fill
                         className="object-cover"
                       />

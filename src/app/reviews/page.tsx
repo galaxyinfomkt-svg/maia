@@ -2,7 +2,8 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { ReviewsHighlight, EstimateBlock } from '@/components/sections';
 import { JsonLd } from '@/components/seo';
-import { SITE_NAME, PHONE, PHONE_LINK, SITE_URL, HIC_NUMBER } from '@/lib/constants';
+import { SITE_NAME, SITE_URL, HIC_NUMBER } from '@/lib/constants';
+import { TOWN_COUNT } from '@/lib/site-facts';
 import {
   reviews,
   completeReviews,
@@ -60,7 +61,7 @@ export default function ReviewsPage() {
       <section className="py-20 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white">
         <div className="container mx-auto px-4 text-center">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-amber-400/20 rounded-full text-amber-400 font-semibold text-sm mb-6">
-            5.0 Average Rating
+            {AVERAGE_RATING} Average Rating
           </div>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
             What Massachusetts Homeowners Say About{' '}
@@ -70,20 +71,20 @@ export default function ReviewsPage() {
           </h1>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-8">
             {GOOGLE_REVIEW_COUNT} 5-star Google reviews from real customers across Middlesex, Worcester, Norfolk, and Essex counties.
-            Licensed HIC #{HIC_NUMBER}. Serving 109 Massachusetts towns since 2015.
+            Licensed HIC #{HIC_NUMBER}. Serving {TOWN_COUNT} Massachusetts towns.
           </p>
           <div className="flex flex-wrap justify-center gap-6">
             <div className="text-center">
-              <p className="text-4xl font-bold text-amber-400">5.0</p>
+              <p className="text-4xl font-bold text-amber-400">{AVERAGE_RATING}</p>
               <p className="text-gray-400 text-sm">Google Rating</p>
             </div>
             <div className="text-center">
-              <p className="text-4xl font-bold text-amber-400">19</p>
-              <p className="text-gray-400 text-sm">Verified Reviews</p>
+              <p className="text-4xl font-bold text-amber-400">{GOOGLE_REVIEW_COUNT}</p>
+              <p className="text-gray-400 text-sm">Google Reviews</p>
             </div>
             <div className="text-center">
-              <p className="text-4xl font-bold text-amber-400">500+</p>
-              <p className="text-gray-400 text-sm">Projects Completed</p>
+              <p className="text-4xl font-bold text-amber-400">{TOWN_COUNT}</p>
+              <p className="text-gray-400 text-sm">Towns Served</p>
             </div>
             <div className="text-center">
               <p className="text-4xl font-bold text-amber-400">100%</p>
@@ -154,8 +155,9 @@ export default function ReviewsPage() {
             </div>
 
             <p className="text-center text-slate-500 text-sm mt-10 max-w-2xl mx-auto">
-              All {REVIEW_COUNT} reviews are from our Google Business Profile and are
-              reproduced here as written. Where Google truncates a review in its own
+              These {REVIEW_COUNT} reviews come from our Google Business Profile, which
+              shows {GOOGLE_REVIEW_COUNT} in total, and are reproduced here as written.
+              Where Google truncates a review in its own
               listing, we show the opening and link to the full text rather than
               paraphrasing it.
             </p>

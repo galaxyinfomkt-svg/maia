@@ -8,6 +8,9 @@ import { cities } from '@/lib/cities';
  */
 export const TOWN_COUNT = cities.length;
 
+/** Counties those towns sit in, also counted from the data. */
+export const COUNTY_COUNT = new Set(cities.map((c) => c.county)).size;
+
 /** The registered name of the business (Massachusetts state record). */
 export const LEGAL_NAME = 'Maia Construction Inc';
 

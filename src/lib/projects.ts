@@ -13,7 +13,7 @@
 
 import { IMAGES } from '@/lib/constants';
 
-export type ServiceName = 'Siding' | 'Windows' | 'Doors' | 'General Contractor';
+export type ServiceName = 'Siding' | 'Windows' | 'Doors' | 'Exterior';
 
 export interface ProjectPair {
   before: string;
@@ -404,10 +404,10 @@ export const galleryPhotos: GalleryPhoto[] = [
   { src: IMAGES.doors4, service: 'Doors',
     alt: 'Navy entry door with divided-lite glass and white trim on a navy clapboard porch, by Maia Construction',
     caption: 'Navy entry door with divided-lite glass.' },
-  { src: IMAGES.generalContractor, service: 'General Contractor',
+  { src: IMAGES.generalContractor, service: 'Exterior',
     alt: 'Sage-green clapboard rear elevation with a paver patio at dusk, by Maia Construction',
     caption: 'Rear elevation and patio after a full exterior.' },
-  { src: IMAGES.generalContractor2, service: 'General Contractor',
+  { src: IMAGES.generalContractor2, service: 'Exterior',
     alt: 'White board-and-batten new build with standing-seam metal roof accents, under construction by Maia Construction',
     caption: 'Board-and-batten new build with standing-seam accents.' },
 ];

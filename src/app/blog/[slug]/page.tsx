@@ -146,8 +146,8 @@ const blogContent: Record<string, React.ReactNode> = {
       <h2>Ready to Upgrade Your Siding?</h2>
       <p>
         At Maia Construction, we specialize in helping Massachusetts homeowners choose and install
-        the perfect siding for their homes. With over a decade of experience, we understand the
-        unique challenges of New England homes and can guide you through every step of the process.
+        the perfect siding for their homes. Our own crew installs vinyl, fiber cement and cedar,
+        and we can guide you through every step of the process.
       </p>
     </>
   ),
@@ -1038,7 +1038,7 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
       <ul>
         <li>Vinyl siding specialists</li>
-        <li>James Hardie certified installers</li>
+        <li>Fiber cement installers who follow the manufacturer&apos;s written instructions</li>
         <li>Cedar and wood siding experts</li>
       </ul>
 
@@ -1225,7 +1225,8 @@ const blogContent: Record<string, React.ReactNode> = {
 
       <h2>Installation Requirements</h2>
       <p>
-        James Hardie requires certified installers due to:
+        The James Hardie product warranty depends on installing to the company&apos;s written
+        instructions. That makes these points matter:
       </p>
       <ul>
         <li>Specific cutting and fastening requirements</li>

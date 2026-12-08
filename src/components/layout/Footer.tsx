@@ -4,6 +4,7 @@ import { SITE_NAME, PHONE, PHONE_LINK, ADDRESS, BUSINESS_HOURS, SOCIAL_LINKS, HI
 import { services } from '@/lib/services';
 import { cities } from '@/lib/cities';
 import ChatButton from '@/components/ChatButton';
+import { TOWN_COUNT, LEGAL_NAME } from '@/lib/site-facts';
 
 // Same 75 cities as before. They now point at /cities/, which is the URL the
 // canonical tag names, instead of the /massachusetts/ copy.
@@ -30,8 +31,8 @@ export default function Footer() {
               <span className="text-xl font-bold">{SITE_NAME}</span>
             </Link>
             <p className="text-gray-400 mb-6 text-sm">
-              Professional siding, window, and door installation serving Massachusetts.
-              Quality craftsmanship with over a decade of experience.
+              Siding, window and door contractor based in Charlton, Massachusetts.
+              Our own crew, free written estimates. MA HIC #{HIC_NUMBER}.
             </p>
             <div className="flex justify-center lg:justify-start space-x-3">
               <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-amber-400 hover:text-slate-900 transition-colors">
@@ -133,7 +134,7 @@ export default function Footer() {
       <div className="border-t border-white/10 py-8">
         <div className="max-w-4xl mx-auto px-8 text-center">
           <h3 className="text-base font-bold text-amber-400 mb-4">
-            Service Areas: 109 Massachusetts Towns
+            Service Areas: {TOWN_COUNT} Massachusetts Towns
           </h3>
           <p className="text-gray-400 text-xs leading-loose">
             {footerCities.map((city, index) => (
@@ -164,7 +165,7 @@ export default function Footer() {
             © {new Date().getFullYear()} {SITE_NAME}. All Rights Reserved.
           </p>
           <p className="text-gray-600 text-xs mt-1">
-            Licensed & Insured Contractor | Serving Massachusetts
+            {LEGAL_NAME} | Licensed & Insured Contractor | MA HIC #{HIC_NUMBER}
           </p>
           <div className="flex justify-center space-x-6 text-sm text-gray-500 mt-3">
             <Link href="/privacy/" className="inline-flex min-h-11 items-center hover:text-amber-400 transition-colors">Privacy Policy</Link>

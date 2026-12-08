@@ -1,6 +1,7 @@
 /**
- * The real Google Business Profile reviews — 19 of them, all 5 stars, which is
- * where the 5.0/19 aggregate on the organization entity comes from.
+ * Real Google Business Profile reviews, all 5 stars. The profile shows
+ * GOOGLE_REVIEW_COUNT reviews in total; the ones reproduced here are those
+ * we hold the text of (REVIEW_COUNT).
  *
  * These replace the five invented ones ("Michael R.", "Sarah K.", …) that used
  * to sit in the JSON-LD of every page while appearing nowhere on any of them.
