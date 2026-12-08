@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import { ReviewsHighlight } from '@/components/sections';
+import { ReviewsHighlight, EstimateBlock } from '@/components/sections';
 import { JsonLd } from '@/components/seo';
 import { SITE_NAME, PHONE, PHONE_LINK, SITE_URL, HIC_NUMBER } from '@/lib/constants';
 import {
@@ -166,20 +166,10 @@ export default function ReviewsPage() {
       {/* Live Google widget, as a second source */}
       <ReviewsHighlight />
 
-      {/* CTA */}
-      <section className="py-8 bg-gradient-to-r from-amber-400 to-yellow-300">
-        <div className="container mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-            <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-slate-900">Ready to Join Our 5-Star Family?</h2>
-              <p className="text-slate-700 mt-1">Get your free, no-obligation estimate today.</p>
-            </div>
-            <a href={PHONE_LINK} className="inline-flex items-center px-8 py-4 bg-slate-900 text-white rounded-full font-bold text-lg hover:bg-slate-800 transition-all whitespace-nowrap">
-              Call {PHONE}
-            </a>
-          </div>
-        </div>
-      </section>
+      <EstimateBlock
+        title="Get a free written estimate"
+        subtitle="The same crew these homeowners reviewed. Tell us about your house and we will come out and price it."
+      />
     </>
   );
 }

@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Hero } from '@/components/sections';
+import { EstimateBlock } from '@/components/sections';
 import { JsonLd, Breadcrumbs } from '@/components/seo';
 import { getAllPosts, getPostBySlug, getRecentPosts } from '@/lib/blog';
 import { SITE_NAME, PHONE, PHONE_LINK, SITE_URL } from '@/lib/constants';
@@ -1589,18 +1589,28 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 {content}
               </div>
 
-              {/* CTA */}
+              {/* CTA: jumps to the estimate form at the end of this page */}
               <div className="mt-12 p-8 bg-gradient-to-r from-slate-900 to-blue-900 rounded-2xl text-white">
-                <h3 className="text-2xl font-bold mb-4">Ready to Get Started?</h3>
+                <h3 className="text-2xl font-bold mb-4">Want a price for your house?</h3>
                 <p className="text-white/80 mb-6">
-                  Contact Maia Construction today for a free estimate on your home improvement project.
+                  Maia Construction gives free written estimates for siding, windows and doors.
                 </p>
-                <a
-                  href={PHONE_LINK}
-                  className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-900 rounded-full font-bold"
-                >
-                  Call {PHONE}
-                </a>
+                <div className="flex flex-wrap gap-3">
+                  <a
+                    href="#estimate"
+                    data-cta="article_end"
+                    className="inline-flex min-h-11 items-center px-8 py-4 bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-900 rounded-full font-bold"
+                  >
+                    Get a Free Estimate
+                  </a>
+                  <a
+                    href={PHONE_LINK}
+                    data-cta="article_end"
+                    className="inline-flex min-h-11 items-center px-8 py-4 border-2 border-white/60 text-white rounded-full font-bold"
+                  >
+                    Call {PHONE}
+                  </a>
+                </div>
               </div>
 
               {/* Follow Us */}
@@ -1712,6 +1722,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </div>
         </div>
       </article>
+
+      <EstimateBlock />
     </>
   );
 }

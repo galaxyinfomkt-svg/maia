@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { CTASection } from '@/components/sections';
+import { EstimateBlock } from '@/components/sections';
 import { JsonLd } from '@/components/seo';
 import { SITE_NAME, SITE_URL } from '@/lib/constants';
 import { detailedProjects, getProject, projectPhotos } from '@/lib/projects';
@@ -242,9 +242,9 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
         </section>
       )}
 
-      <CTASection
+      <EstimateBlock
         title={`Want a result like this in ${locality}?`}
-        subtitle="Tell us about your home and we'll come out and give you a free, no-pressure estimate."
+        subtitle="Tell us about your home and we will come out and give you a free written estimate."
       />
     </>
   );

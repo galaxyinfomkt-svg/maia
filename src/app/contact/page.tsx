@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Hero } from '@/components/sections';
 import { ContactForm } from '@/components/forms';
 import { JsonLd } from '@/components/seo';
+import ProofLine from '@/components/ProofLine';
 import { SITE_NAME, PHONE, PHONE_LINK, ADDRESS, BUSINESS_HOURS, IMAGES, LOGO_URL, HIC_NUMBER } from '@/lib/constants';
 
 export const metadata: Metadata = {
@@ -168,9 +169,11 @@ export default function ContactPage() {
               </div>
             </div>
 
-            {/* Contact Form */}
-            <div>
+            {/* Contact Form: first on a phone, second column on desktop */}
+            <div id="estimate" className="order-first scroll-mt-28 lg:order-none">
+              <h2 className="text-2xl font-bold text-slate-900 mb-4 lg:hidden">Get a free written estimate</h2>
               <ContactForm />
+              <ProofLine tone="light" className="mt-2" />
             </div>
           </div>
         </div>
