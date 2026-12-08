@@ -1,0 +1,29 @@
+{
+ "service": "siding-replacement",
+ "city": "shrewsbury",
+ "meta": "Siding replacement in Shrewsbury, MA: full tear-off to the sheathing, repair of what the old cladding hid, then new wrap, flashing and siding.",
+ "answer": "When the siding on a Shrewsbury house is past saving, Maia Construction strips it to the sheathing, repairs what the old cladding was hiding and re-sides in the material you choose. Hidden damage is photographed and charged at a rate written into the contract before work begins.",
+ "housesHeading": "Which Shrewsbury houses are due",
+ "houses": [
+  "Census figures by decade show Shrewsbury was built in waves. Fifteen percent of its homes date from the 1950s, 14 percent from the 1970s and 13 percent from the 1980s, and the largest share, 21 percent, came in the 1990s. By 1980, 51 percent of today's homes were standing. Each wave went up with a different first siding, and each wears out on its own clock.",
+  "The 1950s houses deserve the most care when opened. Asbestos-cement shingles were common on walls of that era and can lie under later vinyl or aluminium. Their removal and disposal are regulated by MassDEP under 310 CMR 7.15, so it pays to know what is underneath before a tear-off date is set.",
+  "Houses from the 1970s and 1980s more often carry early vinyl or aluminium that has gone chalky and brittle. Sometimes there are two layers, one nailed over the other. Everything comes off, because a new layer on top would hide soft sheathing and wet sills. On any house built before 1978, painted surfaces fall under federal lead-safe rules; ask for the handling plan in writing."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "A full tear-off is the natural moment to change material. Vinyl keeps upkeep low, fiber cement gives the look of painted boards and will not burn, and cedar or primed wood clapboard suits an older front. Underneath any of them the job is the same: repaired sheathing, fresh drainable wrap and flashing at every opening, the layers nobody sees once the wall is closed."
+ ],
+ "permitHeading": "Permit and historic check",
+ "permit": "A whole-house re-side needs a Shrewsbury building permit, which we file. The state inventory lists a Shrewsbury Historic District; ask the town whether your address falls inside it, because in a local district a visible change of wall material can need a certificate from the commission first.",
+ "nearbyHeading": "A full tear-off in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our split-level job in Natick, 19 miles east, was stripped and re-sided in grey vinyl over its original brick base, then finished with black shutters and white trim. It shows the replacement from bare wall to final trim."
+ },
+ "faqs": [
+  {"q": "Can new siding simply go over the old?", "a": "It is possible and rarely the right call. The old layer conceals rot in the sheathing and sills, and that damage keeps spreading behind the new panels."},
+  {"q": "What if you find rot once the siding is off?", "a": "Work pauses while we photograph it and walk you through it. The repair is priced at the rate already in the written scope."},
+  {"q": "How do I know if my house has two layers?", "a": "Look at the edge of a window casing or the bottom course. A thick, stepped edge often means one siding was laid over another."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP rule (40 CFR 745); M.G.L. c. 40C; Massachusetts Historical Commission inventory (MACRIS); our project records."
+}

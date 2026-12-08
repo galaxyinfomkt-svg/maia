@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "uxbridge",
+ "meta": "Door replacement in Uxbridge, MA: fiberglass and steel entry doors, patio sliders, French and storm doors, each set over a sill pan. Free written estimate.",
+ "answer": "Maia Construction replaces entry doors, patio sliders, French doors and storm doors in Uxbridge. The crew drives from our Charlton shop, about 27 road miles by Route 20 and Route 146, and every door goes in over a sill pan and is fixed through to the framing.",
+ "housesHeading": "Fixing the opening, not only the door",
+ "houses": [
+  "A door that sticks, drafts or leaks usually has an opening problem rather than a slab problem. Framing settles out of square, a threshold ends up at the wrong height after a floor is redone, or a sill was set without flashing and has been soaking up rain for years.",
+  "Cold seasons test that opening hard. With around 136 frost nights in an average Uxbridge year, water that slips under a threshold can freeze and lift it, and a sill that is already soft gets worse with each cycle. A sill pan beneath the new threshold turns that water back outside.",
+  "Sliding and French patio doors depend on a square, level frame to seal along their edges. We check both before ordering either kind."
+ ],
+ "materialHeading": "Fiberglass, steel and storm doors",
+ "material": [
+  "Fiberglass entry doors keep their shape and do not dent or rust, which suits a front exposed to weather. Insulated steel works well under a porch roof or another covered entry. Long screws through the hinges into the framing keep a heavy door from sagging. A ProVia storm door appears in one of our customer reviews, and Pella sliders in our job photos."
+ ],
+ "permitHeading": "Permit and lead-safe work",
+ "permit": "Ask us to check with the town's building department whether your door job needs a permit; if it does, we file it. On a home built before 1978, cutting out an old painted frame falls under federal lead-safe rules, so ask in writing how the work will be contained.",
+ "nearbyHeading": "Entry and patio doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 16 miles east of Uxbridge, we replaced a sliding patio door and installed a fiberglass entry door with sidelights. Each unit was set, insulated and finished with full casing."
+ },
+ "faqs": [
+  {"q": "Is the house secure while a door is being replaced?", "a": "An opening is never left unsecured overnight. If a door cannot be finished, the opening is closed and locked before the crew leaves."},
+  {"q": "Do you install storm doors on their own?", "a": "Yes. A storm door adds a layer in front of the entry and shields a wood door from driving rain."},
+  {"q": "Do you serve Douglas and Blackstone too?", "a": "Yes. Both are about 6 miles from Uxbridge, Douglas to the west and Blackstone to the southeast."}
+ ],
+ "sources": "NOAA RCC-ACIS, 1991-2020 averages; EPA RRP rule; Google review (July 2026); our project records."
+}

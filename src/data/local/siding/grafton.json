@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "grafton",
+ "meta": "Vinyl siding in Grafton, MA for detached homes, townhouse rows and condo buildings, hung loose so it can move. Free written estimate: (508) 859-9880.",
+ "answer": "Maia Construction hangs vinyl siding on Grafton houses, from detached colonials to attached townhouse rows, with our own crew out of Charlton. Panels are fastened loosely enough to slide as the temperature swings, over a drainable wrap with taped seams.",
+ "housesHeading": "Grafton's mix of buildings and what it means for vinyl",
+ "houses": [
+  "Of the 7,826 homes the Census counts in Grafton, 4,962 are detached. Next come 1,178 attached units, townhouse rows and side-by-side pairs sharing a wall, and 930 homes in buildings of five or more units. On a detached house, colour and profile are one family's decision. On an attached row, an owner re-siding one section needs a panel that sits comfortably beside the neighbour's, so exposure and colour family are picked with the adjoining wall in view.",
+  "Bigger condo buildings bring long, unbroken elevations. Each vinyl panel can grow or shrink about a quarter inch between a January night and a July afternoon, and across a wide wall that adds up at every lap. Nails sit in the centre of the slots, short of the flange, so each course floats. Panels driven down hard are the ones that ripple in August.",
+  "Wind is the other load. The state building code sets Grafton's design wind speed at 119 mph, so the manufacturer's high-wind nailing schedule matters on exposed gables and on upper storeys, where a gust finds a loose bottom course first."
+ ],
+ "materialHeading": "Standard or insulated panels",
+ "material": [
+  "Insulated vinyl has a foam backer fixed to the panel. It stiffens the face so it lies flatter over an uneven wall and adds insulation outside the sheathing, which pays most on an older detached house with thin wall cavities. Kick-out flashing goes wherever a roof edge ends against a wall, since that corner sends roof water straight down the siding."
+ ],
+ "permitHeading": "Permit and the condo association",
+ "permit": "Re-siding normally calls for a building permit; Grafton's building department makes that decision and the contractor files it. In a condominium, ask the association in writing whether it controls exterior colour and product before anything is ordered. Jobs over $1,000 come with a written contract showing HIC #204634.",
+ "nearbyHeading": "Our vinyl job in Framingham",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Framingham is 15 miles east. The vinyl on a Cape-style house there was replaced in navy blue. It shows the product and colour work on a detached house, not a shared wall."
+ },
+ "faqs": [
+  {
+   "q": "My townhouse shares a wall with the next unit. Can I re-side only my part?",
+   "a": "Often, if the association allows it. The break between old and new is set at a corner or trim board so the two products never overlap."
+  },
+  {
+   "q": "Why does my vinyl look wavy on hot days?",
+   "a": "It was probably nailed too tight. Vinyl that cannot slide pushes against itself and bows. Re-hanging those courses usually cures it if nothing has cracked."
+  },
+  {
+   "q": "Is vinyl sensible on an exposed, windy lot?",
+   "a": "It can be, if the panel has a strong nailing hem and the fasteners are spaced for the exposure. Ask to see the wind rating on the product sheet."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024); 780 CMR 10th ed., Table 301.2(2); M.G.L. c. 142A; our project records."
+}

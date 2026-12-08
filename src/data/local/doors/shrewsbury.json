@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "shrewsbury",
+ "meta": "Door installation in Shrewsbury, MA: fiberglass and steel entries, sliding and French patio doors and storm doors, each set on a flashed sill.",
+ "answer": "Maia Construction replaces entry doors, sliding and French patio doors and storm doors on Shrewsbury homes. Each new door sits on a sill pan and is fixed through to the framing, and no opening is left unsecured overnight. Our crew comes from Charlton, about 33 minutes away.",
+ "housesHeading": "Doors on Shrewsbury houses",
+ "houses": [
+  "Shrewsbury has 653 homes in two-unit buildings and 262 in buildings of three or four units. Houses like these can carry several exterior doors, a front entry, a back door and at times a separate stair door to an upper unit, and each one takes weather and daily traffic. A door that sticks or lets in a draft often points to an opening that has moved, not a slab that has worn out.",
+  "Door trouble tends to start below the threshold. When the sill underneath was never flashed, water slipping past the weatherstrip soaks into the subfloor and the framing settles. Setting a new unit on that soft wood only hides it, so the rotted sill is rebuilt, a pan goes in, and the threshold is set to the height of the floor inside.",
+  "A heavy entry needs a solid hinge side. Long screws driven through the hinges into the framing keep the door plumb, so the latch still finds the strike after a winter of cold and thaw."
+ ],
+ "materialHeading": "Fiberglass, steel and patio doors",
+ "material": [
+  "Fiberglass holds its shape and will not dent or rust, a sound pick for a front door facing the weather. Insulated steel makes sense under a covered porch or at a side entry. At the back of the house, sliding and French patio doors open onto the yard, and a storm door adds a layer in front of an older entry; a ProVia storm door we fitted is mentioned in one of our Google reviews."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Shrewsbury's building department decides whether a door swap needs a permit; when it does, we file it. Any job over $1,000 comes with a written contract showing start and completion dates, the payment schedule and our HIC registration number.",
+ "nearbyHeading": "Door work in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Norfolk lies 23 miles southeast of Shrewsbury. There a sliding patio door was swapped out and a fiberglass entry with sidelights was hung, both insulated and trimmed with full casing."
+ },
+ "faqs": [
+  {"q": "Can you replace only the storm door?", "a": "Yes. A storm door is its own job and fits an existing entry as long as the frame around it is square and sound."},
+  {"q": "My slider drags. Does it need replacing?", "a": "A slider that drags often sits on a sill that has dropped or rotted. The sill and framing are checked first, and then you hear whether a new door is needed."},
+  {"q": "Is the trim around the door replaced too?", "a": "Inside and outside casing is reset or renewed so the new unit is finished on both faces."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); M.G.L. c. 142A; Google review, July 2026; our project records."
+}

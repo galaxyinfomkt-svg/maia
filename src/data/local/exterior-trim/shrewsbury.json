@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "shrewsbury",
+ "meta": "Exterior trim in Shrewsbury, MA: rotted fascia, soffits, corner boards, sills and porch trim rebuilt in cellular PVC or wood. Free written estimate.",
+ "answer": "Maia Construction replaces rotted fascia, soffit, corner boards, window casings and porch trim on Shrewsbury homes. Cellular PVC goes where water sits and wood where the house calls for it, and each repair starts by finding where the water got in.",
+ "housesHeading": "Where Shrewsbury trim gives out",
+ "houses": [
+  "The town receives about 47 inches of precipitation in an average year, and a good part of the winter share lands as snow. The state code sets a ground snow load of 50 psf here, and 35 psf for a flat roof. Snow resting on a roof melts against the warm deck, freezes again at the cold overhang and builds an ice dam that drives water up behind the fascia and into the soffit.",
+  "That is why the board behind the gutter is so often the first piece to rot. Wet leaves held in the gutter keep it damp for weeks. Replacing the visible face while a soft board remains behind the gutter only buys a season, so the gutter comes down and the whole run is renewed.",
+  "Corner boards and sills fail from the bottom up. Water runs down the face, sits on a flat sill or soaks into end grain where a corner board meets the foundation, and the paint goes first. New sills are pitched away from the wall so water leaves instead of lingering."
+ ],
+ "materialHeading": "PVC, wood and matched profiles",
+ "material": [
+  "Cellular PVC will not rot, holds paint and can be bent or cut to an odd shape, which makes it the choice for fascia, sills and the lower ends of corner boards. Where an older house has a moulded cornice or a shaped casing, the profile is matched in wood or cut on site. Soffit venting is sized to the attic so the roof deck stays cold enough to slow ice dams."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Trim repair alone is often treated as ordinary maintenance, but Shrewsbury's building department decides whether a permit applies. On a house built before 1978, scraping or pulling painted trim disturbs paint that may contain lead and comes under federal lead-safe rules, so ask in writing how dust will be contained.",
+ "nearbyHeading": "A rebuilt porch in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Five miles southwest, on a Dutch Colonial in Worcester, we rebuilt the front porch while worn cedar shingles came off for blue-grey vinyl. The porch is the trim side of that job."
+ },
+ "faqs": [
+  {"q": "Why are there stains on my soffit below the roof edge?", "a": "Often an ice dam or a gutter overflowing toward the house. Blocked or undersized soffit venting adds to it, so both are checked before panels are replaced."},
+  {"q": "Can trim be replaced without disturbing the siding?", "a": "In many cases. Corner boards and casings are removed with care, and the siding edges tuck back under the new trim."},
+  {"q": "Do you repair porches?", "a": "Yes. Porch columns, rails, skirting and the trim around the deck fall under exterior trim work."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; 780 CMR 10th ed., Table 301.2(2); EPA RRP rule (40 CFR 745); our project records."
+}

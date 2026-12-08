@@ -1,0 +1,29 @@
+{
+ "service": "windows",
+ "city": "northbridge",
+ "meta": "Window replacement in Northbridge, MA: insert or full-frame, sill pans, glass picked per wall for oil-heated homes, and the 2026 Mass Save terms.",
+ "answer": "In Northbridge, Maia Construction swaps out old windows one opening at a time, ordering each to its own measurements and sealing it with a flashed pan under the sill plus low-expansion foam. A sound frame takes an insert that leaves your inside trim alone; a rotted sill means the whole frame comes out.",
+ "housesHeading": "Northbridge windows and the heating bill",
+ "houses": [
+  "Fuel oil warms 3,260 of the 6,710 occupied Northbridge homes in the Census tally, roughly half the town. Another 1,944 use utility gas, 1,063 electricity and 278 bottled gas. In a house heated by oil or electricity, warmth lost through old glass shows up directly in deliveries or on the electric bill, so the glass package deserves extra thought there.",
+  "Width gets read at three heights and height at three widths, and the smallest figure sets the order size. Old sash-weight cavities beside the jambs are packed with insulation before a unit goes in. Insulated glass made in the 1990s turns milky inside once its edge seal gives out, and 13 percent of local homes were built in that decade.",
+  "Crews finish and seal one window before removing another, keeping each room weathertight. In bedrooms the clear opening is checked against the escape size the code requires, because a smaller unit can fall short."
+ ],
+ "materialHeading": "Glass chosen wall by wall",
+ "material": [
+  "Low-e coatings are picked per elevation: one that keeps heat in on a north wall, another where afternoon sun overheats a west room. Triple-pane units are worth pricing on oil- or electric-heated houses with large windows. Past jobs of ours used Marvin and Pella units, and either brand can be quoted."
+ ],
+ "permitHeading": "Rebates, the energy code and the permit",
+ "permit": "Northbridge adopted the state stretch energy code on January 1, 2017. Electricity here comes from National Grid and gas from Eversource, both Mass Save sponsors. The 2026 Mass Save offer is $75 a window, and only for single-glazed units that a Home Energy Assessment has counted and that are swapped for models carrying the ENERGY STAR Most Efficient label; terms change, so confirm at masssave.com. The federal home-improvement credit stopped with projects finished by December 31, 2025, so 2026 installs are ineligible. Window replacement needs a permit from the town's building department.",
+ "nearbyHeading": "Windows we replaced in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Woburn is 34 miles northeast. On that ranch we redid the whole exterior, fitting new windows and a bay among freshly sided walls, so the photos show finished openings from the outside."
+ },
+ "faqs": [
+  {"q": "Is there any rebate on 2026 window work?", "a": "Just one narrow path exists, through Mass Save, for old single-glazed sashes counted during an energy assessment. Check the program site before ordering."},
+  {"q": "Do I need full-frame windows or inserts?", "a": "An insert suits a square, solid frame. Rot in the sill or a twisted frame means tearing out to the rough opening."},
+  {"q": "Is lead paint a concern with my old windows?", "a": "On homes built before 1978, old sashes and casings can carry lead paint. Ask in writing how the work will follow federal lead-safe rules."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; Mass. DOER stretch code adoption list; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

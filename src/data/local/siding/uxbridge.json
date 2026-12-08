@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "uxbridge",
+ "meta": "Vinyl siding in Uxbridge, MA for houses, duplexes and small apartment buildings: insulated or standard panels, hung loose. Free written estimate.",
+ "answer": "Maia Construction installs vinyl siding on Uxbridge houses and small apartment buildings, in standard or foam-backed insulated panels. Our own crew hangs every course so it can slide as the weather changes. Estimates are free and written, and the drive from our Charlton shop is about 27 road miles.",
+ "housesHeading": "From single houses to five-unit blocks",
+ "houses": [
+  "Uxbridge has a wider spread of building sizes than its rural edges suggest. Of 5,588 homes, the Census counts 3,486 detached houses, 643 attached units, 457 homes in two-unit buildings, 533 in buildings of three or four and 469 in buildings of five or more. A long side wall on a multi-unit building gives vinyl plenty of room to grow and shrink, so the fastening pattern matters as much as the colour.",
+  "A full-length vinyl panel can stretch by roughly a quarter inch between a January night and a July afternoon. Each nail goes in the centre of its slot with a little play under the head, which lets the panel travel. Siding driven down tight ripples within a season or two, and on a tall wall those waves are visible from the street.",
+  "Owners live in 80 percent of the town's homes. A family planning to stay may want the stiffer insulated line; a rental building may be better served by standard panels."
+ ],
+ "materialHeading": "Insulated or standard panels",
+ "material": [
+  "Standard vinyl is a thin, hollow panel. Insulated vinyl carries a contoured foam backer that stiffens the face, keeps long courses straighter and slows heat loss through the wall. The foam earns its keep on older walls with little in the cavities; on a house framed recently, standard panels over new taped housewrap are often enough. Windows and doors are flashed before any panel goes up, with kick-out flashing where a roof edge meets a wall."
+ ],
+ "permitHeading": "Permit, wind rating and contract",
+ "permit": "Re-siding in Uxbridge generally calls for a building permit, which we file with the town's building department; the department decides on small jobs. The state code puts Uxbridge in the 120 mph design-wind band, so panels and nailing should be rated for it. Work over $1,000 comes with a written contract carrying our HIC #204634.",
+ "nearbyHeading": "Our vinyl job in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Hudson is 22 miles north of Uxbridge. There we clad a gambrel-roof house in olive-green vinyl from top to bottom. It is a single-family home, so it does not show a multi-unit wall, but the panel and trim work is what we would bring here."
+ },
+ "faqs": [
+  {"q": "Can our three-family be sided while the tenants stay in?", "a": "Yes. The work is all outside, done wall by wall, and we agree the order with you so entrances stay usable."},
+  {"q": "How do I pick between insulated and standard vinyl?", "a": "Look at the wall behind it. If the cavities are thin or empty, the foam-backed panel adds stiffness and warmth. If the wall is already well insulated, standard vinyl over new wrap does the job."},
+  {"q": "Do you also work in Mendon and Northbridge?", "a": "Yes. Mendon is about 4 miles northeast of Uxbridge and Northbridge about 5 miles north, both on the same route from Charlton."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); 780 CMR 10th ed., Table 301.2(2); our project records."
+}

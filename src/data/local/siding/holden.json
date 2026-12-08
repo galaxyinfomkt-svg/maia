@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "holden",
+ "meta": "Vinyl siding in Holden, MA: standard and insulated panels hung to move with the seasons, laid out for detached homes and condo blocks. Free estimate.",
+ "answer": "Maia Construction installs vinyl siding on Holden houses, from standard panels to insulated lines with a foam backer, each one hung loose enough on its nails to move with the seasons. Our own crew drives up from Charlton, about 22 road miles south, and every estimate is free and written.",
+ "housesHeading": "Detached houses, condo blocks and a 116 mph code wind",
+ "houses": [
+  "The Census counts 7,188 homes in Holden, and 5,863 of them are detached houses. For vinyl that means four full elevations with gables and rakes on most jobs, so the starter line, the laps and the J-channel at each opening are planned wall by wall.",
+  "The town also has 793 homes in buildings of five or more units. On a condominium block the color and profile usually pass through an association, and one panel has to run straight across long, flat walls where any wave in a course shows from the parking lot.",
+  "Wind is the third input. The state building code assigns Holden a design wind speed of 116 mph. A panel driven tight against the wall cannot slide, so it bows in July heat and then gives a gust an edge to catch. Each nail sits in the center of its slot with a little play under the head, which lets the panel expand while it stays locked to the course below."
+ ],
+ "materialHeading": "Standard or insulated panels",
+ "material": [
+  "Standard vinyl is a thin shell over the housewrap. Insulated vinyl bonds a contoured foam board to the back of each panel, which stiffens it against dents and keeps a long wall looking flat. The foam helps most on an older frame house with little insulation in the stud cavities; on a newer wall a heavier-gauge standard panel can be enough, and the written estimate prices both."
+ ],
+ "permitHeading": "Permit for re-siding",
+ "permit": "Re-siding a house generally calls for a building permit in Massachusetts, and Holden's building department decides when a small repair falls under the exemption. We file the permit as the contractor. Your estimate names the panel line, the color and the trim spec in one written scope.",
+ "nearbyHeading": "Vinyl on a gambrel in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Hudson is about 15 miles east of Holden. That house was clad in olive-green vinyl around a gambrel roofline, showing how panels turn the steep lower slopes and meet the gable. It is single-family, so it does not show a multi-unit building."
+ },
+ "faqs": [
+  {
+   "q": "Will vinyl stay on my walls in a hard wind?",
+   "a": "It is rated for wind when hung to the maker's instructions: nails centered in the slots, every course locked into the one beneath and a straight starter strip. Wind failures typically begin at a course that was never fully locked."
+  },
+  {
+   "q": "Can I choose a dark color?",
+   "a": "Yes, as long as the color is one the manufacturer rates for dark shades. Darker panels take in more sun and move more, so ask to see that list before you pick."
+  },
+  {
+   "q": "Does new vinyl need new housewrap?",
+   "a": "When the old cladding comes off, yes: a drainable wrap with taped seams, flashing at every window and door, and a kick-out where a roof edge ends against a wall."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR 10th ed., Table 301.2(2); our project records."
+}

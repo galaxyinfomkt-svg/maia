@@ -1,0 +1,29 @@
+{
+ "service": "windows",
+ "city": "uxbridge",
+ "meta": "Window replacement in Uxbridge, MA: insert or full-frame, sill pans, glass chosen per wall, and the 2026 Mass Save rules for oil-heated homes.",
+ "answer": "Maia Construction replaces windows in Uxbridge, measuring each opening on its own and setting every unit on a sill pan. Inserts keep your interior trim when the frame is sound; full-frame units go in where the sill is soft. Our estimates are written and free.",
+ "housesHeading": "An oil-heated town and its windows",
+ "houses": [
+  "Uxbridge heats with oil more than anything else. Of 5,507 occupied homes, the Census counts 2,413 on fuel oil, 1,862 on utility gas, 639 on electricity and 304 on bottled gas. Oil and propane arrive by truck, so heat escaping through tired sashes shows up on every delivery slip through the winter.",
+  "Old frames reveal themselves when measured. We take width and height at three points each and order to the smallest, so the gap stays even and can be sealed with low-expansion foam. Where weight pockets turn up beside an old sash, they are insulated once the cords come out.",
+  "Double-pane units put in during the 1990s, a decade that produced 15 percent of local homes, can fog between the panes when their seals fail. A fogged unit no longer insulates as it was designed to."
+ ],
+ "materialHeading": "Glass and brands",
+ "material": [
+  "We choose the low-e coating wall by wall rather than one for the whole house. Marvin windows appear in our job photos, and Pella units in another job's gallery. Bedroom windows are checked for egress size before ordering, so a new frame never shrinks the way out."
+ ],
+ "permitHeading": "Mass Save, lead and the permit",
+ "permit": "National Grid supplies power in Uxbridge and Eversource supplies gas, and both sponsor Mass Save. The 2026 incentive of $75 per window is limited to single-pane units, first counted during a Home Energy Assessment, that give way to ENERGY STAR Most Efficient models; terms change, so confirm on masssave.com. Installations from 2026 on fall outside the federal credit, which ended with work done by December 31, 2025. Window replacement generally needs a building permit, which we file, and pulling sashes on a pre-1978 house falls under federal lead-safe rules.",
+ "nearbyHeading": "Windows in our Woburn job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The Woburn exterior, 37 miles northeast, included replacement windows and a new bay alongside the siding. It is our nearest photographed window work; the house is a ranch, so it does not show an old double-hung frame."
+ },
+ "faqs": [
+  {"q": "We heat with oil. Will new windows lower the bill?", "a": "They cut heat lost through the glass and around the frame. The saving depends on the windows you have now and how the house is heated, so we do not quote a number."},
+  {"q": "Do I need a Home Energy Assessment first?", "a": "For the 2026 Mass Save window incentive, yes: the single-pane windows have to be counted in the assessment before they are replaced."},
+  {"q": "How is the house kept closed during the job?", "a": "Each opening is finished and sealed before the next one is removed, so no room sits open to the weather."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25040, B25034); MassGIS utility provider layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

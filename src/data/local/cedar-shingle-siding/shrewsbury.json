@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "shrewsbury",
+ "meta": "Cedar shingle siding in Shrewsbury, MA: new red or white cedar walls and single shingles woven into existing ones, laid by hand over a wall that dries.",
+ "answer": "Maia Construction lays red and white cedar shingles by hand on Shrewsbury homes and weaves single replacements into shingle walls already on the house. Each shingle takes two stainless or hot-dipped nails and sits over a wall that is able to dry.",
+ "housesHeading": "Shingle houses in Shrewsbury",
+ "houses": [
+  "In the state's historic inventory for Shrewsbury, 35 entries date from the first half of the twentieth century, and after Federal the most recorded styles are Bungalow and Craftsman, 7 entries apiece. Both styles often wore shingle on gables, porch walls or a whole upper storey, so on houses of that kind cedar can be the original material rather than an upgrade.",
+  "The town centre stands 649 feet above sea level. A shingle wall on an open rise dries quickly in the breeze, while one under tall trees on the north side stays damp and gathers moss. Damp is what shortens a shingle's life, so new cedar goes over a rainscreen mat that leaves an air gap, or over an underlayment that breathes.",
+  "On an existing wall, repairs happen one shingle at a time: the damaged piece is split out, its nails cut, and a new one slid into the course. Fresh cedar looks paler than its neighbours for a season or two before it weathers in."
+ ],
+ "materialHeading": "Red cedar, white cedar and finish",
+ "material": [
+  "Western red cedar and white cedar are both sold for walls, and left bare both move from honey toward silver-grey. Pre-finished shingles arrive already stained for an even colour from the first day. The fasteners matter as much as the wood: plain steel rusts and streaks down the face, so stainless or hot-dipped nails are used throughout, two to a shingle."
+ ],
+ "permitHeading": "Permit and the district question",
+ "permit": "Re-shingling a wall is permit work in Shrewsbury, and we file it with the building department. Before trading a shingle wall for another material, ask the town whether your house lies inside the Shrewsbury Historic District, where a visible change can need the commission's approval first.",
+ "nearbyHeading": "Our cedar job in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "In Reading, 35 miles northeast, western red cedar was hand-coursed on a gambrel-roofed addition, with new white trim and corner boards. It is the nearest photographed shingle work to Shrewsbury."
+ },
+ "faqs": [
+  {"q": "Can a few shingles be replaced without redoing the wall?", "a": "Yes. Damaged ones come out individually and new ones are woven in, each joint offset at least an inch and a half from the course below."},
+  {"q": "Why are my new shingles lighter than the old ones?", "a": "New cedar starts pale and darkens as it weathers. After a season or two of sun and rain the difference fades."},
+  {"q": "What about the bottom row near the soil?", "a": "The first course is kept clear of soil and mulch so it can dry between rains. Shingles sitting in wet mulch rot from the butt upward."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; USGS elevation; M.G.L. c. 40C; our project records."
+}

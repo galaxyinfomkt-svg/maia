@@ -1,0 +1,30 @@
+{
+ "service": "siding-replacement",
+ "city": "uxbridge",
+ "meta": "Siding replacement in Uxbridge, MA: old layers stripped to the sheathing, hidden damage photographed and repaired at an agreed rate, new wrap and flashing.",
+ "answer": "Siding replacement in Uxbridge means stripping the old cladding to the sheathing, repairing what turns up, and re-siding over new wrap and flashing. Maia Construction sets the rate for hidden repairs in writing before the tear-off begins, and our own crew does the work.",
+ "housesHeading": "What comes off an Uxbridge wall",
+ "houses": [
+  "The median Uxbridge home dates from 1976, and 54 percent of the housing stock went up before 1980. On a house that age, the siding you see is often its second skin. Aluminium or early vinyl was frequently fastened straight over the original boards or shingles, so a tear-off can go two layers deep before it reaches the sheathing.",
+  "What lies behind decides the bill. Once the wall is open we photograph the sheathing, the window sills and the band joist above the foundation, mark any soft wood and replace it at the rate written into your scope. You see every photo before the new wrap goes on.",
+  "Homes from the 1950s and 1960s, about 11 percent of the town by Census count, deserve a careful look before anyone pulls a nail. Grey, brittle, flat shingles from that period can be asbestos-cement, which MassDEP regulates. Ask how it will be tested and handled before you sign."
+ ],
+ "materialHeading": "When the old cladding has run out",
+ "material": [
+  "The case for replacing usually comes from the old material itself: vinyl that cracks when touched in cold weather, aluminium that is dented and chalky, painted wood that peels again a year after painting. Laying a new layer over any of these hides the state of the wall, so we rarely advise it. The new cladding can be vinyl, fiber cement, cedar or clapboard; the tear-off and wall repair come first in every case."
+ ],
+ "permitHeading": "Permit, lead and your contract",
+ "permit": "A full re-side in Uxbridge needs a building permit from the town's building department, and we file it. On a house built before 1978, removing painted siding falls under the federal EPA lead-safe rule, so ask in writing how dust and debris will be contained. Your contract lists start and completion dates, the payment schedule and HIC #204634.",
+ "nearbyHeading": "A full tear-off in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our split-level in Natick, 20 miles northeast, had its siding stripped and was re-clad in grey vinyl above the original brick base, finished with black shutters and white trim. It shows the complete tear-off and re-side sequence."
+ },
+ "faqs": [
+  {"q": "Can we live in the house during a tear-off?", "a": "Yes. The work is all outside. Expect noise and a dumpster in the driveway, and keep cars and children clear of the walls being stripped."},
+  {"q": "What happens if you find rot you did not price?", "a": "It is photographed, shown to you and repaired at the rate already set in your written scope, so there is no fresh negotiation halfway through."},
+  {"q": "Our house was built in the 1990s. Is replacement too early?", "a": "Uxbridge built 15 percent of its homes in that decade, and siding of that age may still have life in it. If only a few panels have failed, a repair can be the better spend; we will tell you which after looking."}
+ ],
+ "derived": {"11": "6+5"},
+ "sources": "US Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP rule; M.G.L. c. 142A; our project records."
+}

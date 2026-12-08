@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "holden",
+ "meta": "Window replacement in Holden, MA: insert or full-frame units for oil-heated homes, egress checked per bedroom, and the 2026 Mass Save terms explained.",
+ "answer": "For Holden homes, Maia Construction measures each window opening separately and seats every new unit on a flashed sill pan, sealed with low-expansion foam. A sound frame takes an insert and keeps the inside casing; a rotted sill gets a full-frame unit. Your estimate lists a written price for each opening.",
+ "housesHeading": "Oil heat and the glass in Holden homes",
+ "houses": [
+  "Heating fuel shapes the window decision here. Of 7,158 occupied homes, the Census counts 4,342 heated with fuel oil, about 61 percent, against 1,355 on utility gas and 723 on electricity. Oil is bought by the delivery, so air leaking past a loose sash shows up at the next tank fill, and sealing around the frame matters as much as the glass.",
+  "The median Holden house dates to 1971. A home of that age may still carry its first single-pane sash, or a later round of double-pane units; glass sealed in the 1990s is now old enough that a milky haze inside the unit can show the seal has let go.",
+  "Bedrooms get one extra measurement. A new unit cannot leave the clear opening too small for someone to climb out during a fire, so egress is checked room by room before ordering. We finish and close each opening before we open the next one."
+ ],
+ "materialHeading": "Glass chosen wall by wall",
+ "material": [
+  "Each wall gets its own glass. North and west faces give up the most heat and can justify triple glazing or a stronger low-e coat; a south face does better with glass that lets low winter sun through. Frames come in vinyl, fiberglass or clad wood, and Marvin and Pella units appear in our job photos. If old weight pockets sit beside the frame, they are filled with insulation after the cords are cut."
+ ],
+ "permitHeading": "Light plant, rebates and permit",
+ "permit": "Electric service in Holden comes from the Holden Municipal Light Department, not a Mass Save sponsor, so Mass Save's electric-side programs do not apply in town; Eversource, the gas supplier, does sponsor it. In 2026 the program pays $75 a window only where single-pane units, first counted in a Home Energy Assessment, give way to ENERGY STAR Most Efficient models; confirm current terms at masssave.com. The federal credit stopped with installations completed by December 31, 2025. A permit is generally needed.",
+ "nearbyHeading": "Windows on a Woburn ranch",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "That ranch is about 37 miles east. Its new windows and bay went in during a whole-exterior job with vinyl siding and PVC trim, so it shows window work inside a larger project."
+ },
+ "faqs": [
+  {
+   "q": "Is my house too old for insert windows?",
+   "a": "Age by itself does not settle it. An insert needs a solid sill and a square frame; rot or a racked frame means pulling the whole unit."
+  },
+  {
+   "q": "Will new windows lower my oil use?",
+   "a": "They cut drafts and heat loss through the glass, but the gain depends on what is removed. Trading failed single-pane sash pays off more than swapping sound double-pane units."
+  },
+  {
+   "q": "Will a room be left open overnight?",
+   "a": "No. Every opening is sealed up before work moves to another, so nothing is left uncovered when the crew leaves."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our project records."
+}

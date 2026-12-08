@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "grafton",
+ "meta": "Entry, patio and storm doors in Grafton, MA: sill pans, plumb framing, fiberglass or insulated steel, set by our own crew from Charlton.",
+ "answer": "In Grafton, Maia Construction installs new entry doors, sliding and hinged patio doors, and storm doors. Every threshold rests on a pan, every frame is anchored into the studs, and no opening stays unlocked overnight. The Charlton shop is 19 road miles off, roughly 32 minutes via Route 20 and Millbury Street.",
+ "housesHeading": "The doors on Grafton's homes",
+ "houses": [
+  "Grafton is 73 percent owner-occupied, yet it has a real share of shared buildings: the Census counts 457 homes in two-unit buildings and 299 in buildings of three or four units. In a two- or three-family house, a common entry carries the traffic of every household plus deliveries, and its threshold and hinges wear faster than a single family's front door. Long screws through the hinge leaves into the studs keep a hard-working door from sagging.",
+  "Most door trouble is really an opening problem. A door that binds or lets in a draft frequently rests on an unflashed sill, or in a frame that has dropped out of plumb. A new slab alone will not cure that. The opening is checked for plumb and level, a rotten sill is replaced, and a pan goes under the new threshold so water that slips past the sweep drains outward.",
+  "Patio doors that open onto a deck need the threshold set at the right height above the deck boards, so snow and rain do not pile against the sill through the winter."
+ ],
+ "materialHeading": "Fiberglass, steel and storm doors",
+ "material": [
+  "Fiberglass entry doors hold their shape through damp summers and cold snaps and will neither dent nor rust, a good match for an entry with no roof over it. Insulated steel works well under a covered porch, out of standing water. A storm door puts a second barrier ahead of an older wood door; one of our Google reviews mentions a ProVia storm door, and Pella sliders show up in our job photos."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Whether a door swap needs a building permit is up to Grafton's building department. Enlarging or shrinking an opening is the case most likely to need one, and we file whatever is required. Work over $1,000 is covered by a signed contract listing start and finish dates, how payments are scheduled, and HIC #204634.",
+ "nearbyHeading": "Doors we installed in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Norfolk lies 19 miles east of Grafton. That job paired a new slider for the patio with a fiberglass front door flanked by sidelights, both insulated, set and trimmed out with complete casing."
+ },
+ "faqs": [
+  {
+   "q": "Our two-family shares one front door. Can it be replaced while both units are living there?",
+   "a": "Yes. The opening is closed and locked at the end of every working day, so both households always have a secure door."
+  },
+  {
+   "q": "Is a storm door worth adding?",
+   "a": "It shields an older wood door or an unprotected entry from weather and traps still air in between. In front of a modern fiberglass door under a deep overhang it does less."
+  },
+  {
+   "q": "Why does my patio door leak along the bottom?",
+   "a": "Usually there is no pan under the threshold, or the sill has lost its slope. The fix starts with the opening, not the door."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25003, B25024); M.G.L. c. 142A; Google reviews; our project records."
+}

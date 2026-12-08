@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "rutland",
+ "meta": "Vinyl siding in Rutland, MA: insulated or standard panels, hung loose for hilltop cold on oil-heated homes. Free written estimate from Maia Construction.",
+ "answer": "Maia Construction hangs vinyl siding on Rutland houses, in insulated or standard panels, over drainable housewrap with every opening flashed. Our crew drives up from Charlton, 20 road miles to the south by way of Route 56, and every estimate is free and written.",
+ "housesHeading": "Oil heat, cold walls and vinyl",
+ "houses": [
+  "Rutland has no gas main. The Census counts 2,222 of the town's 3,185 occupied homes heated with fuel oil, 70 percent, and another 408 burning bottled gas. When heat is bought by the gallon, a leaky wall shows up at the next delivery. That is the case for insulated vinyl here: a foam backer on each panel stiffens it and adds a layer an older wall may never have had.",
+  "The panel itself has to cope with a hilltop winter. In an average year the air at the town centre stays below freezing around the clock on 45 days. Vinyl shrinks in that cold and grows again by July, by roughly a quarter inch over a long run. So each panel hangs on nails left with a little play under the head, never pinned tight, or the wall ripples by August.",
+  "Years of that cycle can leave older vinyl brittle enough to crack under thumb pressure in February, which is the sign the cladding is near its end."
+ ],
+ "materialHeading": "Picking a panel",
+ "material": [
+  "Vinyl lines differ in panel thickness, lap depth and whether foam is laminated behind. On an oil- or propane-heated house the insulated line tends to earn its place on long, exposed walls; a standard panel can do on a garage wall with no heated room behind it. Darker colours absorb more sun and move more, so their ends need extra room at every lap and trim channel."
+ ],
+ "permitHeading": "Permit and the written contract",
+ "permit": "Re-siding is work to plan a building permit for; the town's building department decides on smaller jobs, and we file it. State law requires a written contract above $1,000 with start and finish dates, a payment schedule and our HIC #204634, and caps the deposit at one-third of the price unless special-order material costs more.",
+ "nearbyHeading": "Olive-green vinyl in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "The photographed vinyl job closest in kind sits 20 miles east of Rutland, in Hudson: a gambrel-roofed house sided top to bottom in olive-green vinyl. The pictures show finished walls and trim lines; they do not show the wrap or flashing underneath."
+ },
+ "faqs": [
+  {
+   "q": "Is insulated vinyl worth it on a house heated with oil?",
+   "a": "It adds a foam layer and a stiffer wall face, which helps most where the existing wall holds little insulation. We price both panels side by side in the written estimate so you can compare."
+  },
+  {
+   "q": "Why do some vinyl walls look wavy?",
+   "a": "Usually the panels were nailed too tight and had nowhere to go when they expanded in the sun. Properly hung vinyl can slide on its nails."
+  },
+  {
+   "q": "What protects the wall behind the vinyl?",
+   "a": "Drainable housewrap with taped seams, flashing at each window and door, and kick-out flashing where a roof edge meets a wall."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25040); NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; M.G.L. c. 142A; our project records."
+}

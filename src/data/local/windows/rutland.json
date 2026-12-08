@@ -1,0 +1,29 @@
+{
+ "service": "windows",
+ "city": "rutland",
+ "meta": "Window replacement in Rutland, MA: fogged double-panes, insert or full-frame, sill pans, and the 2026 Mass Save terms for National Grid customers.",
+ "answer": "Maia Construction replaces windows in Rutland houses, measuring every opening at three points and setting each new unit over a sill pan. Inserts go where the frame is sound, full-frame units where it is not, and the written price is broken out per opening.",
+ "housesHeading": "Windows from the building boom",
+ "houses": [
+  "The typical Rutland home was built in 1990, according to the Census. Houses from that time and the decades around it went up with double-pane glass, and the seal around those insulated units does not last forever. Once it fails, moist air slips between the panes and the glass fogs from the inside, which no cleaning will clear.",
+  "A fogged unit in an otherwise square frame is a good case for an insert: the new window goes into the existing frame and the interior trim stays. If the sill has gone soft or the frame has twisted, a full-frame unit is the honest answer, with the opening rebuilt and flashed.",
+  "One opening is closed before the next is opened, so no room sits exposed to the weather. Bedroom windows are checked for egress, since a replacement with a smaller clear opening can fail the escape requirement."
+ ],
+ "materialHeading": "Glass by the direction of the wall",
+ "material": [
+  "Glass coatings are picked wall by wall: one that holds winter heat in on the north side, another that limits summer gain on a west wall full of afternoon sun. Rutland adopted the state's stretch energy code effective July 1, 2018. In a town where oil and propane heat most homes, both the glass and the air sealing around the frame count. Marvin and Pella windows appear in our job photos."
+ ],
+ "permitHeading": "Mass Save, the tax credit and the permit",
+ "permit": "Start with the money. National Grid supplies Rutland's electricity and sponsors Mass Save; no gas company serves the town. For 2026 the program's window incentive is $75 each, and it applies only to single-pane windows that a Home Energy Assessment has counted first and that are swapped for ENERGY STAR Most Efficient units; masssave.com has the current terms. A window put in during 2026 earns nothing from the federal credit, which stopped with work done through December 31, 2025. Sashes painted before 1978 come out under EPA lead-safe rules, and the permit is ours to file.",
+ "nearbyHeading": "Replacement windows in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window job in our photo set is a Woburn ranch, 41 miles east, where replacement windows and a bay went in as part of a full exterior that also brought new vinyl siding."
+ },
+ "faqs": [
+  {"q": "One pane is foggy. Does the whole window have to go?", "a": "Not always. If the sash is sound, sometimes only the glass unit is swapped. When several windows of the same age are fogging, replacing them together is usually the more sensible spend."},
+  {"q": "Insert or full-frame: how is that decided?", "a": "By the sill and the frame. Sound and square takes an insert; soft or racked needs full-frame."},
+  {"q": "Does the Mass Save window rebate cover our double-pane windows?", "a": "The 2026 incentive is limited to replacing single-pane windows, so double-pane units do not qualify under those terms."}
+ ],
+ "sources": "US Census ACS 2020-2024 (B25035, B25040); MassGIS utility layers; Mass. DOER stretch code adoption list; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

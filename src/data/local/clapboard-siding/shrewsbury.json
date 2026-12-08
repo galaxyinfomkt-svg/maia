@@ -1,0 +1,29 @@
+{
+ "service": "clapboard-siding",
+ "city": "shrewsbury",
+ "meta": "Clapboard siding in Shrewsbury, MA for Federal and Colonial Revival homes: wood, fiber cement or vinyl lap, with corner boards and casings repaired.",
+ "answer": "Maia Construction installs and restores clapboard on Shrewsbury houses in primed wood, fiber cement lap or vinyl, laid out so the courses meet the window heads evenly. Corner boards, casings and the water table are repaired first, so the new boards meet sound trim.",
+ "housesHeading": "Old fronts in Shrewsbury",
+ "houses": [
+  "The Massachusetts Historical Commission has inventoried 71 buildings and sites in Shrewsbury. Thirteen are dated to the eighteenth century, and the oldest dated entry goes back to 1720. Federal is the style recorded most often, with 14 entries, followed by Colonial Revival with 6 and a pair of Georgian houses.",
+  "Those styles were built in clapboard, and their proportions depend on it: a narrow exposure, crisp corner boards, a water table at the base. Re-cladding a Federal front with a wider lap changes the face of the house even when the colour stays the same. On a partial wall, the existing exposure is measured and carried course for course.",
+  "On older houses the original trim is sometimes buried under aluminium coil stock put on decades ago. That wrap can hold water against the wood behind it, so it comes off, and the casings and corner boards beneath are repaired or remade before any new clapboard goes up."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Clapboard is a shape, and three materials can make it. Primed pine or cedar is the traditional board, primed on the back as well so moisture moves through it evenly. Fiber cement lap gives the same painted line without the rot. Vinyl clapboard asks the least upkeep, though its seams and butt edge show more at close range."
+ ],
+ "permitHeading": "Historic district and permit",
+ "permit": "The state inventory lists the Shrewsbury Historic District both as a local historic district and on the National Register. A National Register listing alone does not limit what an owner does with private money, but inside a local district a visible change to siding can need a certificate from the district commission before work starts. Confirm your address and the review steps with the town; we file the building permit.",
+ "nearbyHeading": "Lap siding and custom trim in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "On a ranch in Woburn, 31 miles northeast, the exterior was re-clad in vinyl and a Palladian arch was trimmed in curved PVC cut on site. It shows trim detail around a lap wall; it does not show wood clapboard on a period house."
+ },
+ "faqs": [
+  {"q": "Can you match the exposure on my old clapboard?", "a": "Yes. The reveal is measured on several courses and the new boards are set to it, so a mended wall reads as one surface."},
+  {"q": "May I switch from wood to fiber cement?", "a": "Outside a local historic district it is your decision. Inside one, ask the district commission first, since the answer depends on the house and what is visible from the street."},
+  {"q": "Could the old clapboard paint contain lead?", "a": "On a house built before 1978 it may. Federal lead-safe rules apply once painted surfaces are disturbed, so get the containment plan in writing."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; EPA RRP rule; our project records."
+}

@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "grafton",
+ "meta": "Siding replacement in Grafton, MA: full tear-off to the sheathing, repairs to what is underneath, new wrap and flashing. Written estimate, no charge.",
+ "answer": "Replacing siding on a Grafton house starts with stripping every old layer down to the sheathing so the wall can be inspected and repaired. Maia Construction does that work with its own crew and writes an agreed rate for hidden damage into the scope. The new cladding can be vinyl, fiber cement, cedar or wood.",
+ "housesHeading": "What hides behind the siding on a Grafton house",
+ "houses": [
+  "The median Grafton home dates to 1977, and 54 percent of the town's houses were standing before 1980. A house that age is often on its second exterior: aluminium or early vinyl fastened straight over the original wood, so a tear-off can mean two layers before the sheathing shows.",
+  "Houses from the 1950s and 1960s, together 23 percent of the stock, deserve a closer look before anyone starts prying. Asbestos-cement shingles were common then and still turn up under later vinyl; their removal and disposal fall under MassDEP rules, so a sample should be tested first. On any house built before 1978, disturbing painted boards also falls under the federal lead-safe rule, and you should ask in writing how dust will be contained.",
+  "Once the wall is bare, rotted sheathing, soft window sills and band joists come into view. Each repair is photographed and billed at the rate set in the written scope, so nothing behind the old cladding turns into a surprise on the invoice."
+ ],
+ "materialHeading": "When to replace rather than patch",
+ "material": [
+  "The signs of a wall at the end of its life are consistent: vinyl that cracks when pressed on a cold morning, aluminium that is dented and chalky, wood that no longer holds paint. Laying new siding over that is rarely the right call, because it buries whatever is wrong underneath. A full tear-off costs more labour but leaves you a wall you know is sound, with new drainable wrap and flashing at every window and door."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Re-cladding a whole house is permit work in Massachusetts, and Grafton's building department decides what it needs to see; we prepare and file the application. State law requires a written contract for any home improvement job over $1,000, listing start and completion dates, a payment schedule and our HIC registration.",
+ "nearbyHeading": "A full tear-off in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Natick lies 18 miles east. On a split-level there, the old siding was stripped and the house re-clad in grey vinyl above its original brick base, with white trim and black shutters. It shows a complete replacement, from bare wall to finished trim."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if there is asbestos siding under my vinyl?",
+   "a": "Lift a panel at a hidden corner and look for thin, rigid shingles with a grainy face. Only a lab test confirms it, and the result decides how the removal has to be handled."
+  },
+  {
+   "q": "Can new siding go over the old to save money?",
+   "a": "It can be done, but it hides rot, adds thickness at every opening and leaves you guessing about the wall. We rarely recommend it."
+  },
+  {
+   "q": "Do we have to move out during the work?",
+   "a": "No. Everything happens outside, with noise and a dumpster in the driveway while the old layers come off."
+  }
+ ],
+ "derived": {
+  "23": "12+11"
+ },
+ "sources": "US Census ACS 2020-2024 (B25034, B25035); 310 CMR 7.15; EPA RRP rule, 40 CFR 745; M.G.L. c. 142A; our project records."
+}

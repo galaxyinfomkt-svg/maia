@@ -1,0 +1,29 @@
+{
+ "service": "siding-replacement",
+ "city": "holden",
+ "meta": "Siding replacement in Holden, MA: full tear-off to the sheathing, repairs priced at an agreed rate, then new vinyl, fiber cement, cedar or wood.",
+ "answer": "Maia Construction strips worn siding off Holden houses down to the sheathing, repairs what the tear-off uncovers and re-clads the walls in vinyl, fiber cement, cedar or wood. You get one written scope with an agreed rate for hidden damage before the first course comes down.",
+ "housesHeading": "What a Holden tear-off can uncover",
+ "houses": [
+  "Holden grew fastest after the war. The Census places 20 percent of its homes in the 1950s and another 13 percent in the 1960s, and the median house dates to 1971. A wall from those years has often been re-sided once already, so stripping it can reveal aluminum or vinyl fastened over the original clapboard or shingle, two coverings deep.",
+  "Mid-century houses are also where asbestos-cement shingles turn up, sometimes buried under the later siding. If they are found, their removal and disposal are regulated by MassDEP, and the scope has to account for that before the wall is opened.",
+  "Once the wall is bare, the sheathing, the window sills and the band joist get a close look. Soft wood is photographed, shown to you and replaced at the rate already written into the contract. New drainable housewrap and flashing at every opening go on before any cladding."
+ ],
+ "materialHeading": "Deciding the old siding is finished",
+ "material": [
+  "The decision usually starts with what has failed. Vinyl that cracks when pressed, aluminum that chalks on your hand and dents at a touch, or painted wood that peels within a couple of seasons of repainting all say the first cladding has run its course. Laying a new skin over the old is rarely the right call, because it hides the state of the sheathing and buries any water damage behind fresh panels."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "A whole-house re-side generally needs a building permit, which we file with the town. Because 60 percent of Holden's homes went up before 1980, many tear-offs disturb painted trim that predates 1978, and federal EPA lead-safe rules then apply; ask in writing how dust and debris will be contained.",
+ "nearbyHeading": "A full tear-off in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Natick is about 27 miles east. That split-level had its old siding stripped off and grey vinyl hung over the original brick base, with black shutters and white trim. It shows the tear-off and re-clad; it does not show asbestos handling."
+ },
+ "faqs": [
+  {"q": "How can I tell if there is a second layer under my siding?", "a": "Look where the siding meets a window casing or the foundation. A thick, stepped edge or a gap behind the J-channel often means older material underneath. Lifting one piece at the back during the estimate settles it."},
+  {"q": "Can my existing trim stay?", "a": "Sound trim can stay and be tied into the new wall. Trim that is soft at the bottom is replaced while the wall is open, since that is the easiest moment to reach it."},
+  {"q": "What if the sheathing is worse than expected?", "a": "Every board we replace is photographed and billed at the rate agreed in the written scope, so the cost of a surprise is known before work starts."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); MassDEP 310 CMR 7.15; EPA RRP rule; our project records."
+}

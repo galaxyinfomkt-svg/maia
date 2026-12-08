@@ -1,0 +1,30 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "holden",
+ "meta": "Fiber-cement siding in Holden, MA: HardiePlank boards with sealed cuts, flashed butt joints and clearance from roofs, decks and snow-banked grade.",
+ "answer": "Maia Construction installs fiber-cement siding in Holden, including James Hardie's HardiePlank, with sealed cut edges, flashed butt joints and the roof and grade clearances the manufacturer calls for. It gives a Holden home the look of painted wood on a wall that will not rot.",
+ "housesHeading": "Heavy snow, flat walls and a long-term wall",
+ "houses": [
+  "The Census puts the median value of a Holden home at $470,700. On a house worth that much, a board that looks like painted wood, will not rot and will not burn can be a sound long-term choice. Fiber cement is heavier than vinyl and less forgiving to install, which is why the details below matter.",
+  "Snow sets several of those details. The building code uses a ground snow load of 50 psf for Holden, so banks pile high against walls and roofs dump onto lower sidewalls. Fiber cement has to stop short of every roof surface, deck and the ground, and the cut ends left there are sealed, because the board soaks up water at its edges.",
+  "About 22 percent of Holden's homes went up in the 2000s and 2010s. Newer framing tends to be flatter, which suits fiber cement, since a long lap board in low winter sun shows every dip in the wall. On any house the wall is checked for plane before the first course, and low spots are shimmed."
+ ],
+ "materialHeading": "ColorPlus or primed boards",
+ "material": [
+  "There are two finish routes. Factory-finished ColorPlus boards arrive painted and are touched up only at cuts. Primed boards are painted after they are hung, which opens up any color and makes a later repaint simple. Butt joints get flashing behind them, and boards are blind-nailed where the profile allows, because the manufacturer's warranty depends on installation to its instructions."
+ ],
+ "permitHeading": "Permit and dust",
+ "permit": "Re-siding in fiber cement generally needs a building permit, which we file with the town of Holden. Cutting the board releases silica dust, so every cut is made with dust control.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Marlborough is about 16 miles east of Holden. A new carriage house there was clad in HardiePlank fiber-cement siding. It shows the board on new framing, not a re-side over an older wall."
+ },
+ "faqs": [
+  {"q": "How does fiber cement compare with vinyl?", "a": "It costs more and weighs more, but it holds paint, resists dents, does not burn and looks like wood from the street. On a flat, well-framed wall it makes a strong choice."},
+  {"q": "How close can the siding come to my roof?", "a": "It has to stay clear of the roof surface by the gap the manufacturer specifies, with flashing behind. Boards run down onto shingles soak up meltwater and fail early."},
+  {"q": "Can I repaint it a new color later?", "a": "Yes. Both primed and factory-finished boards take exterior acrylic paint once they are clean."}
+ ],
+ "derived": {"22": "12+10"},
+ "sources": "US Census ACS 2020-24 (B25034 and median home value); 780 CMR 10th ed., Table 301.2(2); our project records."
+}

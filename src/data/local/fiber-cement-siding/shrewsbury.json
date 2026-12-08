@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "shrewsbury",
+ "meta": "Fiber cement siding in Shrewsbury, MA: HardiePlank boards cut with dust control, flashed at every joint and held clear of roofs, decks and soil.",
+ "answer": "Maia Construction installs fiber cement siding, James Hardie HardiePlank among it, on Shrewsbury homes. Boards are cut with dust control, gapped and flashed at every butt joint, and held clear of roofs, decks and soil. The estimate is written and free.",
+ "housesHeading": "Fiber cement on Shrewsbury homes",
+ "houses": [
+  "The Census puts the median home value in Shrewsbury at $592,300, and 72 percent of homes are lived in by their owners. Owners planning to stay can lean toward a cladding chosen for the long run, and fiber cement fits that brief: it looks like painted wood, does not rot and does not burn.",
+  "One home in five here, 21 percent, went up in the 1990s, more than in any other decade, and another 9 percent in the 2000s. Fiber cement is rigid and shows every dip in a wall when the sun is low, so on any of these houses the wall plane is checked with a straightedge and shimmed where it wanders before the first course goes on.",
+  "Weight and clearances shape the rest of the job. The board is much heavier than vinyl. It is kept off roof surfaces, deck boards and grade so its edges never sit in water, every cut edge is sealed, and blind nailing hides the fasteners where the profile allows."
+ ],
+ "materialHeading": "ColorPlus or primed board",
+ "material": [
+  "HardiePlank comes factory-finished in ColorPlus colours or primed for painting on site. Factory finish skips a painting step on the house, with the colour applied at the plant; primed board lets you pick any colour now and change it later. In both cases the manufacturer's warranty depends on installing to its instructions, which is why joint flashing and clearances are never skipped."
+ ],
+ "permitHeading": "Permit and dust",
+ "permit": "Re-siding in fiber cement is permit work, and we file with Shrewsbury's building department. Cutting the board releases silica dust, so every cut is made with dust collection.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Nine miles northeast in Marlborough, a new carriage house was clad in HardiePlank. It shows the board and its trim on new construction; it does not show a re-side of an older house."
+ },
+ "faqs": [
+  {"q": "How does fiber cement compare with vinyl?", "a": "It is heavier and slower to hang. In return it keeps a painted-wood look, does not burn and does not rot."},
+  {"q": "Can it run down close to my deck?", "a": "The board needs a gap above the deck surface so it never sits in standing water or packed snow, and the joint where deck meets wall is flashed."},
+  {"q": "How far away are you?", "a": "Our shop is in Charlton, 19 road miles from Shrewsbury by I-290 and Route 20, about 33 minutes without traffic."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25003, median home value); company records; our project records."
+}

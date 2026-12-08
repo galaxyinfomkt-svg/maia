@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "grafton",
+ "meta": "Cedar shingle siding in Grafton, MA: new walls in red or white cedar, single shingles woven into old walls, and how cedar weathers inland.",
+ "answer": "Maia Construction puts up cedar shingle walls on Grafton homes and repairs the ones already there, weaving single shingles into the old courses. Every shingle is hand-coursed and held by two corrosion-resistant nails over a wall built to dry out.",
+ "housesHeading": "Cedar on Grafton houses",
+ "houses": [
+  "Queen Anne builders liked shingles in gables and upper storeys, and the state inventory records 89 Queen Anne buildings in Grafton, along with 128 Colonial Revival houses, a style that can carry shingles across a whole wall. On either one, cedar is in keeping with the house.",
+  "A cedar wall lasts when its back can dry. Grafton's centre stands at 474 feet, well inland, and a shingle laid tight against plain felt stays damp behind after every soaking. A rainscreen mat or a breathable underlayment leaves an air gap behind each shingle, and the first course is held clear of the ground and of mulch beds.",
+  "The nails count as much as the wood. Plain steel rusts and bleeds dark streaks down the face, so each shingle takes two stainless or hot-dipped nails, and every joint is offset at least an inch and a half from the joint in the course below."
+ ],
+ "materialHeading": "Red or white, natural or pre-finished",
+ "material": [
+  "You can choose red or white cedar, left natural or bought pre-finished. Left natural, either one turns from honey to silver-grey over time. Pre-finished shingles arrive stained, which gives an even colour from the first day. On a repair, expect the new shingles to look lighter than the weathered ones around them for a season or two before they settle in."
+ ],
+ "permitHeading": "Permit and historic review",
+ "permit": "A new shingle wall is work Grafton's building department will want to review for a permit, and the contractor files it. If the house stands in the Grafton Common local historic district, switching wall material where it shows from the street can require the district commission's certificate first; the town can confirm whether your lot is inside.",
+ "nearbyHeading": "Cedar we shingled in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Reading is 37 miles northeast. A gambrel-roofed addition there was clad in hand-coursed western red cedar, with new white trim and corner boards. It shows a complete new shingle wall, not a repair woven into an old one."
+ },
+ "faqs": [
+  {"q": "Some of my shingles are split and cupped. Do I need a whole new wall?", "a": "Not always. Damaged shingles can be split out and new ones woven into the existing courses. If most of the wall is curling or soft at the butts, starting over is the better use of money."},
+  {"q": "How long before new cedar matches the old?", "a": "Bare cedar greys over a season or two on a sunny wall. A shaded north side takes longer."},
+  {"q": "Can cedar go on only part of the house?", "a": "Yes. Gables, dormers and additions are often shingled while the main walls stay in clapboard, a traditional mix on older houses."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; USGS elevation; M.G.L. c. 40C; our project records."
+}

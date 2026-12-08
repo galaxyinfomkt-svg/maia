@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "uxbridge",
+ "meta": "Fiber-cement siding in Uxbridge, MA: HardiePlank boards with checked wall plane, sealed cuts, flashed joints and proper clearances. Free written estimate.",
+ "answer": "Maia Construction installs fiber-cement siding, including James Hardie HardiePlank, on Uxbridge homes that want the look of painted wood without the rot. We check each wall for flatness, keep the boards clear of roofs, decks and grade, and flash behind every butt joint.",
+ "housesHeading": "Painted-wood looks in a mill town",
+ "houses": [
+  "Uxbridge has seven districts on the National Register, several of them built around industry: the Central Woolen Mills District, the Rivulet and Waucantuck mill complexes, Rogerson's Village and Wheelockville. Fiber cement is made to resemble painted boards, so it fits streets where painted wood sets the tone. A National Register listing by itself does not limit what a private owner installs.",
+  "The Census puts the median Uxbridge home value at $441,100. On a house in that range, fiber cement can be weighed against vinyl for its heavier shadow line and because the board does not burn or rot.",
+  "Weight and flatness are the practical questions. Fiber cement is far heavier than vinyl and shows every dip in a wall when low sun rakes across it, so we check the plane of the sheathing first and correct it where it waves. In a town where 40 percent of homes predate 1960, older framing can need that attention."
+ ],
+ "materialHeading": "Primed or ColorPlus boards",
+ "material": [
+  "HardiePlank comes primed for painting after installation or factory-finished in ColorPlus colours. Cut edges are sealed, boards are gapped and flashed behind each butt joint, and cutting is done with dust control. Blind nailing hides the fasteners where the profile allows. The manufacturer warranty depends on installation to spec, which is why clearances are measured rather than eyeballed."
+ ],
+ "permitHeading": "Permit and deposit rules",
+ "permit": "Re-siding with fiber cement needs a building permit from the town's building department, and we file it. State law requires a written contract for any job over $1,000, with dates, a payment schedule and a deposit capped at one-third of the price, or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our carriage house in Marlborough, 19 miles north, was sided in HardiePlank fiber cement. It is new construction, so it shows the board, trim and clearances without the wall repairs an older Uxbridge house may need."
+ },
+ "faqs": [
+  {"q": "Can fiber cement go on a house in a National Register district?", "a": "Listing alone does not restrict a private owner. Only a local historic district can require approval, so check whether your address falls in one."},
+  {"q": "Does it have to be painted?", "a": "Primed boards are painted once they are up. ColorPlus boards arrive finished from the factory."},
+  {"q": "Is it harder to install than vinyl?", "a": "It is much heavier, so each board takes more hands and solid nailing into the framing. That weight is also part of why the wall feels so solid."}
+ ],
+ "sources": "National Park Service National Register FAQ; MACRIS via MassGIS; US Census ACS 2020-24 (B25034); M.G.L. c. 142A; our project records."
+}

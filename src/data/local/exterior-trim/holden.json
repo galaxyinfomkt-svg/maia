@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "holden",
+ "meta": "Exterior trim in Holden, MA: fascia, soffits, corner boards, casings and porch details rebuilt in cellular PVC or wood, with ice-dam damage traced.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Holden homes: fascia, soffits, corner boards, window and door casings, and porch details. Cellular PVC goes where water sits, wood where the house calls for it, and custom profiles are matched or cut on site.",
+ "housesHeading": "Where water gets into Holden trim",
+ "houses": [
+  "Holden receives about 50 inches of precipitation in an average year, rain and melted snow together, and trim is where much of that water finds a way in. Paint fails first at end grain and joints, then the wood behind it stays wet long enough to soften.",
+  "Winter adds weight at the roof edge. The code's flat-roof snow load for Holden is 35 psf, a sign of how deep snow can sit on a roof for weeks. When attic heat melts it, the water refreezes at the cold eave, and that ice dam drives meltwater under the shingles and behind the fascia, where it rots the board from inside.",
+  "Rot usually begins low: the foot of a corner board, a window sill that holds water, fascia behind a gutter that overflows. Those spots are probed during the estimate, and anything soft is replaced rather than capped over with metal."
+ ],
+ "materialHeading": "Cellular PVC and where wood still belongs",
+ "material": [
+  "Cellular PVC does not absorb water, so it is the sensible pick for sills, fascia and the base of corner boards. It can be milled and heat-bent to curves. Wood still belongs where the house needs a profile PVC cannot reproduce well, or on a front that should stay original. Soffit venting is sized to the attic so the roof deck stays cold enough to slow ice dams."
+ ],
+ "permitHeading": "Lead paint and porch work",
+ "permit": "Trim repair alone is often minor enough to be exempt from a permit; the building department decides on larger porch and roof-edge work. On a house built before 1978, scraping or removing painted trim falls under federal EPA lead-safe rules, so ask in writing how chips and dust will be contained.",
+ "nearbyHeading": "Porch and trim in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Worcester is about 7 miles southeast. On a Dutch Colonial there, worn cedar shingles gave way to blue-grey vinyl and the front porch was rebuilt. It shows porch and trim carpentry alongside new siding, not a restoration of period trim."
+ },
+ "faqs": [
+  {"q": "My gutter overflows and the fascia is soft. Which gets fixed first?", "a": "The fascia. The gutter hangs from it, so rotten board is replaced and flashed before the gutter goes back up."},
+  {"q": "Can PVC trim be painted?", "a": "Yes, with a paint rated for vinyl or PVC. Lighter colors are safer, since dark paint heats the board and makes it move more."},
+  {"q": "Can you copy a decorative bracket or molding?", "a": "Often. A sound original serves as the pattern and the profile is cut to match, in wood or PVC."}
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; 780 CMR 10th ed., Table 301.2(2); EPA RRP rule; our project records."
+}

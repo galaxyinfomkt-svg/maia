@@ -1,0 +1,29 @@
+{
+ "service": "clapboard-siding",
+ "city": "uxbridge",
+ "meta": "Clapboard siding in Uxbridge, MA: wood, fiber cement lap or vinyl clapboard, exposure matched to old courses, trim repaired first. Free written estimate.",
+ "answer": "Maia Construction installs and restores clapboard siding in Uxbridge in primed wood, fiber cement lap or vinyl clapboard. We match the exposure of existing courses and repair corner boards, casings and water tables before the new boards go up.",
+ "housesHeading": "Federal and Greek Revival fronts",
+ "houses": [
+  "Clapboard is the wall of old Uxbridge. The Massachusetts Historical Commission inventory lists 322 entries in town, 229 of them dated to the 1800s. Federal and Greek Revival buildings lead the recorded styles with 48 and 47 entries, and both were built with narrow painted boards framed by wide corner boards and heavy cornices.",
+  "The Census places 31 percent of Uxbridge homes before 1940, so clapboard work here often means joining new boards to old ones. The exposure, meaning the visible height of each board, has to match the original courses on a partial wall, and the layout should land evenly at window heads so no thin sliver shows above a casing.",
+  "Trim decides how the wall reads. On a Greek Revival front the corner boards act as pilasters and the frieze carries the roofline. We repair or remake these in wood or cellular PVC first. Wrapping rotten trim in aluminium coil hides the decay and lets it spread."
+ ],
+ "materialHeading": "Wood, fiber cement lap or vinyl",
+ "material": [
+  "Primed pine or cedar clapboard, back-primed before it goes up, is the authentic choice on an inventoried house. Fiber cement lap gives a painted look without rot and suits a rear ell or an addition. Vinyl clapboard keeps upkeep lowest, but its thinner profile reads differently beside wood trim, which matters most on a street of Federal fronts."
+ ],
+ "permitHeading": "The local district and the permit",
+ "permit": "If your house is inside the Uxbridge Common and Center Historic District, a local historic district, a visible change of exterior material can need a certificate from the district commission before work starts, and the building permit follows. A National Register listing on its own does not restrict a private owner. Houses built before 1978 bring federal lead-safe rules into any paint removal.",
+ "nearbyHeading": "Trim shaped on site in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The Woburn ranch, 37 miles northeast, received new vinyl siding, replacement windows and curved PVC trim cut on site to fit a Palladian arch. It shows trim shaped to an existing opening; it is not a wood clapboard restoration on a period house."
+ },
+ "faqs": [
+  {"q": "Can new wood clapboard sit beside original boards on one wall?", "a": "Yes, when exposure and thickness match and the new boards are back-primed. Once painted, a careful patch is hard to spot."},
+  {"q": "How do I know whether my house is in the local district?", "a": "Ask the town before planning visible changes. Appearing in the state inventory or on the National Register does not by itself put a house inside the Uxbridge Common and Center district."},
+  {"q": "Is vinyl clapboard allowed on an old house?", "a": "Outside a local district, the choice is yours. Inside one, the district commission rules on visible material changes, so its view comes first."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); M.G.L. c. 40C; National Park Service National Register FAQ; EPA RRP rule."
+}

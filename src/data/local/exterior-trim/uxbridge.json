@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "uxbridge",
+ "meta": "Exterior trim in Uxbridge, MA: fascia and soffits hit by ice dams, corner boards, sills, casings and porch brackets in PVC or wood. Free written estimate.",
+ "answer": "Maia Construction repairs and replaces fascia, soffits, corner boards, window casings and porch trim on Uxbridge homes. We use cellular PVC where water sits and wood where the house calls for it, and we deal with rot before covering anything.",
+ "housesHeading": "Snow load, eaves and old ornament",
+ "houses": [
+  "The state building code sets a ground snow load of 40 psf for Uxbridge and a flat-roof load of 35 psf. Snow of that weight piles along the eaves, and as it melts and refreezes it builds ice dams that push water behind the fascia and into the soffit. Fascia rot behind a gutter is often the first trim failure on a house.",
+  "Older fronts carry more trim to look after. The state inventory records 19 Italianate and 12 Victorian Eclectic buildings in town, styles known for brackets, deep cornices and turned porch posts. When an original piece is past saving, its profile can be copied in wood or cut from PVC on site.",
+  "Sills and the foot of corner boards are the other weak spots. A sill has to pitch away from the wall; one that holds water rots from the top down and takes the casing with it."
+ ],
+ "materialHeading": "PVC where water sits, wood where it shows",
+ "material": [
+  "Cellular PVC does not absorb water, so it suits fascia boards, sill noses and the bottom of corner boards. Wood remains right for detailed moulding on a period front, primed on every face and painted. Soffit venting is sized to the attic so moist air has a way out."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Replacing trim alone is often treated as a minor repair, but the town's building department decides, and where a permit is needed we file it. Removing painted trim on a house built before 1978 falls under federal EPA lead-safe rules; ask in writing how dust and chips will be contained.",
+ "nearbyHeading": "A rebuilt porch in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 16 miles northwest, we rebuilt the front porch of a Dutch Colonial while replacing its worn cedar shingles with blue-grey vinyl. It shows porch and trim work on an older house, and it is among our closest photographed jobs to Uxbridge."
+ },
+ "faqs": [
+  {"q": "My gutter is pulling off the house. Is that a trim problem?", "a": "Often. Gutters fasten through the fascia, and a board softened by ice dams can no longer hold screws. We check the fascia before rehanging anything."},
+  {"q": "Can you copy a porch bracket that has rotted?", "a": "Yes. A sound original or a surviving twin is used as the template, and the copy is made in wood or PVC."},
+  {"q": "Should old trim be wrapped in aluminium?", "a": "We advise against it. Coil wrap traps water against decaying wood and hides the damage until it is worse."}
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; EPA RRP rule; our project records."
+}

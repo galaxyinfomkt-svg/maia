@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "northbridge",
+ "meta": "Vinyl siding in Northbridge, MA for detached homes, two-families and larger buildings: insulated or standard panels, hung loose and flashed. Free estimate.",
+ "answer": "Maia Construction hangs vinyl siding on Northbridge houses, from detached colonials to two-family and multi-unit buildings. Panels are fastened loose so they can slide as the temperature swings, over a drainable wrap with flashing at every opening. Estimates are written and free.",
+ "housesHeading": "What the town's building mix asks of vinyl",
+ "houses": [
+  "The Census counts 7,173 homes in Northbridge. Only 4,047 are detached single-family houses; another 953 are attached units, 706 sit in two-family buildings, 507 in three- and four-unit buildings, and 960 in buildings of five or more. That spread matters for vinyl, because a tall, flat wall on a bigger building shows every wavy course and every panel pinned too hard.",
+  "Long walls mean more movement. A vinyl panel can grow or shrink by about a quarter inch from the coldest night to the hottest afternoon, so each nail sits in the centre of its slot with the head left a hair proud. On a long two-family side wall, laps are staggered so seams never stack into a ladder.",
+  "Wind is the other design figure. The state building code assigns Northbridge a design wind speed of 119 mph. Blow-offs can start at a course whose lock never engaged or at a starter strip set out of level, so both are checked course by course while the wall goes up."
+ ],
+ "materialHeading": "Standard or insulated panel",
+ "material": [
+  "Insulated vinyl has a foam backer glued to the panel. It stiffens the face, which helps a long elevation stay straight, and it adds some warmth to an older wall with little insulation behind it. On a newer house with a tight, insulated wall, a heavier standard panel can be enough. Both are priced on the written estimate."
+ ],
+ "permitHeading": "Permit and contract for a vinyl job",
+ "permit": "Re-siding a Northbridge house normally calls for a building permit from the town's building department, and we file it as the contractor. State law also requires a written contract on any home improvement over $1,000, with start and finish dates, a payment schedule and our registration, HIC #204634, and it caps the deposit at one third of the price or the cost of special-order material.",
+ "nearbyHeading": "Vinyl we installed in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Hudson is 17 miles north of Northbridge. That job put olive-green vinyl on a gambrel-roof home, and the photos show how one solid colour reads across the tall gambrel ends and how the trim frames them."
+ },
+ "faqs": [
+  {"q": "Can our two-family be sided one side at a time?", "a": "It can, though the first side will have weathered slightly by the time a later side goes up. Doing every elevation in one job keeps all the panels from the same production run."},
+  {"q": "How does vinyl hold up in a strong wind?", "a": "It stays put when each course is locked and the line is rated for the wind. Ask for the rated speed of the panel we quote and compare it with the 119 mph the code sets for town."},
+  {"q": "Will new vinyl make my house warmer?", "a": "A standard panel adds very little insulation. The gain comes from housewrap with taped seams and, if you pick it, the foam backer of an insulated panel."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR 10th ed., Table 301.2(2); M.G.L. c. 142A; our project records."
+}
