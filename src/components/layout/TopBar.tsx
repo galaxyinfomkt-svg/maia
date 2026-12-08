@@ -1,21 +1,16 @@
-import { PHONE, PHONE_LINK, EMAIL, EMAIL_LINK, ADDRESS } from '@/lib/constants';
+import { PHONE, PHONE_LINK, EMAIL, EMAIL_LINK } from '@/lib/constants';
+import { TOWN_COUNT } from '@/lib/site-facts';
 
 /**
- * The strip above the header: where we are, how to email us, how to call us.
+ * The strip above the header: the area we serve, how to email us, how to call.
  *
- * It used to be a single non-wrapping flex row, which overflowed on a phone —
- * "Serving Charlton, Massachusetts" plus the number needs about 356px and a
- * 375px screen leaves 343px. The email was hidden below md to make room, which
- * meant the address never showed on the device most people arrive on.
- *
- * Now it wraps instead: each item is kept whole with whitespace-nowrap, so a
- * line break can only ever fall *between* items, never through a phone number
- * or an email address. On a phone it settles into two centred rows (three on a
- * 320px screen); from sm up it is the original single spread row.
+ * On a phone it shows the service area and the phone number only (the email
+ * appears from sm up), and the phone link is padded to a 44px touch target.
+ * The town count comes from the data (TOWN_COUNT), not from a typed number.
  */
 export default function TopBar() {
   return (
-    <div className="bg-slate-900 text-white py-2 text-xs sm:text-sm">
+    <div className="bg-slate-900 text-white text-xs sm:text-sm">
       <div className="container mx-auto px-3 sm:px-4">
         <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 sm:gap-x-4 sm:flex-nowrap sm:justify-between">
           {/* Location */}
@@ -32,13 +27,14 @@ export default function TopBar() {
                 clipRule="evenodd"
               />
             </svg>
-            <span>Serving {ADDRESS.city}, Massachusetts</span>
+            <span>Serving {TOWN_COUNT} Massachusetts towns</span>
           </span>
 
           {/* Email */}
           <a
             href={EMAIL_LINK}
-            className="flex items-center gap-1.5 whitespace-nowrap transition-colors hover:text-amber-400"
+            data-cta="topbar"
+            className="hidden min-h-11 items-center gap-1.5 whitespace-nowrap transition-colors hover:text-amber-400 sm:flex"
           >
             <svg
               className="h-4 w-4 shrink-0 text-amber-400"
@@ -55,7 +51,8 @@ export default function TopBar() {
           {/* Phone */}
           <a
             href={PHONE_LINK}
-            className="flex items-center gap-1.5 whitespace-nowrap font-semibold transition-colors hover:text-amber-400"
+            data-cta="topbar"
+            className="flex min-h-11 items-center gap-1.5 whitespace-nowrap px-1 font-semibold transition-colors hover:text-amber-400"
           >
             <svg
               className="h-4 w-4 shrink-0 text-amber-400"
