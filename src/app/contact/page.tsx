@@ -199,28 +199,28 @@ export default function ContactPage() {
               <div className="bg-slate-50 p-6 rounded-xl">
                 <h3 className="font-bold text-slate-900 mb-3">Our Services</h3>
                 <ul className="space-y-2">
-                  <li><Link href="/services/siding" className="text-sm text-gray-600 hover:text-amber-600">Siding Installation →</Link></li>
-                  <li><Link href="/services/windows" className="text-sm text-gray-600 hover:text-amber-600">Window Replacement →</Link></li>
-                  <li><Link href="/services/doors" className="text-sm text-gray-600 hover:text-amber-600">Door Installation →</Link></li>
-                  <li><Link href="/services/siding-repair" className="text-sm text-gray-600 hover:text-amber-600">Siding Repair →</Link></li>
+                  <li><Link href="/services/siding/" className="text-sm text-gray-600 hover:text-amber-600">Siding Installation →</Link></li>
+                  <li><Link href="/services/windows/" className="text-sm text-gray-600 hover:text-amber-600">Window Replacement →</Link></li>
+                  <li><Link href="/services/doors/" className="text-sm text-gray-600 hover:text-amber-600">Door Installation →</Link></li>
+                  <li><Link href="/services/siding-repair/" className="text-sm text-gray-600 hover:text-amber-600">Siding Repair →</Link></li>
                 </ul>
               </div>
               <div className="bg-slate-50 p-6 rounded-xl">
                 <h3 className="font-bold text-slate-900 mb-3">Popular Cities</h3>
                 <ul className="space-y-2">
-                  <li><Link href="/cities/framingham" className="text-sm text-gray-600 hover:text-amber-600">Framingham, MA →</Link></li>
-                  <li><Link href="/cities/natick" className="text-sm text-gray-600 hover:text-amber-600">Natick, MA →</Link></li>
-                  <li><Link href="/cities/worcester" className="text-sm text-gray-600 hover:text-amber-600">Worcester, MA →</Link></li>
-                  <li><Link href="/cities/boston" className="text-sm text-gray-600 hover:text-amber-600">Boston, MA →</Link></li>
+                  <li><Link href="/cities/framingham/" className="text-sm text-gray-600 hover:text-amber-600">Framingham, MA →</Link></li>
+                  <li><Link href="/cities/natick/" className="text-sm text-gray-600 hover:text-amber-600">Natick, MA →</Link></li>
+                  <li><Link href="/cities/worcester/" className="text-sm text-gray-600 hover:text-amber-600">Worcester, MA →</Link></li>
+                  <li><Link href="/cities/shrewsbury/" className="text-sm text-gray-600 hover:text-amber-600">Shrewsbury, MA →</Link></li>
                 </ul>
               </div>
               <div className="bg-slate-50 p-6 rounded-xl">
                 <h3 className="font-bold text-slate-900 mb-3">Helpful Guides</h3>
                 <ul className="space-y-2">
-                  <li><Link href="/blog/how-to-choose-right-siding" className="text-sm text-gray-600 hover:text-amber-600">How to Choose Siding →</Link></li>
-                  <li><Link href="/blog/window-replacement-cost-massachusetts" className="text-sm text-gray-600 hover:text-amber-600">Window Costs MA 2026 →</Link></li>
-                  <li><Link href="/blog/energy-efficient-windows-guide" className="text-sm text-gray-600 hover:text-amber-600">Energy-Efficient Windows →</Link></li>
-                  <li><Link href="/about" className="text-sm text-gray-600 hover:text-amber-600">About {SITE_NAME} →</Link></li>
+                  <li><Link href="/blog/choosing-right-siding-massachusetts/" className="text-sm text-gray-600 hover:text-amber-600">How to Choose Siding →</Link></li>
+                  <li><Link href="/blog/window-replacement-cost-massachusetts/" className="text-sm text-gray-600 hover:text-amber-600">Window Costs MA 2026 →</Link></li>
+                  <li><Link href="/blog/energy-efficient-windows-guide/" className="text-sm text-gray-600 hover:text-amber-600">Energy-Efficient Windows →</Link></li>
+                  <li><Link href="/about/" className="text-sm text-gray-600 hover:text-amber-600">About {SITE_NAME} →</Link></li>
                 </ul>
               </div>
             </div>

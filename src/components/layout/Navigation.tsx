@@ -129,7 +129,7 @@ export default function Navigation({ className, onItemClick, vertical = false, v
                   ))}
                   <div className="border-t border-white/10 mt-2 pt-2 mx-3">
                     <Link
-                      href="/services"
+                      href="/services/"
                       onClick={() => { setDropdownOpen(false); onItemClick?.(); }}
                       className="flex items-center justify-center gap-2 py-2 text-amber-400 hover:text-amber-300 transition-colors text-sm font-semibold"
                     >

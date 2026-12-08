@@ -180,10 +180,10 @@ export default function ServicesPage() {
             <p className="text-lg text-gray-600 mb-6">
               <strong>{SITE_NAME}</strong> does exterior work only, in {TOWN_COUNT} Massachusetts towns.
               As a licensed contractor (MA HIC #{HIC_NUMBER}) rated {AVERAGE_RATING} on Google from {GOOGLE_REVIEW_COUNT} reviews, we specialize
-              in <Link href="/services/siding" className="text-amber-600 hover:underline font-semibold">siding installation</Link> (vinyl and James Hardie fiber cement),{' '}
-              <Link href="/services/windows" className="text-amber-600 hover:underline font-semibold">ENERGY STAR window replacement</Link>,{' '}
-              <Link href="/services/doors" className="text-amber-600 hover:underline font-semibold">premium door installation</Link>, and{' '}
-              <Link href="/services/exterior-trim" className="text-amber-600 hover:underline font-semibold">exterior trim</Link>.
+              in <Link href="/services/siding/" className="text-amber-600 hover:underline font-semibold">siding installation</Link> (vinyl and James Hardie fiber cement),{' '}
+              <Link href="/services/windows/" className="text-amber-600 hover:underline font-semibold">ENERGY STAR window replacement</Link>,{' '}
+              <Link href="/services/doors/" className="text-amber-600 hover:underline font-semibold">premium door installation</Link>, and{' '}
+              <Link href="/services/exterior-trim/" className="text-amber-600 hover:underline font-semibold">exterior trim</Link>.
               Every project starts with a free written estimate that states the scope and the price.
             </p>
           </div>
@@ -225,19 +225,19 @@ export default function ServicesPage() {
           <div className="mt-12 text-center">
             <h3 className="text-xl font-bold text-slate-900 mb-4">Related Guides</h3>
             <div className="flex flex-wrap justify-center gap-3">
-              <Link href="/blog/how-to-choose-right-siding" className="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm hover:border-amber-400 hover:text-amber-600 transition-colors">
+              <Link href="/blog/choosing-right-siding-massachusetts/" className="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm hover:border-amber-400 hover:text-amber-600 transition-colors">
                 How to Choose Siding
               </Link>
-              <Link href="/blog/energy-efficient-windows-guide" className="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm hover:border-amber-400 hover:text-amber-600 transition-colors">
+              <Link href="/blog/energy-efficient-windows-guide/" className="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm hover:border-amber-400 hover:text-amber-600 transition-colors">
                 Energy-Efficient Windows Guide
               </Link>
-              <Link href="/blog/vinyl-vs-fiber-cement-siding-comparison" className="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm hover:border-amber-400 hover:text-amber-600 transition-colors">
+              <Link href="/blog/vinyl-vs-fiber-cement-siding/" className="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm hover:border-amber-400 hover:text-amber-600 transition-colors">
                 Vinyl vs. Fiber Cement
               </Link>
-              <Link href="/blog/window-replacement-cost-massachusetts" className="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm hover:border-amber-400 hover:text-amber-600 transition-colors">
+              <Link href="/blog/window-replacement-cost-massachusetts/" className="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm hover:border-amber-400 hover:text-amber-600 transition-colors">
                 Window Costs MA 2026
               </Link>
-              <Link href="/blog/sliding-vs-french-vs-bifold-patio-doors" className="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm hover:border-amber-400 hover:text-amber-600 transition-colors">
+              <Link href="/blog/patio-door-options-guide/" className="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm hover:border-amber-400 hover:text-amber-600 transition-colors">
                 Patio Door Comparison
               </Link>
             </div>

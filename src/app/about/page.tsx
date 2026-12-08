@@ -174,28 +174,28 @@ export default function AboutPage() {
               {SITE_NAME} is a family-owned siding, window and door contractor founded by Marcos and based at{' '}
               {ADDRESS.full}. The business is registered in Massachusetts as {LEGAL_NAME}, Home Improvement
               Contractor #{HIC_NUMBER}, and insured. Our services include{' '}
-              <Link href="/services/siding" className="text-amber-600 hover:underline font-semibold">professional siding installation</Link>,{' '}
-              <Link href="/services/windows" className="text-amber-600 hover:underline font-semibold">energy-efficient window replacement</Link>,{' '}
-              <Link href="/services/doors" className="text-amber-600 hover:underline font-semibold">premium door installation</Link>, and{' '}
-              <Link href="/services/exterior-trim" className="text-amber-600 hover:underline font-semibold">exterior trim</Link>.
+              <Link href="/services/siding/" className="text-amber-600 hover:underline font-semibold">professional siding installation</Link>,{' '}
+              <Link href="/services/windows/" className="text-amber-600 hover:underline font-semibold">energy-efficient window replacement</Link>,{' '}
+              <Link href="/services/doors/" className="text-amber-600 hover:underline font-semibold">premium door installation</Link>, and{' '}
+              <Link href="/services/exterior-trim/" className="text-amber-600 hover:underline font-semibold">exterior trim</Link>.
             </p>
             <p className="text-gray-600 mb-6">
               The installation is done by our own crew, and every estimate is free and written. We hold
               a {AVERAGE_RATING}-star Google rating from {GOOGLE_REVIEW_COUNT} reviews. Call{' '}
               <a href="tel:+15088599880" className="text-amber-600 font-semibold">{PHONE}</a>{' '}
-              or <Link href="/contact" className="text-amber-600 hover:underline font-semibold">request a free estimate online</Link>.
+              or <Link href="/contact/" className="text-amber-600 hover:underline font-semibold">request a free estimate online</Link>.
             </p>
             <div className="flex flex-wrap gap-3">
-              <Link href="/services" className="px-4 py-2 bg-amber-50 border border-amber-200 rounded-full text-sm text-amber-700 hover:bg-amber-100 transition-colors">
+              <Link href="/services/" className="px-4 py-2 bg-amber-50 border border-amber-200 rounded-full text-sm text-amber-700 hover:bg-amber-100 transition-colors">
                 Our Services
               </Link>
-              <Link href="/cities" className="px-4 py-2 bg-amber-50 border border-amber-200 rounded-full text-sm text-amber-700 hover:bg-amber-100 transition-colors">
+              <Link href="/cities/" className="px-4 py-2 bg-amber-50 border border-amber-200 rounded-full text-sm text-amber-700 hover:bg-amber-100 transition-colors">
                 Cities We Serve
               </Link>
-              <Link href="/blog" className="px-4 py-2 bg-amber-50 border border-amber-200 rounded-full text-sm text-amber-700 hover:bg-amber-100 transition-colors">
+              <Link href="/blog/" className="px-4 py-2 bg-amber-50 border border-amber-200 rounded-full text-sm text-amber-700 hover:bg-amber-100 transition-colors">
                 Home Improvement Blog
               </Link>
-              <Link href="/contact" className="px-4 py-2 bg-amber-50 border border-amber-200 rounded-full text-sm text-amber-700 hover:bg-amber-100 transition-colors">
+              <Link href="/contact/" className="px-4 py-2 bg-amber-50 border border-amber-200 rounded-full text-sm text-amber-700 hover:bg-amber-100 transition-colors">
                 Contact Us
               </Link>
             </div>

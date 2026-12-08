@@ -95,7 +95,7 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
           <nav aria-label="Breadcrumb" className="mb-6 text-sm text-white/60">
             <Link href="/" className="hover:text-amber-400">Home</Link>
             <span className="mx-2">/</span>
-            <Link href="/projects" className="hover:text-amber-400">Projects</Link>
+            <Link href="/projects/" className="hover:text-amber-400">Projects</Link>
             <span className="mx-2">/</span>
             <span className="text-white/90">{project.title}</span>
           </nav>
@@ -234,7 +234,7 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
             </div>
             <div className="mt-8">
               <Link
-                href="/projects"
+                href="/projects/"
                 className="inline-block px-6 py-3 border-2 border-slate-900 text-slate-900 rounded-xl font-bold hover:bg-slate-900 hover:text-white transition-all"
               >
                 View all projects

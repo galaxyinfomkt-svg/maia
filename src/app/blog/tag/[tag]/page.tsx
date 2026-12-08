@@ -153,7 +153,7 @@ export default async function TagPage({ params }: TagPageProps) {
           {/* Back to Blog */}
           <div className="mt-12 text-center">
             <Link
-              href="/blog"
+              href="/blog/"
               className="inline-flex items-center text-amber-500 font-semibold hover:text-amber-600 transition-colors"
             >
               <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">

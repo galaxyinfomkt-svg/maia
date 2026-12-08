@@ -4,6 +4,1506 @@
   "installCommand": "npm install",
   "redirects": [
     {
+      "source": "/massachusetts/",
+      "destination": "/cities/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts",
+      "destination": "/cities/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(abington|avon|bourne|carver|halifax|hanson|holbrook|mashpee|plympton|whitman)/general-contractor/",
+      "destination": "/services/siding-replacement/randolph/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(abington|avon|bourne|carver|halifax|hanson|holbrook|mashpee|plympton|whitman)/general-contractor",
+      "destination": "/services/siding-replacement/randolph/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(abington|avon|bourne|carver|halifax|hanson|holbrook|mashpee|plympton|whitman)/:service/",
+      "destination": "/services/:service/randolph/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(abington|avon|bourne|carver|halifax|hanson|holbrook|mashpee|plympton|whitman)/:service",
+      "destination": "/services/:service/randolph/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(abington|avon|bourne|carver|halifax|hanson|holbrook|mashpee|plympton|whitman)/",
+      "destination": "/cities/randolph/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(abington|avon|bourne|carver|halifax|hanson|holbrook|mashpee|plympton|whitman)",
+      "destination": "/cities/randolph/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(abington|avon|bourne|carver|halifax|hanson|holbrook|mashpee|plympton|whitman)/",
+      "destination": "/services/siding-replacement/randolph/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(abington|avon|bourne|carver|halifax|hanson|holbrook|mashpee|plympton|whitman)",
+      "destination": "/services/siding-replacement/randolph/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(acushnet|aquinnah|attleboro|berkley|chilmark|dartmouth|dighton|easton|fairhaven|fall-river|freetown|mansfield|new-bedford|norton|raynham|rehoboth|somerset|swansea|taunton|west-tisbury|westport)/general-contractor/",
+      "destination": "/services/siding-replacement/foxborough/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(acushnet|aquinnah|attleboro|berkley|chilmark|dartmouth|dighton|easton|fairhaven|fall-river|freetown|mansfield|new-bedford|norton|raynham|rehoboth|somerset|swansea|taunton|west-tisbury|westport)/general-contractor",
+      "destination": "/services/siding-replacement/foxborough/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(acushnet|aquinnah|attleboro|berkley|chilmark|dartmouth|dighton|easton|fairhaven|fall-river|freetown|mansfield|new-bedford|norton|raynham|rehoboth|somerset|swansea|taunton|west-tisbury|westport)/:service/",
+      "destination": "/services/:service/foxborough/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(acushnet|aquinnah|attleboro|berkley|chilmark|dartmouth|dighton|easton|fairhaven|fall-river|freetown|mansfield|new-bedford|norton|raynham|rehoboth|somerset|swansea|taunton|west-tisbury|westport)/:service",
+      "destination": "/services/:service/foxborough/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(acushnet|aquinnah|attleboro|berkley|chilmark|dartmouth|dighton|easton|fairhaven|fall-river|freetown|mansfield|new-bedford|norton|raynham|rehoboth|somerset|swansea|taunton|west-tisbury|westport)/",
+      "destination": "/cities/foxborough/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(acushnet|aquinnah|attleboro|berkley|chilmark|dartmouth|dighton|easton|fairhaven|fall-river|freetown|mansfield|new-bedford|norton|raynham|rehoboth|somerset|swansea|taunton|west-tisbury|westport)",
+      "destination": "/cities/foxborough/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(acushnet|aquinnah|attleboro|berkley|chilmark|dartmouth|dighton|easton|fairhaven|fall-river|freetown|mansfield|new-bedford|norton|raynham|rehoboth|somerset|swansea|taunton|west-tisbury|westport)/",
+      "destination": "/services/siding-replacement/foxborough/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(acushnet|aquinnah|attleboro|berkley|chilmark|dartmouth|dighton|easton|fairhaven|fall-river|freetown|mansfield|new-bedford|norton|raynham|rehoboth|somerset|swansea|taunton|west-tisbury|westport)",
+      "destination": "/services/siding-replacement/foxborough/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(adams|ashfield|barre|bernardston|cheshire|colrain|conway|deerfield|erving|gill|greenfield|leverett|montague|new-salem|north-adams|oakham|orange|pelham|petersham|shelburne-falls|shutesbury|sunderland|turners-falls|wendell|whately|williamstown)/general-contractor/",
+      "destination": "/services/siding-replacement/rutland/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(adams|ashfield|barre|bernardston|cheshire|colrain|conway|deerfield|erving|gill|greenfield|leverett|montague|new-salem|north-adams|oakham|orange|pelham|petersham|shelburne-falls|shutesbury|sunderland|turners-falls|wendell|whately|williamstown)/general-contractor",
+      "destination": "/services/siding-replacement/rutland/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(adams|ashfield|barre|bernardston|cheshire|colrain|conway|deerfield|erving|gill|greenfield|leverett|montague|new-salem|north-adams|oakham|orange|pelham|petersham|shelburne-falls|shutesbury|sunderland|turners-falls|wendell|whately|williamstown)/:service/",
+      "destination": "/services/:service/rutland/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(adams|ashfield|barre|bernardston|cheshire|colrain|conway|deerfield|erving|gill|greenfield|leverett|montague|new-salem|north-adams|oakham|orange|pelham|petersham|shelburne-falls|shutesbury|sunderland|turners-falls|wendell|whately|williamstown)/:service",
+      "destination": "/services/:service/rutland/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(adams|ashfield|barre|bernardston|cheshire|colrain|conway|deerfield|erving|gill|greenfield|leverett|montague|new-salem|north-adams|oakham|orange|pelham|petersham|shelburne-falls|shutesbury|sunderland|turners-falls|wendell|whately|williamstown)/",
+      "destination": "/cities/rutland/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(adams|ashfield|barre|bernardston|cheshire|colrain|conway|deerfield|erving|gill|greenfield|leverett|montague|new-salem|north-adams|oakham|orange|pelham|petersham|shelburne-falls|shutesbury|sunderland|turners-falls|wendell|whately|williamstown)",
+      "destination": "/cities/rutland/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(adams|ashfield|barre|bernardston|cheshire|colrain|conway|deerfield|erving|gill|greenfield|leverett|montague|new-salem|north-adams|oakham|orange|pelham|petersham|shelburne-falls|shutesbury|sunderland|turners-falls|wendell|whately|williamstown)/",
+      "destination": "/services/siding-replacement/rutland/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(adams|ashfield|barre|bernardston|cheshire|colrain|conway|deerfield|erving|gill|greenfield|leverett|montague|new-salem|north-adams|oakham|orange|pelham|petersham|shelburne-falls|shutesbury|sunderland|turners-falls|wendell|whately|williamstown)",
+      "destination": "/services/siding-replacement/rutland/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(agawam|brimfield|east-longmeadow|granville|hampden-town|holland|longmeadow|monson|southbridge|springfield|sturbridge|wales|west-springfield|wilbraham|woodstock-valley)/general-contractor/",
+      "destination": "/services/siding-replacement/charlton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(agawam|brimfield|east-longmeadow|granville|hampden-town|holland|longmeadow|monson|southbridge|springfield|sturbridge|wales|west-springfield|wilbraham|woodstock-valley)/general-contractor",
+      "destination": "/services/siding-replacement/charlton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(agawam|brimfield|east-longmeadow|granville|hampden-town|holland|longmeadow|monson|southbridge|springfield|sturbridge|wales|west-springfield|wilbraham|woodstock-valley)/:service/",
+      "destination": "/services/:service/charlton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(agawam|brimfield|east-longmeadow|granville|hampden-town|holland|longmeadow|monson|southbridge|springfield|sturbridge|wales|west-springfield|wilbraham|woodstock-valley)/:service",
+      "destination": "/services/:service/charlton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(agawam|brimfield|east-longmeadow|granville|hampden-town|holland|longmeadow|monson|southbridge|springfield|sturbridge|wales|west-springfield|wilbraham|woodstock-valley)/",
+      "destination": "/cities/charlton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(agawam|brimfield|east-longmeadow|granville|hampden-town|holland|longmeadow|monson|southbridge|springfield|sturbridge|wales|west-springfield|wilbraham|woodstock-valley)",
+      "destination": "/cities/charlton/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(agawam|brimfield|east-longmeadow|granville|hampden-town|holland|longmeadow|monson|southbridge|springfield|sturbridge|wales|west-springfield|wilbraham|woodstock-valley)/",
+      "destination": "/services/siding-replacement/charlton/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(agawam|brimfield|east-longmeadow|granville|hampden-town|holland|longmeadow|monson|southbridge|springfield|sturbridge|wales|west-springfield|wilbraham|woodstock-valley)",
+      "destination": "/services/siding-replacement/charlton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(allston|brighton|jamaica-plain|roslindale|roxbury|south-boston)/general-contractor/",
+      "destination": "/services/siding-replacement/brookline/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(allston|brighton|jamaica-plain|roslindale|roxbury|south-boston)/general-contractor",
+      "destination": "/services/siding-replacement/brookline/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(allston|brighton|jamaica-plain|roslindale|roxbury|south-boston)/:service/",
+      "destination": "/services/:service/brookline/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(allston|brighton|jamaica-plain|roslindale|roxbury|south-boston)/:service",
+      "destination": "/services/:service/brookline/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(allston|brighton|jamaica-plain|roslindale|roxbury|south-boston)/",
+      "destination": "/cities/brookline/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(allston|brighton|jamaica-plain|roslindale|roxbury|south-boston)",
+      "destination": "/cities/brookline/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(allston|brighton|jamaica-plain|roslindale|roxbury|south-boston)/",
+      "destination": "/services/siding-replacement/brookline/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(allston|brighton|jamaica-plain|roslindale|roxbury|south-boston)",
+      "destination": "/services/siding-replacement/brookline/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(amesbury|boxford|georgetown|groveland|haverhill|ipswich|merrimac|middleton|newbury|newburyport|rowley|salisbury|topsfield|wenham|west-newbury)/general-contractor/",
+      "destination": "/services/siding-replacement/danvers/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(amesbury|boxford|georgetown|groveland|haverhill|ipswich|merrimac|middleton|newbury|newburyport|rowley|salisbury|topsfield|wenham|west-newbury)/general-contractor",
+      "destination": "/services/siding-replacement/danvers/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(amesbury|boxford|georgetown|groveland|haverhill|ipswich|merrimac|middleton|newbury|newburyport|rowley|salisbury|topsfield|wenham|west-newbury)/:service/",
+      "destination": "/services/:service/danvers/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(amesbury|boxford|georgetown|groveland|haverhill|ipswich|merrimac|middleton|newbury|newburyport|rowley|salisbury|topsfield|wenham|west-newbury)/:service",
+      "destination": "/services/:service/danvers/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(amesbury|boxford|georgetown|groveland|haverhill|ipswich|merrimac|middleton|newbury|newburyport|rowley|salisbury|topsfield|wenham|west-newbury)/",
+      "destination": "/cities/danvers/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(amesbury|boxford|georgetown|groveland|haverhill|ipswich|merrimac|middleton|newbury|newburyport|rowley|salisbury|topsfield|wenham|west-newbury)",
+      "destination": "/cities/danvers/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(amesbury|boxford|georgetown|groveland|haverhill|ipswich|merrimac|middleton|newbury|newburyport|rowley|salisbury|topsfield|wenham|west-newbury)/",
+      "destination": "/services/siding-replacement/danvers/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(amesbury|boxford|georgetown|groveland|haverhill|ipswich|merrimac|middleton|newbury|newburyport|rowley|salisbury|topsfield|wenham|west-newbury)",
+      "destination": "/services/siding-replacement/danvers/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(amherst|becket|belchertown|blandford|brookfield|chester|chesterfield|chicopee|cummington|dalton|east-brookfield|easthampton|egremont|goshen|granby|great-barrington|hadley|hardwick|hatfield|hinsdale|holyoke|huntington|lanesborough|lee|lenox|ludlow|montgomery|new-braintree|north-brookfield|northampton|otis|palmer|peru|pittsfield|russell|sandisfield|sheffield|south-hadley|southampton|stockbridge|tolland|ware|warren|west-brookfield|westfield|westhampton|williamsburg|worthington)/general-contractor/",
+      "destination": "/services/siding-replacement/spencer/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(amherst|becket|belchertown|blandford|brookfield|chester|chesterfield|chicopee|cummington|dalton|east-brookfield|easthampton|egremont|goshen|granby|great-barrington|hadley|hardwick|hatfield|hinsdale|holyoke|huntington|lanesborough|lee|lenox|ludlow|montgomery|new-braintree|north-brookfield|northampton|otis|palmer|peru|pittsfield|russell|sandisfield|sheffield|south-hadley|southampton|stockbridge|tolland|ware|warren|west-brookfield|westfield|westhampton|williamsburg|worthington)/general-contractor",
+      "destination": "/services/siding-replacement/spencer/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(amherst|becket|belchertown|blandford|brookfield|chester|chesterfield|chicopee|cummington|dalton|east-brookfield|easthampton|egremont|goshen|granby|great-barrington|hadley|hardwick|hatfield|hinsdale|holyoke|huntington|lanesborough|lee|lenox|ludlow|montgomery|new-braintree|north-brookfield|northampton|otis|palmer|peru|pittsfield|russell|sandisfield|sheffield|south-hadley|southampton|stockbridge|tolland|ware|warren|west-brookfield|westfield|westhampton|williamsburg|worthington)/:service/",
+      "destination": "/services/:service/spencer/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(amherst|becket|belchertown|blandford|brookfield|chester|chesterfield|chicopee|cummington|dalton|east-brookfield|easthampton|egremont|goshen|granby|great-barrington|hadley|hardwick|hatfield|hinsdale|holyoke|huntington|lanesborough|lee|lenox|ludlow|montgomery|new-braintree|north-brookfield|northampton|otis|palmer|peru|pittsfield|russell|sandisfield|sheffield|south-hadley|southampton|stockbridge|tolland|ware|warren|west-brookfield|westfield|westhampton|williamsburg|worthington)/:service",
+      "destination": "/services/:service/spencer/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(amherst|becket|belchertown|blandford|brookfield|chester|chesterfield|chicopee|cummington|dalton|east-brookfield|easthampton|egremont|goshen|granby|great-barrington|hadley|hardwick|hatfield|hinsdale|holyoke|huntington|lanesborough|lee|lenox|ludlow|montgomery|new-braintree|north-brookfield|northampton|otis|palmer|peru|pittsfield|russell|sandisfield|sheffield|south-hadley|southampton|stockbridge|tolland|ware|warren|west-brookfield|westfield|westhampton|williamsburg|worthington)/",
+      "destination": "/cities/spencer/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(amherst|becket|belchertown|blandford|brookfield|chester|chesterfield|chicopee|cummington|dalton|east-brookfield|easthampton|egremont|goshen|granby|great-barrington|hadley|hardwick|hatfield|hinsdale|holyoke|huntington|lanesborough|lee|lenox|ludlow|montgomery|new-braintree|north-brookfield|northampton|otis|palmer|peru|pittsfield|russell|sandisfield|sheffield|south-hadley|southampton|stockbridge|tolland|ware|warren|west-brookfield|westfield|westhampton|williamsburg|worthington)",
+      "destination": "/cities/spencer/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(amherst|becket|belchertown|blandford|brookfield|chester|chesterfield|chicopee|cummington|dalton|east-brookfield|easthampton|egremont|goshen|granby|great-barrington|hadley|hardwick|hatfield|hinsdale|holyoke|huntington|lanesborough|lee|lenox|ludlow|montgomery|new-braintree|north-brookfield|northampton|otis|palmer|peru|pittsfield|russell|sandisfield|sheffield|south-hadley|southampton|stockbridge|tolland|ware|warren|west-brookfield|westfield|westhampton|williamsburg|worthington)/",
+      "destination": "/services/siding-replacement/spencer/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(amherst|becket|belchertown|blandford|brookfield|chester|chesterfield|chicopee|cummington|dalton|east-brookfield|easthampton|egremont|goshen|granby|great-barrington|hadley|hardwick|hatfield|hinsdale|holyoke|huntington|lanesborough|lee|lenox|ludlow|montgomery|new-braintree|north-brookfield|northampton|otis|palmer|peru|pittsfield|russell|sandisfield|sheffield|south-hadley|southampton|stockbridge|tolland|ware|warren|west-brookfield|westfield|westhampton|williamsburg|worthington)",
+      "destination": "/services/siding-replacement/spencer/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(andover|north-andover|north-reading)/general-contractor/",
+      "destination": "/services/siding-replacement/reading/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(andover|north-andover|north-reading)/general-contractor",
+      "destination": "/services/siding-replacement/reading/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(andover|north-andover|north-reading)/:service/",
+      "destination": "/services/:service/reading/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(andover|north-andover|north-reading)/:service",
+      "destination": "/services/:service/reading/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(andover|north-andover|north-reading)/",
+      "destination": "/cities/reading/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(andover|north-andover|north-reading)",
+      "destination": "/cities/reading/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(andover|north-andover|north-reading)/",
+      "destination": "/services/siding-replacement/reading/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(andover|north-andover|north-reading)",
+      "destination": "/services/siding-replacement/reading/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(ashburnham|ashby|gardner|royalston|westminster|winchendon)/general-contractor/",
+      "destination": "/services/siding-replacement/fitchburg/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(ashburnham|ashby|gardner|royalston|westminster|winchendon)/general-contractor",
+      "destination": "/services/siding-replacement/fitchburg/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(ashburnham|ashby|gardner|royalston|westminster|winchendon)/:service/",
+      "destination": "/services/:service/fitchburg/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(ashburnham|ashby|gardner|royalston|westminster|winchendon)/:service",
+      "destination": "/services/:service/fitchburg/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(ashburnham|ashby|gardner|royalston|westminster|winchendon)/",
+      "destination": "/cities/fitchburg/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(ashburnham|ashby|gardner|royalston|westminster|winchendon)",
+      "destination": "/cities/fitchburg/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(ashburnham|ashby|gardner|royalston|westminster|winchendon)/",
+      "destination": "/services/siding-replacement/fitchburg/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(ashburnham|ashby|gardner|royalston|westminster|winchendon)",
+      "destination": "/services/siding-replacement/fitchburg/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(athol|hubbardston|northfield|phillipston|templeton)/general-contractor/",
+      "destination": "/services/siding-replacement/princeton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(athol|hubbardston|northfield|phillipston|templeton)/general-contractor",
+      "destination": "/services/siding-replacement/princeton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(athol|hubbardston|northfield|phillipston|templeton)/:service/",
+      "destination": "/services/:service/princeton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(athol|hubbardston|northfield|phillipston|templeton)/:service",
+      "destination": "/services/:service/princeton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(athol|hubbardston|northfield|phillipston|templeton)/",
+      "destination": "/cities/princeton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(athol|hubbardston|northfield|phillipston|templeton)",
+      "destination": "/cities/princeton/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(athol|hubbardston|northfield|phillipston|templeton)/",
+      "destination": "/services/siding-replacement/princeton/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(athol|hubbardston|northfield|phillipston|templeton)",
+      "destination": "/services/siding-replacement/princeton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(back-bay|beacon-hill|boston)/general-contractor/",
+      "destination": "/services/siding-replacement/cambridge/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(back-bay|beacon-hill|boston)/general-contractor",
+      "destination": "/services/siding-replacement/cambridge/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(back-bay|beacon-hill|boston)/:service/",
+      "destination": "/services/:service/cambridge/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(back-bay|beacon-hill|boston)/:service",
+      "destination": "/services/:service/cambridge/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(back-bay|beacon-hill|boston)/",
+      "destination": "/cities/cambridge/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(back-bay|beacon-hill|boston)",
+      "destination": "/cities/cambridge/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(back-bay|beacon-hill|boston)/",
+      "destination": "/services/siding-replacement/cambridge/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(back-bay|beacon-hill|boston)",
+      "destination": "/services/siding-replacement/cambridge/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(barnstable|brewster|chatham|cohasset|dennis|duxbury|eastham|hanover|harwich|hingham|hyannis|kingston|marshfield|nantucket|norwell|orleans|pembroke|plymouth|provincetown|rockland|sandwich|scituate|truro|wellfleet|yarmouth)/general-contractor/",
+      "destination": "/services/siding-replacement/weymouth/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(barnstable|brewster|chatham|cohasset|dennis|duxbury|eastham|hanover|harwich|hingham|hyannis|kingston|marshfield|nantucket|norwell|orleans|pembroke|plymouth|provincetown|rockland|sandwich|scituate|truro|wellfleet|yarmouth)/general-contractor",
+      "destination": "/services/siding-replacement/weymouth/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(barnstable|brewster|chatham|cohasset|dennis|duxbury|eastham|hanover|harwich|hingham|hyannis|kingston|marshfield|nantucket|norwell|orleans|pembroke|plymouth|provincetown|rockland|sandwich|scituate|truro|wellfleet|yarmouth)/:service/",
+      "destination": "/services/:service/weymouth/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(barnstable|brewster|chatham|cohasset|dennis|duxbury|eastham|hanover|harwich|hingham|hyannis|kingston|marshfield|nantucket|norwell|orleans|pembroke|plymouth|provincetown|rockland|sandwich|scituate|truro|wellfleet|yarmouth)/:service",
+      "destination": "/services/:service/weymouth/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(barnstable|brewster|chatham|cohasset|dennis|duxbury|eastham|hanover|harwich|hingham|hyannis|kingston|marshfield|nantucket|norwell|orleans|pembroke|plymouth|provincetown|rockland|sandwich|scituate|truro|wellfleet|yarmouth)/",
+      "destination": "/cities/weymouth/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(barnstable|brewster|chatham|cohasset|dennis|duxbury|eastham|hanover|harwich|hingham|hyannis|kingston|marshfield|nantucket|norwell|orleans|pembroke|plymouth|provincetown|rockland|sandwich|scituate|truro|wellfleet|yarmouth)",
+      "destination": "/cities/weymouth/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(barnstable|brewster|chatham|cohasset|dennis|duxbury|eastham|hanover|harwich|hingham|hyannis|kingston|marshfield|nantucket|norwell|orleans|pembroke|plymouth|provincetown|rockland|sandwich|scituate|truro|wellfleet|yarmouth)/",
+      "destination": "/services/siding-replacement/weymouth/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(barnstable|brewster|chatham|cohasset|dennis|duxbury|eastham|hanover|harwich|hingham|hyannis|kingston|marshfield|nantucket|norwell|orleans|pembroke|plymouth|provincetown|rockland|sandwich|scituate|truro|wellfleet|yarmouth)",
+      "destination": "/services/siding-replacement/weymouth/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(billerica)/general-contractor/",
+      "destination": "/services/siding-replacement/carlisle/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(billerica)/general-contractor",
+      "destination": "/services/siding-replacement/carlisle/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(billerica)/:service/",
+      "destination": "/services/:service/carlisle/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(billerica)/:service",
+      "destination": "/services/:service/carlisle/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(billerica)/",
+      "destination": "/cities/carlisle/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(billerica)",
+      "destination": "/cities/carlisle/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(billerica)/",
+      "destination": "/services/siding-replacement/carlisle/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(billerica)",
+      "destination": "/services/siding-replacement/carlisle/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(bridgewater|brockton|east-bridgewater|edgartown|falmouth|lakeville|marion|mattapoisett|middleborough|oak-bluffs|rochester|vineyard-haven|wareham|west-bridgewater)/general-contractor/",
+      "destination": "/services/siding-replacement/stoughton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(bridgewater|brockton|east-bridgewater|edgartown|falmouth|lakeville|marion|mattapoisett|middleborough|oak-bluffs|rochester|vineyard-haven|wareham|west-bridgewater)/general-contractor",
+      "destination": "/services/siding-replacement/stoughton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(bridgewater|brockton|east-bridgewater|edgartown|falmouth|lakeville|marion|mattapoisett|middleborough|oak-bluffs|rochester|vineyard-haven|wareham|west-bridgewater)/:service/",
+      "destination": "/services/:service/stoughton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(bridgewater|brockton|east-bridgewater|edgartown|falmouth|lakeville|marion|mattapoisett|middleborough|oak-bluffs|rochester|vineyard-haven|wareham|west-bridgewater)/:service",
+      "destination": "/services/:service/stoughton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(bridgewater|brockton|east-bridgewater|edgartown|falmouth|lakeville|marion|mattapoisett|middleborough|oak-bluffs|rochester|vineyard-haven|wareham|west-bridgewater)/",
+      "destination": "/cities/stoughton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(bridgewater|brockton|east-bridgewater|edgartown|falmouth|lakeville|marion|mattapoisett|middleborough|oak-bluffs|rochester|vineyard-haven|wareham|west-bridgewater)",
+      "destination": "/cities/stoughton/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(bridgewater|brockton|east-bridgewater|edgartown|falmouth|lakeville|marion|mattapoisett|middleborough|oak-bluffs|rochester|vineyard-haven|wareham|west-bridgewater)/",
+      "destination": "/services/siding-replacement/stoughton/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(bridgewater|brockton|east-bridgewater|edgartown|falmouth|lakeville|marion|mattapoisett|middleborough|oak-bluffs|rochester|vineyard-haven|wareham|west-bridgewater)",
+      "destination": "/services/siding-replacement/stoughton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(charlestown|east-boston)/general-contractor/",
+      "destination": "/services/siding-replacement/somerville/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(charlestown|east-boston)/general-contractor",
+      "destination": "/services/siding-replacement/somerville/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(charlestown|east-boston)/:service/",
+      "destination": "/services/:service/somerville/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(charlestown|east-boston)/:service",
+      "destination": "/services/:service/somerville/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(charlestown|east-boston)/",
+      "destination": "/cities/somerville/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(charlestown|east-boston)",
+      "destination": "/cities/somerville/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(charlestown|east-boston)/",
+      "destination": "/services/siding-replacement/somerville/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(charlestown|east-boston)",
+      "destination": "/services/siding-replacement/somerville/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(chelsea|everett|revere|winthrop)/general-contractor/",
+      "destination": "/services/siding-replacement/malden/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(chelsea|everett|revere|winthrop)/general-contractor",
+      "destination": "/services/siding-replacement/malden/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(chelsea|everett|revere|winthrop)/:service/",
+      "destination": "/services/:service/malden/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(chelsea|everett|revere|winthrop)/:service",
+      "destination": "/services/:service/malden/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(chelsea|everett|revere|winthrop)/",
+      "destination": "/cities/malden/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(chelsea|everett|revere|winthrop)",
+      "destination": "/cities/malden/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(chelsea|everett|revere|winthrop)/",
+      "destination": "/services/siding-replacement/malden/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(chelsea|everett|revere|winthrop)",
+      "destination": "/services/siding-replacement/malden/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dorchester|mattapan)/general-contractor/",
+      "destination": "/services/siding-replacement/milton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dorchester|mattapan)/general-contractor",
+      "destination": "/services/siding-replacement/milton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dorchester|mattapan)/:service/",
+      "destination": "/services/:service/milton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dorchester|mattapan)/:service",
+      "destination": "/services/:service/milton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dorchester|mattapan)/",
+      "destination": "/cities/milton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dorchester|mattapan)",
+      "destination": "/cities/milton/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(dorchester|mattapan)/",
+      "destination": "/services/siding-replacement/milton/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(dorchester|mattapan)",
+      "destination": "/services/siding-replacement/milton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dracut|lawrence|lowell|methuen|tewksbury|tyngsborough)/general-contractor/",
+      "destination": "/services/siding-replacement/chelmsford/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dracut|lawrence|lowell|methuen|tewksbury|tyngsborough)/general-contractor",
+      "destination": "/services/siding-replacement/chelmsford/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dracut|lawrence|lowell|methuen|tewksbury|tyngsborough)/:service/",
+      "destination": "/services/:service/chelmsford/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dracut|lawrence|lowell|methuen|tewksbury|tyngsborough)/:service",
+      "destination": "/services/:service/chelmsford/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dracut|lawrence|lowell|methuen|tewksbury|tyngsborough)/",
+      "destination": "/cities/chelmsford/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dracut|lawrence|lowell|methuen|tewksbury|tyngsborough)",
+      "destination": "/cities/chelmsford/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(dracut|lawrence|lowell|methuen|tewksbury|tyngsborough)/",
+      "destination": "/services/siding-replacement/chelmsford/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(dracut|lawrence|lowell|methuen|tewksbury|tyngsborough)",
+      "destination": "/services/siding-replacement/chelmsford/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dunstable|pepperell)/general-contractor/",
+      "destination": "/services/siding-replacement/groton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dunstable|pepperell)/general-contractor",
+      "destination": "/services/siding-replacement/groton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dunstable|pepperell)/:service/",
+      "destination": "/services/:service/groton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dunstable|pepperell)/:service",
+      "destination": "/services/:service/groton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dunstable|pepperell)/",
+      "destination": "/cities/groton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(dunstable|pepperell)",
+      "destination": "/cities/groton/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(dunstable|pepperell)/",
+      "destination": "/services/siding-replacement/groton/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(dunstable|pepperell)",
+      "destination": "/services/siding-replacement/groton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(essex-town|gloucester|hamilton|manchester-by-the-sea|rockport)/general-contractor/",
+      "destination": "/services/siding-replacement/beverly/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(essex-town|gloucester|hamilton|manchester-by-the-sea|rockport)/general-contractor",
+      "destination": "/services/siding-replacement/beverly/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(essex-town|gloucester|hamilton|manchester-by-the-sea|rockport)/:service/",
+      "destination": "/services/:service/beverly/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(essex-town|gloucester|hamilton|manchester-by-the-sea|rockport)/:service",
+      "destination": "/services/:service/beverly/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(essex-town|gloucester|hamilton|manchester-by-the-sea|rockport)/",
+      "destination": "/cities/beverly/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(essex-town|gloucester|hamilton|manchester-by-the-sea|rockport)",
+      "destination": "/cities/beverly/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(essex-town|gloucester|hamilton|manchester-by-the-sea|rockport)/",
+      "destination": "/services/siding-replacement/beverly/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(essex-town|gloucester|hamilton|manchester-by-the-sea|rockport)",
+      "destination": "/services/siding-replacement/beverly/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(hull)/general-contractor/",
+      "destination": "/services/siding-replacement/quincy/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(hull)/general-contractor",
+      "destination": "/services/siding-replacement/quincy/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(hull)/:service/",
+      "destination": "/services/:service/quincy/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(hull)/:service",
+      "destination": "/services/:service/quincy/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(hull)/",
+      "destination": "/cities/quincy/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(hull)",
+      "destination": "/cities/quincy/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(hull)/",
+      "destination": "/services/siding-replacement/quincy/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(hull)",
+      "destination": "/services/siding-replacement/quincy/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(hyde-park|west-roxbury)/general-contractor/",
+      "destination": "/services/siding-replacement/dedham/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(hyde-park|west-roxbury)/general-contractor",
+      "destination": "/services/siding-replacement/dedham/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(hyde-park|west-roxbury)/:service/",
+      "destination": "/services/:service/dedham/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(hyde-park|west-roxbury)/:service",
+      "destination": "/services/:service/dedham/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(hyde-park|west-roxbury)/",
+      "destination": "/cities/dedham/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(hyde-park|west-roxbury)",
+      "destination": "/cities/dedham/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(hyde-park|west-roxbury)/",
+      "destination": "/services/siding-replacement/dedham/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(hyde-park|west-roxbury)",
+      "destination": "/services/siding-replacement/dedham/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(lynnfield)/general-contractor/",
+      "destination": "/services/siding-replacement/wakefield/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(lynnfield)/general-contractor",
+      "destination": "/services/siding-replacement/wakefield/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(lynnfield)/:service/",
+      "destination": "/services/:service/wakefield/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(lynnfield)/:service",
+      "destination": "/services/:service/wakefield/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(lynnfield)/",
+      "destination": "/cities/wakefield/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(lynnfield)",
+      "destination": "/cities/wakefield/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(lynnfield)/",
+      "destination": "/services/siding-replacement/wakefield/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(lynnfield)",
+      "destination": "/services/siding-replacement/wakefield/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(marblehead)/general-contractor/",
+      "destination": "/services/siding-replacement/salem/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(marblehead)/general-contractor",
+      "destination": "/services/siding-replacement/salem/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(marblehead)/:service/",
+      "destination": "/services/:service/salem/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(marblehead)/:service",
+      "destination": "/services/:service/salem/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(marblehead)/",
+      "destination": "/cities/salem/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(marblehead)",
+      "destination": "/cities/salem/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(marblehead)/",
+      "destination": "/services/siding-replacement/salem/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(marblehead)",
+      "destination": "/services/siding-replacement/salem/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(millville)/general-contractor/",
+      "destination": "/services/siding-replacement/blackstone/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(millville)/general-contractor",
+      "destination": "/services/siding-replacement/blackstone/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(millville)/:service/",
+      "destination": "/services/:service/blackstone/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(millville)/:service",
+      "destination": "/services/:service/blackstone/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(millville)/",
+      "destination": "/cities/blackstone/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(millville)",
+      "destination": "/cities/blackstone/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(millville)/",
+      "destination": "/services/siding-replacement/blackstone/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(millville)",
+      "destination": "/services/siding-replacement/blackstone/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(nahant|swampscott)/general-contractor/",
+      "destination": "/services/siding-replacement/lynn/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(nahant|swampscott)/general-contractor",
+      "destination": "/services/siding-replacement/lynn/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(nahant|swampscott)/:service/",
+      "destination": "/services/:service/lynn/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(nahant|swampscott)/:service",
+      "destination": "/services/:service/lynn/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(nahant|swampscott)/",
+      "destination": "/cities/lynn/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(nahant|swampscott)",
+      "destination": "/cities/lynn/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(nahant|swampscott)/",
+      "destination": "/services/siding-replacement/lynn/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(nahant|swampscott)",
+      "destination": "/services/siding-replacement/lynn/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(norfolk-town)/general-contractor/",
+      "destination": "/services/siding-replacement/norfolk/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(norfolk-town)/general-contractor",
+      "destination": "/services/siding-replacement/norfolk/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(norfolk-town)/:service/",
+      "destination": "/services/:service/norfolk/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(norfolk-town)/:service",
+      "destination": "/services/:service/norfolk/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(norfolk-town)/",
+      "destination": "/cities/norfolk/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(norfolk-town)",
+      "destination": "/cities/norfolk/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(norfolk-town)/",
+      "destination": "/services/siding-replacement/norfolk/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(norfolk-town)",
+      "destination": "/services/siding-replacement/norfolk/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(north-attleborough|plainville|seekonk)/general-contractor/",
+      "destination": "/services/siding-replacement/wrentham/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(north-attleborough|plainville|seekonk)/general-contractor",
+      "destination": "/services/siding-replacement/wrentham/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(north-attleborough|plainville|seekonk)/:service/",
+      "destination": "/services/:service/wrentham/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(north-attleborough|plainville|seekonk)/:service",
+      "destination": "/services/:service/wrentham/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(north-attleborough|plainville|seekonk)/",
+      "destination": "/cities/wrentham/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(north-attleborough|plainville|seekonk)",
+      "destination": "/cities/wrentham/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(north-attleborough|plainville|seekonk)/",
+      "destination": "/services/siding-replacement/wrentham/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(north-attleborough|plainville|seekonk)",
+      "destination": "/services/siding-replacement/wrentham/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(thompson)/general-contractor/",
+      "destination": "/services/siding-replacement/paxton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(thompson)/general-contractor",
+      "destination": "/services/siding-replacement/paxton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(thompson)/:service/",
+      "destination": "/services/:service/paxton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(thompson)/:service",
+      "destination": "/services/:service/paxton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(thompson)/",
+      "destination": "/cities/paxton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(thompson)",
+      "destination": "/cities/paxton/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(thompson)/",
+      "destination": "/services/siding-replacement/paxton/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(thompson)",
+      "destination": "/services/siding-replacement/paxton/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(townsend)/general-contractor/",
+      "destination": "/services/siding-replacement/lunenburg/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(townsend)/general-contractor",
+      "destination": "/services/siding-replacement/lunenburg/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(townsend)/:service/",
+      "destination": "/services/:service/lunenburg/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(townsend)/:service",
+      "destination": "/services/:service/lunenburg/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(townsend)/",
+      "destination": "/cities/lunenburg/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(townsend)",
+      "destination": "/cities/lunenburg/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(townsend)/",
+      "destination": "/services/siding-replacement/lunenburg/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(townsend)",
+      "destination": "/services/siding-replacement/lunenburg/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(westwood)/general-contractor/",
+      "destination": "/services/siding-replacement/norwood/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(westwood)/general-contractor",
+      "destination": "/services/siding-replacement/norwood/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(westwood)/:service/",
+      "destination": "/services/:service/norwood/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(westwood)/:service",
+      "destination": "/services/:service/norwood/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(westwood)/",
+      "destination": "/cities/norwood/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(westwood)",
+      "destination": "/cities/norwood/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(westwood)/",
+      "destination": "/services/siding-replacement/norwood/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(westwood)",
+      "destination": "/services/siding-replacement/norwood/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(whitinsville)/general-contractor/",
+      "destination": "/services/siding-replacement/northbridge/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(whitinsville)/general-contractor",
+      "destination": "/services/siding-replacement/northbridge/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(whitinsville)/:service/",
+      "destination": "/services/:service/northbridge/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(whitinsville)/:service",
+      "destination": "/services/:service/northbridge/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(whitinsville)/",
+      "destination": "/cities/northbridge/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(whitinsville)",
+      "destination": "/cities/northbridge/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(whitinsville)/",
+      "destination": "/services/siding-replacement/northbridge/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(whitinsville)",
+      "destination": "/services/siding-replacement/northbridge/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(wilmington)/general-contractor/",
+      "destination": "/services/siding-replacement/burlington/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(wilmington)/general-contractor",
+      "destination": "/services/siding-replacement/burlington/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(wilmington)/:service/",
+      "destination": "/services/:service/burlington/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(wilmington)/:service",
+      "destination": "/services/:service/burlington/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(wilmington)/",
+      "destination": "/cities/burlington/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city(wilmington)",
+      "destination": "/cities/burlington/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(wilmington)/",
+      "destination": "/services/siding-replacement/burlington/",
+      "permanent": true
+    },
+    {
+      "source": "/services/general-contractor/:city(wilmington)",
+      "destination": "/services/siding-replacement/burlington/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city/general-contractor/",
+      "destination": "/services/siding-replacement/:city/",
+      "permanent": true
+    },
+    {
+      "source": "/massachusetts/:city/general-contractor",
+      "destination": "/services/siding-replacement/:city/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-auburn-ma)/",
+      "destination": "/cities/auburn/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-auburn-ma)",
+      "destination": "/cities/auburn/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-burlington-ma)/",
+      "destination": "/cities/burlington/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-burlington-ma)",
+      "destination": "/cities/burlington/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-millbury-ma)/",
+      "destination": "/cities/millbury/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-millbury-ma)",
+      "destination": "/cities/millbury/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-reading-ma)/",
+      "destination": "/cities/reading/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-reading-ma)",
+      "destination": "/cities/reading/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-shrewsbury-ma)/",
+      "destination": "/cities/shrewsbury/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-shrewsbury-ma)",
+      "destination": "/cities/shrewsbury/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-woburn-ma)/",
+      "destination": "/cities/woburn/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-woburn-ma)",
+      "destination": "/cities/woburn/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-worcester-ma)/",
+      "destination": "/cities/worcester/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*-in-worcester-ma)",
+      "destination": "/cities/worcester/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:slug(.*)",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/service",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/general-contractor/",
+      "destination": "/services/siding-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/general-contractor",
+      "destination": "/services/siding-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/siding-installation/",
+      "destination": "/services/siding/",
+      "permanent": true
+    },
+    {
+      "source": "/siding-installation",
+      "destination": "/services/siding/",
+      "permanent": true
+    },
+    {
+      "source": "/door-installation/",
+      "destination": "/services/doors/",
+      "permanent": true
+    },
+    {
+      "source": "/door-installation",
+      "destination": "/services/doors/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vinyl-vs-fiber-cement-siding-comparison/",
+      "destination": "/blog/vinyl-vs-fiber-cement-siding/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vinyl-vs-fiber-cement-siding-comparison",
+      "destination": "/blog/vinyl-vs-fiber-cement-siding/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sliding-vs-french-vs-bifold-patio-doors/",
+      "destination": "/blog/patio-door-options-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sliding-vs-french-vs-bifold-patio-doors",
+      "destination": "/blog/patio-door-options-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-choose-right-siding/",
+      "destination": "/blog/choosing-right-siding-massachusetts/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-choose-right-siding",
+      "destination": "/blog/choosing-right-siding-massachusetts/",
+      "permanent": true
+    },
+    {
       "source": "/services/general-contractor/:city/",
       "destination": "/services/siding-replacement/:city/",
       "permanent": true

@@ -62,7 +62,7 @@ export default function Footer() {
                 </li>
               ))}
               <li className="pt-2">
-                <Link href="/services" className="text-amber-400 hover:text-amber-300 text-sm font-semibold">
+                <Link href="/services/" className="text-amber-400 hover:text-amber-300 text-sm font-semibold">
                   View All Services →
                 </Link>
               </li>
@@ -74,11 +74,11 @@ export default function Footer() {
             <h3 className="text-lg font-bold mb-6 text-amber-400">Company</h3>
             <ul className="space-y-0">
               <li><Link href="/" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Home</Link></li>
-              <li><Link href="/about" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">About Us</Link></li>
-              <li><Link href="/blog" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Blog</Link></li>
-              <li><Link href="/contact" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Contact</Link></li>
-              <li><Link href="/cities" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Service Areas</Link></li>
-              <li><Link href="/projects" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Our Projects</Link></li>
+              <li><Link href="/about/" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">About Us</Link></li>
+              <li><Link href="/blog/" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Blog</Link></li>
+              <li><Link href="/contact/" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Contact</Link></li>
+              <li><Link href="/cities/" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Service Areas</Link></li>
+              <li><Link href="/projects/" className="inline-flex min-h-11 items-center text-gray-400 hover:text-white transition-colors text-sm">Our Projects</Link></li>
             </ul>
           </div>
 
@@ -150,7 +150,7 @@ export default function Footer() {
             ))}
           </p>
           <div className="mt-4">
-            <Link href="/services" className="text-amber-400 hover:text-amber-300 text-sm font-semibold">
+            <Link href="/services/" className="text-amber-400 hover:text-amber-300 text-sm font-semibold">
               Looking for professional exterior work?{' '}
               <span className="underline">Explore our Services</span>
             </Link>

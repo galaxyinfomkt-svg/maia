@@ -47,7 +47,7 @@ export default function ServicesSection({
         {showAll && (
           <div className="text-center mt-12">
             <Link
-              href="/services"
+              href="/services/"
               className="inline-flex items-center px-8 py-4 bg-slate-900 text-white rounded-full font-bold hover:bg-slate-800 transition-all"
             >
               View All Services

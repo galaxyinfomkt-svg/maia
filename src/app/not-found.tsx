@@ -54,28 +54,28 @@ export default function NotFound() {
           <h3 className="text-lg font-bold text-white mb-6">Popular Pages</h3>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             <Link
-              href="/services/siding"
+              href="/services/siding/"
               className="flex flex-col items-center p-4 rounded-xl hover:bg-white/10 transition-colors group"
             >
               <span className="text-3xl mb-2">🏠</span>
               <span className="text-white/90 text-sm font-medium group-hover:text-amber-400 transition-colors">Siding</span>
             </Link>
             <Link
-              href="/services/windows"
+              href="/services/windows/"
               className="flex flex-col items-center p-4 rounded-xl hover:bg-white/10 transition-colors group"
             >
               <span className="text-3xl mb-2">🪟</span>
               <span className="text-white/90 text-sm font-medium group-hover:text-amber-400 transition-colors">Windows</span>
             </Link>
             <Link
-              href="/services/doors"
+              href="/services/doors/"
               className="flex flex-col items-center p-4 rounded-xl hover:bg-white/10 transition-colors group"
             >
               <span className="text-3xl mb-2">🚪</span>
               <span className="text-white/90 text-sm font-medium group-hover:text-amber-400 transition-colors">Doors</span>
             </Link>
             <Link
-              href="/contact"
+              href="/contact/"
               className="flex flex-col items-center p-4 rounded-xl hover:bg-white/10 transition-colors group"
             >
               <span className="text-3xl mb-2">📞</span>

@@ -102,28 +102,28 @@ export default function BlogPage() {
             Ready to start your home improvement project? Learn more about our professional services.
           </p>
           <div className="grid md:grid-cols-4 gap-6 max-w-4xl mx-auto">
-            <Link href="/services/siding" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all text-center group">
+            <Link href="/services/siding/" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all text-center group">
               <h3 className="font-bold text-slate-900 group-hover:text-amber-600 transition-colors">Siding Installation</h3>
               <p className="text-sm text-gray-500 mt-2">Vinyl & James Hardie</p>
             </Link>
-            <Link href="/services/windows" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all text-center group">
+            <Link href="/services/windows/" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all text-center group">
               <h3 className="font-bold text-slate-900 group-hover:text-amber-600 transition-colors">Window Replacement</h3>
               <p className="text-sm text-gray-500 mt-2">ENERGY STAR certified</p>
             </Link>
-            <Link href="/services/doors" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all text-center group">
+            <Link href="/services/doors/" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all text-center group">
               <h3 className="font-bold text-slate-900 group-hover:text-amber-600 transition-colors">Door Installation</h3>
               <p className="text-sm text-gray-500 mt-2">Entry, patio & storm</p>
             </Link>
-            <Link href="/services/siding-replacement" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all text-center group">
+            <Link href="/services/siding-replacement/" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all text-center group">
               <h3 className="font-bold text-slate-900 group-hover:text-amber-600 transition-colors">Siding Replacement</h3>
               <p className="text-sm text-gray-500 mt-2">Whole-house tear-off</p>
             </Link>
           </div>
           <div className="text-center mt-8 space-x-4">
-            <Link href="/contact" className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-900 rounded-full font-bold hover:shadow-xl transition-all">
+            <Link href="/contact/" className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-900 rounded-full font-bold hover:shadow-xl transition-all">
               Get a Free Estimate
             </Link>
-            <Link href="/cities" className="inline-flex items-center text-amber-600 font-semibold hover:text-amber-700">
+            <Link href="/cities/" className="inline-flex items-center text-amber-600 font-semibold hover:text-amber-700">
               View all cities we serve →
             </Link>
           </div>

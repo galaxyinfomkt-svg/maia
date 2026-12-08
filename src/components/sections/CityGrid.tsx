@@ -45,7 +45,7 @@ export default function CityGrid({
         {showAll && (
           <div className="text-center mt-12">
             <Link
-              href="/cities"
+              href="/cities/"
               className="inline-flex items-center px-8 py-4 bg-slate-900 text-white rounded-full font-bold hover:bg-slate-800 transition-all"
             >
               View All {TOWN_COUNT} Towns

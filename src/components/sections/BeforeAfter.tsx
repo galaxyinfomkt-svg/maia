@@ -191,7 +191,7 @@ export default function BeforeAfter({
 
             {/* View All Button */}
             <a
-              href="/projects"
+              href="/projects/"
               className="block w-full mt-6 px-6 py-4 bg-transparent border-2 border-amber-400 text-amber-400 rounded-xl font-bold text-center hover:bg-amber-400 hover:text-slate-900 transition-all"
             >
               View All Projects
