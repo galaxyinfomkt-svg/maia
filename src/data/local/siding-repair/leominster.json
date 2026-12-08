@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "leominster",
+ "meta": "Siding repair in Leominster, MA: loose panels, storm holes, leaks and matching old vinyl on duplexes and apartment buildings. Free written estimate.",
+ "answer": "Siding repair in Leominster starts with tracing the cause, then replacing only what has failed. A wet stain indoors is often a flashing problem several feet away, and we say plainly when the wall is past patching.",
+ "housesHeading": "Duplexes and apartment blocks",
+ "houses": [
+  "Leominster has an unusual mix: the Census counts 29% of its homes in buildings of two to four units, plus 5,129 homes in buildings of five or more. Repairs on those are often a landlord or association question, with several owners, one wall and a need to match colors that were chosen years apart.",
+  "The symptom list is short. A panel hanging loose at a corner, a hole where a ladder or a branch hit, a crack near a downspout, a stain that returns after painting inside. Each has a different cause, and the first visit is for reading the wall, not for selling a new one.",
+  "Storms matter here. State code designs buildings for 115 mph wind, and an older panel that has gone brittle can lift or shatter well below that. Photographs taken before we start are useful to your insurer."
+ ],
+ "materialHeading": "Matching what is already on the wall",
+ "material": [
+  "Faded siding never matches new stock, and older profiles may be discontinued. The workable answer is to lift panels from the least seen wall, perhaps behind a garage, and install the new ones there. If the profile cannot be found at all, we show you the nearest option and what will remain visible. When rot has traveled far into the wall, we say so and quote replacement."
+ ],
+ "permitHeading": "Do repairs need a permit",
+ "permit": "Minor repairs can be exempt, and the local building office makes that call, so we ask first. A repair that opens painted surfaces on a house from before 1978 still falls under the federal lead-safe rules. On a rental, the owner of record signs the work order.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one damaged panel be swapped alone?",
+   "a": "Usually yes, when a panel close enough exists. We test the match on a hidden wall before we commit."
+  },
+  {
+   "q": "My ceiling stain returns. Is it the siding?",
+   "a": "It might be the flashing, a window head, or the roof. We trace the water before touching anything."
+  },
+  {
+   "q": "Will you document damage for a claim?",
+   "a": "Yes. We photograph the damage and write up what failed and what repair is needed."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR Table 301.2(2); EPA RRP rule; M.G.L. c. 142A."
+}

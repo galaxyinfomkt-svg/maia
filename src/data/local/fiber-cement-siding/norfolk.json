@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "norfolk",
+ "meta": "Fiber-cement siding in Norfolk, MA: HardiePlank on newer houses, clearance from grade and roofs, joints, rain and snow, primed or factory-finished.",
+ "answer": "Maia Construction hangs fiber-cement siding on Norfolk houses, among them James Hardie HardiePlank. The board imitates painted wood, will not rot or burn, and is heavier than vinyl. For that reason cutting is done with dust control and fastening follows the manufacturer's instructions.",
+ "housesHeading": "Rain, snow and a heavy board",
+ "houses": [
+  "Yearly precipitation in Norfolk is about 49 inches, and state code assumes ground snow of 40 psf and 35 on a flat roof. Drifts pile along foundations and roof edges drop their load on the wall below. Fiber cement handles that when its lower edge is held well above soil, deck boards and shingles.",
+  "Weight is the other factor. Before we hang a board we confirm that the wall and the fasteners can carry it. Butt joints are left with a small gap and flashed behind, raw cut ends are sealed, and where the profile permits, nails are hidden. A manufacturer's warranty depends on exactly these steps being followed.",
+  "Low light across a stiff board reveals every wave in the wall under it. We test flatness first and tell you where the wall needs correction. Newer framing helps, since it starts out straighter."
+ ],
+ "materialHeading": "Primed or factory-finished",
+ "material": [
+  "Order it primed and paint it once it is up, or take the factory ColorPlus finish. A house from the 1980s or the 2010s, framed plainly, suits either route. Because cutting makes fine dust, cutting stations are set up with dust control."
+ ],
+ "permitHeading": "Permit and contract terms",
+ "permit": "The town's building department receives the permit application from us as your contractor. State law asks for a written contract on residential work over $1,000: start and finish dates, a payment schedule and the HIC number. A deposit cannot exceed one-third of the price, except where special-order materials cost more.",
+ "nearbyHeading": "HardiePlank on a nearby job",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The only HardiePlank we have photographed is in Marlborough, 19 miles northwest, on a new carriage house. It shows the board on an outbuilding, so it tells you nothing about a Norfolk home's walls."
+ },
+ "faqs": [
+  {
+   "q": "How much heavier is it than vinyl?",
+   "a": "Enough that the framing and fasteners get a look first."
+  },
+  {
+   "q": "Does it need to be painted?",
+   "a": "A primed board does, once. A ColorPlus board is already coloured."
+  },
+  {
+   "q": "Can the bottom edge sit near the ground?",
+   "a": "No; it is set above soil, and clear of decks and roofs."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; 780 CMR Table 301.2(2); M.G.L. c. 142A; James Hardie job record (our Marlborough project)."
+}

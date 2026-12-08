@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "millis",
+ "meta": "Clapboard siding in Millis, MA: wood, fiber cement or vinyl for Colonial Revival, Georgian and Greek Revival houses, trim first. Free written estimate.",
+ "answer": "Lapped boards on a Millis house can be primed wood, fiber cement or vinyl. Maia Construction copies the reveal of the boards already on your wall, deals with trim before siding, and puts each option into a written estimate at no charge.",
+ "housesHeading": "Houses built for clapboard",
+ "houses": [
+  "The state inventory lists 302 buildings in Millis, 113 of them from the 1800s and 35 from before 1800. Colonial Revival is the most recorded style at 27, Greek Revival has 22 and Georgian 20. These are houses designed around a clapboard wall: narrow boards laid in even courses, framed by corner boards and casings.",
+  "On such a house the layout is what the eye reads. New boards that show a different exposure than the old make a repaired wall look patched. When a whole wall is redone, the courses are laid out to meet window heads evenly and end cleanly at the corners.",
+  "Trim is dealt with before boards. Metal wrapped around old casings and corner boards frequently conceals rot, so we peel it back and restore the wood underneath."
+ ],
+ "materialHeading": "Three ways to get the profile",
+ "material": [
+  "Primed pine or cedar comes closest to the original, if primed on the back as well and held clear of the soil. Lapped fiber cement gives a painted look and asks less of you afterward. Plain vinyl lap is the easiest to live with and suits a simple wall. The house, its trim and your patience for repainting settle the choice."
+ ],
+ "permitHeading": "The district and what it does not do",
+ "permit": "The Millis Center Historic District is listed on the National Register. Taken alone, that listing leaves an owner free to alter a private house with private money. Only a local district could restrict the work, and the state inventory we reviewed records none in Millis, though you should confirm with the town. The town building department also rules on permits.",
+ "nearbyHeading": "The nearest job touching clapboard",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Among our photographed jobs the closest one naming clapboard is a Woburn ranch, 24 miles northeast. It was re-sided in vinyl, with custom PVC trim, so what you can see there is trim craft rather than a wood wall."
+ },
+ "faqs": [
+  {
+   "q": "Can new boards join an old wall invisibly?",
+   "a": "The reveal can be measured and matched. Colour is the harder part, and paint resolves it."
+  },
+  {
+   "q": "Would vinyl look right on a Georgian house?",
+   "a": "On a plain wall, yes. The period lives in the trim and corners, which we restore first."
+  },
+  {
+   "q": "Why not cover the trim with metal?",
+   "a": "Metal holds water against the wood."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service National Register FAQ; our project records."
+}

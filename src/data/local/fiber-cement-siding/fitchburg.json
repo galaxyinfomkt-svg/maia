@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "fitchburg",
+ "meta": "Fiber-cement siding in Fitchburg, MA: how snow, grade and roofs shape the install, plus ColorPlus or primed board and the HardiePlank we have photographed.",
+ "answer": "Maia Construction hangs fiber-cement board in Fitchburg with snow in mind: the bottom courses are kept off roofs and grade, joints get flashing behind them, and every cut is sealed. Our estimate is free and in writing.",
+ "housesHeading": "Where Fitchburg's snow ends up",
+ "houses": [
+  "The building code sets a ground snow load of 60 psf for Fitchburg and 35 psf on a flat roof. For a siding job, the question is where that load ends up. It slides off steep roofs and stacks against walls, porch roofs and bulkheads. Fiber-cement board does not rot, but a bank of snow lying on its lowest course for months removes the gap the board relies on.",
+  "So we start with the lowest edge. The first board is set above the ground and above any roof it meets, with a flashing strip behind each joint where two boards butt together. Raw cut ends take on water faster than the factory face, so each one gets sealant before it goes up.",
+  "A rigid board follows the wall exactly, and low sun rakes across it and shows every dip. We sight the wall for plane before the first piece goes on, and what we find is reported to you first."
+ ],
+ "materialHeading": "ColorPlus or primed",
+ "material": [
+  "Boards arrive with a factory color coat, sold as ColorPlus, or with primer only. The factory coat skips a painting stage; primer-only boards take any color you pick and need paint on every field-cut end. Cutting is done with dust control. The maker's own warranty depends on the board being installed to its spec, so that spec goes into the written scope. HardiePlank by James Hardie is the product on our photographed job."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Fiber-cement siding goes up under a building permit, and we file the application with the town for you. Ask us for the installation sheet the maker publishes for the profile you pick.",
+ "nearbyHeading": "Fiber cement on a finished job",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The nearest board we have photographed is 21 miles southeast in Marlborough: HardiePlank on a new carriage house. It is a small outbuilding, so it shows the product and finish but not a tall wall in raking light."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement a fire risk or a rot risk?",
+   "a": "Neither. It does not burn and it does not rot, and its soft spots are raw cut ends and unflashed joints."
+  },
+  {
+   "q": "How close to the ground can the boards come?",
+   "a": "They stay clear of roofs, decks and grade. Snow piled against them is one reason."
+  },
+  {
+   "q": "Does the extra weight matter?",
+   "a": "It does. The fastening and the flatness of the wall carry more of the job than they do with vinyl."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); our service notes and project records."
+}

@@ -1,0 +1,41 @@
+{
+ "service": "clapboard-siding",
+ "city": "sherborn",
+ "meta": "Clapboard siding in Sherborn, MA: wood, fiber cement or vinyl lap, trim repaired first, historic district rules explained. Free written estimate.",
+ "answer": "Maia Construction works on clapboard in Sherborn, in primed wood, fiber cement or vinyl, and repairs the trim before the first board goes up. On a partial wall the exposure is matched and laid out to meet window heads evenly. The estimate is written and free.",
+ "housesHeading": "An old inventory, mostly pre-1950",
+ "houses": [
+  "The state inventory lists 389 buildings in Sherborn, 322 of them dated before 1950: 59 before 1800, 140 in the 1800s and 123 from 1900 to 1950. The oldest dated one is from 1655. Clapboard is the profile many houses of that age were designed around.",
+  "The most recorded styles are Greek Revival (51), Federal (35) and Victorian Eclectic (26). On houses like these the trim carries the look, so corner boards, casings and the water table are repaired first and never wrapped. Old aluminium wrap can hide rot, and we open it before we quote.",
+  "A partial wall is the hard case. Where only one elevation is being redone, the courses have to line up with their neighbours and land evenly at the window heads, or the join shows from the road."
+ ],
+ "materialHeading": "One profile, three materials",
+ "material": [
+  "Clapboard is a profile, not a material. It can be primed pine or cedar, back-primed before it goes up, a fiber-cement lap board, or vinyl in a clapboard profile. Wood suits a house where the original look matters most, fiber cement keeps the look with less upkeep, and vinyl asks the least of the owner. We say which one fits the wall and what it means for the trim."
+ ],
+ "permitHeading": "The local historic district",
+ "permit": "Sherborn Center is a local historic district. Under M.G.L. c. 40C, an exterior change there that can be seen from a public way may need a certificate from the district commission before work starts. The town also holds three National Register districts: Edward's Plain - Dowse's Corner, Sherborn Center and the Sudbury Aqueduct Linear District. A National Register listing alone does not restrict what a private owner does with private money. A local district does. Ask the building department which one covers your street.",
+ "nearbyHeading": "The closest job in our records",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our closest job that includes clapboard-style siding is in Woburn, 20 miles from Sherborn. It is a ranch re-clad in new vinyl, with replacement windows and custom PVC trim. It does not show a period wood clapboard wall."
+ },
+ "faqs": [
+  {
+   "q": "Does a house in Sherborn Center need approval before new siding?",
+   "a": "It can. If the change is visible from a public way, the district commission may need to issue a certificate first. Check before ordering."
+  },
+  {
+   "q": "Can you redo one wall and match the rest?",
+   "a": "We match the exposure of the courses beside it and lay the new ones out to meet the window heads. Weathered paint or colour will differ until the wall is repainted."
+  },
+  {
+   "q": "Is my aluminium wrap hiding damage?",
+   "a": "It can. Water that gets behind the wrap stays there, so we open the trim before we price."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records.",
+ "derived": {
+  "322": "59+140+123"
+ }
+}

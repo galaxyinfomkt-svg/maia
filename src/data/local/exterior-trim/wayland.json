@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "wayland",
+ "meta": "Exterior trim in Wayland, MA: fascia, soffit, corner boards and casings rebuilt in cellular PVC or wood, where snow load and ice dams start the rot.",
+ "answer": "Maia Construction rebuilds exterior trim on Wayland houses: fascia, soffit, rake boards, corner boards and window casings. Rotted wood comes out and cellular PVC or primed wood goes in, pitched to shed water. The estimate is written and free.",
+ "housesHeading": "Snow on the roof, water behind the fascia",
+ "houses": [
+  "The state building code sets Wayland's ground snow load at 40 psf and the flat-roof figure at 35 psf. Snow that melts and refreezes at the eave builds ice dams, and ice dams push water behind the fascia and into the soffit, where rot follows.",
+  "Look for the signs from the ground. Paint that peels in a line under the gutter, a soffit panel that sags or is stained, a fascia board that is soft where a screwdriver probes it. These show up first at the lowest corner of a roof, and on the north side where snow lingers.",
+  "Corner boards and window casings fail from the bottom, where they sit near the grade or a deck. The end grain of a wood board takes up water like a straw. A board that looks sound on the face can be spongy for the last foot."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house asks for it",
+ "material": [
+  "Cellular PVC goes at the wet places: the foot of a corner board, a sill, fascia behind a gutter. It does not rot, and it takes paint if you want it colored. Wood stays where the house calls for it, for a shaped bracket or an original profile, primed on every face. Soffit is vented to match the attic."
+ ],
+ "permitHeading": "Permit and ordinary repair",
+ "permit": "Replacing trim like for like is often treated as ordinary repair, and the town's building department decides whether a permit applies. In a local historic district, a visible change of material can need commission approval first.",
+ "nearbyHeading": "Trim and a porch in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our photographed trim work is in Worcester, 24 miles west of Wayland: a Dutch Colonial whose front porch was rebuilt and trimmed in white as the worn cedar shingles came off. It shows a porch and its trim, not an eave."
+ },
+ "faqs": [
+  {
+   "q": "Can the gutter stay up while the fascia is replaced?",
+   "a": "No. The gutter comes off, the board is replaced and the gutter goes back on, usually with new hangers."
+  },
+  {
+   "q": "My soffit has no vents. Does that matter?",
+   "a": "It can. A closed soffit lets the attic stay warm at the edge, which feeds ice dams. When soffit is replaced, vents can be added."
+  },
+  {
+   "q": "Do you repair or replace one rotted board?",
+   "a": "We repair when the rot is shallow and the board is not structural, and replace when it has gone through."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); M.G.L. c. 40C; our project records."
+}

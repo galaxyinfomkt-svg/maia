@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "stow",
+ "meta": "Cedar shingle siding in Stow, MA: coursed by hand, nailed with stainless, single shingles woven into old walls. Written estimate, HIC #204634.",
+ "answer": "Cedar shingle walls in Stow are laid by hand, new or as repairs, and a single shingle can be woven into an existing wall. We nail with stainless or hot-dipped fasteners. The estimate is written and free.",
+ "housesHeading": "Shingle and Stow's older houses",
+ "houses": [
+  "The state's inventory for Stow records 25 Queen Anne and 22 Colonial Revival houses, two of its most recorded styles. Houses of those kinds can carry shingle on gables, porches or whole walls, so cedar here can mean fresh work and also the patching of something already there.",
+  "Stow lies 29 miles from the coast, in the inland band, and gets about 49 inches of precipitation a year. Shingles hold up when they dry between rains, so we leave an airy space or breathable membrane behind them and keep the bottom course off the ground.",
+  "Cedar changes colour. New shingles are paler than weathered ones for a season or two, then they move from honey toward silver-grey. A patch of woven-in shingles shows at first and blends in later."
+ ],
+ "materialHeading": "Species, finish and nails",
+ "material": [
+  "Red or white cedar can be used, bare or pre-finished. Joints between shingles sit at least an inch and a half from those in the course below, and two nails go through each shingle. Ordinary steel nails rust and stain, so only stainless or hot-dipped ones are used on a wall."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "A new shingle wall is siding work, and Stow's building department decides whether it needs a permit; we apply for it. Replacing a few shingles like for like is the sort of small repair that can be exempt. Where old paint is disturbed on a house built before 1978, the federal lead-safe rules apply, and the owner should ask in writing how they will be followed.",
+ "nearbyHeading": "Cedar we have photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar photographs are from Reading, 21 miles east of Stow: a gambrel-roofed addition in hand-coursed western red cedar, with new white trim and corner boards. It is not a Stow house."
+ },
+ "faqs": [
+  {
+   "q": "Can one damaged shingle be replaced?",
+   "a": "Yes. A single shingle can be woven into the course it came from, without opening the rest of the wall."
+  },
+  {
+   "q": "How long before new cedar matches the old?",
+   "a": "A season or two. The new wood starts lighter and weathers toward the colour around it."
+  },
+  {
+   "q": "Does cedar need a vented space behind it?",
+   "a": "It needs a way to dry. That is why we use a rainscreen or a breathable underlayment behind the courses."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); NOAA RCC-ACIS 1991-2020; EPA RRP rule; our project records."
+}

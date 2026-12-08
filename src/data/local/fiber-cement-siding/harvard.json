@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "harvard",
+ "meta": "Fiber-cement siding in Harvard, MA: a painted-wood look on higher-value houses, snow-load clearances, and the HardiePlank job we photographed.",
+ "answer": "Maia Construction installs fiber-cement siding in Harvard for owners who want a painted-wood look that will not rot. Boards stay clear of roofs and grade, joints are flashed behind, and the written estimate costs nothing.",
+ "housesHeading": "A finish that reads as painted wood",
+ "houses": [
+  "Harvard's median home value is $833,600. At that level, owners often care less about the cheapest wall and more about how it looks beside neighbors with painted wood. Fiber cement is made for that comparison: a board that holds a factory color, does not burn and does not rot.",
+  "Its weak points are edges and clearances. State code gives Harvard a ground snow load of 50 psf and 35 psf for a flat roof, and snow slid off a steep roof lands against whatever wall is below. So boards finish above the roof surface and above grade, with a gap and flashing behind each joint where boards meet end to end.",
+  "A flat, hard board is unforgiving on a wavy wall. Low sun shows each dip. We check the wall's plane before hanging and mention any problem we find in the written scope, so you hear about it before the siding arrives."
+ ],
+ "materialHeading": "Prefinished or primed board",
+ "material": [
+  "Factory-finished board, sold as ColorPlus, comes with the color baked on. Primed board takes a paint you choose and needs a coat on each end that is cut on site. Boards are cut outdoors with dust control. James Hardie's warranty depends on installing to its spec, so the spec sheet for the chosen profile goes into the scope."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A building permit comes with a fiber-cement job, as with any re-siding. We prepare and file the application, and you receive a copy.",
+ "nearbyHeading": "Fiber cement we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Marlborough, 11 miles south, has our photographed fiber-cement work: HardiePlank on a new carriage house. A small outbuilding shows the board and its finish, not a tall house wall."
+ },
+ "faqs": [
+  {
+   "q": "Can fiber cement be painted any color?",
+   "a": "Primed board can. Factory-finished board comes in the maker's own range."
+  },
+  {
+   "q": "Will it hold up to a wet spring?",
+   "a": "It does not rot, provided cut ends are sealed and the bottom edge is clear of the ground."
+  },
+  {
+   "q": "Does it need special tools?",
+   "a": "It is cut with dust control in mind, not with ordinary shop saws used indoors."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25077 median value); 780 CMR 10th ed. Table 301.2(2); our service notes and project records."
+}

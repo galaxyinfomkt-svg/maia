@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "medfield",
+ "meta": "Exterior trim in Medfield, MA: fascia, soffit, corner boards and casings rebuilt in PVC or wood for 40 psf snow and ice dams. Free written estimate.",
+ "answer": "Medfield homeowners can hire Maia Construction to rebuild fascia, soffit, rake boards, corner boards, casings and porch trim. We remove the rotted pieces and fit cellular PVC or primed wood, templating odd profiles ourselves. Estimates are free and in writing.",
+ "housesHeading": "Where snow sits, trim fails",
+ "houses": [
+  "Medfield is designed for 40 psf of ground snow and 35 psf on a flat roof, under the state code. That weight sits on the roof edge for weeks, and 25 days a year here never climb above freezing, so snow melted over a warm attic freezes again at the eave. Ice then backs meltwater under the shingles, behind the fascia and into the soffit.",
+  "Look for a brown ring on a ceiling near an outside wall, a stripe of peeling paint under the roof edge or soffit boards stained in a line. A gutter that holds ice against its fascia hides rot for years. At ground level the base of a corner board stands in splash and snowmelt, and a flat sill keeps rain against the wall.",
+  "A painted-over board can look sound and still give way under a screwdriver, so we probe a piece before we price it."
+ ],
+ "materialHeading": "PVC for wet spots, wood for period detail",
+ "material": [
+  "Where water collects, we fit cellular PVC: fascia, the base of corner boards, sills and anything near the ground. Door casings and period details stay in wood. Every sill is pitched to throw water off the wall. We size soffit vents to the attic, because venting pulls heat off the roof edge and slows the melt-and-refreeze behind ice dams. A profile nobody sells gets templated and cut on site."
+ ],
+ "permitHeading": "Repair or permit",
+ "permit": "Replacing trim piece for piece is generally ordinary repair, and small ordinary repairs can be exempt from a permit. Medfield's building department rules on anything bigger, such as altering a porch or lengthening an overhang, and we file if it applies. A house inside a local historic district may need review before trim changes, so tell us if yours does.",
+ "nearbyHeading": "A rebuilt porch in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our nearest photographed job with porch work is in Worcester, 26 miles west of Medfield, where a Dutch Colonial got new vinyl siding and a rebuilt front porch."
+ },
+ "faqs": [
+  {
+   "q": "What damage does an ice dam leave?",
+   "a": "Water driven behind the fascia and into the soffit. Stained soffit lines and a band of peeling paint under the roof edge give it away."
+  },
+  {
+   "q": "Why must a sill slope?",
+   "a": "A level sill holds rain against the wall. A pitch carries it off and keeps the framing beneath dry."
+  },
+  {
+   "q": "Can you reproduce a profile nobody sells?",
+   "a": "Yes. We template it, cut it in PVC or wood and fit it on site."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS, 1991-2020 averages; our project records."
+}

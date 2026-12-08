@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "natick",
+ "meta": "Exterior trim in Natick, MA: fascia, soffit, corner boards and period casings on Greek Revival, Italianate and Second Empire houses, in PVC or wood.",
+ "answer": "Maia Construction rebuilds exterior trim on Natick houses: fascia and soffit, corner boards, casings, sills and porch parts. Rot is cut out and replaced in cellular PVC or in wood, depending on the house, and the written estimate costs nothing.",
+ "housesHeading": "A town with a long list of old houses",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 519 Natick properties, and 319 of them are dated to the 1800s. The styles it records most are Greek Revival (61), Victorian Eclectic (58), Colonial Revival (51), Queen Anne (49), Italianate (42) and Second Empire (31). Each one comes with trim that matters: cornice returns, wide friezes, brackets, porch posts, mansard details.",
+  "Rot in trim starts where water lingers: behind a gutter on the fascia, at the foot of a corner board, on a sill, at a column base. A coat of paint over a soft board can hide the damage for years, so we probe first and price after we see how far the soft wood runs toward the framing.",
+  "Meltwater from an ice dam backs up under shingles, behind fascia and into the soffit. Peeling paint along a roof edge, or a soffit panel that has begun to sag, is the usual warning."
+ ],
+ "materialHeading": "PVC, wood and pieces made to order",
+ "material": [
+  "Plain stock such as fascia, frieze and sills goes back as cellular PVC, which cannot rot, and sills are pitched away from the wall. A profile with its own shape, such as a bracket, casing or curve, is copied on site in PVC or wood. New soffit gets vents sized for the attic."
+ ],
+ "permitHeading": "Local districts and what binds an owner",
+ "permit": "Natick's local historic districts are Clark Houses, John Eliot and Henry Wilson. In one of them, an exterior change visible from a public way can need a certificate from the district commission before work starts. The National Register districts here, among them Natick Center and Hunnewell Estates, do not on their own limit what an owner does with private money. Away from any district, whether a like-for-like trim repair needs a permit is for the building department to say.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 17 miles northeast of Natick, a Palladian arch needed curved PVC trim that nobody sells, so it was cut to fit on site. The same job shows new vinyl siding, replacement windows and a bay."
+ },
+ "faqs": [
+  {
+   "q": "Can you copy my old brackets?",
+   "a": "Yes. We reproduce the profile in wood, or in PVC that takes paint the same way."
+  },
+  {
+   "q": "Do I need approval to change the trim material?",
+   "a": "Only inside a local historic district, where a change seen from the street may need the commission's certificate first."
+  },
+  {
+   "q": "Is wood better on an old house?",
+   "a": "Sometimes, where the house calls for it. Where trim stays wet, we reach for PVC."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

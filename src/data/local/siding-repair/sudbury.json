@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "sudbury",
+ "meta": "Siding repair in Sudbury, MA: cracked, loose and stained walls, storm damage and honest matching, with the cause found first. Free written estimate.",
+ "answer": "Maia Construction repairs siding on Sudbury houses: cracked or loose panels, holes, wall stains and storm damage. The leak or the impact is traced before we replace a panel, and matching stock is borrowed from a wall that does not show.",
+ "housesHeading": "How a Sudbury winter breaks panels",
+ "houses": [
+  "In a typical year the town centre records 135 frost nights, within a normal range of 112 to 153, and 4 nights at or below zero Fahrenheit. Vinyl loses its flex in the cold, so a thrown ball, a dropped ladder or a heavy slab of snow off a roof can crack it clean.",
+  "Where a repair is needed, the symptom guides us. A panel that has slipped its lock hangs open at the bottom and rattles. A panel hit by something cracks across the face. A stain that shows up inside a bedroom wall is often flashing that has given up a few feet along from where the damp turns up, and replacing siding around it fixes nothing.",
+  "If the leak is tracked to a roof-to-wall joint with no kick-out flashing, the metal is added first, and the panel after."
+ ],
+ "materialHeading": "Making a patch disappear",
+ "material": [
+  "Sun fades siding, so stock bought today will not match it. To get around that, we take panels from an elevation nobody looks at, such as the back of a garage wall, and fit the new ones there, which keeps the visible wall consistent. If your profile has been discontinued, we say so before ordering and show the closest alternative. Where the rot has gone too far to patch, we tell you that replacing is the better spend."
+ ],
+ "permitHeading": "Permit and insurance",
+ "permit": "Many small repairs are ordinary work that a building permit does not cover, but Sudbury's building department is the authority on that, and we ask before starting anything larger. When the damage comes from a storm, we photograph it at each stage so that you have a record for your insurer.",
+ "nearbyHeading": "Nearest vinyl work",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "No repair job of ours has been photographed near Sudbury. The closest vinyl work is a whole-house installation in olive-green vinyl in Hudson, 8 miles west, which shows finished walls, not a repair."
+ },
+ "faqs": [
+  {
+   "q": "A branch cracked a panel. Is that a repair?",
+   "a": "Yes, one panel can be swapped, provided its profile is still made."
+  },
+  {
+   "q": "There is a brown stain on the ceiling under an outside wall. What now?",
+   "a": "We look for the leak outside, usually at a window or a roof edge, before touching the siding."
+  },
+  {
+   "q": "Why not order panels to match?",
+   "a": "Faded vinyl and new vinyl differ in colour, so we avoid putting new panels where they can be compared."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, 1991-2020; our project records."
+}

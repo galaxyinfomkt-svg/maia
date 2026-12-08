@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "sherborn",
+ "meta": "Window replacement in Sherborn, MA: oil-heated homes, old sash pockets, insert or full-frame, and the 2026 rebate picture. Free written estimate.",
+ "answer": "Windows in Sherborn are replaced here one opening at a time: three measurements each, a sill pan under every unit and a bedroom egress check before anything is ordered. Our estimate is on paper and free.",
+ "housesHeading": "From wood sash to 1990s double-pane",
+ "houses": [
+  "The Census dates 20% of Sherborn's homes to before 1940 and 10% to the 1990s, and the windows in them age differently. An old double-hung can have weights on cords, and those weights hang in hollow pockets beside the frame. Once the cords are gone, the pockets have to be insulated, or the new window sits beside a gap.",
+  "A double-pane unit from the 1990s fogs when its seal fails. The glass is the problem, but the frame is often sound, so an insert that keeps the interior trim can be the right fix. When a sill is soft or the frame is out of square, an insert will never close right, and we quote a full frame.",
+  "Each opening gets its own measurements, taken in three places. We close one opening before opening the next, so the house never has several holes in its walls at once."
+ ],
+ "materialHeading": "Glass, and what heats the house",
+ "material": [
+  "Oil heats 910 of Sherborn's 1,532 occupied homes, which is 59%. Gas heats 393 and electricity 131. Heat that escapes through glass has to be made again, and on oil that means another delivery, so glass is chosen per elevation, with a coating suited to the sun each wall gets. Where a house is warmed by gas, a good double-pane unit sealed well at the frame does most of the work."
+ ],
+ "permitHeading": "Rebates, energy code and permit",
+ "permit": "Sherborn's electricity and gas both come from Eversource, a Mass Save sponsor. In 2026 Mass Save lists $75 a window, and only for single-pane windows swapped for ENERGY STAR Most Efficient models after a Home Energy Assessment; check masssave.com for the current terms. The federal credit stopped with work done by December 31, 2025. Sherborn adopted the stretch energy code in 2012, so the building department may ask about energy-code compliance, and window replacement is permit work that we file. Pulling painted sashes on a house built before 1978 triggers federal lead-safe rules.",
+ "nearbyHeading": "Window work we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our window photographs are from Woburn, 20 miles from Sherborn: a ranch that got new units and a bay window along with fresh vinyl siding and custom PVC trim."
+ },
+ "faqs": [
+  {
+   "q": "Do replacement windows need a permit in Sherborn?",
+   "a": "Plan on one. The building department decides, and we file the application."
+  },
+  {
+   "q": "Is there still a federal credit for new windows?",
+   "a": "No. It covered work through December 31, 2025, so units installed in 2026 do not qualify."
+  },
+  {
+   "q": "Does a bedroom window have to be a certain size?",
+   "a": "A bedroom needs a window big enough to climb out of. We check egress before ordering, because a smaller opening can break that rule."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Mass. DOER stretch code list; EPA RRP rule."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "ayer",
+ "meta": "Siding replacement in Ayer, MA: tear-off to the sheathing on single houses and two- to four-family buildings, hidden damage priced in writing.",
+ "answer": "Maia Construction removes old siding from Ayer houses and multi-family buildings down to the sheathing, repairs what lies behind it and puts a new wall on. Scope and hidden-damage rate are fixed in one written estimate before work starts.",
+ "housesHeading": "Half the town predates 1980",
+ "houses": [
+  "The Census counts 54% of Ayer's homes as built before 1980 and 35% before 1960. A house of that age is on its second siding or third, and that changes the tear-off. When an aluminium or wood wall was covered by a later one, two layers can come off before sheathing shows.",
+  "Ayer also has many small multi-family buildings. The Census puts 26% of homes in two- to four-family buildings, and a three-decker is another job than a ranch: more wall, more windows to flash, scaffold on several sides and tenants who still need to come and go. The estimate counts each elevation and spells out access.",
+  "Once the wall is bare we repair sheathing, sills and band joists, photograph each repair and bill at the rate agreed on paper. Nothing hidden is priced afterwards. Putting new siding over the old rarely makes sense, because it hides rot where it sits."
+ ],
+ "materialHeading": "What replaces it",
+ "material": [
+  "A clean wall takes vinyl, fiber cement, cedar shingles or clapboard. The choice follows the house and the upkeep its owner wants; the tear-off is the same either way. New drainable wrap goes up and openings are flashed before the first panel. If you cannot decide, we will price two options."
+ ],
+ "permitHeading": "Permit, lead and asbestos",
+ "permit": "Ayer's building department rules on whether the job needs a permit, and we file one if so. Where the house predates 1978, federal lead-safe rules cover disturbed painted surfaces, so ask each bidder to say in writing how that will be handled. Old asbestos-cement shingles sometimes lie under later siding; MassDEP regulates how they are removed and disposed of, and we will tell you if your wall has them.",
+ "nearbyHeading": "A full replacement on file",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Our closest photographed replacement is in Framingham, 21 miles southeast of Ayer: a Cape-style home re-clad in navy-blue vinyl. It is a single house, not a multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Can a three-decker be done one side at a time?",
+   "a": "Yes. Each elevation is its own scope in the estimate, with its own repair allowance."
+  },
+  {
+   "q": "Why not cover the old siding?",
+   "a": "It buries damage you cannot see and loads a wall that may be failing."
+  },
+  {
+   "q": "What if the sheathing is wet?",
+   "a": "We photograph it, replace what has failed and charge the rate in your written estimate."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25024); EPA RRP rule, 40 CFR 745; MassDEP 310 CMR 7.15; our project records."
+}

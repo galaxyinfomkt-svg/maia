@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "ayer",
+ "meta": "Fiber cement siding in Ayer, MA: James Hardie boards on flat walls, gapped, flashed and sealed by our own crew. Free written estimate.",
+ "answer": "Maia Construction hangs fiber cement siding in Ayer, including James Hardie boards. Our own crew cuts with dust control, keeps the boards clear of roofs and soil and flashes each joint. The estimate is written and free.",
+ "housesHeading": "A durable board for a mid-priced town",
+ "houses": [
+  "With a median home value of $463,800 by the Census, Ayer is not a town where siding is an afterthought, and a board that will not rot or burn has a plain argument behind it. It weighs more than vinyl, so how it goes on decides how long it lasts.",
+  "Newer construction is a real share: 11% of homes date to the 2000s, 11% to the 2010s and 1% to the 2020s. Walls framed in those years are typically straight, which fiber cement needs, since low sun shows each dip. Before the first board we sight the wall and correct what is out of plane.",
+  "Most failures are clearance failures. A board that touches a roof, a deck or the soil drinks water, so ours stay clear of all three. Cut ends are raw and get sealed, and the cutting is done with dust control."
+ ],
+ "materialHeading": "Finish and fastening",
+ "material": [
+  "Primed boards are painted once on the wall. ColorPlus boards come finished from the factory. For the brand, our local record is a HardiePlank carriage house in Marlborough. Joints between boards are gapped with flashing behind each one, and nails are hidden where the profile permits. The maker's warranty hinges on installing by its instructions, which we follow."
+ ],
+ "permitHeading": "Permit and energy code",
+ "permit": "A re-siding job needs a building permit, filed with Ayer's building department by us as contractor. The town follows the state's stretch energy code, adopted in 2012, so the department can say what it asks of an opened wall.",
+ "nearbyHeading": "Fiber cement we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 15 miles south of Ayer, we put HardiePlank on a new carriage house. It is a small outbuilding rather than a main house, which makes it a clear look at the board."
+ },
+ "faqs": [
+  {
+   "q": "Is it much heavier?",
+   "a": "Yes, and that is why we inspect the wall before ordering."
+  },
+  {
+   "q": "Do cut ends matter?",
+   "a": "They are unprotected, so each one is sealed."
+  },
+  {
+   "q": "When is repainting due?",
+   "a": "A factory finish still ages like any painted wall, and a primed board is painted right after it is hung."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25077); Mass. DOER stretch code list (2026-11-03); James Hardie job record, Marlborough; our project records."
+}

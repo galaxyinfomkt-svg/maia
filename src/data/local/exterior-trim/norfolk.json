@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "norfolk",
+ "meta": "Exterior trim in Norfolk, MA: rotted fascia, soffit and corner boards on 1980s houses, and period casings on Victorian and Federal homes.",
+ "answer": "Maia Construction repairs and rebuilds the trim around Norfolk houses: fascia, soffit, corner boards, casings, sills and porches. PVC replaces rot in wet spots, and wood stays on period houses that need it. The written estimate costs nothing.",
+ "housesHeading": "Newer trim and a few old ones",
+ "houses": [
+  "Most of Norfolk's trim is plain and fairly recent: flat fascia, a vented or plywood soffit, a rake board, simple casings. Its failures cluster where water collects, on a fascia board hidden by a gutter, the bottom end of a corner post, or a sill that never drains.",
+  "The Massachusetts Historical Commission inventory lists 319 Norfolk properties. Its most recorded styles are Victorian Eclectic (26), Federal (11) and Four-square (5). The Victorian houses carry brackets and shaped casings, the Federal ones fine cornices and doorway surrounds, and each is rebuilt to copy the profile that is there.",
+  "Roofs can send water into trim too. An ice dam forces meltwater back behind the fascia and into the soffit. Flaking paint along an eave, or a soffit panel that droops, should be looked at."
+ ],
+ "materialHeading": "What goes back up",
+ "material": [
+  "Flat, wet pieces go in cellular PVC: fascia, frieze, sills. Shaped parts, a bracket or a Federal cornice, are made to match the original in PVC or wood, whichever suits the house. Vents in the soffit are sized for the attic above them."
+ ],
+ "permitHeading": "Districts and permits",
+ "permit": "The state data we use lists no local historic district in Norfolk, so a trim change here is a matter for the building department, which decides whether a permit applies. If the town were to have one, a visible change would need a district commission certificate first, so confirm that with the department before ordering shaped parts.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our custom-trim photographs are from a ranch in Woburn, 26 miles north of Norfolk. Over a Palladian window arch, we made a curved casing in PVC, shaped on site because none is sold ready-made."
+ },
+ "faqs": [
+  {
+   "q": "Can you copy a Federal cornice?",
+   "a": "Yes. We take the profile off the original and cut a copy, in wood or in a PVC that paints alike."
+  },
+  {
+   "q": "Should I paint PVC trim?",
+   "a": "It is white all the way through and can go unpainted. On an older house it usually gets painted to the right colour and sheen."
+  },
+  {
+   "q": "Is rot always visible?",
+   "a": "No. A coat of paint can hold a soft board together, which is why we probe it before pricing."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; our project records."
+}

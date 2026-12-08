@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "norfolk",
+ "meta": "Entry and patio doors in Norfolk, MA: sill pans, thresholds, fiberglass or steel, sliders and storm doors for a town of owner-occupied single-family homes.",
+ "answer": "Maia Construction replaces entry doors, patio sliders and storm doors in Norfolk, and we have done a pair of them in town. Each unit goes on a sill pan, is anchored to the framing and cased, and we do not leave an opening unsecured overnight.",
+ "housesHeading": "A town of houses with their own front doors",
+ "houses": [
+  "Norfolk is largely single-family and owner-occupied. The Census counts 3,231 detached homes out of 3,557, 91% single-family and 95% owner-occupied, with just 4% in small multi-family buildings. In nearly every case the door is therefore your own to decide, with no landlord or association to ask.",
+  "The opening is where door trouble tends to live. A sill without flashing, framing that has settled, a threshold at the wrong height: any of them will beat a new slab. A slider that sticks is often sitting on a sagging sill, with a track that is not worn at all.",
+  "So a pan goes under every threshold, the unit is fixed through to the framing, and the hinges get long screws. That is also what we check before quoting."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders and storms",
+ "material": [
+  "Fiberglass keeps its form, shrugs off dents and will not rust. Insulated steel fits an entry under a roof. At the back of the house we fit sliders or French doors, and a storm door goes on where it helps. We choose the unit together once the opening is measured."
+ ],
+ "permitHeading": "Permits for doors",
+ "permit": "The town's building department says whether a new door in the same opening needs a permit, and we file it when one is needed. A wider opening alters the framing and pushes the job toward a permit. For a pre-1978 house, ask for the lead-safe method for painted casing in writing.",
+ "nearbyHeading": "Our door job in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "We photographed doors in Norfolk itself: a sliding patio door replaced, and a fiberglass entry door with sidelights, each set, insulated and finished with full casing. The pictures do not include a storm door."
+ },
+ "faqs": [
+  {
+   "q": "Can you keep my frame and replace only the door?",
+   "a": "Sometimes, if the frame has stayed square and solid. If it has not, the opening is rebuilt first."
+  },
+  {
+   "q": "Which is better, fiberglass or steel?",
+   "a": "We lean to fiberglass for most entries, and steel for one under cover."
+  },
+  {
+   "q": "Do you fit sidelights?",
+   "a": "Yes, as in our Norfolk job; the framing decides what is possible."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); EPA RRP rule; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "sherborn",
+ "meta": "Cedar shingle siding in Sherborn, MA: laid by hand, nailed to last, single shingles woven into old walls. Written estimate, HIC #204634.",
+ "answer": "On Sherborn houses we lay cedar shingle walls by hand, as new work or repair, with corrosion-proof nails, and a lone shingle can be woven into an old wall. Pricing comes in writing, free of charge.",
+ "housesHeading": "Shingle on the town's older styles",
+ "houses": [
+  "Sherborn's entries in the state inventory include 38 Colonial Revival and 20 Georgian houses, both among the most recorded styles. Shingle suits houses of that kind on gables, additions and sometimes whole walls, so a cedar job here can be new work as well as repair.",
+  "The town lies 22 miles from the coast, so it counts as inland, and its yearly precipitation averages 48 inches. Cedar does well when it can dry out after rain. We therefore lay a vented gap or breathable membrane beneath the courses and hold the lowest one up off the ground.",
+  "Fresh cedar reads pale beside old, and it shifts through honey tones toward silver-grey over a couple of seasons. A woven-in repair therefore starts as a visible patch and merges with its neighbours with time."
+ ],
+ "materialHeading": "Cedar species and fastening",
+ "material": [
+  "Western red cedar is what our Reading photographs show, and white cedar is also used. Shingles come bare or factory-finished. Each course overlaps the one below with seams staggered by an inch and a half or more, and every shingle is held by a pair of stainless or hot-dipped nails. Bare steel corrodes and streaks the cedar."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Building a new shingle wall counts as siding work, and Sherborn's building department rules on whether a permit applies; we apply for it. Swapping a handful of shingles like for like can fall among the ordinary repairs that are exempt. If paint is disturbed on a house older than 1978, the federal lead-safe rules come in, so ask for the handling plan in writing.",
+ "nearbyHeading": "Cedar we have photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Reading, 24 miles from Sherborn, is where our cedar was photographed: an addition under a gambrel roof, shingled course by course by hand, with new white trim and corner boards. It is not a Sherborn house."
+ },
+ "faqs": [
+  {
+   "q": "Will a new shingle stand out?",
+   "a": "At first, yes, since new cedar is paler. It takes a couple of seasons to catch up with the rest of the wall."
+  },
+  {
+   "q": "Can I replace only the damaged ones?",
+   "a": "Yes. Individual shingles are woven in among the existing courses, with the joints kept staggered."
+  },
+  {
+   "q": "Why not ordinary nails?",
+   "a": "Steel without protection rusts, and the rust leaves dark runs on the wood below it."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); NOAA RCC-ACIS 1991-2020; EPA RRP rule; our project records."
+}

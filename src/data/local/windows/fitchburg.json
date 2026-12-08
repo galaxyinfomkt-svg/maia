@@ -1,0 +1,41 @@
+{
+ "service": "windows",
+ "city": "fitchburg",
+ "meta": "Window replacement in Fitchburg, MA: insert or full-frame by opening, glass chosen by heating fuel, and the 2026 rebate facts. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Fitchburg, measuring each opening by itself and flashing every unit with a sill pan. The price is written opening by opening, and the estimate is free.",
+ "housesHeading": "Newer glass and older frames",
+ "houses": [
+  "The 1990s and 2000s account for 11% of Fitchburg homes, 4% and 7%. Their windows are mostly double-pane, and double-pane units from the 1990s fog when the seal fails. A fogged unit in a sound frame is a clean case for an insert, which leaves the interior trim alone.",
+  "When the sill has softened or the frame has racked, an insert never seats well, so the quote becomes a full-frame job. We take three readings across every opening, because no two openings in an older house match.",
+  "Old double-hungs have weight pockets beside them. Once the cords go, those pockets are insulated so they stop leaking air. We check bedroom egress before ordering, and we close one opening before the next is opened."
+ ],
+ "materialHeading": "Glass and what heats the house",
+ "material": [
+  "Of Fitchburg's 16,659 occupied homes, 8,392 heat with gas, 4,300 with oil and 2,961 with electricity. Where oil or electricity pays for the heat, better glass returns more of the bill, and the coating can be picked for each wall's direction. We choose it elevation by elevation, not one spec for the whole house."
+ ],
+ "permitHeading": "Rebates and permit",
+ "permit": "Unitil supplies both electricity and gas in Fitchburg. Mass Save lists $75 per window in 2026 only for single-pane windows replaced with ENERGY STAR Most Efficient models, after a Home Energy Assessment counts them; read masssave.com for current terms and to see whether your account qualifies. The federal credit ran only to December 31, 2025. Window replacement calls for a building permit, which we file.",
+ "nearbyHeading": "A window job with a bay",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window work we have photographed is in Woburn, 34 miles east: new windows and a bay on a ranch, within a whole-exterior project."
+ },
+ "faqs": [
+  {
+   "q": "Do I keep my inside casings?",
+   "a": "With an insert, yes, provided the frame and sill are sound."
+  },
+  {
+   "q": "Does a bedroom window have a size minimum?",
+   "a": "It has to be big enough to climb out of in a fire, so we check egress first."
+  },
+  {
+   "q": "Is the federal tax credit still open?",
+   "a": "Not for windows installed in 2026. It covered work through the end of 2025."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our service notes and project records.",
+ "derived": {
+  "11": "4+7"
+ }
+}

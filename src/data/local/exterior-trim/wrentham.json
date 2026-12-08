@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "wrentham",
+ "meta": "Exterior trim in Wrentham, MA: fascia, soffit, corner boards and casings, with snow load and ice dams driving the rot. Free written estimate.",
+ "answer": "Maia Construction rebuilds exterior trim on Wrentham houses: fascia, soffit, corner boards, window casings and porch parts. Cellular PVC goes where water lingers, and wood stays where the house asks for it. The estimate is written and free.",
+ "housesHeading": "The roof edge decides the trim",
+ "houses": [
+  "Most exterior rot begins in the trim, and the roof edge is the first place to look. The state code sets Wrentham's ground snow load at 40 psf and a flat roof's at 35 psf. Snow that heavy slides, drifts and melts at the eaves, then refreezes there as an ice dam that pushes water behind the fascia and up into the soffit.",
+  "The Census counts 3,485 detached houses among Wrentham's 4,636 homes, and each has its own corners, roofline and window casings. The failures repeat: fascia gone soft behind a gutter, a corner board that has drawn water up from the ground, and a sill that holds water where it should shed it.",
+  "We open trim before pricing it. Boards that are painted over or wrapped hide their condition, and how far the rot has crept into the rafter tails sets the size of the job."
+ ],
+ "materialHeading": "Where PVC pays off",
+ "material": [
+  "Cellular PVC takes the places that stay wet: fascia, sills, the foot of corner boards and the water table. Where the house calls for wood, we use primed boards and slope every sill away from the wall. New soffit is vented to suit the attic, and a profile that is not sold off the shelf is cut on site to match."
+ ],
+ "permitHeading": "Permit and paint",
+ "permit": "Like-for-like trim work is often treated as repair, but whether a permit applies is the town building department's decision. Trim on a house built before 1978 may carry lead paint. Federal rules for lead-safe work apply when painted surfaces are disturbed, so request a written plan from any contractor.",
+ "nearbyHeading": "A porch rebuild in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "We have no photographed Wrentham trim job. Worcester, 28 miles northwest, has a Dutch Colonial whose front porch we rebuilt alongside new vinyl siding; it shows porch work and white finish, not fascia or soffit."
+ },
+ "faqs": [
+  {
+   "q": "What rots fascia?",
+   "a": "Water held behind a gutter, or meltwater from an ice dam. The board can look fine from the ground while its back is gone."
+  },
+  {
+   "q": "Can trim be done without new siding?",
+   "a": "Often yes. If the siding is sound, we take off only the trim and flash behind it."
+  },
+  {
+   "q": "Why PVC rather than wood?",
+   "a": "It does not soak up water, so it does not rot in wet spots. Wood still suits some houses."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); US Census ACS 2020-24 (B25024); EPA RRP rule; our project records."
+}

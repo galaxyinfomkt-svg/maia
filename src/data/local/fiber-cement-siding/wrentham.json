@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "wrentham",
+ "meta": "Fiber-cement siding in Wrentham, MA: HardiePlank on detached houses, checking the wall for flatness, joints and paint. Free written estimate.",
+ "answer": "Maia Construction installs HardiePlank fiber-cement boards on Wrentham houses. Before anything goes up we check how flat the wall is, then keep every board clear of roofs, decks and soil. The written estimate is free.",
+ "housesHeading": "A hard board for a house worth keeping",
+ "houses": [
+  "The Census puts Wrentham's median home value at $654,900, and 75% of the town's homes are single-family. For a house in that bracket, siding is a long decision, and fiber cement suits it: the board resembles painted wood, will not rot and will not burn.",
+  "The material is heavier than vinyl and unforgiving of the wall behind it. Low sun rakes along a long run and exposes every dip, so we sight along the wall and shim any low spot before hanging. A wavy wall can hide under flexible panels. Under a stiff board it shows.",
+  "Gaps count as much as boards. Each board stops short of roofs, decks and the soil line, and flashing sits behind every butt joint. Fresh-cut ends get sealed. Where the profile permits, nails are driven where the next board covers them."
+ ],
+ "materialHeading": "ColorPlus or primed",
+ "material": [
+  "Boards arrive either finished at the factory under the ColorPlus name or primed for paint after installation. A factory colour removes a step; a primed board lets you choose any colour later. The maker's warranty depends on an installation that follows its specification, and your written scope states how we meet it."
+ ],
+ "permitHeading": "Permit, dust and old paint",
+ "permit": "Putting up new siding generally means a building permit, which we file as the contractor, and the town's building department decides on anything smaller. Sawing the boards raises dust, so cutting is done with dust control. Where a house predates 1978, federal lead-safe rules cover any painted surface we disturb.",
+ "nearbyHeading": "HardiePlank on a new outbuilding",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "No Wrentham job in fiber cement is photographed yet. The closest, 22 miles northwest in Marlborough, is a HardiePlank wall system on a newly built carriage house. It shows the board, not a tear-off of an old house."
+ },
+ "faqs": [
+  {
+   "q": "How does it compare with vinyl?",
+   "a": "It is heavier, it does not rot or burn, and it can be painted. It also asks for a flatter wall and costs more to install."
+  },
+  {
+   "q": "Will it need repainting?",
+   "a": "A primed board will, in time. A factory-coloured board starts finished, while the trim beside it may still need paint."
+  },
+  {
+   "q": "Why check the wall first?",
+   "a": "A stiff board cannot bend into a hollow, and low sun exposes each one."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25077); James Hardie project record; our project records."
+}

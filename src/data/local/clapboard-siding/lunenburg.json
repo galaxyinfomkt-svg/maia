@@ -1,0 +1,35 @@
+{
+ "service": "clapboard-siding",
+ "city": "lunenburg",
+ "meta": "Clapboard siding in Lunenburg, MA: wood, fiber cement or vinyl lap for Greek Revival and Federal houses, plus the corner boards and casings.",
+ "answer": "Maia Construction installs and restores clapboard siding in Lunenburg, in primed wood, fiber cement lap or vinyl clapboard. The profile and the trim around it are laid out together, so exposure, corner boards and window casings read the way the old house did.",
+ "housesHeading": "A town with a long list of old houses",
+ "houses": [
+  "The Massachusetts Historical Commission's inventory lists 133 buildings in Lunenburg. The oldest dated one is from 1724, 15 date from before 1800 and 54 from the 1800s. The most recorded style is Greek Revival, with 23 entries, followed by Federal with 12. Both are styles that depend on trim for their look: a frieze under the eave, boards at the corners and a framed doorway.",
+  "On a house like that, the clapboard is only half of what the eye reads. The corner boards, the water table at the base and the casings around each window set the proportions, and a replacement wall that loses them looks flat even when the boards are perfect. We repair that trim first and lay out the courses so a board lands on the head of each window evenly, not in a sliver.",
+  "Older clapboard can run narrower than today's stock. On a partial wall we measure the exposure of the boards that stay and match it, so the new section does not sit proud of the old."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Clapboard names a profile, not a material. Primed pine or cedar gives the closest look to the original and is painted, with the back faces primed. Fiber cement lap keeps the shadow line and holds paint for a long time. Vinyl clapboard is the least maintenance and the widest range of finishes, and the better fit for a plainer house than a Federal one. We bring a sample of each to the estimate, in your light."
+ ],
+ "permitHeading": "Historic listing and what it does not require",
+ "permit": "Lunenburg has a National Register listing, the Lunenburg Historic District, but no local historic district. A National Register listing by itself does not restrict what an owner does with private money, and the facts we hold show no commission whose certificate you would need first. Check with the building department if your address is in doubt. A siding job is still a permitted job, and we file it.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can new clapboard match very old boards?",
+   "a": "Closely, not exactly. We match the exposure and the corner details, and the new wood weathers toward the old once it is painted."
+  },
+  {
+   "q": "Do I have to keep wood on a Greek Revival house?",
+   "a": "No rule in the facts we hold requires it here, since there is no local historic district. Wood gives the closest look, and the choice is yours."
+  },
+  {
+   "q": "Is aluminium wrap on my old trim a problem?",
+   "a": "It can hide rot. We open a sample section at the estimate before we write the scope."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service National Register FAQ; our project records."
+}

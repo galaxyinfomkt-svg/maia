@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "wrentham",
+ "meta": "Vinyl siding in Wrentham, MA: panels for 1980s and 1990s houses, a 122 mph code wind speed, and the permit and contract rules. HIC #204634.",
+ "answer": "Maia Construction puts vinyl siding on Wrentham houses, working from our Charlton shop by I-90, I-495 and Route 140, 45 road miles away. Panels float on their nailing rather than gripping it, over drainable wrap and flashed openings. Estimates are written and free.",
+ "housesHeading": "Wrentham's first vinyl is coming due",
+ "houses": [
+  "The Census puts 16% of Wrentham's homes in the 1980s and 14% in the 1990s, with 1984 as the typical year built. Houses from those two decades can be wearing vinyl that has been up a long time. Aged vinyl turns brittle: it cracks where a ladder leaned and splits at the nail slots.",
+  "On a stripped wall the order is fixed. Drainable wrap goes up first with its seams taped, then flashing at each window and door, and kick-out flashing wherever a roof ends against a wall. Panels are then hung with room to slide, since temperature swings alter a panel's length by roughly a quarter inch between a January night and a July afternoon.",
+  "The building code gives Wrentham a design wind speed of 122 mph. That is a design number, not a forecast, but it is the reason we read the maker's wind rating before ordering and follow the specified nail spacing along gable ends and the top courses."
+ ],
+ "materialHeading": "Standard or foam-backed",
+ "material": [
+  "A foam backer stiffens the panel and takes a little chill off the wall. The warmth counts most where the wall holds little insulation. On a newer wall the gain is mostly flatness along long runs and a surface that shrugs off a stray ball. Both versions go on one written scope."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "A building permit generally comes with siding replacement, though small ordinary repairs can be exempt, and the town's building department has the final say. We file for it as the contractor. State home improvement law also requires any residential job over $1,000 to have a written contract naming start and completion dates, a payment schedule and our HIC registration, with the deposit held to one-third of the price.",
+ "nearbyHeading": "Vinyl on a gambrel house",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "No Wrentham job is photographed yet. The closest vinyl exterior we have pictures of is 26 miles northwest in Hudson: olive-green panels on a gambrel-roof home, useful for seeing how vinyl meets corners and roof edges."
+ },
+ "faqs": [
+  {
+   "q": "Is foam-backed vinyl worth the extra?",
+   "a": "That depends on the wall. It helps most where insulation is thin, and it stiffens the panel anywhere. Both options go into the estimate."
+  },
+  {
+   "q": "Why are panels left loose?",
+   "a": "Vinyl grows and shrinks with temperature. A panel pinned tight has nowhere to go, so it buckles in heat and cracks in cold."
+  },
+  {
+   "q": "Can only the faded wall be done?",
+   "a": "Sometimes. New panels beside faded old ones show the difference, particularly on the sunny side."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 142A; our project records."
+}

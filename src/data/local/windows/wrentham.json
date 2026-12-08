@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "wrentham",
+ "meta": "Window replacement in Wrentham, MA: insert or full-frame, oil, gas and electric homes, 2026 Mass Save terms and lead-safe rules. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Wrentham, measuring each opening separately and bedding every unit on a sill pan. An insert keeps your interior trim when frame and sill are sound; a full-frame unit is quoted where they are not.",
+ "housesHeading": "Windows from several decades",
+ "houses": [
+  "Wrentham's homes are spread across the calendar: 16% pre-1940, 9% in the 1950s, 9% in the 1970s and 14% in the 1990s. A double-pane unit from the 1990s fogs once its seal gives out, leaving haze between the panes that no cleaning reaches.",
+  "The oldest openings are another story. A pre-1940 double-hung may hang on cords and weights, and when the cords come out the empty pockets beside the frame get insulated rather than left hollow.",
+  "Old frames are seldom square, so every opening gets three measurements. We close one opening up before starting the next, so no room stands open to the weather."
+ ],
+ "materialHeading": "Glass and heating fuel",
+ "material": [
+  "The Census lists 2,019 Wrentham homes heated with oil, 1,407 with gas and 613 with electricity. Where heat costs more, glass that holds it matters more, so the low-e coating is picked for each side of the house, not one spec for all. Marvin and Pella windows appear in our job photos."
+ ],
+ "permitHeading": "Rebates, lead and permit",
+ "permit": "National Grid supplies electricity here and Eversource and Liberty Utilities supply gas. Two of those, National Grid and Eversource, sponsor Mass Save. Its 2026 listing pays $75 per window, but only when single-pane windows are swapped for ENERGY STAR Most Efficient models and counted in a Home Energy Assessment beforehand; masssave.com has the current terms. The federal credit stopped with work done by December 31, 2025. A building permit generally applies, and the town has used the stretch energy code since January 2022. If the house predates 1978, ask for a written lead-safe plan.",
+ "nearbyHeading": "Window work we can show",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed windows are in Woburn, 30 miles north: replacements plus a bay window on a ranch, in the same job as vinyl siding and a curved PVC casing."
+ },
+ "faqs": [
+  {
+   "q": "Is there a rebate for windows this year?",
+   "a": "Mass Save lists $75 per window on narrow terms, after an assessment. Check masssave.com for current terms. The federal credit is over."
+  },
+  {
+   "q": "When will an insert not do?",
+   "a": "A soft sill or a frame out of square will never close right, so those openings get a full-frame unit."
+  },
+  {
+   "q": "Is there a size rule for bedroom windows?",
+   "a": "Yes: a bedroom needs an opening big enough to climb out of. A replacement can shrink it, so we check before ordering."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Mass. DOER adoption list; EPA RRP rule; our project records."
+}

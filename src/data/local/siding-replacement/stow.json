@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "stow",
+ "meta": "Siding replacement in Stow, MA: tear-off to the sheathing, rot priced at an agreed rate, new wrap and flashing. Free written estimate.",
+ "answer": "In Stow a siding replacement is built from the sheathing outward: every layer off, damage behind it repaired, then new drainable wrap and flashing before the new cladding goes on. Hidden damage has an agreed rate in the written scope. The estimate is free.",
+ "housesHeading": "What the old wall hides",
+ "houses": [
+  "Of Stow's homes, 32% were built before 1960, and houses that old can carry several generations of siding, newer fixed over older and sometimes two layers deep. Putting a fresh layer on top is rarely advised; the stack hides the wall and the moisture it holds.",
+  "The state inventory also lists 18 Stow buildings as altered beyond recognition. Where a house has been re-clad before, we plan for layers.",
+  "Once the wall is bare we inspect sheathing, sills and band joists. Soft wood is repaired and photographed, and each repair is counted at the rate set out in your scope, so a rotted board never arrives as a surprise."
+ ],
+ "materialHeading": "What goes back on",
+ "material": [
+  "Once stripped, the wall will take any cladding: vinyl, fiber cement, cedar shingle or clapboard, each with its own page. Which one suits depends on the house. What stays fixed is what goes under it, drainable wrap with taped seams and flashing around every opening."
+ ],
+ "permitHeading": "Permit, asbestos and lead",
+ "permit": "A re-siding is permit work in Stow, and the building department decides what it needs; we file as the contractor. Houses from the middle of the last century may have asbestos-cement shingles under newer siding. MassDEP regulates how they are removed and disposed of, and that is settled before any shingle comes off. Homes built before 1978 fall under the EPA's lead-safe renovation rule wherever painted surfaces are disturbed, and we will put in writing how that is handled.",
+ "nearbyHeading": "A full replacement nearby",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Fourteen miles southeast, in Natick, a split-level had its siding torn off and replaced in grey vinyl, with the original brick base, black shutters and white trim staying put. It is the nearest tear-off we have photographed, and not a Stow address."
+ },
+ "faqs": [
+  {
+   "q": "Is a second layer ever acceptable?",
+   "a": "We rarely recommend it. The wall below could not be repaired or flashed."
+  },
+  {
+   "q": "Does the price change when the wall opens?",
+   "a": "Only by the rate set beforehand for hidden damage, which is already in the scope."
+  },
+  {
+   "q": "How do I know it is time?",
+   "a": "Cracking vinyl, paint that keeps failing, or old shingles that may be asbestos-cement."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); Massachusetts Historical Commission inventory (MACRIS); 310 CMR 7.15; EPA RRP rule; our project records."
+}

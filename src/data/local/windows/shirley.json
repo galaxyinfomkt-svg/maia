@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "shirley",
+ "meta": "Window replacement in Shirley, MA: insert or full-frame, fogged 1990s double-panes, and the 2026 Mass Save rebate stated plainly. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Shirley homes. Each opening is measured on its own, each new unit sits on a sill pan, and the written price lists the openings one by one.",
+ "housesHeading": "From fogged panes to full-frame",
+ "houses": [
+  "The Census dates 13% of Shirley's homes to the 1990s and 18% to the 2000s. A double-pane unit from the 1990s is old enough to cloud, because the edge seal gives way and damp air gets into the gap between the sheets of glass. Once that happens it does not clear, and the unit no longer insulates the way it did.",
+  "We take three measurements across each opening and order to the tightest. A frame in good shape with a hard sill can take an insert, which leaves your inside casing alone. A frame that has racked, or a sill you can press a screwdriver into, calls for the whole frame to come out, since an insert cannot close properly in it.",
+  "Foam around each unit is the low-expansion kind. Bedrooms get an egress check before anything is ordered, and the crew never has two openings uncovered at once."
+ ],
+ "materialHeading": "Glass chosen by wall",
+ "material": [
+  "Glass coating is chosen for each elevation. The Census counts 318 Shirley homes, 14%, heated by electricity and 277, 12%, by bottled gas. In homes like those, where each lost degree is bought by the kilowatt-hour or the delivery, the glass on the north and west walls is worth the closest look."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "In Shirley National Grid delivers both the electricity and the gas, and it sponsors Mass Save. The 2026 Mass Save offer is $75 a window, available only if single-pane windows are swapped for ENERGY STAR Most Efficient models once a Home Energy Assessment has counted them. Terms change, so read masssave.com. The federal credit stopped with work done by December 31, 2025. A window job needs a building permit, which we file. If the house predates 1978, ask us in writing how lead-safe rules will be met.",
+ "nearbyHeading": "Window work to look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window work we have photographed is in Woburn, 26 miles east of Shirley, on a ranch that also got a bay window and a custom-cut curved PVC trim around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "The glass in my 1990s windows is cloudy inside. Can it be cleaned?",
+   "a": "Not from outside or in. The cloud is between the sheets, so the unit has to be replaced."
+  },
+  {
+   "q": "Does a Shirley homeowner get the rebate on any new window?",
+   "a": "No. It is tied to single-pane replacements with qualifying models."
+  },
+  {
+   "q": "Can you do only the drafty ones?",
+   "a": "Yes. The estimate lists each opening separately, so you can pick."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

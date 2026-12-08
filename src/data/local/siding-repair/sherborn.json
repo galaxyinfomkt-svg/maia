@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "sherborn",
+ "meta": "Siding repair in Sherborn, MA: cracked or loose panels, leaks, storm damage, and matching new pieces to old. Free written estimate.",
+ "answer": "Siding repair in Sherborn starts with tracing the cause, before a panel is replaced. New pieces are matched to the old, and where no match exists they go on a wall nobody sees from the street. If the damage is beyond repair, we tell you.",
+ "housesHeading": "What a cold climate does to a wall",
+ "houses": [
+  "Sherborn averages 134 frost nights a year, and on 25 days the thermometer never gets above freezing; 4 nights a year reach zero or lower. Vinyl that has aged turns brittle, so the cold months are when a worn panel finally splits, whether from a shovel, a ladder or a mower's stone.",
+  "A mark on a ceiling or an interior wall often traces back to flashing that failed a short distance away. Water runs along framing, so the source could be a window head or the line where a roof meets a wall. Finding it comes first, since fresh siding over an unfixed leak only conceals it.",
+  "Weathered vinyl fades, and nothing new will match it. The workaround is a swap: sound panels come off a back elevation and go to the wall people see, while the new ones take their place out of view. If the old profile has been discontinued, though, the honest answer is a bigger repair."
+ ],
+ "materialHeading": "Repair, borrow or replace",
+ "material": [
+  "Where the profile is still sold, the new piece is the same as the old; where it is not, a borrowed panel fills in. If water has sat behind a panel for years and the wood beneath has gone soft, the better use of your money is replacing the wall, and we will tell you. Storm damage gets photographed so a claim has a record behind it."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "A permit is not always needed for small ordinary repairs. Where the line falls is for Sherborn's building department to say, and we check with it whenever a job goes past a panel or two. A house built before 1978 brings the federal lead-safe rules into play if painted surfaces are disturbed, and the owner should request the handling plan in writing.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Why does my siding crack in winter?",
+   "a": "Vinyl stiffens in the cold. A panel that was aged or already stressed breaks on a knock it would have shrugged off in July."
+  },
+  {
+   "q": "Will a new panel look different from the old ones?",
+   "a": "On a faded wall, yes. That is why we borrow panels from a hidden side and place the new ones out of sight."
+  },
+  {
+   "q": "Can you document storm damage for my insurer?",
+   "a": "Yes. We photograph the damage before the repair and write up what was done."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; EPA RRP rule; our project records."
+}

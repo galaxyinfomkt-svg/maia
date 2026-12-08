@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "maynard",
+ "meta": "Fiber-cement siding in Maynard, MA: HardiePlank boards for attached and close-set houses, clearances and joints to spec. Free written estimate.",
+ "answer": "Maia Construction hangs fiber-cement siding in Maynard, including James Hardie HardiePlank. Boards are cut with dust control, held off roofs and grade, and flashed behind joints. Estimates are written and free.",
+ "housesHeading": "Close neighbours and a board that will not burn",
+ "houses": [
+  "The Census counts 451 attached homes, 428 in two-family buildings and 185 in buildings of three or four units, and 828 more in buildings of five or more. Where a wall stands close to a neighbour's, a board that does not burn is worth weighing.",
+  "Newer walls are the easier fit, and there are fewer of them: the Census counts 4% of homes from the 2000s, 5% from the 2010s and 3% from the 2020s. Walls of that age tend to be plumb and flat. On a 1960s wall, which is 18% of the town, the boards may need packing out before they will lie true.",
+  "Boards are heavy, and they go up on sheathing sound enough to hold the nails."
+ ],
+ "materialHeading": "Factory finish or paint on site",
+ "material": [
+  "A factory-finished board arrives coloured, such as the ColorPlus line, and the cut ends are sealed and touched up at the house. A primed board is painted after hanging, which allows a colour that is not in the maker's range. Joints are flashed, and the boards are held clear of roofs, decks and grade to the maker's spacing. We do not skip that, since the maker's warranty depends on installation to spec."
+ ],
+ "permitHeading": "Permit for a fiber-cement wall",
+ "permit": "A re-clad wall needs a building permit from the town, filed by the contractor. Lead-safe rules reach painted surfaces on houses built before 1978, so a 1960s house is within them, and an owner should ask in writing how the tear-off will be handled.",
+ "nearbyHeading": "HardiePlank we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The Marlborough carriage house, 8 miles southwest, is clad in HardiePlank, and it is the nearest fiber-cement job with pictures. It is an outbuilding, so it says little about a house wall."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "A factory-finished board does not at first. A primed one is painted once it is hung."
+  },
+  {
+   "q": "Is it heavier than vinyl?",
+   "a": "Yes, which is why the boards go onto sound sheathing."
+  },
+  {
+   "q": "Can fiber cement go over old siding?",
+   "a": "We do not recommend it. The wall behind has to be checked and flashed first."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25024); EPA RRP rule; our project records."
+}

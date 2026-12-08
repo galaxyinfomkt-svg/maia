@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "lunenburg",
+ "meta": "Vinyl siding in Lunenburg, MA: foam-backed or standard panels for 1970s houses, hung to move. Free written estimate from Maia Construction, HIC #204634.",
+ "answer": "Maia Construction installs vinyl siding in Lunenburg, a drive of about 40 road miles north of the Charlton shop by I-190, I-290 and Route 20, roughly 59 minutes without traffic. Panels go over drainable housewrap with taped seams and flashing at every opening. The written estimate is free.",
+ "housesHeading": "A 1972 house and its walls",
+ "houses": [
+  "The Census puts the typical Lunenburg home at 1972, and 60% of the town's homes were built before 1980. A wall from that period can carry thin insulation, and its first siding has been through roughly fifty winters. If the panels are faded, chalky or cracking at the nail slots, the cladding has reached the end of its useful life even when the wall behind it is sound.",
+  "Single-family houses are 78% of the housing here, so a typical job is a whole house: four walls, two gable ends and a good many corners. We lay out the panel runs on paper first, so seams land where they are least visible and the long courses meet window heads evenly.",
+  "Vinyl is hung, not pinned. Each panel is nailed in the centre of its slot and left free to slide, because a run grows and shrinks with the seasons. Nailed tight, it ripples in the first hot week."
+ ],
+ "materialHeading": "Foam-backed or standard panel",
+ "material": [
+  "On a 1970s wall with little insulation behind it, the foam-backed panel is the one worth the extra cost. It makes the panel stiffer and the wall a little warmer, and it hides small waves in the sheathing. On a wall that was already insulated well, a standard panel in a heavier gauge does the work without that premium. We show both profiles as samples at the estimate, in the colours the maker offers."
+ ],
+ "permitHeading": "The contract and the permit",
+ "permit": "Plan on a building permit for a siding job, filed with the town's building department by the contractor, not by you. Any residential job over $1,000 also needs a written contract with start and finish dates, a payment schedule and the contractor's HIC registration number. Ours is 204634. The deposit is capped at one-third of the price unless special-order materials cost more.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not yet photographed a Lunenburg job for the site. The nearest vinyl project with pictures is in Hudson, 16 miles southeast: olive-green vinyl across a whole gambrel-roof house."
+ },
+ "faqs": [
+  {
+   "q": "How do I know my vinyl is finished?",
+   "a": "Press a thumbnail into a panel on the sunny side. Chalky colour that rubs off, cracks near the nails or a panel that snaps instead of flexing mean it is time."
+  },
+  {
+   "q": "Is insulated vinyl worth it on an older house?",
+   "a": "Usually, if the walls are thin on insulation. The foam backing steadies the panel and cuts the cold spots against the wall. It does not replace insulation added inside the wall."
+  },
+  {
+   "q": "Can the new siding go over the old?",
+   "a": "We do not recommend it. Covering hides rot, and the extra layer pushes every window and door out of line. The tear-off is covered on our siding replacement page."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25024); M.G.L. c. 142A; our project records."
+}

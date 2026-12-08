@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "boxborough",
+ "meta": "Cedar shingle siding in Boxborough, MA: new shingle walls and patching old ones, with 316 feet of elevation and 29 days that never top freezing.",
+ "answer": "Maia Construction lays new cedar shingle walls in Boxborough and patches existing ones, replacing a few worn shingles without redoing the wall. Every course is laid by hand, with fasteners that do not rust and a back that can breathe.",
+ "housesHeading": "Shingles in Boxborough weather",
+ "houses": [
+  "Boxborough stands 316 feet above sea level and 30 miles from the coast. NOAA's averages show 29 days a year when the temperature never rises above freezing, so a shingle wall here spends many days wet or frozen. That makes a dry back, and a base kept off the ground, the main design points.",
+  "The state inventory records 13 Ranch and 13 Postwar Traditional buildings. Some houses of those styles carry shingles on a gable or an entry, though the inventory does not tell us how many. Where a shingle gable sits above a lap-sided wall, the junction between them is flashed so water cannot get behind either.",
+  "A wall with some worn shingles seldom needs redoing in full. Split or curled ones can be cut out and new ones slid in. Fresh cedar looks pale beside weathered wood, so a repair shows for a season or two."
+ ],
+ "materialHeading": "Choosing and fixing the cedar",
+ "material": [
+  "Red or white cedar, left natural or finished at the factory. We fasten with stainless or hot-dipped nails, two to a shingle, because plain steel corrodes and leaves dark streaks. Each joint sits off from the joint below, and a rainscreen or breathable layer under the shingles lets the wall dry."
+ ],
+ "permitHeading": "Permit and old finishes",
+ "permit": "A new shingle wall generally needs a building permit; whether a small patch does is up to the town's building department. Painted shingles on a house built before 1978 come under federal lead-safe rules when disturbed, so get the plan in writing.",
+ "nearbyHeading": "Hand-coursed cedar in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "We have no photographed cedar in Boxborough. The nearest is in Reading, 21 miles east: western red cedar shingles coursed by hand on a gambrel addition, with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Will a repair match the old wall?",
+   "a": "Not at first. Fresh cedar is lighter, and it takes a season or two to weather."
+  },
+  {
+   "q": "Can cedar be left unstained?",
+   "a": "Yes, it turns silver-grey. Pre-finished shingles keep a steadier colour."
+  },
+  {
+   "q": "Why stainless nails?",
+   "a": "Plain steel rusts and stains the shingles below."
+  }
+ ],
+ "sources": "MassGIS and Massachusetts Historical Commission inventory (MACRIS); NOAA RCC-ACIS 1991-2020; EPA RRP rule; our project records."
+}

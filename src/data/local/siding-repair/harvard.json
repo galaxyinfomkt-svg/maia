@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "harvard",
+ "meta": "Siding repair in Harvard, MA: cold cracks, loose panels, wind and storm damage, leaks, with matches taken from a hidden wall. Written estimate.",
+ "answer": "Maia Construction repairs siding in Harvard that has cracked, come loose or started to leak. We trace the cause, take replacement panels from a wall that does not show, and tell you plainly if the wall is beyond patching.",
+ "housesHeading": "Frost, zero nights and open lots",
+ "houses": [
+  "In an average year Harvard sees 133 frost nights, from 110 to 156 depending on the spot, and five nights at or below zero. Older vinyl turns brittle in that cold, and a small knock in January can split a panel that once bent freely. A panel that has already loosened chatters in every gust.",
+  "A mark on an interior wall can trace to a flashing a few feet away, so a leak rarely begins where it shows. We find the entry before touching a panel. New vinyl over an old leak only postpones the stain.",
+  "A small repair stands or falls on the match. Sun-faded siding never matches new stock, so we lift sound panels from a wall out of sight, hang them on the visible side, and put the new ones in their place. With a discontinued profile a patch will show, and we say so."
+ ],
+ "materialHeading": "What we can and cannot patch",
+ "material": [
+  "Local damage with a match available is patched. When the profile is gone, panels come from the hidden side. Where decay has spread into the sheathing, we recommend replacement and show you why. After a storm, we photograph each panel and stain so the record is ready for your insurer. That record also helps you decide whether the damage is a one-panel fix or the start of something larger."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Small ordinary repairs can be exempt from a building permit; the town's building department draws the line. If your job crosses it, we handle the application.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Wind pulled a panel loose. Can it be put back?",
+   "a": "Sometimes. If the panel is intact and the nailing strip is sound, it can be refastened. Otherwise it is replaced."
+  },
+  {
+   "q": "Why is the new panel a different shade?",
+   "a": "Sun fades old siding, so even the same product looks newer. That is why we put new panels on hidden walls."
+  },
+  {
+   "q": "How do you decide between patching and replacing?",
+   "a": "By how far the damage reaches behind the surface. A split panel is a patch. A wall with soft sheathing behind several panels is a different job, and we explain the difference with photographs."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM, 1991-2020 averages; our service notes."
+}

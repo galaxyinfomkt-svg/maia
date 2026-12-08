@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "ayer",
+ "meta": "Clapboard siding in Ayer, MA: wood, fiber cement or vinyl boards for Colonial Revival and Victorian houses, with rotted trim rebuilt first.",
+ "answer": "For Ayer houses that wear horizontal boards, Maia Construction supplies new clapboard or restoration in primed wood, fiber cement or vinyl. Rotten trim is rebuilt before any board is hung, and the written estimate is free.",
+ "housesHeading": "Old village houses and what they wear",
+ "houses": [
+  "The Historical Commission's list holds 345 buildings in Ayer. Eight predate 1800 and 114 belong to the 1800s. The biggest group, 184 buildings, comes from the first half of the twentieth century, and the oldest carries 1729. Horizontal boards are the usual skin on that stock.",
+  "Colonial Revival is the most-recorded style at 62, with Victorian Eclectic next at 27. A Colonial Revival front relies on a slim, even reveal and plain corners, while a Victorian one adds belt courses and heavier casings. Alter the reveal and the house reads differently from the road.",
+  "Because clapboard names a profile rather than a product, carpentry begins with the trim. Corner boards, casings and the water table get fixed before boards go on, and any aluminium wrap is stripped instead of covered, as wrap hides rot. The back of each wood board is primed so it draws no water."
+ ],
+ "materialHeading": "Choosing the board",
+ "material": [
+  "Primed pine or cedar suits a house that should look as it was built. Fiber cement lap gives a matching shadow line without rotting and keeps paint longer. Vinyl needs the least care and suits an addition or a back wall. On a partial wall we read the exposure already there and carry it through new sections."
+ ],
+ "permitHeading": "Historic districts",
+ "permit": "Fort Devens is Ayer's one local historic district. Inside it, a visible change to an exterior can require a certificate from the district commission before work starts. The Ayer Main Street Historic District is on the National Register, and that listing alone does not limit what a private owner does with private money. Check which applies to your address before you pick a material.",
+ "nearbyHeading": "Clapboard profile on record",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our records list clapboard-profile siding among the work on a Woburn ranch, 23 miles east of Ayer. The house is a ranch, not a period building, so it shows a finished wall and no historic detail."
+ },
+ "faqs": [
+  {
+   "q": "Will a repaired wall keep its old spacing?",
+   "a": "Yes. We measure it and hold it."
+  },
+  {
+   "q": "Why start with the trim?",
+   "a": "Boards hung on a soft corner board or casing fail again."
+  },
+  {
+   "q": "Is vinyl wrong for a period house?",
+   "a": "Not on an addition or back wall. On the street face, wood or fiber cement sits closer to the original shadow line."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

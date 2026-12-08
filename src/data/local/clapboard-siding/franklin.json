@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "franklin",
+ "meta": "Clapboard siding in Franklin, MA: wood, fiber cement or vinyl for Italianate, Greek Revival and Victorian houses, trim repaired first. Free estimate.",
+ "answer": "Franklin clapboard can be primed wood, fiber cement or vinyl, because clapboard names the lapped profile and not the material. Maia Construction matches the exposure of existing boards, repairs trim first and gives you a free written estimate.",
+ "housesHeading": "What Franklin's older houses wear",
+ "houses": [
+  "The state's historical inventory lists 369 buildings in Franklin, and 234 of them date from the 1800s. The most recorded styles are Victorian Eclectic at 74, Italianate at 62, Colonial Revival at 38 and Greek Revival at 34. Those houses were built with narrow lap boards, painted, and trimmed with corner boards, window casings and a water table at the base.",
+  "Get the profile right first. On a partial wall, new boards must reveal the same distance to the weather as the old, or the join reads as a patch from the street. On a full wall, the courses are set out so they land evenly at window heads and meet corner boards cleanly.",
+  "Trim comes before boards. Where old aluminum wrap hides the original casings and corner boards, we open it up, because it often covers rot, and repair or replace what is under it."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar looks and wears like the original, provided it is back-primed and kept off the ground. Fiber-cement lap gives the painted look with less upkeep. Vinyl clapboard is the easiest to maintain and looks right on plain walls. House, trim and tolerance for repainting decide it."
+ ],
+ "permitHeading": "Historic districts and what binds you",
+ "permit": "Two National Register districts exist in Franklin, Dean Junior College and Franklin Common. Register listing alone does not limit what an owner does with private money. A local historic district would, and the state inventory data we reviewed lists none in Franklin; confirm with the town. Permits are decided by the building department.",
+ "nearbyHeading": "The nearest job with clapboard in its scope",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Woburn, 30 miles northeast, holds the nearest photographed job with clapboard in its scope. That ranch was re-sided in vinyl with custom PVC trim around an arched window, so it shows trim work and not a wood clapboard wall."
+ },
+ "faqs": [
+  {
+   "q": "Can a partial wall of old clapboard be matched?",
+   "a": "Yes, by measuring the exposure of the old boards. Colour is harder, and paint settles it."
+  },
+  {
+   "q": "Does vinyl clapboard suit a Greek Revival?",
+   "a": "On a plain wall it can, but trim and corner details sell the period, so we restore those first."
+  },
+  {
+   "q": "Why not wrap the trim in aluminum?",
+   "a": "Wrap hides rot and traps water behind it."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service National Register FAQ; our project records."
+}

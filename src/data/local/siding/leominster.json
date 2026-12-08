@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "leominster",
+ "meta": "Vinyl siding in Leominster, MA: panel choice for 1960s and 1980s houses, how it is hung, and what a replacement quote should list. HIC #204634.",
+ "answer": "Maia Construction hangs insulated and standard vinyl on Leominster houses, over drainable housewrap with taped seams and flashing at every opening. The shop is in Charlton, 35 road miles away by way of I-290, I-190 and Route 12, and the estimate is written and free.",
+ "housesHeading": "A 1967 house and its first vinyl",
+ "houses": [
+  "The Census puts the typical Leominster house at 1967, and 64% of the city's homes predate 1980. A house from that era often carries its walls with little insulation by today's standards, and vinyl is the layer that decides how the wall looks and sheds water for the next several decades.",
+  "Because the product expands and contracts, the way a panel is fastened matters more than the brand on the box. Panels are hung loosely in their slots, with room at every end, and never driven tight. A panel that has been nailed hard shows the mistake as a ripple on the first warm afternoon.",
+  "With 62% of homes owner-occupied, the buyer is often the person living behind the wall, and the choice between a standard panel and a foam-backed one is where we spend the conversation."
+ ],
+ "materialHeading": "Foam-backed or standard panel here",
+ "material": [
+  "On a 1960s or 1970s wall that has never been opened, an insulated panel is the one upgrade that makes the wall warmer without touching the interior. The foam also stiffens the panel so long runs lie flatter. On a newer wall with decent insulation the stiffness is the main gain and a heavier standard panel can be the sensible middle. We show both profiles on a sample board and put the choice in the written scope."
+ ],
+ "permitHeading": "Permit for a vinyl job",
+ "permit": "Plan on a building permit for new siding, and the town's building department decides what applies. We file it as the contractor, with our HIC registration on the application. On a house built before 1978, ask us in writing how paint disturbed during the work will be handled under the federal lead-safe rules.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Our nearest photographed vinyl job is in Hudson, 13 miles southeast of Leominster: olive-green vinyl on a gambrel-roof home, a full exterior. It shows the finish, not how a Leominster ranch would look."
+ },
+ "faqs": [
+  {
+   "q": "Is insulated vinyl worth it on an older Leominster house?",
+   "a": "It helps most where the wall has little insulation behind it. If the wall was opened and insulated at some point, the main benefit is a stiffer, flatter panel."
+  },
+  {
+   "q": "Can I choose any color?",
+   "a": "Within what the maker sells in your chosen profile. We bring samples to the house so you can see them next to your trim and roof in daylight."
+  },
+  {
+   "q": "Does vinyl need paint or sealing?",
+   "a": "No. The color runs through the panel. It needs a wash now and then, and it should be checked after storms for loose or cracked pieces."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25003); M.G.L. c. 142A; EPA RRP rule; our project records."
+}

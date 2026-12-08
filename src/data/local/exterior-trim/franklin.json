@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "franklin",
+ "meta": "Exterior trim in Franklin, MA: fascia, soffit, corner boards and casings in a wet, snowy climate, rebuilt in cellular PVC or primed wood. Free estimate.",
+ "answer": "Maia Construction replaces rotted exterior trim in Franklin with cellular PVC or primed wood: fascia, soffit, corner boards, casings and porch parts. We open the area before pricing it, because paint hides how far rot has travelled.",
+ "housesHeading": "Water, snow and where trim fails first",
+ "houses": [
+  "Franklin gets about 50 inches of precipitation a year, and the state building code sets the ground snow load at 40 psf. Trim is where a house meets all of that: along the roof edge, at the end of each wall, under each window. Those are the places water gathers.",
+  "The failures repeat from house to house. A gutter that overflows soaks the fascia behind it. A corner board near a deck or the soil wicks moisture up from below. A flat sill keeps a puddle instead of shedding it. In February an ice dam sends meltwater under the shingles and behind the fascia and soffit, and the stain appears in spring.",
+  "Peeling paint in a straight line under the gutter, soffit panels that bow, and a soft spot that a screwdriver sinks into all mean the trim has outlived its paint."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house calls for it",
+ "material": [
+  "Cellular PVC goes where water sits: fascia, rakes, the foot of a corner board, window sills. It will not rot and it takes paint. Wood stays where the profile or the age of the house depends on it, primed on every face before it goes up. Sills are pitched away from the wall and soffit vents are sized to the attic. A shape nobody sells is cut on site."
+ ],
+ "permitHeading": "Permits and lead paint",
+ "permit": "Replacing like with like on trim is usually an ordinary repair, and the town building department decides whether a permit applies. Old trim on a house built before 1978 is likely to carry lead paint; ask us in writing how it will be contained and cleaned up, since the federal rule covers work that disturbs it.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 30 miles northeast of Franklin, a Palladian window needed a curved casing. We templated the arch on site and cut it in PVC, and it went up with the new siding."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace just the fascia and leave the siding?",
+   "a": "Yes. Fascia, soffit and rake boards are separate from the siding, though we often work on the gutter line at the same time."
+  },
+  {
+   "q": "Is PVC trim worth it over wood?",
+   "a": "In wet spots, yes. Wood is fine where it can dry, and it stays correct on some period profiles."
+  },
+  {
+   "q": "How do I know trim is rotted rather than just peeling?",
+   "a": "Push a screwdriver tip into it. If it sinks or crumbles, the board is rotted."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS climate normals 1991-2020; 780 CMR 10th ed. Table 301.2(2); EPA RRP rule; our project records."
+}

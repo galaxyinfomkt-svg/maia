@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "ayer",
+ "meta": "Cedar shingle siding in Ayer, MA: hand-coursed new walls, repairs and woven-in shingles for Craftsman and Queen Anne houses. Free written estimate.",
+ "answer": "Maia Construction lays cedar shingles on Ayer walls, new and old, and weaves single shingles into a worn wall when only part has failed. Every job uses stainless nails and a backing that lets the wall dry. The estimate is free.",
+ "housesHeading": "Craftsman gables and Queen Anne towers",
+ "houses": [
+  "Shingle in Ayer lives on particular styles. The Historical Commission's list records 13 Craftsman buildings and 9 in the Queen Anne style, and both lean on cedar for texture: a bungalow gable in shingle above clapboard, a corner tower wrapped end to end. The Census dates 21% of Ayer's homes to before 1940.",
+  "Shingle walls tend to fail locally. A shingle splits below a downspout, curls on the sunny side or rots at the lowest course, and because each one is laid on its own the repair can be local as well: single shingles woven into the course, with the remainder left alone.",
+  "At 35 miles from the coast and 236 feet above sea level, Ayer's cedar is aged by sun and frost, not salt. A new shingle looks pale next to an old one for a season or two, then darkens from honey toward silver-grey. Pre-finishing starts it closer to the old colour."
+ ],
+ "materialHeading": "Fastening and backing",
+ "material": [
+  "Each course is staggered by hand, no joint closer than an inch and a half to the one under it. Two stainless or hot-dipped nails hold each shingle, because plain steel rusts and bleeds black. Behind them, a rainscreen or breathable underlayment lets the backs dry after rain, and the lowest course is held clear of the ground. We settle red or white cedar with you before ordering."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Ayer's building department decides whether a re-shingled wall needs a permit; small repairs can be exempt. The Fort Devens local historic district is the one place where a commission certificate may be required first for a change visible from the street.",
+ "nearbyHeading": "Cedar nearby",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The closest cedar wall we have photographed is on a gambrel-roofed addition in Reading, 25 miles east of Ayer: hand-coursed western red cedar, white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can I replace only the bad shingles?",
+   "a": "Often. Singles can be woven in, and they stand out as paler until they weather."
+  },
+  {
+   "q": "Why stainless?",
+   "a": "Plain steel rusts and streaks the cedar black."
+  },
+  {
+   "q": "Why must the wall breathe?",
+   "a": "A layer behind lets each shingle's back dry, which is how a cedar wall lasts."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; our project records."
+}

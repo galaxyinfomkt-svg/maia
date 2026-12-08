@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "dover",
+ "meta": "Fiber-cement siding in Dover, MA: HardiePlank on detached houses, gapped and flashed for a 120 mph design wind. Written estimate, HIC #204634.",
+ "answer": "Fiber-cement siding gives a Dover house the look of painted wood and does not rot. Maia Construction installs HardiePlank to the maker's instructions, with flashing at the joints and the board held clear of roofs and soil. The estimate is written and free.",
+ "housesHeading": "Freestanding houses, 120 mph",
+ "houses": [
+  "Of Dover's 1,998 homes, 1,914 are detached. A house that stands alone takes wind on every face, and the state code assigns the town a design wind speed of 120 mph. Nailing then has to follow the spacing and pattern the maker specifies for that wind, and we check it against the figure rather than leaving it to habit.",
+  "Fiber cement is stiff, so it exposes what the wall is doing underneath. Every hollow in the framing throws a shadow in raking light, and the boards will not flex to hide it. We sight along the wall before starting and correct low spots first. This is the main reason the preparation takes longer than it would for vinyl.",
+  "Boards are heavy and are cut with dust control, away from the house and with a tool built for the job. Each cut edge is sealed."
+ ],
+ "materialHeading": "Joints, clearances and finish",
+ "material": [
+  "Moisture is the enemy, so boards end well above roofs, decks and soil. Behind each butt joint goes flashing and the joint keeps a narrow gap. Where the profile allows, boards are blind-nailed through the top edge. ColorPlus arrives pre-colored; primed boards take paint after they are up. Maker coverage depends on installing to spec, so ask for the written terms."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Expect a building permit for a whole-wall change. We submit it, and Dover's building department decides what applies.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Fifteen miles northwest of Dover, in Marlborough, we put HardiePlank on a new carriage house. That is a new building, so the photographs show the finished boards but not a tear-off."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement fireproof?",
+   "a": "It does not burn, but a wall is more than its cladding. Ask your insurer how it rates the whole assembly."
+  },
+  {
+   "q": "Can it go over my old siding?",
+   "a": "No. The old siding comes off so the wall can be checked and flattened."
+  },
+  {
+   "q": "Does it need special care near the ground?",
+   "a": "Yes. The lower edge is held clear of soil, decks and roofs, and cut edges are sealed."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-24 (B25024); our project records."
+}

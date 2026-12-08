@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "lunenburg",
+ "meta": "Fiber-cement siding in Lunenburg, MA: HardiePlank boards for newer houses, with clearances, joints and paint done to spec. Free written estimate.",
+ "answer": "Maia Construction hangs fiber-cement boards on Lunenburg houses, among them James Hardie's HardiePlank. Cutting is done with dust control, and the work is detailed for clearance above roofs and soil and for flashing behind each joint. Estimates are written, and free.",
+ "housesHeading": "Newer houses, flatter walls",
+ "houses": [
+  "The Census dates 14% of Lunenburg's homes to the 2010s and 11% to the 2000s. Walls built in those decades tend to be flat and plumb, which suits a rigid board, since low raking sun shows any dip in the wall behind it. We sight each wall before hanging and pack out the low spots.",
+  "An older frame is a harder fit. Boards weigh more than vinyl, so they need sound sheathing to nail into, and the corners of a century-old house are seldom plumb. If a wall needs preparation first, the estimate says so.",
+  "The board neither rots nor burns, which suits a wall near a grill or a woodpile."
+ ],
+ "materialHeading": "Primed or factory-finished boards",
+ "material": [
+  "You can buy the board primed and paint it after it is up, or with a factory colour such as ColorPlus. The factory coat arrives on the board, so only cut ends need sealing and touching up on site. Painting after hanging allows any colour but takes extra coats. In both cases nails are hidden where the profile permits, and the maker's spacing and ground clearances are followed, since its warranty depends on them."
+ ],
+ "permitHeading": "Permit and lead rules for newer walls",
+ "permit": "Re-siding takes a building permit, which we file with the town. Federal lead-safe rules cover painted surfaces on houses built before 1978, so a house from the 2000s or 2010s sits outside them. An older wall brings the question up, and we answer it in writing.",
+ "nearbyHeading": "HardiePlank we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The nearest fiber-cement job with photographs is a new carriage house in Marlborough, 19 miles southeast, in HardiePlank. It shows the board on an outbuilding, and says nothing about a house wall."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Primed ones do, once they are up. A factory finish needs only touching up where a board was cut."
+  },
+  {
+   "q": "Is it heavier than vinyl?",
+   "a": "Yes, clearly. A sound, flat wall behind it is a requirement."
+  },
+  {
+   "q": "Why does the installer matter for the warranty?",
+   "a": "Its coverage depends on installation to the maker's instructions: clearances, joint flashing and nailing. Those are the instructions we follow."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); James Hardie product evidence from our Marlborough project; EPA RRP rule; our project records."
+}

@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "natick",
+ "meta": "Siding repair in Natick, MA: panels cracked by cold, leaks that travel, discontinued profiles, and the photos an insurance claim asks for.",
+ "answer": "Maia Construction repairs damaged siding in Natick without re-siding the house. A cracked panel, a hanging run, a corner the wind lifted, a ceiling stain that leads back to a flashing fault: we find the cause first and quote the repair in writing.",
+ "housesHeading": "What a Natick winter does to a wall",
+ "houses": [
+  "NOAA's records for the centre of Natick show 135 frost nights in a typical year, 25 days that never climb above freezing, and about 4 nights at or below zero. Vinyl turns stiff in that cold. A ladder foot, a snow shovel or a falling chunk of ice can crack a panel that would have flexed in July.",
+  "Frost cycles also widen small openings. Water gets into a gap at a window head, freezes and levers it wider. The wet patch indoors is seldom below the hole outside, and a stain on a ceiling often comes from flashing some feet away. We trace the water before we swap anything.",
+  "A panel that rattles or hangs open has usually come unlocked from the course above, or its nail hem has torn. If the hem is whole it can be re-locked. If it has torn, the panel is replaced."
+ ],
+ "materialHeading": "Matching a wall that has aged",
+ "material": [
+  "Sun-faded siding never matches new stock. Where a repair would show, we take panels from a wall nobody sees, such as the back elevation, and fit the new ones there instead. Older vinyl may be a discontinued profile, in which case we say so and show the nearest current one. If the rot has gone too far, we tell you replacement is the better spend."
+ ],
+ "permitHeading": "Exemptions, paint and insurance",
+ "permit": "A small, ordinary repair can fall outside the building permit rules, and the town's building department decides whether yours does. Disturbing painted trim on a house built before 1978 raises the lead-safe question, so ask for the answer in writing. For storm or impact damage we photograph the wall before, during and after, which is the record an insurer asks for.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "One panel cracked. Can you change just that one?",
+   "a": "Yes, when it can be unlocked without breaking its neighbours. The new panel may look a shade brighter than the sun-faded wall."
+  },
+  {
+   "q": "There is a stain indoors but the siding looks sound.",
+   "a": "Water probably found a way in at flashing or caulk. We open the wall around the stain, find the entry point and fix cause and cladding together."
+  },
+  {
+   "q": "Repair or replace?",
+   "a": "We price the repair and say plainly if the wall around it is in the same shape. The whole-house case is on our replacement page."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages; EPA RRP rule 40 CFR 745; our project records."
+}

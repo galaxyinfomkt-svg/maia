@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "harvard",
+ "meta": "Cedar shingle siding in Harvard, MA: old Colonial and Georgian walls, new coursing, patch repairs, bare or pre-finished cedar. Written estimate.",
+ "answer": "Maia Construction puts up and repairs cedar shingle walls in Harvard, courses laid by hand with stainless or hot-dipped nails. A patch can be woven into an old wall without stripping what is sound.",
+ "housesHeading": "Old houses, shingles older still",
+ "houses": [
+  "The state inventory records 49 buildings in Harvard dated before 1800, and the oldest goes back to 1668. It also lists 15 Colonial and 13 Georgian buildings. On a house of that age, a cedar wall is judged by how it is coursed, how much of each shingle shows and how the corners are turned.",
+  "New work follows a few fixed habits. Seams in one course land well away from seams in the course under it, an inch and a half at the least, and two stainless or hot-dipped nails hold every shingle. Plain steel would rust and streak. A rainscreen or breathable underlayment goes behind, giving the backs a way to dry, and the bottom course is kept off the ground.",
+  "A single worn area does not mean redoing the whole wall. The failed shingles are pulled and fresh ones woven into the courses. Expect the new cedar to look pale beside its neighbors until weather has worked on it."
+ ],
+ "materialHeading": "Red or white, bare or finished",
+ "material": [
+  "Both red cedar and white cedar are used, bare or pre-finished. Bare wood passes from honey to silver-grey as it ages. If you want a steady color from the start, a finished shingle is the nearer choice, and we hold samples against your existing wall before you commit."
+ ],
+ "permitHeading": "Contract and deposit",
+ "permit": "The deposit on a Massachusetts home-improvement contract cannot exceed one-third of the price, or the cost of special-order materials where that is higher. Your contract spells out the payment schedule. We arrange any permit the town requires.",
+ "nearbyHeading": "A cedar wall we have built",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar photographs are from Reading, 24 miles east: western red cedar shingles coursed by hand on a gambrel-roofed addition, with new white trim and corner boards. It is a modern addition, not a period wall."
+ },
+ "faqs": [
+  {
+   "q": "Will the patch stand out?",
+   "a": "At first, yes. New cedar reads lighter until the weather has had a season or two."
+  },
+  {
+   "q": "Can shingles go over old clapboard?",
+   "a": "Not as a shortcut. We open the wall and look at what is there before deciding."
+  },
+  {
+   "q": "Must the cedar be stained?",
+   "a": "That is a choice of color. Bare shingles weather to silver-grey on their own."
+  }
+ ],
+ "sources": "MACRIS inventory via MassGIS; M.G.L. c. 142A; our service notes and project records."
+}

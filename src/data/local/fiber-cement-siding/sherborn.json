@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "sherborn",
+ "meta": "Fiber-cement siding in Sherborn, MA: HardiePlank hung clear of roofs and soil, flashed at every joint. Written estimate, HIC #204634.",
+ "answer": "Fiber-cement boards, James Hardie's HardiePlank among them, are installed on Sherborn houses with clearance above roofs, decks and soil and flashing at each butt joint. The surface passes for painted wood, never rots and will not burn. Your estimate comes on paper and costs nothing.",
+ "housesHeading": "A board for a wall that has to read as wood",
+ "houses": [
+  "Median home value in Sherborn is $1,026,800 by the Census estimate. Houses at that level often get judged on finish, and a painted board with a crisp shadow line at every course holds up to close viewing.",
+  "A board this stiff cannot hide a wavy wall, because in low sun every dip shows. Sherborn's housing runs from buildings dated before 1800 to postwar ones, and on an old wall that has sagged we check flatness first and shim where it is low.",
+  "The state building code sets a design wind speed of 120 mph for Sherborn. Fastening follows the maker's pattern, with nails hidden where the profile permits, because the manufacturer's warranty assumes the job was done to spec."
+ ],
+ "materialHeading": "Factory coat or primer",
+ "material": [
+  "Two finishes are available: ColorPlus from the factory, or a primed board painted after it is hung. The factory coat needs touch-up only at cuts, while primed board takes its paint on the wall. Wherever a board is cut, the raw edge is sealed. Water that enters at a butt joint has to be stopped behind it, so flashing sits there, and the lowest boards stay up off the ground."
+ ],
+ "permitHeading": "Permit, dust and old paint",
+ "permit": "A full re-siding calls for a permit from Sherborn's building department, which decides the details, and we file as the contractor. Sawing fiber cement makes dust, so we cut with controls in place. Where the house predates 1978, painted surfaces we disturb fall under the federal lead-safe rules, so ask us in writing how that is handled.",
+ "nearbyHeading": "Fiber cement we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Marlborough, 12 miles away, holds our HardiePlank photographs, taken on a new carriage house. That is an outbuilding, so it is neither a Sherborn address nor an older main house."
+ },
+ "faqs": [
+  {
+   "q": "Do the boards come painted?",
+   "a": "ColorPlus boards do. Primed ones are painted after they are up."
+  },
+  {
+   "q": "What happens if my wall is wavy?",
+   "a": "Stiff board follows whatever is under it, so we check the wall for flatness and shim the low spots before hanging."
+  },
+  {
+   "q": "How close to the ground can the boards go?",
+   "a": "They stay off it, and off roofs and decks too, so water cannot stand against an edge."
+  }
+ ],
+ "sources": "US Census ACS 2020-24; 780 CMR Table 301.2(2); EPA RRP rule; our project records."
+}

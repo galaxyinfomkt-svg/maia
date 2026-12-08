@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "medfield",
+ "meta": "Cedar shingle siding in Medfield, MA: hand-coursed new walls, repairs and woven-in shingles for Queen Anne and Victorian houses. Free written estimate.",
+ "answer": "Maia Construction lays cedar shingle walls in Medfield, from a new addition to a single gable, and repairs old ones by weaving new shingles into the course. The nails are stainless and the wall behind is built to dry out. Estimates are free.",
+ "housesHeading": "Shingles on the older houses",
+ "houses": [
+  "Cedar shingles belong to the older end of Medfield's housing. The Census dates 13% of the town's homes to before 1940, and the Massachusetts Historical Commission's list records 44 Queen Anne buildings and 15 Victorian Eclectic ones. Those styles use shingle as ornament: bands of fish-scale, staggered courses on a gable, a flared skirt above the foundation, a tower sheathed all the way round.",
+  "When a wall like that fails, it fails in patches. Shingles split where a downspout empties on them, curl on the south side and rot along the bottom course near the grade. Because shingles go up one at a time, a patch can be mended by weaving single shingles into the course, and the rest of the wall stays as it is.",
+  "Medfield is about 20 miles from the coast, so these walls weather from sun and frost and not from salt spray. New cedar looks lighter than the weathered wall around it for a season or two, then slides from honey toward silver-grey. Where matching matters, new shingles can be pre-finished, or left to age."
+ ],
+ "materialHeading": "How a cedar wall is built",
+ "material": [
+  "Courses go on by hand, each staggered so that no seam lies within an inch and a half of the seam below. Two nails hold every shingle, stainless or hot-dip galvanized, since ordinary steel rusts and bleeds black down the face. A rainscreen or breathable underlayment sits behind, so the backs dry after rain, and the first course is kept up off the grade. Red or white cedar, natural or pre-finished, is decided with you before the order goes in."
+ ],
+ "permitHeading": "Permit and historic review",
+ "permit": "Whether a cedar re-siding needs a building permit is for Medfield's building department to decide, and a small repair can be exempt. If the house stands in a local historic district, an exterior change seen from a public way can need the commission's certificate first. A National Register listing on its own does not limit what a private owner does with private money.",
+ "nearbyHeading": "Cedar work you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "In Reading, 25 miles northeast of Medfield, a gambrel-roofed addition wears western red cedar shingles coursed by hand, finished with white trim and corner boards. It is the closest cedar wall we have photographed."
+ },
+ "faqs": [
+  {"q": "Can a few damaged shingles be swapped out?", "a": "Often yes. Single shingles can be woven into the wall, and they will read lighter than their neighbours for a season or two."},
+  {"q": "Why stainless fasteners?", "a": "Ordinary steel nails rust and streak the cedar black. Stainless or galvanized ones do not."},
+  {"q": "Will new cedar look like the old?", "a": "Not at first. It starts pale and weathers toward silver-grey, or it can be pre-finished to begin closer."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); Massachusetts Historical Commission inventory (MACRIS); National Park Service, National Register FAQ; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "stow",
+ "meta": "Exterior trim in Stow, MA: fascia, soffit, corner boards and sills rebuilt where snow and ice push water in. Free written estimate.",
+ "answer": "Rot at the roof edge, a soft corner board, a stained soffit: these are the exterior trim jobs we take on in Stow, along with casings and porches. New material is cellular PVC where water collects and wood where the house calls for it. The estimate is free and in writing.",
+ "housesHeading": "Snow weight at the roof edge",
+ "houses": [
+  "Stow's ground snow load under the state code is 50 psf, with 35 psf for flat roofs. After every storm that weight turns to meltwater, and the roof edge, with its fascia and soffit, takes the first of it.",
+  "Ice dams force water behind the fascia and up into the soffit. Three spots rot first: the board behind a gutter, the bottom of a corner board and a sill where water sits. Paint lifting along a gutter line, or a soffit with brown stains, says the water has been in for a while.",
+  "Longevity comes from detail. Sills are pitched so water runs off them, soffit vents are sized to the attic so household moisture can leave, and a profile that no one stocks is cut on site to match."
+ ],
+ "materialHeading": "Where PVC goes and where wood stays",
+ "material": [
+  "Cellular PVC is used wherever water lingers: fascia, sills and the bottoms of corner boards. Wood is kept for profiles that show and for older casings. PVC takes paint, though it is white throughout. Wrapped or painted-over trim is opened up before a price is given, since cost follows the depth of the rot."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Swapping boards for the same boards is usually ordinary repair, and the question of a permit goes to Stow's building department. The state data we use shows no local historic district in Stow, so no commission review should apply, which the department can confirm. Homes built before 1978 fall under the EPA's lead-safe renovation rule when painted trim is scraped or removed.",
+ "nearbyHeading": "A custom trim piece",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Woburn, 18 miles east of Stow, a Palladian window needed a curved PVC casing that no supplier stocks, so it was cut on site to fit the arch. That is the closest custom trim we have photographed, and not a Stow address."
+ },
+ "faqs": [
+  {
+   "q": "How do I know water is getting behind my fascia?",
+   "a": "A soft board under the gutter or paint lifting along its line are the signs."
+  },
+  {
+   "q": "Can wrapped trim be inspected?",
+   "a": "Only by opening it, which is why we do that before pricing."
+  },
+  {
+   "q": "Does PVC trim need paint?",
+   "a": "Only if you want a colour other than white."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); EPA RRP rule; our project records."
+}

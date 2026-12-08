@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "natick",
+ "meta": "Clapboard siding in Natick, MA: choosing wood, fiber-cement lap or vinyl, matching exposure, and the corner boards of Greek and Colonial Revival houses.",
+ "answer": "Maia Construction puts up and restores clapboard in Natick. Clapboard names a profile, so the choice is between primed wood, fiber-cement lap and vinyl, then fitting it to the corner boards and window heads of your particular house.",
+ "housesHeading": "Houses laid out for clapboard",
+ "houses": [
+  "Natick's historic inventory dates 29 properties to before 1800, the oldest to 1700, and records 61 Greek Revival and 51 Colonial Revival houses. Those styles depend on narrow boards at a steady reveal, ending against corner boards and casings. Change the reveal and the whole front looks off.",
+  "On a repair or an addition we copy the exposure already on the wall rather than rounding to a standard one. Then the courses are set out so they land evenly at window heads, since an uneven line at a window shows from the street.",
+  "The trim gets fixed before anything covers it. Aluminium wrap on old corner boards and casings tends to conceal rot, and new boards over it only conceal it longer."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Primed pine or cedar is the traditional choice and the only one that reproduces the thin old profiles. Each board is primed on its back as well. Fiber-cement lap holds paint longer and does not rot. Vinyl clapboard asks the least upkeep and has a thicker, more even line. Tell us how original the house is and we will match the choice to it."
+ ],
+ "permitHeading": "Register or district: a difference",
+ "permit": "Being on the National Register does not, by itself, limit what an owner does with private money. A local historic district does, and a visible change of siding material there can need the commission's certificate. The building permit is ours to file as contractor.",
+ "nearbyHeading": "The nearest listed job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The closest job tagged for this profile is in Woburn, 17 miles northeast: new vinyl siding, windows and curved PVC trim on a ranch. It shows lapped siding and trim detail, but not wood clapboard."
+ },
+ "faqs": [
+  {
+   "q": "Can new boards match the old reveal?",
+   "a": "Yes. We measure the courses on the wall, match them on a repair and lay the rest evenly."
+  },
+  {
+   "q": "Should the aluminium wrap on my trim come off?",
+   "a": "We recommend it. We open it, repair the wood beneath and then decide the finish."
+  },
+  {
+   "q": "Is fiber cement a form of clapboard?",
+   "a": "It can be. The lap board has the clapboard shape, and the board itself is covered on its own page."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; M.G.L. c. 40C; our project records."
+}

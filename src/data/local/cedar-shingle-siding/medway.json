@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "medway",
+ "meta": "Cedar shingle siding in Medway, MA: new shingle walls, repairs and weaving on Federal and Greek Revival houses, hand-coursed with stainless nails.",
+ "answer": "Cedar shingle walls in Medway are laid by hand, one course at a time, or repaired by weaving single shingles into the old wall. Fasteners are stainless or hot-dipped, and the backs are left room to dry.",
+ "housesHeading": "Shingle over old frames",
+ "houses": [
+  "Medway's inventory dates 32 buildings to before 1800, the oldest to 1730, and lists 44 Federal houses. Walls of that age may have carried wood shingle at some point, and the ones that still do show it in the usual ways: bare patches on the weather side, courses lifting where fasteners corroded, and dark staining under the eaves.",
+  "Replacement does not need to strip a wall. A shingle can be removed and a new one worked in beneath the course above, so a repair stays a repair. A wall that has lost most of its courses is a different case, and we say so when we see it.",
+  "New cedar is lighter than weathered cedar. Expect a season or two before it settles toward grey, and put patches on the walls seen least."
+ ],
+ "materialHeading": "Species and finish",
+ "material": [
+  "Red and white cedar both serve, left to weather or sold pre-finished. Each course must cover the joints below it by a good margin, the first course stays above grade, and a breathable layer behind the shingles lets moisture out. Medway has 50 inches of precipitation a year and sits 25 miles from the coast, so a wall that can dry matters more than one that merely looks right on day one. Setting the shingles tight to a flat wall with no gap behind them is the shortcut to avoid."
+ ],
+ "permitHeading": "Permit and lead",
+ "permit": "Recladding a wall generally means a building permit through the town's building department. Medway has no local historic district, so no commission certificate is needed for a change of siding. Before 1978, painted trim around a shingle wall falls under federal lead-safe rules when disturbed.",
+ "nearbyHeading": "Cedar we have laid",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The nearest cedar job we photographed is in Reading, 30 miles northeast of Medway: hand-coursed western red cedar on a gambrel-roofed addition, with white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Do I need to restore the entire wall?",
+   "a": "No. Weak courses can be reworked while sound ones stay."
+  },
+  {
+   "q": "Why stainless nails?",
+   "a": "Plain steel rusts and leaves streaks down the wall."
+  },
+  {
+   "q": "Should cedar be sealed?",
+   "a": "Optional. Bare cedar weathers on its own, and a finish is a matter of taste."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission (MACRIS) via MassGIS; NOAA RCC-ACIS normals; our project records."
+}

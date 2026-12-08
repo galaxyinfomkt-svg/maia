@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "shirley",
+ "meta": "Siding repair in Shirley, MA: loose, cracked or stained walls, storm damage and honest matching. We find the cause before we replace a panel.",
+ "answer": "Maia Construction repairs siding on Shirley homes, whether the trouble is a loose panel, a crack, a hole, a stain or storm damage. We trace the water before replacing anything, and matching panels come from a wall nobody sees.",
+ "housesHeading": "What a Shirley winter does to a wall",
+ "houses": [
+  "Averaged over a year, the town centre has 136 frost nights, within a normal range of 114 to 159, and 5 nights at or below zero Fahrenheit. Cold vinyl is brittle. A pebble thrown by a mower or the foot of a ladder can crack a panel that would simply flex in July.",
+  "Each symptom points somewhere. A panel that rattles, or lifts along its lower edge, has probably lost its lock or been nailed too hard. A crack across the face is an impact. A stain on an inside ceiling or wall often comes from flashing that failed several feet away, so we follow the water back before cutting.",
+  "Where a roof runs into a wall without kick-out flashing, a new panel hides the leak for one season. The water path gets fixed first."
+ ],
+ "materialHeading": "Matching new to old",
+ "material": [
+  "Sun-faded siding never matches new stock. We lift matching panels from an elevation nobody sees, such as the back wall or behind a porch, and the new ones go there instead. Where an older profile has been discontinued, you see the closest available held against the wall before we order. When rot has spread too far to patch, the honest advice is replacement, and we give it."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "A small ordinary repair can be exempt from a building permit, and Shirley's building department is the one to say so. We ask before starting on more than a few panels. After a storm, we photograph the wall at each stage, which gives your insurer a record.",
+ "nearbyHeading": "Nearest vinyl work",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have no photographed repair near Shirley. The nearest vinyl work is in Framingham, 22 miles southeast: a whole-house replacement on a Cape, which shows finished vinyl walls and not a repair."
+ },
+ "faqs": [
+  {
+   "q": "Is one cracked panel worth a visit?",
+   "a": "Yes, if a matching panel can be found. On older vinyl the profile is checked first."
+  },
+  {
+   "q": "A stain has appeared inside, below a wall. Is the siding to blame?",
+   "a": "Possibly, though flashing at a window or a roofline is the likelier source. We follow the water outward from the stain."
+  },
+  {
+   "q": "Will the new panel match?",
+   "a": "Not exactly, because the old ones have faded. That is the reason for borrowing from a hidden wall."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS climate normals, 1991-2020; our project records."
+}

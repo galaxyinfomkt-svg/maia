@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "boxborough",
+ "meta": "Entry doors, patio sliders and storm doors in Boxborough, MA: houses and condominium entries, flashed sills and correct thresholds.",
+ "answer": "Maia Construction handles front and back entries in Boxborough: new entry doors, patio sliders, French doors and storm doors. The opening is examined before the new unit is set, since a bad sill, a settled frame or a wrong threshold causes most of the trouble.",
+ "housesHeading": "Houses, condominiums and who decides",
+ "houses": [
+  "The Census says owners live in 73% of Boxborough's homes, and 807 of the town's 2,353 homes sit in buildings of five or more units, with another 115 attached. A door on a detached house is its owner's call. A door at a condominium entry may need the association's nod on style and colour, so ask before you order.",
+  "NOAA records 5 nights a year at or below zero degrees Fahrenheit. On such a night a threshold at the wrong height, or no pan under the sill, turns into a cold draft, water on the floor or a sweep stuck to the sill.",
+  "A door that rubs the jamb is usually telling you the frame has moved. We square it up, set the new unit, anchor it into the studs and use long screws on the hinge side. A slider needs a flashed, level sill under its track."
+ ],
+ "materialHeading": "Fiberglass, steel, slider or storm",
+ "material": [
+  "Fiberglass is the pick where you want a door that keeps its shape, resists dents and never rusts; insulated steel suits an entry under a porch roof. Sliding and French doors have tracks and wide thresholds of their own, and a storm door is an extra layer outside the entry. One customer review names a ProVia storm door, and our slider photos show Pella. Exposure, use and budget settle which one fits."
+ ],
+ "permitHeading": "Permit and security",
+ "permit": "Whether a door swap needs a permit is up to the town's building department, and we file when one is needed. An opening is never left unsecured overnight.",
+ "nearbyHeading": "Doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door job in Norfolk is 27 miles south of Boxborough. Two doors went in on that job: a patio slider, and a fiberglass front door with sidelights, insulated and cased out on the inside."
+ },
+ "faqs": [
+  {
+   "q": "Why does my door stick?",
+   "a": "Often the frame has shifted, or the threshold sits at the wrong height. The opening is the culprit, not the door."
+  },
+  {
+   "q": "Do you handle storm doors?",
+   "a": "Yes. Storm doors, entry doors and both slider and French patio doors are all part of the work."
+  },
+  {
+   "q": "Can a condominium door be changed?",
+   "a": "Ask the association first, since it may control the style and colour."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); NOAA RCC-ACIS 1991-2020; reviews and project records."
+}

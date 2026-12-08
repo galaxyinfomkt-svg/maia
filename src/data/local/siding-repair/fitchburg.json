@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "fitchburg",
+ "meta": "Siding repair in Fitchburg, MA: cracks from cold, loose panels, leaks and storm damage, with matching panels taken from the hidden side of the house.",
+ "answer": "Maia Construction repairs Fitchburg siding that has cracked, loosened or let water in. The cause comes first, replacement panels come from a wall nobody sees, and we say so when the wall is past patching.",
+ "housesHeading": "What a cold year does to a wall",
+ "houses": [
+  "Fitchburg averages 140 frost nights a year, with 120 to 163 across the town, and six nights at or below zero. Cold makes older vinyl brittle. A panel that bent easily when new can crack from a snowball or a ladder tap in January, and a loose one chatters in the wind until its fastener lets go.",
+  "A stain on an inside wall is not always the siding's fault. Water can enter at a flashing a few feet away and travel before it shows. We trace the entry before touching a panel, because a new panel over an old leak brings the stain back.",
+  "Matching is the hard part of a small fix. Sun-faded siding will not match fresh stock, so panels are lifted from a hidden elevation such as the back wall and the new ones go there. Older vinyl may be a discontinued profile, in which case no patch will disappear."
+ ],
+ "materialHeading": "Patch, borrow or replace",
+ "material": [
+  "There are three outcomes. When the damage is local and a match exists, we patch. When the profile is gone, we borrow from the hidden side. When decay has gone deep, we tell you plainly and quote a replacement, since money spent patching a failing wall is wasted. After storm damage, we take photographs you can hand to your insurer."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Small ordinary repairs can be exempt from a building permit, and the town's building department makes that call. A job larger than a patch gets a permit filed by us.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "One panel cracked this winter. Can it be swapped alone?",
+   "a": "Usually, if the profile is still made. If it is not, we use a panel from a wall that does not show."
+  },
+  {
+   "q": "There is a brown mark on my ceiling under an outside wall. Is it the siding?",
+   "a": "Possibly the flashing near it. We look for the entry point before we replace anything."
+  },
+  {
+   "q": "Will you help with the paperwork after a storm?",
+   "a": "We photograph the damage for you to send to the insurer."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM, 1991-2020 averages; our service notes."
+}

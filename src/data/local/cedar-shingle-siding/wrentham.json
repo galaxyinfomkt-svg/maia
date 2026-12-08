@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "wrentham",
+ "meta": "Cedar shingle siding in Wrentham, MA: new walls, patching a worn shingle wall, and what bare cedar does on a lot 24 miles from the coast.",
+ "answer": "Maia Construction builds and mends cedar shingle walls in Wrentham, from a whole gable to a handful of replaced shingles in an existing wall. The work is laid by hand, course by course, and the wall is built so the wood can dry.",
+ "housesHeading": "Cedar inland, not on the shore",
+ "houses": [
+  "Wrentham is 24 miles from the coast and its centre stands 247 feet above sea level, so shingles here face inland weather: snow, rain and sun rather than salt. Bare cedar goes from a honey tone to silver-grey over the years, and the faces that catch the most sun turn first.",
+  "The state inventory records 25 Craftsman buildings in town. Houses in that style often put shingles on the upper storey or gable, though that is a tendency of the style and not a count of shingled walls in Wrentham. Where a shingled gable sits over a lap-sided wall, the line between them is a joint we plan before the first course, with a flashed trim board so water cannot run in behind.",
+  "A worn wall rarely needs recladding in full. Split or curled shingles can be cut out and single new ones slid into place. New wood is paler than its neighbours and stands out for a season or two."
+ ],
+ "materialHeading": "Red or white cedar and the fasteners",
+ "material": [
+  "Either red or white cedar can be used, left raw or bought finished. Stainless or hot-dipped fasteners are the only kind we use, two per shingle, because bare steel corrodes and stains the wood below it. Each shingle's joint is staggered clear of the one underneath, the starter course sits above the ground, and a rainscreen layer gives the back of the wall air."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "A wall of new shingles is generally a permitted job, and the town's building department decides whether a smaller patch needs one. Painted or stained old shingles on a house built before 1978 fall under the federal lead-safe rule when the finish is disturbed, so get the handling plan in writing before work starts.",
+ "nearbyHeading": "Our nearest cedar job",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "We have not photographed cedar in Wrentham. The closest cedar job we have pictures of is in Reading, 34 miles north: shingles laid by hand on a new addition under a gambrel roof, finished with fresh white corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Will the patch be visible?",
+   "a": "For a while, yes. Fresh cedar is paler than the wall around it, and the difference fades as it weathers."
+  },
+  {
+   "q": "Does cedar have to be stained?",
+   "a": "No. Left alone it turns grey. Finished shingles keep a steady colour for longer."
+  },
+  {
+   "q": "Why do you insist on stainless fasteners?",
+   "a": "Ordinary steel rusts and bleeds dark streaks down the face of the shingle below."
+  }
+ ],
+ "sources": "MassGIS and Massachusetts Historical Commission inventory (MACRIS); EPA RRP rule; our project records."
+}

@@ -1,0 +1,39 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "boxborough",
+ "meta": "Fiber-cement siding in Boxborough, MA: HardiePlank on detached houses, wall flatness, clearances, joints and paint. Free written estimate.",
+ "answer": "HardiePlank fiber-cement siding goes up on Boxborough houses through Maia Construction. The wall is checked for flatness first, boards stay clear of roofs, decks and the ground, and every butt joint is flashed. The estimate is written and free.",
+ "housesHeading": "A durable board for detached homes",
+ "houses": [
+  "Boxborough's median home value is $706,900, and 59% of its homes are single-family. Houses at that value tend to be clad for the long haul, and fiber cement is made for it: it looks like painted wood and neither rots nor burns.",
+  "Weight is the first difference from vinyl, and the second is honesty: low sun across the wall shows each dip. We sight the plane of the wall before the first board and pack out any low place. A wavy wall is forgiven by flexible panels and displayed by a rigid one.",
+  "Boards stop short of roof edges, decks and the soil. Butt joints are gapped and flashed behind. Cut edges are sealed, and nails go where the next board hides them if the profile allows.",
+  "Dust is the other discipline. Cutting fiber cement throws fine dust, so saws run with dust control and cuts are made away from the house, the yard and your neighbours."
+ ],
+ "materialHeading": "Coloured at the factory or primed",
+ "material": [
+  "The boards ship factory-finished in the ColorPlus line or primed for paint on site. Buying the colour at the factory saves a painting step, while a primed board keeps the colour decision open. The manufacturer's warranty depends on installing to its instructions, and your written scope explains how we do that."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "A building permit generally applies when siding is replaced, and we file it. On a house older than 1978, federal lead-safe rules cover whatever painted surface we disturb.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "No Boxborough fiber-cement job is photographed yet. In Marlborough, 10 miles south, we put HardiePlank on a new carriage house, which shows the board but not an old-wall tear-off."
+ },
+ "faqs": [
+  {
+   "q": "How is it different from vinyl?",
+   "a": "Heavier, rot-proof and fireproof, and paintable, but it asks for a flatter wall."
+  },
+  {
+   "q": "Does it need painting?",
+   "a": "A primed board does. A factory-coloured one starts finished."
+  },
+  {
+   "q": "Why check the wall first?",
+   "a": "A stiff board bridges a hollow instead of following it, and low sun picks it out."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25077); James Hardie project record; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "natick",
+ "meta": "Vinyl siding in Natick, MA: how panels meet the brick base of a split-level, wind and thermal movement, foam-backed or standard. HIC #204634.",
+ "answer": "Maia Construction hangs vinyl on Natick houses, driving out from the Charlton shop along I-90 and Route 20, 39 road miles and about 54 minutes without traffic. The panels sit on a drainable wrap with flashing at each opening, and the written estimate is free.",
+ "housesHeading": "A 1968 house and the line where vinyl stops",
+ "houses": [
+  "The Census puts the typical Natick home at 1968, the years of split-levels and raised ranches. Many of those houses wear masonry low on the wall and siding above. How the siding ends at the top of that brick decides whether the job looks finished. The panels want a receiving channel and flashing there, and a bead of caulk will not do the same work.",
+  "Vinyl expands and shrinks with the weather, roughly a quarter inch in length from a January night to a July afternoon. For that reason it is hung on nails left slightly proud so the panel can slide. Drive the nail home and the panel has nowhere to go; it ripples in the first hot week.",
+  "For wind, Natick's design figure under the state code is 119 mph. Gable ends and the top course meet it first, so there we read the panel maker's fastening schedule against that number before the first nail goes in."
+ ],
+ "materialHeading": "Foam-backed or standard here",
+ "material": [
+  "A wall from the late 1960s may hold little insulation, and that is where a foam-backed panel is worth its extra cost: a stiffer face over a warmer wall. The Census dates 15% of Natick homes to the 1980s. On those walls the foam adds less heat and more rigidity, and a heavier standard gauge can be enough. Samples go up against your brick and trim before anything is ordered."
+ ],
+ "permitHeading": "Who files, and what the paper says",
+ "permit": "We apply for the building permit with the town's building department as your contractor. Our HIC registration number goes on the written contract, and the scope should say in writing what happens if rot appears behind the old wall.",
+ "nearbyHeading": "Vinyl you can look at in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We photographed a Natick split-level re-clad in grey vinyl, with black shutters, white trim and the original brick base left below. The pictures show the colour pairing and the line where vinyl meets brick."
+ },
+ "faqs": [
+  {
+   "q": "Will vinyl look flat beside my brick?",
+   "a": "It depends on the profile and the colour, and the lines of a panel can work against masonry or with it. We hold sample panels against the brick so you judge it on the house."
+  },
+  {
+   "q": "What happens to my shutters?",
+   "a": "They come off for the work. We settle before we start whether they go back on or get replaced."
+  },
+  {
+   "q": "Can vinyl go over the siding I have now?",
+   "a": "Rarely. We look at the wall first, and the tear-off question has its own page."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR Table 301.2(2); M.G.L. c. 142A; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "sudbury",
+ "meta": "Exterior trim in Sudbury, MA: fascia, soffit, casings, corner boards and porches rebuilt in PVC or wood where snow and damp wear on them. Free estimate.",
+ "answer": "Maia Construction rebuilds the trim on Sudbury houses, including fascia, soffit, corner boards, casings and porches. PVC takes the wettest places and wood returns where the house calls for it. The estimate is written and costs nothing.",
+ "housesHeading": "What roof snow does to trim",
+ "houses": [
+  "Under the state code a Sudbury roof is designed for a ground snow load of 40 psf, and 30 psf on a flat roof. Snow on a warm roof melts, runs to the cold eave and freezes there. The meltwater ends up at fascia and soffit, which are usually where a house first shows a leak.",
+  "The signs build slowly: flaking paint along the gutter line, a stained soffit panel, a fascia board gone spongy near the gutter hangers. By the time any of it can be seen from the lawn, the rafter ends behind it may already be wet.",
+  "Lower on the wall, the problem is water with nowhere to go. A corner board with its foot against the soil draws moisture upward, and a flat sill holds a puddle. That is why we open trim before we price it; a coat of paint tells you nothing about the wood underneath."
+ ],
+ "materialHeading": "Matching material to wet spot",
+ "material": [
+  "Damp spots get cellular PVC: fascia, the base of corner boards, sills and the board behind a gutter. The house's original wood stays where it was designed to be, a front-door surround for example. Sills slope away from the wall, and the soffit vents are sized for the attic. A discontinued moulding is copied from the old piece or cut on site."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "The call on whether trim work is ordinary repair belongs to Sudbury's building department, and we ask it before pricing anything that changes a roof edge or a porch. In a house built before 1978, painted trim falls under federal lead-safe rules, and we will explain in writing how the work would be handled.",
+ "nearbyHeading": "A porch we rebuilt",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Worcester is 21 miles southwest of Sudbury. There, a Dutch Colonial had its front porch rebuilt while worn cedar shingles on the walls were replaced with blue-grey vinyl."
+ },
+ "faqs": [
+  {
+   "q": "How do I recognise trim that is failing?",
+   "a": "Look for paint peeling in a line under the gutter, wood that is soft at the foot of a corner board, and soffit panels that sag."
+  },
+  {
+   "q": "Can PVC trim be left unpainted?",
+   "a": "Yes, it is white through. Paint it only when the house needs a particular colour."
+  },
+  {
+   "q": "Do new soffit vents help the attic?",
+   "a": "When the vent area is matched to the attic, yes. We size them when soffit is replaced."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); EPA RRP rule; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "millis",
+ "meta": "Siding replacement in Millis, MA: when to strip the wall, what is found under old layers, sheathing repair and flashing. Free written estimate.",
+ "answer": "A siding replacement in Millis strips each layer of cladding down to the sheathing, repairs what lies under it and flashes before anything new goes up. Maia Construction does this with its own crew and agrees a rate for hidden damage up front.",
+ "housesHeading": "Six in ten homes are older than 1980",
+ "houses": [
+  "The Census says 61% of Millis homes were built before 1980, and 31% before 1960. In those houses the siding is rarely the first it ever had. A wall may show wood clapboard under asbestos shingle under aluminum, each hiding the last. The count of layers, and the state of the wall beneath them, is learned only when the outer one comes off.",
+  "That is why the tear-off sets the price. A wall behind failing cladding can be stained near the ground, spongy beneath a window or crumbled at a corner. Each repair is photographed as it happens and charged at the rate fixed in the written scope, so the bill holds no surprises.",
+  "Millis lies 41 road miles from our Charlton shop, by I-90, I-495 and Route 109, so a job here runs as one continuous sequence: container, materials and crew arrive together."
+ ],
+ "materialHeading": "What goes back on the wall",
+ "material": [
+  "With the wall bare, every cladding is back on the table. Vinyl is the economical one for a plain wall, fiber cement gives a painted look, and wood or cedar can restore an older face; each has its own page on this site. Under any of them the layers are identical: drainable wrap with taped seams, and flashing at windows, doors and the joint where a roof ends against a wall."
+ ],
+ "permitHeading": "The contract and the permit",
+ "permit": "Massachusetts requires a written contract for home improvement over $1,000, showing the dates, the payment schedule and the contractor's HIC number, with the deposit capped at a third of the price. We file the building permit. Asbestos-cement siding is regulated by the state; ask who will take it off before you sign. For a pre-1978 house, ask in writing about lead paint as well.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 8 miles north of Millis, a split-level was taken down to its brick base and re-sided in grey vinyl, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding be laid over old?",
+   "a": "We seldom advise it, since it conceals damage and complicates flashing."
+  },
+  {
+   "q": "What happens if the sheathing is rotten?",
+   "a": "It is repaired, photographed and billed at the rate in your written scope."
+  },
+  {
+   "q": "Who hauls the old material away?",
+   "a": "We do. A container sits on site, and we sweep the yard for nails at the end."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); M.G.L. c. 142A; 310 CMR 7.15; EPA RRP rule; our project records."
+}

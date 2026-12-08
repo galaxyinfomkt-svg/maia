@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "wrentham",
+ "meta": "Siding replacement in Wrentham, MA: full tear-off to the sheathing, hidden damage priced at an agreed rate, and the lead-safe question on older homes.",
+ "answer": "Maia Construction strips Wrentham walls to the sheathing before new siding goes on, so the repairs underneath are seen, photographed and priced at a rate agreed in writing. Covering over old siding is rarely what we recommend. You get one written scope.",
+ "housesHeading": "What comes off a Wrentham wall",
+ "houses": [
+  "Of Wrentham's 4,636 homes, the Census counts 30% as built before 1960 and 44% before 1980. Older walls can carry more than one layer: vinyl or aluminium laid over earlier clapboard, which in turn sits over the original boards. Each layer holds moisture against the one beneath it, and nobody knows what the bottom layer looks like until it is off.",
+  "That is why the replacement decision is a decision about the wall, not about the panels. The signs that a house has reached the end of its first siding are brittle vinyl, aluminium that has dented and chalked, cement-shingle or asbestos-cement boards, and painted wood that no longer holds paint. If the siding is only sunburned in one spot, repair is the better money.",
+  "Once the old material is off we look at the sheathing, the sills and the band joists. Soft spots are cut out and replaced, photographed, and priced at the agreed rate from your written scope. Then new drainable wrap goes on, with flashing at every opening, before a single new panel is hung."
+ ],
+ "materialHeading": "Choosing the new wall",
+ "material": [
+  "Tear-off leaves the choice open: vinyl, fiber cement, cedar shingles or primed clapboard can all go onto the same prepared wall. The cost and upkeep differ, and so does the look from the road, so we show the options against your house before you commit to one."
+ ],
+ "permitHeading": "Lead, asbestos and paperwork",
+ "permit": "Because so many Wrentham houses predate 1980, assume that a house built before 1978 has lead paint somewhere under the siding. Federal EPA lead-safe rules apply when painted surfaces are disturbed on those homes, and you should ask any contractor in writing how it will be handled. Asbestos-cement shingles turn up under later siding on mid-century houses, and their removal and disposal are regulated by MassDEP. We file the building permit with the town.",
+ "nearbyHeading": "A tear-off over a brick base",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "No Wrentham tear-off is photographed yet. In Natick, 15 miles north, we removed the full siding on a split-level, left the original brick base in place and re-clad the upper walls in grey vinyl with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "We rarely recommend it. Covering hides rot, adds weight, and leaves every opening without proper flashing."
+  },
+  {
+   "q": "What if you find rot after the old siding is off?",
+   "a": "Hidden damage is repaired and photographed, then charged at the rate already written into your estimate."
+  },
+  {
+   "q": "What happens to the old siding?",
+   "a": "It comes off in sections, goes into a container on site and leaves with us. Lawn and beds are protected and the ground is checked for nails."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25024); EPA RRP rule 40 CFR 745; 310 CMR 7.15; our project records."
+}

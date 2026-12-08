@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "harvard",
+ "meta": "Window replacement in Harvard, MA: insert or full-frame, glass by heating fuel, and what Mass Save and the federal credit offer in 2026.",
+ "answer": "Maia Construction replaces windows in Harvard one opening at a time, each measured on its own and set with a sill pan. The price comes per opening, and the estimate is free.",
+ "housesHeading": "Original glass in houses from before 1980",
+ "houses": [
+  "Most of Harvard, 59% of its homes, was built before 1980, so a good share can still carry original glass, single-pane or early double-pane. Where a seal has failed or a frame has loosened, replacement pays in comfort. Single-pane units also bring a possible Mass Save rebate, covered below.",
+  "Where frame and sill are sound, an insert goes in and the inside casing stays. A soft sill or a frame out of square calls for full-frame work instead. In both cases the width and height are read at three points.",
+  "Each unit is sealed with low-expansion foam. Bedrooms are checked for a window large enough to climb out of, and no opening is left open while another is being worked."
+ ],
+ "materialHeading": "Glass and heating oil",
+ "material": [
+  "Oil heats 1,132 of Harvard's 2,073 occupied homes, against 321 on gas and 234 on electricity. With oil as the main fuel, heat that escapes through glass is heat you buy twice. A coating chosen for the direction each wall faces can help, and triple-pane can make sense on the coldest side."
+ ],
+ "permitHeading": "Rebates and permit",
+ "permit": "National Grid is both the electric and gas utility in Harvard, and it sponsors Mass Save. For 2026 the program lists $75 per window when single-pane windows become ENERGY STAR Most Efficient models, with the old windows counted in a Home Energy Assessment first. Check masssave.com for current terms. The federal credit ended with work done through December 31, 2025. Plan on a building permit; we file it.",
+ "nearbyHeading": "A window job in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "For windows, our photographed job is a Woburn ranch, 22 miles east, with new units and a bay window as part of a whole-exterior project."
+ },
+ "faqs": [
+  {
+   "q": "Is triple-pane worth it with an oil furnace?",
+   "a": "It can be on cold walls. We recommend glass by wall, not for the whole house."
+  },
+  {
+   "q": "Does an inside casing stay?",
+   "a": "With an insert, yes, provided the frame and sill are sound."
+  },
+  {
+   "q": "Does the federal credit still apply?",
+   "a": "Not to windows installed in 2026; it covered work through the end of 2025."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our service notes and project records."
+}

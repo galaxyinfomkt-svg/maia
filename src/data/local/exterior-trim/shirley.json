@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "shirley",
+ "meta": "Exterior trim in Shirley, MA: fascia, soffit, corner boards and porches rebuilt where snow and ice rot them. Cellular PVC or wood. Free written estimate.",
+ "answer": "Maia Construction rebuilds exterior trim on Shirley homes, from fascia and soffit to corner boards, casings and porches. PVC takes the wettest spots, wood stays where the house needs it, and the estimate is written and free.",
+ "housesHeading": "Where Shirley's snow lands",
+ "houses": [
+  "The state building code sets a ground snow load of 60 psf for Shirley and 35 psf on a flat roof. That snow does not stay on the roof all winter. It melts at the warm part of the roof and refreezes at the cold edge, and the edge is where fascia, soffit and the top of the wall meet.",
+  "An ice dam pushes meltwater back up under the shingles and down behind the fascia board, and from there into the soffit. The damage shows months later: paint lifting in a line under the gutter, a soffit panel that sags, a brown stain on the board above the corner.",
+  "The town's yearly precipitation is 47 inches, and trim catches much of it. The bottom of a corner board sits close to grade, a sill can hold water if it is pitched wrongly, and a fascia behind a gutter stays damp whenever the gutter overflows. That is why we open trim before we price it. Painted-over wood hides how far a rot has gone."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house wants it",
+ "material": [
+  "Cellular PVC goes into the spots that never fully dry: the fascia, the foot of each corner board, sills and the board behind a gutter. Wood remains where the house asks for it, say a door casing or a porch column under cover. We slope sills away from the wall and size the soffit vents to the attic. A moulding nobody makes any more is copied or cut at the site."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Shirley's building department decides what counts as an ordinary repair, so we put the question to it before pricing a porch rebuild or any change at a roof edge. Painted trim on a house older than 1978 raises the federal lead-safe question, and you are entitled to our answer in writing.",
+ "nearbyHeading": "A porch we rebuilt",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 21 miles south of Shirley, we rebuilt the front porch of a Dutch Colonial while the walls around it went from worn cedar shingles to blue-grey vinyl."
+ },
+ "faqs": [
+  {
+   "q": "What are the first signs of failing trim?",
+   "a": "Paint lifting at the foot of a corner board, a sill that goes soft under a screwdriver tip, and soffit panels that bow."
+  },
+  {
+   "q": "Can ice dams be fixed by changing the trim?",
+   "a": "Rebuilt trim can stop soaking up the water. Stopping the dam itself is a job for attic venting."
+  },
+  {
+   "q": "Is PVC trim painted?",
+   "a": "Not for protection, since it is white right through. A different colour is a reason to paint it."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); NOAA RCC-ACIS, 1991-2020; EPA RRP rule; our project records."
+}

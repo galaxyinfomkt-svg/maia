@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "maynard",
+ "meta": "Door replacement in Maynard, MA: entries for houses and shared buildings, patio sliders, storm doors and threshold height. Free written estimate.",
+ "answer": "Maia Construction replaces entry doors, patio sliders and storm doors in Maynard. The opening is corrected before the unit goes in: sill pan, flashing, framing brought square. Estimates are written and free.",
+ "housesHeading": "Doors in a town of multi-family buildings",
+ "houses": [
+  "Maynard has 4,956 homes, and 828 are in buildings of five or more units, while 185 sit in three- and four-unit buildings and 428 in two-family ones. Owners occupy 75% of the housing and the rest is rented, so the person who orders a door and the person who lives behind it are sometimes different. We write the scope to whoever signs for the work.",
+  "An entry door in a shared building is an opening that several households use, with a landing, a step or a stair, and often with a storm door outside it. We check the threshold height against the floor inside and the step outside, because a threshold set too high or too low is what lets the draft and the water in.",
+  "Houses on their own lots have the same problem in a smaller form: an unflashed sill, a frame that has dropped, a door that no longer closes."
+ ],
+ "materialHeading": "Which door for which entry",
+ "material": [
+  "Fiberglass keeps its shape and does not dent or rust, so it is the natural choice for an exposed front entry. Insulated steel can suit a covered one. A patio slider or French door goes on the same sill pan and is fixed through to the framing, with long screws at the hinges. A storm door can be added over either. The opening is closed before we leave each day."
+ ],
+ "permitHeading": "Permits and contracts",
+ "permit": "The permit rules in our files name siding and window replacement; they do not decide every door swap, so ask the town's building department whether yours needs one, and we will file what it asks for. A job over $1,000 needs a written contract with start and finish dates, a payment schedule and our HIC number, 204634.",
+ "nearbyHeading": "Doors we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The nearest door job with pictures is in Norfolk, 23 miles south: a patio slider and a fiberglass entry with sidelights, each insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can a landlord order a door replacement?",
+   "a": "Yes. The scope and the contract name whoever is paying for the work."
+  },
+  {
+   "q": "Why does my storm door stick?",
+   "a": "Usually the frame has shifted or the closer is worn. We check the frame before the door."
+  },
+  {
+   "q": "Do sliders leak?",
+   "a": "They do when the sill was never flashed, so a pan goes under the new one."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); M.G.L. c. 142A; our project records."
+}

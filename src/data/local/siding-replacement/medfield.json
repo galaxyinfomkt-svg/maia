@@ -1,0 +1,29 @@
+{
+ "service": "siding-replacement",
+ "city": "medfield",
+ "meta": "Siding replacement in Medfield, MA: full tear-off to the sheathing, hidden damage priced in writing, lead and asbestos rules explained. Free estimate.",
+ "answer": "Maia Construction strips worn siding off Medfield houses down to the sheathing, repairs what is behind it and clads the wall again. One written estimate sets the scope and the agreed rate for hidden damage. Whether the wall must come off at all is the first question.",
+ "housesHeading": "How much of Medfield is due another round",
+ "houses": [
+  "Medfield's housing is older than it looks from the street. The Census counts 64% of homes as built before 1980 and 27% before 1960, so a good share of the town has already worn through one coat of siding and some of it two. Brittle vinyl, dented and chalking aluminium, or painted wood that no longer holds paint all mean the first siding has finished its life.",
+  "That history is why a tear-off is never a simple swap. New siding is often found screwed or nailed over older siding, sometimes in two layers, and every layer comes off down to the sheathing. Covering the old wall is rarely something we recommend, since it buries the flashing and whatever water has been doing behind it.",
+  "With the wall bare, we repair sheathing, sills and band joists, photograph each repair and price it at the rate in your estimate. You see the damage before you pay for it, and the number was set before the first panel came down."
+ ],
+ "materialHeading": "Choosing what goes back",
+ "material": [
+  "A bare, flat wall will take vinyl, fiber cement, cedar shingles or a clapboard profile, so the choice follows the house and the budget, not the tear-off. Fresh drainable wrap and flashing at every opening go on first, whichever material comes next. The page for each material covers its details, and if you are undecided we will price two."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "Medfield's building department decides if your project needs a permit, and we file it when it does. If the house was built before 1978, federal lead-safe rules apply wherever painted surfaces are disturbed, so ask any contractor, us included, to explain in writing how the dust will be managed. Asbestos-cement shingles sometimes sit beneath later siding on mid-century houses, and MassDEP regulates their removal and disposal. We will tell you if the tear-off exposes any.",
+ "nearbyHeading": "A tear-off nearby",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "In Framingham, 8 miles northwest of Medfield, a Cape-style home was re-sided in navy-blue vinyl. It is the nearest full replacement we have photographed."
+ },
+ "faqs": [
+  {"q": "Can new siding be laid over the old?", "a": "It can be done, but it is rarely recommended. The old wall hides the sheathing and any damage in it, and the new panels inherit whatever was wrong."},
+  {"q": "What if the wall behind is rotten?", "a": "We photograph it, repair it and price it at the rate set in your written estimate, so the figure was agreed before the tear-off."},
+  {"q": "Repair or replacement?", "a": "A few damaged panels on an otherwise sound wall is repair. Siding that is brittle, faded across whole walls or no longer holding paint is replacement."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; MassDEP 310 CMR 7.15; our project records."
+}

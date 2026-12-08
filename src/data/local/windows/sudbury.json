@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "sudbury",
+ "meta": "Window replacement in Sudbury, MA: insert or full-frame, gas-heated houses, and the 2026 Mass Save rebate stated plainly. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Sudbury homes with its own crew. The estimate arrives in writing with one price per window, and no unit goes in until its opening has been measured on its own.",
+ "housesHeading": "Openings from several decades",
+ "houses": [
+  "Sudbury's housing spans every decade. Census figures put 10% in the 1990s and 11% in the 2000s, when double-pane windows were becoming common. Their edge seals are now at an age to fail, and glass that has clouded between the panes cannot be cleaned.",
+  "Houses from the 1950s and 1960s pose a different problem. A frame that old may have racked, with a sill that has soaked for decades. We measure across each opening three times. If the frame is sound, an insert preserves your interior trim; if not, the quote is for full-frame work.",
+  "Under each unit goes a pan, and around it a low-expansion foam. In bedrooms we confirm egress before ordering, and the crew finishes one opening before starting another."
+ ],
+ "materialHeading": "Glass and the fuel it saves",
+ "material": [
+  "According to the Census, 3,897 homes in Sudbury, 62%, burn utility gas and 527, 8%, run on electricity. For the gas homes a good double-pane unit with a low-e coating, installed tight, does the job. The electric homes have more to gain from better glass on the north and west walls. The coating is chosen for the direction each wall faces."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Electricity in Sudbury comes from Eversource and gas from National Grid, both Mass Save sponsors. The program's 2026 offer of $75 per window applies solely to single-pane units swapped for ENERGY STAR Most Efficient models once a Home Energy Assessment has logged them, and masssave.com shows the current terms. Federal credit ended with work done in 2025. We file the building permit a window job requires, and a house built before 1978 brings lead-safe rules into play.",
+ "nearbyHeading": "Window work to look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 15 miles northeast of Sudbury, we photographed a ranch where replacement windows and a bay window were fitted along with new siding."
+ },
+ "faqs": [
+  {
+   "q": "Can fogged glass be repaired?",
+   "a": "No. The moisture is sealed between the panes, so the unit is replaced."
+  },
+  {
+   "q": "Does any new window earn the Mass Save rebate?",
+   "a": "No. Only single-pane replacements with qualifying models do."
+  },
+  {
+   "q": "Can I replace only some windows?",
+   "a": "Yes. Each opening is priced separately in the estimate."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "franklin",
+ "meta": "Entry and patio door replacement in Franklin, MA: sill pans, thresholds, sliders for decks, fiberglass or steel entries. Free written estimate.",
+ "answer": "Front entries, rear sliders and storm doors are replaced by Maia Construction in Franklin. Before the new unit goes in, the opening is checked and corrected, a pan is set under the threshold and long screws reach the framing.",
+ "housesHeading": "Doors in a town of detached houses and apartment blocks",
+ "houses": [
+  "Franklin has 8,129 detached homes, and many have a rear slider to a deck or patio as well as a front entry. It also has 2,341 homes in buildings of five or more units, where entry doors and balcony sliders are a different kind of job.",
+  "On either kind, a door complaint is usually a complaint about the opening. Water that got under a bare sill, a frame that racked until the door drags, a threshold set too high or low: hang a new slab in the same opening and all three repeat. We pull the old unit, study what was beneath it and correct that before ordering finish and hardware.",
+  "A deck slider is where we look hardest. Water that gets under it does its damage out of sight, and the first sign is often a floor that feels spongy years later."
+ ],
+ "materialHeading": "Fiberglass, steel or a slider",
+ "material": [
+  "For a front entry that takes weather, fiberglass is the common pick: it keeps its shape, takes a stain or paint and never rusts. A covered entry can use insulated steel. Sidelights bring daylight into a hall but add joints to seal. At the back, a slider or a pair of French doors opens to the deck, and a storm door can be added to either."
+ ],
+ "permitHeading": "Permit and lead",
+ "permit": "Resizing an opening requires a building permit; whether a straight swap does is for the town building department, and we make the filing. On a house predating 1978, removing a door can stir up lead paint in the casing, so ask us in writing how that will be handled.",
+ "nearbyHeading": "Doors we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Norfolk is 4 miles northeast of Franklin. A patio slider there was swapped out and a fiberglass front door with side panels installed next to it, both insulated and cased inside."
+ },
+ "faqs": [
+  {
+   "q": "Why is there still a draft after the new door?",
+   "a": "Look at the sill and framing, not the slab. We check squareness and threshold height before ordering."
+  },
+  {
+   "q": "Can a slider become French doors?",
+   "a": "Often, provided the header and framing allow a different swing. We confirm that on the visit."
+  },
+  {
+   "q": "What happens to the opening at the end of the day?",
+   "a": "It is closed up and locked. We never leave a house open overnight."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); EPA RRP rule; our project records."
+}

@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "medfield",
+ "meta": "Siding repair in Medfield, MA: loose panels, holes, leaks and storm damage fixed with matched panels. We find the cause first. Free written estimate.",
+ "answer": "Medfield homeowners call Maia Construction for a cracked or loose panel, a hole, a stain that hints at a leak, or storm damage. We track down the cause before cutting anything, and we say so when rot has spread far enough to make replacement the wiser spend.",
+ "housesHeading": "Frost, thaw and the small break that grows",
+ "houses": [
+  "A small break in siding does not stay small in Medfield. The town centre averages 129 nights of frost a year, from 109 to 151 across the town, plus 25 days that never rise above freezing. Water behind a cracked panel freezes, expands and pries the gap wider, then thaws and soaks in again, and a winter of that can turn a stone chip into a soft sheathing board.",
+  "The town also averages 49 inches of precipitation a year, which is why the cause matters more than the hole. A stain on an inside wall often comes from flashing that failed a few feet from where the stain shows, so we trace the water before we patch. A panel patched over a live leak is the repair that comes back.",
+  "Matching is the other half. Faded siding never matches new stock, however close the colour looks in a catalogue. We borrow panels from a hidden wall, usually the back, to mend the visible damage, and the new ones go where nobody looks. Profiles on older vinyl are sometimes discontinued, and when no match exists we tell you before we start."
+ ],
+ "materialHeading": "What a repair involves",
+ "material": [
+  "A repair is a panel, a flashing or a section of wall, never a whole house. The damaged piece comes off, the sheathing and wrap behind it are checked, whatever failed is replaced and the wall is closed again. If the moisture has gone far enough that the wall will fail again, we put both options in writing: the repair and the replacement. After a storm we photograph the damage and the finished work, which gives an insurance claim a record to build on."
+ ],
+ "permitHeading": "When a repair needs a permit",
+ "permit": "Small ordinary repairs can be exempt from a building permit, and swapping a few panels usually counts. Once the work spreads across an entire wall, Medfield's building department decides if a permit applies, and we file one when needed. Ask before you assume either way.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "Can one panel be changed without the wall showing it?", "a": "Often, if a matching panel can come from a hidden wall. If the profile or colour is gone, we tell you what will show before we start."},
+  {"q": "There is a stain on my ceiling. Is it the siding?", "a": "It can be. Water frequently enters at a flashing or a window head and runs down inside the wall before it appears. We open the area and follow it."},
+  {"q": "Do you photograph storm damage?", "a": "Yes, along with the finished repair, so you have a record for an insurance claim."}
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages; our project records."
+}

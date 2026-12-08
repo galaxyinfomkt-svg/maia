@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "ayer",
+ "meta": "Exterior trim in Ayer, MA: fascia, soffit, corner boards and casings rebuilt in PVC or wood to stand up to a 50 psf snow load. Free written estimate.",
+ "answer": "Maia Construction rebuilds the woodwork around Ayer houses: fascia and soffit, rake and corner boards, window casings and porch parts. Rotted pieces are cut out and replaced with cellular PVC or primed wood. Estimates are written and free.",
+ "housesHeading": "Heavy snow on the roof edge",
+ "houses": [
+  "Ayer's design ground snow load is 50 psf, with 35 psf for a flat roof, according to state code. Snow rests on the roof edge for weeks, and heat leaking from an attic melts it from beneath, so it refreezes at the overhang. The resulting ice dams push water under shingles and behind the fascia.",
+  "Typical spots: a fascia behind a gutter that is full of ice, a soffit with a stain line, a band of lifted paint below the eave. Near the ground a corner board's foot soaks up splash, and a level sill lets rain stand against the wall.",
+  "Older and multi-unit buildings, which Ayer has in number, can carry porches and cornices and so more trim than a ranch. Probing comes before pricing, since paint can hide a board that is soft to a screwdriver."
+ ],
+ "materialHeading": "Where PVC earns its place",
+ "material": [
+  "Cellular PVC takes the wet positions: fascia, the lowest run of corner boards, sills and low casings. Wood is kept for decorative parts and wherever the house calls for it. Sills are set with a fall so water runs off, soffit vents are sized to the attic beneath, and an unusual moulding is templated and cut on site."
+ ],
+ "permitHeading": "Permit and the historic district",
+ "permit": "Trim replaced piece for piece is ordinary repair, which can be exempt from permitting. A bigger change, such as rebuilding a porch or extending an eave, is for Ayer's building department to rule on, and we file when asked to. Fort Devens is a local historic district, where an exterior change visible from a public way can need a commission certificate before work.",
+ "nearbyHeading": "Porch trim in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our closest photographed job with porch work is 23 miles southwest of Ayer, in Worcester, where a Dutch Colonial had its worn cedar replaced by vinyl and its front porch rebuilt."
+ },
+ "faqs": [
+  {
+   "q": "How can I spot trim damage from the ground?",
+   "a": "Look for peeling paint in a band under the eave, stains on the soffit and corner boards that are dark or soft at the bottom."
+  },
+  {
+   "q": "Why pitch a sill?",
+   "a": "Water that cannot run off soaks the framing below. A fall sends it away from the wall."
+  },
+  {
+   "q": "Can you reproduce a moulding that is no longer made?",
+   "a": "Yes. We take a template, cut the piece in PVC or wood and fit it on site."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; our project records."
+}

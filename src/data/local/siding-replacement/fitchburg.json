@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "fitchburg",
+ "meta": "Siding replacement in Fitchburg, MA: layers off to the sheathing, repairs priced at an agreed rate, and the asbestos rule for mid-century houses.",
+ "answer": "Siding replacement in Fitchburg, done by Maia Construction, strips the wall to the sheathing, repairs whatever is found behind, then re-wraps and flashes it. The written scope includes an agreed rate for hidden damage.",
+ "housesHeading": "What is under the first layer",
+ "houses": [
+  "The Census gives 1950 as the typical year a Fitchburg home was built. Of all homes, 43% date from before 1940, 7% from the 1940s and 12% from the 1950s, so 62% were standing before 1960. A house that old has had decades to collect siding. Clapboard or shingles came first, and aluminum or vinyl was often nailed over them later, sometimes twice.",
+  "That stacking is why nobody can price a tear-off from the curb. The layers come off to bare sheathing, and then we look. Sheathing, sills and band joists that need work are photographed and charged at the rate you agreed in the scope, so what turns up behind the wall does not reach you as a surprise invoice.",
+  "Siding laid over siding is rarely wise. It conceals the wall's condition and adds a second set of seams. Replacement makes sense when the first siding has simply finished its life: vinyl gone brittle, aluminum, asbestos-cement, or painted wood that will no longer hold paint."
+ ],
+ "materialHeading": "Choosing the new wall",
+ "material": [
+  "Once the wall is bare, any finish is possible: vinyl, fiber cement, cedar shingle or clapboard. The preparation is common to all of them, with new drainable wrap and flashing at each opening and a kick-out where a roof ends against a wall. Product detail sits on the page for each material."
+ ],
+ "permitHeading": "Permit and asbestos",
+ "permit": "A full replacement takes a building permit, filed by us with the town. Mid-century houses sometimes carry asbestos-cement shingles beneath later siding, and MassDEP regulates its removal and disposal under 310 CMR 7.15. If you see grey, brittle, rigid shingles beneath a loose panel, tell us before anything is pulled.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "The nearest full replacement with photos is 31 miles southeast in Natick: siding stripped and redone in grey vinyl above the original brick base, finished with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Why not put the new siding over the old?",
+   "a": "It is rarely advised. The wall underneath stays hidden, whatever shape it is in."
+  },
+  {
+   "q": "Who pays when rot appears?",
+   "a": "The repair is photographed and billed at the rate written in your scope, so the number is known in advance."
+  },
+  {
+   "q": "How can I tell my siding has run its course?",
+   "a": "Vinyl that cracks under a thumbnail, wood that will not hold paint, or aluminum with soft wood behind it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; our service notes and project records.",
+ "derived": {
+  "62": "43+7+12"
+ }
+}

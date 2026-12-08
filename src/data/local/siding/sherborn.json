@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "sherborn",
+ "meta": "Vinyl siding in Sherborn, MA: hung to slide, over taped housewrap, foam-backed or plain. Written estimate, HIC #204634.",
+ "answer": "Vinyl siding for Sherborn houses, standard or foam-backed, goes up with us over drainable wrap with taped seams. Our shop is in Charlton, 38 road miles off by I-90, Route 20 and Route 9, and the estimate reaches you on paper at no cost.",
+ "housesHeading": "A 1968 wall and what vinyl does on it",
+ "houses": [
+  "By the Census, Sherborn's typical house dates to 1968, and the 1960s and 1970s account for 18% and 20% of homes. Walls like these have taken plenty of sun and cold. Vinyl added long ago is likely brittle, and if it was fixed hard to the wall it will have buckled, which shows up as ripples along a long run.",
+  "Vinyl does not hold still. Between a January night and a July afternoon a panel can lengthen or shorten by about a quarter inch. So we hang it and never pin it, leaving every course free to slide along its fasteners.",
+  "The layer behind the panel matters as much as the panel. Wrap that drains, seams that are taped, flashing around each opening and a kick-out where a roof ends against a wall give any water that gets past the vinyl a way down and out."
+ ],
+ "materialHeading": "Foam-backed or plain",
+ "material": [
+  "A foam backer stiffens a panel and takes a little chill out of the wall, and the gain is largest where the wall holds little insulation. In Sherborn 73% of homes predate 1980, so plenty of walls fit that description. Where the wall has already been insulated, a plain panel is enough and the difference can go into flashing and trim. Both options are quoted side by side."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Sherborn's building department handles the permit, and we apply for it as your contractor. State law asks for a signed contract on residential work above $1,000. It names the start and finish dates, sets out the payments and carries our registration, HIC #204634. A deposit cannot exceed one-third of the price.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "No Sherborn job is in our gallery yet. The closest finished vinyl project is in Natick, 3 miles off: grey vinyl on a split-level, with its brick base, black shutters and white trim left as they were."
+ },
+ "faqs": [
+  {
+   "q": "Why are vinyl panels left loose on the wall?",
+   "a": "A tight panel has no room to grow in July heat, so it bows. Loose fastening lets each course slide."
+  },
+  {
+   "q": "Does foam backing pay off on a house from the 1960s?",
+   "a": "It can, when the walls contain little insulation: you get a stiffer panel and a warmer wall. Where insulation is already good the gain shrinks, and the estimate says which case you are in."
+  },
+  {
+   "q": "What is in the estimate?",
+   "a": "A single scope on paper naming the material, plus an agreed rate for hidden damage that turns up once the old siding is off. There is no charge for it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); M.G.L. c. 142A; our project records."
+}

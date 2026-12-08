@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "shirley",
+ "meta": "Fiber-cement siding in Shirley, MA: board for detached houses, with the clearances, joints and flat walls it needs. Free written estimate.",
+ "answer": "Maia Construction hangs fiber-cement board on Shirley houses. It reads as painted wood from the road, but it will not rot or burn. It weighs more than vinyl and forgives less, so each course follows the maker's specification.",
+ "housesHeading": "Why board suits Shirley's detached houses",
+ "houses": [
+  "Of Shirley's 2,413 homes, the Census counts 1,651 as detached, and 77% of the town's homes are lived in by their owners. A detached house presents four walls to the weather, with no neighbour sharing a wall, and an owner who plans to stay can spend on a siding that does not need replacing in a generation.",
+  "The Census puts the median home value at $427,600. Against a figure like that, a wall of board has a case: it takes a painted finish, and holds a crisp line.",
+  "Board has a weakness vinyl does not share: raking sun shows every dip in the wall. We check the wall for plane before the first course, because a bowed stud or an uneven sheathing joint turns into a visible wave in the finished surface."
+ ],
+ "materialHeading": "Clearances, joints and finish",
+ "material": [
+  "Saws are fitted with dust control. The bottom edge stays off the roof, the deck and the soil, and each joint is left with a slight gap with flashing behind it. Freshly cut ends get sealed. Where the profile permits, the nails are hidden under the next board. Boards come factory-finished (ColorPlus) or primed for paint, and the maker's warranty holds only if the install follows its instructions."
+ ],
+ "permitHeading": "Permit and brand",
+ "permit": "Switching siding material means a permit, and we file it with Shirley's building department as the contractor. The board we can show is James Hardie's HardiePlank, on our Marlborough carriage house, and we name no other brand because we have no photographed job to back one.",
+ "nearbyHeading": "A fiber-cement job to see",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "A new carriage house in Marlborough, 14 miles south of Shirley, was clad in HardiePlank fiber-cement siding. Its plain walls show how the board looks once hung."
+ },
+ "faqs": [
+  {
+   "q": "Does the board have to be painted?",
+   "a": "Primed board does. Factory-finished board comes coloured."
+  },
+  {
+   "q": "Is it much heavier than vinyl?",
+   "a": "Yes, and the handling shows it."
+  },
+  {
+   "q": "Can it sit against a roof or the ground?",
+   "a": "No. A gap is left at both."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); manufacturer installation requirements; our project records."
+}

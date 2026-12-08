@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "sudbury",
+ "meta": "Clapboard siding in Sudbury, MA: mending and replacing clapboard on colonial and Federal houses in wood, fiber cement or vinyl. Free written estimate.",
+ "answer": "On Sudbury's old houses, Maia Construction mends clapboard that has failed and renews walls that are past mending. You choose among primed wood, fiber cement lap and vinyl, and the courses follow the reveal the house was built with.",
+ "housesHeading": "A town that dates from 1647",
+ "houses": [
+  "The state's historical inventory for Sudbury holds 524 buildings. Dates before 1800 apply to 68, the 1800s to 197 and the years from 1900 to mid-century to 144, and the earliest record is 1647. Most of those buildings wear, or once wore, clapboard.",
+  "Recorded styles show what the wall asks of us. Colonial Revival has 61 entries, Greek Revival 55 and Federal 45. Each relies on boards laid at a narrow, regular reveal against plain corner boards and casings, and a wall that departs from that rhythm looks wrong to anyone walking by.",
+  "Most of the work on a clapboard house is carpentry around the boards. Casings, corner boards and the water table get repaired or renewed first, since new courses over soft trim only bury the trouble. Metal wrap over aged trim does the same and hides it for years."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "Pine or cedar, primed all round, comes nearest to a period wall, as long as the lowest course never touches the soil. Lap of fiber cement resists rot. Vinyl clapboard skips repainting altogether. On a partly renewed wall the reveal follows the old boards, so courses meet the window heads evenly."
+ ],
+ "permitHeading": "Five local districts",
+ "permit": "Five local historic districts operate in Sudbury: George Pitts Tavern, Goodnow Library, King Philip, Old Sudbury and The Wayside Inn. In one of them, an exterior change visible from a public way may need the district commission's certificate before work begins. The Sudbury Center and Wayside Inn districts are also on the National Register, though a listing alone places no limit on what an owner does with private money.",
+ "nearbyHeading": "Nearest clapboard-profile work",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Fifteen miles northeast, in Woburn, is the nearest job we tagged for clapboard-profile work. The house is a ranch that received new vinyl and a curved PVC casing cut at the site, so it demonstrates trim detail and tells you nothing about an old wall."
+ },
+ "faqs": [
+  {
+   "q": "Can one rotten board be swapped?",
+   "a": "Yes, when a new board can match the profile and reveal. Wooden boards get primer on every face first."
+  },
+  {
+   "q": "Does a historic district rule apply to my house?",
+   "a": "Only if the house stands inside one of the districts. The commission decides, so ask it before ordering."
+  },
+  {
+   "q": "May vinyl clapboard go on an old house?",
+   "a": "That is the district's decision and depends on the house."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

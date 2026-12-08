@@ -1,0 +1,41 @@
+{
+ "service": "siding",
+ "city": "millis",
+ "meta": "Vinyl siding in Millis, MA: what a 1970s and 1980s house needs from a new vinyl wall, the state wind figure, insulated or standard. Free written estimate.",
+ "answer": "Maia Construction hangs vinyl siding on Millis houses over drainable housewrap, flashes every opening and finishes the trim to match. The shop is in Charlton, and the written estimate is free.",
+ "housesHeading": "A 1974 house and its second siding",
+ "houses": [
+  "The Census gives Millis a typical build year of 1974. The 1970s and 1980s together make up 33% of the town's homes, 16% and 17%, so a great many houses here are old enough to have had their original siding replaced once already, and young enough that the second siding is now the one aging. Vinyl from the first generation was often thin, and it shows: waves in the middle of long panels, colour gone chalky on the sunny side, corners that have pulled open.",
+  "The wall behind it matters just as much as the panel. Houses of that era usually have a plywood or board sheathing under the cladding and little, if any, wrap. New siding is the chance to add a drainable layer with taped seams and proper flashing around each window and door.",
+  "The state code sets the design wind speed for Millis at 120 mph, and we read the panel's published rating against that figure. On an exposed gable, panels are fastened at the spacing the maker lists, never by feel."
+ ],
+ "materialHeading": "Insulated or standard on a 1970s wall",
+ "material": [
+  "Walls built in the 1970s often have thinner insulation than newer ones, and that is where an insulated panel pays back. The foam backing stiffens the panel, quiets it in wind and takes some of the chill off the wall. On a ranch or a Cape with decent insulation already, a heavier standard panel is a sensible middle choice. We price both, line by line, in the written estimate."
+ ],
+ "permitHeading": "Permit and paint",
+ "permit": "Millis siding work is filed with the town building department. We handle the filing as the registered contractor, with our HIC number on the form. On a house built before 1978, request a written explanation of how paint on trim and old surfaces will be dealt with under the federal lead-safe rule.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have no photographed vinyl job in Millis yet. The closest is 8 miles north, a Cape in Framingham in navy blue vinyl, with its corners, window trim and soffit visible in the pictures."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if my vinyl is at the end of its life?",
+   "a": "Press a thumbnail into a panel on the sunny side on a cold morning. An edge that chips rather than dents means the plastic has aged out."
+  },
+  {
+   "q": "Should new vinyl be driven tight to the wall?",
+   "a": "No. Nails sit in slotted holes with a little play, so each panel can slide as the temperature swings. A panel pinned tight will ripple."
+  },
+  {
+   "q": "Can I see colours on my own wall?",
+   "a": "Yes. We bring sample panels and hold them against your trim and roof in daylight."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); EPA RRP rule; our project records.",
+ "derived": {
+  "33": "16+17"
+ }
+}

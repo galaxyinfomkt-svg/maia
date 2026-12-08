@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "sudbury",
+ "meta": "Cedar shingle siding in Sudbury, MA: new shingle walls, patch repairs and weaving, laid over a rainscreen so the wood dries. Free written estimate.",
+ "answer": "Maia Construction lays cedar shingles on new Sudbury walls and repairs worn ones by hand, with a vented layer behind so the wood can dry. Single shingles can also be woven into a wall that is otherwise in good order.",
+ "housesHeading": "Cedar between the coast and the hills",
+ "houses": [
+  "The Atlantic is 23 miles from Sudbury, and the town stands at 185 feet, so shingles here deal with rain and snow more than with sea air. Cedar goes from honey toward silver-grey as it weathers, and the south wall changes first.",
+  "Annual precipitation here is 48 inches, and a shingle survives only if it dries after each storm. A wall laid straight onto sheathing holds damp. Behind the shingles we put a rainscreen or breathable underlayment so air moves past their backs, and we stop the bottom course short of the soil.",
+  "The state inventory lists 21 Bungalow buildings in Sudbury, a type that commonly wears shingle on its gables or across a whole upper storey. A repair there is done course by course, so the wall still reads as a single surface."
+ ],
+ "materialHeading": "Joints, nails and cedar",
+ "material": [
+  "In each course the gaps between shingles fall at least an inch and a half from the gaps below, so water has no straight run to the sheathing. Two nails, stainless or hot-dipped, secure each shingle; plain steel rusts and streaks the cedar black. Red or white cedar can be had bare or pre-finished. Fresh patches show pale against old wall until a season or two of weather evens them."
+ ],
+ "permitHeading": "Permits for shingle work",
+ "permit": "Sudbury's building department receives the permit for a complete shingle wall, which counts as siding work. A few shingles woven into sound cedar are a repair, and the department rules on whether that is exempt. If the house predates 1978, ask us in writing how old painted layers will be handled before any are removed.",
+ "nearbyHeading": "Shingle work to look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Reading, 18 miles northeast of Sudbury, is where our shingle job was photographed: western red cedar, coursed by hand on a gambrel-roofed addition and finished with white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Will patches ever blend in?",
+   "a": "They do after a season or two outdoors, as the new cedar weathers."
+  },
+  {
+   "q": "Is the rainscreen worth having?",
+   "a": "It lets the backs dry, which is what keeps shingles sound, so we recommend it on new walls."
+  },
+  {
+   "q": "May I pick the cedar and the finish?",
+   "a": "Yes: red or white, bare or pre-finished."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS, 1991-2020; our project records."
+}

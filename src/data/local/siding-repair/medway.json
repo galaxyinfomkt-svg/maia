@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "medway",
+ "meta": "Siding repair in Medway, MA: loose or cracked panels, storm damage and matching older vinyl on single-family houses. Free written estimate.",
+ "answer": "Repairing siding in Medway begins with the cause: a hole, a loose course, a stain that shows up indoors. We replace only what has failed, borrow matching panels from a hidden wall, and say so when the wall is past saving.",
+ "housesHeading": "Detached houses take the weather alone",
+ "houses": [
+  "Medway counts 3,851 detached houses, and 81% of its homes are single-family. A detached house has four exposed walls, and there is nothing beside it to break the wind. State code assumes 120 mph here, and a panel gone brittle can lift or crack in far less.",
+  "The symptoms are easy to name. A panel hanging loose at a corner, a hole from a branch or a ladder, a seam that has opened, a stain on an interior wall that comes back after painting. The stain is often a flashing failure above the window, not a failure of the panel.",
+  "If a claim is involved, we photograph the damage before touching it and describe in writing what failed. Small repairs are not a lesser job: a clean fix keeps water out of a wall that would otherwise rot for years."
+ ],
+ "materialHeading": "Matching vinyl from the eighties and nineties",
+ "material": [
+  "Twenty percent of Medway's homes date from the 1980s and 16% from the 1990s, so much of the vinyl in town is thirty years old or more. It has faded, and the profile may no longer be made. We take good panels from a wall nobody looks at, use them where the repair shows, and put the new panels on the hidden side. Where no profile fits, we show you the nearest and what will stay visible."
+ ],
+ "permitHeading": "When a repair needs a permit",
+ "permit": "Minor repairs can be exempt, and the local building office decides, so we check first. A repair that disturbs old paint on a pre-1978 house falls under the federal lead-safe rules. If the cause turns out to be roof or window flashing, the permit question moves with it.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can a single panel be swapped?",
+   "a": "Often, once a close match has been found and tested on a hidden wall."
+  },
+  {
+   "q": "Why does the stain keep returning?",
+   "a": "The water entry may sit higher than the stain. We trace it before closing anything up."
+  },
+  {
+   "q": "When is replacing better?",
+   "a": "When rot, brittleness or lost profiles make several repairs cost nearly as much as one new wall."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25024); 780 CMR Table 301.2(2); EPA RRP rule; M.G.L. c. 142A."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "norfolk",
+ "meta": "Cedar shingle siding in Norfolk, MA: red or white cedar, stainless nails, a wall that dries, and shingle accents on newer houses.",
+ "answer": "Maia Construction lays cedar shingles in Norfolk by hand, course on course, with stainless fasteners and an underlayment that lets the wall breathe. Damaged sections can be rebuilt and single shingles worked into old walls.",
+ "housesHeading": "Shingles on a wall that has to dry",
+ "houses": [
+  "Norfolk sits about 23 miles from the coast at 211 feet above sea level. It gets plenty of damp, but not the salt that wears shingles on the shore. A cedar wall does well here if the wall behind it can dry, because the shingles shed rain and release moisture to the air.",
+  "The Census puts 16% of Norfolk's homes in the 2010s, and some newer houses use shingles on a gable or a dormer for contrast with other cladding. On such a house the cedar meets another material at a joint, and the flashing at that joint is where leaks begin.",
+  "A shingled wall is exposed at the foot. We keep the first course off the ground, so water cannot wick up from the grade."
+ ],
+ "materialHeading": "Red cedar, white cedar, bare or finished",
+ "material": [
+  "Either red or white cedar, natural or pre-finished, is available. In the coursing, a joint never lines up with the one below it within an inch and a half, and every shingle takes two stainless or hot-dipped nails; ordinary steel nails rust and run. Fresh cedar will be lighter than weathered shingles for a season or two, and then it greys toward silver."
+ ],
+ "permitHeading": "Permits for a shingled wall",
+ "permit": "We apply for the building permit with the town's building department, in our role as contractor. If the house predates 1978 and painted parts will be disturbed, ask for the lead-safe plan in writing.",
+ "nearbyHeading": "Cedar we can show",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The closest cedar job we photographed is in Reading, 30 miles north of Norfolk: an addition under a gambrel roof, covered with hand-coursed western red cedar and trimmed in white."
+ },
+ "faqs": [
+  {
+   "q": "Can you add a shingle gable to a house sided in vinyl?",
+   "a": "Yes. The flashing where the two materials meet is the detail we plan first."
+  },
+  {
+   "q": "Will the new shingles look different from the old ones?",
+   "a": "Yes, they will be lighter at first. They weather in."
+  },
+  {
+   "q": "Do I need to stain cedar?",
+   "a": "No. Stained and bare cedar are both fine; stain slows the grey."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory; MassGIS coastline distance; US Census ACS 2020-24 (B25034); our project records."
+}

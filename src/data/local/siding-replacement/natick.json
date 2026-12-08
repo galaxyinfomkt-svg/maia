@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "natick",
+ "meta": "Siding replacement in Natick, MA: three vintages of wall, a tear-off to the sheathing, lead and asbestos rules, and a written scope for hidden damage.",
+ "answer": "Maia Construction re-sides Natick houses from the sheathing out. Every layer comes off, whatever is soft behind it gets repaired, and a new drainable wrap and flashing go on before new cladding. Hidden damage is priced at an agreed rate set down in the written scope.",
+ "housesHeading": "Three vintages of wall",
+ "houses": [
+  "The Census counts 22% of Natick homes as built before 1940, 45% before 1960 and 61% before 1980. Those are three different walls. In the oldest group the original boards can still be under later cladding. A mid-century house can hide asbestos-cement shingles under a newer layer. The youngest group is mostly first-generation vinyl, now at the end of its life.",
+  "Siding is often put up over an earlier layer, and sometimes two. Nobody can say how many until the wall is opened. Once it is bare we look at sheathing, sills and band joists, photograph what is wrong and repair it at the rate in your scope, so the final bill holds nothing you have not seen.",
+  "A new layer over the old one is rarely wise. It buries the same flashing faults and adds weight to the wall. When the cladding is brittle vinyl, aluminium, asbestos-cement or painted wood that will not hold paint any more, it should come off."
+ ],
+ "materialHeading": "What follows the tear-off",
+ "material": [
+  "The bare wall is wrapped in a drainable housewrap with taped seams. Every window and door gets flashing, and any place where a roof ends against a wall gets a kick-out. Only then does the cladding go on. Choosing vinyl, fiber cement, cedar or clapboard is a separate decision, and each of those has its own page here."
+ ],
+ "permitHeading": "Old paint, old shingles and the permit",
+ "permit": "On a house built before 1978, the federal lead-safe rules reach any work that disturbs painted surfaces, so ask in writing how it will be handled. Removing and disposing of asbestos-cement shingles is regulated by MassDEP. A building permit for a re-side is applied for by the contractor at the town's building department.",
+ "nearbyHeading": "A full tear-off in town",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our Natick job was a full tear-off and replacement, ending in grey vinyl over the original brick base with black shutters and white trim. It was a whole-wall job of the kind described here."
+ },
+ "faqs": [
+  {
+   "q": "How do I know my siding has reached the end?",
+   "a": "Press a thumbnail into the vinyl on a cold morning. Look for boards that shed paint, or for stains inside. Any of those points toward a tear-off."
+  },
+  {
+   "q": "What if you find rot behind the siding?",
+   "a": "We photograph it and repair it at the rate written in your scope, so you see it before you pay for it."
+  },
+  {
+   "q": "Do I need to move out?",
+   "a": "No, the work is outdoors. The contract lists a start and a completion date."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A; our project records."
+}

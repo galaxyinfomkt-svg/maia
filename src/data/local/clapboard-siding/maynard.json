@@ -1,0 +1,35 @@
+{
+ "service": "clapboard-siding",
+ "city": "maynard",
+ "meta": "Clapboard siding in Maynard, MA: wood, fiber cement or vinyl lap for Colonial Revival and four-square houses, with corner boards and casings.",
+ "answer": "Maynard homeowners call us for lap siding in three materials: primed wood, fiber cement and vinyl. We plan the boards and their trim as a single drawing, so each course finishes cleanly at the window heads and the house reads as it always did.",
+ "housesHeading": "A town of clapboard-era houses",
+ "houses": [
+  "The state's inventory for Maynard holds 1,069 buildings, the earliest dated 1764. Only 5 are older than 1800, against 270 from the 1800s and 656 from the first half of the 1900s, the largest group. Colonial Revival, with 267 entries, is the style recorded most often.",
+  "A Colonial Revival or four-square house gets its character from lines more than ornament. The shadow of each lap, the vertical boards at the corners, the base course and the frames of the windows all count, and a new wall that buries them leaves the house looking flat. Trim gets mended first, and the courses are spaced so that no narrow strip is left at a window head.",
+  "When only part of a wall is redone, the old reveal sets the standard. New boards copy the visible width of the ones beside them, and the seam is staggered so the line stays straight."
+ ],
+ "materialHeading": "Choosing the board",
+ "material": [
+  "Wood looks the most like the original, with every board primed on its back and painted after it is up. Fiber cement lap casts a similar shadow, takes paint, and does not rot. Vinyl needs the least upkeep and sits better on a plain house than on a formal Colonial Revival front. Samples of all three come to the estimate, and we open up any aluminium wrapped around old trim, since metal can cover rot."
+ ],
+ "permitHeading": "Listing and review",
+ "permit": "Our fact sheet lists no local historic district and no National Register district in Maynard, so no commission needs to approve a change of siding in advance. A building permit is still part of the job, and it is the contractor's to file. If the paint on the walls predates 1978, put the lead-safe question to us in writing.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can vinyl clapboard suit an early twentieth-century house?",
+   "a": "It can, as long as the corner boards and window casings are rebuilt so they stand out from the wall as the old ones did."
+  },
+  {
+   "q": "Do I need to repaint new wood clapboard?",
+   "a": "The boards come primed, and finish coats go on after they are hung. After that it is ordinary painted wood."
+  },
+  {
+   "q": "What happens at a wall where half is old?",
+   "a": "The new boards follow the reveal of those that stay."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; our project records."
+}

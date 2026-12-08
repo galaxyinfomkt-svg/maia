@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "maynard",
+ "meta": "Window replacement in Maynard, MA: insert or full-frame, glass for gas-heated houses, and the 2026 Mass Save and tax-credit facts. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Maynard, measuring each opening itself and flashing each new unit. Sound frames take an insert, and soft sills call for a full-frame unit. The price is in writing, per opening, and costs nothing to get.",
+ "housesHeading": "Gas, electric and what each window costs to run",
+ "houses": [
+  "Of Maynard's 4,821 occupied homes, the Census counts 2,970 heated with utility gas, 665 with electricity and 920 with oil. Gas is the majority fuel here, so for many houses a window upgrade is mostly about comfort, drafts and condensation. In the homes heated by electricity or oil, better glass is also a lever on the fuel bill.",
+  "The age of the glass matters too. A double-pane unit that has fogged inside has a failed seal, and an older house may still have wood sashes hung on weights inside the wall. When the weights are removed, the pockets beside the frame should be insulated, not left empty.",
+  "Each opening is measured separately, since old frames are rarely square, and ordered to the smallest dimension."
+ ],
+ "materialHeading": "Insert or full-frame",
+ "material": [
+  "An insert fits in the frame you have and leaves the casing indoors alone, so it suits a frame and sill that are sound. Full-frame replacement removes everything to the rough opening, which is the answer when the sill has softened. Our job photos show Marvin and Pella windows. Glass coatings are chosen by direction, and bedroom egress is checked before an order is placed."
+ ],
+ "permitHeading": "Mass Save, the credit and the energy code",
+ "permit": "Plan on a building permit for window replacement; we file it. Eversource supplies both electricity and gas here, and Eversource is a Mass Save sponsor. For 2026 Mass Save lists $75 per window only for replacing single-pane windows with ENERGY STAR Most Efficient models, counted in a Home Energy Assessment first; check masssave.com for current terms. The federal credit applied through December 31, 2025. Maynard adopted the stretch energy code on July 1, 2012 and the specialized code on January 1, 2024.",
+ "nearbyHeading": "Windows we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest window job with pictures is in Woburn, 15 miles east: replacement windows and a bay on a ranch, finished with a curved PVC casing around a Palladian arch. It does not show an older frame with weights."
+ },
+ "faqs": [
+  {
+   "q": "Does a gas-heated house gain anything?",
+   "a": "Comfort and less fogging more than fuel savings. The seal around the frame also stops drafts."
+  },
+  {
+   "q": "Can the old weights stay in the wall?",
+   "a": "They come out, and the empty pockets are insulated."
+  },
+  {
+   "q": "Can I still claim the federal credit?",
+   "a": "Not for 2026 work. It applied through December 31, 2025."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08); our project records."
+}

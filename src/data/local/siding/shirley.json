@@ -1,0 +1,41 @@
+{
+ "service": "siding",
+ "city": "shirley",
+ "meta": "Vinyl siding in Shirley, MA: standard or foam-backed panels for the 1980s to 2000s houses that fill the town. Free written estimate. HIC #204634.",
+ "answer": "Maia Construction hangs vinyl on Shirley houses, in standard or foam-backed panels. Housewrap that drains goes up first, with flashing at each window and door. The shop is in Charlton, and the estimate is written and free.",
+ "housesHeading": "A town of vinyl-era houses",
+ "houses": [
+  "By the Census, the typical Shirley home dates from 1984. The 1980s account for 17% of the homes, the 1990s for 13% and the 2000s for 18%, which together make 48% of the housing. Houses of that age are likely to be wearing their first siding, and their walls are the kind vinyl suits.",
+  "First-generation vinyl tends to age unevenly. Sun-facing walls go chalky and a shade lighter while a shaded wall still looks new, so a house can end up two colours. Panels fastened tight rippled in the first hot spell, and old panels turn brittle and split at the corners.",
+  "The state code sets Shirley's design wind speed at 116 mph. A panel is made to hang from slotted holes and slide a little. Each nail goes in the middle of its slot, left loose enough to move, at the spacing the maker publishes for that wind rating."
+ ],
+ "materialHeading": "Standard or foam-backed panel",
+ "material": [
+  "Half of Shirley's occupied homes, 49%, are heated with oil. A foam backer stiffens the panel and warms the wall, which pays off most where the wall behind has little insulation and the oil tank is working hard. Behind a newer, well-insulated wall the stiffness is the main gain. A standard panel in a heavier gauge is a sensible middle for a house from the 2000s."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Expect a building permit for siding, with Shirley's building department deciding what the job needs. We file as the contractor, quoting HIC #204634. State law also requires a written contract for anything over $1,000: start and finish dates, a payment schedule, and a deposit no larger than a third of the price.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "No Shirley job has been photographed yet. The closest vinyl project is in Hudson, 11 miles south, where a gambrel-roof house was clad entirely in olive-green vinyl."
+ },
+ "faqs": [
+  {
+   "q": "Why are the nails left loose?",
+   "a": "A panel that cannot slide has nowhere to go when the sun heats it. Its length can change by about a quarter inch between a January night and a July afternoon."
+  },
+  {
+   "q": "Is the foam backing worth paying for?",
+   "a": "Mainly on an older wall with thin insulation. The stiffer panel also lies flatter."
+  },
+  {
+   "q": "How far do you travel to reach Shirley?",
+   "a": "The shop is 40 road miles off, along I-190, I-290 and Route 20, which is about 57 minutes without traffic."
+  }
+ ],
+ "derived": {
+  "48": "17+13+18"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25040); 780 CMR Table 301.2(2); M.G.L. c. 142A; our project records."
+}

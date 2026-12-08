@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "harvard",
+ "meta": "Clapboard in Harvard, MA: Colonial Revival, Federal and Greek Revival walls, choosing wood, fiber-cement or vinyl lap, and the town's historic districts.",
+ "answer": "Maia Construction does clapboard work in Harvard, in primed wood, fiber-cement lap or vinyl, with corner boards, casings and water table repaired before the boards go on. Exposure on a partial wall is matched to the old.",
+ "housesHeading": "Colonial Revival to Greek Revival",
+ "houses": [
+  "Harvard has 411 buildings in the state inventory. Colonial Revival leads the style count at 87, and Federal and Greek Revival follow with 39 each. Of those with a date, 134 are from the 1800s. For houses like these, the road view comes down to board width and how the boards meet the corners.",
+  "The word clapboard describes a lapped profile that can be milled in wood, fiber cement or vinyl. Redo one wall and the exposure must match the rest, or the join shows. Redo them all and the courses are planned from the window heads.",
+  "Trim comes ahead of boards. Corner boards, casings and the water table are mended first, and wood boards get primer on the back. Aluminum wrapped around old trim can hide rot, so it is taken off, not wrapped again."
+ ],
+ "materialHeading": "Which lap for which wall",
+ "material": [
+  "Wood suits the wall where the original look matters most. Fiber-cement lap gives a painted-wood appearance that does not rot. Vinyl clapboard keeps the lapped line. We set all three out in your scope, wall by wall."
+ ],
+ "permitHeading": "Local historic districts",
+ "permit": "Three local historic districts exist here: Fort Devens, Harvard Common and Harvard Shaker Village. A change to the outside of a building in one of them, if visible from a public way, can require a certificate from the district commission first. Harvard Center and Fruitlands Museum are National Register districts only, and that listing on its own does not limit what an owner may do with private money.",
+ "nearbyHeading": "A clapboard-tagged job nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Only one photographed job is tagged for clapboard: a Woburn ranch, 22 miles east, with new vinyl, replacement windows and curved PVC trim. A ranch is not a Federal or Greek Revival house, so treat it as a trim and finish reference."
+ },
+ "faqs": [
+  {
+   "q": "Does clapboard mean wood?",
+   "a": "No, it names the lapped shape of the board, whatever it is made of."
+  },
+  {
+   "q": "May I redo a single elevation?",
+   "a": "Yes, if the reveal can be matched to the other walls and the trim beneath is sound."
+  },
+  {
+   "q": "Is wrapping old trim a shortcut?",
+   "a": "It is one we avoid, because wrap hides decay. Trim gets repaired first."
+  }
+ ],
+ "sources": "MACRIS inventory via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

@@ -1,0 +1,39 @@
+{
+ "service": "siding-replacement",
+ "city": "dover",
+ "meta": "Siding replacement in Dover, MA: tear-off to the sheathing, hidden damage priced at an agreed rate, and the lead rule for houses built before 1978.",
+ "answer": "Re-siding a Dover house starts with the old siding coming off, all of it, so the sheathing underneath can be seen and repaired. Maia Construction writes the scope with an agreed rate for hidden damage, so you know what a surprise would cost. Estimates are free.",
+ "housesHeading": "What 61% of the town has in common",
+ "houses": [
+  "The Census says 61% of Dover's homes were built before 1980, 23% before 1960 and 10% before 1940. That spread matters because the layers differ by age. The early-1900s farmhouse often carries painted wood under a later skin, the 1960s ranch more often aluminum or early vinyl, and the 1970s contemporary may still wear its original stained cedar or plywood panels.",
+  "The decision to replace usually comes when repair stops working: panels that crack when pressed, a coating that will not hold, stains that return after each patch. At that point another repair is money spent on the same wall. Covering over is rarely wise, because it seals in whatever the wall is hiding.",
+  "Once the old siding is down, the sheathing and framing get a proper look. Boards behind downspouts, the sill at the bottom of the wall, and the band joist are the places that go soft first. We photograph each one, and the agreed rate in your written scope settles the price before any argument starts.",
+  "Houses built before 1978 bring the federal lead-safe rule, which applies when painted surfaces are disturbed. We do not claim a certification we cannot show, so ask any contractor in writing how it will be handled. If old asbestos-cement shingles are found under later siding, the state regulates how they are removed."
+ ],
+ "materialHeading": "Pick the material after the wall is known",
+ "material": [
+  "The new skin is a second decision: vinyl, fiber cement, cedar or a clapboard profile each has its own page. What matters here is that the wall behind it be sound. A good replacement is priced on the tear-off and the repair rate, then the product."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Expect a building permit for a re-side. The town's building department decides, and we file it.",
+ "nearbyHeading": "A tear-off in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Four miles northwest of Dover, in Natick, we stripped a split-level and re-sided it in grey vinyl over the original brick base, finishing with black shutters and white trim. It shows the old skin off and the new one on."
+ },
+ "faqs": [
+  {
+   "q": "How long will the old siding last?",
+   "a": "There is no single answer. Press a panel on the sunny side; if it cracks or the wall keeps staining, replacement is near."
+  },
+  {
+   "q": "What if the sheathing is rotted?",
+   "a": "We photograph it and repair it at the rate agreed in your written scope, before new siding goes on."
+  },
+  {
+   "q": "Is the house usable during the work?",
+   "a": "Yes. Old siding goes into a container on site, and we cover walkways and plantings."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A; our project records."
+}

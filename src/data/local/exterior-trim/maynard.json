@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "maynard",
+ "meta": "Exterior trim in Maynard, MA: brackets, porch parts, fascia and casings on Italianate, Victorian and four-square houses. Free written estimate.",
+ "answer": "Maia Construction rebuilds exterior trim on Maynard houses: brackets, fascia, soffit, porch columns, casings and corner boards. Wood that has rotted is replaced in PVC or primed lumber, and shaped pieces are copied. The estimate is written and costs nothing.",
+ "housesHeading": "Trim on houses with something to say",
+ "houses": [
+  "The state inventory records 1,069 buildings in Maynard, and the styles it lists most are Colonial Revival, with 267, Four-square with 72, Victorian Eclectic with 71 and Italianate with 68. Those are trim-heavy houses: Italianate brackets under deep eaves, wide Victorian porches, the boxed cornice of a four-square. Their detail is old wood under many coats of paint, and it rots where paint cannot see.",
+  "Brackets and porch columns fail at their joints. Water gets in where a bracket meets the soffit, at the top of a column under the porch roof, or where a rail meets a post, and the paint hides the soft wood for years. Probing with an awl tells more than a look from the street.",
+  "Roof snow adds to it. The state code sets a ground snow load of 50 psf and 35 psf on a flat roof, and the town gets 49 inches of precipitation a year. Meltwater at a roof edge runs behind the fascia, and ice dams push it further in."
+ ],
+ "materialHeading": "Copying a bracket or a column",
+ "material": [
+  "A rotted bracket or section of crown is traced and copied, either in wood or in PVC that takes paint the same way. Flat stock such as fascia, frieze and casing goes back in PVC, which does not rot. Soffit is replaced with vents sized for the attic. When a piece cannot be bought, we template it and cut it to fit, then prime every face and end before it goes up."
+ ],
+ "permitHeading": "Historic check and permits",
+ "permit": "The facts we hold show no local historic district and no National Register district in Maynard, so a change to trim on a private house does not go to a commission first. Whether a like-for-like repair needs a building permit is for the town's building department to say. Disturbing painted trim on a house built before 1978 brings in the federal lead-safe rules.",
+ "nearbyHeading": "A porch and trim we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The nearest trim work with pictures is in Worcester, 22 miles southwest: a Dutch Colonial with its front porch rebuilt and new trim around vinyl siding. It shows porch work and finish trim, and no brackets."
+ },
+ "faqs": [
+  {
+   "q": "Can a missing bracket be replaced?",
+   "a": "Yes. We copy a surviving one, or work from a photograph, and cut it in wood or PVC."
+  },
+  {
+   "q": "Is there rot behind this peeling paint?",
+   "a": "Peeling in a line below the gutter often means yes. We probe before quoting."
+  },
+  {
+   "q": "Will PVC look like painted wood?",
+   "a": "On a flat board, yes. Shaped pieces take a little more care to match."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; 780 CMR Table 301.2(2); NOAA RCC-ACIS; EPA RRP rule; our project records."
+}

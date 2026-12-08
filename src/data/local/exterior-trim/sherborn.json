@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "sherborn",
+ "meta": "Exterior trim in Sherborn, MA: fascia, soffit, corner boards and sills rebuilt where snow and ice dams push water in. Free written estimate.",
+ "answer": "Maia Construction rebuilds exterior trim on Sherborn houses: fascia, soffit, corner boards, casings and porch parts. Rotted wood comes out in favor of cellular PVC or new wood, and soffit venting is sized to the attic. Pricing is on paper and free.",
+ "housesHeading": "Snow load and where it goes",
+ "houses": [
+  "The state code gives Sherborn a ground snow load of 40 psf and 35 psf for a flat roof. All of it melts, and meltwater heads for the roof edge first. That is why fascia and soffit are the parts of a house that fail early here.",
+  "Ice dams push water behind fascia and into soffits. The usual places for rot to begin are the fascia behind a gutter, the foot of a corner board and any sill that holds water. A stained soffit or a soft board under a gutter says the water has been getting in for some time.",
+  "A rebuilt edge is only as good as its detail. Sills are pitched away from the wall, and soffits are vented to suit the attic, so the roof's own moisture has somewhere to go. Custom profiles are copied, or cut on site where nothing on the shelf fits."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house asks",
+ "material": [
+  "Cellular PVC goes where water sits: fascia, sills, the base of corner boards. Wood stays where the house calls for it, on visible profiles and period casings. PVC is white all the way through and can be painted. We open wrapped or painted-over trim before pricing, because the estimate depends on how far the rot has gone."
+ ],
+ "permitHeading": "Permit and the historic district",
+ "permit": "Replacing like for like is often ordinary repair, and the town's building department decides whether a permit applies. The exception is the Sherborn Center Local Historic District, where a trim change that shows from a public way, such as a casing or cornice profile, can need the district commission's certificate before work starts. On a house built before 1978, scraping painted trim brings in federal lead-safe rules.",
+ "nearbyHeading": "Trim on a porch job",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 22 miles from Sherborn, we replaced worn cedar shingles with blue-grey vinyl on a Dutch Colonial and rebuilt its front porch. The porch is the trim work on that job. It is not a Sherborn address."
+ },
+ "faqs": [
+  {
+   "q": "Why does the fascia behind my gutter rot?",
+   "a": "Water runs back along the roof edge into the board, and the gutter hides it. That is why we open the board before we price."
+  },
+  {
+   "q": "Do you rebuild front porches?",
+   "a": "Yes. Porch trim is part of our exterior work, and the Worcester job above included a rebuilt front porch."
+  },
+  {
+   "q": "Can you add vents when you replace soffit?",
+   "a": "Yes. The vent area is matched to the attic when the soffit goes back on."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); M.G.L. c. 40C; EPA RRP rule; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "maynard",
+ "meta": "Cedar shingle siding in Maynard, MA: new walls, patches and woven repairs on Capes, bungalows and gables. Stainless fasteners. Free written estimate.",
+ "answer": "Maia Construction lays cedar shingle siding in Maynard and repairs it, a shingle at a time or a whole wall. Shingles are coursed by hand, fixed with stainless nails and backed by a breathable layer so the wall can dry. The estimate is written and free.",
+ "housesHeading": "Where shingles belong in Maynard",
+ "houses": [
+  "Maynard's inventory counts 46 bungalows and 39 Capes among its recorded houses, and these small, low-roofed types are where cedar looks right. A bungalow's wide gable, a Cape's plain rectangle and the dormers on both are all surfaces a shingle wall wraps well. A shingled gable above a clapboard first floor is also a common way to mix the two.",
+  "A shingle wall is built course by course. Each shingle covers the joint below it, offset by at least an inch and a half, and takes two stainless or hot-dipped nails, because plain steel rusts and stains the wood. The first course is kept clear of the ground and the backs of the shingles are left room to breathe.",
+  "For an existing wall, the usual work is repair. A split or missing shingle is pulled and a new one is woven in, in step with the pattern around it."
+ ],
+ "materialHeading": "Colour over time",
+ "material": [
+  "Maynard is 26 miles from the coast at 164 feet of elevation. New cedar is pale gold, and it greys over the first seasons, the sunniest wall first. A fresh shingle beside a weathered wall will look lighter for a season or two, which is why a repair patch is not worth fussing over. Red or white cedar can be left to weather or ordered with a stain, and we write the choice into the scope."
+ ],
+ "permitHeading": "Permit and paint",
+ "permit": "Reshingling a wall is siding work and falls under a building permit from the town, filed by the contractor. If the old shingles carry paint and the house is from before 1978, the federal lead-safe rules apply when they come off, and you should ask in writing how that will be managed.",
+ "nearbyHeading": "Cedar we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "In Reading, 18 miles east, hand-coursed western red cedar went onto a gambrel-roofed addition with new white trim and corner boards. That is a new wall, not a repair."
+ },
+ "faqs": [
+  {
+   "q": "Will new shingles match the weathered ones?",
+   "a": "Not at first. New cedar is lighter and takes a season or two to catch up."
+  },
+  {
+   "q": "Why stainless nails?",
+   "a": "Plain nails rust and streak the cedar. Stainless or hot-dipped ones do not."
+  },
+  {
+   "q": "Can a few shingles be replaced?",
+   "a": "Yes. They are woven in singly, in the pattern."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; EPA RRP rule; our project records."
+}

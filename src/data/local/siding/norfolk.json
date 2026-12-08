@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "norfolk",
+ "meta": "Vinyl siding in Norfolk, MA: houses from the 1980s on open lots, wind rated panels, foam-backed or standard vinyl, and how we file the permit. HIC #204634.",
+ "answer": "Maia Construction puts vinyl siding on Norfolk houses, reaching town from the Charlton shop by I-90, I-495 and Route 20: 45 road miles, about 65 minutes with no traffic. Panels go up over drainable wrap with flashing at each opening, and the estimate is written and free.",
+ "housesHeading": "Norfolk's houses are mostly from the 1980s and after",
+ "houses": [
+  "According to the Census, the typical Norfolk home dates to 1984, and 23% of the town's homes come from the 1980s alone. Siding that old is usually the first set the house has had. By now it tends to show fading on the sunny walls, panels split at the lower edge, and lap joints that no longer lock.",
+  "The structure behind that siding is generally simpler than on an older house, because the sheathing is sheet stock over regular framing. Where we do find moisture, it is likely to sit at an unflashed window head or below a roof edge that ends against a wall.",
+  "The state building code gives Norfolk a design wind speed of 121 mph. We read the panel's published wind rating against that number, then nail each course at the spacing its maker requires, giving the gable ends and the top course the most attention."
+ ],
+ "materialHeading": "Picking a vinyl for a newer wall",
+ "material": [
+  "A house built since the 1980s probably has insulation inside the wall already, so foam-backed vinyl adds less heat here than on an older wall. What it still adds is stiffness, which keeps long runs flat and helps a panel stand up to impact. A heavy-gauge standard panel is a reasonable alternative, and we will lay out both on your wall."
+ ],
+ "permitHeading": "The permit and your contract",
+ "permit": "The building permit is filed by us with the town's building department, as the contractor. Your written contract carries our Massachusetts HIC registration number and the dates the job starts and ends.",
+ "nearbyHeading": "Vinyl work close to Norfolk",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have not photographed a Norfolk siding job. The closest vinyl job with pictures is a split-level in Natick, 11 miles north, re-clad in grey vinyl with black shutters and white trim over its original brick base."
+ },
+ "faqs": [
+  {
+   "q": "My siding is faded but not cracked. Is it done?",
+   "a": "Not necessarily. Fading alone is a look problem. Press a thumbnail into a panel on the sunny side on a cold day; if it cracks, the vinyl has aged out."
+  },
+  {
+   "q": "Can you replace just the south wall?",
+   "a": "You can, but the new panels will not match the faded ones. We usually say so before anyone commits."
+  },
+  {
+   "q": "Will you clear away the old siding?",
+   "a": "Yes, and we sweep the yard for nails when the job ends."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR Table 301.2(2); M.G.L. c. 142A; our project records."
+}

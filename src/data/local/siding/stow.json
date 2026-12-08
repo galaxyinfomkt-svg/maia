@@ -1,0 +1,41 @@
+{
+ "service": "siding",
+ "city": "stow",
+ "meta": "Vinyl siding in Stow, MA: panels hung to move with the weather over taped wrap, foam-backed or plain, quoted in writing. HIC #204634.",
+ "answer": "In Stow we put up vinyl siding, foam-backed or plain, on drainable wrap with taped seams. The shop in Charlton is 36 road miles away along I-290, Route 20 and Route 62, and every estimate is written and free.",
+ "housesHeading": "Stow's 1974 house and its newer neighbours",
+ "houses": [
+  "The Census dates the typical Stow home to 1974, and the 1970s supply 17% of the housing. Another 25% went up in the 2000s and 2010s. A seventies house still wearing its first vinyl has had decades of sun, and that vinyl is likely brittle. Houses from the 2000s and later are a different case, and the first question there is condition, not age.",
+  "Fastening makes the difference. A panel can change length by about a quarter inch between a January night and a July afternoon, so it is hung with room to slide and never nailed tight. A pinned panel buckles.",
+  "Moisture control sits behind the siding: drainable housewrap with taped seams, flashing at every opening, and kick-out flashing where a roof's edge runs into a wall. Those details decide where water goes when it gets past the vinyl."
+ ],
+ "materialHeading": "Standard, or foam-backed",
+ "material": [
+  "An insulated panel carries a foam backer, so it is stiffer and the wall behind it a little warmer. That counts most on an older wall with thin insulation, and 60% of Stow's homes were built before 1980. Newer walls often start with more insulation, so a plain panel can be the sounder buy there. We quote both on paper and let the numbers sit side by side."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Stow's building department issues the permit, and we file it as your contractor. Massachusetts also requires a written contract for home work above $1,000: dates for starting and finishing, a payment schedule, and the contractor's HIC number, which for us is 204634. A deposit cannot pass one-third of the price.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Four miles southwest, in Hudson, we covered a gambrel-roof home in olive-green vinyl. It is the nearest finished vinyl job we have photographed, and the gallery has no Stow address yet."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl from the 1970s stay on?",
+   "a": "If the panels still flex and are only dull, they can stay for now. A panel that snaps when pressed on a cold day is spent."
+  },
+  {
+   "q": "Does a house from the 2000s need foam-backed panel?",
+   "a": "Not necessarily. The foam helps most where the wall is thin on insulation, and the estimate shows what each option adds."
+  },
+  {
+   "q": "What if you find rot under the siding?",
+   "a": "The written scope carries an agreed rate for hidden damage, so what it costs is settled before anyone finds it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); M.G.L. c. 142A; our project records.",
+ "derived": {
+  "25": "13+12"
+ }
+}

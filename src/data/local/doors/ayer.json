@@ -1,0 +1,41 @@
+{
+ "service": "doors",
+ "city": "ayer",
+ "meta": "Door installation in Ayer, MA: entry doors, patio sliders and storm doors set on flashed sills, for houses and multi-family buildings. Free estimate.",
+ "answer": "Maia Construction replaces entry doors, patio sliders and French doors in Ayer, for owners of single houses and for landlords with two- to four-unit buildings. We probe the opening for rot before we quote, and the quote is written and free.",
+ "housesHeading": "Houses, flats and the doors between them",
+ "houses": [
+  "Ayer's housing splits in two. The Census counts 1,990 detached homes and 405 attached ones among 3,891, and another 777 homes sit in buildings of two to four units, with 69% of households owning. A detached house has its own front, patio and side doors. A small apartment building has a shared front door that takes far more use than any single-family entry.",
+  "A shared entry fails sooner for plain reasons: more hands on the handle, more slams, more wet boots dragged across the threshold. The latch wears, the closer loses adjustment and the sill soaks. Replacing the unit without checking the framing under it brings the same trouble back in a few seasons.",
+  "Cold is the test. The town centre averages 5 nights a year at or below zero, and a poor weatherstrip shows itself in drafts and frost on the inside of the glass. We swap the unit and examine the opening beneath it during one visit."
+ ],
+ "materialHeading": "Fiberglass, steel or glass",
+ "material": [
+  "Fiberglass slabs are our choice for an entry that meets the weather, since they keep their shape and do not dent or rust. Insulated steel is sensible for a side door under cover. At the back, a slider saves floor space and a French pair seals more tightly shut. All of them are seated on a sill pan, anchored into the framing and hung with long hinge screws. For a shared entry in a multi-unit building, we confirm the hardware and closer with the owner before ordering."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Putting a new door in the old opening is usually ordinary repair. Moving or enlarging an opening is not, and Ayer's building department decides which you have. In a rental building we confirm who owns the door before work starts, and we file the permit whenever one is required.",
+ "nearbyHeading": "A door job on record",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 33 miles southeast of Ayer, a sliding patio door and a fiberglass entry with sidelights were replaced. Each was insulated, set and finished with full casing. It is our nearest photographed door job."
+ },
+ "faqs": [
+  {
+   "q": "Can one visit cover a landlord's several units?",
+   "a": "Often. Each door is its own line in the written estimate, so work can be grouped or spread out."
+  },
+  {
+   "q": "Why does my entry stick when it is cold?",
+   "a": "Frost or water in the sill is moving something. Planing the edge hides the symptom and leaves the wet opening."
+  },
+  {
+   "q": "Will the trim inside match?",
+   "a": "New doors are cased inside, and we match the existing casing style where we can."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); NOAA RCC-ACIS, 1991-2020 averages; our project records.",
+ "derived": {
+  "777": "368+409"
+ }
+}

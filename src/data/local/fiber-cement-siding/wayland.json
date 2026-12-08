@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "wayland",
+ "meta": "Fiber-cement siding in Wayland, MA: HardiePlank over detached houses, gapped, flashed and blind-nailed to the 119 mph code wind. Written estimate.",
+ "answer": "For Wayland homeowners who want the look of painted lap siding without the paint schedule, Maia Construction hangs HardiePlank. The board is dense and heavy, so we install it to the manufacturer's instructions. A written estimate is free.",
+ "housesHeading": "Detached houses and wind",
+ "houses": [
+  "Of Wayland's 5,245 homes, 4,131 are detached, and 79% are single-family. A detached house presents four walls to the weather instead of sharing any. Under the state code the town's design wind speed is 119 mph, so the nailing pattern and the panel's rated resistance are checked against that figure rather than assumed.",
+  "A rigid board cannot hide a hollow. In low evening sun every dip in the framing throws a shadow along the course. With a straightedge we read the wall before the first board goes up, and we shim or furr out the low spots, and bad sheathing is fixed first. Vinyl will flex over a wavy wall; this will not.",
+  "The material is also heavy. Cutting it throws dust, so cuts are made with dust control. Every cut edge is sealed before installation."
+ ],
+ "materialHeading": "Clearances, joints and paint",
+ "material": [
+  "Water is what ruins a fiber-cement wall, so the layout is about keeping boards dry. Their lower edge sits above roof shingles, deck boards and soil. Behind every joint where two boards meet goes a strip of flashing, and the joint is left with a small gap. Where the profile permits it we nail through the top edge so no nail head is visible. You can buy the boards pre-colored (ColorPlus) or primed for painting after they are up. The maker's coverage depends on the job being done to its specification, so ask for those terms directly."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Expect a building permit for a whole-wall change to fiber cement. We submit the application with our HIC registration number, and Wayland's building department makes the call on what applies.",
+ "nearbyHeading": "HardiePlank on a carriage house",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 10 miles west of Wayland, we hung HardiePlank on a new carriage house. It was a new building, not a re-side of an old house, so it shows the finished board and its clearances rather than a tear-off."
+ },
+ "faqs": [
+  {
+   "q": "Can fiber cement go on a house that now has vinyl?",
+   "a": "The vinyl comes off first, because the board needs a flat, sound wall behind it and that cannot be judged until the old skin is gone."
+  },
+  {
+   "q": "Will the color fade or chalk?",
+   "a": "Any exterior finish ages. Ask the maker for the finish terms, and we will put the choice of pre-colored or primed in your written scope."
+  },
+  {
+   "q": "How close can the boards run to a roof?",
+   "a": "Clear of it. The lower edge stays above roof shingles, decks and soil, and the gap goes in the written scope."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-24 (B25024); our project records."
+}

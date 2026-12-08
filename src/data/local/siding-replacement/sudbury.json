@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "sudbury",
+ "meta": "Siding replacement in Sudbury, MA: tear-off to the sheathing on mid-century and 1970s houses, with rot priced at an agreed rate. Free written estimate.",
+ "answer": "When a Sudbury house is due for new siding, Maia Construction removes the old down to the sheathing, handles whatever is behind it at a rate agreed beforehand, and puts up a new wall with wrap and flashing. The written scope names the material.",
+ "housesHeading": "Mid-century walls, opened up",
+ "houses": [
+  "The Census shows a mid-century wave in Sudbury: 17% of homes date from the 1950s and 18% from the 1960s, which makes 35% from those two decades alone. Walls that age have usually had more than one siding. What shows today is often a second or third skin, with the original beneath it.",
+  "Nothing is promised about a wall until it is open. Behind the old siding we inspect the sheathing, sills and band joists, where a slow leak has had decades to work. Rot we find is fixed and photographed, then billed at the agreed rate, so you see the damage before paying for it.",
+  "A further 54% of Sudbury homes predate 1980, and the usual reasons for replacing first-generation walls apply to them: brittle vinyl, aluminium worn through its coating, and painted wood that will not hold paint."
+ ],
+ "materialHeading": "Over the old, or off it",
+ "material": [
+  "A tear-off leaves the choice open. The new wall need not be the same as the old; vinyl, fiber cement, cedar shingle and clapboard are all possible once the sheathing is sound and wrapped. We rarely advise laying new siding over old, since that defers the cost and lets the problem grow where nobody can see it."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "The permit for a replacement goes to Sudbury's building department, and we file it. On a house built before 1978, painted surfaces we disturb are covered by federal lead-safe rules; put the question of handling to every bidder and ask for the answer on paper. Under later siding on a mid-century house there can be asbestos-cement shingles, which MassDEP regulates.",
+ "nearbyHeading": "A recent tear-off",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 8 miles southeast, the siding on a split-level came off down to the sheathing and grey vinyl went up over the brick base that was there to begin with, with black shutters and white trim to finish."
+ },
+ "faqs": [
+  {
+   "q": "Must the old siding come off first?",
+   "a": "Nearly always. Covering a failing wall leaves the failure in place."
+  },
+  {
+   "q": "How will I know what the rot costs?",
+   "a": "Not until the wall is open, which is why the contract fixes the rate in advance."
+  },
+  {
+   "q": "Can I switch material during a replacement?",
+   "a": "Yes, and the tear-off is the time to do it."
+  }
+ ],
+ "derived": {
+  "35": "17+18"
+ },
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; MassDEP 310 CMR 7.15; our project records."
+}
