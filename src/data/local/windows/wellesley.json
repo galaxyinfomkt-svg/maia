@@ -1,0 +1,38 @@
+{
+ "meta": "Window replacement in Wellesley, MA, from 1950s sash to 1990s sealed glass. Insert or full-frame, with 2026 Mass Save terms. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Wellesley houses one opening at a time. Each one is judged on its frame and sill, then either fitted with an insert or rebuilt full-frame, and you get the price in writing before any glass is ordered.",
+ "housesHeading": "Cord-and-weight sash and failed seals",
+ "houses": [
+  "Thirteen percent of Wellesley homes date from the 1950s, per the Census. Original double-hungs from that period often hang on sash cords with iron weights inside the jamb. Those hollow pockets stay open to the cold unless someone packs them, so the weights come out, the cavity gets insulation, and only then does the new unit go in.",
+  "Houses from the 1980s and 1990s make up 4% and 5% of the stock. Glass from those years is where sealed units fail, showing a milky film between the panes. Nothing on the outside can restore that, which is why the sash is swapped.",
+  "Squareness decides the method. Three width and height readings per opening, taken at top, middle and bottom, set the order size to the smallest of them. A sound frame and sill allow an insert behind the existing casing. Soft wood at the sill or a racked frame means pulling the whole frame. Bedroom openings are checked for escape size before the order goes in."
+ ],
+ "materialHeading": "Which glass for which fuel",
+ "material": [
+  "Wellesley burns gas in about 70% of homes, oil in 15% and runs electric in 13%. Where the bills are electric, tighter glass pays back faster, because each lost kilowatt-hour is an expensive one. A gas house does well with a standard double-pane low-e unit and a well-foamed perimeter. The coating is picked wall by wall, depending on sun exposure."
+ ],
+ "permitHeading": "Mass Save, the town power plant and the stretch code",
+ "permit": "The town runs its own Wellesley Municipal Light Plant, so Mass Save incentives do not reach the electric bill. Gas customers are served by National Grid, which does sponsor Mass Save. The 2026 listing offers $75 per window, only for swapping single-pane windows for ENERGY STAR Most Efficient ones after a Home Energy Assessment. Confirm current terms at masssave.com. The federal window credit stopped with work finished by December 31, 2025. Wellesley took on the stretch energy code in 2012 and the specialized code in 2024.",
+ "nearbyHeading": "Closest window job in our photos",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest window photographs come from a ranch in Woburn, 14 miles to the northeast, where the whole exterior was redone. The set shows the new windows and a bay unit once installed. It does not show the old frames being removed."
+ },
+ "faqs": [
+  {
+   "q": "Is the house open while windows are out?",
+   "a": "No more than one opening at a time. The first is sealed before we begin on the second."
+  },
+  {
+   "q": "Will a smaller replacement window pass for a bedroom?",
+   "a": "Not necessarily. A sleeping room needs an opening large enough to climb out of, so a unit that narrows the clear space gets checked first."
+  },
+  {
+   "q": "Does the federal tax credit still apply?",
+   "a": "Not to new installs. It ended for work done after December 31, 2025."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; Mass. DOER adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08); our project records.",
+ "service": "windows",
+ "city": "wellesley"
+}

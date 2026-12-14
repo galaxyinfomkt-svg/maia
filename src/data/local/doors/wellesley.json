@@ -1,0 +1,38 @@
+{
+ "meta": "Entry, patio and storm doors in Wellesley, MA: fiberglass or steel, hung in a flashed opening. 42 road miles from our Charlton shop. Free written estimate.",
+ "answer": "Maia Construction replaces entry doors, sliding and French patio doors and storm doors in Wellesley. Work starts with the rough opening, because a good slab in a wet sill or a racked jamb fails again within a few seasons.",
+ "housesHeading": "Shared landings and one-off openings",
+ "houses": [
+  "About 82% of Wellesley homes are detached, yet the Census also lists 236 attached homes, 210 units in two-family buildings, 199 in buildings with three or four units and 1,005 in buildings of five or more. Those buildings can bring a front door onto a common landing or stoop, where a swing and a threshold height are limited by the neighbors' doors and steps.",
+  "Older frames often carry a height set for one particular slab. Changing to a different thickness or a taller unit can mean reframing, rather than a plain swap.",
+  "Rot under a threshold, a jamb that has dropped and a sill that sits proud all show up before the new door is chosen. Each gets corrected in the opening, with a pan under the sill and screws run through the hinge side into the stud, so the weight of the door is carried by framing."
+ ],
+ "materialHeading": "Slab, slider or storm",
+ "material": [
+  "Fiberglass skins stay straight and cannot rust, so they suit an entry facing weather. Insulated steel is a sensible pick for a porch-covered entry. French and sliding units serve rear decks and patios, and a storm door goes over either kind of entry slab."
+ ],
+ "permitHeading": "Driving out and paint from before 1978",
+ "permit": "The drive from the Charlton shop is 42 road miles along I-90, Route 20 and Route 135. Whether the town wants a permit for a straight door replacement is a question for its building department. Where a house predates 1978, painted casing that gets disturbed falls under the federal lead-safe renovation rule, so ask how the crew will contain dust.",
+ "nearbyHeading": "Door work in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Twelve miles south of Wellesley, in Norfolk, we swapped a sliding patio door and hung a fiberglass entry door with sidelights. Both were insulated and trimmed with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Why does the door bind when humidity rises?",
+   "a": "Usually the frame has dropped out of square or the threshold sits too high. We inspect the opening first, since a new slab in a bad frame binds as well."
+  },
+  {
+   "q": "Is fiberglass better than steel?",
+   "a": "Fiberglass resists dents and rust and holds its shape. Steel is well insulated and fits an entry under a roof."
+  },
+  {
+   "q": "Can a storm door go on a new entry?",
+   "a": "Yes. We also set sliding and French patio units under the same job."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); M.G.L. c. 142A; EPA RRP rule, 40 CFR 745; our project records.",
+ "service": "doors",
+ "city": "wellesley"
+}

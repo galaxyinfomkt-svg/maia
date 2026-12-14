@@ -1,0 +1,38 @@
+{
+ "meta": "Vinyl siding in Bedford, MA: insulated or standard panels for walls framed in the 1970s and earlier. Call (508) 859-9880 for a written quote.",
+ "answer": "For Bedford houses we hang vinyl in two forms, foam-backed insulated panels or standard panels, on drainable wrap with taped seams. The quote names the product line and arrives in writing. Maia Construction works from Charlton and is registered as HIC #204634.",
+ "housesHeading": "A 1976 wall and what vinyl does on it",
+ "houses": [
+  "By Census count the typical Bedford home dates from 1976, and 54% of the town's homes were built before 1980. Framing and insulation from those years followed the rules of the day, which often means thin batts and little else in the stud bays. On a wall like that, the panel you choose matters more than the colour.",
+  "Vinyl is a product with a temperament. It grows and shrinks with the weather, so each panel hangs loose on slotted holes instead of being nailed snug. Over a year a panel can change length by about a quarter inch between a January night and a July afternoon. Bedford sees 29 days a year when the thermometer never rises above freezing, and cold vinyl cracks if a ladder foot or a dropped tool touches it.",
+  "Two things tell you vinyl has finished its life: panels that rippled because they were fastened tight, and panels whose face has gone chalky on the sunny wall."
+ ],
+ "materialHeading": "Foam-backed or standard panel",
+ "material": [
+  "Insulated vinyl has a foam layer glued to the back. That makes the panel stiffer, flatter across a long wall and a little warmer. On a 1970s wall the warmth is worth paying for. On a wall built more recently the flatness is the main gain, and a standard panel in a heavier gauge is a sound alternative."
+ ],
+ "permitHeading": "Permit and contract for a siding job",
+ "permit": "Expect a building permit; Bedford's building department decides what needs one, and small repairs may be exempt. The contractor files it. Massachusetts also requires a written contract on any residential job over $1,000, showing start and completion dates, a payment schedule and the contractor's HIC number. The deposit may not exceed one-third of the price, or the cost of special-order materials if that is more.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "No Bedford job is photographed on our site yet. Of the jobs that are, the nearest plain vinyl installation is 16 miles southwest in Hudson, olive-green panels on a gambrel-roof house."
+ },
+ "faqs": [
+  {
+   "q": "Is foam-backed vinyl worth it on a 1970s house?",
+   "a": "On a thinly insulated wall, usually. Ask for both options priced separately and compare."
+  },
+  {
+   "q": "Can vinyl go up in January?",
+   "a": "Yes, handled gently. Cold panels crack when struck, so installers take extra care with them."
+  },
+  {
+   "q": "Why should the nails stay loose?",
+   "a": "A panel has to slide as the temperature changes. A snug nail pins it in place and it ripples."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); NOAA RCC-ACIS 1991-2020; M.G.L. c. 142A; 780 CMR.",
+ "service": "siding",
+ "city": "bedford"
+}

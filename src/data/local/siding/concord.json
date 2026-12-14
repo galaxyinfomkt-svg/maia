@@ -1,0 +1,38 @@
+{
+ "meta": "Vinyl siding in Concord, MA: standard or foam-backed panels for houses of the 1960s and 1970s, hung over drainable wrap. Free written estimate.",
+ "answer": "Maia Construction hangs vinyl siding on Concord houses and picks between standard and foam-backed panels by how much insulation the wall holds already. The crew is our own, the housewrap drains, flashing goes around every opening, and the estimate is free and in writing.",
+ "housesHeading": "Houses of the sixties and seventies",
+ "houses": [
+  "The Census puts the typical Concord home at 1969. Of the town's homes, 15% went up in the 1960s and 14% in the 1970s, and 65% predate 1980. Walls of that age are often on a second round of siding by now, and vinyl from an earlier round can be chalky on the sunny side, brittle at the nail slots or faded in patches.",
+  "Vinyl is hung, not pinned. The panel slides on slotted holes as it warms and cools, and over a long ranch wall that movement adds up to about a quarter inch of length between a January night and a July afternoon. Where an earlier installer drove nails home, the panel cannot slide, and you see waves and buckles.",
+  "The part nobody photographs is the part that keeps a wall dry: housewrap that drains and is taped at its seams, flashing around every window and door, and a kick-out where a roof ends against a wall."
+ ],
+ "materialHeading": "Standard or foam-backed",
+ "material": [
+  "Insulated vinyl carries a foam backer behind the face. The panel is stiffer and the wall a little warmer, which counts most on an older wall with thin insulation, and that may describe plenty of the 65% of Concord homes built before 1980. On a wall already well insulated, the backer mostly gives a flatter look on long runs. We price both on the written scope so the difference is plain."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "New siding generally calls for a building permit, which the town's building department decides on. The application is filed by us as the contractor, with HIC #204634 on it. A residential job over $1,000 also needs a written contract with start and completion dates, a payment schedule and that registration number.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not photographed a Concord job for the site. The nearest vinyl project with pictures is 12 miles southwest in Hudson: olive-green vinyl over the whole exterior of a gambrel-roof home. It shows finished panels and trim, though not a ranch wall."
+ },
+ "faqs": [
+  {
+   "q": "Why do some panels ripple after a few years?",
+   "a": "Usually the nails were driven tight, so the panel cannot slide. The cure is refastening in the middle of the slot; panels that have gone brittle are replaced instead."
+  },
+  {
+   "q": "Does foam-backed vinyl replace wall insulation?",
+   "a": "No. It adds a thin layer outside the wall and stiffens the panel. Insulation inside the wall is a separate job."
+  },
+  {
+   "q": "Your shop is in Charlton. Do you work in Concord?",
+   "a": "Yes. Concord is 39 miles from the shop in a straight line, and our own crew does the work on site."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); M.G.L. c. 142A; our project records.",
+ "service": "siding",
+ "city": "concord"
+}

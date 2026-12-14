@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "carlisle",
+ "meta": "Cedar shingles in Carlisle, MA: new walls, weaving into old ones, and what rain does to a shingle that cannot dry. Free written estimate.",
+ "answer": "Maia Construction lays cedar shingles on Carlisle houses and mends existing shingle walls. Courses are coursed by hand and nailed with stainless steel, and a vented layer behind them lets each shingle dry after rain.",
+ "housesHeading": "Rain on a Cape, and where it goes",
+ "houses": [
+  "About 48 inches of precipitation fall on Carlisle in a year, and the state inventory records 23 Capes and 21 Colonials among its historic buildings. A shingle wall on either shape spends much of its life damp. What decides whether it lasts is how fast the back of each shingle dries.",
+  "For that reason we put a breathable layer or rainscreen behind new cedar, and we keep the bottom course up off the ground. A wall with no air behind it holds moisture against the wood and rots from the inside, long before the face looks bad.",
+  "Mending is a different job from covering a wall. A cracked or missing shingle is slid out and a new one is tucked up under the course above. Fresh cedar will look pale next to the old for a season or two before the two blend."
+ ],
+ "materialHeading": "Species, finish and fasteners",
+ "material": [
+  "Red cedar and white cedar both weather to silver-grey if left alone, and pre-finished shingles keep a chosen colour. Courses are staggered so no joint lines up with the one below it by less than an inch and a half, and every shingle gets a pair of stainless or hot-dipped nails. Plain steel would rust and run black streaks down the face."
+ ],
+ "permitHeading": "Permit and the district",
+ "permit": "Whether reshingling a wall counts as maintenance or as new cladding is a call for the town's building department, and we file as the contractor when a permit is required. Inside Carlisle's local historic district, a change that can be seen from a public way may need the district commission's certificate first.",
+ "nearbyHeading": "Cedar we have photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The cedar job on our site is in Reading, 12 miles east: western red cedar coursed by hand on a gambrel-roofed addition, with new white trim and corner boards. It is a reference for the craft and is not a Carlisle wall."
+ },
+ "faqs": [
+  {
+   "q": "How long until new cedar blends in?",
+   "a": "A season or two. The new shingles start lighter than the weathered wall."
+  },
+  {
+   "q": "Can one failed shingle be swapped?",
+   "a": "Yes, by weaving a single shingle in under the course above, with no need to strip the wall."
+  },
+  {
+   "q": "Do I have to stain the cedar?",
+   "a": "No. It greys on its own, and a pre-finished shingle is there if you want to hold the colour."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; M.G.L. c. 40C."
+}

@@ -1,0 +1,38 @@
+{
+ "meta": "Entry and patio door replacement in Concord, MA: sill pans, flashed thresholds, fiberglass or steel entries, sliders. Free written estimate.",
+ "answer": "Maia Construction replaces entry doors, sliding and French patio doors, and storm doors in Concord. The opening gets repaired before the new door is hung, with a pan under the threshold, and the estimate is written and free. No opening is left unlocked when the crew leaves.",
+ "housesHeading": "Single houses and shared entries",
+ "houses": [
+  "Concord has 6,984 homes, 4,792 of them detached. For these a door is a private matter: one opening, one owner, and room around the casing to open it up and look at the sill. The 336 attached homes often share a wall, which leaves less room to work.",
+  "Another 1,290 homes are in buildings of five or more units. There the front door and its landing may belong to the building and not the unit, so find out who is responsible before ordering a replacement.",
+  "Grief with a door nearly always begins in the opening. A sill with no flashing lets water rot the framing under it, settled framing pulls the jamb crooked, and a threshold at the wrong height lets the draft in."
+ ],
+ "materialHeading": "Fiberglass, steel and sliders",
+ "material": [
+  "Fiberglass holds a shape and will not dent or rust, so it suits an entry facing the weather. Insulated steel is a fit for a covered porch. Sliders, French doors and storm doors, such as the ProVia we have installed, each carry rules of their own: the slider wants a flat, flashed sill, French doors want a threshold that sheds water, and a storm door wants a plumb frame."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Whether a door job needs a permit is a question for the town's building department; where it does, the application is ours to file. Casings painted before 1978 come under the federal lead-safe rules, so ask in writing how they will be handled.",
+ "nearbyHeading": "Doors we installed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 24 miles south of Concord, we swapped a sliding patio door and hung a fiberglass entry door with sidelights, each one insulated and trimmed with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Why does a new door begin to stick?",
+   "a": "The opening has usually moved. A properly set unit is screwed through into the framing, with long screws at the hinges."
+  },
+  {
+   "q": "Can a patio door replace my slider?",
+   "a": "Yes, with a new slider or a pair of French doors. The threshold height and the pan beneath it decide whether the floor stays dry."
+  },
+  {
+   "q": "Is the house left open at night?",
+   "a": "No. The opening is shut and locked before the crew goes home."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); EPA RRP rule; our project records.",
+ "service": "doors",
+ "city": "concord"
+}

@@ -1,0 +1,39 @@
+{
+ "service": "doors",
+ "city": "needham",
+ "meta": "Door replacement in Needham, MA: front entries, patio sliders and storm doors, hung once the opening has been checked. Written estimate, HIC #204634.",
+ "answer": "Needham homeowners call us for new front doors, patio sliders and storm doors. Our first look is at the opening, since a door that binds usually has a framing or sill fault behind it. The estimate is written and costs nothing.",
+ "housesHeading": "A door that works through twenty-five freezing days",
+ "houses": [
+  "In an average Needham year, 25 days stay below freezing from dawn to dark and 3 nights drop to zero or lower. That is when a tired weatherstrip shows itself as a draft along the jamb, and a slider's lower rail clogs with frozen grit.",
+  "Owners occupy 83% of the town's homes, so the person who feels the draft is normally the one who orders the door. What is harder to see is the opening. Years of settling can tip a jamb or leave the threshold at the wrong height, and a new slab hung in a tipped jamb drags the way its predecessor did.",
+  "Our routine is to take out the sill, install a pan under the threshold, and fasten the frame through to the studs, with long screws on the hinge side. We do not leave an opening unsecured overnight.",
+  "On a slider we give the lower rail the same care. It is flashed and pitched so water leaves, and the panel is set square on its track."
+ ],
+ "materialHeading": "Fiberglass, steel or glass",
+ "material": [
+  "Fiberglass stays true, with no dents and no rust. Insulated steel is a fair match for a sheltered porch entry. Sliding and French doors open the back of a house to light, and a storm door adds a second layer at an entry that takes weather. Sidelights get casing on both sides."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Putting a new door in an old opening can still need a permit. Needham's building department decides, and we file when it does.",
+ "nearbyHeading": "Doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "For photographs we point to Norfolk, 12 miles south of Needham, where a sliding patio door and a fiberglass front door with sidelights were each set, insulated and trimmed in full casing. That work was not in Needham."
+ },
+ "faqs": [
+  {
+   "q": "Why does my door stick when it is humid?",
+   "a": "Wood swells with moisture, though a jamb out of square is an equally common reason."
+  },
+  {
+   "q": "Can the existing frame stay?",
+   "a": "When it is plumb and solid, yes, which keeps the wall intact."
+  },
+  {
+   "q": "Will my storm door fit the new entry?",
+   "a": "Frequently. We test its swing and fit against the new frame first."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; US Census ACS 2020-24 (B25003); our project records."
+}

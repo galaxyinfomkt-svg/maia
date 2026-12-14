@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "needham",
+ "meta": "Siding replacement in Needham, MA: strip to the sheathing, repair what is hidden at a rate agreed up front, then re-clad. Free written estimate.",
+ "answer": "A full siding replacement in Needham starts with removing everything to bare sheathing. What the wall turns out to need is repaired, and the new wrap, flashing and cladding go on after. The scope is written, and hidden damage has a rate agreed in advance.",
+ "housesHeading": "Walls built before 1960",
+ "houses": [
+  "Roughly 45% of Needham's houses date from before 1960: 18% from before 1940, 7% from the 1940s and 20% from the 1950s. Those walls often wear a second skin laid over the first, occasionally a third, and no one can say how many until the top one comes off.",
+  "For that reason the work starts at the tear-off. With sheathing, sills and band joists bare, we repair and photograph whatever is soft, and bill it at the rate in your scope. You see the photos before the wall is closed.",
+  "Replacement fits when the first siding has simply run out: vinyl turned brittle, aluminum, asbestos-cement shingles, or painted wood that cannot hold paint. Laying new siding over old is something we seldom advise."
+ ],
+ "materialHeading": "Picking the new cladding",
+ "material": [
+  "With the wall open, the choice among vinyl, fiber cement, cedar or a clapboard profile is yours. It turns on the condition of the sheathing, the look of the street and what you want to spend. Each has its own page here, and the written scope names the one you chose."
+ ],
+ "permitHeading": "Permit, asbestos and lead paint",
+ "permit": "A re-clad wall is permit work, and Needham's building department sets the requirements; we file as the contractor. Mid-century houses sometimes hide asbestos-cement shingles beneath later siding, and MassDEP regulates how they are taken out and disposed of. For anything built before 1978, the EPA's lead-safe rules apply to disturbed paint, so ask us in writing how that will be handled.",
+ "nearbyHeading": "A tear-off in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "The closest replacement we have photographed is in Natick, 6 miles west: a split-level taken down and re-clad in grey vinyl over its brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Could the new siding go on top of the old?",
+   "a": "Rarely wise. The old layers cover rot and hold moisture, and the wall grows thicker at every window."
+  },
+  {
+   "q": "What if the sheathing is rotten?",
+   "a": "It is replaced at the rate written into your scope and photographed first."
+  },
+  {
+   "q": "How do I see the wall before it is covered?",
+   "a": "We send you photos of the bare sheathing and each repair before the wrap goes on."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP rule, 40 CFR 745; mass.gov licensing chart; our project records.",
+ "derived": {
+  "45": "18+7+20"
+ }
+}

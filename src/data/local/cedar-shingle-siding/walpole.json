@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "walpole",
+ "meta": "Cedar shingle walls in Walpole, MA: laid course by course, patched in place, left to silver or pre-finished. Notes for 1950s and 1960s houses.",
+ "answer": "Walpole houses that wear wood shingle get hand-laid cedar from Maia Construction, whether the wall is new or only needs patching. Courses are staggered and the fasteners will not rust. Fresh cedar starts pale and greys over the first seasons.",
+ "housesHeading": "Shingle walls on postwar houses",
+ "houses": [
+  "Walpole grew through the postwar decades: 13% of its homes are from the 1950s and 14% from the 1960s, and 31% were built before 1960. A house from those years can have a shingle wall that has gone a long time without attention, and the signs are curled courses, cupped butts and dark streaks running down from every nail.",
+  "The town is about 18 miles from the coast and takes roughly 50 inches of precipitation a year, so shingles here are rarely salt-sprayed but are often wet. Cedar lasts when its back face can dry. That is why we hang it over a rainscreen or a breathable underlayment and keep the lowest course clear of the ground.",
+  "Streaks from rusted fasteners are the commonest complaint on an older shingle wall, and they cannot be scrubbed out. They are also easy to prevent, with two stainless or hot-dipped nails in each shingle. Plain steel looks the same on day one and stains the wall by year five."
+ ],
+ "materialHeading": "Natural or pre-finished, new wall or patch",
+ "material": [
+  "Red or white cedar can be left bare, to weather from honey to silver-grey, or ordered pre-finished. A repair is a trade-off: one new shingle slid into an old course saves the wall from being opened up, but it sits lighter than its neighbors until it ages. Re-shingling a whole elevation gives an even colour from day one."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Plan on a building permit to re-shingle a full wall. The town's building department decides what applies, and we apply for it as the contractor. A small patch may fall under the exemption for ordinary repairs. Where the house predates 1978, painted trim beside the shingles that we disturb falls under the federal lead-safe rules.",
+ "nearbyHeading": "A cedar wall we laid",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The cedar job we have photographed is 27 miles north of Walpole, in Reading: western red cedar shingles coursed by hand on a gambrel-roofed addition, finished with white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "How long before new cedar looks like the old wall?",
+   "a": "A season or two, and a patch will still look brighter than its neighbors for a while. A pre-finished shingle starts closer in tone."
+  },
+  {
+   "q": "Is a rusty-nail stain a sign the wall is failing?",
+   "a": "Not by itself. It means the fasteners were plain steel. The shingles around the stain can still be sound."
+  },
+  {
+   "q": "Can you patch just the weathered side?",
+   "a": "Yes. We slide single shingles into the existing courses, which avoids opening the whole wall."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; our project records."
+}

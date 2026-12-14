@@ -1,0 +1,38 @@
+{
+ "meta": "Fiber-cement siding in Wellesley, MA: HardiePlank boards on flat walls, gapped and flashed to spec, factory-finished or primed. Written estimate.",
+ "answer": "Maia Construction installs fiber-cement siding on Wellesley houses, with joints flashed, edges sealed and the boards held clear of roofs, decks and grade. The estimate is written and free, and the wall is checked for flatness before the first board goes on.",
+ "housesHeading": "Newer walls and straighter planes",
+ "houses": [
+  "Fiber cement suits flat, square walls, and Wellesley has a share of those. The Census dates 10% of the town's homes to the 2010s and 3% to the 2020s, 13% in all, and a recently framed wall can be straighter than that of a century-old house. A board this stiff does not bend to follow a wall, so low sun can show every dip.",
+  "That is why we check the plane before we order. We look along each long run for dips before we order, and a wall that is not flat enough is raised with you before the price is set.",
+  "The board is heavy, and it is cut with dust control."
+ ],
+ "materialHeading": "Factory finish or primed and painted",
+ "material": [
+  "Boards come factory-finished, as with the ColorPlus line, or primed for painting on site. Factory finish gives a baked coat and fewer touch-ups. Primed board lets you choose any color but commits you to repainting. On the job we show at Marlborough the board was HardiePlank, and the manufacturer's warranty depends on the install following its spec."
+ ],
+ "permitHeading": "Contract and fastening rules",
+ "permit": "A Massachusetts home-improvement job over $1,000 needs a written contract that carries start and completion dates, a payment schedule and the contractor's HIC registration number, and the deposit is capped at a third of the price unless special-order material costs more. For the building permit, the contractor files with the town's building department.",
+ "nearbyHeading": "HardiePlank on a nearby job",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 14 miles west, we sided a new carriage house in HardiePlank fiber cement. The photos are of new construction, not a re-side, and they show the boards and the clearances at the roof."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "A factory-finished board arrives coated. A primed board needs paint on site, and cut edges are sealed in both cases."
+  },
+  {
+   "q": "Why must the boards stay off the ground and roof?",
+   "a": "Fiber cement does not rot, but a board that sits against a roof, a deck or the ground stays wet. We keep clearances at roofs, decks and grade."
+  },
+  {
+   "q": "Is it heavier than vinyl?",
+   "a": "Yes, noticeably, which is why the wall and fastening are checked before the order goes in."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); M.G.L. c. 142A; our project records (Marlborough).",
+ "service": "fiber-cement-siding",
+ "city": "wellesley"
+}

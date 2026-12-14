@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "walpole",
+ "meta": "Clapboard siding in Walpole, MA: wood, fiber-cement or vinyl clapboard for Colonial Revival and older houses, with the trim repaired first.",
+ "answer": "On Walpole houses that were built with clapboard, Maia Construction installs or restores it in primed wood, fiber cement or vinyl. Clapboard names a profile, not a material, so the material is chosen wall by wall. Corner boards, casings and water table are repaired first.",
+ "housesHeading": "An old town's clapboard",
+ "houses": [
+  "The Massachusetts Historical Commission inventory records 389 buildings in Walpole. Of the dated ones, 34 come from before 1800, 139 from the 1800s and 160 from the first half of the twentieth century, and the oldest date is 1685. Clapboard is how most houses of that age were first covered, and plenty of it remains under paint or under a later layer.",
+  "The recorded styles say what the trim looks like. Colonial Revival leads with 74 buildings, Victorian Eclectic has 43, Federal and Greek Revival have 24 each, and Italianate has 17. Each carries corner boards, friezes and window casings that belong to the design, and those parts set the clapboard exposure.",
+  "Boards are spaced so the courses meet each window head evenly, and on a partial wall we copy the reveal already there. Wood is primed on the back as well as the face. Trim gets repaired before siding goes up, never wrapped in aluminium, since old wrap can hide rot."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "Primed pine or cedar gives the truest profile and takes paint well, but it asks for upkeep. Fiber-cement lap resembles painted wood and does not rot. Vinyl clapboard needs the least attention and fits houses with plain trim. We go through the three with you in light of the house's age and style."
+ ],
+ "permitHeading": "Historic review, if any",
+ "permit": "The state data we draw on lists no local historic district in Walpole. Inside such a district, an exterior change seen from a public way can need a commission certificate before work starts, so have the building department confirm your address. A National Register listing alone does not limit what an owner does with private money.",
+ "nearbyHeading": "The closest job that lists clapboard",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The photographed job that lists clapboard is a Woburn ranch, 24 miles north, with new vinyl siding, replacement windows and custom PVC trim. It does not show wood clapboard being restored."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the clapboard on one wall?",
+   "a": "Yes. We measure the reveal on the existing wall and hang the new boards to the same exposure."
+  },
+  {
+   "q": "Is aluminium wrap over old trim a problem?",
+   "a": "It can hide rot. We open it, repair the trim and rebuild in the right material."
+  },
+  {
+   "q": "Does the wall need paint afterward?",
+   "a": "Primed wood and fiber cement do. Vinyl does not."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

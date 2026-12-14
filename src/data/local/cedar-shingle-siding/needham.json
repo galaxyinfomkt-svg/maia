@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "needham",
+ "meta": "Cedar shingle walls in Needham, MA: laid course by course, patched with single shingles, backed so they can breathe. Free written estimate.",
+ "answer": "Maia Construction builds and patches cedar shingle walls on Needham houses. Each shingle is laid by hand over a backing that lets the wall breathe, and a damaged one can be replaced without touching its neighbors.",
+ "housesHeading": "Rain on a wall that has to breathe",
+ "houses": [
+  "Needham receives about 48 inches of precipitation a year, and the Atlantic is 15 miles off. Cedar handles that water well as long as the shingles dry out between storms. Laid hard against building paper, the backs stay damp and the butts begin to curl.",
+  "We hang a vented rainscreen or a breathable underlayment first, then keep the bottom row off the ground. Seams in neighboring rows are staggered at least an inch and a half, and every shingle takes two stainless or hot-dipped nails, because ordinary steel rusts and streaks the wall.",
+  "The state inventory dates its oldest Needham building to 1707. On an old wall like that, where a field of shingles has gone but the rest is sound, a new section is poor value. We pull the bad ones and weave new shingles under the course above, so the patch is small."
+ ],
+ "materialHeading": "Natural or pre-stained, red or white",
+ "material": [
+  "You can choose red or white cedar, left raw or bought with a factory stain. A new shingle looks pale against its weathered neighbors for a season or two. After that it moves toward silver, and the patch fades into the wall. Sun and shade elevations age at different speeds, so we decide the finish wall by wall before ordering."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Putting up a shingle wall in place of old siding calls for a building permit, which we file with Needham's building department. A few replaced shingles are the kind of small repair that can be exempt, and the department decides.",
+ "nearbyHeading": "Cedar in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The cedar job we have photographed is in Reading, 18 miles north, on a gambrel-roofed addition, finished with new white trim and corner boards. It is not a Needham house."
+ },
+ "faqs": [
+  {
+   "q": "Will new shingles match what I have?",
+   "a": "Not right away. They start lighter and take a couple of seasons to catch up."
+  },
+  {
+   "q": "Can one broken shingle be swapped?",
+   "a": "Yes. We slide a fresh one in and fasten it where the course above hides the nails."
+  },
+  {
+   "q": "Why stainless fasteners?",
+   "a": "Plain steel corrodes and leaves dark runs down the shingles below."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; MACRIS via MassGIS; our project records."
+}

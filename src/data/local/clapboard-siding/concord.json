@@ -1,0 +1,38 @@
+{
+ "meta": "Clapboard siding in Concord, MA: wood, fiber-cement or vinyl lap for Colonial Revival and older houses, trim repaired first. Free written estimate.",
+ "answer": "Maia Construction restores and replaces clapboard on Concord houses, helping you choose among primed wood, fiber-cement lap and vinyl clapboard. We repair the trim first and match the exposure where only part of a wall is redone. The estimate is written and free.",
+ "housesHeading": "A town of clapboard styles",
+ "houses": [
+  "The state inventory lists 1,725 buildings in Concord. Colonial Revival is the most recorded style at 412, followed by Italianate at 144, Queen Anne at 134 and Greek Revival at 119. These are clapboard styles, and each carries its own trim.",
+  "The profile is half the job. Corner boards, casings and the water table differ from a Greek Revival front to a Queen Anne gable, and 23% of Concord homes were built before 1940, so on many walls the board and its trim have to be read together before anything is replaced.",
+  "Some old walls were wrapped in aluminium decades ago. The wrap hides rot at corners and under windows, so we open a section and look before we price the board."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "Clapboard names a profile, not a material. Primed pine or cedar looks right on an old frame and needs back-priming and paint. Fiber-cement lap holds paint longer and is heavier. Vinyl clapboard is the lowest upkeep and the least exact match for old trim. Exposure is laid out so boards meet window heads evenly."
+ ],
+ "permitHeading": "Historic districts",
+ "permit": "Concord has local historic districts, among them Main Street, Church Street, Hubbardville and North Bridge - Monument Square. Inside one, a change visible from a public way can need a certificate from the commission before work begins. A National Register listing alone does not restrict what an owner does with private money; the local district does.",
+ "nearbyHeading": "A job with trim worked into the siding",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest job is a Woburn ranch, 10 miles east, with new vinyl siding, replacement windows and curved PVC trim. It is not an old clapboard house, but it shows how trim is cut and fitted into a siding profile."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace a few boards and match the rest?",
+   "a": "Often, on wood. We match the exposure of the old boards, and priming and paint then blend the new ones in."
+  },
+  {
+   "q": "Should I take off the aluminium wrap?",
+   "a": "If water has been getting behind it, yes. Stains at the joints or a soft spot underneath mean the wrap should come off."
+  },
+  {
+   "q": "Why repair the trim before the boards?",
+   "a": "Because boards butt against it. Rotted corner boards or casings leave nothing sound to fasten to."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); US Census ACS 2020-24 (B25034); M.G.L. c. 40C; National Park Service, National Register FAQ; our project records.",
+ "service": "clapboard-siding",
+ "city": "concord"
+}

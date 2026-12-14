@@ -1,0 +1,38 @@
+{
+ "meta": "Exterior trim in Wellesley, MA: fascia, soffit, corner boards and casings rebuilt in cellular PVC or wood. 40 psf snow zone. Free written estimate.",
+ "answer": "Maia Construction rebuilds fascia, soffit, corner boards, window casings and porch parts on Wellesley houses. Soft boards are cut out and replaced with cellular PVC or primed wood, depending on where water collects.",
+ "housesHeading": "Where winter hits the roofline",
+ "houses": [
+  "Wellesley's design ground snow load is 40 psf, with 35 psf for flat roofs, according to the state building code. Snow that slides or melts above a heated wall can refreeze at the eave. The ice dam holds meltwater against the fascia and drives it up under the first course and into the soffit.",
+  "The town averages 3 nights per year at or below 0 degrees F, so the damage comes from repeated thaw cycles instead. A board behind a gutter can stay damp through a whole winter while looking sound. Later a paint line peels along the gutter edge, or a soffit panel bows.",
+  "The state inventory lists 88 Craftsman and 83 Queen Anne buildings here. On those, trim is the architecture: brackets, wide frieze boards, shaped rafter tails. We trace what is left, make a template, and cut a replacement. Missing pieces are rebuilt from the profile on neighboring runs."
+ ],
+ "materialHeading": "Cellular PVC and painted wood",
+ "material": [
+  "Cellular PVC goes at gutter lines, corner board bottoms and sills, where moisture sits. Wood is kept for detailed profiles that will be painted anyway. Sill pieces are sloped to shed water, and replacement soffit is vented in proportion to the attic above it."
+ ],
+ "permitHeading": "Old paint and the building department",
+ "permit": "On a house built before 1978, scraping or pulling painted trim brings the federal lead-safe renovation rule into play, so get the handling plan in writing. Matching repairs are often ordinary maintenance, but the town's building department makes the call on permits.",
+ "nearbyHeading": "Nearest trim photographs",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The closest trim job we have photographed is a Dutch Colonial in Worcester, 26 miles west. It had a rebuilt front porch next to new vinyl siding. Those pictures show the finished porch, not the rotted parts removed."
+ },
+ "faqs": [
+  {
+   "q": "What rots the board under my gutter?",
+   "a": "Runoff sits against the back edge, and ice dams add more. Cellular PVC does not absorb water, so it goes there."
+  },
+  {
+   "q": "Is it possible to add soffit vents later?",
+   "a": "Yes, during soffit replacement, with the openings sized for the attic they serve."
+  },
+  {
+   "q": "Can you copy an old molding?",
+   "a": "If enough survives to read the shape, we reproduce it in wood or PVC."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); NOAA RCC-ACIS 1991-2020 averages; Massachusetts Historical Commission inventory (MACRIS); EPA RRP rule; our project records.",
+ "service": "exterior-trim",
+ "city": "wellesley"
+}

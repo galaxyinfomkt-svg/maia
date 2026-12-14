@@ -1,0 +1,38 @@
+{
+ "meta": "Siding replacement in Bedford, MA: what lies under 1950s and older siding, lead and asbestos rules, and sheathing repairs priced before the work starts.",
+ "answer": "A full replacement in Bedford starts with a tear-off to bare sheathing. We repair what is behind the old wall, wrap it fresh, flash every opening and re-clad in the material you choose. The written scope also fixes the rate for any hidden damage.",
+ "housesHeading": "What the mid-century houses are hiding",
+ "houses": [
+  "The Census gives 20% of Bedford's homes to the 1950s, and 32% were built before 1960. A house that old may have been re-sided once or even twice. The first layer might be cedar or asbestos-cement shingle, with aluminium or vinyl fixed over it later, so the wall can be two layers deep.",
+  "We strip back to the sheathing every time. Laying new siding over old is rarely advisable: it hides moisture damage and leaves no drainage plane. On the bare wall we inspect sheathing, sills and band joists, take photographs and repair at the rate in the scope.",
+  "Replacement is the answer at the end of a siding's life: vinyl gone brittle, aluminium dented and peeling, shingles cracked through, painted wood that will not hold paint any more. A wall with a few bad panels is a repair job."
+ ],
+ "materialHeading": "Choosing the new wall",
+ "material": [
+  "With the old wall gone, the new cladding is open: vinyl, fiber cement, cedar or clapboard. Beneath it go drainable wrap with taped seams, flashing at windows and doors, and kick-out flashing where a roof edge meets a wall. Those parts do not change with the cladding, and they decide whether the new wall stays dry."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "The permit is filed with the town by the contractor. Stripping painted surfaces on a house built before 1978 is covered by the federal lead-safe rules, and with 54% of Bedford's homes predating 1980 you should ask in writing how that will be handled. Asbestos-cement shingles under later siding fall under state environmental rules for removal and disposal, and we flag any we find before the tear-off proceeds.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 15 miles south of Bedford, a split-level lost its old siding and was re-clad in grey vinyl over the original brick base, with black shutters and white trim. It shows a tear-off and replacement from bare wall to finished wall."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding be laid over old?",
+   "a": "We rarely advise it. It conceals what is behind the wall and thickens every opening."
+  },
+  {
+   "q": "Who pays when the wall turns out worse than it looked?",
+   "a": "You pay the rate written into the scope for the extra repair, and the photographs show what was found."
+  },
+  {
+   "q": "What if the old siding contains asbestos?",
+   "a": "Work stops there. MassDEP regulates removal and disposal, and we settle the next step with you in writing."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP rule, 40 CFR 745; M.G.L. c. 142A; our project records.",
+ "service": "siding-replacement",
+ "city": "bedford"
+}

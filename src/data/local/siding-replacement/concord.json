@@ -1,0 +1,38 @@
+{
+ "meta": "Siding replacement in Concord, MA: tear-off to the sheathing, hidden damage at a rate agreed up front, fresh wrap and flashing. Free written estimate.",
+ "answer": "Maia Construction replaces siding on Concord houses by taking every layer off down to the sheathing, repairing what is behind it and re-cladding with new wrap and flashing. Hidden damage is priced at a rate agreed in the written scope. The estimate is free.",
+ "housesHeading": "What sits under the old siding",
+ "houses": [
+  "In Concord, 36% of homes were built before 1960, and 11% in the 1950s alone. A wall from those years may have been re-sided once already, and one layer is sometimes nailed straight over another. The count is unknown until the first course is off.",
+  "Mid-century houses can also be hiding asbestos-cement shingles under a later skin. MassDEP regulates how they are removed and disposed of under 310 CMR 7.15, so a suspect shingle means stopping to have it tested before any tearing starts.",
+  "Behind it all is the wall frame itself. Sheathing, sills and band joists that stayed damp for years are repaired and photographed, and the extra work is charged at the rate set in the written scope. Laying new siding on top of old is something we seldom advise."
+ ],
+ "materialHeading": "When replacement is the right call",
+ "material": [
+  "A tear-off is warranted once the cladding has reached its last stage: vinyl that snaps when pressed, aluminium that has dented and chalked, or wood whose paint peels within a year or two. With the wall bare, any siding can go back up, and the choice follows what we find underneath. The bare wall also gets drainable wrap, taped at the seams, and flashing around each opening."
+ ],
+ "permitHeading": "Permit, lead and asbestos",
+ "permit": "A building permit is generally part of a re-siding job, and the town's building department decides the details. Stripping painted surfaces on a house older than 1978 triggers federal lead-safe work rules, so ask in writing how the crew will handle it. Asbestos-cement shingles are dealt with as MassDEP requires, and we do not improvise on that.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "The tear-off we have photographed is in Natick, 13 miles south: a split-level taken down to the wall and re-clad in grey vinyl, with the original brick base left as it was and black shutters against white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can the new siding go over the old?",
+   "a": "We rarely recommend it. A second layer hides rot and leaves the wrap and flashing underneath unchecked."
+  },
+  {
+   "q": "What happens when rot appears once the siding is off?",
+   "a": "We fix it, photograph it and bill it at the rate fixed in the written scope, so the number is not a surprise."
+  },
+  {
+   "q": "How can I tell whether there are two layers?",
+   "a": "Look at the edge beside a window or at a corner. A thinner second profile showing beneath the top one gives it away."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP rule; our project records.",
+ "service": "siding-replacement",
+ "city": "concord"
+}

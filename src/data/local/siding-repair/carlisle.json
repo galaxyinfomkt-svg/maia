@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "carlisle",
+ "meta": "Siding repair in Carlisle, MA: loose or cracked panels, leaks, storm damage and colour matching. We find the cause first. Written estimate.",
+ "answer": "Maia Construction repairs siding on Carlisle houses by finding the cause before replacing a panel: a stain indoors is often a flashing failure a few feet away. Faded siding never matches new stock, so matching panels come from a hidden wall.",
+ "housesHeading": "Frost, thaw and the cracks they leave",
+ "houses": [
+  "Carlisle sees about 137 nights a year with frost, and the NOAA figures put 29 days a year where the temperature never rises above freezing. In a climate like that, damage rarely arrives in one event. Water gets into a small gap, freezes, widens it, and the next thaw sends more in.",
+  "So the repair starts with the path of the water. A damp stain on an interior wall can come from a flashing failure higher up, or from a window head that was never lapped correctly. Swapping the panel beneath the stain without fixing the source makes a tidy-looking wall that will rot behind the new piece.",
+  "Storm damage and impact are simpler to read: a gouge, a hole, a panel torn loose along its bottom edge. We photograph each one, which also gives you what an insurer asks for. The wall is checked behind the damaged panel for wet insulation before we close it up."
+ ],
+ "materialHeading": "Matching what is on the wall",
+ "material": [
+  "Faded siding does not match new stock. The sun has changed the colour on the south and west walls, and on older vinyl the profile itself may be discontinued. To get as close as the house allows, we borrow matching panels from a hidden elevation, usually behind a shed or at the rear, and put the new ones where they cannot be seen. When the wall has gone far enough that repair would only delay the day, we say plainly that replacement is the better spend."
+ ],
+ "permitHeading": "Permit for repairs",
+ "permit": "Small ordinary repairs can be exempt from a building permit, and the town's building department decides where that line falls. If a repair opens up sheathing or touches structure, we file one as the contractor. On a house built before 1978, painted surfaces that get disturbed fall under federal lead-safe rules, so ask in writing how it will be handled.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "A panel blew off. Can you just snap it back?",
+   "a": "Sometimes. If the lock is intact and the nailing strip is sound it goes back, but we also look for why it let go before relying on it."
+  },
+  {
+   "q": "Can you fix a leak I only see inside?",
+   "a": "Yes. We trace it outward from the stain, since the entry point is often a flashing or a window head some distance away."
+  },
+  {
+   "q": "Will you help with an insurance claim?",
+   "a": "We document the damage with photographs and write the scope, which is what the claim file needs. The decision stays with your insurer."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; EPA RRP rule, 40 CFR 745; our project records."
+}

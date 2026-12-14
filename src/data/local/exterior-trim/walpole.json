@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "walpole",
+ "meta": "Exterior trim in Walpole, MA: fascia, soffit, corner boards and sills where snow and ice dams start rot, rebuilt in cellular PVC or primed wood.",
+ "answer": "Walpole roof edges, corners and sills take a beating from snow, and Maia Construction rebuilds the trim that gives way: fascia, soffit, corner boards, casings and porch parts. Cellular PVC goes where water lingers, primed wood where the house needs it.",
+ "housesHeading": "Snow load, ice and the roof edge",
+ "houses": [
+  "State design figures for Walpole are a ground snow load of 40 psf and a flat-roof load of 35 psf, and the town averages 50 inches of precipitation a year. The eave sees a good share of it. Heat escaping through the roof melts the snow above, the water runs down to the cold overhang and freezes, and the resulting ice dam shoves meltwater under the shingles, behind the fascia and into the soffit.",
+  "For that reason trim is where exterior rot tends to begin. A gutter keeps the fascia behind it damp. Snow stacks against the foot of a corner board. A sill laid nearly flat keeps a film of water on it for days. All three can look fine from the lawn while the back of the board has turned to sponge.",
+  "Soffit reports from below. A sag, a brown stain, or a line of blistered paint under the gutter says water has been coming in for a while. We open that section, inspect the rafter tails behind it and set the price to match what we find."
+ ],
+ "materialHeading": "PVC where it is wet, wood where it belongs",
+ "material": [
+  "Cellular PVC accepts paint and does not rot, so it is the practical pick for fascia, sills and the lower ends of corner boards. Wood is still right where a house's profile depends on it, and unusual shapes are matched or cut on site. Sills are pitched to shed water, and soffit vents are sized to the attic so the roof edge can dry out."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Putting back what was there is often an ordinary repair, and the town's building department decides whether a permit applies. A change in the look of the trim, or a rebuilt porch, is more likely to need one. If the house was built before 1978, trim paint may contain lead, and the federal lead-safe rules apply, so ask in writing how it will be handled.",
+ "nearbyHeading": "A trim piece cut to fit",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The trim job we have photographed is in Woburn, 24 miles north. A Palladian window there called for a curved casing that nobody stocks, so the arch was shaped in PVC on site."
+ },
+ "faqs": [
+  {
+   "q": "Why does the fascia behind a gutter rot first?",
+   "a": "The gutter keeps it wet and shades it from air, and you cannot see the back of the board from the ground."
+  },
+  {
+   "q": "Is a soft spot worth patching?",
+   "a": "A small one can be cut out and filled. A board that is soft all the way through should be replaced."
+  },
+  {
+   "q": "Does the soffit need vents?",
+   "a": "Yes. They are sized to the attic, and an attic that cannot vent keeps heat under the roof, which feeds the ice dams."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS 1991-2020; EPA 40 CFR 745; our project records."
+}

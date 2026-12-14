@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "needham",
+ "meta": "Window replacement in Needham, MA: insert or full-frame, the 2026 Mass Save terms, lead rules and glass picked by wall. Written estimate, HIC #204634.",
+ "answer": "Windows in Needham houses are measured one opening at a time at Maia Construction, and each new unit sits on a flashed sill pan. You get the price in writing, at no charge.",
+ "housesHeading": "What you heat with decides the glass",
+ "houses": [
+  "In Needham, 56% of occupied homes burn gas, 28% oil, 13% run on electricity and 3% use bottled gas. A better window saves different amounts depending on that fuel, so we ask what you heat with before we talk about glass.",
+  "We take three measurements across each opening and order to the smallest. A frame and sill in good shape can take an insert, which leaves the inside trim alone; a soft sill or a racked frame calls for replacing the whole frame, and we quote it that way. Sealed units from the 1990s can fog when the seal fails.",
+  "Beside each frame that once held sash weights, the empty pocket gets insulation. One opening is shut before the next is cut open, and we check that bedrooms keep a clear egress."
+ ],
+ "materialHeading": "Glass, wall by wall",
+ "material": [
+  "Coatings differ for a sunny wall and a shaded one, so glass is chosen by compass direction. Where heat is expensive, an upgraded glass package is worth discussing. In a gas-heated house a sound double-pane with careful sealing around the frame does most of the work."
+ ],
+ "permitHeading": "Rebates, old paint and the permit",
+ "permit": "Eversource delivers both electricity and gas in Needham and sponsors Mass Save. In 2026 the program pays $75 per window under one condition: single-pane units replaced by ENERGY STAR Most Efficient ones that an energy assessment counted beforehand. Terms change, so read them at masssave.com. The federal credit stopped at the end of 2025. A house built before 1978 comes under the EPA lead-safe rules, and a building permit is expected, which we file.",
+ "nearbyHeading": "Windows in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our window photographs are from Woburn, 14 miles north: new windows and a bay on a ranch that was re-sided in the same project. It is not a Needham home."
+ },
+ "faqs": [
+  {
+   "q": "Is there a rebate for my windows?",
+   "a": "Possibly, if they are single-pane. The conditions are on masssave.com."
+  },
+  {
+   "q": "Which is better for an old house, insert or whole frame?",
+   "a": "It depends on the sill. We press on it and decide at the visit."
+  },
+  {
+   "q": "Is the federal window credit still there?",
+   "a": "No. It ended for work done after December 31, 2025."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; mass.gov licensing chart."
+}

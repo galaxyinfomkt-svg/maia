@@ -1,0 +1,35 @@
+{
+ "meta": "Siding repair in Bedford, MA: loose panels, storm damage, leaks and matching faded vinyl on 1990s and 2000s houses. Photos for insurance claims.",
+ "answer": "When a Bedford panel comes loose, cracks or stains a ceiling, we find the cause before swapping anything. Replacement panels are borrowed from a hidden wall so the new stock ends up out of sight. Maia Construction quotes in writing.",
+ "housesHeading": "Wind, and what a repair has to match",
+ "houses": [
+  "State code sets Bedford's design wind at 118 mph, and a panel already working loose is what a storm takes first. Gable ends and the corners facing an open yard catch the most. We look at why it let go, whether nails were set tight, locks were broken or the course below had slipped, and correct that along with the one piece.",
+  "Matching is the harder half. The Census puts 13% of Bedford homes in the 1990s and another 13% in the 2000s, so plenty of vinyl here has faded in the sun for decades, and a new panel will read brighter beside it. On older vinyl the profile may be discontinued as well.",
+  "Our remedy is to borrow. Sound panels come from a hidden elevation, such as behind a shed or under a deck, go onto the wall people see, and the new stock goes where nobody looks."
+ ],
+ "materialHeading": "Cause first, panel second",
+ "material": [
+  "A stain on an inside ceiling often traces to a flashing failure a few feet from the siding in front of it. We follow the water before cutting, because a new panel will not stop a leak that starts at a window head or roof edge. If the rot has spread far enough, we say that a new wall is the better spend and write down why."
+ ],
+ "permitHeading": "Permits, lead and insurance",
+ "permit": "Small ordinary repairs may need no permit in Bedford, but the building department decides, so ask before assuming. On a house built before 1978, cutting out painted boards or trim falls under the federal lead-safe rules; ask in writing how it will be handled. After storm damage we take dated photographs of the wall before and after, which you can hand to your insurer.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one panel be fixed without redoing the wall?",
+   "a": "Often. If the profile is still sold, or a matching panel can come from a hidden wall, a single panel can be swapped."
+  },
+  {
+   "q": "Why is the new panel brighter than the old siding?",
+   "a": "Vinyl fades in the sun, so new stock never matches aged panels. Borrowing from a shaded wall helps."
+  },
+  {
+   "q": "Is a small leak worth a call?",
+   "a": "Yes. A stain inside usually means water is passing a flashing and spreading in the wall."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2); EPA RRP rule, 40 CFR 745.",
+ "service": "siding-repair",
+ "city": "bedford"
+}

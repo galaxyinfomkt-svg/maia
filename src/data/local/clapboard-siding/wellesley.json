@@ -1,0 +1,38 @@
+{
+ "meta": "Clapboard siding in Wellesley, MA: the profile on Colonial Revival and older houses, in wood, fiber cement or vinyl, with its trim. Free written estimate.",
+ "answer": "Maia Construction puts clapboard back on Wellesley houses in primed wood, fiber cement lap or vinyl, laid to the exposure the house already has. The trim is repaired first and never wrapped over, and the estimate is written and free.",
+ "housesHeading": "Colonial Revival country",
+ "houses": [
+  "Clapboard is the profile of Wellesley's older streets. The state's historic inventory lists 1,205 buildings in town, and 493 of them are recorded as Colonial Revival, far ahead of Craftsman at 88. Of the dated ones, 444 are from the 1800s and 634 from the first half of the 1900s, so most of what is on record is a clapboard-era house.",
+  "On those houses the boards set the rhythm of the front: an exposure that lines up with window heads, corner boards that meet it cleanly, a water table at the bottom. On a partial wall, new boards are matched to the exposure already there. If it is guessed, the new courses drift against the sills and the patch shows from the street.",
+  "Trim comes first. Corner boards, casings and the water table are repaired or rebuilt before any board goes on, because old aluminum wrap over trim often hides rot that then spreads into the new wall."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in a clapboard profile",
+ "material": [
+  "Clapboard is a profile, not a material. Primed pine or cedar gives the truest edge and needs back-priming and repainting. Fiber cement lap looks like painted wood and does not rot. Vinyl clapboard asks for the least upkeep and suits a house that never carried fine detail. We match the choice to the house and the paint schedule you are willing to keep."
+ ],
+ "permitHeading": "The Cottage Street historic district",
+ "permit": "Wellesley has one local historic district, Cottage Street. Inside a local district, an exterior change visible from a public way can need a certificate from the district commission before work begins, and a change of material is the kind of thing it reviews. Elsewhere in town the building department decides what needs a permit.",
+ "nearbyHeading": "Full-exterior work to look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 14 miles northeast, we re-clad a ranch in vinyl siding and replaced its windows, with curved PVC trim cut on site. It is not a Colonial, and the photos do not single out the profile, but they show how the siding and trim meet."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the exposure on one wall only?",
+   "a": "Yes. We measure the existing exposure and lay the new boards to it, so the courses line up with the sills and window heads."
+  },
+  {
+   "q": "Is the old aluminum wrap around my trim a problem?",
+   "a": "Only when water is behind it. Stains at the joints or soft spots under the metal mean it should be opened up and the trim underneath repaired."
+  },
+  {
+   "q": "Does clapboard have to be wood?",
+   "a": "No. Fiber cement lap and vinyl clapboard both carry the profile; wood gives the truest edge in exchange for more upkeep."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; our project records.",
+ "service": "clapboard-siding",
+ "city": "wellesley"
+}

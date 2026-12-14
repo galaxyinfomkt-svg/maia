@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "carlisle",
+ "meta": "Windows in Carlisle, MA: 772 oil-heated homes, insert or full-frame replacement, glass picked by wall, and the 2026 Mass Save terms. Written price.",
+ "answer": "Maia Construction replaces windows in Carlisle homes one opening at a time, with every unit measured, flashed and sealed on its own. Our own crew does the work, and the estimate is written and free.",
+ "housesHeading": "Heating oil and the glass in front of it",
+ "houses": [
+  "Oil heats 772 of the 1,776 occupied homes in Carlisle, ahead of utility gas at 585 and electricity at 219; that puts oil at 43%. A leaky window in an oil-heated house loses fuel bought by delivery, which makes glass part of the fuel budget.",
+  "We take three measurements of each opening, because walls rarely agree with themselves. A sound frame and sill can take an insert and leave your interior trim alone. A soft sill or a frame that has gone out of square calls for the full-frame route.",
+  "The sealed units that went in during the 1990s are the ones fogging now. A grey haze between the panes means the seal has failed and the glass cannot be wiped clean."
+ ],
+ "materialHeading": "Matching glass to the compass",
+ "material": [
+  "Coatings are picked per wall: a south elevation can accept sun gain, while a north one is better off holding heat in. Old double-hung windows often have cord-and-weight pockets, and once the cords are out we insulate those. Bedroom windows are measured for egress before an order is placed. Marvin and Pella appear in our job photographs."
+ ],
+ "permitHeading": "Money and paperwork",
+ "permit": "Eversource supplies electricity in Carlisle and National Grid supplies gas; both sponsor Mass Save. The 2026 listing is $75 a window, and only where single-pane windows are swapped for ENERGY STAR Most Efficient models following a Home Energy Assessment; read the current terms at masssave.com. The federal credit covered work through December 31, 2025 and has ended. A building permit is expected for window replacement, and we file it.",
+ "nearbyHeading": "Windows in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window photographs on our site are from a Woburn ranch, 11 miles east of Carlisle, where replacement windows and a bay went in alongside new siding. This job is a reference for the work and is not in Carlisle."
+ },
+ "faqs": [
+  {
+   "q": "Can I do the windows a few at a time?",
+   "a": "Yes. One opening is closed before the next is opened."
+  },
+  {
+   "q": "Will Mass Save pay for mine?",
+   "a": "Only for the single-pane replacements it describes, after an assessment. Terms change, so read masssave.com first."
+  },
+  {
+   "q": "Do I keep my inside trim?",
+   "a": "If the frame and sill are sound, an insert leaves it in place."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our project records."
+}

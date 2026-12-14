@@ -1,0 +1,35 @@
+{
+ "meta": "Siding repair in Wellesley, MA: cracked or loose panels, storm damage and leaks traced to the wall, with matching panels taken from a hidden side.",
+ "answer": "Maia Construction repairs siding on Wellesley houses: loose or cracked panels, holes, storm damage and leaks that start at the wall. We find the cause first, borrow matching panels from a side of the house nobody sees, and tell you plainly when repair is no longer the better spend.",
+ "housesHeading": "What a Wellesley winter does to a wall",
+ "houses": [
+  "NOAA's 1991-2020 averages give Wellesley 131 frost nights a year, with a spread from 107 to 152 depending on the spot, and 25 days that never climb above freezing. Vinyl and wood both move through that cycle. A panel hung snug tends to crack first at a nail slot on a cold morning, and a course that has worked loose rattles in the next hard wind.",
+  "With 48 inches of precipitation in an average year, the source of a stain matters more than the stain. A brown mark on an interior ceiling often comes from a failed flashing a few feet away, over a window or where a roof meets a wall. Swapping the panel nearest the stain without finding the leak only hides the problem for a season.",
+  "Storm damage is the other regular call: a limb through a panel, or a gust that peeled a run off a gable. We photograph the damage as we work, which helps if you are filing an insurance claim."
+ ],
+ "materialHeading": "Matching a panel that has faded",
+ "material": [
+  "Faded siding never matches new stock. The usual answer is to take matching panels from a back wall or another hidden elevation and put the new ones where nobody will look. On older vinyl the profile may be discontinued altogether, and that is the point where we say plainly whether more repair money is well spent or whether the wall should be replaced."
+ ],
+ "permitHeading": "When a repair needs paperwork",
+ "permit": "Small, ordinary repairs can be exempt from a building permit, and the town's building department makes that call; a larger repair is a different matter. If the damage is part of an insurance claim, the photos we take go with your paperwork. On a house built before 1978, ask us how disturbed paint on a repaired section would be handled under the federal lead-safe rules.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "There is a stain on my ceiling below an exterior wall. Is it the siding?",
+   "a": "Possibly, though the cause is often a flashing failure a few feet from the stain. We trace the water to its entry point before replacing anything."
+  },
+  {
+   "q": "Will a repaired section look different from the rest?",
+   "a": "Panels borrowed from a hidden elevation match far better than new stock does, because they have aged under the same sun. The new panels then go where they are not seen."
+  },
+  {
+   "q": "Can you document storm damage for an insurer?",
+   "a": "Yes. We take photos of the damage and of the repair, and you can pass them to your adjuster."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; EPA RRP rule, 40 CFR 745; 780 CMR; our project records.",
+ "service": "siding-repair",
+ "city": "wellesley"
+}

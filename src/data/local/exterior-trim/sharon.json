@@ -1,0 +1,38 @@
+{
+ "meta": "Exterior trim for Sharon, MA houses: fascia, soffit, sills and corner boards in PVC or wood, built for 35 psf snow and ice dams. Written estimate.",
+ "answer": "Maia Construction replaces rotted fascia, soffit, sills and corner boards on Sharon houses. Cellular PVC takes the spots that stay wet, wood stays where the house's design asks for it, and the estimate is written and free.",
+ "housesHeading": "Ice at the eaves and rot below it",
+ "houses": [
+  "Massachusetts building code puts Sharon's ground snow load at 35 psf. Snow that deep sits on the roof, melts from the warm side, and refreezes at the cold edge, where the resulting ice dam forces water under the shingles and into the fascia and soffit.",
+  "The signs arrive within a few winters: a line of lifting paint beneath the gutter, a soffit panel bellying down, a fascia board that gives under a thumb. Low on the house, the foot of each corner board suffers the same from splash and ground moisture.",
+  "Colonial Revival is the style the state inventory records most often in Sharon, 110 entries, and those houses typically carry a generous amount of trim for the wall they sit on, so there is more to rot."
+ ],
+ "materialHeading": "Where PVC fits and where wood does",
+ "material": [
+  "Cellular PVC goes behind gutters, under windows as sills and at the base of corner boards. Sills are pitched to throw water off the wall, and soffit vents are sized to the attic so the roof deck breathes. When the house has a profile worth keeping, like a beaded casing, we copy it, milling or cutting it by hand on site in wood or PVC."
+ ],
+ "permitHeading": "Permit and the two historic districts",
+ "permit": "Replacing trim like for like usually counts as ordinary maintenance, and Sharon's building department makes the call on permits. The town has two local historic districts, Historic District III and Sharon Historic District. Inside either one, altering trim visible from a public way can require a certificate from the commission before work begins.",
+ "nearbyHeading": "Trim and porch work we have photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The Worcester job, 33 miles west of Sharon, swapped worn cedar for vinyl and rebuilt a Dutch Colonial's front porch, which shows trim and porch carpentry. It does not show soffit or fascia."
+ },
+ "faqs": [
+  {
+   "q": "Why is paint peeling in a stripe under my gutter?",
+   "a": "Water is working behind the gutter or over the fascia, often from ice. A stripe like that usually means the board behind has begun soaking it up."
+  },
+  {
+   "q": "Does aluminum wrapped around old trim cause trouble?",
+   "a": "It can hide decay. If the joints are stained, we open the wrap before we price."
+  },
+  {
+   "q": "Can soffit vents be added later?",
+   "a": "Yes, when the soffit is replaced, sized to the attic."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; our project records.",
+ "service": "exterior-trim",
+ "city": "sharon"
+}

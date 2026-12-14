@@ -1,0 +1,35 @@
+{
+ "meta": "Siding repair in Concord, MA: loose panels, storm damage, leak stains and color matching on 1970s and older walls. Free written estimate.",
+ "answer": "Maia Construction repairs siding on Concord houses: loose or cracked panels, storm damage and stains that trace to a leak. The cause comes first, then the fix, and replacements are taken from a wall out of sight. The estimate is written and free.",
+ "housesHeading": "Why a repair rarely matches",
+ "houses": [
+  "New stock does not match faded siding. In Concord, 14% of homes date from the 1970s, and vinyl of that period may be in a discontinued profile and a colour the sun has changed. We take matching panels from an elevation nobody sees from the street and put the new ones there.",
+  "The state code sets a design wind of 118 mph for Concord. That is a design figure, not a forecast, but storms begin at loose edges, and a panel that has lost its grip at a rake or corner is first to lift. Refastening or replacing it early stops wind working along the course.",
+  "An interior stain is frequently the result of a flashing failure feet away from where the water appears. We trace the path from the stain up to the window, roof edge or joint it came from before touching a panel."
+ ],
+ "materialHeading": "Repair or replace",
+ "material": [
+  "When rot has gone past a few boards, we say so, because replacing the wall can be the better spend. Short of that, the repair follows the damage: a refastened panel, a patched hole, a new section behind a flashed joint. If a claim is involved, we photograph the damage and the work for your insurer."
+ ],
+ "permitHeading": "Permits for repairs",
+ "permit": "Small ordinary repairs can be exempt from a building permit, and the town's building department decides where the line falls. Painted surfaces on a house built before 1978 fall under the federal lead-safe rules.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you fix one cracked panel?",
+   "a": "Yes, if a matching one can be found. If the profile is discontinued, a panel borrowed from a hidden wall stands in."
+  },
+  {
+   "q": "My ceiling stain is below a wall. Is it the siding?",
+   "a": "Possibly, but the leak often starts at a flashing some feet from the stain. We trace it before repairing anything."
+  },
+  {
+   "q": "Do you help with an insurance claim?",
+   "a": "We photograph the damage and the repair so the file is complete. The claim itself stays between you and your insurer."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 780 CMR Table 301.2(2); EPA RRP rule; our project records.",
+ "service": "siding-repair",
+ "city": "concord"
+}

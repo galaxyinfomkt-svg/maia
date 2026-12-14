@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "walpole",
+ "meta": "Siding repair in Walpole, MA: loose or cracked panels, leaks and storm damage, and how we borrow a hidden panel to match faded siding.",
+ "answer": "Maia Construction repairs siding on Walpole houses, starting with the cause: a stain inside is often a flashing failure some feet away. Faded siding never matches new stock, so matching panels come from a hidden wall. When rot has gone too far we say so and price a replacement instead.",
+ "housesHeading": "What a freezing climate does to a wall",
+ "houses": [
+  "NOAA's 1991-2020 averages give Walpole 129 nights a year with a frost, within a range of 109 to 147 across the town, and 24 days when the temperature never rises above freezing. Water that gets into a joint on a mild afternoon freezes by night and pushes the joint wider. Repeated enough years, a hairline gap becomes a loose panel or a soft board.",
+  "Cold also changes the material. Vinyl that is flexible in July is stiff in January, and it can crack from a ladder strike or a branch that it would have shrugged off in warm weather. A single cracked panel can be locked out and replaced. A run of them on one wall tells us the vinyl itself is finished.",
+  "Track the leak before the panel. Stained plaster, a bubble in the paint under a window, or damp at a ceiling corner usually trace to flashing around an opening or at a roof edge, not to the siding that happens to be nearby. We trace it and fix the source, and photograph the damage so you have it for an insurance claim."
+ ],
+ "materialHeading": "Matching what you already have",
+ "material": [
+  "Sun fades siding, so a new panel set beside a twenty-year-old one shows as a patch. The usual answer is to take panels from a back wall that nobody sees and use them on the front, then put the new ones where they will not be noticed. On older vinyl the profile may have been discontinued, in which case there is no match to be had and the honest repair is a whole wall."
+ ],
+ "permitHeading": "Small repairs and larger ones",
+ "permit": "Small, ordinary repairs can be exempt from a building permit, and the town's building department decides where that line falls. Replacing a few panels usually sits on the exempt side, while opening up a wall to repair framing may not. On a house built before 1978, disturbing painted trim or siding falls under the federal lead-safe rules, so ask how the work will be handled.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one cracked panel be swapped?",
+   "a": "Yes, if a matching panel can be found. We usually take it from a wall that is out of sight."
+  },
+  {
+   "q": "Is a stain on my ceiling a siding problem?",
+   "a": "Sometimes, but flashing at a window or roof edge is the more common cause. We find the source before touching a panel."
+  },
+  {
+   "q": "When is repair a waste of money?",
+   "a": "When rot has run into the sheathing along a whole wall, or the vinyl is brittle everywhere. We tell you plainly and quote the replacement."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, 1991-2020 averages; EPA 40 CFR 745; our project records."
+}

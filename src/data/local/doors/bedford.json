@@ -1,0 +1,38 @@
+{
+ "meta": "Entry, patio and storm door replacement in Bedford, MA: correct thresholds, flashed sills and fixed hinges for houses, townhouses and apartment buildings.",
+ "answer": "Entry doors, sliding and French patio doors and storm doors are what we replace for Bedford homeowners. The shop is in Charlton, 54 road miles away by I-90, I-95 and Route 20. The quote is written, and our own crew sets each unit.",
+ "housesHeading": "Most door trouble is opening trouble",
+ "houses": [
+  "Bedford's 5,970 homes break down by the Census into 3,810 detached houses, 652 attached units and 1,013 homes in buildings of five or more units. A detached house has an entry and often a rear slider, and each stands on a threshold that settled with the house.",
+  "A door that sticks, leaks at the bottom or will not latch usually has a problem in the opening, not in the slab. Typical culprits are a sill nobody flashed, framing that has racked, and a threshold set at the wrong height. Hang a new slab in that opening and the trouble returns, so the sill and framing get looked at first.",
+  "A pan lies under each threshold, long screws at the hinge side bite into the framing, and the gaps are insulated before casing goes on. The opening is locked up again before the crew leaves."
+ ],
+ "materialHeading": "Fiberglass, steel or a slider",
+ "material": [
+  "Fiberglass keeps its shape and cannot rust or dent, which suits an entry that takes the weather. A covered entry is a fair place for insulated steel. Sliding and French patio doors turn on the same details: the pan, the threshold and the fixing, plus a track that must be dead level. Pella is a brand we have installed, and one of our reviews mentions a ProVia storm door."
+ ],
+ "permitHeading": "Permits and contracts",
+ "permit": "A door replacement can need a building permit from the town, and the contractor, not the owner, should file it. A job over $1,000 also calls for a written contract with start and completion dates, a payment schedule and our HIC number. In a townhouse or apartment building the exterior may not be the owner's to change, so check the association's rules first.",
+ "nearbyHeading": "Doors on a job we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 26 miles south, a sliding patio door and a fiberglass entry door with sidelights went in, each insulated and finished with full casing. It is our closest photographed door job."
+ },
+ "faqs": [
+  {
+   "q": "Can a sticking door be fixed without replacing it?",
+   "a": "Sometimes. If the opening has settled, adjusting hinges is a patch, and correcting the framing is the real answer."
+  },
+  {
+   "q": "Which material for a front entry?",
+   "a": "It depends on how much weather the door sees. A bare entry points to fiberglass and a porch-covered one can take steel."
+  },
+  {
+   "q": "Does a patio door need a flashed sill?",
+   "a": "Yes. Without a pan, water finds its way into the floor framing."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); our project and review records; M.G.L. c. 142A.",
+ "service": "doors",
+ "city": "bedford"
+}

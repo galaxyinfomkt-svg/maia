@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "walpole",
+ "meta": "Vinyl siding in Walpole, MA: insulated or standard panels over drainable housewrap on 1970s to 1990s houses. Written estimate, HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Walpole houses, driving 48 road miles from the Charlton shop by way of I-90. Insulated or standard panels go over drainable housewrap, with flashing at every window and door. The estimate is written and free.",
+ "housesHeading": "Vinyl that has lived through a few decades",
+ "houses": [
+  "The Census gives Walpole a typical year built of 1977, and its biggest single decade is the 1980s, holding 17% of the town's homes. The 1990s follow at 14%. Vinyl put up on houses of those years is now old enough to fade on the sunny side and crack where something strikes it, so the first question on many walls is how much of the original cladding is still sound.",
+  "Think of vinyl as a hanging system, not a skin. A panel travels in its slots as the weather swings, growing and shrinking by roughly a quarter inch from a January night to a July afternoon. We keep the fasteners from gripping. A panel pinned hard to the wall has nowhere to go, and it ripples at the first heat wave.",
+  "Behind the panels, drainable housewrap with taped seams carries water down and out. Every opening is flashed. Where a roof ends against a wall, a kick-out flashing steers runoff into the gutter. Leave it out and the water finds the corner of a porch or garage and soaks the wall behind the vinyl."
+ ],
+ "materialHeading": "Insulated or standard panel",
+ "material": [
+  "The Census says 53% of Walpole's homes predate 1980. A wall from that period with little insulation gains from a foam-backed panel, which is stiffer and keeps the wall warmer. On a newer wall the foam mainly buys a flatter finish. Vinyl that has turned brittle will crack again beside a repair, so a house with many cracked panels is better served by a whole new wall."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "A siding job needs a building permit, and the town's building department decides the details. We file it as the contractor, with our HIC registration on the application. The written contract has start and completion dates, a payment schedule and that registration number, as state law requires for any residential job above $1,000.",
+ "nearbyHeading": "A vinyl job to look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "No vinyl job of ours in Walpole is photographed yet. Eleven miles northwest, in Natick, a split-level lost its old siding and received grey vinyl set over the original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Why do you leave the panels loose?",
+   "a": "They have to slide. A panel held tight to the wall bows or buckles once the weather warms."
+  },
+  {
+   "q": "Do you flash the windows under new vinyl?",
+   "a": "Yes, every opening, and kick-out flashing where a roof meets a wall."
+  },
+  {
+   "q": "Is foam backing only about warmth?",
+   "a": "No. It also stiffens the panel, which then resists dents and sits flatter on a long wall."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); M.G.L. c. 142A; our project records."
+}

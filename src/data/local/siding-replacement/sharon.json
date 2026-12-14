@@ -1,0 +1,38 @@
+{
+ "meta": "Siding replacement in Sharon, MA: layers hiding under old cladding, lead-safe and asbestos rules for pre-1978 houses, and a priced tear-off.",
+ "answer": "A Sharon re-side from Maia Construction starts with stripping every layer to the sheathing. Whatever sits behind it gets repaired and billed at the unit rate set out in the written scope, so rot is a figure you already know.",
+ "housesHeading": "Layers behind the visible wall",
+ "houses": [
+  "Per the Census, 39% of Sharon homes predate 1960, and 21% date from the 1950s alone. A wall that old has usually been covered at least once, and the first cladding often stayed on beneath the second, occasionally beneath a third.",
+  "So a bid that simply covers what is there should raise a flag. Behind it may be soaked sheathing, a sill plate that has absorbed water for years, or a rim joist nobody flashed. None of that is visible from the driveway, which is why each layer comes off before we judge anything.",
+  "Findings are photographed and charged at the written rate. Afterward the new cladding goes over a drainable wrap, with flashing at each opening."
+ ],
+ "materialHeading": "When to replace and when to patch",
+ "material": [
+  "Replace when the cladding is finished: vinyl gone brittle, aluminum dented and chalking, asbestos-cement shingle, or painted wood that will not hold a coat. When trouble is confined to a single wall or a few panels, patching costs less and we will tell you so. Which new product goes on is its own decision, and every siding on our service pages can follow once the wall underneath is dry and solid."
+ ],
+ "permitHeading": "Lead paint, asbestos and the permit",
+ "permit": "Because 63% of Sharon homes were built before 1980, expect lead to matter: the federal renovation rule covers any painted surface disturbed in a house built before 1978, and you should ask every bidder in writing how they will handle it. Asbestos-cement shingles often hide under newer siding on mid-century houses, and the state environmental agency regulates their removal and disposal. A full tear-off also needs a building permit, and we file it.",
+ "nearbyHeading": "A full tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 14 miles northwest of Sharon, a split-level was stripped and re-clad in grey vinyl above its original brick base, then finished with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Is it acceptable to nail new siding over old?",
+   "a": "We seldom advise it. The sheathing stays out of sight, and any damp trapped there keeps doing harm unseen."
+  },
+  {
+   "q": "What if the sheathing is soft?",
+   "a": "We replace it, photograph it, and bill it at the rate agreed in the written scope."
+  },
+  {
+   "q": "Must someone be home during demolition?",
+   "a": "No. We need clear access to the walls and room for a dumpster, and we report anything we expose."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; our project records.",
+ "service": "siding-replacement",
+ "city": "sharon"
+}

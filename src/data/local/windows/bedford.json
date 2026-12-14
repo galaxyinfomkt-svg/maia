@@ -1,0 +1,38 @@
+{
+ "meta": "Window replacement in Bedford, MA: insert or full-frame, fogged 1990s units, gas, oil and electric heat, and the 2026 rebate rules. Written quote.",
+ "answer": "For Bedford homes we measure every window opening separately, order to those sizes and flash each new unit on a sill pan. The price is given opening by opening. Maia Construction works from Charlton and holds HIC registration #204634.",
+ "housesHeading": "Fogged 1990s units and measured openings",
+ "houses": [
+  "The Census puts 13% of Bedford homes in the 1990s and another 13% in the 2000s. Double-pane units from the 1990s fog once the seal fails, and a fogged unit no longer insulates as designed. When the frame is sound, swapping the unit is often the efficient route, and the interior trim stays.",
+  "Width and height are taken at three points on every opening, because frames drift. A soft sill or a racked frame means the old frame has to come out along with the window, and you hear that before anything is ordered. Where both are sound, the new unit drops into the old frame and the trim inside is left alone.",
+  "Only one opening is ever open at a time."
+ ],
+ "materialHeading": "Glass, fuel and the heating bill",
+ "material": [
+  "Of Bedford's 5,869 occupied homes, the Census counts 3,534 on gas, 1,288 on oil and 784 on electricity. Heat that leaks through glass costs most to replace in oil and electric homes, so better glass repays there first. A gas-heated house is usually well served by double glazing with a low-e coating and careful sealing. We choose coatings for the sunny walls and the shaded ones separately."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Bedford's electricity comes from Eversource and its gas from National Grid, both Mass Save sponsors. Money first. Mass Save pays $75 a window in 2026, but only for single-pane windows that a Home Energy Assessment has counted and that are replaced by ENERGY STAR Most Efficient models; masssave.com has the current terms. Federal tax credit money stopped for work finished after December 31, 2025. Bedford adopted the state's stretch energy code in 2012. Then the rules: sashes pulled from a house built before 1978 disturb lead paint, so ask in writing how that is handled, and the town building department issues the permit we apply for.",
+ "nearbyHeading": "Windows on a job we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 6 miles east of Bedford, a ranch got replacement windows and a bay window as part of a full exterior. It is the closest job with window pictures."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell a unit has failed?",
+   "a": "Fog or moisture between the panes means the seal has gone and the unit no longer insulates as it did."
+  },
+  {
+   "q": "Can a new window make a bedroom unsafe?",
+   "a": "If it shrinks the clear opening, yes. A fire escape route has to stay big enough to climb through, so we check before ordering."
+  },
+  {
+   "q": "Can you replace only the windows that have fogged?",
+   "a": "Yes, though a mixed set will differ slightly in tint, so we compare glass samples on site."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035, B25040); MassGIS utility layers; Mass. DOER adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08); EPA RRP rule.",
+ "service": "windows",
+ "city": "bedford"
+}

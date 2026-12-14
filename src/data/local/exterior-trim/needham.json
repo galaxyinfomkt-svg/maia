@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "needham",
+ "meta": "Exterior trim in Needham, MA: fascia, soffit, corner boards and sills rebuilt where water sits, with cellular PVC. Free written estimate.",
+ "answer": "Failed fascia, soffit, corner boards, casings and sills on Needham houses are what we rebuild. Rot tends to begin in the trim, so wet spots get cellular PVC and the rest follows the style of the house.",
+ "housesHeading": "Freeze nights and ice at the eaves",
+ "houses": [
+  "Needham averages 129 nights a year at or below freezing, and the state code designs for a ground snow load of 40 psf. Snow melts on a warm roof, refreezes at the cold eave, and the ice dam pushes water up behind the fascia and into the soffit.",
+  "On houses from the 1960s and 1970s this happens slowly and from behind. The board backing a gutter goes soft, then the foot of a corner board, then a sill that was never pitched and now holds water.",
+  "We repair the trim first, never wrap it. Aluminum coil over old wood hides the rot and lets it spread. We size soffit vents to the attic so the roof deck stays cold and the dam has less chance to form."
+ ],
+ "materialHeading": "Two materials, each in its place",
+ "material": [
+  "Cellular PVC goes where moisture lingers, such as fascia, rake boards, corner bases and sills. Wood stays where the house's style asks for it. Custom profiles are matched, or cut on site when a stock board will not fit."
+ ],
+ "permitHeading": "When trim needs a permit",
+ "permit": "Trim work done as part of a siding job is covered by that job's building permit. Replacing a few boards alone can fall into the small repairs that Needham's building department exempts, and the department decides. If the house was built before 1978, lead-safe rules apply to painted trim.",
+ "nearbyHeading": "Custom trim in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The trim job we have photographed is in Woburn, 14 miles north: curved PVC cut on site to fit a Palladian arch, on a ranch that also got new vinyl siding and windows. It shows the trim work; it is not a Needham house."
+ },
+ "faqs": [
+  {
+   "q": "Why does my fascia rot behind the gutter?",
+   "a": "Water runs behind the gutter and sits against the back of the board. We replace it with PVC and check the gutter slope."
+  },
+  {
+   "q": "Can one rotted corner board be replaced alone?",
+   "a": "Yes. We cut it out and set a new one with a flashed joint at the base."
+  },
+  {
+   "q": "Does the soffit need vents?",
+   "a": "It should have them. We size the venting to the attic so the roof deck stays cold in winter."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS (PRISM grid), 1991-2020 averages; 780 CMR 10th ed., Table 301.2(2); EPA RRP rule, 40 CFR 745; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "carlisle",
+ "meta": "Vinyl siding in Carlisle, MA: what a house built around 1976 asks of a vinyl wall, insulated or standard. Free written estimate. HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Carlisle houses, insulated or standard, over drainable housewrap with flashing at every opening. Carlisle is 52 road miles from our Charlton shop, out I-290, I-495 and Route 20, and the estimate is written and free.",
+ "housesHeading": "A 1976 house and its first vinyl",
+ "houses": [
+  "The typical Carlisle home was built in 1976, according to the Census. Another 17% of homes date from the 1970s and 24% from the 1980s, so a large share of the town was framed in the years when vinyl was spreading. Where those houses still wear their first panels, the wall has had decades of summer heat and January cold, and the vinyl shows it in colour that has gone chalky and corners that no longer lock.",
+  "A house from that period usually has a flat, regular wall under the cladding, which suits vinyl. The product depends on a straight wall, because a panel follows whatever is beneath it. Before hanging a single course we sight along the sheathing and shim out the low spots.",
+  "Fastening is where vinyl work is won or lost. Vinyl moves with temperature, so each panel is hung from the top of its slot and never nailed tight. A panel can change length by about a quarter inch between a January night and a July afternoon, and one pinned hard to the wall will buckle."
+ ],
+ "materialHeading": "Insulated or standard vinyl here",
+ "material": [
+  "Insulated vinyl carries a foam backer. The panel is stiffer and the wall behind it a little warmer, and the benefit is largest on an older wall with little insulation. On a 1980s house that already has batts in the cavities, the foam adds mostly stiffness: straighter lines across a long wall. A pre-1960 wall is the stronger case for it. We price both on the written scope so the difference is visible before you choose."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Plan on a building permit for new siding; the town's building department decides, and we file it as the contractor with our HIC registration on the application. If the house was built before 1978, painted surfaces under the old siding come under federal lead-safe rules, so ask in writing how that will be handled.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not yet photographed a Carlisle job. The nearest vinyl project on our site is a gambrel-roof home in Hudson, 15 miles southwest, finished in olive-green vinyl over the whole exterior."
+ },
+ "faqs": [
+  {
+   "q": "How do I tell if my vinyl is at the end of its life?",
+   "a": "Press a thumbnail into a panel on the sunniest wall on a cold morning. If it chips or cracks, the plastic has gone brittle and panel swaps will keep failing."
+  },
+  {
+   "q": "Is vinyl installed over the old siding?",
+   "a": "We do not recommend it. Hanging new panels on a wall we cannot see hides rot and leaves a thicker wall at every window."
+  },
+  {
+   "q": "Will new panels match the vinyl on my garage?",
+   "a": "Rarely. Sun fades the old colour and the profile may be discontinued, so we show you samples against the wall in daylight."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); our project records; EPA RRP rule, 40 CFR 745."
+}
