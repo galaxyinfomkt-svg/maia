@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "foxborough",
+ "meta": "Vinyl siding in Foxborough, MA: insulated or standard panels for houses from the 1970s to the 1990s, hung over drainable wrap. Free written estimate.",
+ "answer": "Maia Construction installs vinyl siding on Foxborough houses, in insulated or standard panels, over drainable housewrap with taped seams and flashing at each opening. The estimate is free and written, under HIC #204634.",
+ "housesHeading": "A 1976 median and a lot of first-generation vinyl",
+ "houses": [
+  "Census figures put the typical Foxborough house at 1976. The 1970s built 12% of the housing, the 1980s 14% and the 1990s 13%, so a large group of walls has been outdoors for decades, and some still wear their first aluminum or vinyl. Press a thumbnail into a panel on a cold morning. If it cracks, the panel is finished. Uneven fading, loosened corners and gaps near the gutters point the same way.",
+  "Vinyl is hung, not pinned. Between a January night and a July afternoon a panel can change length by about a quarter inch, so nails go in the center of the slot and the panel stays free to slide. A panel driven tight is the one that buckles in summer. Behind it goes drainable wrap with taped seams, flashing at every opening and kick-out flashing where a roof meets a wall.",
+  "The state code assigns Foxborough a design wind speed of 122 mph. We compare each product's published wind rating with that figure and follow the maker's nailing schedule, which can be tighter on a gable end facing open ground."
+ ],
+ "materialHeading": "Insulated or standard panel on a 1976 wall",
+ "material": [
+  "Insulated vinyl has a foam backer, so the panel is stiffer, lies flatter along a long wall and adds a little warmth. That warmth counts most on an older wall with thin insulation, which a house of the 1970s may have. On a 1990s house the better reason to pay for it is straighter lines. A heavier-gauge standard panel is a sound middle choice. The written scope shows both profiles in your colors and names the exact product, so quotes compare like for like."
+ ],
+ "permitHeading": "Where the permit goes",
+ "permit": "Foxborough's Inspections Department, in Town Hall at 40 South Street, takes applications through its online Permit Portal. Re-siding a house calls for a building permit, which we file as the contractor with our HIC registration on it.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our nearest photographed vinyl job is in Natick, 16 miles north of Foxborough: a split-level where the old siding came off and grey vinyl went up over the original brick base, with black shutters and white trim. It shows vinyl on a house of the same era. It is not a Foxborough house."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl siding be painted instead of replaced?",
+   "a": "With the right paint, yes, but paint does not cure brittleness. If panels crack when pressed on a cold day, painting only covers a failing product."
+  },
+  {
+   "q": "Will new panels hide old nail holes?",
+   "a": "Yes. The old panels come off first and the new ones go over a clean wall, with holes in the sheathing filled or the board replaced before the wrap goes up."
+  },
+  {
+   "q": "Why are the panels left able to slide?",
+   "a": "Vinyl grows and shrinks with the weather. Fixed tight, it ripples. Hung loose in its slots, it stays flat."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); Town of Foxborough Inspections Department (foxboroughma.gov, read 2026-12-14); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "needham",
+ "meta": "Vinyl siding for Needham, MA houses: insulated or standard panels, hung to move with the weather. Written estimate from Maia Construction, HIC #204634.",
+ "answer": "Vinyl is the product we hang most on Needham houses, in insulated or standard panels. The crew works from Charlton, 47 road miles out along I-90 and Route 20, and the written estimate costs nothing.",
+ "housesHeading": "A 1965 wall, and the vinyl that covers it",
+ "houses": [
+  "The Census puts the typical Needham house at 1965, and 64% of the town's homes were built before 1980. Walls from those years have often been re-covered once already, which means the vinyl on a Needham house today can be old enough to have gone stiff and chalky.",
+  "New panels are fastened loosely on purpose. Temperature changes a panel's length by roughly a quarter inch from a January night to a July afternoon, so each nail sits mid-slot and the panel is free to slide. Pin it tight and it buckles the first warm week.",
+  "Behind the panels go a drainable wrap with taped seams and flashing at each window and door. Where a roof ends against a wall we add a kick-out, since that spot throws water into the wall."
+ ],
+ "materialHeading": "Foam-backed or plain panel",
+ "material": [
+  "A foam-backed panel is stiffer and adds some warmth. It earns the most on a wall with thin insulation, and a house from the 1960s may well have one. Where the wall is already well filled, plain panel is enough. Both appear as separate lines in the written estimate, so you can compare them."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Expect a building permit on a siding job; Needham's building department rules on it, and the contractor is the one who should file it, which we do. Any home job above $1,000 also needs a signed contract showing start and finish dates, the payment schedule and our HIC registration number.",
+ "nearbyHeading": "Vinyl in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Six miles west, in Natick, we re-sided a split-level in grey vinyl above its original brick base and finished it with black shutters and white trim. That house is not in Needham, though the panels and the hanging method are the same."
+ },
+ "faqs": [
+  {
+   "q": "Is foam-backed vinyl much more than plain?",
+   "a": "The estimate lists each separately, so you can see the gap before you pick."
+  },
+  {
+   "q": "Why does some vinyl ripple?",
+   "a": "It was fastened too tight and cannot slide. Rehanging it loose usually cures it."
+  },
+  {
+   "q": "Is trim part of a siding quote?",
+   "a": "It is scoped in the same written estimate, so corners, casings and soffit are settled along with the panels."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035); mass.gov licensing chart; M.G.L. c. 142A; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "walpole",
+ "meta": "Siding replacement in Walpole, MA: full tear-off to the sheathing, hidden rot repaired at an agreed rate, lead and asbestos questions answered in writing.",
+ "answer": "When a Walpole house is at the end of its first siding, Maia Construction strips the wall to the sheathing, fixes what is behind it and re-clads it in the material you pick. Hidden damage is billed at a rate set in the written scope before work starts.",
+ "housesHeading": "What sits behind the old wall",
+ "houses": [
+  "About 13% of Walpole's homes date from before 1940 and 4% from the 1940s, and walls that old can have been re-sided at least once. Siding is often fastened over earlier siding, sometimes two layers deep, so a tear-off may not reach the original boards until the last pass. The sheathing under the oldest layer is where hidden rot can sit.",
+  "Everything comes off. Sheathing, sills and band joists that have gone soft are repaired, photographed and billed at the rate agreed up front, so a surprise behind the wall does not turn into an argument in the driveway. Drainable wrap and opening flashing go on next, and then the new siding.",
+  "Covering the old wall is something we seldom advise. It buries any leak, adds weight and leaves the real condition unknown. The house that has used up its first cladding, be it brittle vinyl, aluminium, asbestos-cement or painted wood that cannot hold paint any longer, is the one for a full replacement."
+ ],
+ "materialHeading": "Choosing what goes back",
+ "material": [
+  "Walpole's median home value is $687,100, so the wall protects a large asset and the cladding decision deserves attention. Vinyl, fiber cement, cedar shingle and primed clapboard can all follow one tear-off, and each has a page of its own for product detail. On this page the question is whether the old wall can be kept at all."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "A full replacement needs a building permit, and we file it as the contractor. Houses built before 1978 may have lead paint on what we disturb, so ask any contractor how it will be handled, in writing. Mid-century houses can hide asbestos-cement shingles beneath later siding, and removing them is regulated by MassDEP.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our photographed tear-off is not in Walpole. It is in Worcester, 29 miles west: a Dutch Colonial lost its worn cedar shingles, gained blue-grey vinyl, and had its front porch rebuilt."
+ },
+ "faqs": [
+  {
+   "q": "What do I owe if the sheathing is rotten?",
+   "a": "Whatever the written scope sets as the hidden-damage rate. We photograph what we find, and you see it before it is billed."
+  },
+  {
+   "q": "Can new siding go on top of the old?",
+   "a": "It can be done. We rarely suggest it, because rot, a second layer and tired flashing all stay out of sight."
+  },
+  {
+   "q": "How can I tell if my house has asbestos siding?",
+   "a": "Only a test can say. Do not break or sand a suspect shingle yourself."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA 40 CFR 745; our project records."
+}

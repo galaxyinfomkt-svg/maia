@@ -1,0 +1,38 @@
+{
+ "meta": "Fiber-cement siding in Groton, MA: HardiePlank clearances, joints and paint on homes in a high-value market. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction installs fiber-cement board on Groton homes, kept clear of roofs and grade and flashed behind every joint. It is a heavier, rot-proof alternative to wood or vinyl. The estimate is written and free.",
+ "housesHeading": "Why a board wall suits this market",
+ "houses": [
+  "Groton's median home value is $743,400 according to the Census. At that level owners tend to weigh a siding by how long it holds its shape and finish, and fiber cement is the board that answers that: it does not rot, does not burn and does not oxidize.",
+  "It is also heavier than other claddings, so the wall has to be ready. Before the first board goes up we look for dips in the sheathing, because fiber cement shows every one in raking light on a long afternoon.",
+  "The town sits 332 feet above sea level and well inland, so the board is not fighting salt air. Its enemy here is water pooled where it should drain, so the bottom edge stays well above the grade, decks and roof surfaces."
+ ],
+ "materialHeading": "Boards, joints and paint",
+ "material": [
+  "We have photographic evidence of HardiePlank work on a carriage house in Marlborough, and we install to the manufacturer's spec because the maker's warranty depends on it. Cuts are made with dust control, cut edges are sealed, and each butt joint gets flashing behind it. Factory-finished ColorPlus board saves a painting stage; primed board lets you choose any color later."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Groton's Building Department is in Town Hall on Main Street, and permits are filed through the town's online portal. Re-siding in a different material is work the department can treat as a permit item, so we file before the first board is cut. Inside a local historic district, the commission may review a change of material first.",
+ "nearbyHeading": "Fiber cement you can look at",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber-cement job is 18 miles south in Marlborough: HardiePlank on a new carriage house. It shows the board and its finish, not a Groton house."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need repainting?",
+   "a": "Eventually, like any painted wall. Factory finishes last longer between coats than site-applied paint."
+  },
+  {
+   "q": "Is it harder to install than vinyl?",
+   "a": "Yes. The boards are heavy and the dust has to be controlled, which is why the crew is trained on the specific method."
+  },
+  {
+   "q": "Can it go over my old siding?",
+   "a": "We do not recommend it. The wall is stripped and checked first."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25077); MassGIS elevation; our project records.",
+ "service": "fiber-cement-siding",
+ "city": "groton"
+}

@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "foxborough",
+ "meta": "Entry and patio door installation in Foxborough, MA: flashed sills, fiberglass or steel entries, sliders and storm doors, fixed to the framing.",
+ "answer": "Maia Construction fits entry doors, sliding and French patio doors and storm doors in Foxborough. The work starts at the rough opening: a flashed sill, a plumb frame and a threshold at the right height come before any slab is hung.",
+ "housesHeading": "Heavy use in large buildings, settled frames in older houses",
+ "houses": [
+  "The housing count for Foxborough lists 7,394 homes, and 1,500 of them sit in buildings with five or more units. Entry doors in those buildings open and close all day. A slab whose hinge screws reach through the jamb into the framing holds its alignment under that traffic, while one fastened lightly drifts and starts to rub.",
+  "A door that sticks in July and frees up in January is usually describing its frame. Framing that has settled leaves the head out of level, and the slab follows it. Before we quote a replacement we check the opening with a level and a tape, because a new slab hung in a crooked frame develops the same rub within a season. Water is the other culprit. If the sill under the threshold was never flashed, moisture works into the floor edge, and we usually find that when the old threshold comes up.",
+  "For a patio opening the old slider is removed, the sill is panned and the new unit is fixed to the framing. The storm door goes on afterward, so its swing and latch line up with the main door. A house is never left with an open or unlatched doorway at night."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders and storm doors",
+ "material": [
+  "A fiberglass entry slab keeps its shape and does not dent or rust, which suits a door that faces the weather. Insulated steel is a fair match under a porch roof. Patio doors come as a slider or a French pair. Our job photos show a Pella sliding door, and a customer review mentions a ProVia storm door. Whatever goes in, the product and its finish are named on the written estimate."
+ ],
+ "permitHeading": "When the town needs to be told",
+ "permit": "A change in the size of a door opening is work for the town's building department. For a swap in the same opening, we ask the department first, and where a permit applies, we file it as the contractor.",
+ "nearbyHeading": "A door job close by",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 5 miles northwest of Foxborough, our crew replaced a sliding patio door and installed a fiberglass entry door with sidelights, insulated and trimmed with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can a slider be swapped for French doors?",
+   "a": "Usually. We confirm that the header is sound and the framing is square first, then size the new pair to the opening."
+  },
+  {
+   "q": "Why does my door rub only in humid weather?",
+   "a": "Wood swells with moisture, and a settled frame makes the gap uneven. We check whether the frame or the slab is the problem before changing either."
+  },
+  {
+   "q": "Does the storm door go on first?",
+   "a": "No. The entry door is set first, then the storm door is fitted to match its swing and latch."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); our project records; Google review, July 2026 (ProVia storm door)."
+}

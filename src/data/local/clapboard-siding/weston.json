@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "weston",
+ "meta": "Clapboard siding in Weston, MA: wood, fiber cement or vinyl in the Colonial Revival profile, trim rebuilt first. Free written estimate.",
+ "answer": "Maia Construction installs clapboard in Weston in wood, fiber cement or vinyl, matching the exposure of the existing courses and repairing corner boards and casings before any board goes on. The estimate is written and free.",
+ "housesHeading": "Colonial Revival clapboard and what surrounds it",
+ "houses": [
+  "Clapboard is a profile, and in Weston the profile belongs to Colonial Revival. That style is recorded 486 times in the state inventory, more than any other here, and it is a lap-sided box with a symmetrical front, shuttered windows and a pedimented door. The proportion of the wall is part of the design.",
+  "That proportion depends on exposure, the amount of each board left showing. On an older house the exposure is rarely the one a current product ships in, so new courses are laid out to meet window heads and sills evenly instead of landing at an arbitrary height. A change of a quarter inch in exposure is visible from the street.",
+  "Of the town's homes, 23% were built before 1940, and many of those carry their original corner boards, water table and window casings. These pieces are checked first. A corner board rotted at its foot, or a casing soft along the sill, would be trapped behind new boards if left alone, so it is repaired or replaced before the wall is covered."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar clapboard is the closest match to an old wall, and it has to be back-primed and kept off the ground. Fiber cement lap gives the painted-wood look with less repainting and no rot. Vinyl clapboard costs the least upkeep, though the profile is thinner and casts less shadow. We lay out the choice on the written scope and say what changes in the face of the house with each. Aluminium wrap over old trim is not used, because it hides rot."
+ ],
+ "permitHeading": "The Crescent Street district and permits",
+ "permit": "Weston has one local historic district, Crescent Street. Inside it, an exterior change visible from a public way can need a certificate from the district commission before work starts, so a change of clapboard material should be cleared first. Elsewhere, plan on a building permit; the town's building department decides, and we file it.",
+ "nearbyHeading": "A job with clapboard in it",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Weston job. In Woburn, 11 miles northeast, we re-sided a ranch in vinyl and rebuilt its trim, including a curved PVC piece for a Palladian arch. It shows the trim and siding together, not a Colonial Revival wall in wood."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my existing wood clapboard and just repaint?",
+   "a": "Often yes, if the boards are sound. Soft spots near the ground and at the corners decide it."
+  },
+  {
+   "q": "What is back-priming?",
+   "a": "Priming the rear face of each wood board before it is hung, so moisture cannot enter from behind."
+  },
+  {
+   "q": "How do you match the old exposure?",
+   "a": "We measure the courses on the existing wall, including the ones that were never covered, and lay the new ones to the same figure."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); M.G.L. c. 40C; our project records."
+}

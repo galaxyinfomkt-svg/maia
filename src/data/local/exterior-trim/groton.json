@@ -1,0 +1,39 @@
+{
+ "meta": "Exterior trim in Groton, MA: fascia, soffit, corner boards and casings, with 60 psf snow loads that drive ice dams. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction rebuilds exterior trim in Groton, setting cellular PVC where water collects and wood where the design calls for it. Soffit vents are sized to the attic. The estimate is free.",
+ "housesHeading": "Snow load and the roof edge",
+ "houses": [
+  "Under the state building code, Groton's ground snow load is 60 psf, with 35 psf for a flat roof. Snow that melts and refreezes along the eaves builds ice dams, which drive water behind the fascia and into the soffit.",
+  "Most exterior rot begins in a few spots: fascia behind a gutter, the foot of a corner board, a sill that holds water. Watch for paint peeling in a line, a stain across the soffit, or a board that yields to a screwdriver.",
+  "At a porch roof landing on a column, or a rake meeting a wall, we open the joint and look before quoting, since rot depth sets the work. A board soft only at its end can be cut back and spliced; one rotted through the face comes off whole.",
+  "Gutters also matter. A gutter loaded with ice drags on the fascia and loosens its nails season by season, so we inspect the fascia each time a gutter comes down."
+ ],
+ "materialHeading": "PVC, wood and venting",
+ "material": [
+  "Cellular PVC goes where water sits, and wood where the house requires it, with sills sloped off the wall. Special profiles are copied or cut on site. New soffit gets vents sized to the attic, so rising heat does not melt snow from below."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Groton's Building Department is in Town Hall on Main Street, and permits are filed through the town's online portal. Like-for-like trim repair is often an ordinary repair; if the work changes the look of a street-facing house in a local historic district, the commission's certificate may be needed first.",
+ "nearbyHeading": "A porch and trim job",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 27 miles southwest, a Dutch Colonial got new vinyl and a rebuilt front porch. It shows porch work, not Groton's snow conditions."
+ },
+ "faqs": [
+  {
+   "q": "Why is my soffit stained?",
+   "a": "Usually a leak at the roof edge or an ice dam. We trace the source."
+  },
+  {
+   "q": "Is PVC trim worth the money?",
+   "a": "Where water sits, yes; it never rots."
+  },
+  {
+   "q": "Can you copy an old profile?",
+   "a": "Yes, copied or cut on site."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); M.G.L. c. 40C; our project records.",
+ "service": "exterior-trim",
+ "city": "groton"
+}

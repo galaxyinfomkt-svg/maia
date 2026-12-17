@@ -1,0 +1,35 @@
+{
+ "meta": "Clapboard in Bedford, MA: wood, fiber-cement or vinyl lap for Colonial Revival, Greek Revival and Federal houses, with the trim that frames it.",
+ "answer": "Clapboard on a Bedford house can be primed wood, fiber-cement lap or vinyl. We match the exposure already on the wall, mend the trim before a board goes up, and check whether the house lies inside the Bedford Historic District. Our quote is written.",
+ "housesHeading": "A town with 686 inventoried buildings",
+ "houses": [
+  "The state historical commission's inventory lists 686 buildings in Bedford. Of these, 41 are dated before 1800, 235 to the 1800s, and 279 to the first half of the 1900s. The oldest dates to 1638. Colonial Revival is the style recorded most, 174 times, ahead of Greek Revival at 53 and Federal at 33. Each of the three is normally dressed in clapboard.",
+  "On such houses the profile belongs to the design. Exposure, the strip of each board left visible, is set out so the courses meet window heads and sills cleanly. Where only one wall is redone, we copy the exposure already on the house so the new boards do not drift out of line with the old.",
+  "Boards are only half of it. Corner boards, casings and the water table are repaired first, and old aluminium wrap is opened up, since it can hide rot."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Clapboard names a profile, not a material. Primed pine or cedar gives the sharpest shadow line and takes paint well, with the backs primed before installation. Fiber-cement lap keeps the look and drops most of the repainting. Vinyl clapboard asks the least upkeep and casts a softer shadow. The right pick depends on the house and on how much painting you want ahead of you."
+ ],
+ "permitHeading": "The local historic district",
+ "permit": "Bedford has a local historic district, the Bedford Historic District. In a local district, an exterior change visible from a public way can require a certificate from the commission before work begins, so we ask first, then order material. A National Register listing, such as the Old Bedford Center Historic District, does not by itself limit what an owner does with private money. Outside the district the ordinary building permit applies.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Do I need approval to change clapboard in the district?",
+   "a": "If the change can be seen from a public way, probably, and the commission decides. Ask before ordering."
+  },
+  {
+   "q": "Can you match my old board width?",
+   "a": "For wood and fiber-cement lap, yes. We measure what is on the house so a partial wall reads as one."
+  },
+  {
+   "q": "Why repair trim before laying boards?",
+   "a": "Rot starts in trim, and boards laid against soft corner boards fail early."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ.",
+ "service": "clapboard-siding",
+ "city": "bedford"
+}

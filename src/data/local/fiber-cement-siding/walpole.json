@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "walpole",
+ "meta": "Fiber-cement siding in Walpole, MA: HardiePlank installation with proper clearances, flashed butt joints and sealed cut edges on a 121 mph wind design.",
+ "answer": "Maia Construction installs fiber-cement siding on Walpole houses, with clearances kept to roofs, decks and grade, and flashing behind every butt joint. The boards look like painted wood, do not rot and do not burn. We install to the maker's specification, because the warranty depends on it.",
+ "housesHeading": "Heavy boards and a wind figure",
+ "houses": [
+  "The state code sets a design wind speed of 121 mph for Walpole, and 72% of the town's homes are single-family. A detached house on its own lot takes that wind from every side. Fiber cement is heavy, and the maker's fastening schedule is followed exactly, because the warranty depends on installing to spec.",
+  "Fiber cement shows every dip, so in low sun a wavy wall reads as a wavy house. We check the wall for plane before the first board goes on and shim where it is out. Boards are kept clear of roofs, decks and the ground, so splashing water and wet roofing do not reach the edge.",
+  "Every butt joint is gapped and flashed, every cut edge is sealed, and we cut with dust control. The product is blind-nailed where the profile allows it, so the face stays clean."
+ ],
+ "materialHeading": "Primed or factory-finished",
+ "material": [
+  "Boards come primed for painting on site, or factory-finished, which James Hardie sells as ColorPlus. Primed boards leave the colour choice open, and the paint has to be kept up over the years. Because the product weighs more than vinyl, the wall under it should be flat."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Plan on a building permit for a fiber-cement re-side. Walpole's building department decides what applies. We file the permit as the contractor and put our HIC number on it. Before any work on a house built before 1978, ask in writing how lead-painted surfaces will be handled.",
+ "nearbyHeading": "Fiber cement on a new building",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber-cement job is in Marlborough, 21 miles northwest of Walpole: HardiePlank on a new carriage house. It shows the product on new construction, not on a re-sided old wall."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement more expensive to install than vinyl?",
+   "a": "The boards are heavy and are cut with dust control, so the job differs from vinyl. We price it in writing for your house, and nobody quotes it from a phone call."
+  },
+  {
+   "q": "Does it need paint?",
+   "a": "Primed boards do. Factory-finished boards come colored, and the finish is renewed as it ages."
+  },
+  {
+   "q": "Will it rot?",
+   "a": "No, but it can absorb water if the ends touch the ground or roofing. The clearances are there to prevent that."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-24 (B25024); our project records."
+}

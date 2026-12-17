@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "foxborough",
+ "meta": "Siding replacement in Foxborough, MA: full tear-off to the sheathing, hidden damage at an agreed rate, lead-safe and asbestos rules explained.",
+ "answer": "Maia Construction takes Foxborough walls down to the sheathing, fixes what is found there, then re-clads with fresh wrap, flashing and siding. An agreed rate for hidden damage is written into the scope, so a soft sill never arrives as a surprise.",
+ "housesHeading": "What comes off an older Foxborough wall",
+ "houses": [
+  "People usually decide to replace when the wall gives up: vinyl splitting, aluminum pitted and chalking, wood that has stopped taking paint. Foxborough's housing data show 15% of homes built before 1940 and 31% before 1960, so plenty of houses are old enough to carry siding over siding.",
+  "That shapes the tear-off. Earlier layers can be two deep, and the bottom one may be wood shingle, clapboard or asbestos-cement. All of it goes, down to the sheathing. New siding over old hides moisture and leaves ripples, so we do not recommend it.",
+  "With the wall bare, we examine the sheathing, sills and band joists. Bad boards are replaced, each one photographed and charged at a rate fixed in advance. Next come drainable wrap and flashing around every opening, then the siding itself. Cedar, vinyl, fiber cement or wood clapboard can be priced side by side."
+ ],
+ "materialHeading": "Getting a tear-off to a town 37 miles from the shop",
+ "material": [
+  "Foxborough lies 37 miles east of our shop in Charlton, 53 road miles by way of I-495, I-90 and Route 20. A container for the old siding goes on the property, shrubs and walkways are protected, and a magnet is run over the lawn before the crew leaves. New material is delivered to match the stage of the wall, not stacked in the driveway weeks ahead."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "A permit is needed to strip a house's siding, and we file it with the building department. For a house put up before 1978, EPA lead-safe rules come into play wherever painted surfaces are disturbed, so get the contractor's plan in writing. Under later siding, asbestos-cement shingles are possible; MassDEP regulates how they are removed and disposed of.",
+ "nearbyHeading": "A re-clad you can look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Framingham, 17 miles northwest of Foxborough, is where we re-sided a Cape in navy-blue vinyl. The photos show the completed wall only. Nothing in them reveals the tear-off or what the sheathing looked like."
+ },
+ "faqs": [
+  {
+   "q": "Is it all right to side over the existing layer?",
+   "a": "Rarely. The old layer keeps rot and moisture out of sight and makes the wall thicker and uneven."
+  },
+  {
+   "q": "How will I know what you found under the old siding?",
+   "a": "Every repair is photographed and listed against the rate in the written scope."
+  },
+  {
+   "q": "Do I have to keep the same material?",
+   "a": "No. Once the wall is bare, any of the four can go up."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule (40 CFR 745); 310 CMR 7.15; our shop-to-town route figures; our project records."
+}

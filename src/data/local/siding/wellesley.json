@@ -1,0 +1,38 @@
+{
+ "meta": "Vinyl siding in Wellesley, MA: standard or foam-backed panels for detached houses, hung to the 119 mph code wind. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Wellesley houses, standard or foam-backed, over drainable housewrap with taped seams and flashing at every opening. The estimate is written and free, and the work is done by our own crew.",
+ "housesHeading": "Freestanding houses carry the weather on four walls",
+ "houses": [
+  "Wellesley is a town of freestanding houses. The Census counts 7,750 detached homes out of 9,400, which is 82% of the stock, and 84% of homes are lived in by their owners. A detached house has four exposed walls and no neighbor's gable to shelter one of them, so the siding on each wall is doing real weather work.",
+  "The state building code sets the design wind speed here at 119 mph. Vinyl is hung loose on purpose so it can move with temperature, which means its grip against wind depends on the nailing: centered in the slot, driven snug but never tight, at the spacing the maker publishes for that panel. We read the published rating against 119 mph before we order, and a tall gable end gets the closest look.",
+  "What nobody sees decides how the wall ages. Housewrap goes on with taped seams, every window and door opening is flashed, and where a roofline meets a wall a kick-out flashing steers the runoff away from the panels."
+ ],
+ "materialHeading": "Standard panel or foam-backed panel",
+ "material": [
+  "The Census puts the median home value in Wellesley at $1,582,700. On a house valued that way, a wavy wall costs more in looks than a better panel costs to buy. Foam-backed vinyl is stiffer, lies flatter along a long run and leaves the wall a little warmer; a standard panel in a heavier gauge is the sensible choice where the house already holds good insulation. We put the panel you pick into the written scope, with its spec."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Plan on a building permit for a siding replacement. The contractor should file it with the town's building department, and we do. A job over $1,000 also needs a written contract in Massachusetts: start and completion dates, a payment schedule and our HIC registration number, with any deposit capped at one-third of the price.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Three miles southwest, in Natick, a split-level went from its old siding to grey vinyl over the original brick base, with black shutters and white trim. It is the closest finished vinyl job we have photographed to Wellesley."
+ },
+ "faqs": [
+  {
+   "q": "Is foam-backed vinyl worth the extra cost here?",
+   "a": "It is worth the most on an older wall with little insulation, where the foam backer makes a stiffer panel and a warmer wall. On a well-insulated wall the main gain is a flatter look."
+  },
+  {
+   "q": "How is vinyl fastened so it does not buckle?",
+   "a": "It is hung, not nailed tight. The panel needs room to slide as it grows and shrinks with the weather, and a panel pinned hard to the wall buckles."
+  },
+  {
+   "q": "Does the written estimate list the panel I chose?",
+   "a": "Yes. The scope names the panel, the trim and the housewrap, so you can compare it line by line with another bid."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003, B25077); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 142A; our project records.",
+ "service": "siding",
+ "city": "wellesley"
+}

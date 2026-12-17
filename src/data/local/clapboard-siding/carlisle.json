@@ -1,0 +1,35 @@
+{
+ "service": "clapboard-siding",
+ "city": "carlisle",
+ "meta": "Clapboard in Carlisle, MA: choosing between wood, fiber cement and vinyl lap for an older house, and rebuilding the trim around it. Written estimate.",
+ "answer": "Clapboard is a look, and Carlisle houses can wear it in painted wood, fiber cement or vinyl. Maia Construction helps you pick the board that fits your house, then repairs the corner boards and casings before the first course goes up.",
+ "housesHeading": "428 inventoried buildings, many of them lapped in boards",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 428 buildings in Carlisle: 60 dated before 1800, 135 from the 1800s and 140 from the first half of the twentieth century, with the oldest at 1685. Postwar Traditional is the most recorded style at 44, followed by Colonial Revival, Greek Revival and the Cape. A town with that much old frame construction has a great many lapped walls, each laid out around its own windows.",
+  "An old wall is drawn in courses. If only one elevation is being redone, the reveal of the new boards has to follow the reveal already there, or the join shows from the road. Courses are also set out so that they land evenly at the window heads and run level with the sills.",
+  "The trim gets attention before the boards do. Corner boards, casings and the water table come off or get repaired first, and aluminium wrap from an earlier decade is peeled back, since it often hides soft wood. New lap against bad trim is the usual reason a clapboard job fails early."
+ ],
+ "materialHeading": "Three ways to get the same shadow line",
+ "material": [
+  "Primed pine or cedar gives the deepest shadow and the most authentic edge, in return for back-priming and a repaint on a schedule. Fiber cement lap reads as painted wood and does not rot. Vinyl lap asks the least of you and comes in the colour you chose. A restoration on a 1685-era frame wants wood; a plain 1980s addition on the back of it can take either of the others."
+ ],
+ "permitHeading": "Check the district first",
+ "permit": "Carlisle has a local historic district, the Carlisle Historic District. Under M.G.L. c. 40C, an exterior change visible from a public way inside such a district can need a certificate from its commission before any work begins. A National Register listing alone puts no limit on what a private owner does. Find out from the town whether your address falls inside the district, then we file the building permit.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can lap go on only the front of the house?",
+   "a": "It can, but the side walls will look different. We show you where the change stops so it lands at a corner."
+  },
+  {
+   "q": "Which clapboard takes paint?",
+   "a": "Primed wood and fiber cement. Vinyl is coloured all the way through."
+  },
+  {
+   "q": "What does matching the reveal mean?",
+   "a": "It means measuring the exposed face of the old boards and laying the new ones to that dimension, so the courses line up."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ."
+}

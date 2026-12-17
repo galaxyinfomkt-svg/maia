@@ -1,0 +1,38 @@
+{
+ "meta": "Replacing windows in Sharon, MA: seal failure in 1990s glass, Mass Save 2026 terms, and the stretch and specialized energy codes. Written estimate.",
+ "answer": "For Sharon homes we replace windows one opening at a time, taking three width and three height readings before anything is ordered. Glass type is picked wall by wall, and the price is on paper before work starts.",
+ "housesHeading": "Aging glass in a mixed-age town",
+ "houses": [
+  "By the Census, 14% of Sharon homes went up in the 1990s and 63% before 1980. A 1990s double-pane unit tends to fog once its edge seal lets go, while a pre-1980 house may still hold single-glazed wood sash with ropes and weights inside the casing.",
+  "We record width and height at three places on each opening and order to the smallest reading. When the sill and frame are sound, an insert slides in and the inside casing stays. When the sill is spongy or the frame has racked, we pull the whole unit and rebuild the opening.",
+  "Only one hole in the wall is open at a time, and the empty weight pockets get insulation once the old sash is out."
+ ],
+ "materialHeading": "Choosing glass by fuel and by wall",
+ "material": [
+  "Gas heats 67% of occupied homes in town, oil 21% and electricity 9%. A household burning oil or paying electric rates feels poor glass more sharply, so a stronger low-E coating on the cold-facing walls pays back faster there. We pick a coating for each elevation instead of one spec for the house. For sliders and bay units we offer Pella and Marvin, the two brands that appear in our own job photographs."
+ ],
+ "permitHeading": "Mass Save, the energy code and the permit",
+ "permit": "Eversource provides both electricity and gas in Sharon, and it sponsors Mass Save. The 2026 program lists $75 per window for swapping single-pane glass for ENERGY STAR Most Efficient models, after a Home Energy Assessment, and masssave.com has the current terms. The federal window credit applied to work finished through December 31, 2025. Sharon is under the stretch code adopted in 2017 and the specialized code adopted in 2025, so the building department confirms what applies to your project.",
+ "nearbyHeading": "Window work in our photo record",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest window photographs are from Woburn, 25 miles north of Sharon: a ranch with new windows, a bay, and curved PVC casing around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "How big does a bedroom window have to be?",
+   "a": "Big enough to climb through in an emergency. We check the clear opening before we place the order."
+  },
+  {
+   "q": "What causes moisture between the panes?",
+   "a": "A broken edge seal. Double-pane units from the 1990s are the usual culprits."
+  },
+  {
+   "q": "Can I still claim the federal credit this year?",
+   "a": "Not for windows put in during 2026."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; Mass. DOER adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08).",
+ "service": "windows",
+ "city": "sharon"
+}

@@ -1,0 +1,36 @@
+{
+ "service": "siding-repair",
+ "city": "needham",
+ "meta": "Siding repair in Needham, MA: loose panels, storm damage, leaks and matching faded siding. Free written estimate from Maia Construction.",
+ "answer": "We repair loose panels, holes, wind damage and leaks on Needham siding. First we find the cause, then we match the replacement from a hidden side of the house. If the damage is past repair, we say so.",
+ "housesHeading": "Wind, and where the leak really starts",
+ "houses": [
+  "The state code sets Needham's design wind speed at 120 mph. A house on an exposed corner or a long gable can lose panels in a storm well below that, because an old panel that has gone brittle lets go at the lock long before it fails outright.",
+  "A stain on an interior wall is often caused by a flashing failure a few feet away from where the water shows. We trace it before we touch the panels, because swapping a panel over an open leak just hides the cause.",
+  "Faded siding never matches new stock. So the matching panels are borrowed from an elevation nobody sees, and the new ones go on that wall instead. On older vinyl the profile can also be discontinued.",
+  "Needham is 47 road miles from our shop, so we plan a repair visit with the whole list in hand: we look at the damage, check the flashing and leave you a written scope for the fix."
+ ],
+ "materialHeading": "Matching what is on the wall",
+ "material": [
+  "A repair works only if the new piece looks like the old one. We compare profile, exposure and sheen against what is left, and tell you plainly when a perfect match is not possible. Photographs of the damage and the repair are kept and can go to your insurer. When rot has gone far enough, we say plainly that replacement is the better spend, and we show you why."
+ ],
+ "permitHeading": "Permit for small repairs",
+ "permit": "Small ordinary repairs can be exempt from a building permit, while larger ones are not; Needham's building department decides which side of that line a job falls on. If the repair grows, we file for it and put the change on the written scope.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Is a loose panel worth fixing or is the siding done?",
+   "a": "One loose panel is usually a fastening problem. Many brittle panels across a wall point to the end of its life."
+  },
+  {
+   "q": "Do you work with insurance after a storm?",
+   "a": "We photograph the damage and the repair so you have what an adjuster asks for."
+  },
+  {
+   "q": "Can you come out for a small job so far from Charlton?",
+   "a": "Yes. A repair visit is scoped and priced the same way as larger work, in writing."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); mass.gov licensing chart; our project records."
+}

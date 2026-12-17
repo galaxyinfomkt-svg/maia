@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "weston",
+ "meta": "Entry and patio doors in Weston, MA: sill pans, thresholds, fiberglass entries and sliders on settled openings. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction supplies and sets entry doors, patio sliders, French doors and storm doors for Weston homes. A pan goes under each threshold, the frame is anchored into the studs, and you receive the price in writing at no charge.",
+ "housesHeading": "Start with the hole in the wall",
+ "houses": [
+  "A sticking door, a cold draft at the threshold and a soft sill usually share one root: the rough opening. Water got under an unflashed sill, the framing sagged away from square, or the threshold sits at the wrong height. A fresh slab hung in the same bad opening repeats the failure.",
+  "Weston's housing runs across eras. The 1970s and 1980s each account for 8% of homes, and sliders from those years frequently have aluminum frames, worn rollers and fogged seals. Replacing one means opening the sill, fitting a drain pan beneath the new threshold, and letting any leaked water escape outdoors instead of into the floor framing.",
+  "Oversized entries bring their own load. Sidelights and a transom make a wide, heavy assembly, and a header that was sized for a plain door can bow. Long screws through the hinge leaf into solid framing keep the door from dropping out of line a few winters later."
+ ],
+ "materialHeading": "Choosing fiberglass, steel or a slider",
+ "material": [
+  "Fiberglass keeps its shape, resists dents and rust, and accepts paint or stain, so it suits a front door facing weather. Insulated steel makes sense under a porch roof. Back-deck openings can take a slider or a pair of French doors, and Pella is one brand we have set. A storm door, like the ProVia a customer named in a review, gives the entry a second seal."
+ ],
+ "permitHeading": "Permit and security",
+ "permit": "A new unit or a changed opening calls for a building permit, which we file; the town's building department sets the terms. If the house predates 1978, request in writing how lead-safe work practices will be carried out. Each opening is closed up and locked before the crew leaves.",
+ "nearbyHeading": "Doors we have photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "We have not yet photographed a Weston job. In Norfolk, 17 miles south, we swapped a sliding patio door and put in a fiberglass entry door with sidelights, each one set, insulated and trimmed with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Why does my door stick in summer?",
+   "a": "Wood swells in humid air, and a frame that has dropped can pinch the slab. We test whether the frame is square before saying a new door will cure it."
+  },
+  {
+   "q": "Can French doors replace a slider?",
+   "a": "Often, provided the header can carry the load. The framing gets checked first."
+  },
+  {
+   "q": "Do you travel to Weston from Charlton?",
+   "a": "Yes, about 42 road miles by I-90 and Route 20, and the crew arrives with the materials."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule; Maia Construction fact file (company); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "meta": "Fiber-cement siding in Concord, MA: painted-wood look, no rot, installed to spec with clearances and flashed joints. Free written estimate.",
+ "answer": "Maia Construction installs fiber-cement siding on Concord houses where the owner wants the look of painted wood without the rot. Boards are cut with dust control, kept clear of roofs, decks and grade, and flashed behind every butt joint. The estimate is written and free.",
+ "housesHeading": "A heavy board for houses of high value",
+ "houses": [
+  "Concord's median home value is $1,210,000, and 76% of its homes are owner-occupied. At that value a siding choice is judged over decades, and a board that does not rot or burn has an argument against a lighter cladding.",
+  "Weight is the trade. Fiber cement is stiff and heavy, and it shows every dip in a wall when low sun rakes across it. Older walls can have settled, been patched or been re-sheathed over the years, so we check the plane of the wall before ordering and fix the low spots first.",
+  "Concord's 48 inches of precipitation a year is why clearances matter. A board that stays wet does not hold paint, so we keep it off roofs, decks and grade, and seal every cut edge."
+ ],
+ "materialHeading": "Primed boards or factory colour",
+ "material": [
+  "Boards come primed for painting after installation, or finished at the factory in ColorPlus. Factory finish is applied under controlled conditions; primed board leaves the colour open until the wall is up. The product we have installed, and can show, is James Hardie's HardiePlank. Its manufacturer warranty depends on installing to spec, so we follow the maker's rules for gaps, nailing and clearances."
+ ],
+ "permitHeading": "Permit and review",
+ "permit": "Re-siding a house generally needs a building permit from the town's building department, and we file it as the contractor. Inside a local historic district, a change of material that can be seen from a public way may need a certificate from the district commission first, so board width and profile should be settled before anything is ordered.",
+ "nearbyHeading": "HardiePlank we have installed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The closest example is 13 miles southwest in Marlborough: HardiePlank on a new carriage house. It is a good reference for the board and its finish, though a new outbuilding says nothing about patching a wall on an older Concord house."
+ },
+ "faqs": [
+  {
+   "q": "Will fiber cement need repainting?",
+   "a": "A factory-finished board starts coloured, and a primed one is painted after installation. Either way the caulked joints and the trim paint are what need attention over the years."
+  },
+  {
+   "q": "Is it harder to work with than vinyl?",
+   "a": "Yes. It is heavy, so boards are carried rather than slid, and cutting throws dust that has to be controlled."
+  },
+  {
+   "q": "Can the boards run down to the soil?",
+   "a": "No. They are kept clear of grade, so splashback and snow do not sit against the bottom edge."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25077, B25003); NOAA RCC-ACIS 1991-2020; M.G.L. c. 40C; our project records.",
+ "service": "fiber-cement-siding",
+ "city": "concord"
+}

@@ -1,0 +1,38 @@
+{
+ "meta": "Clapboard siding in Lincoln, MA: wood, fiber cement or vinyl lap on Colonial, Federal and Greek Revival houses, with trim repaired first. HIC #204634.",
+ "answer": "Clapboard is a profile, and in Lincoln we lay it in wood, fiber cement or vinyl depending on the house. Exposure is matched on partial walls and corner boards and casings are repaired first. Maia Construction gives free written estimates.",
+ "housesHeading": "Lap siding on the older houses",
+ "houses": [
+  "The Massachusetts inventory records 83 Colonial Revival buildings in Lincoln, 28 Greek Revival, 26 Federal and 23 Colonial. Those styles are all lap-sided houses, and the Census dates 14% of Lincoln's homes to before 1940. On them the clapboard exposure, the proportions of the corner boards and the depth of the casings set the look.",
+  "On a partial wall we measure the exposure of the old boards and match it, then lay out the courses so they meet window heads evenly instead of ending in a sliver. Wood boards are back-primed before they go up.",
+  "Trim comes first. Old aluminium wrap hides rot, so we open it, and corner boards, casings and the water table are repaired or replaced before any board goes over them."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl",
+ "material": [
+  "Primed pine or cedar gives the crispest profile and can be repaired in small pieces. Fiber cement lap holds paint longer and will not rot. Vinyl clapboard costs the least upkeep of the three but shows its profile less sharply, which matters on a house with a strong historic character. The choice is made wall by wall, and we explain what each gives up."
+ ],
+ "permitHeading": "Historic districts and permits",
+ "permit": "Seven properties and districts appear on Lincoln's local list, among them the Lincoln Historic District, Brown's Wood and the Cory - Brown - Hunt district. Inside them, a change of material on a wall seen from the street can need commission approval before fabrication. Elsewhere a building permit is filed by us as the contractor.",
+ "nearbyHeading": "A lap-siding job to compare",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "No photographed job of ours is a Lincoln clapboard house. The Woburn full-exterior job, 9 miles northeast, shows clapboard-profile vinyl with new trim, but it is a ranch, not a period house."
+ },
+ "faqs": [
+  {
+   "q": "Can you match old exposure on one wall?",
+   "a": "Yes. We measure the old boards and set the courses to match, then lay out to window heads."
+  },
+  {
+   "q": "Do you wrap trim in aluminium?",
+   "a": "No. We repair the trim and leave it open to the weather."
+  },
+  {
+   "q": "Which material suits a Federal house?",
+   "a": "Primed wood gives the sharpest profile. Fiber cement lap is a close second."
+  }
+ ],
+ "service": "clapboard-siding",
+ "city": "lincoln",
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); US Census ACS 2020-24 (B25034); M.G.L. c. 40C; our project records."
+}

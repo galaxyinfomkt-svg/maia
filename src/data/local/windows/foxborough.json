@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "foxborough",
+ "meta": "Window replacement in Foxborough, MA: fogged 1990s units, insert or full-frame, glass chosen by wall, and the 2026 rebate facts. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Foxborough one opening at a time: measured, pulled, pan-flashed and sealed before the next is touched. The estimate is free and in writing.",
+ "housesHeading": "Fogged glass, soft sills and what to keep",
+ "houses": [
+  "Sealed double-pane units put in during the 1990s are now old enough to lose their seals. The giveaway is haze or a bead of moisture between the panes that no cloth can reach. Once the gas has leaked out, the glass insulates little better than a single sheet, and re-glazing a sash seldom costs less than a fresh unit, so the whole unit comes out.",
+  "What comes next depends on the frame. When frame and sill are sound, an insert slides into the existing opening and your interior casing stays untouched. When the sill has softened or the frame has drifted out of square, an insert would only hide the trouble, so we strip to the rough opening and set a full-frame unit. Each opening is measured at the top, middle and bottom, and the unit is ordered to the smallest figure.",
+  "Older double-hungs can hide weight pockets behind the casing, and once the cords are gone each pocket is an empty cavity that we fill with insulation. Bedroom windows are checked against the egress requirement as well, because a smaller sash can shrink the clear opening below what a firefighter needs."
+ ],
+ "materialHeading": "Glass for the wall it faces, and for what heats the house",
+ "material": [
+  "Gas heats 56% of Foxborough's occupied homes, oil 21% and electricity 15%. Where electricity is the heat source, window losses land on the costliest bill, so better glass repays sooner. In a gas house a sound double-pane with a low-e coating usually does the job. The coating is picked per elevation: more solar control on south and west walls, more insulating value on the north."
+ ],
+ "permitHeading": "2026 rebates, lead-safe work and the permit",
+ "permit": "Mass Save lists $75 per window in 2026, only for single-pane windows replaced with ENERGY STAR Most Efficient models after a Home Energy Assessment counts them. Foxborough buys electricity from National Grid and gas from Eversource, both program sponsors. Confirm terms at masssave.com first. The federal credit ended with work done through December 31, 2025. On a house built before 1978, ask in writing how lead paint on the sashes will be handled. We file the building permit with the Inspections Department at 40 South Street.",
+ "nearbyHeading": "Window work in our photos",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our closest window job is in Woburn, 29 miles north of Foxborough: a ranch that received replacement windows and a bay window along with new siding. The photos show finished openings, not a fogged unit coming out."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell a failed seal from dirty glass?",
+   "a": "Dirt wipes off. A failed seal leaves haze or droplets between the panes, out of reach of a cloth."
+  },
+  {
+   "q": "Do I need the assessment before I order?",
+   "a": "For the Mass Save rebate, yes. The single-pane windows must be counted in a Home Energy Assessment first."
+  },
+  {
+   "q": "Can the old frame stay?",
+   "a": "If frame and sill are sound, yes, and an insert goes inside it. A soft sill or a frame out of square calls for a full-frame unit."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; Town of Foxborough Inspections Department (foxboroughma.gov, read 2026-12-14); our project records."
+}

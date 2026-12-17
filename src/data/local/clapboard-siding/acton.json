@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "acton",
+ "meta": "Clapboard siding in Acton, MA: matching exposure and trim on Greek Revival, Italianate and Colonial Revival houses, in wood, fiber cement or vinyl.",
+ "answer": "Clapboard is a profile, and Maia Construction installs it in primed wood, fiber cement or vinyl on Acton houses. We match the exposure on a partial wall, repair the trim before covering it, and the estimate is written and free.",
+ "housesHeading": "Acton's older houses were built for clapboard",
+ "houses": [
+  "The Massachusetts Historical Commission has inventoried 822 buildings in Acton. Of those, 73 date from before 1800 and 491 from the 1800s, and the oldest recorded date is 1650. The styles most often recorded are Colonial Revival (112), Greek Revival (105) and Italianate (100), and all three were designed around a narrow-lap wooden board.",
+  "Only 9% of the town's homes predate 1940 in the Census count, so clapboard here is a minority condition. It tends to sit in the village areas, and three local historic districts are on the books: Acton Centre, South Acton Village and West Acton Village. Acton Centre is also on the National Register.",
+  "What matters on these walls is the reveal, the exposed width of each board. A partial repair has to carry the same exposure as the old wall, and the courses have to land evenly under window heads and meet the corner boards. Boards are back-primed, and the trim is repaired first, because aluminum wrap on old casings hides rot."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in the same profile",
+ "material": [
+  "Primed wood is the right match on a house that is restored or inside a district. Fiber cement lap holds paint longer and does not rot. Vinyl clapboard is the lowest-maintenance route. Each can be laid with the same reveal, so the choice is about upkeep and what the commission allows, not about looks from the street."
+ ],
+ "permitHeading": "Historic districts and permits",
+ "permit": "Inside a local historic district, an exterior change visible from a public way can need a certificate from the district commission before work starts, and a change of material is the kind of thing it reviews. A National Register listing alone does not restrict a private owner. Check with the town before you order, and we file the building permit.",
+ "nearbyHeading": "A clapboard job we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 14 miles east of Acton, we re-sided a ranch with new vinyl and custom PVC trim. It shows lap siding meeting trim cleanly, though not a period house."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the old board exposure?",
+   "a": "Yes. We measure the existing reveal and lay the new boards to it."
+  },
+  {
+   "q": "Do I need approval to change materials on a house in a district?",
+   "a": "Possibly. Ask the town's commission before work starts."
+  },
+  {
+   "q": "Why repair the trim before the siding?",
+   "a": "Because the boards meet it. Wrapping bad trim in metal covers rot instead of fixing it."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

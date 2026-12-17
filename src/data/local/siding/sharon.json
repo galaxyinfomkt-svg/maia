@@ -1,0 +1,41 @@
+{
+ "service": "siding",
+ "city": "sharon",
+ "meta": "Vinyl siding in Sharon, MA: panel choice for houses from the 1970s to the 1990s, wind rating at 122 mph, and a written estimate. HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Sharon houses and picks standard or foam-backed panels wall by wall. The crew drives in from the Charlton shop, 58 road miles away by way of I-90 and I-495, and the estimate is written and free.",
+ "housesHeading": "A town of 1970s to 1990s vinyl candidates",
+ "houses": [
+  "The Census puts the typical Sharon house at 1970. Another 42% of the town's homes date from the 1970s, 1980s and 1990s, so a large block of houses is now carrying original cladding that has been through several decades of sun on the south wall.",
+  "Age matters with vinyl. Old panels go brittle, and panels that were nailed tight buckle when the temperature swings. A thumbnail test on a cold morning tells you quickly which kind you have, and a cracked panel is a sign that the wall is due.",
+  "Sharon's design wind speed under the state code is 122 mph. That is the figure we hold a panel's published wind rating against, and it is why the nail spacing on an open gable end is the maker's, not a habit."
+ ],
+ "materialHeading": "Standard or foam-backed panel",
+ "material": [
+  "A wall from the 1970s or 1980s can have thin insulation, and that is where a foam backer earns its price: the panel is stiffer and the wall a little warmer. On a 1990s house with a better wall behind it, the gain is mostly a flatter, harder panel. The vinyl is hung loose in its slots so it can slide a quarter inch with the weather, over drainable housewrap with taped seams."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Siding replacement normally needs a building permit from the town's building department, and we file it as the contractor. Any residential job over $1,000 also needs a written contract with start and completion dates, a payment schedule and our HIC registration number, #204634. The deposit is capped at one-third of the price, or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "A vinyl job to look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have not photographed a Sharon wall for the site. The closest vinyl project with pictures is 16 miles northwest in Framingham, a Cape finished in navy blue."
+ },
+ "faqs": [
+  {
+   "q": "Is vinyl noisy in the wind?",
+   "a": "A panel hung with room to slide and fastened at the maker's spacing sits quietly. Rattling usually means a panel was driven tight or a nail has backed out."
+  },
+  {
+   "q": "Does foam-backed vinyl cost more to install?",
+   "a": "The material costs more. The price for your house goes in the written estimate, wall by wall, before any work starts."
+  },
+  {
+   "q": "Can vinyl go over my old cedar?",
+   "a": "That is a different question from choosing a panel, and the answer is on our siding replacement page."
+  }
+ ],
+ "derived": {
+  "42": "13+15+14"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 142A; our project records."
+}

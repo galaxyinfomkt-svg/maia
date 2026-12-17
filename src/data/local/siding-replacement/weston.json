@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "weston",
+ "meta": "Siding replacement in Weston, MA: full tear-off to the sheathing, hidden damage and lead-safe questions on 1960s houses. Free written estimate.",
+ "answer": "Maia Construction takes Weston siding off down to the sheathing, repairs the damage uncovered at an agreed rate, and re-clads in the material you pick. Covering old siding is seldom advised. You get a free written estimate.",
+ "housesHeading": "What is behind the old wall on a 1960s house",
+ "houses": [
+  "The Census puts the typical Weston home at 1964. Of the town's homes, 45% went up before 1960 and 65% before 1980. By now a house from those years often wears a second layer, and sometimes a third. The original was wood, asbestos-cement shingle or early aluminium, with newer siding nailed on top.",
+  "Stacked layers explain why replacement means a full tear-off. Siding hung over an old wall conceals the damage and holds in whatever damp is already there. With the wall bare, sheathing, sills and band joists get inspected and photographed, then priced at the rate set in the written scope.",
+  "Two rules shape the removal. Houses built before 1978 may carry lead paint beneath the siding, and federal lead-safe rules cover any disturbance of painted surfaces. Mid-century houses sometimes hide asbestos-cement shingles under later siding, and MassDEP regulates their removal and disposal. We do not say who handles them; get the plan in writing before signing."
+ ],
+ "materialHeading": "Deciding when a wall is finished",
+ "material": [
+  "A wall is due when its siding has run out its life: vinyl gone brittle, aluminium dented and chalky, or painted wood that will not hold paint. Where only a few panels or a single elevation are damaged, repair is the wiser spend, and we say so. If replacement is the answer, the new product is chosen once the tear-off shows what the wall can carry."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Plan on a building permit for replacing siding; the town's building department decides what applies, and we file it. A job over $1,000 requires a written contract with start and completion dates, a payment schedule and the contractor's HIC number, and the deposit is capped at one-third of the price, or the cost of special-order materials if higher.",
+ "nearbyHeading": "A tear-off we have photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have not yet photographed a Weston job. In Framingham, 8 miles southwest, we replaced the siding on a Cape in navy-blue vinyl. The pictures show the finished wall, not the tear-off or the sheathing underneath."
+ },
+ "faqs": [
+  {
+   "q": "Why not install new siding over the old?",
+   "a": "It conceals rot, adds weight and leaves window and door flashing as it was. We seldom recommend it."
+  },
+  {
+   "q": "What if rot turns up?",
+   "a": "We photograph it, fix it, and bill the rate from the written scope. No surprise figure follows."
+  },
+  {
+   "q": "Is a tear-off messy?",
+   "a": "A dumpster sits on site, beds and walks are covered, and a magnet sweep of the yard for nails finishes the job."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); EPA RRP rule; 310 CMR 7.15; M.G.L. c. 142A; our project records."
+}

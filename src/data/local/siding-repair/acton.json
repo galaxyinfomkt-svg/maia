@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "acton",
+ "meta": "Siding repair in Acton, MA: storm damage, loose panels, leaks and matching faded vinyl, with photos for insurance claims. HIC #204634.",
+ "answer": "Maia Construction repairs siding in Acton by finding the cause first, whether a failed flashing, a storm, or a panel that has let go. Matching panels are borrowed from a hidden wall, and we say so plainly when replacement is the better spend.",
+ "housesHeading": "Wind and snow loads are where Acton siding gets hurt",
+ "houses": [
+  "The state building code gives Acton a design wind speed of 117 mph, a ground snow load of 50 psf and a flat-roof snow load of 35 psf. Those are the numbers a house is built to withstand. Siding takes the wind first, and a panel that has lost its grip on one edge flaps until it cracks.",
+  "Winter adds the second kind of damage. Snow slides off a roof and lands against a lower wall, a shovel knocks a corner, and ice leaves a dent in a panel that was already brittle. Annual precipitation here averages 48 inches, so a gap in the wall is not left alone for long before water finds it.",
+  "A stain inside the house is often a flashing failure several feet from where the stain shows. We trace the water first, then fix the panel. Replacing a panel without finding the leak only hides it for another season."
+ ],
+ "materialHeading": "Matching what is already on the wall",
+ "material": [
+  "Faded siding never matches new stock, so we pull replacement panels from an elevation nobody sees, such as the back of a garage, and put the new ones there. On older vinyl the profile may be discontinued, and when that is so we show the owner the nearest available option instead of pretending. If rot has spread, we say that replacement would cost less than patching and explain why."
+ ],
+ "permitHeading": "Permits and insurance",
+ "permit": "A small ordinary repair can be exempt from a permit, while anything larger is decided by Acton's building department. For a storm claim, we photograph the damage before touching it and write up the scope so the adjuster has something concrete.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one damaged panel be replaced?",
+   "a": "Yes, if the profile is still made. The match to faded neighbors is the hard part, which is why we take panels from a hidden wall."
+  },
+  {
+   "q": "Will you document storm damage for my insurer?",
+   "a": "Yes. We photograph the damage and give you a written scope."
+  },
+  {
+   "q": "How do I know if it is a repair or a replacement?",
+   "a": "If the wall behind the panels is dry and sound, repair. If rot has spread across a wall, we will say so."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS 1991-2020; our project records."
+}

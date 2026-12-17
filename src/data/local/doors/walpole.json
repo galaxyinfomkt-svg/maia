@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "walpole",
+ "meta": "Door replacement in Walpole, MA: entry units, patio sliders and storm doors, set on a flashed sill pan in houses, attached homes and apartment buildings.",
+ "answer": "Walpole's mix of single houses and larger buildings means door jobs vary a lot, and Maia Construction treats each opening separately. Entry doors, patio sliders and storm doors are set on a flashed sill, and the written estimate is free.",
+ "housesHeading": "Who owns the opening",
+ "houses": [
+  "Walpole counts 9,801 homes. A total of 7,072 are detached, 817 attached, 271 in two-family buildings, 282 in buildings of three or four units and 1,304 in buildings of five or more. On a detached house the front door is one owner's call. At the entrance to a multi-unit building, the owner or an association may have a say in style and color, so settle that first.",
+  "Whatever the building, the door is only as good as the hole it fits. If the sill was never flashed, water reaches the floor framing. If the house has shifted, the frame is out of square and the new slab will not seal. If the threshold sits at the wrong height, it leaks or catches a foot.",
+  "Wide openings add a load question. A sliding or French patio door has a long header over it, so we look at the framing above before the old unit comes out. A pan goes under every threshold, and the hinge side is tied to the framing with long screws."
+ ],
+ "materialHeading": "Fiberglass, steel and storm doors",
+ "material": [
+  "Fiberglass keeps its shape, resists dents and does not rust, which suits an entry that takes weather. Insulated steel is a fit for an entry under a roof. A storm door can sit outside either one, and a review on our Google profile mentions a ProVia storm door. No opening is left unsecured at night."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Ask the town's building department whether a like-for-like swap needs a permit, and plan on one if the opening changes size. We file for it as the contractor. A contract above $1,000 must be written, with dates for the start and finish, a payment schedule and our HIC number, and the deposit is limited to one-third of the price unless special-order materials cost more.",
+ "nearbyHeading": "A door job four miles west",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Norfolk, 4 miles west of Walpole, is where we photographed a patio slider swap and a fiberglass entry door with sidelights, each insulated and trimmed with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Why does a brand-new door still let water in?",
+   "a": "Look at the sill. Without a pan and flashing, or with a threshold at the wrong height, a new door fails the way the old one did."
+  },
+  {
+   "q": "Does my condo or apartment building need approval?",
+   "a": "Possibly. If the entry belongs to the building and not to you, ask the owner or association before ordering."
+  },
+  {
+   "q": "Can storm doors be replaced on their own?",
+   "a": "Yes. A storm door can be replaced alone, or together with the entry door behind it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); M.G.L. c. 142A; our project records."
+}

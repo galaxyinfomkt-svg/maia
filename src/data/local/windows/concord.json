@@ -1,0 +1,38 @@
+{
+ "meta": "Window replacement in Concord, MA: inserts or full frames, glass picked by heating fuel and wall direction, plus 2026 rebate terms. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Concord homes, measuring each opening by itself and setting every unit on a flashed sill pan. Glass is chosen by the direction each wall faces, and the written price is quoted per opening. Our HIC registration is #204634.",
+ "housesHeading": "Opening by opening",
+ "houses": [
+  "Concord's housing runs across many decades, and the 1990s deserve attention: 6% of homes date from then, and double-pane units of that era can fog once their seals give out. A fogged unit needs replacing, though the frame around it may be perfectly good.",
+  "Openings are rarely square, so we take width and height at three points and order to the tightest. Where frame and sill are sound, an insert saves your interior casing. Where the sill has gone soft or the frame has racked, a full-frame replacement is the honest recommendation.",
+  "Older sash windows hide weight pockets beside the frame. Once the cords are gone, those pockets are insulated, and each bedroom window is checked for egress before we order."
+ ],
+ "materialHeading": "Glass and what heats the house",
+ "material": [
+  "The Census counts 6,590 occupied homes in Concord: 3,477 heated with utility gas, 1,791 with oil and 887 with electricity. For the electric homes, heat lost through glass is the costliest to replace, so a low-e coating suited to each wall's exposure matters most. In oil and gas houses the larger gain is a tight seal at the frame."
+ ],
+ "permitHeading": "Rebates and permit",
+ "permit": "Concord's electricity comes from the Concord Municipal Light Plant, outside the Mass Save sponsors, while gas is supplied by National Grid, a sponsor. For 2026 Mass Save lists $75 a window, but only for ENERGY STAR Most Efficient replacements of single-pane windows that a Home Energy Assessment has counted first; confirm at masssave.com. The federal credit covered work finished through December 31, 2025. A building permit is generally needed, and we file it.",
+ "nearbyHeading": "A window and bay job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The closest window work we have photographed is on a ranch in Woburn, 10 miles east: replacement windows, one new bay, and a Palladian arch with a curved PVC casing cut on site."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my inside trim?",
+   "a": "Often. An insert leaves it in place, provided the frame and sill are sound."
+  },
+  {
+   "q": "Do windows put in this year qualify for the federal credit?",
+   "a": "No. That credit applied to work done through December 31, 2025."
+  },
+  {
+   "q": "Will rooms stay open to the weather while you work?",
+   "a": "No. We finish closing one opening before opening the next."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our project records.",
+ "service": "windows",
+ "city": "concord"
+}

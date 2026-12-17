@@ -1,0 +1,38 @@
+{
+ "meta": "Cedar shingle siding in Concord, MA: new walls, repairs and woven-in shingles, with stainless nails and breathable backing. Free written estimate.",
+ "answer": "Maia Construction lays red or white cedar shingles on Concord houses, whole walls or repairs. We course them by hand, offset the joints and fasten each shingle with two stainless or hot-dipped nails. The estimate is written and free.",
+ "housesHeading": "Walls that have been patched for centuries",
+ "houses": [
+  "The state's historic inventory dates 119 Concord buildings to before 1800, the oldest to 1635. On a frame that old, a shingle wall can be a patchwork: courses from several repairs, some cut thin, some pinned with whatever nail was in the apron.",
+  "Concord is inland, 22 miles from the coast and 129 feet above sea level, so shingles here are not salted by spray. What ages them is sun on one wall and damp shade on another. Cedar silvers evenly in the open and darkens or greens where the shade holds moisture.",
+  "New cedar is lighter than weathered cedar for a season or two. A repair beside old shingles shows at first and then fades toward silver-grey. Weaving single shingles into the existing courses, instead of cutting out a panel, keeps the wall's pattern intact."
+ ],
+ "materialHeading": "Cedar, nails and drying room",
+ "material": [
+  "Red or white cedar, natural or pre-finished, is a choice about colour and upkeep. The fasteners are not: stainless or hot-dipped, because plain steel rusts and leaves black streaks. Each shingle's back needs to dry, so a rainscreen or breathable underlayment goes behind the wall, and the first course stays clear of the ground."
+ ],
+ "permitHeading": "Permits and old paint",
+ "permit": "Reshingling a whole wall generally needs a building permit, while swapping a few shingles like for like can count as ordinary repair; the town's building department decides which. Shingles painted before 1978 fall under the federal lead-safe rules, so ask in writing how that will be handled.",
+ "nearbyHeading": "Cedar we have coursed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "In Reading, 13 miles east, we coursed western red cedar by hand on a gambrel-roofed addition, with new white trim and corner boards. It is the cedar job we have photographed."
+ },
+ "faqs": [
+  {
+   "q": "Can a few damaged shingles be replaced alone?",
+   "a": "Yes. Single shingles can be woven into the courses around them, so the wall does not need a cut-out panel."
+  },
+  {
+   "q": "Will new shingles look different from old ones?",
+   "a": "For a season or two, yes, because new cedar is lighter. It weathers from honey toward silver-grey."
+  },
+  {
+   "q": "What keeps a shingle wall from rotting?",
+   "a": "Air behind it. The backs have to dry, which is why a rainscreen or breathable layer goes underneath."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); MassGIS; EPA RRP rule; our project records.",
+ "service": "cedar-shingle-siding",
+ "city": "concord"
+}

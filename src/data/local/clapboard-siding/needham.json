@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "needham",
+ "meta": "Clapboard siding in Needham, MA: wood, fiber cement or vinyl laps for Greek Revival, Italianate and Colonial Revival houses, with their trim.",
+ "answer": "We put clapboard on Needham houses in wood, fiber cement or vinyl. The lap is a profile, not a material, and on an older house the trim is repaired before any board goes up.",
+ "housesHeading": "The old houses this profile belongs to",
+ "houses": [
+  "The state's historic inventory lists 182 Needham buildings. Sixteen are dated before 1800, 97 to the 1800s, and the oldest to 1707. Greek Revival is the style recorded most, with 25, then Italianate with 15 and Colonial Revival with 14.",
+  "What those styles share is a narrow lap, a stepped water table and corner boards that read as part of the frame. Clapboard laid sloppily erases all of it. We set the exposure so the courses land evenly at window heads, and on a partial wall we copy the exposure already on the house.",
+  "Aluminum wrap is common on houses that old, and it can hide rot. We open it and repair the wood trim underneath rather than cover it again."
+ ],
+ "materialHeading": "Which board",
+ "material": [
+  "Primed pine or cedar is the traditional choice and is primed on the back so it holds paint. Fiber-cement lap gives the same shadow line with less upkeep. Vinyl clapboard is the lightest on the budget. Which one fits depends on how close to the original you want the wall to look."
+ ],
+ "permitHeading": "Permit and historic review",
+ "permit": "We file the re-siding permit with Needham's building department. The state inventory shows no local historic district here, and a National Register listing alone does not limit what an owner does with private money, so no district certificate should be needed. Confirm with the department before work begins.",
+ "nearbyHeading": "Siding and trim in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The closest job tagged for clapboard is a Woburn ranch, 14 miles north, with vinyl siding and curved PVC trim cut on site. It shows our siding and trim work, not an old wood-clapboard house."
+ },
+ "faqs": [
+  {
+   "q": "Can one wall be matched to the rest?",
+   "a": "Yes, by copying the existing exposure. New boards will look different until they weather."
+  },
+  {
+   "q": "Does the trim need work first?",
+   "a": "Usually. New boards on rotted corners fail early."
+  },
+  {
+   "q": "What is the water table?",
+   "a": "The board at the base of the wall that throws water away from the foundation. We pitch it outward."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service National Register FAQ; our project records."
+}

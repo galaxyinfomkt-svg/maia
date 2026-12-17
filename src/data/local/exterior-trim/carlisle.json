@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "carlisle",
+ "meta": "Exterior trim in Carlisle, MA: fascia, soffit, corner boards and sills under 50 psf of ground snow. PVC where water sits. Written estimate.",
+ "answer": "Maia Construction rebuilds exterior trim on Carlisle houses: fascia, soffit, corner boards, casings and sills. Carlisle is 52 road miles from our shop in Charlton, and the written estimate separates trim from siding so you can see each cost.",
+ "housesHeading": "Fifty pounds of snow on the roof edge",
+ "houses": [
+  "The state code sets ground snow load for Carlisle at 50 psf, and 30 psf on a flat roof. Snow that heavy turns the eave into a working part of the house. Meltwater runs to the edge, refreezes, and builds an ice dam that pushes water up under the shingles and behind the fascia.",
+  "That is why trim fails where it does. The fascia behind a gutter stays wet through a thaw, the bottom of a corner board sits in splashback, and a sill that holds water rots from underneath. Rot in trim spreads to the wall behind it, which is why we open the trim before anyone quotes siding.",
+  "Soffits matter on a house like this one. Venting must match the attic so the roof stays cold enough to keep ice dams small, and a soffit stuffed with insulation defeats that. We check the vent path when we replace the boards."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house calls for it",
+ "material": [
+  "Cellular PVC does not rot, so it goes where water collects: sills, the base of corner boards, fascia at a gutter. Wood still makes sense where the house calls for it, such as a profile that cannot be bought off the shelf. Custom profiles are matched or cut on site. Sills are pitched away from the wall, and we do not wrap rotted trim in aluminium, because wrap hides the problem."
+ ],
+ "permitHeading": "Permit and lead",
+ "permit": "Trim work by itself is often ordinary repair, but the town's building department decides, and a rebuilt porch or a changed roofline can need a permit. We file as the contractor when one applies. Trim on a house built before 1978 usually carries old paint, so ask in writing how lead-safe rules will be handled.",
+ "nearbyHeading": "Custom trim on our site",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The trim photograph nearest Carlisle is a ranch in Woburn, 11 miles east, where curved PVC trim was cut on site to fit a Palladian arch. It shows custom PVC work, not a snow-country eave."
+ },
+ "faqs": [
+  {
+   "q": "My fascia is stained under the gutter. Is that rot?",
+   "a": "It may be only staining. We press a screwdriver into the board; if it sinks in, the wood is rotted and needs replacing."
+  },
+  {
+   "q": "Can you replace trim without touching the siding?",
+   "a": "Often yes, if the siding can be lifted clear and put back. Where it cannot, we say so before quoting."
+  },
+  {
+   "q": "Why PVC instead of wood?",
+   "a": "PVC does not absorb water. Wood is better where the profile or the house's age calls for it."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); our project records; EPA RRP rule, 40 CFR 745."
+}

@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "foxborough",
+ "meta": "Siding repair in Foxborough, MA: loose panels, holes, leak stains and storm damage, matched from a hidden wall. Free written estimate.",
+ "answer": "Maia Construction repairs siding on Foxborough homes: loose or cracked panels, holes, leak stains and storm damage. We find the cause first, match what can be matched, and say plainly when replacement is the better spend.",
+ "housesHeading": "Repairs in single-family houses and in two to four-unit buildings",
+ "houses": [
+  "Of Foxborough's 7,394 homes, 61% are single-family and 23% sit in buildings of two to four units. A repair call from either kind starts the same way, with the cause. A stain inside is often a flashing failure a few feet from where it shows, so patching over the stain solves nothing. We trace the water to its source, and the panel comes after.",
+  "Matching is the hard part. Faded siding never matches new stock, and an older house may carry a profile no longer made. We borrow panels from a wall nobody sees, such as the back or a side behind a hedge, and put the new ones where they are out of sight. In a multi-unit building the caller may not own the wall, so the scope and location of each repair go in writing.",
+  "Loose panels at corners, a ladder hole, a crack beside a hose bib: those are repairs. A wall of brittle panels all the way round is a different job."
+ ],
+ "materialHeading": "When repair stops being the right spend",
+ "material": [
+  "We say plainly when rot has gone far enough that replacement is better value. A repair that chases rot from one panel to the next, or a profile we cannot match anywhere, signals a wall near its end. Every repair is photographed, and those photos are available to an adjuster after a storm."
+ ],
+ "permitHeading": "Permits for small jobs",
+ "permit": "Small ordinary repairs can be exempt from a permit. When a repair grows into structural work or a large share of a wall, the town's building department decides, and we file if it asks.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you replace one damaged panel?",
+   "a": "Often, if a matching panel can be found. We look on a hidden wall first and tell you before ordering if nothing fits."
+  },
+  {
+   "q": "Why is there a stain on the ceiling below the siding?",
+   "a": "Water usually enters at a flashing or joint and runs along the framing before it shows. We check the opening above the stain, beyond the stain itself."
+  },
+  {
+   "q": "Do you handle storm damage claims?",
+   "a": "We photograph the damage and the repair, and give you a written scope to send to your insurer."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); our project records."
+}

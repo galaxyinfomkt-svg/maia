@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "sharon",
+ "meta": "Entry, patio and storm doors in Sharon, MA: thresholds, sill pans and fiberglass or steel units on a town with 25 days that never reach freezing.",
+ "answer": "Maia Construction replaces entry doors, sliding and French patio doors and storm doors on Sharon houses. A sill pan goes under every threshold and each unit is fixed through to the framing, at a written price.",
+ "housesHeading": "The opening decides the door",
+ "houses": [
+  "NOAA's record for the Sharon area shows 25 days a year that never rise above freezing and 3 nights at or below zero degrees. A threshold that sits at the wrong height or an unflashed sill lets that cold in around the door, and the water that sits there can freeze.",
+  "Most door problems are really opening problems. The framing settles and the door goes out of square, the sill rots from the inside, or the threshold was set before the flooring went in. A new door in a bad opening fails the same way.",
+  "The Census counts 622 homes in buildings of five or more units in Sharon, where an entry may be shared and the lock and hardware matter as much as the slab. A storm door added over a good entry door also needs a sound frame behind it, because the closer and latch pull on the jamb every time it shuts."
+ ],
+ "materialHeading": "Fiberglass, steel and sliders",
+ "material": [
+  "Fiberglass holds its shape and does not dent or rust. Insulated steel suits a covered entry. Patio doors come as sliders or French doors, and a storm door can go over either. Where we have named a brand on our jobs it was Pella for a slider and ProVia for a storm door, from our photos and reviews."
+ ],
+ "permitHeading": "Permit for a door",
+ "permit": "A door replaced in an existing opening is often ordinary work, but a change to the size of the opening is not. The town's building department decides, and we file where it asks for one. An opening is never left unsecured overnight.",
+ "nearbyHeading": "Doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door job is in Norfolk, 8 miles west of Sharon, where a sliding patio door and a fiberglass entry door with sidelights were each set, insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace a door and leave the frame?",
+   "a": "Sometimes, if the frame and sill are sound. Otherwise the opening is rebuilt."
+  },
+  {
+   "q": "What does the sill pan do?",
+   "a": "It catches any water that gets under the threshold and sends it outside."
+  },
+  {
+   "q": "Is the door left open at night?",
+   "a": "Never. Every opening is secured before we leave."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, 1991-2020 averages; US Census ACS 2020-24 (B25024); Google reviews (reviews.ts); our project records."
+}

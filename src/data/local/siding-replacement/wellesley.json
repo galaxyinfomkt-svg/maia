@@ -1,0 +1,38 @@
+{
+ "meta": "Siding replacement in Wellesley, MA: full tear-off to the sheathing on mid-century houses, hidden damage priced at an agreed rate. HIC #204634.",
+ "answer": "Maia Construction strips Wellesley houses to the sheathing before new siding goes up; covering over old siding is rarely something we recommend. The written scope names the material, and damage found under the old wall is repaired at the rate agreed before work starts.",
+ "housesHeading": "A 1955 house may be on its second wall, or its third",
+ "houses": [
+  "The Census puts the typical Wellesley home at 1955. It counts 57% of the town's homes as built before 1960 and 72% before 1980. A house from those years can have been sided again since it was built, and the layers are the first thing a tear-off meets: painted wood, then aluminum or vinyl fastened over it, and sometimes cement shingles beneath.",
+  "Each layer changes the decision. Siding nailed over siding hides the sheathing, so nobody can say what the wall has been doing until the top layers come off. Under the oldest layer, sills, band joists and the sheathing around windows are where water has usually been heading. We photograph what we find and price it at the rate set in the written scope.",
+  "An aging wall announces itself. Vinyl turns brittle and snaps when a ladder touches it, aluminum chalks, and painted wood stops holding paint. Those are the signs of a first siding at the end of its life, and patching one on a failed wall means paying twice."
+ ],
+ "materialHeading": "Choose the wall after it is bare",
+ "material": [
+  "The material is a second decision. Once the wall is stripped, vinyl, fiber cement, cedar or a wood clapboard profile all go over the same repaired sheathing, with new drainable wrap and flashing at each opening. Whichever you choose is written into the scope with its spec, so the price you approve is for a wall you can see on paper."
+ ],
+ "permitHeading": "Lead, asbestos and the building permit",
+ "permit": "A tear-off on a house built before 1978 disturbs painted surfaces, which brings in the federal lead-safe renovation rules; ask any contractor, us included, to state in writing how that will be handled. Mid-century walls can also hide asbestos-cement shingles, and their removal and disposal are regulated by MassDEP, so settle who deals with them before the dumpster arrives. We apply for the building permit through the town's building department.",
+ "nearbyHeading": "A replacement finished nearby",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Six miles west, in Framingham, a Cape-style home was re-clad in navy-blue vinyl. The photos show the finished wall, not the tear-off stage, but they give a fair idea of the result."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go straight over the old?",
+   "a": "We rarely recommend it. A second layer buries the sheathing, so rot behind it cannot be found or fixed, and the new wall inherits whatever the old one was hiding."
+  },
+  {
+   "q": "What if the tear-off exposes rot?",
+   "a": "The damage is photographed and repaired at the agreed rate written into your scope, so a surprise behind the wall does not become a surprise on the invoice."
+  },
+  {
+   "q": "How do I know a first siding is finished?",
+   "a": "Brittle vinyl, chalking aluminum and painted wood that will not hold a coat are the common signs. A wall in that state is better replaced than patched."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; our project records.",
+ "service": "siding-replacement",
+ "city": "wellesley"
+}

@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "weston",
+ "meta": "Siding repair in Weston, MA: loose panels, holes, leaks and matching faded vinyl. Cause found first. Free written estimate from a registered contractor.",
+ "answer": "Maia Construction repairs siding in Weston by finding the cause before replacing anything: a stain indoors often comes from flashing a few feet away. Matching panels are borrowed from a hidden wall. The estimate is written and free.",
+ "housesHeading": "Finding the cause on a mixed-age street",
+ "houses": [
+  "Weston's housing was built across many decades, with 16% in the 1950s and 12% in the 1960s, so a repair call can mean almost any generation of siding. A loose panel on a 1950s house is usually old vinyl that has gone brittle, and one on a 2000s house is often a nailing problem. We look at the age of the panel first because it tells us whether one fix will hold.",
+  "The next step is the cause. A hole from a branch is simple. A stain on the ceiling of a bedroom is not: the water often enters at a window head or a roof-to-wall joint and runs a long way before it shows. Kick-out flashing is missing on many roof-wall joints, and without it a stream of water pours down behind the siding.",
+  "Storm damage is the other common call. After a heavy wind, panels can be lifted and creased, and a limb can break a run of courses at once. We photograph every damaged area with a date, which helps with an insurance claim."
+ ],
+ "materialHeading": "Matching what is already on the wall",
+ "material": [
+  "Faded siding never matches new stock, so the replacement panels are taken from a wall nobody sees, such as the rear of a garage or a side under a porch, and the new ones go in their place. Where the profile is discontinued, which happens with older vinyl, we show you what the closest option is and how it will look next to the old. If rot has spread far enough that repair is a poor use of money, we tell you so."
+ ],
+ "permitHeading": "Do repairs need a permit",
+ "permit": "Small, ordinary repairs can be exempt from a building permit, and the town's building department decides what counts. Replacing a few panels usually is. Opening a wall to fix framing or flashing may not be, and we ask the town before we start. On a house built before 1978, ask in writing how disturbed paint will be handled.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "Can a single panel be replaced?", "a": "Yes. The panels above it are unlocked, the damaged one is removed and a new one snapped in, and the course is locked back."},
+  {"q": "Why is there a water stain inside but no damage outside?", "a": "Water travels. We start at the stain and work upward and outward to find the entry point."},
+  {"q": "Do you handle insurance paperwork?", "a": "We photograph and describe the damage and give you a written scope you can send to your insurer."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule; our project records."
+}

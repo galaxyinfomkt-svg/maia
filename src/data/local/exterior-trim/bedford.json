@@ -1,0 +1,38 @@
+{
+ "meta": "Exterior trim in Bedford, MA: fascia, soffit, corner boards and sills rebuilt in PVC where water sits, with ice-dam and snow-load detail.",
+ "answer": "Fascia, soffit, corner boards, casings, sills and porch parts are what we rebuild in Bedford. Cellular PVC goes into spots that stay wet and wood into spots that need it. The quote is written, and the carpentry is done by Maia Construction's own crew.",
+ "housesHeading": "Winter does its damage at the roof edge",
+ "houses": [
+  "NOAA's record gives Bedford about 132 nights a year with frost, within a range of 108 to 152 depending on the year. Each freeze and thaw drives water into open joints, and the foot of a corner board and the ends of a sill take the worst.",
+  "Snow adds weight and ice. The state code design figures are 50 psf of ground snow and 30 psf on a flat roof. When heat from the attic melts the snow and the meltwater freezes again at the eave, the resulting ice dam shoves water under the shingles and into the fascia and soffit. Brown stains on a soffit and a soft board under the gutter are the typical signs.",
+  "Because most exterior rot begins in trim, we open it before pricing. Wood hidden under paint or aluminium shows its condition only once it is pulled."
+ ],
+ "materialHeading": "PVC where water sits",
+ "material": [
+  "Cellular PVC cannot rot, so it takes the places that stay wet: fascia behind a gutter, the foot of a corner board, the window sill. Wood is kept on houses old enough to call for it, and unusual profiles are cut to match. Sills are pitched away from the wall, and soffit vents are sized to the attic, because a warm attic is what feeds an ice dam."
+ ],
+ "permitHeading": "Permit questions for trim",
+ "permit": "Like-for-like trim repair is often an ordinary repair, and Bedford's building department decides whether a permit applies. A rebuilt porch or any structural change is a different matter. In a local historic district, trim seen from the street can need commission approval before it changes.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 6 miles east, a Palladian window needed a curved casing nobody sells, so we cut one from PVC on site to fit the arch. The job shows custom casing work. It does not show soffit or fascia."
+ },
+ "faqs": [
+  {
+   "q": "What are signs of an ice dam?",
+   "a": "Icicles along the eave, brown stains on the soffit, and peeling paint or a soft board under the gutter."
+  },
+  {
+   "q": "Does PVC look like wood?",
+   "a": "It holds a crisp edge and takes paint, and on a period house it is usually painted for the right sheen."
+  },
+  {
+   "q": "Should soffit have vents?",
+   "a": "Yes. Air has to move through the attic, and we size the vents to it when a soffit is replaced."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed., Table 301.2(2); M.G.L. c. 40C; our project records.",
+ "service": "exterior-trim",
+ "city": "bedford"
+}

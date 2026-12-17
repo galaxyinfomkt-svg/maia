@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "littleton",
+ "meta": "Vinyl siding in Littleton, MA: insulated or standard panels, wind rating, and how a 1970s or 1980s wall takes new vinyl. Free written estimate.",
+ "answer": "Maia Construction puts vinyl siding on Littleton houses, in insulated or plain panels, over drainable housewrap and flashing at each opening. Our Charlton shop is 37 miles away by I-290, I-495 and Route 20. The written estimate is free.",
+ "housesHeading": "What a 1977 wall asks of vinyl",
+ "houses": [
+  "The Census gives Littleton a typical build year of 1977. The 1970s account for 7% of its homes and the 1980s for 8%, so many walls have plywood or board sheathing, ordinary studs and a first layer of siding with decades of sun behind it.",
+  "On a wall like that, the vinyl panel is only the visible layer of a system. Beneath goes drainable wrap with taped seams, so water that slips past a panel runs down and out rather than soaking the sheathing. Flashing circles each window and door, and kick-out flashing, a small bent piece, steers roof runoff into the gutter and off the wall.",
+  "Vinyl hangs loose, not tight. Its length moves about a quarter inch between a January night and a July afternoon, so each nail sits mid-slot and lets the panel slide. The pinned ones are the panels that buckle."
+ ],
+ "materialHeading": "Insulated or standard vinyl",
+ "material": [
+  "Insulated vinyl has a foam backer that stiffens the panel, flattens long runs and adds a little warmth, which counts most over a thinly insulated wall. State code sets Littleton's design wind speed at 117 mph, and we check a panel's published wind rating against that figure before choosing it. Plain panels suit a wall that is already well insulated."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Permit applications in Littleton go to the Building Department, Room B100 of Town Hall at 37 Shattuck Street, and the town accepts them online. Siding replacement generally needs a building permit, and we file it as the contractor. The written contract carries our HIC registration number, #204634, and the material spec for the panels.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "The closest vinyl job we have photographed is in Hudson, 11 miles south: olive-green vinyl on a gambrel-roof house. The pictures show finished panels and trim, not a Littleton wall."
+ },
+ "faqs": [
+  {
+   "q": "Will new vinyl warm the house?",
+   "a": "Foam-backed panel adds a little, mostly by sitting flatter and tighter. Air sealing and wall insulation do much more."
+  },
+  {
+   "q": "Can vinyl go up in cold weather?",
+   "a": "Yes, with care. Cold vinyl is brittle, so panels are handled and cut gently, with room left for expansion once they warm."
+  },
+  {
+   "q": "How should I pick a color?",
+   "a": "View a full panel on the wall in morning and afternoon light. Dark colors show more heat movement than light ones."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed., Table 301.2(2); town of Littleton building department page; our project records."
+}

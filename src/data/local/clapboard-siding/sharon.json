@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "sharon",
+ "meta": "Clapboard siding in Sharon, MA: wood, fiber cement or vinyl clapboard for the town's 1800s and early 1900s houses, and the historic-district rules.",
+ "answer": "Maia Construction installs and restores clapboard on Sharon's older houses in primed wood, fiber cement or vinyl. Clapboard is a profile, not a material, so we lay out the courses, match the exposure and repair the trim before any boards go on.",
+ "housesHeading": "Sharon's older clapboard houses",
+ "houses": [
+  "The state inventory records 484 buildings in Sharon. Of those, 24 are dated before 1800, 147 to the 1800s and 218 to the first half of the 1900s, and the oldest dated year is 1717. Most of that stock was clad in clapboard originally, and a lot of it still is.",
+  "The inventory's most-recorded style is Colonial Revival, with 110 buildings, ahead of Queen Anne at 48. Both pair a lap-sided wall with a lot of trim, so the clapboard cannot be treated alone: the corner boards, casings and water table decide how a new wall reads.",
+  "On a partial wall, such as a rebuilt gable, the new boards have to be laid at the same exposure as the old ones and meet the window heads evenly, or the join shows from the road."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar looks right on a period house, and wood boards are back-primed before they go up. Fiber cement lap holds paint and does not rot. Vinyl clapboard costs less to maintain. Old aluminum wrap on trim is a warning, because it hides rot, so trim is repaired first and not wrapped over."
+ ],
+ "permitHeading": "Historic districts and permits",
+ "permit": "Sharon has two local historic districts, Historic District III and Sharon Historic District. Inside either, a change to the exterior visible from a public way can need a certificate from the district commission before work starts. The Borderland Historic District is on the National Register, and a listing alone does not restrict what a private owner does with private money. Outside a district, the building department decides on the permit.",
+ "nearbyHeading": "Clapboard-profile work to see",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The Woburn ranch, 25 miles north, was re-sided in vinyl with new windows and custom PVC trim. The photographs include lap siding and trim details, though it is a ranch and not a period house."
+ },
+ "faqs": [
+  {
+   "q": "Does a historic district change what I can put on the wall?",
+   "a": "Ask the commission first, because the rule depends on which district the house is in and what can be seen from the street."
+  },
+  {
+   "q": "Can new clapboard match old boards on one wall?",
+   "a": "Yes, if the exposure and the courses line up with the existing wall."
+  },
+  {
+   "q": "Is vinyl clapboard accepted on an older house?",
+   "a": "That depends on the house and on any district rule. The commission, not us, decides."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

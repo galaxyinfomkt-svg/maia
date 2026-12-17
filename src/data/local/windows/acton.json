@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "acton",
+ "meta": "Replacement windows in Acton, MA: insert or full-frame units for 1990s houses with failed seals, with Mass Save terms noted. HIC #204634.",
+ "answer": "Maia Construction replaces windows in Acton houses, measuring every opening separately and choosing insert or full-frame by the condition of the sill and frame. Fogged double-pane units from the 1990s are a common reason to start.",
+ "housesHeading": "Seals fail around thirty years",
+ "houses": [
+  "In the Census count, 12% of Acton homes date from the 1990s and 10% from the 2000s. The double-pane units installed then are now at the age when the perimeter seal gives way and moisture appears between the panes. A window that fogs and will not clear has lost its seal.",
+  "Acton adopted the stretch energy code in 2011, and a specialized code on 2024-01-01. Whatever a house was built to, a window tested to current standards usually performs better at the edge than glass of that earlier decade.",
+  "Each opening is different, so each is measured at three points. If the sill is sound and the frame square, a replacement insert keeps the interior trim. If the sill is soft or the frame out of square, a full-frame unit is the right fix, and one opening is closed before the next is opened."
+ ],
+ "materialHeading": "Glass and incentives",
+ "material": [
+  "Glass coating is chosen for each elevation, because the south wall and the shaded north wall do different jobs. Marvin and Pella are the brands we have installed. The federal efficiency credit applied only to work finished through December 31, 2025. Mass Save lists $75 per window in 2026 only when single-pane windows are replaced with ENERGY STAR Most Efficient models, counted in a Home Energy Assessment first. Check masssave.com for current terms."
+ ],
+ "permitHeading": "Permit and egress",
+ "permit": "Acton's building department decides whether a permit applies, and we file the application as the contractor with our HIC registration on it. Bedroom windows are checked for egress.",
+ "nearbyHeading": "A window job we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 14 miles east of Acton, we replaced windows on a ranch and added a bay window. The pictures show finish and trim around new units."
+ },
+ "faqs": [
+  {
+   "q": "Do foggy windows mean the seal failed?",
+   "a": "Yes, and the unit cannot be repaired. The glass or the whole window is replaced."
+  },
+  {
+   "q": "Insert or full-frame?",
+   "a": "Insert if the sill and frame are sound. Full-frame if not."
+  },
+  {
+   "q": "Does Mass Save help?",
+   "a": "Possibly, under narrow terms. Check masssave.com."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); Mass. DOER adoption list; masssave.com; irs.gov; our project records."
+}

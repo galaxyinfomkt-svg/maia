@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "walpole",
+ "meta": "Window replacement in Walpole, MA: old cord-and-weight sash, fogged 1990s glass, fuel type and the 2026 Mass Save terms. Free written estimate.",
+ "answer": "For Walpole houses, Maia Construction prices window replacement opening by opening and works from the Charlton shop, 37 miles away to the east. Each unit gets its own sill pan and flashing. HIC #204634 is on every contract, and the written estimate costs nothing.",
+ "housesHeading": "Three kinds of opening in one town",
+ "houses": [
+  "Roughly 13% of Walpole's homes were built before 1940, and some still hold wood double-hungs hung on cords and weights. When the cords have rotted away, each side of the frame has an empty pocket that opens to the outdoors, and a new unit set in front of it leaves a draft behind the trim. We pack those pockets with insulation as the old sash comes out.",
+  "A different problem belongs to the 14% of homes from the 1990s. Their first double-pane units are now old enough for the seal between the glass layers to fail, and the result is a permanent fog that no cleaning removes. The frame around such a unit is frequently still good, which allows an insert that leaves the interior casing untouched.",
+  "Where the sill has gone soft or the frame has racked, an insert will never close right, and we quote full-frame work instead. Before ordering, each bedroom is checked for egress: a replacement that shrinks the clear opening can fall short of what a person needs to climb out."
+ ],
+ "materialHeading": "Glass and fuel",
+ "material": [
+  "The Census counts 9,372 occupied Walpole homes: 5,081 heat with gas, 2,932 with oil and 1,038 with electricity. What a house burns changes how much a better pane is worth to it. Coatings are picked per elevation, so a south wall that takes winter sun and a north wall that takes none are not given the same glass."
+ ],
+ "permitHeading": "Rebates, permit and lead",
+ "permit": "Eversource supplies Walpole's electricity and its gas, and Eversource sponsors Mass Save. The program lists $75 a window in 2026 for swapping single-pane windows to ENERGY STAR Most Efficient models, counted in a Home Energy Assessment beforehand; read masssave.com for current terms. The federal credit stopped at December 31, 2025, so windows installed in 2026 do not qualify. A permit is needed, and we file it. If the house predates 1978, pulling the old sash disturbs paint that may contain lead.",
+ "nearbyHeading": "Window work we can show",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window job we have photographed is a Woburn ranch, 24 miles north of Walpole. It received replacement windows and a bay window together with new vinyl siding and custom PVC trim."
+ },
+ "faqs": [
+  {
+   "q": "Can I start with just the fogged windows?",
+   "a": "Yes. Every opening is priced on its own, so the worst ones can go first and the rest wait."
+  },
+  {
+   "q": "Does a fogged double-pane unit need a new frame?",
+   "a": "Not if the frame and sill are sound. An insert replaces the glass unit and leaves the casing indoors alone."
+  },
+  {
+   "q": "Is the Mass Save payment available to me?",
+   "a": "Only on single-pane replacements with ENERGY STAR Most Efficient models, after the assessment. Terms change, so confirm on masssave.com."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); Mass Save; IRS; EPA 40 CFR 745; MassGIS utility layers; our project records."
+}

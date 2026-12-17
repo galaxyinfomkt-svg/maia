@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "weston",
+ "meta": "Cedar shingle siding in Weston, MA: hand-coursed walls, repairs and woven-in singles on Capes and old farmhouses. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction lays cedar shingle walls in Weston, coursed by hand with stainless nails and a vented gap behind them. We also repair and weave single shingles into walls that already exist. The estimate is written and free.",
+ "housesHeading": "Shingle walls on Weston's oldest houses",
+ "houses": [
+  "Weston has a deep stock of old buildings. The Massachusetts Historical Commission inventory lists 1,411 here, and 63 of them are dated before 1800 and 286 more to the 1800s. The oldest dated year in the record is 1650. Cedar shingles were the common cladding on such buildings, and many walls still carry them, silver and thin.",
+  "Capes are recorded 62 times in the inventory. A Cape has long, plain walls and a steep roof, a good field for hand-coursed shingles because the pattern is unbroken for yards. The work is in the details: each course is offset at least an inch and a half from the one below, and two nails hold each shingle, set where the next course will cover them.",
+  "A shingle wall that is failing usually shows it in a few places first. Curled or split shingles near the ground, black staining under a roof valley, and a few missing at a corner mean the rest of the wall is near the same age. Single shingles can be woven in without disturbing their neighbors, which is how a patch is made on a wall worth keeping."
+ ],
+ "materialHeading": "Red or white cedar, and how it weathers",
+ "material": [
+  "Red cedar is richer in color and resists decay longer; white cedar weathers to grey faster and costs less. Either can be left natural or bought pre-finished. New shingles are lighter than the old ones around them, and a patch looks bright for a season or two before it weathers into the wall. Fasteners are stainless or hot-dipped, because plain steel rusts and runs black down the face."
+ ],
+ "permitHeading": "Permit and old-house rules",
+ "permit": "Plan on a building permit for re-shingling a wall; the town's building department decides what applies, and we file it. A National Register listing, and Weston has several districts on it, does not restrict what an owner does with private money. A local historic district does, and the Crescent Street Historic District is one: a visible exterior change there can need a certificate from the commission before work starts.",
+ "nearbyHeading": "Shingle work we have photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "We have not yet photographed a Weston job. In Reading, 15 miles northeast, we hand-coursed western red cedar on a gambrel-roofed addition with new white trim and corner boards. It shows new shingles on new framing, not repair on an old wall."
+ },
+ "faqs": [
+  {"q": "Will new shingles match my weathered wall?", "a": "Not at first. New cedar is lighter, and it takes a season or two to blend. Where a wall is being re-laid completely, the issue does not come up."},
+  {"q": "Why stainless nails?", "a": "Cedar is acidic and moist. Plain steel corrodes and leaves black streaks, and the shingle loosens as the nail fails."},
+  {"q": "Can you shingle over my old shingles?", "a": "We do not recommend it. A second layer traps moisture, so the old course comes off and the sheathing is checked."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

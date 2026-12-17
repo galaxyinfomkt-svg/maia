@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "weston",
+ "meta": "Window replacement in Weston, MA: insert or full-frame, glass by exposure, oil and gas heat, and the 2026 Mass Save terms. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Weston one opening at a time, each measured on its own and set on a pan flashing. Glass is picked for the side of the house it faces, and the estimate is a written, free price for every opening.",
+ "housesHeading": "Three generations of window in one town",
+ "houses": [
+  "Walk Weston's streets and the windows change with the decade. Houses from before 1940 make up 23% of the stock, and their sashes are often wood, hung on cords with iron counterweights hidden in the frame. The 1950s added 16% more, usually with aluminum or early vinyl units. Homes from the 1990s, 9% of the total, mostly have sealed double-pane glass that is now reaching the age when it clouds.",
+  "The right fix depends on the frame. If the frame and sill are solid, a new insert slides into the old opening and the inside casing stays untouched. A soft sill or a frame that has racked calls for full-frame work, because an insert set in a crooked box never seals.",
+  "Bedrooms add a safety check. The clear opening must still let a person climb out in an emergency, and a new unit with a thicker frame can shave that dimension. We confirm the figure before placing an order."
+ ],
+ "materialHeading": "Heating fuel and glass",
+ "material": [
+  "The Census lists 3,776 occupied homes here: 2,570 on gas, 741 on oil, 394 on electricity. Gas is the cheapest of the three per unit of heat, so the payback from better glass is slowest in those houses. Oil and electric homes have more to gain, and a triple-pane unit on the cold north and west walls is a reasonable thing to price. Along the sunny south wall, a low-e coating that lets winter sun in does more good than an extra pane."
+ ],
+ "permitHeading": "Rebates, lead paint and the permit",
+ "permit": "Eversource supplies Weston's electricity and National Grid its gas; both sponsor Mass Save. In 2026 the program lists $75 a window only for single-pane windows swapped for ENERGY STAR Most Efficient models, counted in a Home Energy Assessment first, so read the current terms at masssave.com. The federal tax credit stopped with work finished by December 31, 2025. Plan on a building permit, which we file. If the house predates 1978, ask in writing how the lead-safe rules will be followed.",
+ "nearbyHeading": "Windows we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Weston job. In Woburn, 11 miles northeast, a full exterior included replacement windows and a bay window. It is the closest window work with pictures."
+ },
+ "faqs": [
+  {
+   "q": "Why is there fog trapped between my panes?",
+   "a": "The edge seal has failed and humid air has got in. A sealed unit cannot be repaired, so the glass or the whole window is replaced."
+  },
+  {
+   "q": "Is there any rebate worth chasing in Weston?",
+   "a": "Only the narrow Mass Save offer described above, and only after an assessment. The federal credit is over."
+  },
+  {
+   "q": "Do I need to take measurements before you visit?",
+   "a": "No. We measure each opening ourselves, in three places, and order to the tightest figure."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

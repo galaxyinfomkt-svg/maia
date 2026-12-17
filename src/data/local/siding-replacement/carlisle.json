@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "carlisle",
+ "meta": "Siding replacement in Carlisle, MA: when a wall has reached tear-off, what comes off, what is behind it, and how hidden damage is priced. Written estimate.",
+ "answer": "Maia Construction replaces siding on Carlisle houses by taking every layer down to the sheathing, repairing what is found behind it, and re-cladding with new wrap and flashing. Hidden damage is priced at a rate agreed in the written scope before work begins.",
+ "housesHeading": "What 58% pre-1980 means for a tear-off",
+ "houses": [
+  "The Census puts 58% of Carlisle's homes before 1980, and 21% before 1960. A wall that old has had decades to collect repairs. Siding is often fastened over earlier siding, sometimes two layers deep, and each layer hides whatever the one below was hiding.",
+  "That is the case for stripping to the sheathing. Replacing over the old wall seems cheaper until a soft sill or a stained band joist turns up behind new panels. With the wall open we can see where water got in, repair the sheathing and the framing members, photograph each repair, and price it at the rate agreed in writing beforehand. You see a picture for every line item.",
+  "Some older walls hold a surprise of another kind. Asbestos-cement shingles turn up under later siding on mid-century houses, and their removal and disposal are regulated by MassDEP. If we meet a suspect shingle we stop and tell you, and the next step is yours to decide with the right testing."
+ ],
+ "materialHeading": "When replacing beats patching",
+ "material": [
+  "A wall is ready for replacement when its first cladding has reached end of life: brittle vinyl, aluminium that dents and chalks, shingles of asbestos-cement, or painted wood that no longer holds paint. Spot repair on a wall in that state buys little. Any material can follow the tear-off, and the new wrap, tape and flashing go on the same way whichever you pick."
+ ],
+ "permitHeading": "Permit, contract and lead",
+ "permit": "Stripping and re-cladding a house is work the town's building department expects a permit for, and we file it. Any residential job over $1,000 needs a written contract with start and completion dates, a payment schedule and our HIC registration number, and the deposit is capped at one-third of the price. On a house built before 1978, ask in writing how lead-safe rules will be met while paint is disturbed.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our clearest tear-off record is a split-level in Natick, 17 miles south of Carlisle, where the old siding came off and grey vinyl went up over the original brick base, with black shutters and white trim. It is not a Carlisle house."
+ },
+ "faqs": [
+  {
+   "q": "Why not put new siding over the old?",
+   "a": "Covering hides the wall. Rot, failed flashing and extra layers stay in place, and the new siding is only as flat as the surface beneath it."
+  },
+  {
+   "q": "How is hidden damage billed?",
+   "a": "Rotted sheathing or framing is repaired at the rate written into your scope, and each repair is photographed so the charge matches what was found."
+  },
+  {
+   "q": "Do I have to pick the material before the tear-off?",
+   "a": "You should choose it first, because the wrap detail and the trim depth depend on it, but the choice can be revisited once the bare wall is open."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); M.G.L. c. 142A; 310 CMR 7.15; EPA RRP rule, 40 CFR 745; our project records."
+}

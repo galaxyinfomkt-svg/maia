@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "weston",
+ "meta": "Exterior trim in Weston, MA: fascia, soffit, corner boards and casings rebuilt in PVC or wood where snow and ice sit. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction rebuilds fascia, soffit, corner boards and casings on Weston houses, in cellular PVC wherever water lingers and in wood where the design needs it. Soffit vents are sized to the attic. You get a free written estimate.",
+ "housesHeading": "Where Weston's snow and ice go to work",
+ "houses": [
+  "Exterior rot tends to start at the trim, and Weston's winters set the tempo. State code assigns a ground snow load of 40 psf here, with 35 psf for a flat roof. The town also sees 27 days a year that stay below freezing, so snow that lands on a roof tends to stay put.",
+  "That sets up ice dams. House heat melts the snow against the roof deck, the runoff reaches the cold eave and freezes, and the ice forces water up under the shingles and into the fascia and soffit. Look for peeling paint or a soft spot at the foot of a rake board, on the fascia behind a gutter, or on the soffit panel nearest the wall.",
+  "Part of the cure is carpentry. Soffit vents sized to the attic keep the underside of the roof cold, and a cold roof deck does not melt snow. Skip that step and new fascia only delays the next failure. While the old boards are off, we compare vent area with the attic volume above."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house wants it",
+ "material": [
+  "Cellular PVC goes at the foot of corner boards, on sills and behind gutters, since it tolerates standing water. On an older house, profiles are copied or cut on site, and wood returns where the design asks for it. Sills slope away from the wall so water drains off rather than pooling. We do not wrap aluminum over old trim, because wrap conceals rot until it has spread."
+ ],
+ "permitHeading": "Permit and review",
+ "permit": "Like-for-like trim repair can be exempt, and the town's building department decides what applies; where a permit is needed, we file it. Inside the Crescent Street Historic District, a change to trim visible from a public way can need a certificate from the commission before work starts.",
+ "nearbyHeading": "A custom trim piece we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Weston job. In Woburn, 11 miles northeast, a Palladian arch needed a curved casing that no one sells, so we cut it in PVC on site to fit. It shows made-to-fit work, not fascia or soffit."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell whether fascia is rotted?",
+   "a": "Push a screwdriver tip into the board by the gutter. If the tip sinks in, the wood is soft and decay has started."
+  },
+  {
+   "q": "Does PVC trim need paint?",
+   "a": "It does not need it, though it holds paint well, and many owners paint it to match the house."
+  },
+  {
+   "q": "Will new trim end ice dams?",
+   "a": "No. Attic venting and air sealing address them. Trim lasts longer when that cause is dealt with as well."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020 normals; M.G.L. c. 40C; our project records."
+}

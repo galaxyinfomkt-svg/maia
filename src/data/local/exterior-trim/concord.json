@@ -1,0 +1,38 @@
+{
+ "meta": "Exterior trim in Concord, MA: fascia, soffit, corner boards and casings rebuilt in PVC or wood to stand up to ice and freeze-thaw.",
+ "answer": "Maia Construction rebuilds exterior trim on Concord houses: fascia, soffit, corner boards, casings and porch parts. Rotted pieces come out and are replaced with cellular PVC or new wood. Our own crew does the carpentry, and the estimate is written and free.",
+ "housesHeading": "Where winter works on trim",
+ "houses": [
+  "Concord has 133 frost nights in an average year, and 28 days that never rise above freezing. Water that gets into a joint freezes, forces it wider and enters deeper at the next thaw. Corner-board bottoms and any sill that holds a puddle give way first.",
+  "The code sets ground snow at 50 psf here and 35 psf on a flat roof. Snow melting at the roof edge and refreezing at the cold eave makes an ice dam, which shoves meltwater up under the shingles, behind the fascia and into the soffit.",
+  "Nothing gets a price until we have looked underneath. Trim that has been wrapped or painted over hides its condition, and the damage often runs further than it shows, into rafter tails or framing."
+ ],
+ "materialHeading": "PVC, wood and matching profiles",
+ "material": [
+  "Cellular PVC takes the places where water lingers: the fascia behind a gutter, the foot of a corner board, a sill. Wood remains the answer where the house wants it. A shaped piece is copied from the old one or cut on site, sills slope away from the wall, and soffit vents are sized to the attic so damp air can leave."
+ ],
+ "permitHeading": "Permit and review",
+ "permit": "Replacing trim with the same trim is generally ordinary work, and the town's building department says whether a permit applies. Where a house stands in a local historic district, trim seen from a public way can fall under the commission's review.",
+ "nearbyHeading": "A porch we rebuilt",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our nearest photographed trim is on a Worcester Dutch Colonial, 27 miles southwest of Concord, where the front porch was rebuilt along with new siding. It shows porch carpentry, not fascia or soffit."
+ },
+ "faqs": [
+  {
+   "q": "Can fascia rot where I cannot see it?",
+   "a": "Yes. A backed-up gutter holds water against the board, and the damage stays hidden behind the metal."
+  },
+  {
+   "q": "Why bother with soffit vents?",
+   "a": "Moving attic air helps keep roof snow from melting at the edge and refreezing."
+  },
+  {
+   "q": "Can curved or shaped trim be replaced?",
+   "a": "Yes. The piece is copied from the original or cut to fit on site."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR Table 301.2(2); M.G.L. c. 40C; our project records.",
+ "service": "exterior-trim",
+ "city": "concord"
+}

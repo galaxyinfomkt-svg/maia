@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "littleton",
+ "meta": "Clapboard siding in Littleton, MA: wood, fiber cement or vinyl clapboard on Greek Revival, Federal and Victorian houses, with original trim kept.",
+ "answer": "Maia Construction installs clapboard in Littleton in primed wood, fiber cement or vinyl, laid to match the exposure of the house and fitted around its original trim. Clapboard is a profile, and the material is a separate choice.",
+ "housesHeading": "An old town in a clapboard profile",
+ "houses": [
+  "The Massachusetts Historical Commission inventory records 353 properties in Littleton. Of those, 43 are dated before 1800 and 164 to the 1800s, and the oldest dated year is 1676. The styles recorded most often are Colonial Revival, Victorian Eclectic and Greek Revival, with Federal and Italianate close behind, and these houses were built to wear clapboard.",
+  "On such houses the trim carries the character: corner boards, window casings, the water table at the foot of the wall. We repair that trim first and lay the new boards to meet it, instead of wrapping it in aluminum, which has a habit of hiding rot until it is advanced.",
+  "Exposure matters more than people expect. We lay out courses so they land evenly at window heads and sills, and on a partial wall we match the exposure of the boards already there."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar looks right on a period house and can be painted again and again, but it needs back-priming and upkeep. Fiber cement lap holds paint longer and does not rot. Vinyl clapboard costs the least to maintain and now comes in deeper profiles. The call turns on how much upkeep the owner wants and how the house looks from the street."
+ ],
+ "permitHeading": "Permit and historic rules",
+ "permit": "Permit applications in Littleton go to the Building Department, Room B100 of Town Hall at 37 Shattuck Street, and the town accepts them online. The state inventory lists no local historic district and no National Register district in Littleton, so no commission certificate applies on that basis. A National Register listing alone would not restrict what an owner does anyway. Check the house against the building department before work starts.",
+ "nearbyHeading": "Clapboard work to look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our Woburn project, 18 miles east, lists clapboard-style siding among its work on a ranch house with PVC trim. It does not show a period house or wood boards."
+ },
+ "faqs": [
+  {
+   "q": "Is clapboard a material?",
+   "a": "No. It is a profile, a board thicker at the bottom edge, made in wood, fiber cement and vinyl."
+  },
+  {
+   "q": "Can you match the exposure of my existing boards?",
+   "a": "Yes. We measure the reveal and keep it on any partial wall."
+  },
+  {
+   "q": "Will you save my old corner boards?",
+   "a": "If they are sound. Rotted ones are rebuilt in the same size."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NPS National Register FAQ; town of Littleton building department page."
+}

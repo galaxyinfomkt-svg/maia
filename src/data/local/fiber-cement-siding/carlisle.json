@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "carlisle",
+ "meta": "Fiber cement siding in Carlisle, MA: HardiePlank boards for houses that hold their value. Clearances, joints, finish. Free written estimate.",
+ "answer": "Maia Construction installs fiber-cement siding on Carlisle houses. The board looks like painted wood, does not rot or burn, and weighs more than vinyl, so the job depends on a flat wall and careful clearances.",
+ "housesHeading": "A $1,103,900 house gets a board that keeps its line",
+ "houses": [
+  "Carlisle's median home value is $1,103,900 by the Census, 94% of homes are owner-occupied and 93% are single-family houses. These are houses their owners intend to keep, and fiber cement suits that outlook: it holds its shape, takes a deep paint colour, and does not feed on moisture the way wood does.",
+  "The board is heavy and rigid, which shows every dip in the wall in low sun. Before hanging we check the plane of the sheathing and correct the low spots. A wall that vinyl would hide stays visible in fiber cement.",
+  "Cut edges are sealed, and the board stays clear of roofs, decks and grade. Butt joints are gapped and flashed behind them, and nails go where the profile allows them to be hidden."
+ ],
+ "materialHeading": "ColorPlus or primed",
+ "material": [
+  "Factory-finished ColorPlus arrives painted and needs only touch-up at the cuts. Primed boards go on bare and take a field-applied finish, which gives wider colour choice. Cutting makes silica dust, so it is done outdoors with dust control. The manufacturer's warranty depends on the board being installed to specification, which is why the details above are not shortcuts we skip."
+ ],
+ "permitHeading": "Permit and lead",
+ "permit": "New siding of any kind falls within the town's building department, which decides what it needs, and we file the permit as the contractor. If the house was built before 1978, ask in writing how lead-safe practice will be followed when old paint is disturbed.",
+ "nearbyHeading": "Fiber cement on our site",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our fiber-cement photographs are from Marlborough, 16 miles southwest of Carlisle: HardiePlank on a new carriage house. It shows the board, not a Carlisle wall."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement heavier than vinyl?",
+   "a": "Yes, noticeably. It needs fastening to the framing and a wall that can carry it."
+  },
+  {
+   "q": "Does it need repainting?",
+   "a": "Eventually, like any painted wall. Factory finishes hold colour a long time, but we do not put a number on it."
+  },
+  {
+   "q": "Can it go on a house with old trim?",
+   "a": "We repair the trim first, because new boards butted to rotten trim will not last."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); our project records; evidenced brand: James Hardie via our Marlborough job."
+}

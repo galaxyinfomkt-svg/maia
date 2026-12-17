@@ -1,0 +1,39 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "needham",
+ "meta": "Fiber-cement siding in Needham, MA: HardiePlank clearances, gapped joints and a flat wall. Free written estimate from Maia Construction.",
+ "answer": "We install fiber-cement siding, including James Hardie HardiePlank, on Needham houses. It looks like painted wood and does not rot or burn, but it is heavy and has to be installed to the maker's specification.",
+ "housesHeading": "A town of single-family houses",
+ "houses": [
+  "Needham's median home value is $1,188,500, and 74% of its homes are single-family. On houses like these the siding is a large and visible part of the property, and a board that rots or a cut edge that swells shows from the street.",
+  "The boards are heavy, which means the wall behind them has to be sound and flat. Low sun rakes across a lap wall and draws every dip, so we sight along the sheathing before the first course.",
+  "Each butt joint gets a gap and a flashing strip behind it, and the boards stop short of roofs, decks and soil. We cut with dust control, which keeps the yard clean.",
+  "Paint is the other half of the job. Primed boards need a finish coat that goes on promptly, and the paint on a lap wall with joints every few feet is where a careless crew leaves gaps. Each cut end is sealed before it is nailed, so water at the edges meets more than a coat of paint."
+ ],
+ "materialHeading": "Primed or factory-finished",
+ "material": [
+  "You can buy boards primed for painting after install, or factory-finished in ColorPlus, which saves the painting stage. The maker's warranty depends on following its install spec, and we do. Matching trim is part of the same scope, so the boards and the corners, casings and water table come out consistent in profile and in finish, and the estimate shows them as one wall system."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Needham's building department issues the permit for a fiber-cement re-side. The filing is ours, and the material spec is written into the scope.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "For HardiePlank we can show only Marlborough, 17 miles west, where it clads a new carriage house. That is an outbuilding, not a Needham house."
+ },
+ "faqs": [
+  {
+   "q": "Will it need repainting?",
+   "a": "Primed boards are painted after install; factory-finished ones arrive coated."
+  },
+  {
+   "q": "Is it tougher to put up than vinyl?",
+   "a": "It weighs more and demands dust control and exact clearances."
+  },
+  {
+   "q": "Can it go on any wall?",
+   "a": "On a sound, flat wall. We check that before ordering."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25077); manufacturer installation practice; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "meta": "Cedar shingle siding in Wellesley, MA: hand-coursed new walls, repairs and woven-in patches on older houses. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction lays cedar shingles by hand on Wellesley houses, whether it is a new wall, a repair or a patch woven into old courses. Each shingle takes two stainless nails over a wall that can dry behind it.",
+ "housesHeading": "Houses old enough to have been shingled twice",
+ "houses": [
+  "Wellesley's inventory goes a long way back. The Massachusetts Historical Commission records 26 buildings dated before 1800, the oldest from 1695, and 34% of the town's homes date to before 1940 according to the Census. A shingled wall on a house like that has had generations of weather, and it is usually the lower courses and the corners that give way first.",
+  "Repairs rarely need a whole wall. Single shingles can be woven into an existing course. New cedar is lighter than the weathered cedar around it, but it weathers from honey toward silver-grey, so a bright patch is not the permanent color.",
+  "The reason walls fail is rarely the wood itself. Plain steel nails rust and streak the face, and a shingle laid tight on solid sheathing cannot dry from behind. Both are fixable when the wall is rebuilt."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Red or white cedar, left natural or pre-finished, will weather from honey to silver-grey. Natural cedar suits a house that is meant to age; pre-finished suits one that has to keep a color. Whichever you choose, joints are offset at least an inch and a half from the course below, the first course sits clear of grade, and a rainscreen or breathable underlayment lets the backs dry."
+ ],
+ "permitHeading": "Registers and districts",
+ "permit": "Wellesley has several listings on the National Register, among them Hunnewell Estates Historic District, Elm Bank and Fuller Brook Park. A National Register listing on its own does not restrict what a private owner does with private money; a local historic district can. Ask the building department which, if either, covers your street before you pick a material.",
+ "nearbyHeading": "Cedar we have laid",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "In Reading, 18 miles northeast, we laid hand-coursed western red cedar on a gambrel-roofed addition, with new white trim and corner boards. The photos show the courses and the corners."
+ },
+ "faqs": [
+  {
+   "q": "Can a few bad shingles be replaced without redoing the wall?",
+   "a": "Yes. Single shingles are woven into the existing courses, so the repair stays small."
+  },
+  {
+   "q": "Why do some cedar walls streak black or brown?",
+   "a": "Plain steel nails rust. We use stainless or hot-dipped nails so the face stays clean."
+  },
+  {
+   "q": "Will new cedar look different from the old?",
+   "a": "At first, yes, since new cedar is lighter. It weathers toward the surrounding color over a season or two."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); National Park Service, National Register FAQ; our project records.",
+ "service": "cedar-shingle-siding",
+ "city": "wellesley"
+}

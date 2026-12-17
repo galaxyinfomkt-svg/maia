@@ -1,0 +1,38 @@
+{
+ "meta": "Siding repair in Sharon, MA: loose or cracked panels, water stains and faded vinyl that will not match, tracing the leak first. Free written estimate.",
+ "answer": "When siding fails on a Sharon house, we trace the cause before touching a panel: wind, impact, a leak or age. Replacement panels are borrowed from a wall nobody sees, and if the better spend is a new wall, we say so.",
+ "housesHeading": "Freeze, thaw and rain on one wall",
+ "houses": [
+  "Roughly 124 nights a year in Sharon fall below freezing, and 25 days never get above it. Every cycle moves water in and out of the wall, and each one pries a seam open a hair wider where moisture has already found a path.",
+  "The town gets about 50 inches of precipitation a year. A brown stain on a ceiling inside seldom sits under its source, since the leak frequently starts at flashing some distance away. We follow the water before swapping anything.",
+  "A brittle panel can also snap from a ladder rest or a falling branch in a hard freeze. That sort of break is quick to repair, provided the profile is still sold."
+ ],
+ "materialHeading": "Getting new panels to match old ones",
+ "material": [
+  "Vinyl that has baked in the sun never lines up with fresh stock, and many older profiles have been dropped from catalogs. The workaround is to remove sound panels from a side of the house you rarely see, such as behind the garage, install them over the damage, and put the fresh panels on the hidden elevation. If rot has gone deep, it can be cheaper to replace the wall, and we tell you."
+ ],
+ "permitHeading": "Permit and insurance paperwork",
+ "permit": "Minor repairs may fall outside the permit requirement, and Sharon's building department decides where that boundary sits. For more than a few panels, or anything touching the wall structure, we call the department before beginning. If you are filing a claim, we photograph the damage and the finished repair for your insurer.",
+ "nearbyHeading": "Nearest vinyl we can show",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have no photographed repair to point to. The closest vinyl job is Hudson, 27 miles northwest, a full exterior in olive-green on a gambrel-roof home. It shows finish quality, not repair work."
+ },
+ "faqs": [
+  {
+   "q": "Can a single cracked panel be replaced?",
+   "a": "Often, if a matching one exists or can be taken from a hidden side."
+  },
+  {
+   "q": "A ceiling stain appeared. Is the siding to blame?",
+   "a": "Possibly. Water usually enters at window flashing or a roof-to-wall joint a few feet from the stain."
+  },
+  {
+   "q": "Will you document damage for insurance?",
+   "a": "Yes, with photographs of the damage and of the repair."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, 1991-2020 averages; mass.gov licensing chart; our project records.",
+ "service": "siding-repair",
+ "city": "sharon"
+}

@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "carlisle",
+ "meta": "Doors in Carlisle, MA: entry sets, patio sliders and storm doors for a 117 mph design wind, with the opening rebuilt right. Free written estimate.",
+ "answer": "Maia Construction replaces entry doors, patio sliders and storm doors in Carlisle. The leaf is the easy part: we begin with the sill, the framing and the threshold height, since a door is only as good as its opening.",
+ "housesHeading": "Wind-driven rain at the threshold",
+ "houses": [
+  "The state code gives Carlisle a design wind of 117 mph. The practical effect is rain thrown sideways at the bottom of the door, working into the threshold and its seams. Where no pan lies beneath the sill, that water reaches the subfloor and stays there, rotting it quietly.",
+  "Cold adds its own test. The area has about 5 nights a year at or below zero Fahrenheit, which stiffens weatherstripping and lets ice build in a slider's lower track. A door that binds in winter and frees up in July is sometimes a frame that has shifted, not a door at fault.",
+  "We lift the old sill, lay a pan, and fasten the new unit through to the studs with long screws at the hinges. Nothing is left open at the end of the day."
+ ],
+ "materialHeading": "Which door suits which entry",
+ "material": [
+  "Fiberglass keeps its shape and will not dent or rust. Insulated steel is a fair choice where a porch roof shelters the entry. Patio openings take sliding or French units, and an exposed front can add a storm door. ProVia comes up in one of our reviews, and Pella in our job photographs."
+ ],
+ "permitHeading": "Permit",
+ "permit": "A door swapped into the same opening may or may not need a permit, and the town's building department makes that call. Where one is required, we apply as the contractor.",
+ "nearbyHeading": "Doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door job is in Norfolk, 28 miles south of Carlisle: a sliding patio door, plus a fiberglass entry with sidelights, both insulated and cased. It illustrates the work and is not a Carlisle house."
+ },
+ "faqs": [
+  {
+   "q": "Why does my door only stick when it is cold?",
+   "a": "A frame that has moved can bind in winter. We look at the opening before we blame the door."
+  },
+  {
+   "q": "Can I keep the storm door?",
+   "a": "Often yes, if it fits the new frame and swings clear."
+  },
+  {
+   "q": "Are sidelights ordered with the door?",
+   "a": "They can be, and we case them once they are set."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; our project records."
+}

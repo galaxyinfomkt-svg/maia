@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "littleton",
+ "meta": "Fiber-cement siding in Littleton, MA: HardiePlank clearances, joint flashing, cut-edge sealing and finishes on detached houses. Free written estimate.",
+ "answer": "Maia Construction installs fiber-cement siding in Littleton, including James Hardie HardiePlank, with joints flashed, cut edges sealed and the boards kept clear of roofs and grade. It looks like painted wood and does not rot.",
+ "housesHeading": "Flat walls and low sun",
+ "houses": [
+  "Of Littleton's 3,975 homes, 3,330 are detached, so most walls have open yard on every side and take sun at low angles in winter. Fiber cement shows every dip in the framing in that light, which is why we check the wall for plane before a board goes on.",
+  "It is heavier than vinyl, and the boards are cut with dust control rather than a bare saw. The town stands at 215 feet, with no steep slopes to work on, but the boards still have to be carried and lifted, and each one is fastened at the spacing the profile requires. Two people carry a board; one person on a ladder does not.",
+  "Clearances are the part that gets skipped. Boards are kept off roofs, decks and grade, gapped at butt joints and flashed behind each one, with cut edges sealed so the board does not wick water. A board that touches a roof or a deck soaks up splash and snowmelt, and that is where paint fails first."
+ ],
+ "materialHeading": "Finish and warranty",
+ "material": [
+  "Boards come factory-finished in ColorPlus or primed for paint. A factory finish saves on-site painting, while primed board can take any color later. The manufacturer's warranty depends on installing to specification, which is why we follow the clearances and nailing schedule exactly, and we do not quote a warranty term here."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Permit applications in Littleton go to the Building Department, Room B100 of Town Hall at 37 Shattuck Street, and the town accepts them online. Replacing siding with fiber cement needs a building permit, which we file as the contractor, listing the product on the written scope.",
+ "nearbyHeading": "Fiber cement you can look at",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The HardiePlank job in Marlborough, 14 miles south, is a new carriage house. It shows the boards on a small outbuilding, not a full house."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement burn?",
+   "a": "It does not burn, which is one reason owners choose it near wooded lots."
+  },
+  {
+   "q": "Does it need painting?",
+   "a": "Primed boards do. Factory-finished boards ship colored and are touched up later."
+  },
+  {
+   "q": "Is it harder to install?",
+   "a": "Yes. The boards are heavier and the cutting makes dust, so the crew follows a stricter routine."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); town of Littleton building department page; project record (Marlborough carriage house)."
+}
