@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "foxborough",
+ "meta": "Cedar shingle siding in Foxborough, MA: new walls, repairs and woven patches over a rainscreen that lets the backs dry. Free written estimate.",
+ "answer": "Maia Construction builds and mends cedar shingle walls in Foxborough: fresh courses, single shingles worked into an old wall, and complete re-shingling. Every shingle is held by two stainless steel nails, over a layer that lets the wall breathe.",
+ "housesHeading": "Old buildings, wet years and the shingle wall",
+ "houses": [
+  "Massachusetts Historical Commission records list structures in Foxborough dated as early as 1680, and 17 inventory entries are older than 1800. On buildings of that age a shingled gable or side wall is a natural fit, since individual shingles can be trimmed to follow framing that has moved over the centuries, which no sheet product can do.",
+  "Rain is the other fact to design for. Foxborough averages about 50 inches of precipitation a year, and a shingle wall that cannot shed moisture from both faces cups and darkens. We put a ventilated rainscreen or a breathable membrane behind the shingles so air can move, and we hold the lowest course up off the ground or deck so it cannot draw water upward.",
+  "Mending is often smarter than rebuilding. Where shingles have split or blown off, new ones can be woven into the surrounding courses and the pattern shows no seam. Fresh cedar starts paler than the weathered wall around it, then fades toward grey."
+ ],
+ "materialHeading": "Courses, nails and finish",
+ "material": [
+  "Side joints in one course stay at least an inch and a half away from the joints in the next, so water has no straight path inward. Two stainless steel nails fix each shingle, because plain steel would rust and streak the wood. Red or white cedar can be left natural, to weather from honey to grey, or bought pre-finished. Courses are laid by hand with the exposure set so that the lines meet the heads and sills of the windows."
+ ],
+ "permitHeading": "Permit and historic review",
+ "permit": "Re-shingling a whole wall is permit work, and we file with Foxborough's building department. Replacing a handful of shingles counts as small upkeep that can be exempt. A house inside the Baker Street Local Historic District should ask the district commission before choosing a finish, since changes visible from a public way can need its certificate.",
+ "nearbyHeading": "Cedar in our photo set",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our nearest cedar job is in Reading, 33 miles north of Foxborough: western red cedar shingles laid course by course on an addition with a gambrel roof, finished with new white trim and corner boards. It shows a new wall. It tells you nothing about repairs or woven patches."
+ },
+ "faqs": [
+  {
+   "q": "Must the whole wall be redone for a few bad shingles?",
+   "a": "No. Single shingles can be woven into the existing courses, and the new ones weather toward the old."
+  },
+  {
+   "q": "What do stainless nails do for the wall?",
+   "a": "They do not rust, so they do not streak the cedar or work loose, as plain steel nails do."
+  },
+  {
+   "q": "Will new cedar look like the old wall?",
+   "a": "Not at first, since it is lighter. Pre-finished shingles can shrink the gap if the match matters sooner."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS 1991-2020 averages; M.G.L. c. 40C; our project records."
+}

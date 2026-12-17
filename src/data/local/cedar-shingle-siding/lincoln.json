@@ -1,0 +1,38 @@
+{
+ "meta": "Cedar shingle siding in Lincoln, MA: hand-coursed shingles for Contemporary and old New England houses, with real fasteners. Free estimate, HIC #204634.",
+ "answer": "On Lincoln houses Maia Construction hand-courses cedar shingles, on new walls and on repairs. Joints are offset, two stainless nails hold each shingle, and the wall is vented behind so the backs dry. The estimate is free and written.",
+ "housesHeading": "Shingle walls from 1636 to Contemporary",
+ "houses": [
+  "Lincoln's state inventory lists 659 historic properties, and the oldest dated one is from 1636. Of those, 49 are dated before 1800. Wood shingle walls are part of that older vocabulary, and a repair on one has to read as part of the original courses, not as a patch.",
+  "The inventory's most-recorded style is Contemporary, with 249 entries. Many of those are deep-eaved houses where cedar is the point of the design, left to weather. A wall like that needs shingles that will age at the same pace as the old ones next to them, and new cedar looks lighter than weathered cedar for a season or two before it settles.",
+  "Where only a few shingles are lost, we weave single ones into the existing course. Where a whole elevation has failed, we strip to the sheathing and start over."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Red cedar and white cedar both age from honey toward silver-grey. Natural shingles weather at their own pace and can look patchy where sun and shade differ, while pre-finished ones start nearer the colour you want. Each shingle gets two stainless or hot-dipped nails, never plain steel, which rusts and streaks the wall. A breathable layer or rainscreen behind lets the backs dry, and the first course stays well above the soil."
+ ],
+ "permitHeading": "Permit and historic districts",
+ "permit": "Lincoln has seven entries on its local historic district list, including the Lincoln Historic District, the Woods End Road Historic District and the Gropius House. Inside one, a visible exterior change can need a certificate from the district commission before work starts. A National Register listing alone, such as Minute Man National Historical Park, does not restrict a private owner. Outside the districts we file a building permit as the contractor.",
+ "nearbyHeading": "Shingle work in our photos",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar job is in Reading, 12 miles northeast of Lincoln: hand-coursed western red cedar on a gambrel-roofed addition with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Will new shingles match my old wall?",
+   "a": "Not at first. New cedar is lighter and needs a season or two to weather toward the old ones."
+  },
+  {
+   "q": "Can I replace just a few shingles?",
+   "a": "Yes. Single shingles can be woven into the course without disturbing their neighbours."
+  },
+  {
+   "q": "What is wrong with ordinary steel nails?",
+   "a": "They rust and run black down the wall. Stainless and hot-dipped nails do not."
+  }
+ ],
+ "service": "cedar-shingle-siding",
+ "city": "lincoln",
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

@@ -1,0 +1,41 @@
+{
+ "meta": "Window replacement in Groton, MA: insert or full-frame, fogged 1990s units and the 2026 Mass Save terms. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction swaps out windows in Groton homes one opening at a time, each unit set on a sill pan. The price is written per opening, and the estimate costs nothing.",
+ "housesHeading": "The 1990s window and its failing seal",
+ "houses": [
+  "With 27% of Groton's homes dating from the 1990s, plenty of windows here are double-pane units from that decade. When a seal fails, moisture shows up as haze between the panes, and no cleaning will clear it. The whole unit has to be swapped.",
+  "We take a tape to each opening at three points. Sound frame and sill: an insert slides in and the inside casing stays. Soft sill or a frame that has gone out of square: the full frame comes out, a sill pan goes down and low-expansion foam fills the gap.",
+  "A bedroom window doubles as the way out in a fire, so we confirm the clear opening of each one before ordering."
+ ],
+ "materialHeading": "Glass and the fuel bill",
+ "material": [
+  "Groton counts 3,705 occupied homes, and 1,982 of them burn oil, with 912 on gas. Oil is a pricey fuel to lose through glass, so the coating is picked wall by wall, according to which way it faces. Marvin and Pella units appear in our job photographs."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Groton's Building Department is in Town Hall on Main Street, and permits are filed through the town's online portal. Mass Save lists a $75 per-window rebate for 2026 only on replacing single-pane glass with ENERGY STAR Most Efficient models after a Home Energy Assessment. Terms change, so see masssave.com. Federal credit: it covered work done through December 31, 2025, and nothing installed now qualifies. Lead-safe federal rules apply when old sashes come out of a house built before 1978.",
+ "nearbyHeading": "Window work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our Woburn job, 23 miles southeast, included replacement windows and a bay. It is not a Groton house."
+ },
+ "faqs": [
+  {
+   "q": "Why is there fog inside my double-pane glass?",
+   "a": "The sealed edge has leaked. The unit can be replaced, not resealed."
+  },
+  {
+   "q": "Does a new window always need a new frame?",
+   "a": "No. If the existing frame and sill are sound, an insert is enough."
+  },
+  {
+   "q": "Is the house open while you work?",
+   "a": "Only one window at a time, and it is closed up before we start the next."
+  }
+ ],
+ "derived": {
+  "2894": "1982+912"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25040); masssave.com and irs.gov (read 2026-12-08); EPA RRP rule.",
+ "service": "windows",
+ "city": "groton"
+}

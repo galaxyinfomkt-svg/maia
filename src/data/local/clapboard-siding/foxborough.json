@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "foxborough",
+ "meta": "Clapboard siding in Foxborough, MA: wood, fiber cement or vinyl lap for Greek Revival and older houses, with trim repaired first. Free written estimate.",
+ "answer": "Maia Construction installs and repairs clapboard on Foxborough houses, in primed wood, fiber cement lap or vinyl, and rebuilds the trim around it first. Exposure is matched on partial walls so new boards line up with the old.",
+ "housesHeading": "Clapboard on the town's older houses",
+ "houses": [
+  "Clapboard is a profile, not a material. The Massachusetts Historical Commission inventory lists 308 Foxborough buildings, 200 of them dated to the 1800s, and Greek Revival is the style recorded most often, at 49 entries. A Greek Revival house is built around a flat front, wide corner boards and a plain frieze, and the clapboard is meant to sit against those lines.",
+  "That makes the trim the first job. Corner boards, window casings and the water table at the base are repaired or replaced before any board goes on. Old aluminum wrap on trim often hides rot, so it comes off to be checked, and we do not wrap trim again to hide a problem.",
+  "On a partial wall the question is exposure, the width of each board showing to the weather. We match the existing exposure and lay out the courses to meet window heads evenly, so the new work does not show a seam. Wood boards are primed on the back as well as the face, so water does not enter from behind."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "All three can give the clapboard look, and the choice depends on the house. Primed pine or cedar is closest to the original and the easiest to match on an old wall, with the upkeep of paint. Fiber cement lap holds paint longer, does not rot, and is heavier. Vinyl clapboard needs the least upkeep and suits houses where the original trim is already gone. Inside a local historic district the commission may care which one goes on, so material is settled before anything is ordered."
+ ],
+ "permitHeading": "Historic district review",
+ "permit": "Foxborough has the Baker Street Local Historic District. Inside it, an exterior change visible from a public way can need a certificate from the district commission before work starts under M.G.L. c. 40C. The Foxborough State Hospital is a National Register district, and a listing on its own does not restrict what an owner does with private money. Outside the local district the building department decides if a permit applies.",
+ "nearbyHeading": "Clapboard in a Woburn job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our Woburn job, 29 miles north of Foxborough, is the nearest one we have photographed that includes clapboard. It was a ranch with new vinyl siding, windows and custom trim, so it is a modern house, not a Greek Revival, and it shows the lap profile only."
+ },
+ "faqs": [
+  {
+   "q": "Can you match old clapboard on one wall?",
+   "a": "We match the exposure and lay out the courses to meet the window heads. The color of new wood will differ at first, and paint evens it."
+  },
+  {
+   "q": "Why repair the trim first?",
+   "a": "New boards fixed to rotten trim fail early. The trim holds the edges of every board."
+  },
+  {
+   "q": "Is vinyl clapboard acceptable on an old house?",
+   "a": "It can be, outside a historic district, if the trim and proportions are kept. Inside one, ask the commission first."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

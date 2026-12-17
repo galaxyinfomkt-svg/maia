@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "acton",
+ "meta": "Entry, patio and storm doors in Acton, MA: sill pans, flashed openings and fiberglass or steel units, including for attached and multifamily entries.",
+ "answer": "Maia Construction replaces front doors, sliders, French doors and storm doors for Acton homeowners. A new slab only works if the rough opening beneath it is sound, so the sill and framing get inspected before a unit is chosen.",
+ "housesHeading": "Many kinds of entrance in one town",
+ "houses": [
+  "Acton's housing is more varied than a suburb of detached homes suggests. The Census counts 9575 dwellings: 6061 detached, 790 attached, 248 in two-family buildings, 178 in three- and four-unit buildings and 2254 in buildings of five or more. For the multi-unit entries, who owns the door is a question to settle before anyone quotes.",
+  "Three out of four homes here are owner-occupied (75%), so the person who lives behind the door usually decides. The symptoms are familiar: a slab that rubs the jamb, a cold line along the threshold, light visible around the edges. Those often trace back to framing that has moved or a sill that was never sealed, and a new slab inside the same opening repeats them.",
+  "So the work begins with the sill. We lay a pan beneath the threshold that drains outward, then set the unit plumb and anchor it into the framing, with long screws at the hinge side so the weight does not pull it down. The opening is closed up before we leave each evening."
+ ],
+ "materialHeading": "Fiberglass, steel and sliders",
+ "material": [
+  "Fiberglass is stable and will not dent, rust or rot, so we reach for it on an entry that takes sun and rain. Insulated steel is a sound option under a porch roof. Beyond entries we fit Pella sliding doors, French doors and storm doors, among them the ProVia storm door a customer praised in a July 2026 review."
+ ],
+ "permitHeading": "Permit and associations",
+ "permit": "Whether a door swap needs a permit is Acton's building department's call, and as the registered contractor (HIC) we file for it. In a condominium or other attached building, get the association's or landlord's approval first, because the entry door is frequently shared exterior.",
+ "nearbyHeading": "A door job we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our Norfolk job, 26 miles south of Acton, paired a sliding patio door swap with a fiberglass entry door and sidelights. Each unit was insulated and trimmed with full casing, which is the finish to expect on any door we hang. It shows door work in a different town, not an Acton house."
+ },
+ "faqs": [
+  {
+   "q": "My front door rubs the frame every summer. What is going on?",
+   "a": "Wood swells with humidity, or the framing around the door has shifted. We measure the opening before deciding whether the slab or the frame needs work."
+  },
+  {
+   "q": "Can a storm door go on over an existing entry?",
+   "a": "Yes, as a separate job, provided the casing leaves room for the storm door's frame."
+  },
+  {
+   "q": "Is a sill pan really needed?",
+   "a": "Yes. It gives water that gets under the threshold a path out, instead of into the floor framing."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); our project records."
+}

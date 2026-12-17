@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "foxborough",
+ "meta": "Fiber-cement siding in Foxborough, MA: HardiePlank boards installed to spec, gapped, flashed and painted, for walls that must shed water and not rot.",
+ "answer": "Maia Construction installs fiber-cement siding in Foxborough, including HardiePlank, cut with dust control and fixed to the manufacturer's spec. The boards do not rot or burn, and they are heavier than vinyl, so the wall is checked for plane first.",
+ "housesHeading": "A flat wall shows every flaw",
+ "houses": [
+  "Fiber cement looks like painted wood and sits flat, which is also its weak point. In low sun, a board shows every dip in the wall behind it, and vinyl would hide these ripples where a rigid board does not. Before we hang a board we check the wall for plane, and shim or plane the studs where it is out.",
+  "The boards are heavy, so the installer handles them in pairs and the fasteners must reach framing. They are kept clear of roofs, decks and grade, so water does not wick up the cut end. Each butt joint is gapped and flashed behind, and cut edges are sealed. Where the profile allows, nails are blind, hidden by the board above.",
+  "Cutting fiber cement makes fine dust, so cuts are made with dust control and away from the house when we can. The wall is kept clean for the finish, which matters on a surface you will look at for a long time."
+ ],
+ "materialHeading": "Why spend more on boards at this value",
+ "material": [
+  "The Census puts Foxborough's median home value at $606,300. At that value, a siding that does not rot, does not burn and holds paint is easy to justify against the cost of redoing a wall. Boards come factory-finished, as ColorPlus, or primed and painted on site, and the right choice depends on how much time the house can wait for a second coat. Install to spec matters because the manufacturer's warranty depends on it, and we install to spec."
+ ],
+ "permitHeading": "Permit for a fiber-cement wall",
+ "permit": "New siding on a house calls for a building permit, which we file with the town's building department. A heavier wall does not change the filing, but we note the product and the flashing details on the application.",
+ "nearbyHeading": "Fiber cement we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 25 miles northwest of Foxborough, we installed HardiePlank on a new carriage house. The photos show the boards on a new building; they do not show a re-clad of an existing house or the preparation of an older wall."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "If it is primed, yes. Factory-finished boards come colored, and they will want repainting years later, like any painted wall."
+  },
+  {
+   "q": "Is it harder to install than vinyl?",
+   "a": "Yes. The boards are heavy, they need dust control, and the wall must be flat. That is why the prep is done first."
+  },
+  {
+   "q": "Does it burn?",
+   "a": "No. The boards do not burn, which is one reason people choose them."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25077 via fact sheet); James Hardie evidence in our Marlborough job; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "weston",
+ "meta": "Vinyl siding in Weston, MA: panel choice and fastening for large detached houses. HIC #204634. Free written estimate.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding on Weston houses, over drainable housewrap with taped seams and flashing at every opening. We work from our shop in Charlton, 42 road miles away, and the estimate is written and free.",
+ "housesHeading": "A vinyl wall on a large, detached Weston house",
+ "houses": [
+  "Weston is a town of single-family houses. The Census counts 3,510 detached homes out of 3,969, and 88% of all homes are owner-occupied. A detached house has four exposed walls, and each of them ages differently: the south and west elevations fade and go brittle first, while a north wall under trees stays damp and grows green.",
+  "Wind is the figure that matters for a panel. The state code gives Weston a design wind speed of 119 mph. Vinyl is hung loose on purpose, with the nail centered in its slot and the head left a hair proud, so the panel can slide as the temperature moves. The wind rating published for the product has to be checked against that code figure, because a panel nailed too tight to move will buckle and a panel nailed too wide apart will lift.",
+  "Big houses mean long runs. Where a wall is longer than a single panel, the laps are staggered so no two joints line up within a few courses. On tall gables the courses are laid out from a chalk line, not from the bottom edge of the old wall."
+ ],
+ "materialHeading": "Insulated or standard panel for these walls",
+ "material": [
+  "On a wall with little insulation, an insulated panel with its foam backer adds warmth and makes the face stiffer, so long walls read flatter in low sun. On a wall that was opened and filled recently, the extra warmth counts for less, and a standard panel in a heavier gauge is the sensible choice. We price both on the written scope so the difference is visible before anything is ordered."
+ ],
+ "permitHeading": "Permit and lead-safe handling",
+ "permit": "Plan on a building permit for new siding; the town's building department decides what applies, and we file the application as the contractor, with our HIC registration on it. If the house was built before 1978, ask in writing how painted surfaces underneath will be handled, since federal lead-safe rules apply when they are disturbed.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have not yet photographed a Weston job. The closest vinyl project with pictures is 7 miles south in Natick, a split-level re-clad in grey vinyl over its brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell whether my vinyl is too old to patch?",
+   "a": "Press a thumbnail into a panel on the sunny side on a cold morning. If the edge cracks instead of flexing, the panel has gone brittle and more cracks will follow."
+  },
+  {
+   "q": "Does vinyl dent from hail or a thrown ball?",
+   "a": "Standard panel can crack on a hard impact in cold weather. The foam-backed panel resists dents better because the foam supports the face."
+  },
+  {
+   "q": "Are shutters and light fixtures removed and put back?",
+   "a": "Yes. Each one comes off before the panels go on, and goes back on mounting blocks so the wall can shed water behind it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); 780 CMR Table 301.2(2); EPA RRP rule; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "acton",
+ "meta": "Cedar shingle siding in Acton, MA: hand-coursed, stainless-nailed shingles over a rainscreen, plus weaving repairs into weathered walls.",
+ "answer": "Maia Construction builds new cedar shingle walls and mends old ones in Acton. Each shingle is set by hand, nailed with stainless steel, and given a vented gap behind it so the wall can dry. A few bad shingles can be swapped without re-doing the wall.",
+ "housesHeading": "Why Acton shingle walls need to dry from behind",
+ "houses": [
+  "Moisture is the whole story for cedar here. Acton is 26 miles inland from the coast, stands 267 feet above sea level and collects 48 inches of precipitation a year. Wood that stays wet rots, so a wall needs air behind the shingles and a base course held clear of the ground.",
+  "Look at the bottom course and the corners first on an older shingled house. Shingles touching soil draw water up through the grain. Mitered corners, where laced ones belong, let rain into end grain. Dark staining, butts that curl and green growth on the shaded side all mean the wall is holding water.",
+  "Mending a wall piece by piece is normal practice. We split out the damaged shingle, slide a new one into the gap and nail it beneath the course above. New cedar looks pale beside weathered neighbors, and the difference fades after a season or two of sun and rain."
+ ],
+ "materialHeading": "Fasteners, exposure and finish",
+ "material": [
+  "Each shingle takes two nails, stainless or hot-dipped galvanized, since ordinary steel corrodes and streaks the wall black. Keep vertical joints an inch and a half or more away from the joint in the course beneath. A rainscreen mat or vented underlayment lets the backs dry. Leave the cedar bare to turn silver-grey, or order it factory stained."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Ask Acton's building department about a permit before work starts; as the HIC-registered contractor we handle the filing. Replacing a handful of shingles is ordinary repair, whereas stripping and re-laying an entire elevation is a bigger scope and is reviewed as one.",
+ "nearbyHeading": "Cedar we have laid",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our Reading job, 17 miles east of Acton, was hand-coursed western red cedar on a gambrel-roofed addition finished with new white trim and corner boards. It shows how we set courses and treat corners. It does not show an old weathered wall."
+ },
+ "faqs": [
+  {
+   "q": "Will new shingles blend into an old wall?",
+   "a": "Not at first. Fresh cedar is paler, and a season or two of weather brings it closer to its neighbors."
+  },
+  {
+   "q": "Do I need to stain cedar?",
+   "a": "No. Unstained, it grays naturally. Stain simply keeps the original color longer."
+  },
+  {
+   "q": "What is wrong with regular nails?",
+   "a": "They rust, bleed black stains down the wall, and weaken the hold on each shingle."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; our project records."
+}

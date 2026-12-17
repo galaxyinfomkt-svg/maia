@@ -1,0 +1,38 @@
+{
+ "meta": "Siding replacement in Groton, MA: the tear-off, the sheathing underneath and when a re-side beats a repair. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction strips Groton houses down to the sheathing, repairs whatever turns up and re-sides over fresh wrap. The rate for hidden damage is settled in writing beforehand. The estimate is free.",
+ "housesHeading": "When a wall is ready to come off",
+ "houses": [
+  "The Census shows 36% of Groton's homes predate 1980. Those older walls are where a tear-off most often exposes a second layer, sometimes a third. Siding was often nailed over siding, and a wall covered once is hard to judge from the street.",
+  "Of the town's homes, 89% are owner-occupied, so the decision usually rests with the household. A re-side beats a repair when the signs pile up: brittle vinyl, tired aluminum, painted wood that sheds its paint, or stains indoors that trace to failed flashing.",
+  "Every layer comes down to the sheathing. Covering old siding is seldom advised, since it masks the wall and traps moisture out of sight, where nobody can inspect it and nobody can fix it."
+ ],
+ "materialHeading": "What happens behind the old siding",
+ "material": [
+  "Once the wall is bare, sheathing, sills and band joists are checked and photographed, then priced at the rate agreed in the written scope, so a soft spot never becomes a surprise bill. New drainable wrap goes up with flashing at every opening. After that, any material can follow: vinyl, fiber cement, cedar or wood clapboard. The scope names each item by location, so you can compare it with the photographs afterward."
+ ],
+ "permitHeading": "Permit and lead-safe work",
+ "permit": "Groton's Building Department is in Town Hall on Main Street, and permits are filed through the town's online portal. On a house built before 1978, federal lead-safe rules apply when painted surfaces are disturbed, and you should ask any contractor in writing how it will be handled. Siding that contains asbestos-cement is regulated by MassDEP for removal and disposal.",
+ "nearbyHeading": "Tear-off jobs you can look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Our Framingham job, 24 miles south, was a full vinyl replacement on a Cape. It shows the finished wall, not a Groton house."
+ },
+ "faqs": [
+  {
+   "q": "Why not cover the old siding?",
+   "a": "The wall cannot be inspected afterward, and trapped moisture stays trapped."
+  },
+  {
+   "q": "What if you find rot?",
+   "a": "It is photographed and repaired at the rate written into the scope."
+  },
+  {
+   "q": "Who hauls the debris?",
+   "a": "We do. Old siding leaves with us, and the yard is swept for nails."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25003); EPA RRP rule; 310 CMR 7.15; our project records.",
+ "service": "siding-replacement",
+ "city": "groton"
+}

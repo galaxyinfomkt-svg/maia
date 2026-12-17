@@ -1,0 +1,38 @@
+{
+ "meta": "Exterior trim in Lincoln, MA: fascia, soffit, corner boards and casings rebuilt in cellular PVC or wood. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction rebuilds rotted exterior trim on Lincoln houses in cellular PVC or primed wood. Fascia, soffit, corner boards, casings and porch parts are opened up before we price, because trim hides its condition.",
+ "housesHeading": "Snow load and the roof edge",
+ "houses": [
+  "The state code gives Lincoln a ground snow load of 40 pounds on every square foot and a flat-roof figure of 35. A load of that size can sit at an eave for weeks. When it melts and refreezes, an ice dam forms and pushes meltwater behind the fascia and up into the soffit.",
+  "Most exterior rot starts in the trim. The usual spots are the fascia behind a gutter, the foot of a corner board and a sill that holds water. Paint covers all of it, so we press a screwdriver into suspect boards and open doubtful sections before writing a number.",
+  "The soffit also shows how the attic is behaving. Vents sized to the attic let it breathe and keep the roof edge cold, which is the main defence against a dam, and a soffit replacement is the easiest moment to add them. Porch posts, rails and column bases get the same probe, since they sit in splash zones."
+ ],
+ "materialHeading": "PVC where water sits, wood where the profile matters",
+ "material": [
+  "Cellular PVC goes where water collects: fascia, rake boards, sills and the lower ends of corner boards. Primed wood suits a house whose profile has to match older work. We pitch sills away from the wall, and a profile that no mill makes is cut on site to match."
+ ],
+ "permitHeading": "Historic review and permits",
+ "permit": "Swapping trim like for like is often ordinary maintenance, and the building department decides whether a permit applies. Lincoln also has local historic districts, and inside one a trim change seen from a public way can need a commission certificate. Ask before altering a profile.",
+ "nearbyHeading": "A custom piece we cut on site",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "On a ranch in Woburn, 9 miles northeast, a Palladian window needed a curved PVC casing, and we cut it on site to follow the arch."
+ },
+ "faqs": [
+  {
+   "q": "Why does the fascia rot first?",
+   "a": "A backed-up gutter or an ice dam keeps water against the board for weeks."
+  },
+  {
+   "q": "Should vents go in when soffit is replaced?",
+   "a": "Yes, matched to the attic, since a soffit replacement is the easiest time to add them."
+  },
+  {
+   "q": "Does painted PVC pass for wood?",
+   "a": "Up close it is smoother, but from the street it reads as painted wood and it will not rot."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); M.G.L. c. 40C; our project records.",
+ "service": "exterior-trim",
+ "city": "lincoln"
+}

@@ -20,5 +20,27 @@
   "checked": "2026-12-08",
   "profile": "Northside Village Historic District on Stafford Road: thirteen buildings, most older than 1850, including the 1797 Rider Tavern. Charlton Center Historic District along Main Street between Mugget Hill Road and Masonic Home Road, with Federal and Gothic Revival houses and a 1905 Colonial Revival town hall. Population grew about 44 percent in the 1970s and 42 percent in the 1980s.",
   "profileSource": "https://en.wikipedia.org/wiki/Charlton,_Massachusetts ; https://en.wikipedia.org/wiki/Northside_Village_Historic_District (read 2026-11-17, PR 2)"
+ },
+ "groton": {
+  "permitOffice": "Town of Groton Building Department, Town Hall, 173 Main Street. Permits are filed online through the town's Viewpoint Cloud portal (grotonma.viewpointcloud.com).",
+  "source": "http://www.townofgroton.org/Town/TownDepartments/BuildingDepartment.aspx (page returned HTTP 500 to fetch; address and portal read from a search summary of that page)",
+  "checked": "2026-12-14"
+ },
+ "littleton": {
+  "permitOffice": "Town of Littleton Building Department, Town Hall, 37 Shattuck Street, 1st Floor, Room B100. Homeowners and contractors can apply for building permits online.",
+  "source": "https://www.littletonma.org/178/Building-Department",
+  "checked": "2026-12-14"
+ },
+ "foxborough": {
+  "permitOffice": "Town of Foxborough Inspections Department (Building), Town Hall, 40 South Street. The department accepts all permit applications through its online Permit Portal.",
+  "source": "https://www.foxboroughma.gov/departments/inspections",
+  "checked": "2026-12-14",
+  "note": "Read through a search summary of the town's own pages; the town site returned 403 to direct fetch."
+ },
+ "norwood": {
+  "permitOffice": "Town of Norwood Building Department, Town Hall, 566 Washington Street, Room 8 (ground floor). Applications go through the town's Online Permitting System.",
+  "source": "https://www.norwoodma.gov/departments/building/",
+  "checked": "2026-12-14",
+  "note": "Read through a search summary of the town's own pages; not fetched directly."
  }
 }

@@ -1,0 +1,38 @@
+{
+ "meta": "Siding replacement in Lincoln, MA: tear-off to the sheathing on 1950s and 1970s houses, repairs behind the wall. Free written estimate, HIC #204634.",
+ "answer": "When a Lincoln wall has used up its siding, Maia Construction takes every layer off to the sheathing, fixes what water has done behind it and then re-clads. Hidden damage is billed at a rate agreed in the written scope.",
+ "housesHeading": "Houses from the 1950s and the 1970s",
+ "houses": [
+  "The typical Lincoln home was built in 1972, and 64% of the town's homes predate 1980. Two decades stand out in the Census table: the 1950s and the 1970s each account for 18%. Houses that age have often seen a first or second siding already, so the question is rarely whether the wall has history but how many layers it carries.",
+  "Siding from those decades is often nailed over an older skin. Brittle vinyl, aluminium and painted wood that will not hold paint are the usual cases at the end of their life. The only honest look at the wall is with all of it removed. Covering over is rarely a good idea, because the new skin buries whatever water has been doing.",
+  "Once the wall is bare we probe for soft sheathing, damaged sills and wet band joists. Each repair is photographed and priced at the agreed rate, then a drainable wrap goes on and every opening is flashed before the new cladding starts."
+ ],
+ "materialHeading": "Choosing what goes back",
+ "material": [
+  "The tear-off is identical whichever product follows, so the choice of cladding comes second and goes into the written scope. Vinyl, fiber cement, wood clapboard and cedar shingle each suit a different house and budget. Mid-century walls are often plain and flat, and any of the four goes up cleanly on them."
+ ],
+ "permitHeading": "Permit, lead and asbestos",
+ "permit": "A full replacement needs a building permit, and we file it. Where the house predates 1978, federal EPA rules on lead-safe work apply to disturbed paint, so ask in writing how a contractor will handle it. Asbestos-cement shingles also turn up under later siding on mid-century houses, and MassDEP regulates how they are removed and disposed of.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 10 miles south of Lincoln, a split-level was taken down to the framing and re-clad in grey vinyl, with the original brick base kept, black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Why not put new siding over the old?",
+   "a": "Covering hides moisture damage and adds weight. It is rarely recommended."
+  },
+  {
+   "q": "Who pays for rot found behind the siding?",
+   "a": "You do, at the rate agreed in the scope before work begins, with photographs of what was found."
+  },
+  {
+   "q": "What happens with two layers on the wall?",
+   "a": "Both come off, and the wall is taken to the sheathing."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); EPA RRP rule 40 CFR 745; 310 CMR 7.15; our project records.",
+ "service": "siding-replacement",
+ "city": "lincoln"
+}

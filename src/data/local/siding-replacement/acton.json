@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "acton",
+ "meta": "Siding replacement in Acton, MA: what comes off a 1960s or 1970s house, what may be hiding under it, and how sheathing repairs are priced in writing.",
+ "answer": "A full replacement in Acton strips the house to bare sheathing, fixes whatever is found there, then re-wraps and re-flashes before new cladding goes up. Maia Construction writes the scope and the rate for hidden repairs into a single estimate.",
+ "housesHeading": "What is under the old siding on a mid-century house",
+ "houses": [
+  "Acton skews postwar: 61% of its homes predate 1980 and 23% predate 1960. A house from those decades may already carry a second skin of siding over the first, which is only discovered once the top layer comes off.",
+  "Two older products can show up on such walls. Asbestos-cement shingles are regulated by MassDEP, so work pauses and we speak with the owner before any are disturbed. On a house built before 1978, paint falls under federal lead-safe rules, and it is fair to ask any contractor in writing how those will be followed.",
+  "Stripping to sheathing matters because rot hides. Wood behind a leaky window, under a sill or along the band joist near the foundation is invisible from the street. Each spot is photographed, repaired and invoiced at the rate the estimate already named."
+ ],
+ "materialHeading": "Deciding whether to replace at all",
+ "material": [
+  "Replacement is warranted when the siding has finished its working life: vinyl so brittle it cracks under a thumb, dented chalking aluminum, or wood that will not hold paint. Laying new over old is seldom wise, as it buries the wall unseen. Which product goes up afterward is a second decision, handled on the product pages."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Acton's building department rules on permits, and we file as the registered contractor (HIC). Expect to need one for a whole-house replacement; only minor repairs tend to be exempt.",
+ "nearbyHeading": "Tear-off work we have photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Our Framingham job, 14 miles south of Acton's center, was a Cape-style house re-sided in vinyl from the sheathing out. It shows the finished result of a full replacement, but nothing about what was under the old siding."
+ },
+ "faqs": [
+  {
+   "q": "What happens if the sheathing is rotten?",
+   "a": "We photograph it, repair it and bill the rate in your estimate, so nothing is renegotiated mid-job."
+  },
+  {
+   "q": "Who removes the old siding?",
+   "a": "We do. Hauling it off is part of the tear-off, and anything regulated follows state rules."
+  },
+  {
+   "q": "Why not put new siding over the old?",
+   "a": "A second layer hides the wall, and a wall that cannot be inspected cannot be flashed correctly. We seldom advise it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP rule, 40 CFR 745; M.G.L. c. 142A; our project records."
+}

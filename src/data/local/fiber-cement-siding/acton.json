@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "acton",
+ "meta": "Fiber-cement siding in Acton, MA: HardiePlank installed with clearances, flashed joints and sealed edges on a high-value single-family house.",
+ "answer": "Maia Construction installs fiber-cement siding on Acton houses, including James Hardie HardiePlank. The board is cut with dust control, kept clear of roofs and grade, and every butt joint is flashed.",
+ "housesHeading": "A board for houses where value and upkeep matter",
+ "houses": [
+  "Acton's median home value is $807,300, and 63% of homes are single-family. On houses at that price owners often want a painted-wood look without repainting every few years, and fiber cement fills that role. It is a board, not a panel: heavier than vinyl, rigid, and it does not rot or burn.",
+  "Weight and rigidity show up as the job's main demands. The board is heavy to carry and must be cut outdoors with dust control. It also tells the truth about the wall behind it, because a flat rigid board shows every dip when low sun rakes across the surface. We check the wall for plane before hanging.",
+  "The 1960s and 1970s houses that fill much of the town, 18% and 19% of homes, tend to have plain flat walls where those lines read well. Detached houses make up most of the town's 9575 homes, which means many walls are open to weather and need a finish that holds."
+ ],
+ "materialHeading": "Clearances, joints and finish",
+ "material": [
+  "Keep the board clear of roofs, decks and grade. Gap and flash behind every butt joint, and seal cut edges. Blind-nail where the profile allows. Choose factory-finished ColorPlus or primed boards for field paint. The maker's warranty depends on installing to its instructions, so we follow them. Cut edges get primer or paint before the board goes up, so moisture cannot wick into the core, and nails are driven flush without crushing the face."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Acton's building department decides whether a permit applies, and we file the application as the contractor with our HIC registration on it.",
+ "nearbyHeading": "A Hardie job we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 11 miles southwest of Acton, we put HardiePlank on a new carriage house. It shows the board and its finish on a small flat-walled building, though not an occupied house."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Primed boards need paint after installation. ColorPlus is factory finished."
+  },
+  {
+   "q": "Is it heavier to work with than vinyl?",
+   "a": "Yes. It is cut with dust control and carried by two people."
+  },
+  {
+   "q": "Why check the wall first?",
+   "a": "A rigid board follows the wall exactly, so dips show."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034, B25077); James Hardie installation guidance; our project records."
+}

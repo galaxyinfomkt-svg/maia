@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "acton",
+ "meta": "Exterior trim in Acton, MA: fascia, soffit, corner boards and sills rebuilt in cellular PVC or wood where freeze-thaw and ice dams do their damage.",
+ "answer": "Maia Construction rebuilds exterior trim on Acton houses: fascia, soffit, rake, corner boards, casings and porches. Cellular PVC goes where water sits, wood goes where the house calls for it, and the estimate is written and free.",
+ "housesHeading": "Frost and ice work on trim first",
+ "houses": [
+  "Trim is where exterior rot usually starts, and Acton's climate gives it plenty to work with. The town sees about 138 frost nights a year, 28 days that never rise above freezing, and 5 nights at or below zero. Each freeze and thaw pulls a little more water into a joint that is already open.",
+  "Ice dams do the worst of it. Snow melts on a warm roof, runs to the cold eave and freezes into a ridge, and the water backs up under the shingles and into the fascia and soffit. Look for paint blistering in a line along the eave, a soffit that sags, or stains on the board behind a gutter.",
+  "The bottom of a corner board and the top of a sill are the other weak points, because they sit where water runs down and pools. We check these with a probe before pricing, since trim that has been painted over looks sound until a tool goes into it."
+ ],
+ "materialHeading": "PVC where water sits, wood where it belongs",
+ "material": [
+  "Cellular PVC does not rot and holds paint, so it goes on fascia, rake boards, sills and the bottoms of corner boards. Soffit is vented to match the attic, because a sealed soffit holds moisture against the roof deck and encourages the ice dams in the first place. Where a house needs a particular profile, we cut it on site or match it from the old piece."
+ ],
+ "permitHeading": "Permit for trim work",
+ "permit": "Replacing trim like for like is usually treated as an ordinary repair, and Acton's building department decides whether a permit is needed. We file when it is, as the contractor of record.",
+ "nearbyHeading": "Trim we have photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 24 miles from Acton, we rebuilt a front porch and its trim on a Dutch Colonial during a siding job. The photos show trim work on a porch. They do not show an eave or an ice dam repair."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if my fascia is rotten?",
+   "a": "Press a screwdriver into the board behind the gutter. If it sinks in, the board is soft."
+  },
+  {
+   "q": "Does PVC trim need painting?",
+   "a": "No, it is white all the way through. Many owners paint it anyway to match the house."
+  },
+  {
+   "q": "Will new soffit stop ice dams?",
+   "a": "Venting helps by keeping the roof deck cold, but insulation in the attic matters too. We vent to match the attic."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; M.G.L. c. 142A; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "littleton",
+ "meta": "Cedar shingle siding in Littleton, MA: hand-coursed walls, stainless nails, weaving in repairs, and how new cedar weathers from honey to silver-grey.",
+ "answer": "Maia Construction installs and repairs cedar shingle siding in Littleton, coursed by hand with stainless nails over a breathable rainscreen. Single shingles can be woven into an existing wall, and new cedar weathers to silver-grey.",
+ "housesHeading": "Shingle walls on older houses",
+ "houses": [
+  "Shingle walls suit the oldest Colonial and Cape-style houses in the town's inventory, 12 of which are recorded simply as Colonial. Many of them have weathered shingles that are still sound under their grey, and a wall in that state can often be repaired rather than stripped.",
+  "Repair means weaving. We lift the course above, slide out the failed shingle, nail a new one and leave the joint where the old one sat. Each joint has to be offset at least an inch and a half from the joint in the course below, or water finds a straight path to the sheathing.",
+  "A new shingle will look light against a weathered wall for a season or two, then settles to grey. Owners who dislike the contrast can choose pre-finished shingles."
+ ],
+ "materialHeading": "Cedar details that last",
+ "material": [
+  "Two stainless or hot-dipped galvanized nails go into each shingle, because plain steel rusts and stains the cedar. A rainscreen or breathable underlayment lets the backs dry. The first course stays clear of grade. Red or white cedar, natural or pre-finished, is available, and the choice is mostly about color and upkeep over the life of the wall. Shingles are kept off the ground, and flashing is tucked under every trim board, because the cut end of a shingle drinks water faster than the face."
+ ],
+ "permitHeading": "Permit",
+ "permit": "Permit applications in Littleton go to the Building Department, Room B100 of Town Hall at 37 Shattuck Street, and the town accepts them online. A full reshingle of a wall generally needs a building permit, while patching a few shingles can be exempt. We file when one is needed.",
+ "nearbyHeading": "Cedar shingles you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar job in Reading, 19 miles east, is hand-coursed western red cedar on a gambrel-roofed addition with new white trim. It is not a Littleton house, but it shows the work."
+ },
+ "faqs": [
+  {
+   "q": "Do cedar shingles need to be stained?",
+   "a": "No. Left alone they weather to silver-grey. Stain or pre-finish keeps a warmer tone."
+  },
+  {
+   "q": "Can you patch one section of shingles?",
+   "a": "Yes. Single shingles can be woven in without opening the whole wall."
+  },
+  {
+   "q": "Why stainless nails?",
+   "a": "Plain steel rusts and leaves black streaks down the cedar."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; town of Littleton building department page; our project records."
+}

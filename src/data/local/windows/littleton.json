@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "littleton",
+ "meta": "Window replacement in Littleton, MA: sash-weight pockets in 1950s houses, glass by exposure, oil and gas heat, and what Mass Save covers here.",
+ "answer": "Maia Construction replaces windows in Littleton from a measured survey of each opening, with a sill pan under every new unit. The estimate is in writing, itemized by opening, and the visit to measure is free.",
+ "housesHeading": "Sash pockets and square frames",
+ "houses": [
+  "Sixteen percent of Littleton's homes went up in the 1950s, the decade of the wood double-hung with a cord and an iron weight on each side. Behind the casing sits an empty pocket for each weight, connected to the outdoors. If a new unit drops in and the pockets stay empty, cold air moves down both sides of the window.",
+  "So the first job after the old sash is out is to remove the weights and fill the pockets with insulation. After that comes a check of the frame. A tape measure at the top, middle and bottom of the width, then the same on the height, shows how far out of square an old frame has drifted, and we order to the tightest reading.",
+  "A sill that gives under a screwdriver changes the plan from insert to full-frame. We also look at the size of each bedroom opening before the order goes in, since a slimmer new frame can leave less room to climb out."
+ ],
+ "materialHeading": "Glass, heat and the fuel in the basement",
+ "material": [
+  "The Census counts 1,638 occupied Littleton homes heated with gas, 1,184 with oil, 473 with bottled gas, and 380 with electricity. Oil and bottled gas often cost more per unit of heat than utility gas, so tighter glass can pay back faster in those houses. We choose a low-e coating for each elevation, and ask which wall takes the sun."
+ ],
+ "permitHeading": "Rebates and the permit",
+ "permit": "Permit applications in Littleton go to the Building Department, Room B100 of Town Hall at 37 Shattuck Street, and the town accepts them online. Littleton Electric Light & Water Department supplies the power, so the electric side of Mass Save does not reach this town, while the gas side runs through National Grid. Mass Save lists a 2026 rebate of $75 per window for single-pane units swapped for ENERGY STAR Most Efficient ones after a home energy assessment; terms change, so read masssave.com first. Federal credit money stopped with work finished by December 31, 2025. Painted sashes pulled from a house built before 1978 bring the EPA lead-safe rules into play, so ask in writing how that will be handled.",
+ "nearbyHeading": "Window work you can look at",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our Woburn job, 18 miles east, included replacement windows and a bay window on a ranch house. It shows the finished work, not Littleton's glass."
+ },
+ "faqs": [
+  {
+   "q": "What happens to the old weights and cords?",
+   "a": "They come out with the sash, and the empty pocket is insulated before the new unit goes in."
+  },
+  {
+   "q": "Will new windows lower my oil use?",
+   "a": "They can help, because less heat leaves through the glass. The size of the effect depends on the old window and on air sealing."
+  },
+  {
+   "q": "Is there still a tax credit?",
+   "a": "Not for windows installed in 2026."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; town of Littleton building department page."
+}

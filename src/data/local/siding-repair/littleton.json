@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "littleton",
+ "meta": "Siding repair in Littleton, MA: cracked or loose panels, storm damage, leaks that start behind the siding, and matching old color and profile.",
+ "answer": "Maia Construction repairs siding in Littleton by finding the cause first, then replacing only what has failed. Matching panels are taken from a hidden wall, and we photograph the damage for an insurance claim.",
+ "housesHeading": "Why the stain is not where the leak is",
+ "houses": [
+  "A stain on a ceiling or a bubble in the paint is often a flashing failure several feet from where the water shows. Before any panel is replaced we trace the path: a window head, a roof-to-wall joint, a hose bib, a gap at a corner. Replacing the panel and leaving the leak would only dress up the problem.",
+  "Newer houses show a different pattern. Littleton's census counts put 13% of homes in the 2000s and 12% in the 2010s, which means many walls are still on their first siding and their problems are local: a cracked panel, a hole from a trimmer, a section torn by a limb in a storm. Those are repair jobs, and a small repair done well can add years.",
+  "Wind-driven damage tends to start at the edges. A lifted bottom lock, a loose starter strip or a corner post that has shifted lets the next gust do more work."
+ ],
+ "materialHeading": "Matching what is already there",
+ "material": [
+  "Faded siding never matches new stock, and some older profiles are discontinued. We borrow good panels from a hidden elevation, such as a rear or garage-side wall, put them on the wall that shows, and install the new ones where they will not be seen. When too many panels are gone or the profile cannot be found, we say plainly that replacement is the better spend."
+ ],
+ "permitHeading": "Permit and insurance",
+ "permit": "Permit applications in Littleton go to the Building Department, Room B100 of Town Hall at 37 Shattuck Street, and the town accepts them online. Small ordinary repairs can be exempt from a permit, and a larger repair may not be, so call the office before work starts. For an insurance claim we photograph the damage before anything is touched and keep the record with the written estimate.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one cracked panel be replaced alone?",
+   "a": "Yes, if a matching panel exists. We release the courses above it, swap the panel and relock them."
+  },
+  {
+   "q": "A panel is loose after a storm. Is it urgent?",
+   "a": "Fasten it or cover it soon. A loose panel lets water behind the wall and lets the wind take the next one."
+  },
+  {
+   "q": "Will the repair show?",
+   "a": "On sun-faded siding a new panel can look brighter at first. Using panels from a hidden wall keeps the difference out of sight."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); town of Littleton building department page; our project records."
+}

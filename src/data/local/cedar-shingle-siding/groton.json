@@ -1,0 +1,38 @@
+{
+ "meta": "Cedar shingle siding in Groton, MA: new walls, repairs and weaving, on a town with homes dating back to 1660. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction lays and repairs cedar shingle walls in Groton, hand-coursed with stainless nails over a wall that can dry. Single shingles can be woven into an old wall. The estimate is written and free.",
+ "housesHeading": "Shingle walls on very old houses",
+ "houses": [
+  "The state inventory records 66 Groton buildings dated before 1800, and the oldest dated entry is 1660. Shingle walls on houses like these were often a replacement for clapboard long ago, and some are still carrying their original courses.",
+  "A shingle wall repairs in small pieces. A weathered shingle can be pulled and replaced with a single new one, tucked under the course above and nailed where the next course will hide the nails. The new one will be lighter than its neighbors for a season or two, then it grays in.",
+  "The town gets 47 inches of precipitation a year, so the backs of the shingles need a way to dry. That is the reason for a rainscreen or breathable underlayment behind new work."
+ ],
+ "materialHeading": "Fasteners, exposure and finish",
+ "material": [
+  "Joints are offset at least an inch and a half from the course below, with two stainless or hot-dipped nails per shingle, since plain steel rusts and stains the wood. The first course stays clear of grade so splash and snow do not wick into the butts. Red or white cedar can go on natural or pre-finished, and either weathers from honey to silver-gray. Pre-finished shingles keep their color longer, while natural cedar costs less to start and takes a stain later if the owner wants one. We lay out each wall in courses before the first shingle goes up, so the lines run level across windows and corners."
+ ],
+ "permitHeading": "Permit and old houses",
+ "permit": "Groton's Building Department is in Town Hall on Main Street, and permits are filed through the town's online portal. Groton has local historic districts, and visible changes to an exterior inside one can need the commission's certificate before work starts, so we ask first on any house near the center.",
+ "nearbyHeading": "Cedar work you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The cedar job we have photographed is 24 miles east in Reading: hand-coursed shingles on a gambrel-roofed addition, with new white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can one damaged shingle be replaced?",
+   "a": "Yes. It is pulled and a new one slid in, and it blends in as it weathers."
+  },
+  {
+   "q": "Will cedar rot in this climate?",
+   "a": "Not when the backs can dry and the first course is kept off the ground."
+  },
+  {
+   "q": "Do I have to stain it?",
+   "a": "No. Left alone it turns silver-gray."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); NOAA RCC-ACIS 1991-2020; our project records.",
+ "service": "cedar-shingle-siding",
+ "city": "groton"
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "acton",
+ "meta": "Vinyl siding in Acton, MA: insulated or standard panels for houses heated by oil, gas and electricity, hung to move with the weather. HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Acton houses, insulated or standard, over drainable housewrap with every seam taped. The panel is chosen by how the wall is heated and insulated, and the written estimate costs nothing.",
+ "housesHeading": "Heating fuel decides how much a foam-backed panel is worth",
+ "houses": [
+  "Acton's heating mix is unusually varied. According to the Census, 52% of occupied homes burn gas, 24% oil, 19% use electric heat and 4% use bottled gas. Whichever fuel a house burns, the wall behind the vinyl sets how much of that heat stays inside, and a wall that leaks costs the same per hour whether the bill comes from National Grid, Eversource or an oil truck.",
+  "The typical Acton house dates from 1974, and 19% of the town's homes went up in the 1970s. A wall from that decade usually has modest insulation by present standards, so a panel with a foam backer is a real upgrade there. The foam also stiffens each panel, which helps it lie flat across a long wall and shrug off a thrown ball or a swinging ladder.",
+  "Vinyl is hung, not nailed tight. Each panel sits on slotted holes so it can slide as the temperature swings, and a nail driven hard against the flange makes the panel buckle on the first warm afternoon. We leave the fastener loose by a hair and let the panel float."
+ ],
+ "materialHeading": "Insulated or standard for an Acton wall",
+ "material": [
+  "Choose insulated panel on a 1970s wall with thin cavities, and on any house whose owners are paying to heat with oil or electricity. Standard panel in a heavier gauge is a sound choice on a wall already insulated well, such as the 2000s houses, which make up 10% of the town. The color, the profile and the trim package are picked from samples held up against the house, in daylight."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Acton's building department decides whether a permit applies, and we file the application as the contractor with our HIC registration on it. Residential work over $1,000 also needs a written contract, and ours names the material, the start and completion dates and the payment schedule.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not photographed a vinyl job in Acton. The closest we have pictures of is in Hudson, 9 miles southwest: olive-green vinyl on a gambrel-roof house. It shows the product and the finish, not Acton's streets."
+ },
+ "faqs": [
+  {
+   "q": "Is insulated vinyl worth it on an older Acton house?",
+   "a": "Usually on a wall with little insulation, because the foam backer adds some warmth and a stiffer panel. It matters less on a wall that was insulated well when built."
+  },
+  {
+   "q": "Why does new vinyl look slightly loose?",
+   "a": "It is meant to. The panel has to slide with the temperature, so the nails are set a little proud of the flange rather than driven tight."
+  },
+  {
+   "q": "Can vinyl go over the old siding?",
+   "a": "We tear off and start from the sheathing, so the wrap and flashing can be checked. The tear-off is explained on our siding replacement page."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25040); M.G.L. c. 142A; our project records."
+}

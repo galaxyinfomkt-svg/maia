@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "weston",
+ "meta": "Fiber-cement siding in Weston, MA: HardiePlank clearances, joints and paint on high-value houses. Free written estimate from a registered contractor.",
+ "answer": "Maia Construction installs fiber-cement lap siding in Weston, with the boards kept clear of roofs, decks and grade and a flashed gap behind every butt joint. It reads as painted wood and does not rot. The estimate is written and free.",
+ "housesHeading": "Why Weston owners ask for a board that holds paint",
+ "houses": [
+  "The median home value in Weston is $1,694,400 according to the Census. At that level a house is judged by its finish, and owners tend to want a wall that looks like painted wood without the repainting. Fiber cement answers that, and it is also the material that shows poor workmanship most plainly.",
+  "The reason is the board itself. It is flat, hard and unforgiving, so any dip in the wall shows as a shadow line when the sun is low. Before the first board goes up we check the wall for plane, and where studs or sheathing are out we shim or plane them true, not hope the board will pull in.",
+  "Weston gets about 48 inches of precipitation a year, and the board's edges are where that water does damage. Every cut edge is sealed, the lower edge sits above roofs and decks by the clearance the maker specifies, and the bottom course stays off the ground. Where two boards meet end to end, flashing sits behind the joint."
+ ],
+ "materialHeading": "Primed or factory finished",
+ "material": [
+  "James Hardie's HardiePlank comes primed for field painting or with a factory finish in the ColorPlus line. A factory finish is baked on in controlled conditions and means no painting scaffold on a tall house. Field painting gives any color at all, and it lets the cut edges be sealed and painted in the same pass. The manufacturer's warranty depends on the boards being installed to specification, which is why we follow the nailing and gap rules exactly."
+ ],
+ "permitHeading": "Permit and dust control",
+ "permit": "Plan on a building permit for a new wall of fiber cement; the town's building department decides, and we file it. Boards are cut outdoors with dust control, since the dust is silica. On a house built before 1978 the paint under the old siding falls under federal lead-safe rules, so ask in writing how it will be dealt with.",
+ "nearbyHeading": "Fiber cement we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "We have not yet photographed a Weston job. In Marlborough, 13 miles west, we put HardiePlank on a new carriage house. It shows the board on a simple outbuilding, not on a large house with many corners."
+ },
+ "faqs": [
+  {"q": "Is fiber cement heavier than vinyl?", "a": "Yes, a good deal heavier, so two people carry each board and the wall framing is checked before we hang it."},
+  {"q": "Will it need repainting?", "a": "Painted fiber cement lasts, though paint on any exterior eventually fades or chalks. A factory finish and a good field coat both extend the interval."},
+  {"q": "Can it go on top of the existing siding?", "a": "Rarely. The wall has to be flat and the boards need sheathing to nail into, so we generally strip to the sheathing first."}
+ ],
+ "sources": "US Census ACS 2020-24 (median home value); NOAA RCC-ACIS 1991-2020 normals; James Hardie installation requirements as practiced on our Marlborough job; EPA RRP rule."
+}

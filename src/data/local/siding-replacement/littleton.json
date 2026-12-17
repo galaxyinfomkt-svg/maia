@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "littleton",
+ "meta": "Siding replacement in Littleton, MA: full tear-off, what lies under old siding, sheathing repair and lead-safe questions. Free written estimate.",
+ "answer": "Maia Construction replaces whole-house siding in Littleton by taking every layer down to the sheathing, repairing what is behind it and wrapping the wall again before new siding goes up. Hidden damage is priced at a rate agreed in the written scope.",
+ "housesHeading": "Layers, and what hides under them",
+ "houses": [
+  "Littleton has an older core. The Census puts 16% of its homes before 1940 and 39% before 1960, and houses of that age are the ones most likely to carry two layers: original wood, then a later cover of vinyl, aluminum or cement shingles. The tear-off is when we learn which.",
+  "Down to the sheathing is the only honest way to judge a wall. Sills, band joists and the boards beneath window corners are checked, and any soft wood is photographed and repaired at the rate written into the contract. Covering old siding with new is rarely worth recommending, because it buries the rot and leaves the wall no flatter.",
+  "A replacement is the right call when vinyl has gone brittle, aluminum is dented and chalking, or painted wood no longer holds paint. It is the wrong call when a few panels are damaged, which is a repair job and a different conversation."
+ ],
+ "materialHeading": "Choosing the new skin",
+ "material": [
+  "Replacement is where the material is chosen, because the wall is open. Vinyl, fiber cement, wood clapboard and cedar shingle all go over the same prepared sheathing and the same drainable wrap. We write one scope with the product specified, the trim included and the hidden-damage rate stated, so the quote can be compared line by line with another contractor's."
+ ],
+ "permitHeading": "Permit, lead and asbestos",
+ "permit": "Permit applications in Littleton go to the Building Department, Room B100 of Town Hall at 37 Shattuck Street, and the town accepts them online. A full replacement needs a building permit, and we file it. Houses built before 1978 fall under the federal lead-safe rules, so ask in writing how paint dust will be handled. Asbestos-cement shingles sometimes turn up under later siding on mid-century houses, and MassDEP regulates their removal and disposal.",
+ "nearbyHeading": "Replacement jobs we have photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "The nearest full replacement with photographs is in Framingham, 18 miles south: a Cape-style house re-clad in navy vinyl. It shows the finished result, not the tear-off."
+ },
+ "faqs": [
+  {
+   "q": "Do you take off the old siding every time?",
+   "a": "Yes. Every layer comes off, because the sheathing underneath cannot be judged from outside."
+  },
+  {
+   "q": "What if you find rot?",
+   "a": "We photograph it and repair it at the agreed rate in the contract, so nobody negotiates in the middle of the job."
+  },
+  {
+   "q": "Is it ever better to keep the old siding?",
+   "a": "If it is sound and only worn at a few spots, repair costs less and preserves the wall. We will say so."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; town of Littleton building department page; our project records."
+}

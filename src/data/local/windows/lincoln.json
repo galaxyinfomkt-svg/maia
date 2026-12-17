@@ -1,0 +1,41 @@
+{
+ "meta": "Window replacement in Lincoln, MA: insert or full-frame by opening, glass by compass side, and the 2026 Mass Save terms. Free estimate, HIC #204634.",
+ "answer": "At Lincoln houses Maia Construction swaps windows one opening at a time, each measured at three points, set on a sill pan and priced in writing. Glass is chosen by which way each wall faces.",
+ "housesHeading": "Energy code and the age of the glass",
+ "houses": [
+  "The state's DOER list shows Lincoln adopting the stretch energy code in 2011, with the specialized code added in 2024. Ask the building department which requirements govern your windows before you pick a unit.",
+  "According to the Census, 8% of the town's homes date to the 1990s and 11% to the 2000s. Double-pane units from those years fog once the seal fails, and a fogged unit points to new glass more than a new frame. On an older house, a sash that ran on rope and weights leaves empty pockets beside the frame, and we insulate them when the cords come out.",
+  "An insert window keeps the interior trim while the frame and sill are sound. A soft sill, or a frame that has gone out of square, calls for full-frame replacement. Work moves room by room, so the house is never open on several sides at once."
+ ],
+ "materialHeading": "Glass, heating fuel and brands",
+ "material": [
+  "Of Lincoln's 2693 occupied homes, the Census counts gas heat in 44%, electric in 27% and oil in 24%. Where heat is electric, every lost degree costs more to replace, so the coating on the glass matters more there. We choose it by compass direction, side by side, never one glass for the whole house. Our job photos show Marvin and Pella units, and a bedroom window is checked for an opening big enough to climb through."
+ ],
+ "permitHeading": "Rebates, utilities and lead",
+ "permit": "Eversource supplies Lincoln's electricity and National Grid its gas, and both utilities back Mass Save. Its 2026 listing pays $75 per window, and only when single-pane windows are swapped for ENERGY STAR Most Efficient models after a Home Energy Assessment; the terms in force are on masssave.com. The federal credit covered work through December 31, 2025, so a 2026 install misses it. On a house built before 1978, removing painted sashes falls under federal lead-safe rules.",
+ "nearbyHeading": "Window work in our photos",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The Woburn ranch, 9 miles northeast of Lincoln, got replacement windows and a bay window as part of a full exterior."
+ },
+ "faqs": [
+  {
+   "q": "My double-pane windows are fogged. Do I need new frames?",
+   "a": "Not always. If the frame and sill are sound, an insert gives you new glass inside the old frame."
+  },
+  {
+   "q": "How is the glass picked for a south-facing wall?",
+   "a": "By how much sun and shade that side gets, so two walls of one house can get different coatings."
+  },
+  {
+   "q": "Is there a 2026 rebate for me?",
+   "a": "Only for single-pane replacements. The current terms are on masssave.com."
+  }
+ ],
+ "derived": {
+  "19": "8+11"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25040); Mass. DOER stretch code list; MassGIS utility layers; masssave.com and irs.gov; EPA RRP rule.",
+ "service": "windows",
+ "city": "lincoln"
+}

@@ -1,0 +1,38 @@
+{
+ "meta": "Clapboard siding in Groton, MA: wood, fiber cement or vinyl lap on Federal, Greek Revival and Victorian houses, and their trim. HIC #204634.",
+ "answer": "Maia Construction works on clapboard walls in Groton, whether the board is primed wood, fiber cement or vinyl lap. The corner boards and casings are repaired first. The estimate is written and free.",
+ "housesHeading": "The profile on Groton's period houses",
+ "houses": [
+  "Groton's state inventory lists 591 buildings, and 304 of them are dated to the 1800s. The styles recorded most often are Victorian Eclectic at 93, Federal at 83 and Greek Revival at 81. All three were built to carry a lap board, with deep corner boards, crisp casings and a water table at the base.",
+  "Clapboard is a profile, not a material. The same shadow line can be pine, cedar, fiber cement or vinyl, and the choice depends on the house. A Greek Revival front with wide pilasters asks for wood or a very good imitation. A rear ell can take something easier.",
+  "The exposure, meaning the amount of board showing, is matched to what is there, and the courses are laid out to meet window heads evenly. Old aluminum wrap hides rot, so the corner boards and casings are repaired before any board goes on."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Primed wood takes paint well and can be repaired in place, but it needs repainting. Fiber cement lap holds paint longer and keeps the look of wood. Vinyl clapboard costs the least upkeep and suits a house with no period details. Wood boards are back-primed before they go up."
+ ],
+ "permitHeading": "Historic districts and permits",
+ "permit": "Groton's Building Department is in Town Hall on Main Street, and permits are filed through the town's online portal. Groton has local historic districts, the three numbered Groton Historic Districts and the Groton Inn, where an exterior change visible from the street can need the commission's certificate first. A listing on the National Register alone does not restrict what an owner does with private money.",
+ "nearbyHeading": "Lap siding with trim",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our Woburn job, 23 miles southeast, is a ranch in vinyl with new trim and a curved PVC casing. It shows a vinyl lap with careful trim, not a period house."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep real wood clapboard?",
+   "a": "Yes, and it can be repaired board by board where the rot is limited."
+  },
+  {
+   "q": "Do you match the exposure of the old boards?",
+   "a": "Yes. The reveal is measured on the wall and kept."
+  },
+  {
+   "q": "What do I do about aluminum wrap on my trim?",
+   "a": "We open it. If the wood beneath is sound it stays; if it is soft it is rebuilt."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; our project records.",
+ "service": "clapboard-siding",
+ "city": "groton"
+}
