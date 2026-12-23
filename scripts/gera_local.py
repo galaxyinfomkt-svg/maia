@@ -9,11 +9,14 @@ the TypeScript build.
   python scripts/gera_local.py            # gates + write
   python scripts/gera_local.py --no-gate  # write only (never for publishing)
 """
-import glob, json, os, subprocess, sys
+import datetime, glob, hashlib, json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOCAL = os.path.join(ROOT, "src", "data", "local")
 OUT = os.path.join(ROOT, "src", "lib", "local-pages.generated.ts")
+# Sitemap <lastmod> of each authored page (read by src/app/sitemap.ts): the date its JSON last changed.
+# A page whose file is new or whose bytes changed gets today's date; the others keep theirs.
+REVISED = os.path.join(ROOT, "src", "data", "local-revised.json")
 GATE = "0.10"
 
 
@@ -27,6 +30,23 @@ def gate():
             print("GATE FAILED: %s. Nothing written." % cmd[0])
             sys.exit(1)
         print("gate ok: " + " ".join(cmd))
+
+
+def update_revised():
+    old = json.load(open(REVISED, encoding="utf-8")) if os.path.exists(REVISED) else {}
+    today = datetime.date.today().isoformat()
+    new, changed = {}, 0
+    for f in sorted(glob.glob(os.path.join(LOCAL, "*", "*.json"))):
+        key = os.path.basename(os.path.dirname(f)) + "/" + os.path.basename(f)[:-5]
+        sha = hashlib.sha1(open(f, "rb").read()).hexdigest()[:10]
+        prev = old.get(key)
+        if prev and prev.get("sha") == sha:
+            new[key] = prev
+        else:
+            new[key] = {"date": today, "sha": sha}
+            changed += 1
+    json.dump(new, open(REVISED, "w", encoding="utf-8", newline="\n"), indent=1, sort_keys=True)
+    print("lastmod: %d pages dated %s" % (changed, today))
 
 
 def s(v):
@@ -57,6 +77,7 @@ def main():
             "export const LOCAL_PAGES: Record<string, LocalPage> = {\n")
     open(OUT, "w", encoding="utf-8", newline="\n").write(head + "\n".join(rows) + "\n};\n")
     print("%d pages -> %s" % (len(rows), os.path.relpath(OUT, ROOT)))
+    update_revised()
 
 
 if __name__ == "__main__":

@@ -3,6 +3,7 @@ import { cities } from '@/lib/cities';
 import { services } from '@/lib/services';
 import { getAllPosts } from '@/lib/blog';
 import { detailedProjects } from '@/lib/projects';
+import localRevised from '@/data/local-revised.json';
 
 const BASE_URL = 'https://maiaconstruction.com';
 
@@ -30,6 +31,17 @@ const PRIMARY_CITIES = cities;
 const CONTENT_REVISED = new Date('2026-08-24');
 /** The city and city × service pages were rebuilt on this date. */
 const LOCAL_REVISED = new Date('2026-10-22');
+/**
+ * Service × city pages rewritten with their own text (src/data/local/) carry
+ * the date their file last changed, kept by scripts/gera_local.py. Before
+ * 22/12/2026 all of them still said 2026-10-22, so Google had no signal that
+ * 666 pages had new text.
+ */
+const AUTHORED = localRevised as Record<string, { date: string; sha: string }>;
+function serviceCityRevised(service: string, city: string): Date {
+  const hit = AUTHORED[`${service}/${city}`];
+  return hit ? new Date(hit.date) : LOCAL_REVISED;
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
@@ -63,7 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const city of PRIMARY_CITIES) {
       serviceCityPages.push({
         url: url(`services/${service.slug}/${city.slug}`),
-        lastModified: LOCAL_REVISED,
+        lastModified: serviceCityRevised(service.slug, city.slug),
         changeFrequency: 'monthly',
         priority: city.distance <= 20 ? 0.7 : 0.5,
       });
