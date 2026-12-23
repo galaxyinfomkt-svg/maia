@@ -56,7 +56,8 @@ export default function CTASection({
         </div>
         )}
 
-        <div className="flex flex-wrap justify-center gap-4">
+        {/* Call and contact links: the same on every page, so a nav, not page text. */}
+        <nav aria-label="Contact options" className="flex flex-wrap justify-center gap-4">
           <a
             href={PHONE_LINK}
             data-cta="cta_section"
@@ -78,7 +79,7 @@ export default function CTASection({
             </svg>
             {ESTIMATE_CTA}
           </Link>
-        </div>
+        </nav>
 
         {!compact && (
           <p className="mt-6 text-white/60 text-sm">No pressure, no obligation. A written quote and an honest answer.</p>

@@ -41,7 +41,9 @@ that apply to this service), nearbyHeading, nearby {{projectId, text}} (one job 
 whose "shows" includes this service; if none fits, pick the nearest and say plainly what it does and does not
 show, or set both to null), faqs (3 questions a homeowner in this town would ask about this service),
 sources, and "derived" when you add numbers together (e.g. {{"52": "19+18+15"}}).
-Body length: 350 to 500 words.
+Body length: 450 to 700 words (owner's order of 22/12: robust, detailed, professional; written as a
+specialist of the trade: materials, steps, the town's climate/soil/houses with a source, what to ask at the
+estimate, common mistakes; no filler, no robotic sentences).
 
 RULES THAT THE GATES ENFORCE
 1. Every number comes from the fact sheet or the two shared files. No prices, no number of days, no warranty

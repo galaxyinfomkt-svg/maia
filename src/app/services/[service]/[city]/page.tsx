@@ -125,7 +125,7 @@ export default async function ServiceCityPage({ params }: ServiceCityPageProps) 
             in {city.name}, MA
           </>
         }
-        subtitle={local.heroSubtitle}
+        subtitle={authored ? undefined : local.heroSubtitle}
         backgroundImage={heroPhotoFor(`${service.slug}/${city.slug}`)}
       />
 
@@ -151,17 +151,11 @@ export default async function ServiceCityPage({ params }: ServiceCityPageProps) 
               <div className="max-w-3xl mx-auto">
                 <p className="text-xl text-slate-900 leading-relaxed">{authored.answer}</p>
                 <p className="mt-5 text-sm text-gray-600 border-y border-slate-200 py-3">
-                  {route ? (
-                    <>
-                      From our shop in Charlton: {route.miles} road miles, about {route.minutes} minutes
-                    </>
-                  ) : (
-                    <>Our shop is in {city.name}, at 13 Stoneybrook Road</>
-                  )}
+                  {route ? <>{route.miles} mi by road · {route.minutes} min</> : <>13 Stoneybrook Road</>}
                   {' · '}
                   {city.county} County{' · '}
                   <Link href={`/cities/${city.slug}`} className="font-semibold text-amber-700 hover:underline">
-                    More about {city.name}
+                    {city.name} town page
                   </Link>
                 </p>
 
@@ -204,7 +198,7 @@ export default async function ServiceCityPage({ params }: ServiceCityPageProps) 
                     <p className="mt-4 text-lg text-gray-700 leading-relaxed">{authored.nearby.text}</p>
                     {authoredJob.slug && (
                       <Link href={`/projects/${authoredJob.slug}`} className="mt-5 inline-flex font-semibold text-amber-700 hover:underline">
-                        See the photos of this job →
+                        {authoredJob.title} photos →
                       </Link>
                     )}
                   </div>

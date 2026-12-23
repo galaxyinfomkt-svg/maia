@@ -3,7 +3,7 @@
 
 A page passes only if:
   - it has every field, 3-5 "houses" paragraphs, exactly 3 questions;
-  - the body is 350-500 words and the meta description is <= 155 characters;
+  - the body is 350-700 words (new pages aim for 450-700) and the meta description is <= 155 characters;
   - every NUMBER in it exists in that town's fact sheet (src/data/facts/<town>.json),
     in the short universal list below, or is declared in "derived" as a sum of
     numbers that are themselves allowed (e.g. {"52": "19+18+15"});
@@ -24,7 +24,7 @@ LOCAL = os.path.join(ROOT, "src", "data", "local")
 FACTS = os.path.join(ROOT, "src", "data", "facts")
 SERVICES = ["siding", "fiber-cement-siding", "cedar-shingle-siding", "clapboard-siding", "siding-replacement",
             "siding-repair", "exterior-trim", "windows", "doors"]
-MIN_WORDS, MAX_WORDS, MAX_META = 350, 500, 155
+MIN_WORDS, MAX_WORDS, MAX_META = 350, 700, 155  # new pages: 450-700 (order of 22/12)
 
 # Numbers any page may use: the lead-rule year, our registration and phone, the
 # shop's street number, the c.142A contract threshold, the Mass Save amount, the

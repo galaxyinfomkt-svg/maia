@@ -204,7 +204,7 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
 
       {/* Other projects */}
       {others.length > 0 && (
-        <section className="py-16 bg-gray-50">
+        <nav aria-label="More projects" className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-bold text-slate-900 mb-8">More projects</h2>
             <div className="grid md:grid-cols-3 gap-6">
@@ -241,7 +241,7 @@ export default function ProjectDetailPage({ params }: { params: { slug: string }
               </Link>
             </div>
           </div>
-        </section>
+        </nav>
       )}
 
       <EstimateBlock
