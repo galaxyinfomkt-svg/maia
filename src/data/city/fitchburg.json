@@ -1,0 +1,56 @@
+{
+  "meta": "Fitchburg siding, trim, windows and doors on triple-deckers, two-families and Queen Anne houses: 60 psf snow load, Monument Park district, Unitil service.",
+  "intro": "Maia Construction is a siding contractor serving Fitchburg from our shop in Charlton, 41 road miles south. Much of the city's housing is multi-family and older than 1940, so our Fitchburg work is mostly re-siding and trim repair on tall wood buildings with porches, plus window and door replacement unit by unit.",
+  "sections": [
+    {
+      "heading": "Three-deckers, porches and the city's older blocks",
+      "paragraphs": [
+        "Fitchburg has 17744 homes with a median build year of 1950, and 43 percent predate 1940. Only 42 percent are single-family. The rest are stacked: 2314 homes in two-unit buildings, 3205 in buildings of three or four units and 3534 in buildings of five or more. Just over half, 54 percent, are owner-occupied, so many of our Fitchburg estimates go to owners who also rent out floors.",
+        "On a three- or four-unit wood building the exterior problems pile up vertically. Rear porches and their roofs leak into the wall below. Clapboard on the third floor goes unpainted longest because it needs staging to reach. Many of these buildings were wrapped in asbestos-cement shingle, aluminium or vinyl decades ago, and the original wood under them may be anywhere from sound to gone. We open the wall at a porch connection and at a window sill before writing a scope."
+      ]
+    },
+    {
+      "heading": "Queen Anne and Greek Revival: what the inventory shows",
+      "paragraphs": [
+        "Massachusetts has 836 Fitchburg properties on its historic inventory, 493 of them dated to the 1800s and the oldest to 1725. Queen Anne tops the list with 113 entries, almost tied with Greek Revival at 109, followed by Colonial Revival with 75 and Italianate with 64.",
+        "Monument Park is both a local historic district and a National Register district, and the Academy Street, Crocker Field and Moran Square areas are on the Register as well. In the local district, visible exterior changes go to the historic commission. Elsewhere the decision is the owner's, and on a Queen Anne that decision should keep the turned porch posts, the patterned gable shingles and the deep window casings, even if the walls get new cladding."
+      ]
+    },
+    {
+      "heading": "Snow load and upland weather",
+      "paragraphs": [
+        "Fitchburg carries a ground snow load of 60 psf in the state building code and a design wind speed of 115 mph. The center sits around 452 feet, 46 miles from the coast. NOAA's 1991-2020 normals show about 140 frost nights a year, 35 days below freezing all day and 46 inches of precipitation.",
+        "Heavy snow matters on these buildings because of the porch roofs. Where a porch roof meets the main wall, the step flashing and the siding above it take the meltwater from every storm. Rebuilding that joint is often the first item on a Fitchburg scope."
+      ]
+    },
+    {
+      "heading": "Utilities, vents and the permit",
+      "paragraphs": [
+        "Unitil supplies both electricity and gas here, and half the occupied homes heat with gas. A multi-unit building can have several meters on one wall and a direct-vent terminal for each unit, and every one has to be blocked, flashed and kept at its required clearance from windows and doors when the wall is re-sided.",
+        "The city's building office issues the building permit, and we file it. Fitchburg adopted the stretch energy code in January 2017, so replacement windows must meet its efficiency values."
+      ]
+    },
+    {
+      "heading": "From Charlton, and the work we have photographed",
+      "paragraphs": [
+        "The drive is 41 road miles, about 57 minutes without traffic, on I-190, I-290 and Route 20. We also work in Lunenburg, Leominster, Shirley, Princeton, Sterling and Ayer. Our nearest photographed jobs are in Hudson, 18 miles southeast, where a gambrel-roof home got full olive-green vinyl siding, and Worcester, 22 miles south, where a Dutch Colonial's worn cedar shingles were replaced with blue-grey vinyl and the front porch rebuilt."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you replace windows in one unit of a three-family?",
+      "a": "Yes. Window replacement works unit by unit. We match the new units to the existing ones on that facade, or set a pattern the owner can follow on the other floors later."
+    },
+    {
+      "q": "Is vinyl or fiber cement better on a Fitchburg multi-family?",
+      "a": "Vinyl weighs less and needs no paint, which matters on the upper floors. Fiber cement holds a painted look and resists impact at ground level. One option is fiber cement on the first floor and vinyl above, with a trim band between."
+    },
+    {
+      "q": "What if there is asbestos-cement shingle on the building?",
+      "a": "It is identified first, and how it is handled is settled before the scope is signed. We will not tear it off without that plan in place."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code list; MassGIS utility layers",
+  "derived": {}
+}

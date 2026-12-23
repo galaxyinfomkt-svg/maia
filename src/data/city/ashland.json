@@ -1,0 +1,57 @@
+{
+  "meta": "Siding, trim, window and door work on Ashland, MA homes: 1980s vinyl at the end of its life, village clapboard, and what 138 frost nights do to an eave.",
+  "intro": "Maia Construction is a siding contractor working in Ashland, MA, out of a shop in Charlton 33 road miles to the west. Most Ashland houses went up after 1980, so the common job is replacing a first round of vinyl and builder windows, while the older village houses near the center need their clapboard and trim handled one board at a time.",
+  "sections": [
+    {
+      "heading": "Three generations of houses on one Ashland street",
+      "paragraphs": [
+        "The Census puts 8094 homes in Ashland, with a typical year built of 1984. The 1980s alone account for 20% of the stock, and the 1990s, 2000s and 2010s add another 13%, 15% and 9%. Put together, 58% of the town was built from 1980 on. Those subdivisions were sided with early vinyl, aluminum or pre-primed wood lap, and they got builder windows whose glass seals are now old enough to fog.",
+        "Behind them sits an older layer. About 13% of homes predate 1940 and another 13% come from the 1950s. The pre-war houses tend to carry wood clapboard under several coats of paint, sometimes under a later layer of asbestos-cement or aluminum. The 1950s ranches and Capes usually have a lower roof edge, shallow eaves and small windows that were enlarged or replaced at least once.",
+        "Not every address is a single house. The count shows 4500 detached homes, 1204 attached ones and 1331 units in buildings of five or more, so a share of Ashland exterior work is decided by a condominium board rather than one owner."
+      ]
+    },
+    {
+      "heading": "Eleven buildings the state calls altered beyond recognition",
+      "paragraphs": [
+        "MACRIS, the Massachusetts Historical Commission inventory, lists 220 Ashland buildings, the oldest dated 1740. Colonial Revival leads the styles at 34, then Greek Revival at 25 and Victorian Eclectic at 21. One entry stands out: 11 buildings are filed as altered beyond recognition, which on most New England houses means a past re-siding stripped the corner boards, window caps and cornice returns that told you what the house was.",
+        "That is the mistake to avoid on the next round. Before old siding comes off a village house, we photograph the trim and look for the original profiles under the layers, so the new wall can put them back instead of losing more. Ashland has no local historic district in the state list, so the choice of material stays with the owner."
+      ]
+    },
+    {
+      "heading": "Where an Ashland exterior gives out first",
+      "paragraphs": [
+        "NOAA averages for the town center show 138 nights a year at or below freezing, 25 days that never get above it and 48 inches of precipitation. The code sets a ground snow load of 40 psf and a design wind of 119 mph. In practice the damage starts at the eave, where meltwater refreezes, and at the bottom course of siding next to a driveway that gets plowed into it all winter.",
+        "On the newer houses, the window is usually the weak point before the wall: failed seals, a sill with no pan flashing, and trim nailed straight over the housewrap. Two thirds of homes heat with gas, so most walls also carry a direct-vent termination whose clearances have to be kept when the siding around it changes."
+      ]
+    },
+    {
+      "heading": "Matching the job to the house",
+      "paragraphs": [
+        "A 1990s Colonial with tired vinyl is a siding replacement, usually with new windows done in the same visit so the flashing ties together. A 1950s Cape that only shows rot at the fascia and one corner is a trim and siding repair, not a whole house. The Greek Revival and Second Empire houses near the center are clapboard and exterior trim work first, with cedar shingle or fiber cement where the owner wants less painting.",
+        "Ashland moved to the stretch energy code in January 2013 and to the specialized code in January 2025. Those mainly change new homes and large additions; replacement windows still have to meet the window performance the code requires."
+      ]
+    },
+    {
+      "heading": "Coming over from Charlton",
+      "paragraphs": [
+        "The drive is about 50 minutes without traffic, on I-90 and Route 20. The same trip covers Framingham, Hopkinton, Southborough, Holliston, Sherborn and Natick. Two photographed jobs sit close by: a Cape in Framingham, 3 miles northeast, fully re-sided in navy-blue vinyl, and a split-level in Natick, 6 miles east, where the old siding came off and grey vinyl went on above the original brick base, with black shutters and white trim."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Ashland house is from the 1980s. Is it time to replace the siding or just the windows?",
+      "a": "Often both, but the order matters. If the windows are going within a few years, doing them with the siding lets the flashing and trim be built once. We open a section of wall at the estimate so the answer comes from what is under the siding."
+    },
+    {
+      "q": "Do I need a permit for siding in Ashland?",
+      "a": "Re-siding generally needs a building permit from the town's building office. We file it under our Massachusetts home improvement registration, HIC #204634."
+    },
+    {
+      "q": "Can you put the trim back on an older house that lost it?",
+      "a": "Yes. Corner boards, window caps, frieze boards and cornice returns can be rebuilt in wood or cellular PVC to a profile taken from the house or from a photo of a similar one nearby."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25024, B25040); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed. Table 301.2(2); Mass. DOER energy code adoption list",
+  "derived": {"58": "20+13+15+9+1"}
+}

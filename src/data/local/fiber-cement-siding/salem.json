@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "salem",
+ "meta": "Fiber-cement siding in Salem, MA: HardiePlank lap with roof and deck clearances sized for heavy snow, flashed butt joints and sealed cut ends.",
+ "answer": "Maia Construction installs fiber-cement siding on Salem homes, including James Hardie HardiePlank, primed or factory-finished. Boards are cut under dust control, gapped and flashed at every butt joint, and held clear of roofs, decks and grade, with a free written estimate.",
+ "housesHeading": "Snow, clearances and flat walls",
+ "houses": [
+  "The state building code gives Salem a ground snow load of 50 psf and a flat-roof figure of 30 psf. Snow banked against a wall is what fiber cement dislikes most. The board does not rot, but a cut edge sitting in wet snow or meltwater soaks up moisture, and the paint fails from the bottom up. That is why the gap above a roof, a deck and the soil is measured to the manufacturer's figure, with a kick-out flashing wherever a roof edge stops against the wall.",
+  "Fiber cement is heavy and rigid, and it reveals the wall behind it. On an old frame house the sheathing can be noticeably out of plane, and a board that looks straight in the yard will show every dip when low morning sun crosses it. The wall is checked with a long straightedge and shimmed or furred where needed before the first course goes on.",
+  "Newer houses are a small share in Salem: the Census dates 10% of homes to the 1980s and 7% to the 2000s. Those walls are usually flat plywood or OSB, the easy case for fiber cement. The older stock gains the most from the board's painted-wood look and needs the most preparation to get there."
+ ],
+ "materialHeading": "Primed or factory finish",
+ "material": [
+  "HardiePlank comes primed for painting on site or in the ColorPlus factory finish, which arrives painted and baked. Factory finish keeps its color longer and spares you a paint crew on the staging; primed board lets you pick any color and repaint on your own schedule. Cut ends are sealed either way. The manufacturer's warranty depends on installation to its instructions, so ask that clearances, joint flashing and nailing be written into the scope."
+ ],
+ "permitHeading": "Permit and dust",
+ "permit": "New siding in Salem is a permit job; we file it with Inspectional Services online under our HIC registration. Cutting fiber cement makes silica dust, so boards are cut outdoors with a dust-collecting saw or shears, away from open windows and the yard next door, which matters on the tight lots of the older neighborhoods.",
+ "nearbyHeading": "Fiber cement we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Fiber cement we have photographed went on a new carriage house in Marlborough, 36 miles west: HardiePlank lap on a fresh frame. It shows the board and its trim on a new wall, not the furring and straightening an old Salem house can need."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement too heavy for my old house?",
+   "a": "The walls carry it without trouble; the weight matters for handling and fastening. Each board is nailed into framing or solid sheathing at the spacing the manufacturer lists."
+  },
+  {
+   "q": "Can fiber cement go over the existing siding?",
+   "a": "It should not. The board needs a flat, solid base and proper wrap behind it, which means the old siding comes off first."
+  },
+  {
+   "q": "How often does it need painting?",
+   "a": "Factory-finished board holds color much longer than field paint. Primed board is painted after installation and repainted when the finish wears, like any painted wall."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); US Census ACS 2020-24 (B25034); James Hardie installation instructions; City of Salem Inspectional Services pages (read 2026-12-23 via search summary); our project records."
+}

@@ -1,0 +1,56 @@
+{
+  "meta": "Webster, MA siding contractor 10 road miles from our Charlton shop: two- and three-family houses, Greek Revival homes and 1960s capes. HIC #204634.",
+  "intro": "Maia Construction is a siding contractor next door to Webster, with the shop in Charlton about 21 minutes away on Route 31 and Route 197. In Webster we work on siding, trim, windows and doors for a housing stock that leans old and multi-family, so most estimates here cover more than one unit and more than one era of repairs.",
+  "sections": [
+    {
+      "heading": "Ten road miles from the shop",
+      "paragraphs": [
+        "Webster sits 7 miles southeast of Charlton in a straight line and 10 by road, a short drive by our standards. For an owner that means we can look at a problem wall quickly, come back to measure without a long trip, and return after a storm to check flashing.",
+        "Dudley, Oxford, Douglas, Sutton and Auburn are the other towns around Webster we serve. Our nearest photographed job is in Worcester, 15 miles north, where worn cedar shingles on a Dutch Colonial came off for blue-grey vinyl and the front porch was rebuilt."
+      ]
+    },
+    {
+      "heading": "A town of multi-family houses",
+      "paragraphs": [
+        "Of 8,229 homes in Webster, 38% are in buildings with two to four units. That is 2,529 homes in two-families, three-families and four-unit buildings, against 4,329 detached houses. Single-family homes are 53% of the total and owners occupy 60%.",
+        "Multi-family exteriors have a pattern. The front is usually in better shape than the back, where stacked porches, stair landings and laundry vents crowd the wall. Several generations of patching sit side by side: aluminum on one face, vinyl on another, original clapboard behind the porch roof. We quote each elevation so an owner can phase the work, and so tenants keep their entrances open. Replacement windows on these houses are measured unit by unit, because three floors of the same building rarely share sizes."
+      ]
+    },
+    {
+      "heading": "An older stock than the 1962 midpoint suggests",
+      "paragraphs": [
+        "The Census puts 30% of Webster homes before 1940 and 48% before 1960, with a typical year of 1962. MACRIS inventories 370 buildings, the oldest dated 1718; 237 are dated in the 1800s and 101 in the first half of the 1900s. Greek Revival dominates the recorded styles with 90 entries, more than twice the next style, Colonial Revival at 37.",
+        "A Greek Revival house usually turns its gable end to the street, with wide corner pilasters, a full frieze board and returns at the eaves. When those houses were re-sided in the past, the frieze and pilasters were often covered or cut back. Restoring them in PVC or primed wood is often part of the scope on these houses."
+      ]
+    },
+    {
+      "heading": "Higher ground, colder nights",
+      "paragraphs": [
+        "Webster is at about 457 feet and 51 miles from the coast. NOAA normals show 143 frost nights a year, 30 days that never climb above freezing and six nights at or below zero, with 48 inches of precipitation. The state code assigns a 50 psf ground snow load and a 119 mph design wind.",
+        "Oil heats 36% of homes and electricity 28%. On older multi-family houses that often means oil fill pipes beside newer electrical lines, all crossing the siding and all needing sealed blocks when the wall is redone."
+      ]
+    },
+    {
+      "heading": "Permit, code and the Main Street district",
+      "paragraphs": [
+        "Webster has been on the stretch energy code since January 2018, and the town's building office issues the permit for siding and window work, which we file as contractor. The Main Street Historic District and the municipal buildings are on the National Register. MACRIS lists no local historic district, so there is no commission review recorded for house exteriors."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you come look at my Webster house on short notice?",
+      "a": "Webster is 10 road miles from our shop, so a visit is easy to fit in. The estimate is free and written."
+    },
+    {
+      "q": "I own a three-family. Do all the walls have to be done at once?",
+      "a": "No. We price each elevation separately, and many owners start with the back, where the porches are."
+    },
+    {
+      "q": "The pilasters on my Greek Revival were covered in aluminum. Can they come back?",
+      "a": "Usually. We open the wrap, repair or remake the boards, and flash the top of the frieze so it stays dry."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024, B25040); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed. Table 301.2(2); Mass. DOER adoption list.",
+  "derived": {"2529": "1068+1461"}
+}

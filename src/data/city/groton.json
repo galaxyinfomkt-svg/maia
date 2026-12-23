@@ -1,0 +1,54 @@
+{
+  "meta": "Groton, MA exterior contractor: 1980s and 1990s colonials, old village houses in local districts, a 60 psf snow load and oil-heat vents. HIC #204634.",
+  "intro": "Maia Construction installs and repairs siding, trim, windows and doors on Groton houses, working from our shop in Charlton. Groton is younger than its village suggests: the typical home dates to 1988, and much of what we quote here is a 1990s colonial whose first factory finish has run its course.",
+  "sections": [
+    {
+      "heading": "Two kinds of Groton house",
+      "paragraphs": [
+        "The Census counts 3,818 homes in Groton. The 1990s alone account for 27% of them and the 1980s for another 17%, while only 36% predate 1980. Eight in ten are single-family and 89% are owner-occupied.",
+        "The other Groton is old. About 17% of homes were built before 1940, and the state's MACRIS inventory holds 591 buildings, the earliest dated 1660, with 66 dated before 1800 and 304 in the 1800s. Victorian Eclectic leads the recorded styles at 93, closely followed by Federal at 83 and Greek Revival at 81."
+      ]
+    },
+    {
+      "heading": "What a thirty-year-old colonial needs",
+      "paragraphs": [
+        "Houses from the late 1980s and 1990s were commonly built with OSB sheathing, housewrap and vinyl or pre-primed wood clapboard. The weak points we find are predictable: window head flashing that was never installed, OSB swollen under the corners of the window units, and pine or finger-jointed trim that has opened at every joint.",
+        "On these houses a full tear-off is often unnecessary. Replacing the failed trim in PVC, re-flashing the worst windows and repairing a few courses can carry the walls for years. When the siding itself is brittle or faded across every wall, replacement becomes the honest recommendation."
+      ]
+    },
+    {
+      "heading": "The village districts",
+      "paragraphs": [
+        "MACRIS records three numbered Groton Historic Districts plus the Groton Inn as local historic districts. Exterior changes visible from the street in a local district normally need the historic district commission's approval first. Federal and Greek Revival houses there depend on their corner boards, window casings and narrow clapboard exposure, and we draw those profiles before proposing any material. Where a commission prefers wood, we price painted clapboard or cedar shingles first and show fiber cement only as an alternative the members can accept or refuse."
+      ]
+    },
+    {
+      "heading": "Snow, cold and the oil tank",
+      "paragraphs": [
+        "Groton's ground snow load under the state code is 60 psf, among the heaviest we design for, with a 116 mph design wind. NOAA averages 144 frost nights, 31 days that stay below freezing and six nights at or below zero. At 332 feet and 35 miles from the coast, this is cold country by Massachusetts standards.",
+        "More than half of Groton homes, 53%, heat with oil and another 10% with bottled gas. That puts fill pipes, tank vents and direct-vent appliance terminations on many exterior walls. Each one needs a proper mounting block and clearances kept when new siding goes on, and we plan them at the estimate, along with any dryer or bath exhaust hoods that will need new flashed housings."
+      ]
+    },
+    {
+      "heading": "How we reach Groton",
+      "paragraphs": [
+        "The route is 48 road miles from Charlton, about 71 minutes clear, by Route 20, I-290 and I-190. Ayer, Shirley, Littleton, Westford, Harvard and Lunenburg are neighbouring towns we also serve. The nearest work in our photo record is an olive-green vinyl re-side on a gambrel in Hudson, 15 miles south, and HardiePlank fiber cement on a carriage house in Marlborough, 18 miles south. Groton adopted the stretch energy code in July 2019, and the town's building office issues the permit, which we file."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My 1990s house has trim rotting at every corner. Do I need new siding?",
+      "a": "Not necessarily. Many Groton houses of that age need trim and flashing work while the siding still has life. We show you which walls are which."
+    },
+    {
+      "q": "What happens to my oil fill pipe during a re-side?",
+      "a": "It stays in service. We fit a mounting block around it so the siding seals to it, and we keep the vent clearances the appliance requires."
+    },
+    {
+      "q": "Is my house in one of Groton's historic districts?",
+      "a": "We check the address against the district maps before quoting, and if it is inside, the commission review comes before ordering."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024, B25040); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed. Table 301.2(2); Mass. DOER adoption list."
+}

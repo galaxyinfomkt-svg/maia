@@ -1,0 +1,56 @@
+{
+  "meta": "Spencer siding, trim, windows and doors, 17 minutes from our Charlton shop: two- and three-families, Second Empire houses, heat pump lines on the wall.",
+  "intro": "Spencer is next door to our shop: Maia Construction drives 8 road miles from Charlton to reach the town center. We replace and repair siding, trim, windows and doors on Spencer houses, a stock that runs from nineteenth-century houses on Main Street to multi-families and 1970s ranches.",
+  "sections": [
+    {
+      "heading": "Eight miles up Route 31",
+      "paragraphs": [
+        "The drive takes about 17 minutes without traffic on Route 31 and Center Depot Road. Being that close changes how a Spencer job can run. A follow-up look at a trim detail, a check after the first heavy rain or a second visit to measure a door does not need to wait for a long trip to be worth making.",
+        "We also serve Leicester, Paxton, Auburn, Rutland and Holden, and Charlton itself. The nearest photographed job is in Worcester, 10 miles east, where worn cedar shingles on a Dutch Colonial were replaced with blue-grey vinyl siding and the front porch was rebuilt."
+      ]
+    },
+    {
+      "heading": "Multi-families and owners who rent",
+      "paragraphs": [
+        "Spencer has 5695 homes with a median build year of 1968. Twenty-nine percent predate 1940 and 17 percent came in the 1970s. Fifty-nine percent are single-family; 33 percent are in buildings of two to four units, with 792 homes in two-unit buildings and 640 in three- and four-unit buildings. Owners live in 63 percent of homes.",
+        "On a two- or three-family, exterior work is planned around tenants: which entry stays usable, where the dumpster sits, which windows are replaced on which day. We write that sequence into the scope. Rental units also tend to have mixed windows from different decades, and replacing them as one set is often what makes a building look cared for again."
+      ]
+    },
+    {
+      "heading": "Heat pumps, line sets and electric heat",
+      "paragraphs": [
+        "Twenty-nine percent of occupied homes in Spencer heat with electricity, more than heat with gas at 19 percent; oil is still the largest at 41. Where that electric heat is a heat pump, the outdoor unit brings a line set, a condensate line and a power whip down the outside of the house.",
+        "When a wall is re-sided, those lines are either run in a cover that sits on the new siding or pulled away and reset by the HVAC installer. We set mounting blocks for the line-set penetration and the disconnect box so they are flashed into the wall rather than surface-caulked."
+      ]
+    },
+    {
+      "heading": "Mansards, brackets and the National Register",
+      "paragraphs": [
+        "The state inventory lists 386 Spencer properties, the oldest dated 1742, and 17 of them Second Empire. On those houses the mansard roof is pierced by dormers whose cheeks, casings and cornices are wood and are the first thing to rot. Rebuilding dormer trim in wood or PVC to the original profile is exterior trim work and does not require re-roofing.",
+        "The East Main Street - Cherry Street and Spencer Town Center districts are on the National Register. The inventory shows no local district, but confirm with the town before planning visible changes in the center."
+      ]
+    },
+    {
+      "heading": "Weather at 864 feet",
+      "paragraphs": [
+        "Spencer sits high, around 864 feet and 53 miles from the coast. NOAA's 1991-2020 normals show about 141 frost nights a year and 38 days that never thaw, with 48 inches of precipitation. The building code sets a 50 psf ground snow load and a 117 mph design wind speed. Stretch energy code rules apply since July 2019, and the town's building office issues the permit, which we file."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you replace windows in a rented unit without moving the tenant out?",
+      "a": "Usually yes. Window replacement goes room by room, and each opening is closed before the crew leaves. We agree on access times with the owner in advance."
+    },
+    {
+      "q": "Will new siding interfere with my heat pump?",
+      "a": "It should not. The outdoor unit stays in place; the lines on the wall are reset or covered, and the penetrations are flashed. Clearance around the unit follows the manufacturer's instructions."
+    },
+    {
+      "q": "Which service fits a 1970s Spencer ranch?",
+      "a": "If its original siding is cracked or swollen, siding replacement. If the windows are aluminium or single-pane, windows first. Fascia and rake boards that peel every few years are an exterior trim job."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code list",
+  "derived": {}
+}

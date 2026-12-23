@@ -1,0 +1,55 @@
+{
+  "meta": "Hudson, MA siding contractor: our olive-green vinyl gambrel job in town, Queen Anne trim downtown, 1960s and 2000s homes, Hudson Light and Power.",
+  "intro": "Maia Construction has sided a house in Hudson, MA, and we keep coming back as a siding contractor for the town's mix of Victorian houses, 1960s ranches and newer subdivisions. The work is exterior only: siding, exterior trim, windows and doors, run from our shop in Charlton.",
+  "sections": [
+    {
+      "heading": "The gambrel we sided in Hudson",
+      "paragraphs": [
+        "Our photographed Hudson job is a full exterior siding installation on a gambrel-roof home, finished in olive-green vinyl. A gambrel is a demanding wall to side. The steep lower roof slope means the second-floor walls are short and broken up by dormers, the gable ends are tall and oddly shaped, and every change of angle needs its own trim and flashing. Doing those well is what makes a gambrel look tidy rather than patched.",
+        "Three miles south, in Marlborough, is our other close job: HardiePlank fiber-cement siding on a new carriage house. Between them they show the two directions most Hudson owners weigh, vinyl for low upkeep and fiber cement for a painted board look."
+      ]
+    },
+    {
+      "heading": "Three eras on one street",
+      "paragraphs": [
+        "Hudson has 8858 homes in the Census count, typical year built 1970. Its growth came in spurts. Some 23 percent of houses predate 1940, there was almost no building in the 1940s and 1950s, then a jump to 19 percent in the 1960s and steady building after, including 12 percent in the 2000s.",
+        "In practice a block can hold a Queen Anne house with wood clapboard and shingled gables, a 1960s ranch on its second round of vinyl, and a 2000s colonial whose builder-grade windows are already fogging. Each fails in a different place. The Victorian loses paint and trim; the ranch's siding is brittle and loose at the corners; the newer house usually has flashing shortcuts around its windows and doors."
+      ]
+    },
+    {
+      "heading": "Queen Anne houses and the Felton district",
+      "paragraphs": [
+        "Of the 386 Hudson buildings in the state MACRIS inventory, Queen Anne is the most recorded style with 48 entries, ahead of Victorian Eclectic and Italianate. Queen Anne walls change texture from floor to floor, clapboard below and fancy-cut shingles above, with turned porch posts and spindle work. Matching that on a repair is cedar work done by hand.",
+        "Hudson has one local historic district, the Silas Felton Historic District. Exterior changes inside a local district normally need the historic commission's sign-off before work."
+      ]
+    },
+    {
+      "heading": "Hudson Light and Power and other local details",
+      "paragraphs": [
+        "Electricity in Hudson comes from the Hudson Light and Power Department, a municipal utility. When new siding has to pass behind the meter, it is the department that unseals and resets it, so book that early.",
+        "Gas heats 62 percent of homes, which means many walls carry a sidewall vent for a furnace or water heater. Those vents need set clearances from windows and doors, so moving or enlarging an opening near one takes a check first. The town adopted the stretch energy code in July 2019. Permits come from the town's building office."
+      ]
+    },
+    {
+      "heading": "Coming from Charlton",
+      "paragraphs": [
+        "We drive 31 road miles, about 45 minutes, by Route 20 and I-290. Marlborough, Berlin, Bolton, Stow, Clinton and Northborough are all close by and on our service list. The weather is inland: 137 frost nights and 48 inches of precipitation a year on NOAA averages.", "As a rough guide for Hudson: the Victorians call for clapboard, cedar shingle and exterior trim repair; the 1960s ranches are usually ready for full siding replacement; and the newer houses mostly need windows, doors or a targeted siding repair where a flashing detail was skipped."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I see the Hudson gambrel before deciding on a color?",
+      "a": "The photos are on our projects page. Olive green is only one of many vinyl colors, and a color is easier to judge on a sample held against your own trim."
+    },
+    {
+      "q": "My 2000s colonial in Hudson has windows that fog between the panes. Repair or replace?",
+      "a": "A failed seal cannot really be repaired on site. If only a few units are fogged, those sashes or units can be replaced; if the frames leak too, full window replacement is the better fix."
+    },
+    {
+      "q": "Will you match the fancy-cut shingles on my Queen Anne gable?",
+      "a": "Yes, in cedar. We copy the cut and the exposure from the shingles that are still sound."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 5-year; MACRIS via MassGIS; Mass. DOER stretch code adoption list; NOAA RCC-ACIS 1991-2020; MassGIS utility layers; our project records"
+}

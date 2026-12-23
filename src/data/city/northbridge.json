@@ -1,0 +1,56 @@
+{
+  "meta": "Northbridge, MA siding contractor 19 miles from Charlton: Whitinsville mill housing, Linwood and Rockdale, oil-heated walls and Queen Anne trim.",
+  "intro": "Maia Construction is a siding contractor close to Northbridge, MA: our Charlton shop is 19 road miles away, about 36 minutes on back roads. Northbridge is a mill town, and much of its exterior work is on worker housing and Victorian houses built around the Whitinsville, Linwood and Rockdale mills.",
+  "sections": [
+    {
+      "heading": "Mill villages and their houses",
+      "paragraphs": [
+        "The state register lists four National Register districts in Northbridge: Whitinsville, Linwood, the Rockdale Common Housing District and the Blackstone Canal. Whitinsville - Downtown Crossroads is also a local historic district, which in Massachusetts normally brings exterior changes visible from the street before the historic district commission.",
+        "Mill housing tends to come in rows of near-identical double houses and multi-unit blocks, built with the same clapboard, the same window sizes and the same porch details. That is worth keeping in mind on a re-side: one house that changes its trim width or window pattern stands out on a street of matching buildings."
+      ]
+    },
+    {
+      "heading": "How old the walls are",
+      "paragraphs": [
+        "Of the 7173 homes in the Census count, 25% predate 1940, and the typical year built is 1973. MACRIS records 452 buildings, 204 of them dated to the 1800s and the oldest to 1775. Greek Revival tops the list with 76 entries, Queen Anne next with 58, and Stick Style appears 7 times.",
+        "Queen Anne and Stick Style houses carry far more exterior detail than the earlier styles: patterned shingles in the gables, flat boards dividing the wall into panels, turned porch posts and brackets. A Stick Style wall in particular is designed around those flat boards, so siding cannot simply run across them. We rebuild the boards first and fit the new siding between."
+      ]
+    },
+    {
+      "heading": "Two-families, oil and the wall",
+      "paragraphs": [
+        "Single-family homes are 56% of the stock and two- to four-family buildings 21%, with 706 two-unit and 507 three- and four-unit homes. Owner occupancy is 70%.",
+        "Oil heats 49% of homes, more than any other fuel, and gas 29%. An oil home has a fill pipe and a vent on an outside wall, and the boiler flue often runs up a chimney with flashing that meets the siding. We cut and flash around each, and if a power vent comes through the wall we keep its clearance from new or moved windows."
+      ]
+    },
+    {
+      "heading": "Climate and code",
+      "paragraphs": [
+        "NOAA averages for Northbridge show 137 frost nights, 29 days that never get above freezing and 49 inches of precipitation. The building code assigns a 40 psf ground snow load and a 119 mph design wind. Northbridge adopted the stretch energy code in January 2017; that matters most for new homes and additions, while replacement windows are held to the code's window performance.",
+        "The building office issues the permit, and we file it under HIC #204634."
+      ]
+    },
+    {
+      "heading": "Close to the shop",
+      "paragraphs": [
+        "We reach Northbridge on the Central Turnpike, Sutton Avenue and Oxford Road. Upton, Grafton, Uxbridge, Hopedale, Mendon and Millbury are on the same side of our map. The nearest photographed job is in Worcester, 11 miles northwest: a Dutch Colonial whose worn cedar shingles were replaced with blue-grey vinyl siding, with the front porch rebuilt at the same time.", "That job is a fair picture of the choice many Northbridge owners face. A mill-era house with tired shingles or clapboard can go to vinyl for low upkeep, to fiber cement for a painted look that holds color longer, or stay in cedar shingle or wood clapboard where the street and the district call for it. Windows and doors should be decided at the same estimate, since their trim sets the layout of the new wall."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We own one half of a mill-housing double. Can only our side be re-sided?",
+      "a": "Yes, though matching the other half's profile and reveal is what keeps the building looking like one house. We measure both sides before ordering."
+    },
+    {
+      "q": "Do I need commission approval in Whitinsville?",
+      "a": "If the house is inside the Whitinsville - Downtown Crossroads local district and the change is visible from the street, usually yes. Ask the commission before signing for materials."
+    },
+    {
+      "q": "Can you rebuild Queen Anne gable shingles?",
+      "a": "Yes. We cut fancy-butt cedar shingles to the existing pattern, or match it in a cellular PVC panel where the owner prefers less painting."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER adoption list",
+  "derived": {}
+}

@@ -1,0 +1,54 @@
+{
+  "meta": "Douglas, MA siding contractor 18 road miles from our Charlton shop: 1980s-2000s Colonials, Greek Revival village houses, oil and propane vents.",
+  "intro": "Maia Construction is a siding contractor for Douglas, MA, working from a shop in Charlton only 18 road miles away, on siding, exterior trim, windows and doors. Most Douglas houses are younger than the town's old center suggests, so the typical call is a 1980s or 1990s Colonial whose first round of vinyl, trim and builder windows is wearing out at about the same time.",
+  "sections": [
+    {
+      "heading": "Mostly built after 1980",
+      "paragraphs": [
+        "The Census gives Douglas 3,497 homes and a typical year built of 1986. The 1980s, 1990s and 2000s together account for 47 percent of them, with the 1990s alone at 19 percent. Older stock is smaller but real: 22 percent predate 1940. Nearly all of it is detached houses, 2,888 of the total, and 84 percent are owner-occupied.",
+        "Houses from those three decades share a pattern. They were usually sheathed in OSB or plywood, wrapped or not wrapped depending on the builder, clad in a first-generation vinyl and trimmed with aluminum coil over pine. Thirty-odd years on, the coil stock has lifted at the corners, the pine behind it has softened at the bottom of the casings, and the original double-hung windows have failed seals. That combination is what most Douglas estimates are about."
+      ]
+    },
+    {
+      "heading": "Old Douglas Center and Hayward Mill",
+      "paragraphs": [
+        "The state inventory lists 434 Douglas buildings, the earliest dated 1740, with 312 records from the 1800s. Greek Revival leads at 97, followed by Federal at 61 and Victorian Eclectic at 56. Two National Register districts are recorded: Old Douglas Center and the Hayward Mill Historic District. No local historic district appears in the sheet, so a house in those areas is not under a commission review for siding, though its period details are worth keeping.",
+        "On a Greek Revival house that means the wide flat corner pilasters, the frieze board under the eaves and the cornice returns on the gable end. Those pieces can be rebuilt in cellular PVC to the same dimensions when the wood is gone, and the clapboard reveal measured on site before the new wall goes up."
+      ]
+    },
+    {
+      "heading": "Oil, propane and what penetrates the wall",
+      "paragraphs": [
+        "Douglas has no gas utility in the sheet, and the heating mix shows it: 59 percent of homes burn oil, 18 percent bottled gas and 4 percent wood. Every one of those leaves something on the outside wall. An oil house has a fill pipe and a vent pipe, sometimes a sidewall-vented boiler. A propane house may have a direct-vent furnace or water heater terminal and a regulator line. Each penetration gets its own mounting block and flashing, and a vent terminal keeps its required distance from any new window or door we set nearby."
+      ]
+    },
+    {
+      "heading": "Higher ground and a colder wall",
+      "paragraphs": [
+        "Douglas sits at about 613 feet and some 45 miles from the coast. NOAA's 1991-2020 averages give it about 132 frost nights a year, 33 days that never get above freezing and 49 inches of precipitation. Ice dams on a 1990s Colonial often back water into the top course and the fascia, so we check the soffit and fascia boards whenever the siding is opened."
+      ]
+    },
+    {
+      "heading": "Short trips from Charlton",
+      "paragraphs": [
+        "From the Charlton shop the drive is about 34 minutes without traffic, by Oxford Road, I-395 and Route 16. That short distance makes it practical to come back for a punch-list item, or to look at a wall twice before deciding between repair and replacement. Uxbridge, Sutton, Webster, Oxford, Dudley and Northbridge are all within nine miles of Douglas. The nearest photographed job on our site is 15 miles north in Worcester, where worn cedar shingles on a Dutch Colonial came off for blue-grey vinyl and the front porch was rebuilt."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who issues the permit for siding or windows in Douglas?",
+      "a": "The town's building office issues it. We file the application as the contractor, under Massachusetts HIC #204634, and the permit card stays posted on the job."
+    },
+    {
+      "q": "My 1990s house has vinyl that is chalky but intact. Replace or repair?",
+      "a": "If the panels are still locked and the wall behind is dry, repair of the few damaged courses plus new trim may be enough. If the wrap is missing or the sheathing is soft at the bottom, full replacement is the honest answer. Opening one test spot settles it."
+    },
+    {
+      "q": "Which energy code applies to window work here?",
+      "a": "Douglas adopted the stretch energy code in July 2017. A replacement window has to carry an NFRC label that meets the code values, and we leave the label on until the inspection."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024, B25040); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; Mass. DOER adoption list; MassGIS utility layers",
+  "derived": {"47": "14+19+14"}
+}

@@ -1,0 +1,58 @@
+{
+  "meta": "Siding, trim, windows and doors on Arlington two-families and pre-war houses: seven local historic districts, Grove Street permits, near-coastal weather.",
+  "intro": "Maia Construction re-sides, re-trims and replaces windows and doors on Arlington houses, working out of our shop in Charlton. Most homes here are old wood houses and two-families, so an Arlington job usually starts with what is under the existing siding, and only then with the new product.",
+  "sections": [
+    {
+      "heading": "Arlington housing, decade by decade",
+      "paragraphs": [
+        "The Census counts 20746 homes in Arlington, and the median year built is 1945. Almost half, 47 percent, went up before 1940, and 86 percent before 1980. Only 38 percent are detached single-family houses. Another 33 percent sit in buildings of two to four units: 4957 homes in two-unit buildings and 1151 in buildings of three or four.",
+        "On the pre-war stock the original skin is wood, clapboard on the lower floors and often shingles above, with wide boards at the eaves. Between the 1940s and the 1970s many of those walls were covered with asbestos-cement shingle or aluminium, and a vinyl layer can sit on top of both. How many layers a wall carries decides whether it is stripped to the boards or only the outer layer comes off.",
+        "The postwar band is smaller: 12 percent of homes date from the 1950s and 10 percent from each of the 1960s and 1970s. On those Capes, ranches and garrisons the siding work is mostly about sheathing and the flashing at openings."
+      ]
+    },
+    {
+      "heading": "When a district commission reviews the outside",
+      "paragraphs": [
+        "Arlington has seven local historic districts, among them Avon Place, Broadway, Central Street, Pleasant Street and Russell Street, plus five National Register listings such as Arlington Center and Kensington Park. Inside a local district, exterior changes visible from a public way generally go before the historic district commission ahead of the building permit, and window type, trim and siding material are what it looks at.",
+        "The state inventory holds 1222 Arlington buildings, the oldest dated to 1637. Colonial Revival leads with 307 entries, then Queen Anne with 128 and Craftsman with 100. On those houses the trim carries the style: shingled Queen Anne gables, Craftsman brackets and rafter tails, Colonial Revival cornice returns. We measure and photograph those profiles before anything is pulled."
+      ]
+    },
+    {
+      "heading": "Eleven miles from the harbor",
+      "paragraphs": [
+        "The town centre sits 11 miles from the coast at about 70 feet, close enough that east winds push rain sideways into window heads and the tops of corner boards. The state building code sets a design wind speed of 119 mph here and a ground snow load of 40 psf.",
+        "NOAA normals for 1991-2020 give Arlington about 120 frost nights a year and 26 days that never climb above freezing, with 48 inches of precipitation. Water that gets behind a casing freezes and thaws all season, so at each opening we rebuild the flashing and drip caps instead of caulking over a gap."
+      ]
+    },
+    {
+      "heading": "Grove Street permits and the energy code",
+      "paragraphs": [
+        "Building permits come from the Town of Arlington Inspectional Services Department at 51 Grove Street and are applied for through the town's online portal. We file the application for the work we do.",
+        "Arlington adopted the stretch energy code in July 2011 and the specialized code in January 2024. On a re-siding or window job the new units still have to meet the energy values on the permit, so the window spec is fixed in the scope before anything is ordered."
+      ]
+    },
+    {
+      "heading": "Which service fits which Arlington house",
+      "paragraphs": [
+        "A two-family with sound clapboard under aluminium usually calls for stripping, wood repair, then paint or a new cladding of fiber cement or vinyl. A Craftsman with tired gable shingles is a cedar shingle and trim repair. A 1950s Cape with failing sash is a window job first, and its siding can wait a few seasons.",
+        "From Charlton the run is 51 road miles, about 74 minutes without traffic, by I-90 and Route 20, and the same trips cover Belmont, Medford, Somerville, Watertown, Winchester and Cambridge. Our closest photographed work is a Woburn ranch 4 miles north, with new vinyl siding, replacement windows, a bay window and curved PVC trim cut on site to fit a Palladian arch, and a Reading addition 8 miles north in hand-coursed western red cedar shingles with new white trim and corner boards."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do new windows in Arlington need historic commission approval?",
+      "a": "If the house is inside one of the seven local districts and the windows show from a street, plan on a commission review. A National Register listing alone does not add a review for a private owner. We check the address against the district maps before the estimate."
+    },
+    {
+      "q": "Can one owner of a two-family re-side only their half?",
+      "a": "It can be done, but the building reads as one wall. Both owners should agree on profile, color and trim first, because a siding change that stops at the unit line is hard to blend later."
+    },
+    {
+      "q": "Is the paint under the old siding a concern?",
+      "a": "On houses this age, treat it as lead paint until a test says otherwise. Disturbing it means containment and cleanup under state and federal lead rules, and that work is written into the scope."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code list; arlingtonma.gov/departments/inspectional-services",
+  "derived": {}
+}

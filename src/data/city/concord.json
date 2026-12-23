@@ -1,0 +1,54 @@
+{
+  "meta": "Concord siding contractor for district houses and postwar Colonials: clapboard, cedar, trim, windows and doors planned around ten local districts.",
+  "intro": "For a siding contractor in Concord, the first question is usually the district, not the material. Maia Construction, based in Charlton, handles siding, exterior trim, windows and doors on Concord houses, and with ten local historic districts and a large state inventory, much of the planning happens before any wall is opened.",
+  "sections": [
+    {
+      "heading": "Ten local districts and a deep state record",
+      "paragraphs": [
+        "MACRIS lists 1,725 buildings in Concord, 119 of them dated before 1800, and the oldest dated 1635. The local historic districts include Main Street, Church Street, American Mile, Hubbardville, Barrett Farm and North Bridge - Monument Square, among others. Colonial Revival is the most recorded style, with 412 entries, ahead of Italianate, Queen Anne and Greek Revival.",
+        "Inside a local district, siding, trim and window changes visible from a public way generally need approval, so a plan here starts with photographs, measured profiles and a sample of the existing clapboard reveal. On a Greek Revival or Italianate house that also means reproducing corner pilasters, frieze boards and window hoods at their original size instead of simplifying them."
+      ]
+    },
+    {
+      "heading": "What the specialized code means for an existing house",
+      "paragraphs": [
+        "Concord adopted the stretch energy code in January 2011, and the specialized code took effect in January 2024. Its heavier requirements aim at new homes and large additions. For re-siding or a window swap on an existing house, the part that reaches us is the energy rating of the replacement windows, which we confirm on the order before it goes in."
+      ]
+    },
+    {
+      "heading": "The postwar houses outside the districts",
+      "paragraphs": [
+        "Away from the old centers, most Concord homes belong to the second half of the twentieth century. The Census counts 15% from the 1960s, 14% from the 1970s and 12% from the 2000s, with the typical home dated 1969. Colonials and split-levels of the 1960s and 1970s in eastern Massachusetts were commonly sided in stained cedar or early vinyl, and their windows are usually the first thing an owner replaces.",
+        "With 4,792 detached homes against 1,290 in buildings of five or more units, the work here is mostly single-family. Owners of older houses should assume lead in the original paint; disturbed surfaces are contained and cleaned under state and federal renovation rules."
+      ]
+    },
+    {
+      "heading": "Fitting the service to a Concord house",
+      "paragraphs": [
+        "For a district house, the usual path is clapboard repair, cedar shingle work or restoration of exterior trim in wood or PVC, with window replacement only where the commission allows it. A postwar Colonial outside the districts is a fair candidate for fiber-cement or a full siding replacement, with new windows and doors in the same scope so the casings are built once."
+      ]
+    },
+    {
+      "heading": "Electric service, the drive and nearby work",
+      "paragraphs": [
+        "Electricity comes from the Concord Municipal Light Plant, so any temporary disconnect of a meter or service mast during re-siding is arranged with the town's own utility. Gas heats 53% of occupied homes and oil 27%, which puts a vent or fill pipe through many walls; each one gets a flashed mounting block when the siding is replaced.",
+        "The trip from Charlton is 45 road miles, about 70 minutes without traffic by I-290, Route 62 and Route 20, and we also serve Lincoln, Bedford, Acton, Carlisle, Maynard and Lexington. The closest exteriors we have photographed are a Woburn ranch, 10 miles east, with new vinyl siding, replacement windows, a bay window and curved PVC trim cut to fit a Palladian arch, and a gambrel-roofed addition in Reading, 13 miles east, sided in hand-coursed western red cedar shingles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need district approval to replace windows in Concord?",
+      "a": "If the house is inside one of the local historic districts and the windows can be seen from a public way, usually yes. We supply the window spec, muntin pattern and casing drawing the application asks for."
+    },
+    {
+      "q": "Cedar, clapboard or fiber-cement on an older Concord house?",
+      "a": "On a recorded house, the material that matches the original tends to get approved, which usually means wood clapboard or cedar shingles. Fiber-cement makes more sense on postwar houses outside the districts."
+    },
+    {
+      "q": "Who handles the building permit?",
+      "a": "We file it with the town's building office as the contractor, once any district approval is in hand, and it carries our HIC number, 204634."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; US Census ACS 2020-2024 (B25024, B25034, B25040); Mass. DOER energy code adoption list; MassGIS utility layers; our project records."
+}

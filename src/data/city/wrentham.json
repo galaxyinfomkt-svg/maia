@@ -1,0 +1,55 @@
+{
+  "meta": "Wrentham, MA siding, trim, window and door work: houses mostly from 1980 on, a 122 mph design wind, Greek Revival homes, a door job 4 miles north.",
+  "intro": "Maia Construction does siding, exterior trim, windows and doors in Wrentham, MA as a siding contractor based 45 road miles away in Charlton. More than half of Wrentham's homes were built from 1980 onward, so the usual project is a house of that era getting its first full exterior renewal, along with the door and window work that tends to come due at the same time.",
+  "sections": [
+    {
+      "heading": "Four decades of steady building",
+      "paragraphs": [
+        "The Census counts 4,636 homes in Wrentham with a typical year built of 1984. From the 1980s through the 2020s the town added 56 percent of its housing, in a fairly even spread: 16 percent in the 1980s, 14 in the 1990s, 10 in the 2000s and 12 in the 2010s. Another 16 percent predates 1940. Single-family homes make up 75 percent, and 82 percent are owner-occupied.",
+        "Because the building was spread out, a single street can hold three generations of builder practice. A 1980s Colonial may have cedar clapboard or early vinyl over plywood with felt paper. A 1990s house more likely has thin vinyl, housewrap and aluminum-wrapped trim. A 2010s house may already carry fiber cement and PVC trim. The estimate starts by identifying which one we are standing in front of, because the repair choices differ for each."
+      ]
+    },
+    {
+      "heading": "The design wind is higher here",
+      "paragraphs": [
+        "The state building code gives Wrentham a design wind speed of 122 mph, with a ground snow load of 40 psf. The town lies about 24 miles from the coast at roughly 247 feet. For siding, the wind figure governs the panel's rated wind load and the nail spacing, and on a tall gable facing open fields we read the product's installation sheet closely.",
+        "NOAA's 1991-2020 averages put Wrentham at about 133 frost nights a year, but only 23 days that stay below freezing all day, and 50 inches of precipitation. With that much rain and relatively few all-day freezes, walls here tend to fail from water getting in more than from cold."
+      ]
+    },
+    {
+      "heading": "Entry and patio doors",
+      "paragraphs": [
+        "The closest photographed job on our site is just four miles north in Norfolk: a sliding patio door replaced in a single day, and a fiberglass entry door with sidelights, each one set, insulated and finished with full casing. On houses of Wrentham's age, the original sliders and entry doors are often the first exterior parts to fail, with worn rollers, failed glass seals and rotted bottom jambs at the threshold. Replacing the door is the point at which the sill pan and the flashing under it get done properly, and that is where most leaks start."
+      ]
+    },
+    {
+      "heading": "Greek Revival houses and the state school",
+      "paragraphs": [
+        "The state inventory lists 335 Wrentham buildings, 42 of them dated before 1800. Greek Revival is recorded most, at 77, then Colonial Revival at 32, Federal at 28 and Craftsman at 25. The Wrentham State School is listed on the National Register, and no local historic district appears in our sheet. On the older Greek Revival houses, repairing the clapboard and the wide trim in kind usually beats replacing the whole wall."
+      ]
+    },
+    {
+      "heading": "Permit, code and the drive",
+      "paragraphs": [
+        "The town's building office issues the permit, and we file it as the contractor under HIC #204634. Wrentham adopted the stretch energy code in January 2022, which applies to replacement windows and doors. Forty-seven percent of homes heat with oil and 32 percent with gas, so expect vents and fill pipes to be blocked and flashed in the new wall.",
+        "From Charlton the drive is I-90, I-495 and Route 140, about 63 minutes. Foxborough, Franklin, Norfolk, Medway, Millis and Walpole are all within seven miles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I know if my patio door is leaking into the floor?",
+      "a": "Soft flooring or dark stains at the inside edge of the threshold, or a bottom jamb that feels spongy, are the usual signs. We check the subfloor when the old unit comes out and repair it before the new door goes in."
+    },
+    {
+      "q": "Does a 1990s Wrentham house need the whole wall opened?",
+      "a": "Not always. If the wrap is intact and the sheathing is dry, new siding and trim can go on after the old panels come off, without structural repair. A test opening near a window shows which case you have."
+    },
+    {
+      "q": "Can you match fiber cement on a newer house after storm damage?",
+      "a": "Usually, if the product line and color are still made. We bring a sample to compare against the wall in daylight before ordering."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024, B25040); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR Table 301.2(2); Mass. DOER adoption list",
+  "derived": {"56": "16+14+10+12+4"}
+}

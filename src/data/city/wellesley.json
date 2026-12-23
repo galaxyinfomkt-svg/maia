@@ -1,0 +1,54 @@
+{
+  "meta": "Wellesley, MA siding contractor: 493 Colonial Revival houses on record, Cottage Street district, wood windows and trim, municipal light plant.",
+  "intro": "Maia Construction is a siding contractor working in Wellesley, MA, on siding, exterior trim, windows and doors, 42 road miles east of its Charlton shop. Wellesley is largely a town of substantial Colonial Revival houses from the first half of the 1900s, and the work on them is mostly about keeping wood details right while fixing what water has done behind them.",
+  "sections": [
+    {
+      "heading": "Colonial Revival, over and over",
+      "paragraphs": [
+        "Of the 1,205 Wellesley buildings in the state inventory, 493 are recorded as Colonial Revival, roughly four in ten. Craftsman follows at 88, Queen Anne at 83, Victorian Eclectic at 76, English Revival at 62 and Greek Revival at 49. Most of the record, 634 entries, dates from the first half of the 1900s, and the oldest is from 1695.",
+        "A Wellesley Colonial Revival typically has painted wood clapboard or cedar shingle, a full trim package with fluted pilasters or wide corner boards, a pedimented or hooded entry, and multi-light wood windows, many still original. The first things to fail are predictable: the bottom of the entry columns and pilasters where they sit on the porch deck, window sills on the south and west walls, and the cornice return where a gutter has overflowed for years."
+      ]
+    },
+    {
+      "heading": "Older and mostly single-family",
+      "paragraphs": [
+        "The Census counts 9,400 homes, 82 percent single-family and 84 percent owner-occupied. The typical year built is 1955, 34 percent predate 1940, and 57 percent predate 1960. After a long quiet stretch, the 2010s added 10 percent of the stock.",
+        "That age profile means most re-siding here meets old wall cavities with little or no insulation and original board sheathing. When the old cladding comes off, it is the right moment to decide about wrap, a rainscreen gap behind wood siding and, where the owner wants it, rigid insulation outside the sheathing, with the trim built out to match."
+      ]
+    },
+    {
+      "heading": "Wood windows: keep, restore or replace",
+      "paragraphs": [
+        "Original wood sash on an early 1900s house often has sound old-growth frames and rotted sills or bottom rails. Where the frames are good, replacement sash or an insert window keeps the interior and exterior casing untouched. Where the frames are gone, a full-frame unit is the cleaner fix. We have photographed Marvin windows on our own jobs, and on a house like this the choice of a wood or clad-wood unit with simulated divided lites keeps the front of the house true to its period.",
+        "Wellesley adopted the stretch energy code in January 2012 and the specialized code in January 2024; the replacement window's NFRC label is what the inspector checks on site."
+      ]
+    },
+    {
+      "heading": "Cottage Street and the estate districts",
+      "paragraphs": [
+        "The inventory shows one local district, the Cottage Street Local Historic District, where exterior changes visible from the street go to the local commission first. National Register listings include the Hunnewell Estates Historic District, Elm Bank and Fuller Brook Park. Electricity comes from the Wellesley Municipal Light Plant, which handles any meter disconnect during a re-side, and 70 percent of homes heat with gas, so a regulator and meter on the wall is the norm."
+      ]
+    },
+    {
+      "heading": "Getting to Wellesley and work close by",
+      "paragraphs": [
+        "From Charlton the route is I-90, Route 20 and Route 135, about 59 minutes. Natick, Needham, Dover, Newton, Weston and Framingham are all within six miles. Only three miles southwest in Natick, a split-level had its siding torn off and replaced in grey vinyl over the original brick base, with black shutters and white trim. Six miles west in Framingham, a Cape was re-sided in navy-blue vinyl."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who issues a building permit for re-siding in Wellesley?",
+      "a": "The town's building office. We prepare and file the application as the contractor under HIC #204634, and inside the Cottage Street district the commission's approval comes first."
+    },
+    {
+      "q": "Can rotted columns and pilasters be rebuilt without changing the look?",
+      "a": "Yes. We take the profile from the existing piece, rebuild the base in rot-resistant material such as cellular PVC, and keep the original wood above wherever it is sound."
+    },
+    {
+      "q": "What does the weather do to Wellesley trim?",
+      "a": "NOAA's 1991-2020 averages give the town about 131 frost nights and 48 inches of precipitation a year. Paint on horizontal trim surfaces fails first, so sills and caps get sloped and flashed when we rebuild them."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024, B25040); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; Mass. DOER adoption list; MassGIS utility layers; job photo captions (projects.ts)"
+}

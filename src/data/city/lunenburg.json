@@ -1,0 +1,56 @@
+{
+  "meta": "Lunenburg siding, windows, doors and trim on 1950s ranches and Capes and 2010s houses: 60 psf snow load, wood and oil heat at the walls.",
+  "intro": "Maia Construction works on Lunenburg exteriors, siding, trim, windows and doors, from our shop in Charlton. Lunenburg housing splits into a mid-century core and a recent wave of new houses, and we approach the two very differently.",
+  "sections": [
+    {
+      "heading": "Two generations of Lunenburg houses",
+      "paragraphs": [
+        "The Census counts 4876 homes, with a median build year of 1972. The largest single decade is the 1950s at 18 percent, and the 1960s and 1970s add 11 and 12 percent. Then building picks up again: 11 percent of today's homes date from the 2000s and 14 percent from the 2010s. Seventy-eight percent are single-family houses and 81 percent are owner-occupied.",
+        "A 1950s ranch or Cape here was usually built with wood clapboard or shingles over board sheathing, and many have since been covered once, often in aluminium or early vinyl. The windows have typically been replaced already, sometimes with inserts set inside the old frames. A house from the 2010s has the opposite profile: vinyl or fiber cement over OSB, modern windows, and a builder's flashing job that is now being tested by its first decade of weather."
+      ]
+    },
+    {
+      "heading": "What goes first on a mid-century house",
+      "paragraphs": [
+        "On the older houses the weak points are the low ones. Sill plates and the bottom courses of siding sit close to grade and stay wet in spring. Window sills, usually flat or nearly so, hold water against the sash. Aluminium siding dents and chalks but rarely leaks by itself; the leaks come from the trim it was bent around.",
+        "Removing that aluminium usually shows the old wood underneath, and the repair decisions are made then. Sound clapboard can be kept under new siding over a rainscreen; rotten sections and sill ends are cut out and rebuilt first."
+      ]
+    },
+    {
+      "heading": "Wood stoves, oil lines and the wall",
+      "paragraphs": [
+        "Lunenburg heats with oil in 51 percent of occupied homes and with wood in 7 percent. A stovepipe or masonry chimney that passes a wall needs its required clearance to combustible siding and trim, and vinyl siding should not be run close to a flue, grill or dryer vent, because it softens with heat. We frame those areas in metal or masonry-safe trim before cladding.",
+        "Utilities here are Unitil for electricity and National Grid or Unitil for gas. Meters and service masts are blocked out and flashed the same way as the vents."
+      ]
+    },
+    {
+      "heading": "Sixty pounds of snow",
+      "paragraphs": [
+        "The state building code puts Lunenburg's ground snow load at 60 psf, with a design wind speed of 115 mph. The town center is around 570 feet and 42 miles inland, and NOAA's 1991-2020 normals show about 138 frost nights a year, 34 days with no thaw and 46 inches of precipitation.",
+        "Snow that piles against a wall keeps the bottom course wet for weeks. We keep siding a few inches off grade and off any lower roof, and we put a pan under every new door so a drift on the step cannot run into the framing."
+      ]
+    },
+    {
+      "heading": "Code, permit and the historic district",
+      "paragraphs": [
+        "Lunenburg took up the stretch energy code in July 2014, and replacement windows must meet its values. The town's building office issues the building permit, which we file. The state inventory records 133 Lunenburg properties, the oldest dated to 1724, led by Greek Revival with 23 and Federal with 12, and the Lunenburg Historic District is on the National Register. The inventory lists no local historic district."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How far is Lunenburg from your shop?",
+      "a": "It is 40 road miles from Charlton, about 59 minutes without traffic, by I-190, I-290 and Route 20. We also work in Fitchburg, Leominster, Shirley, Ayer, Groton and Harvard."
+    },
+    {
+      "q": "Have you done work close to Lunenburg?",
+      "a": "Our nearest photographed jobs are in Hudson, 16 miles southeast, a full exterior in olive-green vinyl on a gambrel-roof home, and in Marlborough, 19 miles southeast, HardiePlank fiber-cement siding on a new carriage house."
+    },
+    {
+      "q": "My 2010s house has a leak at one window. Is that a siding job?",
+      "a": "Often it is a flashing problem at that opening. We remove the siding and trim around the window, repair the flashing and any damaged sheathing, and put the same siding back or replace what cannot be reused."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code list; MassGIS utility layers",
+  "derived": {}
+}

@@ -1,0 +1,56 @@
+{
+  "meta": "Dover, MA siding and window work: owner-occupied single-family homes, a large 1960s generation, oil-heat wall vents and Colonial Revival trim.",
+  "intro": "Maia Construction handles siding, exterior trim, windows and doors for Dover homeowners, driving 44 road miles from our shop in Charlton. Dover is almost entirely owner-occupied single-family houses, and the biggest group of them was built in the 1960s, which shapes most of the exterior work we quote there.",
+  "sections": [
+    {
+      "heading": "Nearly every Dover home is a detached house",
+      "paragraphs": [
+        "Of Dover's 1,998 homes, 1,914 are detached single-family houses, 96% of the total, and 98% are lived in by their owners. There are no two-family buildings in the Census count and only 37 units in buildings of three or more. For an exterior contractor that is a straightforward picture: one owner, one decision maker, one house per job, often with long walls and multiple rooflines.",
+        "The decades tell the rest. The 1960s alone produced 27% of the housing stock, the median year built is 1970, and about 61% of homes predate 1980. Building picked up again in the 1980s (13%) and the 2010s (11%)."
+      ]
+    },
+    {
+      "heading": "What a 1960s Dover colonial usually needs",
+      "paragraphs": [
+        "Houses from that decade were typically sided in wood clapboard or cedar shingle over board or plywood sheathing, and many have since been painted many times or covered once. By now the common complaints are paint that will not hold on the south and west walls, soft trim at the eaves and garage door jambs, and original or first-replacement windows that fog or stick.",
+        "The choice is usually between a full siding replacement down to the sheathing, which lets us fix the flashing and add a proper weather barrier, and a repair-and-paint approach where the clapboards are still tight. We check moisture and nail condition in a few places before recommending either."
+      ]
+    },
+    {
+      "heading": "Oil heat and the things on the wall",
+      "paragraphs": [
+        "Dover leans heavily on heating oil: 71% of occupied homes use it, against 8% on utility gas. That matters outside because an oil system often means a fill pipe, a vent pipe, and sometimes a direct-vent boiler terminal on an exterior wall. Each one needs a mounting block and flashing when the wall is re-clad, and the clearances around a vent terminal have to stay as the manufacturer set them."
+      ]
+    },
+    {
+      "heading": "Older houses, Elm Bank and the Colonial Revival look",
+      "paragraphs": [
+        "The state inventory lists 160 Dover buildings, the oldest dated 1685. Colonial Revival is the most common recorded style (33), ahead of Greek Revival (17), Federal (14) and Colonial (12). Elm Bank and the Medfield State Hospital appear on the National Register list for the town, and Dover has no local historic district in the inventory.",
+        "Colonial Revival houses rely on symmetry: matching casings, a pedimented entry, even clapboard reveals. When we replace a front door or the trim around it on one of these, we mill or order the casing to match the existing profile so the entry stays balanced."
+      ]
+    },
+    {
+      "heading": "Climate, code and the trip",
+      "paragraphs": [
+        "Dover averages 132 frost nights and 48 inches of precipitation a year (NOAA, 1991-2020), and the state code puts design wind at 120 mph. The town has followed the stretch energy code since January 1, 2017, so window replacements are specified to current efficiency ratings and the permit comes from the town's building office.",
+        "The drive is about 65 minutes by I-90 and Route 20. We pair Dover visits with work in Needham, Medfield, Natick, Sherborn, Wellesley and Dedham. Our nearest photographed job is in Natick, 4 miles northwest: a full tear-off and new grey vinyl on a split-level over its original brick base, with black shutters and white trim."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is vinyl a reasonable choice for a large Dover colonial?",
+      "a": "It can be, especially on rear and side walls, but many owners here choose fiber cement or cedar for the street face. We price more than one material on the same written estimate so you can compare."
+    },
+    {
+      "q": "Can you replace just the windows on one elevation?",
+      "a": "Yes. Partial window replacement is common on 1960s houses where the weather side failed first. We match the grille pattern and exterior color to the windows that stay."
+    },
+    {
+      "q": "Who files the permit in Dover?",
+      "a": "We do, as the contractor, under our Massachusetts HIC registration #204634. The town's building office issues it."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 5-year; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER adoption list",
+  "derived": {"37": "10+27"}
+}

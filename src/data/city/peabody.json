@@ -1,0 +1,60 @@
+{
+  "meta": "Peabody, MA siding and windows 3 miles from the coast: Greek Revival and Italianate houses, two-families, 1960s ranches, permits via OpenGov.",
+  "intro": "Maia Construction takes on siding, trim, window and door work in Peabody, a 70-mile trip from our Charlton shop that we plan as full working days. Peabody lies 3 miles from the coast, and salt air changes the fasteners, the flashing metal and the way we detail a wall here.",
+  "sections": [
+    {
+      "heading": "Building three miles from the ocean",
+      "paragraphs": [
+        "Peabody is classed as coastal, at about 26 feet of elevation. Salt in the air shortens the life of plain steel nails and uncoated aluminum, so on exposed walls we specify stainless or hot-dipped fasteners and coated flashing. Wind-driven rain is the other coastal factor: the state code sets a 119 mph design wind, and a 50 psf ground snow load.",
+        "The sea also softens the winter. NOAA's 1991-2020 normals give Peabody 110 frost nights, with 26 days that stay below freezing and 48 inches of precipitation. Fewer hard freezes, more wet days: paint and caulk fail here from moisture more than from cold."
+      ]
+    },
+    {
+      "heading": "A mixed city of 23,081 homes",
+      "paragraphs": [
+        "The Census dates 22% of Peabody's housing to before 1940 and 40% to before 1960, with a typical year of 1966. The 1960s added 18% and the 2000s another 13%. Single-family homes are 51% of the total, 18% are in two- to four-unit buildings, and 6,526 homes are in larger buildings. Owners occupy 66%.",
+        "That spread gives us three common jobs: prewar two-families with clapboard under one or two later layers, 1960s ranches and splits on their second round of siding, and 2000s houses where trim and window flashing are the issue rather than the siding itself."
+      ]
+    },
+    {
+      "heading": "Greek Revival, Italianate and a few mansards",
+      "paragraphs": [
+        "MACRIS has 334 Peabody buildings on record, the earliest dated 1644 and 238 dated in the 1800s. Greek Revival leads with 67 entries, Italianate follows at 50, then Colonial Revival at 27, Federal at 23 and Second Empire at 15. The Peabody Civic Center and the Washington Street Historic District are on the National Register; MACRIS lists no local historic district.",
+        "Second Empire houses carry a mansard roof whose steep lower slope is often clad in shingles and meets the wall at a heavy cornice. That cornice and the dormer cheeks are where water gets in, and they need repair before any siding below them is worth replacing."
+      ]
+    },
+    {
+      "heading": "The electric meter belongs to the light plant",
+      "paragraphs": [
+        "Peabody is served by the Peabody Municipal Light Plant instead of an investor-owned utility. If a re-side requires the meter base or service mast to be pulled off the wall and reset, that coordination is with the light plant, and we raise it at the estimate so the date can be set early. Outdoor lights, hose bibs and cable entries are handled the same way: each gets its own mounting block so the new siding seals around it."
+      ]
+    },
+    {
+      "heading": "City Hall and the permit",
+      "paragraphs": [
+        "Building permits are handled by the Inspectional Services Department at City Hall, 24 Lowell Street, first floor, and the city accepts applications only through its OpenGov portal, with no walk-ins. Peabody adopted the stretch energy code in January 2024, which applies to the replacement windows we install. We file the application as the contractor."
+      ]
+    },
+    {
+      "heading": "Route and neighbouring work",
+      "paragraphs": [
+        "From Charlton it is 70 road miles, about 97 minutes in clear traffic, on I-90, I-95 and Route 20. We also serve Salem, Beverly, Danvers, Lynn, Saugus and Wakefield. Our nearest photographed jobs are western red cedar shingles on a gambrel addition in Reading, 9 miles west, and a ranch in Woburn, 12 miles west, re-sided in vinyl with new windows and curved PVC trim around a Palladian arch."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does salt air affect which siding I should choose in Peabody?",
+      "a": "It affects the fasteners and flashing more than the panel. Vinyl, fiber cement and cedar all work here if the metal around them resists corrosion."
+    },
+    {
+      "q": "Do I need to call the light plant myself?",
+      "a": "We tell you at the estimate whether the meter has to move. If it does, we explain the request and the timing."
+    },
+    {
+      "q": "Can I walk into City Hall to get the permit?",
+      "a": "Not for building permits. Peabody takes them only online, and we file it for you."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER; MassGIS utility layers; peabody-ma.gov/inspectors.html."
+}

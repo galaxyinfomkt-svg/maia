@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "beverly",
+ "meta": "Siding replacement in Beverly, MA: strip to sheathing on 1950s and older houses, asbestos-cement planned for in writing, rot priced at a set rate.",
+ "answer": "Maia Construction handles complete siding replacement in Beverly. The old cladding comes off down to the sheathing, damaged boards, sills and band joists are repaired at a written rate, and the house is re-clad in vinyl, fiber cement, clapboard or cedar over new wrap and flashing.",
+ "housesHeading": "What comes off a Beverly wall",
+ "houses": [
+  "By the Census count, 56% of Beverly's homes were built before 1960 and 72% before 1980. Houses of the mid-century decades in Massachusetts were often finished, or later covered, with asbestos-cement shingles: hard, brittle, grey-white panels with a dimpled or striated face. They are frequently still in place under a newer vinyl or aluminum skin, and their presence changes how the tear-off is planned and who handles that layer.",
+  "Older houses add depth to the stack. A pre-war wall may carry its first clapboard, a course of wood shingles nailed on in a later decade, and aluminum or vinyl on top of that. Each layer was fastened through the one beneath, so stripping only the outer skin leaves a lumpy, punctured base that any new siding would copy.",
+  "Taking everything down to the boards reveals the frame. Typical finds are soft sheathing along the bottom of a wall, rot under windows installed without a pan, and a decayed band joist where a deck was bolted on with no flashing above the ledger. Each item is photographed and shown to you, and its repair is charged at the agreed rate before the wall is closed in again."
+ ],
+ "materialHeading": "Picking the new cladding",
+ "material": [
+  "A bare wall can take any face. On a 1950s Cape or ranch, vinyl or fiber-cement lap suit the plain lines of the house. On an older house with real detail, wood clapboard or cedar shingle keep its character. Whatever goes on top, the layers underneath are the same: drainable wrap with taped seams, a pan and head flashing at every window and door, and trim built out to the finished wall thickness so nothing ends up recessed."
+ ],
+ "permitHeading": "Asbestos layer and the permit",
+ "permit": "Asbestos-cement shingles fall under MassDEP's asbestos regulation, 310 CMR 7.15, which sets how they are taken down, wrapped and disposed of; get the plan for them in writing from whoever bids the job. The building permit for a re-siding is filed online with Beverly's Department of Municipal Inspections, which no longer takes paper applications.",
+ "nearbyHeading": "A full tear-off on record",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our photographed tear-off closest in Massachusetts is a split-level in Natick, 31 miles southwest. Its siding was stripped completely and replaced with grey vinyl above the original brick base, finished with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if I have asbestos-cement shingles?",
+   "a": "They are thin, rigid and heavy for their size, often with a wavy lower edge or a pebbled face, and they snap rather than bend. Only a lab test confirms it."
+  },
+  {
+   "q": "Is it ever fine to leave the old siding on?",
+   "a": "Seldom. It adds thickness that window and door trim must be built out to meet, and it keeps the sheathing out of sight. It only makes sense where the wall has been opened and proven sound and flat."
+  },
+  {
+   "q": "What if you find rot nobody expected?",
+   "a": "Work on that section pauses, you get photos, and the repair is charged at the rate already in the contract. Nothing is covered up without your approval."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; City of Beverly Municipal Inspections page (beverlyma.gov, read 2026-12-23 via search summary); our project records."
+}

@@ -1,0 +1,47 @@
+{
+ "meta": "Grafton, MA siding, trim and windows for mill-village houses, recorded ranches and newer townhouses, 19 road miles from our Charlton shop.",
+ "intro": "Maia Construction is a siding contractor that serves Grafton from Charlton, about half an hour away, for siding, exterior trim, windows and doors. Grafton's houses range from the mill villages of Fisherville and Farnumsville to the Common and the subdivisions of the 1990s and 2000s, so the right material depends on which part of town the house is in.",
+ "sections": [
+  {
+   "heading": "Mill villages and the Common",
+   "paragraphs": [
+    "The state inventory lists four National Register districts in Grafton: the Blackstone Canal, Farnumsville, Fisherville and Grafton Common, and the Common is also a local historic district. MACRIS records 1,310 buildings, the oldest dated 1664, with 603 from the 1800s.",
+    "Village housing built for mill workers is plain and close together: narrow clapboard, simple corner boards, small porches, often a two-family under one roof. Those walls have usually been covered once already, and the work is a careful tear-off with repairs to the sills and sheathing underneath. Around the Common, where review applies, a change of material or trim profile is not something to decide on a sample board alone."
+   ]
+  },
+  {
+   "heading": "Grafton's ranches are on the record too",
+   "paragraphs": [
+    "Grafton is unusual in that Ranch is the style MACRIS records most often here, 185 entries, ahead of Greek Revival at 161 and Colonial Revival at 128. Queen Anne follows with 89 and Federal with 77.",
+    "A ranch has long, low walls, a shallow overhang and big picture windows, and its weak spots are predictable: the rim joist just above the foundation, the band under the picture window, and the trim at the garage door. Insulated vinyl or fiber cement with new trim at those points is the most common fix. On a Greek Revival or Federal farmhouse, real clapboard or cedar shingle with copied trim keeps the house's lines."
+   ]
+  },
+  {
+   "heading": "Townhouses and later subdivisions",
+   "paragraphs": [
+    "The Census counts 7,826 homes. The typical year built is 1977, and building held up through four decades: 14% in the 1970s, 10% in the 1980s, 14% in the 1990s and 16% in the 2000s. Attached single-family units, the Census category for townhouses and row houses, number 1,178.",
+    "On attached units the association usually owns the exterior, so a repair needs the board's approval and a material that matches the neighbors exactly. For detached homes from the 1990s and 2000s, the first failures we see are at window heads and at trim boards that were never primed on the back, and siding repair or exterior trim replacement handles them without re-siding the whole house."
+   ]
+  },
+  {
+   "heading": "Weather at 474 feet",
+   "paragraphs": [
+    "At 474 feet and 38 miles inland, Grafton averages 136 frost nights and 30 days below freezing all day, with 49 inches of precipitation (NOAA, 1991-2020). The code sets 119 mph design wind and 50 psf ground snow. Grafton adopted the stretch energy code in July 2017 and has not adopted the specialized code; for window work that means meeting the stretch code's limits on each new unit.",
+    "Ice dams are the winter problem here. When meltwater backs up behind a frozen gutter it runs down inside the wall, and the first sign is often peeling paint on the trim below the eave."
+   ]
+  },
+  {
+   "heading": "Nineteen miles from the shop",
+   "paragraphs": [
+    "Grafton is 19 road miles from Charlton, about 32 minutes by Route 20 and Millbury Street, which makes return visits for a punch list easy. We also serve Millbury, Northbridge, Upton, Shrewsbury, Sutton and Westborough. The closest photographed job is 7 miles northwest in Worcester, where worn cedar shingles on a Dutch Colonial were replaced with blue-grey vinyl and the front porch was rebuilt. In Marlborough, 12 miles northeast, a new carriage house was sided in HardiePlank fiber cement."
+   ]
+  }
+ ],
+ "faqs": [
+  {"q": "Can you re-side one townhouse in a Grafton complex?", "a": "Yes, once the association approves it, and with a product that matches the units on either side."},
+  {"q": "What usually rots first on a Grafton ranch?", "a": "The rim joist and sill just above the foundation, and the band under the picture window. We open those areas first."},
+  {"q": "Is the Grafton Common area under review?", "a": "Grafton Common is a local historic district, so visible exterior changes there go through the district commission before work starts."}
+ ],
+ "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code adoption list",
+ "derived": {}
+}

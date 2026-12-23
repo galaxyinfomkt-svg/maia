@@ -1,0 +1,56 @@
+{
+  "meta": "Westford siding, trim, windows and doors on 1980s-1990s colonials and village Victorians: online permits at Town Hall, gas direct vents, 144 frost nights.",
+  "intro": "Maia Construction works as a siding contractor in Westford, covering siding, trim, windows and doors from our shop in Charlton. Most Westford houses are owner-occupied colonials from the last forty years, and several hundred older houses stand in its villages.",
+  "sections": [
+    {
+      "heading": "Colonials of the 1980s and 1990s",
+      "paragraphs": [
+        "Westford has 9241 homes, and the median was built in 1983. The 1990s were the busiest decade at 19 percent, with 15 percent from the 1980s and 11 percent from the 2000s. Seventy-nine percent are single-family homes, 728 are attached single-family units, and 86 percent are owner-occupied.",
+        "Big colonials of that era share a few weak points. Tall two-story walls with few overhangs take rain straight down their face. Builders often ran vinyl siding with J-channel around the windows and little or no head flashing, so water that gets behind the J-channel drops onto the window top and into the wall. Garage door headers and the trim around them rot early, and the double-pane glass from those years is now old enough for seals to fail. We look for all four at the estimate."
+      ]
+    },
+    {
+      "heading": "Graniteville, Forge Village and the Center",
+      "paragraphs": [
+        "Westford's older houses are grouped in its villages. Five National Register districts are recorded: Brookside, Forge Village, Graniteville, Parker Village and Westford Center. The state inventory lists no local historic district, so exterior decisions there do not go to a commission.",
+        "The inventory holds 726 Westford properties, the oldest dated 1700, with 302 from the 1800s and 278 from the first half of the 1900s. Victorian Eclectic is by far the most recorded style at 166 entries, then Colonial Revival at 96 and Cape at 34. Victorian houses are trim-heavy: corner boards with caps, bracketed eaves, porch friezes and window hoods. Keeping those parts and re-siding around them looks right; wrapping them in aluminium does not."
+      ]
+    },
+    {
+      "heading": "Gas heat and direct vents",
+      "paragraphs": [
+        "Seventy percent of occupied Westford homes heat with gas from National Grid. High-efficiency furnaces and boilers usually vent sideways through the wall with plastic pipe, and each terminal has required clearances to windows, doors, soffit vents and the ground. Re-siding keeps those clearances and gives each pipe a flashed mounting block. New windows placed near a vent are checked against the same clearances before they are ordered."
+      ]
+    },
+    {
+      "heading": "Permits, the energy code and the 2028 date",
+      "paragraphs": [
+        "The Building Department at Town Hall, 55 Main Street, handles permits, and re-siding and window replacement are applied for online through the town's permit portal. We file the application.",
+        "Westford has been on the stretch energy code since July 2014 and is listed to move to the specialized code in January 2028. For window and siding work on an existing house, the code effect is mostly on the efficiency of the new windows and doors."
+      ]
+    },
+    {
+      "heading": "Frost, wind and the drive from Charlton",
+      "paragraphs": [
+        "At about 394 feet and 28 miles from the coast, Westford averages roughly 144 frost nights a year, with 30 days below freezing all day and 48 inches of precipitation, from NOAA's 1991-2020 normals. The code wind speed is 116 mph and the ground snow load 50 psf.",
+        "From Charlton it is 48 road miles, about 65 minutes without traffic, on I-290, I-495 and Route 20. We also serve Chelmsford, Littleton, Carlisle, Acton, Boxborough and Groton. Our nearest photographed jobs are in Hudson, 15 miles southwest, an olive-green vinyl exterior on a gambrel-roof home, and in Reading, 17 miles east, a gambrel-roofed addition in hand-coursed western red cedar shingles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which service fits a 1990s Westford colonial?",
+      "a": "If the windows fog, start there. If the vinyl is brittle or the windows leak at the head, siding replacement lets us flash every opening properly. Rotted garage trim and door casings are exterior trim work."
+    },
+    {
+      "q": "Do I need anyone's approval for work in Forge Village or Graniteville?",
+      "a": "The inventory shows only National Register districts there, which do not review private projects. A building permit still applies."
+    },
+    {
+      "q": "Can you match the siding on an attached unit?",
+      "a": "Yes, by profile and color where the product is still made. If the association has standards, those come first."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code list; MassGIS utility layers; westfordma.gov/Directory.aspx?did=6",
+  "derived": {}
+}

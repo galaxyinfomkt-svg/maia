@@ -1,0 +1,56 @@
+{
+  "meta": "Mendon siding, trim, windows and doors: two local historic districts, Greek Revival houses back to 1669, and 1980s-1990s colonials heated mostly by oil.",
+  "intro": "Maia Construction is a Charlton-based siding contractor that takes on Mendon exterior work: siding, trim, windows and doors. Mendon is almost entirely single-family, with a historic center under local district rules and a ring of houses built in the 1980s and 1990s.",
+  "sections": [
+    {
+      "heading": "Route 146 and Hartford Avenue East",
+      "paragraphs": [
+        "Mendon is 29 road miles from our shop, about 49 minutes without traffic, by Route 20, Route 146 and Hartford Avenue East. We serve the towns around it on the same runs: Hopedale, Milford, Bellingham, Uxbridge, Upton and Blackstone.",
+        "We have no photographed job inside Mendon. The nearest are in Norfolk, 12 miles east, where we replaced a sliding patio door and set a fiberglass entry door with sidelights, and in Framingham, 14 miles northeast, where a Cape-style home was re-sided in navy-blue vinyl."
+      ]
+    },
+    {
+      "heading": "Mendon Center and Washington Street",
+      "paragraphs": [
+        "Mendon has two local historic districts, Mendon Center and Washington Street. Inside them, exterior changes visible from a public way go before the historic district commission, usually before the building permit, so window replacement, new siding material and trim changes are planned around that review. Mendon Center and the North Avenue Rural district are also on the National Register.",
+        "The state inventory lists 287 Mendon properties, the oldest dated to 1669, and Greek Revival is by far the most recorded style with 79 entries, ahead of Federal with 38 and Colonial Revival with 29. A Greek Revival front is built around its trim: wide corner pilasters, a deep frieze under the eaves and a gable end turned to the street. Siding laid out without regard to those boards is the most common way these fronts are spoiled."
+      ]
+    },
+    {
+      "heading": "The houses of the last forty years",
+      "paragraphs": [
+        "Mendon counts 2240 homes, 92 percent single-family, and there are no buildings of five or more units at all. The median house dates from 1985. Twenty-six percent were built in the 1980s, 20 percent in the 1990s and 12 percent in the 2000s, and 87 percent are owner-occupied.",
+        "These are mostly colonials, capes and garrisons on large lots. The original siding is often vinyl or cedar clapboard, and the original double-pane windows have reached the age when seals let go. On cedar houses of this era, the paint or stain on the south and west sides tends to fail years ahead of the north wall."
+      ]
+    },
+    {
+      "heading": "Oil heat and wall penetrations",
+      "paragraphs": [
+        "Seventy-four percent of occupied Mendon homes heat with oil, so the fill pipe, the tank vent and frequently a sidewall boiler vent are on almost every house. When we re-side, each gets a mounting block and flashing, and the vent terminal keeps its listed clearances to windows, doors and the ground.", "Dryer exhausts, hose bibs, outdoor outlets and the electric meter get the same detail, so no opening on the finished wall relies on caulk alone to keep water out."
+      ]
+    },
+    {
+      "heading": "Weather, wind and the energy code",
+      "paragraphs": [
+        "The town center is about 373 feet up and 34 miles from salt water. NOAA's 1991-2020 normals give Mendon roughly 137 frost nights, 25 days that never rise above freezing and 50 inches of precipitation a year. The code wind speed is 120 mph and the ground snow load 40 psf, so siding nailing follows the high-wind schedule in the installation instructions.",
+        "Mendon adopted the stretch energy code in January 2012. The town's building office issues the permit for re-siding, window and door work, and we file it."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My house is in the Mendon Center district. Can I use vinyl?",
+      "a": "That is a question for the historic district commission, and its answer comes before the permit. We can prepare drawings and product sheets for wood, fiber cement and vinyl so you can bring options to the hearing."
+    },
+    {
+      "q": "What usually needs replacing first on a 1990s Mendon colonial?",
+      "a": "Often the windows, when the glass starts to fog. If the vinyl is brittle or the trim has rotted at the corners, siding replacement and new trim can be done at the same time so the window flashing ties into new house wrap."
+    },
+    {
+      "q": "Do you repair cedar clapboard, or only replace it?",
+      "a": "Both. Sound cedar can be repaired, primed and painted; split or cupped boards are replaced to the existing exposure."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code list",
+  "derived": {}
+}

@@ -1,0 +1,56 @@
+{
+  "meta": "Siding contractor for Belmont, MA: pre-war two-families, Colonial Revival and Craftsman trim, three local historic districts, 49 road miles from Charlton.",
+  "intro": "Maia Construction re-sides and re-trims Belmont houses and replaces the windows and doors that go with that work, driving 49 road miles from its shop in Charlton. Most of Belmont was framed before 1940, so a job here usually opens on old clapboard, many layers of paint and trim the owner wants kept, and the plan is written around those three things.",
+  "sections": [
+    {
+      "heading": "Belmont's housing, decade by decade",
+      "paragraphs": [
+        "The Census puts the typical Belmont home at 1938, and 57 percent of the town's 10,881 homes went up before 1940. The 1940s and 1950s added another 19 percent, and the layer after that is thin: the 1980s and 1990s together account for three percent. Owners live in 65 percent of the homes.",
+        "The kind of building matters as much as the age. Beside 4,936 detached houses stand 3,228 two-unit buildings and 942 homes in three- or four-unit buildings, so a large part of the exterior work in town is on two-families. A two-family brings two sets of porches, stacked windows on every elevation and often two owners or a landlord with tenants, and a written scope has to say plainly which unit's windows, doors and porch ceilings are included."
+      ]
+    },
+    {
+      "heading": "What the state inventory records about its styles",
+      "paragraphs": [
+        "The Massachusetts Historical Commission inventory lists 843 Belmont buildings. Colonial Revival leads with 337 entries, then Craftsman with 124, English Revival with 91 and Queen Anne with 84. The oldest dated record is from 1654, and 315 date from the first half of the 1900s, the decades that laid out most of the residential streets.",
+        "Each of those styles leaves its own work on the wall. Colonial Revival houses carry wide corner boards, a boxed cornice with a frieze and a tight clapboard exposure. Craftsman houses show exposed rafter tails, deep eaves and frequently shingled upper floors over clapboard below. English Revival fronts are often stucco or brick with applied half-timbering, which is a trim job far more than a siding job. On all of them we measure the existing reveal and the casing thickness before anything comes off, so the replacement wall reads the same from the sidewalk."
+      ]
+    },
+    {
+      "heading": "Common Street, Pleasant Street and Richardson Farm",
+      "paragraphs": [
+        "Belmont has three local historic districts in the inventory: Common Street, Pleasant Street and the Richardson Farm Local Historic District, and Pleasant Street is listed on the National Register as well. In a Massachusetts local district a commission looks at visible exterior changes, such as a new siding material, a different window or altered trim, before the work proceeds. If your address may fall inside one of those boundaries, find out before the estimate so the scope can be written in a form the commission can review."
+      ]
+    },
+    {
+      "heading": "Meters, vents and the municipal light department",
+      "paragraphs": [
+        "Seventy percent of occupied Belmont homes heat with gas and 18 percent with oil, which means most walls we strip carry a gas meter and regulator, or an oil fill and vent pipe. Every one of those gets a flashed mounting block and stays reachable once the new cladding is up.",
+        "Electricity in town comes from the Belmont Municipal Light Department rather than a private utility. Where a service mast or meter base has to be loosened from the wall to slip siding behind it, that disconnect is the light department's to schedule, so we raise it at the estimate and book it ahead of the crew."
+      ]
+    },
+    {
+      "heading": "Matching a service to the house in front of us",
+      "paragraphs": [
+        "On a Colonial Revival single with sound clapboard and a handful of split boards, siding repair and exterior trim work usually come first, and new cladding may not be needed at all. A two-family whose side walls have shed paint for decades is where full replacement in vinyl or fiber cement earns its cost. Craftsman houses with shingled second floors are natural cedar shingle jobs. Windows on pre-war frames are often set as inserts so the original outside casing survives, and doors are fitted to openings that have rarely stayed square for eighty years.",
+        "From Charlton the trip runs out I-90, then Route 20 and Route 60, about 69 minutes without traffic. Arlington, Watertown, Waltham, Cambridge, Lexington and Medford all sit within four miles of Belmont and fall on the same runs."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who issues a siding or window permit in Belmont?",
+      "a": "The Building Division of the Office of Community Development, in the Homer Municipal Building at 19 Moore Street. We file online as the registered contractor, HIC #204634, with the debris form, the workers' compensation affidavit and the signed contract attached."
+    },
+    {
+      "q": "Is there lead paint on older Belmont houses?",
+      "a": "On a house this old the bottom paint layers commonly contain lead. That changes how the old wall is scraped, cut and bagged, and it is written into the scope before work starts."
+    },
+    {
+      "q": "Do you work on both units of a two-family?",
+      "a": "Yes. The estimate covers the whole building or one side, and the written scope names which unit's windows, doors and porch work are included so both owners can read the same page."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024, B25040); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; MassGIS utility layers; Town of Belmont Building Division pages (belmont-ma.gov/339, /349)",
+  "derived": {"19": "9+10"}
+}

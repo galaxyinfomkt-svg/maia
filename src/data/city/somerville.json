@@ -1,0 +1,56 @@
+{
+  "meta": "Somerville, MA exterior work on two-families and triple-deckers, Second Empire mansards and Queen Anne trim, with CitizenServe permits and local districts.",
+  "intro": "Maia Construction does siding, exterior trim, window and door work in Somerville, about 52 road miles from our Charlton shop. Somerville is a city of two- and three-family houses on tight lots, most of them built before 1940, so the work here is as much about access, staging and the permit rules for multi-unit buildings as about the material.",
+  "sections": [
+    {
+      "heading": "Where single-family is the exception",
+      "paragraphs": [
+        "Only 10% of Somerville's 37,756 homes are single-family. The Census counts 10,654 units in two-family buildings and 10,189 in three- and four-unit buildings, which together is 20,843 homes, or 64% of the city. Another 11,294 are in buildings of five or more units. Owners occupy 34%.",
+        "The typical home was built in 1938, and 59% predate 1940. On a two-family or a triple-decker of that age, the walls are tall, the side yards are often a few feet wide, and the neighbour's house is close enough that staging may need their permission. We look at access first at the estimate, because it decides how the job is set up."
+      ]
+    },
+    {
+      "heading": "Mansards, bays and bracketed cornices",
+      "paragraphs": [
+        "The state inventory lists 1,152 Somerville buildings, 805 of them from the 1800s, the oldest from 1704. Four recorded styles sit close together at the top: Queen Anne (168), Second Empire (155), Italianate (150) and Colonial Revival (137).",
+        "Second Empire houses have a mansard roof whose steep lower slope is really a wall, usually clad in slate or shaped shingles, with dormer windows set into it. Italianate and Queen Anne houses add bracketed cornices and two-story bays. Water gets in where the mansard meets the cornice and around the dormer cheeks, and that is exterior trim and flashing work before it is siding work. We repair those details to their original shape rather than boxing them in with flat stock."
+      ]
+    },
+    {
+      "heading": "Local historic districts",
+      "paragraphs": [
+        "Somerville has a long list of local historic districts in the state inventory, among them Bow Street, Chester Street, Dane Street, East Somerville, Everett Street, Flint Street, Harvard Hill and Aldersey - Summit. Inside one, exterior changes usually need the historic commission's approval before a permit is issued, and that includes window and siding replacement on the street side. We check your address against the district list at the first visit."
+      ]
+    },
+    {
+      "heading": "What the Building Division requires",
+      "paragraphs": [
+        "Permits come from the City of Somerville Inspectional Services Department, Building Division, at 1 Franey Rd, and applications go in online through the city's CitizenServe portal. The Building Division FAQ says a building permit is needed for all interior and exterior work except painting, tiling and flooring, so siding, trim, window and door work all need one. The same FAQ sets a separate filing rule for properties with three or more units; we go over how it applies to your building before we schedule.",
+        "The city adopted the stretch energy code on January 1, 2012 and the specialized code on July 1, 2023."
+      ]
+    },
+    {
+      "heading": "Weather and the drive",
+      "paragraphs": [
+        "Eight miles from the coast, Somerville averages about 99 frost nights and 49 inches of precipitation a year (NOAA, 1991-2020), with a design wind of 119 mph. The trip from Charlton is about 74 minutes by I-90 and Route 20, and we line up Somerville visits with Cambridge, Medford, Arlington, Malden, Belmont and Brookline.",
+        "Our nearest photographed jobs are in Woburn, 7 miles northwest, where a ranch got new vinyl siding, replacement windows and PVC trim cut to fit a Palladian arch, and in Reading, 10 miles north, where we hand-coursed red cedar shingles on a gambrel addition."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you re-side one unit's side of a two-family?",
+      "a": "We can work on part of a building, but on a two-family the walls are shared by both units, so both owners usually need to agree on the scope and the color."
+    },
+    {
+      "q": "Do I need a permit just to replace windows in Somerville?",
+      "a": "Yes. The city's FAQ excludes only painting, tiling and flooring, so window replacement needs a building permit, filed through CitizenServe."
+    },
+    {
+      "q": "Which service fits a mansard-roofed house?",
+      "a": "Usually exterior trim and flashing repair at the cornice and dormers first, then cedar or shaped shingle work on the mansard wall if the cladding has failed."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 5-year; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER adoption list; somervillema.gov/departments/isd/building-division",
+  "derived": {"20843": "10654+10189"}
+}

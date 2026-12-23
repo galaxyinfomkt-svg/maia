@@ -1,0 +1,59 @@
+{
+  "meta": "Holden, MA exterior contractor: 823 ft upland winters, postwar homes, two local historic districts, base energy code and a town light plant.",
+  "intro": "Maia Construction replaces and repairs siding, exterior trim, windows and doors in Holden, a 22-mile drive north of our Charlton shop. Holden sits higher and colder than most of the towns we work in, and its housing is mostly postwar single-family homes with a historic center that has its own review rules.",
+  "sections": [
+    {
+      "heading": "Up the hill: what 823 feet does to an exterior",
+      "paragraphs": [
+        "At the town centre Holden is 823 feet above sea level, and the NOAA normals for 1991-2020 show about 42 days a year when the temperature never rises above freezing, with 131 frost nights and roughly 50 inches of precipitation. The state code sets the ground snow load at 50 psf.",
+        "Long cold stretches mean snow sits against the lower walls for weeks and ice builds at the eaves. The damage we expect on a Holden house is low: rotted sill plates behind the bottom siding course, swollen door thresholds, and trim boards split where ice backed up behind a gutter. We set the first course of siding with clearance above grade and decks, and we flash every door pan."
+      ]
+    },
+    {
+      "heading": "The postwar town",
+      "paragraphs": [
+        "Holden has 7,188 homes. The 1950s are the single largest decade at 20%, and the 1960s, 1970s and 1980s add 13%, 12% and 12%. The median house was built in 1971, and 82% of homes are single-family. Owners occupy 85% of them.",
+        "Ranches and Capes from the 1950s often still have their first wood siding under a later layer of aluminum or vinyl, and the windows have usually been replaced once already. Split-levels and garrisons from the 1960s and 1970s more often show original windows and trim. Each of those leads to a different scope, so we open a test spot before we write the estimate."
+      ]
+    },
+    {
+      "heading": "Holden Center and Boyden Road",
+      "paragraphs": [
+        "Holden has local historic districts on record. The state inventory names two: the Holden Center Historic District and the Boyden Road Historic District. Holden Center and the Eagleville Historic District are also on the National Register.",
+        "A local district usually means changes visible from a public way go to the town's historical commission before the permit is issued. If your address falls inside one, we prepare drawings and material samples for that review and keep the clapboard reveal, corner boards and window divisions the commission expects. The inventory holds 379 Holden buildings, the oldest from 1733, and Greek Revival (72) and Victorian Eclectic (54) are the most recorded styles."
+      ]
+    },
+    {
+      "heading": "Base energy code and the light department",
+      "paragraphs": [
+        "Holden has not adopted the stretch energy code; it follows the base Massachusetts code. Replacement windows still have to meet the base code's efficiency values, so the practical difference for a homeowner is small.",
+        "Electricity comes from the Holden Municipal Light Department, not a private utility. When re-siding means pulling the meter base or the service mast off the wall, the light department is the one we coordinate with on the disconnect and reconnect."
+      ]
+    },
+    {
+      "heading": "Getting to Holden",
+      "paragraphs": [
+        "From Charlton we drive about 38 minutes by Route 20, I-290 and Salisbury Street. Holden visits share a day with Paxton, West Boylston, Rutland, Princeton, Worcester and Leicester. Our nearest photographed job is in Worcester, 7 miles southeast: worn cedar shingles replaced with blue-grey vinyl and a rebuilt front porch on a Dutch Colonial."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is insulated vinyl worth it in Holden's climate?",
+      "a": "On a 1950s house with thin wall insulation, the foam backer adds a measurable layer and stiffens the panel. On a newer house the gain is smaller. We price both so you can decide."
+    },
+    {
+      "q": "My house is in the Holden Center district. Can I still replace the windows?",
+      "a": "Usually yes, with the commission's approval of the type and pattern. Commissions often ask for wood or wood-clad units with divided lites; we bring the exact spec to the review."
+    },
+    {
+      "q": "Which service should I start with on a 1970s garrison?",
+      "a": "Often windows first if they are original, then siding replacement with new flashing. If the siding is sound, exterior trim repair at the overhang and corners may be all the wall needs."
+    },
+    {
+      "q": "Who applies for the permit?",
+      "a": "We file it with the town's building office under our HIC registration #204634, after any historical commission approval."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 5-year; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER adoption list; MassGIS utility provider layers"
+}

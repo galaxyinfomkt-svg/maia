@@ -1,0 +1,56 @@
+{
+  "meta": "Siding, trim, windows and doors in Boylston, MA: newer single-family homes, a local historic district and a town-run light department.",
+  "intro": "Boylston, MA is a small town of mostly single-family houses, and Maia Construction works on their outsides as a siding contractor based in Charlton. Siding, exterior trim, windows and doors are the whole of what we do, and in Boylston that means a mix of 1970s colonials, recent homes and a historic center with its own review rules.",
+  "sections": [
+    {
+      "heading": "A younger housing stock than its neighbours",
+      "paragraphs": [
+        "The Census puts Boylston at 1998 homes with a typical build year of 1977. Only 10 percent predate 1940. The 1970s were the busiest single decade at 19 percent, and the town kept building afterward, with 10 percent added in the 2010s and 4 percent in the 2020s so far. Detached houses account for 1700 of the total and almost four in five are owner-occupied.",
+        "That profile changes what we usually find. A 1970s or 1980s colonial in Boylston tends to have its first vinyl or its original cedar clapboard, single-pane or early double-pane windows, and pine trim that has been painted many times over. The common failures are rotted sill and casing trim under the windows, sagging gutters pulling the fascia, and siding that has chalked and faded on the south face. Newer houses from the 2000s and 2010s rarely need a full re-side; their problems are more often a single wind-damaged run or a door that has started to leak at the threshold."
+      ]
+    },
+    {
+      "heading": "Boylston Historic District",
+      "paragraphs": [
+        "MACRIS lists 66 inventoried buildings, with Federal the most recorded style and 23 entries dated before 1800. The town also has a local historic district, the Boylston Historic District. Under the state's local historic district law, Chapter 40C, exterior changes visible from a public way in a local district generally need a certificate from the historic district commission before work starts.",
+        "For a homeowner inside the district, that review comes first and the building permit second. Replacing original clapboard with a different material, or swapping divided-light windows for plain sash, is exactly what a commission looks at. Bring photos of the house as it is and the spec of what is proposed. We write the material spec in a form a commission can read."
+      ]
+    },
+    {
+      "heading": "Code, power and weather",
+      "paragraphs": [
+        "Boylston has kept the base Massachusetts energy code rather than adopting the stretch code, according to the state DOER list. Replacement windows still have to meet the energy limits in that base code.",
+        "Electric service comes from the Boylston Municipal Light Department, a town utility. If a meter base has to come off the wall so new siding can run behind it, that is the light department's call to schedule, and it is worth asking them early.",
+        "The weather here is inland: 136 frost nights a year on the NOAA averages, 31 days that never rise above freezing and 47 inches of precipitation. The building code sets design wind at 117 mph and ground snow at 50 psf. Ice and meltwater at the bottom of walls, more than wind, is what wears siding out in this town."
+      ]
+    },
+    {
+      "heading": "Getting to Boylston, and the jobs nearest it",
+      "paragraphs": [
+        "From Charlton it is 26 road miles, roughly 44 minutes, by Route 20, I-290 and Route 70. We also serve Clinton, Berlin, Lancaster, Sterling, West Boylston and Bolton.",
+        "The closest photographed job is in Hudson, 7 miles east: a gambrel-roof house sided in olive-green vinyl. Eight miles southeast in Marlborough we put HardiePlank fiber-cement siding on a new carriage house. Neither is in Boylston, but both show the kind of house and finish common here."
+      ]
+    },
+    {
+      "heading": "Matching the work to the house",
+      "paragraphs": [
+        "A 1970s colonial with sound sheathing is a good candidate for vinyl or fiber-cement siding replacement with new PVC trim. A house in the historic district usually calls for clapboard or cedar shingle and careful exterior trim repair instead. Newer homes mostly need siding repair, a window or two, or a new entry door."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My house is in the Boylston Historic District. Can I still use vinyl?",
+      "a": "That decision belongs to the historic district commission, not to us. We can price both vinyl and wood so you have the numbers when you go to the hearing."
+    },
+    {
+      "q": "Does Boylston follow the stretch energy code for windows?",
+      "a": "No. The state lists Boylston on the base energy code. New windows still have to meet its limits."
+    },
+    {
+      "q": "Who do I call about moving the electric meter for new siding?",
+      "a": "The Boylston Municipal Light Department, since the town utility owns the meter. Most re-sides only need it loosened so the siding can pass behind."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 5-year; MACRIS via MassGIS; Mass. General Laws Chapter 40C; Mass. DOER energy code adoption list; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; MassGIS utility layers; our project records"
+}

@@ -1,0 +1,66 @@
+{
+  "meta": "Worcester, MA siding contractor 14 road miles from Charlton: three-deckers, Colonial Revival and Queen Anne houses, local districts, a Dutch Colonial job.",
+  "intro": "Maia Construction is a siding contractor for Worcester homeowners, working from a shop in Charlton about 23 minutes away by Route 20 and I-290. We handle siding, exterior trim, windows and doors, and in Worcester that usually means a three-decker, a prewar single or a two-family on a hillside lot, often with a porch that needs as much attention as the walls.",
+  "sections": [
+    {
+      "heading": "The three-decker city",
+      "paragraphs": [
+        "Worcester has 85,876 homes in the Census count, and 42% of them are in buildings of two to four units: 28,779 homes in two-families and in buildings of three or four units. Only 32% are single-family, owners occupy 43%, and 24,573 homes sit in larger apartment buildings. The state inventory lists 437 buildings under the style Triple-decker, second only to Colonial Revival.",
+        "A three-decker is a wooden house with a bay window stacked on each floor and porches across the back, built on a narrow lot. From the outside that means three levels of windows to reach, a tall flat wall on each side a few feet from the neighbour, and rear porch roofs that tie into the siding at every floor. Staging and access on those side yards are planned before anything else."
+      ]
+    },
+    {
+      "heading": "What fails first on a Worcester multi-family",
+      "paragraphs": [
+        "The rear porches. The ledger where each porch meets the house collects water, and in our experience the siding and sheathing directly above and below it are where rot starts. Next are the bay windows, whose small roofs and side panels are rarely flashed well, and last the side walls, which often carry asbestos-cement shingle or aluminum over the original clapboard.",
+        "For an owner, the practical plan is usually to do the porch side and the bays together, and the street face either at the same time or in the next phase. We write the estimate by elevation so the phases are clear."
+      ]
+    },
+    {
+      "heading": "Six local districts and a large inventory",
+      "paragraphs": [
+        "MACRIS has 2,808 Worcester buildings on file, the oldest dated 1717; 1,278 are dated in the 1800s and 1,343 in the first half of the twentieth century. After Colonial Revival at 472 and Triple-decker at 437 come Queen Anne at 368, Classical Revival at 211 and Victorian Eclectic at 196.",
+        "The city has six local historic districts recorded: Crown Hill, the Elm Park Neighborhood, Elm Street, Lincoln Estate - Elm Park, Massachusetts Avenue and Montvale. Exterior changes visible from a public way there normally need the local commission's approval before the building permit. Many more areas, from the Blackstone Canal to Crystal Street and Beaver Street, are on the National Register, which by itself does not restrict a private owner's siding work."
+      ]
+    },
+    {
+      "heading": "Our job in the city",
+      "paragraphs": [
+        "We photographed a Dutch Colonial in Worcester where worn cedar shingles were stripped and replaced with blue-grey vinyl siding, and the front porch was rebuilt. The photographs show two decisions in one job: a wall material that ages differently from cedar, and a porch rebuilt rather than patched."
+      ]
+    },
+    {
+      "heading": "Hills, snow and the code",
+      "paragraphs": [
+        "Worcester spreads over hills at about 484 feet, 43 miles from the coast. NOAA's 1991-2020 normals give 138 frost nights, 33 days that never get above freezing and 48 inches of precipitation. The state code uses a 50 psf ground snow load and a 117 mph design wind. On a hilltop three-decker the top floor and the side walls take the wind first.",
+        "The city adopted the stretch energy code in July 2011 and the specialized code in July 2024. For siding and window work on existing houses, the effect is on the replacement windows and any insulation we add; the wider rules fall on new construction and major renovations."
+      ]
+    },
+    {
+      "heading": "Meade Street and the permit",
+      "paragraphs": [
+        "Permits come from the Inspectional Services Department at 25 Meade Street, through the city's online portal, and work can start only once the permit is issued. We file it for you. Besides Worcester we serve Auburn, Millbury, Shrewsbury, Leicester, Grafton and Holden, all within 7 miles of the city center."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you work on three-deckers with tenants on every floor?",
+      "a": "Yes. We stage one side at a time, keep the porches and stairs passable at the end of each day, and give the owner notice to pass on to the tenants."
+    },
+    {
+      "q": "My three-decker has asbestos-cement shingles on the sides. Can you just cover them?",
+      "a": "We decide that at the estimate after seeing their condition. Removal follows its own rules, and we tell you how it is handled before you sign."
+    },
+    {
+      "q": "Which neighbourhoods do you cover in Worcester?",
+      "a": "The whole city, including Quinsigamond Village, Vernon Hill, Union Hill and the streets off Shrewsbury Street."
+    },
+    {
+      "q": "Can the bay windows be replaced without redoing the siding?",
+      "a": "Yes. We replace the units, rebuild the bay roof flashing and tie the trim into the existing siding."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER; worcesterma.gov/building-zoning/building-permits; Wikipedia, Triple-decker.",
+  "derived": {"28779": "7433+21346"}
+}

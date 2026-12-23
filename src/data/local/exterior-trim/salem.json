@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "salem",
+ "meta": "Exterior trim in Salem, MA: fascia, soffit, porch columns and Victorian brackets rebuilt in PVC or wood, ice dam damage opened before pricing.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Salem homes: fascia and soffit, corner boards, window casings, porch columns, and the brackets and cornices of Italianate and Victorian houses. Shaped pieces are copied in wood or cellular PVC, and the estimate is written.",
+ "housesHeading": "Freeze, thaw and ornament",
+ "houses": [
+  "NOAA normals give Salem 103 nights a year at or below freezing, ranging from 72 to 120 depending on the winter, and 24 days when the temperature never climbs above it. Trim takes the worst of that cycle. Water sits on a flat sill or the top of a corner board, freezes, opens the joint a little wider, and returns with the next rain. Paint fails first at the end grain, and rot works inside the wood where nobody sees it.",
+  "Ice dams are the second source. Snow melts on a warm roof, refreezes at the cold eave, and the water backs up under the shingles and into the fascia and soffit. On an older house with a thinly insulated attic, a soffit stained brown in a line under the gutter is a typical sign, and the rafter tails above it are where the damage gets probed.",
+  "Then there is ornament. The state inventory records 500 Victorian Eclectic, 428 Italianate and 295 Queen Anne buildings in the city. Those styles carry their character in trim: paired brackets under deep eaves, turned porch posts, spindle friezes, layered cornices and hooded window heads. Every piece has tops and joints where water collects, and a rotted bracket cannot be bought off a shelf."
+ ],
+ "materialHeading": "Copying a profile, choosing the stock",
+ "material": [
+  "A rotted bracket or length of crown serves as its own pattern: it is traced, a copy is cut, and the copy goes back in the same place. Cellular PVC goes where water sits, such as fascia behind gutters, sill nosings, porch skirt boards and column bases. Primed wood stays where a period profile has to take paint exactly like its neighbors. Sills are rebuilt with pitch so they shed water, and new soffit is vented to suit the attic, so the next ice dam has less escaping heat to feed on."
+ ],
+ "permitHeading": "Trim inside a historic district",
+ "permit": "In Salem's local historic districts, which include Washington Square, Lafayette Street and Salem Common, trim visible from a public way falls under the district commission's review, and swapping wood for PVC or simplifying a profile can need a certificate before work begins. Outside them, like-for-like trim repair is generally ordinary maintenance; where a permit is needed, we submit it online to Inspectional Services.",
+ "nearbyHeading": "Custom trim from a nearby job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "On a Woburn ranch 13 miles west, a Palladian window needed a curved casing that no supplier stocks. The arch was traced at the opening and the piece built in PVC on site, then fitted ahead of the new siding."
+ },
+ "faqs": [
+  {
+   "q": "My porch columns are soft at the bottom. Does the whole column go?",
+   "a": "Not always. A column sound above the rot can take a new base section in PVC or wood, joined and flashed so water does not sit in the seam. A column carrying a roof is shored first."
+  },
+  {
+   "q": "Why does paint keep peeling on my window sills?",
+   "a": "Sills catch more water and sun than any other trim, and a flat or back-pitched sill holds water. Peeling in the same place year after year means moisture under the paint, and the wood should be probed."
+  },
+  {
+   "q": "Can the gutters stay up while the fascia is replaced?",
+   "a": "They come down so the board can be checked and replaced, then go back on the new fascia, or new gutters go up if the old ones are bent."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS PRISM 1991-2020 normals; Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; City of Salem Inspectional Services pages (read 2026-12-23 via search summary); our project records."
+}

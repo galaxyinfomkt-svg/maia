@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "beverly",
+ "meta": "Replacement windows in Beverly, MA: insert or full-frame, sill pans, glass picked by wall, the January 2026 code change and current rebates.",
+ "answer": "Maia Construction replaces windows in Beverly homes, from original double-hungs in older houses to the first replacements put in decades ago. Each opening is measured at three points, set on a sill pan and sealed with low-expansion foam, and the estimate lists a price for every window.",
+ "housesHeading": "Windows on Beverly's houses",
+ "houses": [
+  "A Beverly house from around 1956, the city's typical year built, often came with wood double-hungs, and many of those have since been swapped once already, frequently for double-pane units of the 1990s. Those first replacements are now reaching their limits: a failed seal leaves fog between the panes that no cleaning removes, and vinyl frames from that period can yellow or crack at the corners.",
+  "Insert or full frame is the first decision. An insert fits inside the existing frame and keeps the interior casing and plaster untouched; it is right when the sill is solid and the frame square. A soft sill, a frame racked out of square or rot behind the outside casing calls for a full-frame unit, with the opening flashed from the sill pan up.",
+  "On pre-war houses, which are 35% of the city's homes, the old frames still hold the hollow pockets where sash weights hung. Those are cleared and insulated before the new window goes in. Bedroom windows are checked for egress size, so a new unit does not shrink the opening below what the code expects for escape."
+ ],
+ "materialHeading": "Glass for oil, gas and electric homes",
+ "material": [
+  "The Census counts 16,980 occupied homes in Beverly: 8,538 heated by utility gas, 4,284 by oil and 3,454 by electricity. Oil heats one home in four, and those households, along with the electric ones, pay the most for every bit of heat lost through glass. That is where triple-pane glass on north and west walls can earn its cost. Low-e coatings are picked per elevation, with solar control on west walls that bake in the afternoon and a coating that lets winter sun through on the south."
+ ],
+ "permitHeading": "Code dates, rebates, permit",
+ "permit": "Beverly moved to the stretch energy code in 2012 and its specialized code took effect in January 2026; replacement windows have to meet the window efficiency figures of the code the city follows. National Grid serves Beverly for electricity and gas and sponsors Mass Save, whose 2026 offer is $75 per window, only where single-pane windows recorded in a Home Energy Assessment are replaced with ENERGY STAR Most Efficient models; check masssave.com for current terms. The federal credit applied to work completed through December 31, 2025. We file the window permit through the Online Permit Center.",
+ "nearbyHeading": "Window work in our photos",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Replacement windows and a bay were part of the full exterior we photographed in Woburn, 15 miles west, together with new vinyl siding and a curved PVC casing over a Palladian window."
+ },
+ "faqs": [
+  {
+   "q": "Are triple-pane windows worth it here?",
+   "a": "On the north and west walls of an oil- or electric-heated house they can be. For most gas-heated houses, a good double-pane low-e unit with careful air sealing covers it."
+  },
+  {
+   "q": "Can you replace a few windows now and the rest later?",
+   "a": "Yes. Ordering the same line and color later keeps them matched, so keep the model noted on your estimate."
+  },
+  {
+   "q": "Do you haul away the old windows?",
+   "a": "Yes. Old sashes, frames and debris leave with us, and each opening is closed before work moves to the next one."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25040); Mass. DOER energy code adoption list; MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); City of Beverly Municipal Inspections page (read 2026-12-23 via search summary); our project records."
+}

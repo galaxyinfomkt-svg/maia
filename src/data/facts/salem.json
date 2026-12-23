@@ -411,5 +411,11 @@
   "25040",
   "301.2",
   "542800"
- ]
+ ],
+ "researched": {
+  "permitOffice": "City of Salem Inspectional Services (Building Department / Public Property), 98 Washington Street, 2nd floor. Building permit applications are filed online through the Salem Portal (ViewPoint Cloud, Inspectional Services section).",
+  "source": "https://www.salemma.gov/318/Inspectional-Services-Building-Departmen",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the city's own pages (salemma.gov Inspectional Services, Permits and Plumbing Permit pages; direct fetch refused); not fetched directly."
+ }
 }

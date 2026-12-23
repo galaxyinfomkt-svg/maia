@@ -1,0 +1,59 @@
+{
+  "meta": "Boxborough, MA siding and window contractor: 1970s and 1990s homes, condo boards, the Littleton light department meter, and the Old Town Center district.",
+  "intro": "For siding work in Boxborough, MA, Maia Construction drives up from its Charlton shop, 41 road miles away, and handles siding, exterior trim, windows and doors. Boxborough is a young town by Massachusetts standards: very little was built before the war, and most homes date from the 1970s or the 1990s.",
+  "sections": [
+    {
+      "heading": "Two building booms and very little in between",
+      "paragraphs": [
+        "Of 2353 homes the Census counts, only 1% predate 1940. Then come two peaks: 24% built in the 1970s and 29% in the 1990s, with the 1980s at just 5%. The typical year built is 1989. That pattern shows on the street. A 1970s house here is usually a garrison or raised ranch sided in cedar, stained wood lap or early vinyl, with single-pane or first-generation insulated windows. A 1990s house more often has vinyl siding, a vinyl or clad window package and a lot of builder-grade trim wrapped in aluminum coil.",
+        "The two groups fail differently. The 1970s wood walls show cupped boards, open nail holes and rot at the sill plate. The 1990s walls look fine from the road but hide wet sheathing behind window trim that was never flashed, which is why we pull a casing at the estimate before quoting."
+      ]
+    },
+    {
+      "heading": "When the condominium board owns the wall",
+      "paragraphs": [
+        "Boxborough has 1395 detached houses and 807 units in buildings of five or more, a large share for a town this size. In those complexes the siding color, the window style and even the contractor schedule are set by the association. We work from the board's written specification and can price a building or a whole phase, but we cannot change the look of one unit on our own."
+      ]
+    },
+    {
+      "heading": "The meter, the oil fill and the wall",
+      "paragraphs": [
+        "Electric service in Boxborough comes from the Littleton Electric Light & Water Department, a municipal plant, not one of the big utilities. When a wall is stripped around the meter or the service mast, the meter often has to be pulled or the drop loosened, and that is booked with the light department before the job date.",
+        "Heating is mostly oil at 40% and electric at 31%. Oil homes have a fill pipe and a vent through the siding, and many electric homes now have heat pump line sets running down an outside wall. Each one gets a mounting block or a flashed sleeve so the new siding seals around it."
+      ]
+    },
+    {
+      "heading": "Old Town Center and the eighteenth-century houses",
+      "paragraphs": [
+        "The state inventory lists 165 Boxborough buildings. Twenty-nine of them are dated before 1800, and the oldest to 1690. Federal is the second most recorded style with 14, behind Colonial Revival at 17. The Boxborough Old Town Center is on the National Register, which on its own does not limit what a private owner does. On those houses we keep the narrow clapboard reveal and the flat corner boards, and replace wood windows in kind when the sash cannot be saved."
+      ]
+    },
+    {
+      "heading": "Snow, wind and the drive from Charlton",
+      "paragraphs": [
+        "At 316 feet and 30 miles from the coast, Boxborough is assigned a 50 psf ground snow load, higher than most towns east of Worcester, and a 117 mph design wind. There are 136 frost nights in an average year and 29 days that stay below freezing. Ice dams at the eaves and wind-driven rain on the west walls are the usual culprits.",
+        "The trip runs about 58 minutes on I-290, I-495 and Route 20. From the same route we serve Harvard, Acton, Littleton, Stow, Maynard and Ayer. The nearest photographed job is a gambrel in Hudson, 7 miles south, re-sided in olive-green vinyl, and a new carriage house in Marlborough, 10 miles south, was clad in HardiePlank fiber cement."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Boxborough garrison still has its original cedar. Repair or replace?",
+      "a": "If the rot is limited to the bottom courses and the trim, a siding repair keeps the wall. If boards are cupped across whole elevations, a replacement in fiber cement or vinyl ends the cycle of scraping and repainting."
+    },
+    {
+      "q": "Does the energy code change a window replacement here?",
+      "a": "Boxborough adopted the stretch code in July 2020. A like-for-like window swap still has to meet the code's window performance, and we specify units that do."
+    },
+    {
+      "q": "Who books the meter pull with the light department?",
+      "a": "We coordinate the date with the Littleton Electric Light & Water Department, and the homeowner signs anything the department asks of the account holder."
+    },
+    {
+      "q": "Who files the permit?",
+      "a": "The building office issues it and we file the application under HIC #204634."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25024, B25040); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER adoption list; MassGIS utility provider layers",
+  "derived": {}
+}

@@ -1,0 +1,57 @@
+{
+  "meta": "Bolton exterior work on 1980s-2010s colonials and the old farm-era center: siding, trim, windows and doors from our Charlton shop, 35 road miles away.",
+  "intro": "For siding in Bolton, Maia Construction handles the full exterior shell: siding, trim, windows and doors, with no interior work. Most Bolton houses are owner-occupied single-family homes built after 1980, so the usual job is replacing a builder-grade first skin, not peeling back a century of layers.",
+  "sections": [
+    {
+      "heading": "A town of newer colonials",
+      "paragraphs": [
+        "Bolton has 2084 homes, and the median one was built in 1988. Building came in steady waves: 13 percent in the 1980s, 18 percent in the 1990s, 15 percent in the 2000s and 14 percent in the 2010s. Ninety-two percent are single-family houses and 95 percent are lived in by their owners, which means most estimates here are for one family deciding on one house.",
+        "Houses of that age were mostly sided in vinyl or in cedar or pine clapboard over OSB sheathing, with double-pane windows from the original builder. The problems we look for are predictable. Insulated glass loses its seal and fogs between the panes. Window and door corners leak where the original flashing tape was skipped or reversed, and the OSB below them swells and softens. Factory-finished trim boards split at the nails on the south and west walls."
+      ]
+    },
+    {
+      "heading": "The old center and its Federal houses",
+      "paragraphs": [
+        "The older part of town is small but well recorded. The state inventory lists 584 Bolton properties, 53 of them dated before 1800 and the oldest to 1700. The most recorded styles are Federal with 50 entries, Greek Revival with 31 and Cape with 29.",
+        "Five places are on the National Register, including the Bolton Center, East End and Pan historic districts. The inventory shows no local historic district, which is the kind that reviews exterior changes. On a Federal house we keep the thin clapboard reveal, the narrow corner boards and the flat casings that define the style, and on a Cape the low eave line means the window heads sit tight under the frieze."
+      ]
+    },
+    {
+      "heading": "Oil fills, vent hoods and wall penetrations",
+      "paragraphs": [
+        "Sixty-five percent of occupied Bolton homes heat with oil and 16 percent with bottled gas. That puts a fill pipe, a tank vent and often a boiler or furnace vent through the outside wall. Re-siding has to work around each of them with a proper mounting block and flashing, and the clearances around a direct vent are checked against the appliance instructions before new siding goes near it.",
+        "Dryer vents, hose bibs, the electric meter and the outdoor lights get the same treatment. A wall with ten penetrations and none of them flashed will leak at one of them."
+      ]
+    },
+    {
+      "heading": "Weather at 378 feet",
+      "paragraphs": [
+        "The center sits at about 378 feet and 34 miles inland. NOAA's 1991-2020 normals put Bolton at roughly 132 frost nights a year and 31 days that stay below freezing, with 48 inches of precipitation. The code assigns a ground snow load of 50 psf and a design wind speed of 117 mph.",
+        "In practice that means ice building at the eaves on north roofs and meltwater running down the first course of siding. A sound starter strip, a drip edge over the top trim and a kick-out flashing where a roof meets a wall do more for a Bolton house than any siding upgrade."
+      ]
+    },
+    {
+      "heading": "Getting there, and our work nearby",
+      "paragraphs": [
+        "From Charlton it is 35 road miles, about 50 minutes without traffic, by I-290, Route 20 and I-495. We also serve Berlin, Clinton, Hudson, Lancaster, Harvard and Stow.",
+        "The closest photographed job is in Hudson, 4 miles southeast: a full exterior siding installation in olive-green vinyl on a gambrel-roof home. In Marlborough, 7 miles southeast, we clad a new carriage house in HardiePlank fiber-cement siding."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which of your services fits a 1990s Bolton colonial?",
+      "a": "Usually replacement windows first, once the seals fail, then siding replacement if the vinyl is brittle or the sheathing is soft at the openings. Fiber cement is the common choice when owners want a painted look without wood upkeep."
+    },
+    {
+      "q": "Does re-siding in Bolton need a permit?",
+      "a": "Yes. The town's building office issues the building permit, and we file it with the scope and product information."
+    },
+    {
+      "q": "What does the stretch energy code change for my project?",
+      "a": "Bolton has followed the stretch code since January 2017. For window replacement it sets the energy values the new units must meet, so we name the window and its rating in the written scope."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code list",
+  "derived": {}
+}

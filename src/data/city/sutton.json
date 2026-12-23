@@ -1,0 +1,53 @@
+{
+  "meta": "Sutton, MA siding contractor 13 road miles from our Charlton shop: Greek Revival farmhouses, Manchaug mill village, 1980s and 2000s homes.",
+  "intro": "Maia Construction is the siding contractor next door to Sutton, MA: our shop in Charlton is 13 road miles away, and we do siding, exterior trim, windows and doors. Sutton's houses split into two groups, old farmhouses and village homes on one side and houses from the 1980s onward on the other, and the estimate starts by working out which group yours belongs to.",
+  "sections": [
+    {
+      "heading": "Back roads from the shop",
+      "paragraphs": [
+        "The trip from Charlton to Sutton runs on local roads rather than highways, by Charlton Street, Oxford Road and Sutton Avenue, about 27 minutes without traffic. Being that close changes how a job can run. We can open a test section of wall one day and come back with the answer, return for a single storm door, or check a repair after the first hard freeze. Millbury, Auburn, Grafton, Northbridge, Oxford and Douglas are all within seven miles of Sutton and on the same routes."
+      ]
+    },
+    {
+      "heading": "Houses from 1980 forward",
+      "paragraphs": [
+        "Sutton has 3,600 homes by the Census count. The 1980s built 22 percent of them and the 2000s 17 percent, the typical year built is 1981, and 90 percent of homes are owner-occupied. Single-family houses make up 84 percent.",
+        "On a 1980s Sutton Colonial or raised ranch, the original vinyl or cedar is commonly past its life, and the windows from that decade have failed seals and worn balances. The 2000s houses are younger, but some were built with housewrap that was cut rather than lapped at the window heads, and a slow leak shows first as a soft sill or a stained interior casing. A test opening below one window usually tells which kind of wall you have."
+      ]
+    },
+    {
+      "heading": "Farmhouses, Manchaug and the canal",
+      "paragraphs": [
+        "The older side of Sutton is well documented. The state inventory lists 607 buildings, 67 of them dated before 1800, 338 from the 1800s, and the oldest to 1719. Greek Revival is recorded most, at 72, followed by Federal at 31 and Victorian Eclectic at 27. Five National Register districts appear: Sutton Center, West Sutton, the Manchaug Village district, the Blackstone Canal district and the Freegrace Marble Farm district. No local historic district is in our sheet.",
+        "Greek Revival farmhouses carry wide corner pilasters, a deep frieze and gable returns. Mill-village housing tends to be plainer, with narrow clapboard and simple casings. Both reward repair of the existing wood over a full reclad where the boards are still sound."
+      ]
+    },
+    {
+      "heading": "Snow, oil and a wall that stays cold",
+      "paragraphs": [
+        "At about 668 feet, Sutton has 137 frost nights and 32 days that never reach freezing in NOAA's 1991-2020 averages, with 49 inches of precipitation and a code ground snow load of 50 psf. Sixty-five percent of homes heat with oil and 6 percent with wood, so most walls carry an oil fill and vent, and some a chimney chase that needs proper clearance from new siding. Sutton adopted the stretch energy code in January 2012."
+      ]
+    },
+    {
+      "heading": "Questions worth asking at a Sutton estimate",
+      "paragraphs": [
+        "Ask whether the estimate includes removing the old layer or going over it; on these houses a tear-off is nearly always the right call. Ask what happens if rotten sheathing turns up, and get the hidden-damage rate written down. Ask who files the permit; the town's building office issues it, and we file under HIC #204634. And on an older farmhouse, ask which trim pieces will be copied in kind and which simplified."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you have photos of work near Sutton?",
+      "a": "The nearest photographed job on our site is eight miles north in Worcester, where worn cedar shingles on a Dutch Colonial were replaced with blue-grey vinyl and the front porch was rebuilt."
+    },
+    {
+      "q": "Can you repair just the clapboard on an old farmhouse?",
+      "a": "Yes. We replace split or rotted boards with new clapboard at the same reveal, feather it into the sound wall, and prime it ready for paint, which keeps the original exterior."
+    },
+    {
+      "q": "Is a 2000s house too new for siding problems?",
+      "a": "Not always. Most issues on houses that age come from flashing at windows, doors and deck ledgers rather than the siding itself, and they can usually be fixed in a targeted repair."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024, B25040); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR Table 301.2(2); Mass. DOER adoption list"
+}

@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "beverly",
+ "meta": "Clapboard siding in Beverly, MA: Greek Revival, Federal and Colonial walls in wood, fiber cement or vinyl lap, rows laid out to the windows.",
+ "answer": "Maia Construction installs clapboard on Beverly homes in primed pine or cedar, fiber-cement lap or vinyl clapboard, with rows planned so whole boards meet the windows. Corner boards, casings and the base board are mended before new siding goes on, and partly redone walls keep the existing reveal.",
+ "housesHeading": "The older half of Beverly",
+ "houses": [
+  "The state's historic inventory lists 1,108 buildings in Beverly, 534 of them from the 1800s. Among the recorded styles are 92 Greek Revival, 85 Colonial and 78 Federal buildings, all from eras when a wall meant clapboard over board sheathing. On those houses the reveal of each board, the width of the corner boards and the depth of the casings were drawn as one design, and new siding that ignores them looks wrong from the sidewalk.",
+  "Start with the trim. The sloped board at the base of the wall sheds water clear of the sill; when its cap rots, the bottom courses of clapboard go next. Corner boards split at their feet where snow sits against them. Those pieces are rebuilt or replaced first, and only then are boards hung against them.",
+  "Layout comes next. Before the first board goes up, a story pole is marked with every course and checked against window heads and sills, so the wall reads in even rows and no thin strip ends up over a window. Wood boards are primed on every face, back included, so moisture leaving the wall does not curl them."
+ ],
+ "materialHeading": "Three boards, one shadow line",
+ "material": [
+  "Primed pine or cedar is what these houses were built with, and it repaints well on a cycle. Fiber-cement lap gives a painted look without rot, and asks for care at joints, clearances and cut ends. Vinyl clapboard needs the least from the owner, but its shadow line is shallower. A good question at the estimate is what reveal the bidder plans and whether it matches the one the house has now."
+ ],
+ "permitHeading": "District rules and old paint",
+ "permit": "Fish Flake Hill is Beverly's local historic district under chapter 40C, so a clapboard change seen from a public way there can need the commission's certificate before work starts. The city's National Register districts, among them Beverly Center and Beverly Depot - Odell Park, do not by themselves limit a private owner. Paint on old clapboard often contains lead; ask in writing how dust and chips will be kept contained. The building permit goes through the Online Permit Center.",
+ "nearbyHeading": "Vinyl lap on a ranch",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed lap-siding job is a ranch in Woburn, 15 miles west, re-clad in vinyl clapboard during a full exterior that also brought new windows and a curved PVC casing. It is vinyl on a newer house and does not show wood boards on a Greek Revival or Federal front."
+ },
+ "faqs": [
+  {
+   "q": "What is a story pole?",
+   "a": "A straight board marked with every course height for one wall and checked against the windows before installation. It keeps rows even from corner to corner."
+  },
+  {
+   "q": "Can clapboard be installed in winter?",
+   "a": "Fiber cement and vinyl can, with care. Wood needs dry storage and priming in conditions the primer allows, so wood jobs are often planned for milder months."
+  },
+  {
+   "q": "Should I keep my original clapboard?",
+   "a": "If it is sound beneath later siding, it can sometimes be repaired and repainted. Boards cut short or riddled with nail holes from a cover job are usually replaced."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; EPA RRP rule; City of Beverly Municipal Inspections page (read 2026-12-23 via search summary); our project records."
+}

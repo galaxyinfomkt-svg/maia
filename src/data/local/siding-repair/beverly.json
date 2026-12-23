@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "beverly",
+ "meta": "Siding repair in Beverly, MA: wind and storm damage, leaks traced to flashing, cracked vinyl and split boards matched from a hidden wall.",
+ "answer": "Maia Construction fixes siding damage on Beverly houses: panels blown loose, cracked vinyl, split clapboard and lifted shingles, plus the leaks behind them. Step one is finding where water enters; step two is a repair that blends with the wall around it.",
+ "housesHeading": "Weather that finds the weak spot",
+ "houses": [
+  "Beverly's center lies about two miles from the shoreline at an elevation of 29 feet. NOAA's normals give it 47 inches of precipitation a year and two nights at or below zero in an average winter. Storms off the ocean drive rain sideways and pry at loose panel ends, and a cold snap makes old vinyl crack where a ladder leaned against it or a snow shovel caught it.",
+  "A leak indoors usually begins somewhere else. Water that slips in at a window head can run down inside the wall cavity and surface at the baseboard beneath the window below. A ceiling stain under a second-floor wall may come from step flashing where a lower roof meets the siding. Opening a small section beside the visible damage lets us inspect the wrap and flashing before the surface is patched.",
+  "Matching is the other half of the work. A vinyl profile hung decades ago may be out of production, and a sunlit wall drifts from its original shade. Sound panels can be taken from a hidden side of the house and moved to the front, with new stock going where nobody compares it. A clapboard patch needs the same reveal and a primed back; a shingle patch is woven into the courses around it."
+ ],
+ "materialHeading": "Patching versus starting over",
+ "material": [
+  "A repair is worth paying for when the damage sits in one area and the wall around it is still flexible, tight and dry. If panels shatter at a touch on a cold morning, or each fix uncovers rot at the next opening, the money does more as part of a new wall. When we think that point has been reached, our written estimate prices both options so you can compare them."
+ ],
+ "permitHeading": "Repairs, permits and insurance photos",
+ "permit": "Swapping a few damaged pieces counts as ordinary repair under the state code and normally needs no permit. A larger section, or storm damage that reaches sheathing and framing, is filed with the Department of Municipal Inspections through Beverly's Online Permit Center. For an insurance claim, the damage is photographed and dated before work starts and again once it is done.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can one cracked panel be replaced without removing the whole row?",
+   "a": "Yes. A zip tool unlocks the panel above, the cracked piece is cut out, a new one is locked in and nailed, and the upper course is snapped back over it."
+  },
+  {
+   "q": "My clapboard has a few split boards. Repair or bigger job?",
+   "a": "Splits alone are a repair. If they sit over soft sheathing, or the paint keeps failing on that wall, moisture is the cause and it needs a closer look."
+  },
+  {
+   "q": "Do you work on storm damage in winter?",
+   "a": "Yes, with cold-weather care: vinyl is brittle below freezing, so it is cut and handled gently and fastened with room left for summer expansion."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS PRISM 1991-2020 normals; elevation and coast distance from the town fact sheet; 780 CMR; City of Beverly Municipal Inspections page (beverlyma.gov, read 2026-12-23 via search summary)."
+}

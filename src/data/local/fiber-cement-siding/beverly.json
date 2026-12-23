@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "beverly",
+ "meta": "Fiber-cement siding in Beverly, MA: HardiePlank lap, primed or ColorPlus, with clearances for snow, flashed joints and a straightened wall.",
+ "answer": "Maia Construction installs James Hardie fiber-cement siding on Beverly houses, primed for painting or factory finished. Boards go over a straightened wall and new wrap, every butt joint is flashed, cut edges are sealed, and the board stops short of roofs, decks and soil as the maker requires.",
+ "housesHeading": "Fiber cement on a mixed housing stock",
+ "houses": [
+  "Beverly's housing spans old and newer. The Census dates 12% of homes to the 1980s and 7% to the 2010s, alongside a large stock from before 1960. On the newer houses the sheathing is plywood or OSB, usually flat, and fiber cement goes on with little preparation. On older ones the wall is checked with a long straightedge first, because a heavy, rigid board will not flex over a hump the way vinyl can disguise one, and low sun across the wall shows every wave.",
+  "Snow is the local factor for clearances. The state code sets Beverly's ground snow load at 50 psf. Snow and meltwater sitting against the lower edge of a board is the main way fiber cement gets into trouble, so the gap above a roof surface, a deck and the ground is held to the manufacturer's figure, kick-out flashing goes at every roof-to-wall end, and bottom edges are painted.",
+  "Joints are the third point. Each butt joint gets a flashing strip behind it, boards are gapped or butted as the instructions say, and where the profile allows they are blind-nailed so no fastener heads show. Outside corners finish against trim boards, which keeps water away from cut ends."
+ ],
+ "materialHeading": "Lap, shingle and finish",
+ "material": [
+  "HardiePlank lap is the common profile, and shingle-pattern panels can dress a gable. The ColorPlus factory finish is baked on and keeps its color longer than site paint; primed board is painted after installation in any color you choose. Cutting makes silica dust, so boards are cut outdoors with dust-collecting tools. Since the manufacturer's warranty depends on installation to spec, ask that clearances and flashing be written into the quote."
+ ],
+ "permitHeading": "The permit",
+ "permit": "A fiber-cement re-siding is a permit job in Beverly. We file it online with the Department of Municipal Inspections, which accepts applications only through its Online Permit Center, and keep the permit posted on site while the work runs.",
+ "nearbyHeading": "Our photographed fiber cement",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The fiber-cement job in our photos is a new carriage house in Marlborough, 37 miles southwest, clad in HardiePlank. Being new construction, it shows the board and trim on a fresh frame rather than the straightening an older wall can need."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement worth it on a 1950s ranch?",
+   "a": "It can be, if you want a painted-wood look and no rot. On a plain, low wall the gain over vinyl is mostly appearance and rigidity, and the board is heavier and slower to install."
+  },
+  {
+   "q": "Can fiber cement be painted a dark color?",
+   "a": "Yes. Factory finishes include dark shades, and field paint works on primed board. Dark colors show heat and fading more on south walls, so ask how the finish is rated."
+  },
+  {
+   "q": "Does fiber cement need special trim?",
+   "a": "It pairs with PVC or fiber-cement trim boards, set so the siding butts into them with the gaps and flashing the manufacturer specifies."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); US Census ACS 2020-24 (B25034); James Hardie installation instructions; City of Beverly Municipal Inspections page (read 2026-12-23 via search summary); our project records."
+}

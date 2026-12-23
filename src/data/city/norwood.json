@@ -1,0 +1,56 @@
+{
+  "meta": "Norwood, MA siding, trim, windows and doors: 1950s homes, two-families, the specialized energy code adopted in 2024 and the town's online permits.",
+  "intro": "Maia Construction works in Norwood, MA as a siding contractor for the outside of the house: siding, exterior trim, windows and doors. Norwood's homes lean toward the 1950s and toward two- and three-family buildings, and the town sits on the specialized energy code, which shapes how window work is specified.",
+  "sections": [
+    {
+      "heading": "Norwood on the specialized code",
+      "paragraphs": [
+        "Norwood adopted the Massachusetts stretch code in July 2019 and moved to the specialized opt-in code on July 1, 2024, according to the state DOER list. The specialized code mainly changes how new houses and large additions are designed. On an existing home, a re-side or window replacement is still checked against the energy rules, so window performance labels and any wall insulation added during the job should be in the paperwork from the start.",
+        "Applications are filed through the town's Online Permitting System, and the Building Department is at Town Hall, 566 Washington Street, Room 8 on the ground floor."
+      ]
+    },
+    {
+      "heading": "Where the houses come from",
+      "paragraphs": [
+        "Census figures show 13815 homes in Norwood, with a typical build year of 1960. A quarter predate 1940, and the 1950s added 20 percent in one decade, the biggest burst on the chart. Under half of homes, 47 percent, are single-family houses. Two-family and three- or four-unit buildings hold 26 percent, and 3710 homes are in larger buildings.",
+        "The 1950s house in Norwood is often a Cape or a small colonial that has been dormered or expanded. Typical findings: wood clapboard under one or two layers of later siding, original window openings with replacement units set in without new flashing, and fascia and rake boards rotting where gutters have overflowed. The two-families usually show their age at the porches and on the north walls.", "Matched to services, that usually means full siding replacement with new exterior trim on the 1950s Capes, siding repair and porch trim on the two-families, and window or door replacement nearly everywhere. Fiber cement is worth a look for owners who want painted clapboard without repainting wood every few years."
+      ]
+    },
+    {
+      "heading": "The doors job in Norfolk",
+      "paragraphs": [
+        "Eight miles southwest, in Norfolk, we replaced a sliding patio door and installed a fiberglass entry door with sidelights. Each unit was set, insulated and finished with full casing. It is the photographed job closest to Norwood, and the same door type fits many 1950s colonials here. Done right, the sill pan and the casing are what keep it from leaking.",
+        "Nine miles northwest in Natick we stripped and re-clad a split-level in grey vinyl over its brick base, a house type Norwood also has."
+      ]
+    },
+    {
+      "heading": "Town power and outside walls",
+      "paragraphs": [
+        "The Norwood Municipal Light Department supplies electricity. If the meter base must come off the wall so siding can run behind it, the department needs to be part of that schedule.",
+        "Gas heats 62 percent of homes, so sidewall vents are common. They need clearance from operable windows and from doors, which matters when an opening is widened or a door is moved."
+      ]
+    },
+    {
+      "heading": "Style, weather and the drive",
+      "paragraphs": [
+        "MACRIS inventories 303 Norwood buildings, with Colonial Revival and Italianate the most recorded styles. There is no local historic district and no National Register district recorded for the town. The weather is milder than in central Massachusetts, with 129 frost nights a year, but the building code design wind rises to 121 mph here.",
+        "From Charlton we drive 54 road miles, about 75 minutes, on Route 20, I-90 and I-95. Canton, Dedham, Walpole, Medfield, Sharon and Dover are on our list too."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the specialized code apply to my replacement windows in Norwood?",
+      "a": "Window replacement is held to the energy rules in force in the town. Ask the Building Department about your exact scope; the window labels are what get checked."
+    },
+    {
+      "q": "Can you replace an entry door and sidelights without redoing the siding?",
+      "a": "Yes. The door, sidelights, sill pan and casing are replaced, and the siding is patched or trimmed in around the new unit."
+    },
+    {
+      "q": "Who resets my electric meter after a re-side?",
+      "a": "In Norwood it is the Norwood Municipal Light Department, not a private utility."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 5-year; MACRIS via MassGIS; Mass. DOER energy code adoption list; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; MassGIS utility layers; norwoodma.gov/departments/building (via search summary, checked 2026-12-14); our project records"
+}

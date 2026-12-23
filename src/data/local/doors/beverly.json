@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "beverly",
+ "meta": "Entry, patio and storm doors in Beverly, MA: level thresholds, sill pans, fiberglass or steel, Pella sliders and ProVia storm doors.",
+ "answer": "Maia Construction installs front entry doors, sliding and hinged patio doors and storm doors in Beverly homes. The work starts with the opening: square framing, a flashed sill pan and a threshold at the right height, then a unit fixed into the studs and trimmed inside and out.",
+ "housesHeading": "A door is only as good as its opening",
+ "houses": [
+  "Sixty percent of Beverly's homes are lived in by their owners, according to the Census, and on a detached house the front door is the one piece of the exterior people touch every day. When it sticks in August and leaks cold air in January, the slab gets blamed. Far more often the cause is the frame: settled out of square, a sill rotted by water that was never flashed out, or hinges hanging on short screws in soft jamb wood.",
+  "On a 1950s house the back door often opens onto a deck or stoop added years later, and the threshold may sit too low or too high for it. Rain running off a deck surface into a door sill is a slow source of floor and rim joist rot. We check the floor framing at the sill, and the flashing above any deck ledger, before choosing a unit.",
+  "Patio doors bring their own demands. A slider's track has to be dead level and fully supported or the panel drags; a French door needs an opening square to a small tolerance so both leaves meet. Each one is set on a sill pan, shimmed at the hinge and latch points and fastened through to the framing."
+ ],
+ "materialHeading": "What the door is made of",
+ "material": [
+  "Fiberglass is the stable choice for an entry that takes weather head on; it does not swell, rust or dent. Insulated steel performs well under a porch roof. For glass doors to a yard, Pella sliders are among the units we have installed, along with hinged French pairs; for storm doors, ProVia is a line we have hung. Ask about the threshold profile and how the door seals at the bottom, since that is where most drafts come in."
+ ],
+ "permitHeading": "Permits, the drive and nearby towns",
+ "permit": "A door set into its existing opening is generally ordinary repair; enlarging an opening or changing its framing goes to the Department of Municipal Inspections at 8 Dane Street through Beverly's Online Permit Center. The drive from our Charlton shop is 75 road miles, about 101 minutes without traffic by I-90, I-95 and Route 128, and the same trip covers Danvers, Peabody and Salem.",
+ "nearbyHeading": "Door work we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our photographed door job is in Norfolk, 38 miles southwest. An aging sliding patio door was swapped for a new one, and a fiberglass entry with sidelights went in, each insulated around the frame and finished in full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can a new door fit my old opening without changing the trim?",
+   "a": "Sometimes. A unit sized to the rough opening keeps the casing. If the opening is out of square or the sill is rotted, the trim comes off so the framing can be corrected."
+  },
+  {
+   "q": "Is a sidelight worth adding?",
+   "a": "It brings light into a dark front hall, but it means a wider opening, new framing and a permit. We can price both versions at the estimate."
+  },
+  {
+   "q": "How long is the house open during a door change?",
+   "a": "Only while the unit is being swapped. A door opening is never left unsecured overnight."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003); 780 CMR; City of Beverly Municipal Inspections page (beverlyma.gov, read 2026-12-23 via search summary); route from Charlton via the fact sheet; our project records."
+}

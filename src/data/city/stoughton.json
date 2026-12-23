@@ -1,0 +1,54 @@
+{
+  "meta": "Stoughton siding contractor for 1960s and 1970s raised ranches and splits, condos and older Federal houses. Siding, trim, windows and doors.",
+  "intro": "Stoughton's housing peaked in the 1970s, which account for 20% of its 11,742 homes, the biggest single decade on the Census table. Maia Construction, working from Charlton 61 road miles away, re-sides those houses and replaces their trim, windows and doors, along with the older and newer homes around them.",
+  "sections": [
+    {
+      "heading": "Raised ranches and split-levels of the 1960s and 1970s",
+      "paragraphs": [
+        "The 1960s add another 16%, so the two decades together hold 36% of Stoughton homes, and 71% of the stock is older than 1980. The typical year built is 1969. Houses of that era in this region were built as raised ranches, split-levels and garrison Colonials, often with a brick or plywood-panel lower story and aluminum or early vinyl above.",
+        "On those houses the trouble spots repeat. The joint where upper siding meets a brick face is often unflashed, so water runs behind it. Plywood panels soften at the bottom edge. Aluminum dents and chalks, and the original sliders and double-hungs have long since lost their seals. A full siding replacement with new windows, done as one scope, is the usual answer.", "The split-level entry is its own small project. Those houses put the front door at a half-landing between floors, often with sidelights and an exposed threshold that takes rain straight off the roof. A new door with a sill pan, a proper drip cap above the frame and new casing usually ends the water stain on the landing floor, and it can go in before or after the siding without changing the trim plan. On houses older than these, expect lead in the original paint, and we contain and clean any surface we disturb."
+      ]
+    },
+    {
+      "heading": "A small historic inventory and no districts",
+      "paragraphs": [
+        "MACRIS lists only 109 buildings in Stoughton, 18 of them dated before 1800 and the oldest dated 1732. Federal (14), Colonial (12) and Greek Revival (10) are the styles recorded most. No local or National Register historic district appears for Stoughton on the state layers, so design review is not a usual step here. The few Federal and Greek Revival houses still deserve trim rebuilt to their original proportions."
+      ]
+    },
+    {
+      "heading": "Near-coastal weather on the walls",
+      "paragraphs": [
+        "Stoughton is 13 miles from the coast. The state code sets a 122 mph design wind and a 35 psf ground snow load, and NOAA counts about 119 frost nights and 51 inches of precipitation a year. Wind-driven rain is the main load on a wall here, which is why we tape window flanges, lap housewrap shingle-fashion and fasten siding to the high-wind schedule on the exposed sides."
+      ]
+    },
+    {
+      "heading": "Condominiums and attached homes",
+      "paragraphs": [
+        "Stoughton has 931 attached homes and 2,237 homes in buildings of five or more units. For an association, we write one estimate per building with every wall, door and window counted, and we schedule work so each unit keeps a usable entry. Siding repair, door replacement and trim replacement on balconies and stair landings are the common requests on those buildings."
+      ]
+    },
+    {
+      "heading": "Getting to Stoughton and the nearest jobs",
+      "paragraphs": [
+        "From Charlton the drive is about 83 minutes without traffic by I-90, I-95 and Route 20. We also serve Canton, Randolph, Sharon, Norwood, Braintree and Walpole. The town has been on the stretch energy code since July 2015, which sets the rating for the replacement windows we order.",
+        "The photographed job closest to Stoughton is a sliding patio door and a fiberglass entry door with sidelights in Norfolk, 11 miles west. The most relevant one for a raised ranch is in Natick, 16 miles northwest: a split-level whose siding was torn off and replaced in grey vinyl over the original brick base, with black shutters and white trim."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should the brick on my raised ranch be covered?",
+      "a": "Usually not. Sound brick is left as it is, and the work goes into flashing the joint where siding meets the top of the brick, which is where most leaks on these houses start."
+    },
+    {
+      "q": "Is T1-11 or plywood siding worth saving?",
+      "a": "If the bottom edges are swollen or the face is peeling, replacement is the practical choice. We remove the panels, check the sheathing and side over a new drainage layer."
+    },
+    {
+      "q": "Who files the permit in Stoughton?",
+      "a": "We do, as the contractor, with the town's building office, using our HIC number 204634."
+    }
+  ],
+  "derived": {"36": "16+20"},
+  "sources": "US Census ACS 2020-2024 (B25024, B25034, B25035); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed. Table 301.2(2); Mass. DOER; our project records."
+}

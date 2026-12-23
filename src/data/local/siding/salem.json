@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "salem",
+ "meta": "Vinyl siding in Salem, MA for two-families, three-deckers and tall walls in a 119 mph design wind zone. Insulated or standard panel, written price.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding on Salem houses, from single-family Colonials to the two-, three- and four-unit buildings that make up much of the city. Each wall gets drainable housewrap, flashed openings and nailing set for the coastal wind load, and the price comes in writing at no charge.",
+ "housesHeading": "A city of stacked apartments",
+ "houses": [
+  "Salem is a multi-family city. The Census puts 47% of its homes in buildings with two to four units, against 24% in single-family houses, and counts 3,743 homes in two-unit buildings and 4,417 in three- and four-unit buildings. For vinyl that means tall walls: two and three stories of siding on a single plane, often with stacked porches across the front and a narrow side yard where staging has to fit between two buildings.",
+  "Height changes how vinyl behaves. A run from the foundation to a third-floor eave expands and contracts as one long sheet, so every panel has to hang free on its nails, with the nail centered in the slot and room left at each J-channel and corner post. Vinyl pinned tight on a building this size ripples on the first hot afternoon and chatters in the first hard wind. On a narrow lot the side wall a neighbor sees from a few feet away is often the one patched with odd panels over the years, and it gets the same care as the front.",
+  "Wind is the other reason for care. The state code assigns the city a design wind speed of 119 mph, and the suction on a gable end or an upper corner of a three-story wall is stronger than on a low ranch. The panel's published wind rating is checked against that figure, and the fastener spacing follows the maker's instructions for that rating, tighter at corners and gables."
+ ],
+ "materialHeading": "Picking a panel for an older multi-family wall",
+ "material": [
+  "Insulated vinyl has a rigid foam backer laminated to the panel. On a wall framed long before modern insulation, that backer adds a continuous layer outside the studs and gives a stiffer face that lies flat over board sheathing that is rarely true. In a two-family where each unit pays its own heating bill, ask whether the foam is quoted on every elevation or only the main ones. A heavier standard panel is a fair choice on a sheltered rear wall. Dark colors absorb more sun and move more, so check the color against the manufacturer's limits for a south or west wall."
+ ],
+ "permitHeading": "Filing the permit in Salem",
+ "permit": "A re-siding job in Salem needs a building permit, which is applied for online through the Salem Portal, the system the city uses for Inspectional Services applications. We file it as the contractor under HIC #204634, so the permit card and the inspections are in our name.",
+ "nearbyHeading": "A vinyl job to look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "Our photographed vinyl work includes a gambrel-roof home in Hudson, 35 miles west, clad end to end in olive-green vinyl with clean, weather-tight finishing. It is a single-family house, so it shows the panel work and its trim rather than a stacked multi-family wall."
+ },
+ "faqs": [
+  {
+   "q": "Can one unit of a two-family be re-sided and the other left alone?",
+   "a": "Only if the walls divide that way, and they rarely do. A two-family usually shares every elevation, so the owners decide together and the scope covers whole walls rather than one unit's share."
+  },
+  {
+   "q": "Will new vinyl stop the drafts in my apartment?",
+   "a": "It helps a little. Taped housewrap and a foam-backed panel cut some air movement through the wall, but most drafts come through windows, doors and gaps at the sill plate, which siding does not touch."
+  },
+  {
+   "q": "How do you stage a three-story wall on a tight lot?",
+   "a": "With pump jacks or pipe staging sized to the space, and with the neighbor's consent when it has to stand over the line. We walk the lot at the estimate to plan where it goes."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); City of Salem Inspectional Services pages (salemma.gov, read 2026-12-23 via search summary); our project records."
+}

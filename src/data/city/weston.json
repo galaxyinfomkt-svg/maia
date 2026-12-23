@@ -1,0 +1,56 @@
+{
+  "meta": "Weston, MA siding contractor: 486 Colonial Revival houses on record, 134 Contemporaries, the Crescent Street district and the 2024 specialized code.",
+  "intro": "Maia Construction does siding, exterior trim, window and door work for Weston, MA homeowners, an hour's drive from our Charlton shop. Weston is almost entirely single-family, and its exteriors split between large Colonial Revival houses from the early 1900s and a notable group of mid-century Contemporary homes that need a different hand.",
+  "sections": [
+    {
+      "heading": "Mid-century Contemporaries",
+      "paragraphs": [
+        "The state inventory records 134 Weston buildings as Contemporary, the second most common style after Colonial Revival. These are the flat- or low-roofed houses of the 1950s through the 1970s, with vertical tongue-and-groove or board-and-batten siding, flush trim, clerestory windows and walls of glass facing the yard. They were designed to look plain, and every edge shows.",
+        "They also fail in their own ways. Vertical boards take water at the bottom end grain, flat roofs with thin fascias leak at the edge, and the large fixed glass panels are often single-glazed or in early insulated units whose seals have failed. A re-side here keeps the vertical lines and the minimal trim, usually in clear cedar or a smooth fiber cement panel, and the window work is custom sizing rather than stock units."
+      ]
+    },
+    {
+      "heading": "Colonial Revival estates and older farmhouses",
+      "paragraphs": [
+        "MACRIS lists 1411 Weston buildings. Colonial Revival accounts for 486, and 697 entries are dated to the first half of the 1900s. Another 286 date to the 1800s and 63 to before 1800, the oldest from 1650. Postwar Traditional, Queen Anne, Cape and Ranch round out the list.",
+        "A large Colonial Revival house carries a lot of trim: dentil cornices, fluted pilasters at the entry, pedimented dormers and multi-light wood windows. On these houses the trim and the windows usually matter more than the siding. We repair sound wood, mill replacements to the existing profile, and restore or replace sash so the light pattern stays the same.",
+        "Crescent Street is a local historic district, so exterior changes there go through the historic district commission first. Kendal Green, Silver Hill, Glen Road and several others are on the National Register, which on its own does not restrict private work."
+      ]
+    },
+    {
+      "heading": "The housing numbers",
+      "paragraphs": [
+        "The Census counts 3969 homes in Weston with a typical year built of 1964. Single-family homes make up 88% and owner occupancy is also 88%. About 23% of homes predate 1940 and 16% come from the 1950s, the largest postwar decade. Gas heats 68% of homes and oil 20%.",
+        "Weston moved to the stretch energy code in January 2012 and the specialized code in July 2024. Additions and major renovations feel those changes most; a replacement window still has to meet the code's performance values. The building office issues the permit, and we file it under HIC #204634."
+      ]
+    },
+    {
+      "heading": "Climate at the town center",
+      "paragraphs": [
+        "Weston sits 182 feet up and 18 miles from the coast. NOAA averages show 132 frost nights, 27 days that never warm above freezing, 4 nights at or below zero and 48 inches of precipitation. The building code sets a 40 psf ground snow load and a 119 mph design wind. On a wooded lot, trees close to the house keep a wall shaded and damp, and mildew and soft trim on the north side are then the first things we look for."
+      ]
+    },
+    {
+      "heading": "The drive and the nearest work",
+      "paragraphs": [
+        "We come in on I-90, Route 20 and Route 27, about 60 minutes from Charlton, and serve Wayland, Lincoln, Waltham, Newton, Wellesley and Lexington on the same trip. Our nearest photographed jobs are a split-level in Natick, 7 miles south, re-sided in grey vinyl over its brick base, and a Cape in Framingham, 8 miles southwest, re-sided in navy-blue vinyl."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you match the vertical siding on a Weston Contemporary?",
+      "a": "Yes. We match board width, groove and batten spacing in cedar or a smooth fiber cement panel, and keep the trim as thin as the original."
+    },
+    {
+      "q": "Do you restore old wood windows or only replace them?",
+      "a": "Both. If the sash and frame are sound, repair keeps the original glass pattern. If not, we replace with units in matching light layout, such as Marvin."
+    },
+    {
+      "q": "My house is in the Crescent Street district. What comes first?",
+      "a": "The historic district commission review. We can bring drawings and material samples to it, and file for the building permit once it approves."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER adoption list",
+  "derived": {}
+}

@@ -1,0 +1,57 @@
+{
+  "meta": "Reading, MA siding contractor with a cedar shingle job in town: postwar Capes and colonials, three local historic districts, Lowell Street permits, RMLD.",
+  "intro": "Maia Construction is a siding contractor that has worked in Reading: we re-clad a gambrel-roofed addition here in hand-coursed western red cedar shingles. We handle siding, trim, windows and doors on Reading houses, most of them single-family homes from before 1980, from our shop in Charlton.",
+  "sections": [
+    {
+      "heading": "The cedar addition in Reading",
+      "paragraphs": [
+        "The job is photographed in our project gallery: hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards. Shingles on a gambrel have to turn the break in the roof line and meet the trim at every slope change, which is where hand coursing pays off over panels.",
+        "Our other nearby job is 4 miles southwest in Woburn, a full exterior on a ranch: new vinyl siding, replacement windows, a bay window and curved PVC trim cut on site to fit a Palladian arch."
+      ]
+    },
+    {
+      "heading": "Reading's postwar houses and older core",
+      "paragraphs": [
+        "There are 9951 homes in Reading. The median was built in 1960, and 51 percent predate that year; 27 percent go back before 1940. The 1950s added 15 percent, the 1960s 13 and the 1970s 11. Seventy-one percent are single-family houses and 82 percent are owner-occupied, while 1856 homes sit in buildings of five or more units.",
+        "The 1950s and 1960s Capes, ranches and colonials were mostly built with wood clapboard or cedar shingles, and many were later covered with aluminium or vinyl. Their soft spots are the sills and trim at the back door and under the kitchen window, the bottom courses near the driveway, and the joint where a later addition meets the original wall."
+      ]
+    },
+    {
+      "heading": "Three local districts and the inventory",
+      "paragraphs": [
+        "Reading has three local historic districts: Kemp Place, Summer Avenue and West Street. Visible exterior changes inside them go to the historic district commission before the work starts. The Reading Common and Woburn Street historic districts are on the National Register.",
+        "The state inventory lists 419 properties, 41 of them dated before 1800 and the oldest to 1694. Greek Revival heads the list with 74 entries, then Colonial Revival with 69, Federal with 55 and Queen Anne with 46. Cedar shingles and wood clapboard are the original materials on most of those houses."
+      ]
+    },
+    {
+      "heading": "Coastal air, eleven miles in",
+      "paragraphs": [
+        "Reading sits about 91 feet above sea level and 11 miles from the coast. NOAA's 1991-2020 normals count roughly 122 frost nights a year, 27 days below freezing all day and 49 inches of precipitation. The code assigns a 50 psf ground snow load and a 118 mph design wind speed.",
+        "Damp east winds are the reason we use stainless or hot-dipped nails on cedar here and leave space behind the shingles for the back to dry. Paint on the windward clapboard of the older houses also fails sooner, so we check those walls first before a house is re-sided."
+      ]
+    },
+    {
+      "heading": "Permit, light department and energy code",
+      "paragraphs": [
+        "The Building Division at Town Hall on Lowell Street issues building permits through the town's online system, OpenGov. The application carries the signed contract, the HIC registration and the workers' compensation affidavit; we prepare and file it.",
+        "Electricity comes from the Reading Municipal Light Department, so when a re-siding job requires the service mast or meter to come off the wall, that disconnect is arranged with the light department. Reading adopted the stretch energy code in January 2021, which sets the efficiency of the new windows."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How far is Reading from your shop?",
+      "a": "It is 61 road miles from Charlton, about 84 minutes with no traffic, on I-90, I-95 and Route 20. We also take jobs in Wakefield, Stoneham, Woburn, Burlington, Melrose and Winchester."
+    },
+    {
+      "q": "Can cedar shingles go on an addition when the house has vinyl?",
+      "a": "Yes. Our Reading job is an addition finished in cedar with new white trim and corner boards. Matching trim and a clean corner detail tie two materials together so the change reads as intentional."
+    },
+    {
+      "q": "Which service fits a 1950s Reading Cape?",
+      "a": "If aluminium covers the original wood, siding replacement with trim repair. If the siding is sound but the sash rattle, start with windows. A rotted back door sill is a door job with a new pan flashing."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code list; MassGIS utility layers; readingma.gov/497/Permitting-Application-Information",
+  "derived": {}
+}

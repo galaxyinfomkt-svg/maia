@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "beverly",
+ "meta": "Cedar shingle siding in Beverly, MA: hand-laid red or white cedar, breathable backing, stainless nails near the coast, repairs woven in.",
+ "answer": "Maia Construction installs and repairs cedar shingles on Beverly homes. Each course is laid by hand in red or white cedar, natural or pre-finished, over a backing that lets the wood dry, with two corrosion-resistant nails per shingle, and worn patches are woven into the existing wall.",
+ "housesHeading": "A long shingle history",
+ "houses": [
+  "Beverly's oldest dated building in the state inventory is from 1636, and 133 recorded buildings predate 1800. The inventory also lists 158 Colonial Revival buildings, the most of any style in the city, a style that often put shingles on gables, upper stories or whole walls. A shingle wall ages unevenly: faces turned to the weather go silver first, while a wall under a deep porch roof can stay brown for decades.",
+  "Coursing is the craft. Each row laps the one below so that joints sit at least an inch and a half apart from course to course, keyways stay tight, and corners are woven or finished against corner boards to match the house. A wall laid in a hurry shows it from across the street: wandering lines and joints stacked like a ladder.",
+  "Drying is the rest of it. Cedar lasts when its back can breathe and its face sheds water. A rainscreen mat or breathable underlayment behind the shingles, a bottom course held up off the ground and off any roof below, and stainless or hot-dipped nails in this salt air keep shingles from cupping, splitting and streaking."
+ ],
+ "materialHeading": "Choosing cedar for a Beverly house",
+ "material": [
+  "Eastern white cedar is the traditional shingle on this coast and weathers grey without help. Western red cedar is a little more stable and takes stain evenly. Pre-finished shingles, stained or primed at the mill, keep their color longer than a finish brushed on later. For a repair, new shingles will be lighter than the old wall for a season or two; a bleaching oil can bring them closer sooner."
+ ],
+ "permitHeading": "Permit for a shingle wall",
+ "permit": "Re-shingling a wall is filed with Beverly's Department of Municipal Inspections through the Online Permit Center, and we take care of the application. A small repair woven in with matching shingles is ordinary maintenance and usually needs nothing filed.",
+ "nearbyHeading": "Shingles we hand-coursed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Twelve miles west in Reading, we hand-coursed western red cedar on a gambrel-roofed addition and trimmed it out with new white corner boards. That is our nearest photographed shingle work."
+ },
+ "faqs": [
+  {
+   "q": "Why are my shingles turning black?",
+   "a": "Mildew and grime grow on shingles that stay damp, usually on north walls or under trees. A suitable wash and time to dry often bring the color back."
+  },
+  {
+   "q": "Can shingles go on over my old siding?",
+   "a": "Shingles need a flat, nailable base and a drying gap behind them, so the old siding normally comes off first."
+  },
+  {
+   "q": "Should shingles be stained or left natural?",
+   "a": "Both work. Natural cedar weathers grey on its own; a penetrating stain sets a color and slows weathering, and it needs renewing from time to time."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; City of Beverly Municipal Inspections page (read 2026-12-23 via search summary); our project records."
+}

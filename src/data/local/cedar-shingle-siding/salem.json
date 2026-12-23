@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "salem",
+ "meta": "Cedar shingle siding in Salem, MA: hand-coursed red or white cedar, stainless nails for salt air, and single shingles woven into old walls.",
+ "answer": "Maia Construction installs and repairs cedar shingle siding on Salem houses, hand-coursing red or white cedar over a breathable underlayment and fastening each shingle with two stainless or hot-dipped nails. Damaged areas can be woven into the existing wall, and the estimate is written.",
+ "housesHeading": "Shingles on a very old city",
+ "houses": [
+  "Salem's recorded building history starts early. The state inventory dates its oldest building to 1637 and lists 212 buildings from before 1800. Wood shingles have covered New England walls through that whole span, and in a city with harbor air a short walk away, shingles weather to grey quickly on the exposed faces while sheltered walls stay brown far longer.",
+  "Salt and damp settle the fastener question. Plain steel nails rust inside a shingle, bleed streaks down the course below and eventually let go. For new work this near the coast, stainless nails are the sound choice, two per shingle, set high enough to be hidden by the next course. Joints are offset at least an inch and a half from the course below, so water cannot run straight through to the wrap.",
+  "The back of a shingle matters as much as its face. A shingle that stays wet from behind cups, splits and grows moss. A rainscreen mat or a breathable underlayment gives it an air gap to dry into, and the lowest course is kept up off the ground and off any roof surface where water and snow linger."
+ ],
+ "materialHeading": "Red or white cedar, raw or finished",
+ "material": [
+  "Western red cedar is stable and takes stain evenly; eastern white cedar is the traditional New England shingle and turns silver-grey on its own. Pre-finished shingles arrive with the color applied at the mill and hold it longer than a stain brushed on in the field. New shingles woven into an old wall start lighter than the weathered ones around them and need a season or two to blend. On a partial repair, ask to see a sample board held against the wall before the order is placed."
+ ],
+ "permitHeading": "Permits and district review",
+ "permit": "Re-shingling a whole wall in Salem calls for a building permit, which we file through the city's online portal for Inspectional Services. A house in a local historic district, the Derby Street district among them, may need the commission's sign-off before shingles replace clapboard or the reverse, since that changes what the street sees. Swapping a handful of split shingles in kind is ordinary repair.",
+ "nearbyHeading": "Shingle work you can see",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our nearest photographed shingle job is in Reading, 11 miles west: hand-coursed western red cedar on a gambrel-roofed addition, finished with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "How long before new shingles match the old ones?",
+   "a": "Untreated cedar evens out after a season or two of sun and rain, faster on the south and harbor sides. A bleaching stain can speed it along."
+  },
+  {
+   "q": "Should cedar shingles be painted?",
+   "a": "Usually not. Paint seals moisture into a shingle wall. A penetrating stain or a natural finish lets the wood dry, and it is simpler to renew."
+  },
+  {
+   "q": "Can the shingles under one window be fixed without redoing the wall?",
+   "a": "Yes. Damaged shingles are split out, the old nails cut, and new ones slipped in and fastened under the course above, with the window flashing checked while it is open."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; City of Salem Inspectional Services pages (read 2026-12-23 via search summary); our project records."
+}

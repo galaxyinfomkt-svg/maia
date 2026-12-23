@@ -35,6 +35,10 @@
   "date": "2026-12-08",
   "sha": "d4e80cf2c6"
  },
+ "cedar-shingle-siding/beverly": {
+  "date": "2026-12-23",
+  "sha": "fa96124bcb"
+ },
  "cedar-shingle-siding/blackstone": {
   "date": "2026-12-08",
   "sha": "6c514a4172"
@@ -299,6 +303,10 @@
   "date": "2026-12-08",
   "sha": "3b51bb4f99"
  },
+ "cedar-shingle-siding/salem": {
+  "date": "2026-12-23",
+  "sha": "861cdac739"
+ },
  "cedar-shingle-siding/saugus": {
   "date": "2026-12-23",
   "sha": "c6ed5913fc"
@@ -462,6 +470,10 @@
  "clapboard-siding/berlin": {
   "date": "2026-12-08",
   "sha": "be7ab0ba2d"
+ },
+ "clapboard-siding/beverly": {
+  "date": "2026-12-23",
+  "sha": "d4eab63474"
  },
  "clapboard-siding/blackstone": {
   "date": "2026-12-08",
@@ -727,6 +739,10 @@
   "date": "2026-12-08",
   "sha": "f93d7d554a"
  },
+ "clapboard-siding/salem": {
+  "date": "2026-12-23",
+  "sha": "dcb73d1c76"
+ },
  "clapboard-siding/saugus": {
   "date": "2026-12-23",
   "sha": "1ee58e99d1"
@@ -890,6 +906,10 @@
  "doors/berlin": {
   "date": "2026-12-08",
   "sha": "84b03fbcfb"
+ },
+ "doors/beverly": {
+  "date": "2026-12-23",
+  "sha": "5fa386d09b"
  },
  "doors/blackstone": {
   "date": "2026-12-08",
@@ -1155,6 +1175,10 @@
   "date": "2026-12-08",
   "sha": "75d7f2c4a8"
  },
+ "doors/salem": {
+  "date": "2026-12-23",
+  "sha": "683478588a"
+ },
  "doors/saugus": {
   "date": "2026-12-23",
   "sha": "1f7f5554d6"
@@ -1318,6 +1342,10 @@
  "exterior-trim/berlin": {
   "date": "2026-12-08",
   "sha": "41c04e996b"
+ },
+ "exterior-trim/beverly": {
+  "date": "2026-12-23",
+  "sha": "7b50fa7e4f"
  },
  "exterior-trim/blackstone": {
   "date": "2026-12-08",
@@ -1583,6 +1611,10 @@
   "date": "2026-12-08",
   "sha": "3be9d93586"
  },
+ "exterior-trim/salem": {
+  "date": "2026-12-23",
+  "sha": "686f40ea31"
+ },
  "exterior-trim/saugus": {
   "date": "2026-12-23",
   "sha": "61cef5748c"
@@ -1746,6 +1778,10 @@
  "fiber-cement-siding/berlin": {
   "date": "2026-12-08",
   "sha": "846c76bba6"
+ },
+ "fiber-cement-siding/beverly": {
+  "date": "2026-12-23",
+  "sha": "1db290e6f1"
  },
  "fiber-cement-siding/blackstone": {
   "date": "2026-12-08",
@@ -2011,6 +2047,10 @@
   "date": "2026-12-08",
   "sha": "ed05dc00d2"
  },
+ "fiber-cement-siding/salem": {
+  "date": "2026-12-23",
+  "sha": "5f23549b22"
+ },
  "fiber-cement-siding/saugus": {
   "date": "2026-12-23",
   "sha": "2cc742ed3b"
@@ -2174,6 +2214,10 @@
  "siding-repair/berlin": {
   "date": "2026-12-08",
   "sha": "e6bfbfb18f"
+ },
+ "siding-repair/beverly": {
+  "date": "2026-12-23",
+  "sha": "433ef1de42"
  },
  "siding-repair/blackstone": {
   "date": "2026-12-08",
@@ -2439,6 +2483,10 @@
   "date": "2026-12-08",
   "sha": "a77ef88730"
  },
+ "siding-repair/salem": {
+  "date": "2026-12-23",
+  "sha": "1ca388997d"
+ },
  "siding-repair/saugus": {
   "date": "2026-12-23",
   "sha": "eca34151ec"
@@ -2602,6 +2650,10 @@
  "siding-replacement/berlin": {
   "date": "2026-12-08",
   "sha": "4d056e37d5"
+ },
+ "siding-replacement/beverly": {
+  "date": "2026-12-23",
+  "sha": "b46114bea3"
  },
  "siding-replacement/blackstone": {
   "date": "2026-12-08",
@@ -2867,6 +2919,10 @@
   "date": "2026-12-08",
   "sha": "460c334360"
  },
+ "siding-replacement/salem": {
+  "date": "2026-12-23",
+  "sha": "11310fef07"
+ },
  "siding-replacement/saugus": {
   "date": "2026-12-23",
   "sha": "f3c1679858"
@@ -3030,6 +3086,10 @@
  "siding/berlin": {
   "date": "2026-12-08",
   "sha": "efa402fe34"
+ },
+ "siding/beverly": {
+  "date": "2026-12-23",
+  "sha": "2227585b9d"
  },
  "siding/blackstone": {
   "date": "2026-12-08",
@@ -3295,6 +3355,10 @@
   "date": "2026-12-08",
   "sha": "45a0fe911a"
  },
+ "siding/salem": {
+  "date": "2026-12-23",
+  "sha": "0928d23f26"
+ },
  "siding/saugus": {
   "date": "2026-12-23",
   "sha": "a7cf836ac9"
@@ -3458,6 +3522,10 @@
  "windows/berlin": {
   "date": "2026-12-08",
   "sha": "44dd3de7b3"
+ },
+ "windows/beverly": {
+  "date": "2026-12-23",
+  "sha": "80913879f8"
  },
  "windows/blackstone": {
   "date": "2026-12-08",
@@ -3722,6 +3790,10 @@
  "windows/rutland": {
   "date": "2026-12-08",
   "sha": "41dfdbd29a"
+ },
+ "windows/salem": {
+  "date": "2026-12-23",
+  "sha": "a552285213"
  },
  "windows/saugus": {
   "date": "2026-12-23",

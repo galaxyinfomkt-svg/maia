@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "beverly",
+ "meta": "Vinyl siding in Beverly, MA for post-war Capes, ranches and older detached houses: insulated or standard panel, hung loose, wrapped and flashed.",
+ "answer": "In Beverly, Maia Construction puts vinyl siding on everything from the post-war Capes and ranches of the 1950s to older detached houses near the center. Standard or foam-backed panels go over taped housewrap with every opening flashed, and the scope and price arrive on paper at no cost.",
+ "housesHeading": "Mostly detached, mostly mid-century",
+ "houses": [
+  "Half of Beverly's homes are single-family, and the Census counts 8,902 detached houses in the city. The typical year built is 1956, and the 1950s alone account for 16% of the housing. A house of that generation is a modest box: one or one-and-a-half stories, a low roof, plain eaves and long stretches of unbroken wall. Those plain elevations are where vinyl shows its installation, good or bad, because there is no trim or porch to hide a wavy course.",
+  "Vinyl grows and shrinks with the temperature, so it is hung rather than fastened hard: nails centered in the slots and left a credit card's thickness proud, with clearance at every channel and corner post. A pinned panel on a long ranch wall waves in the July sun. Overlaps are staggered so no seam stacks above another from course to course, and on the front they face away from the driveway and walk, where people actually look.",
+  "Beverly sits close to open water, and the state code puts its design wind speed at 119 mph. Gable ends and the top corners of a wall take the hardest suction, so the panel's wind rating and the nail spacing its maker requires are confirmed at ordering, not after the first winter storm."
+ ],
+ "materialHeading": "Foam-backed panel on a 1950s wall",
+ "material": [
+  "Walls framed in the 1950s often hold thin batts or none, and the stud cavities usually stay closed during a re-siding. That is where insulated vinyl earns its place: the foam backer adds an unbroken layer outside the framing and stiffens the panel so it lies straighter on long walls. On a house whose walls were already blown full of insulation, a heavier standard panel can be the smarter use of the budget. Ask what thickness and what wind rating the quote specifies."
+ ],
+ "permitHeading": "Filing in Beverly",
+ "permit": "Beverly stopped taking paper building applications; the permit for new siding goes through the city's Online Permit Center, run by the Department of Municipal Inspections. We submit it as the contractor, with HIC #204634 on the application.",
+ "nearbyHeading": "A Cape we re-sided",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "For a post-war shape like many in Beverly, look at the Cape in Framingham, 33 miles southwest, where we replaced all the vinyl with a navy-blue panel. It shows what a plain, low wall looks like re-sided from end to end."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl go right over my old wood clapboard?",
+   "a": "It is rarely the right call. A cover hides whatever the clapboard is already hiding. We open a test area first and tell you what is under there before anything is decided."
+  },
+  {
+   "q": "Will a dark color fade or warp?",
+   "a": "Dark vinyl soaks up more sun, so it moves more and can fade faster on a south or west wall. Check that the color you like is rated for full sun before ordering."
+  },
+  {
+   "q": "What happens to my shutters, lights and hose bibs?",
+   "a": "They come off for the work and go back on mounting blocks set into the new siding, so each fixture sits flat and the wall around it is sealed."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034, B25035); 780 CMR 10th ed. Table 301.2(2); City of Beverly Municipal Inspections page (beverlyma.gov, read 2026-12-23 via search summary); our project records."
+}

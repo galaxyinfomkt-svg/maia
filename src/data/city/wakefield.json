@@ -1,0 +1,55 @@
+{
+  "meta": "Wakefield siding, trim, windows and doors: ViewPoint Cloud permits, the specialized energy code, two-families from before 1960, salt air 9 miles out.",
+  "intro": "Maia Construction is a siding contractor that takes Wakefield jobs from our Charlton shop: siding, exterior trim, windows and doors. Wakefield is an older, denser town with a large share of two-families, close to the coast and on its own municipal utility, and those three facts shape most of our work here.",
+  "sections": [
+    {
+      "heading": "Filing for siding, windows and doors in Wakefield",
+      "paragraphs": [
+        "Wakefield's Inspectional Services and Zoning office, the building department at 1 Lafayette Street, takes permits for siding, windows, doors, roofing and insulation online through ViewPoint Cloud; other building permits are filed in person on printed forms. We file the online application for our jobs and keep the permit number on the written scope.",
+        "The town adopted the stretch energy code in July 2021 and the specialized code in July 2024. For an existing house being re-sided or getting new windows, the practical effect is in the window and door specification, which has to meet the efficiency values the permit names. Large additions and new houses carry the heavier requirements."
+      ]
+    },
+    {
+      "heading": "Pre-1960 houses and two-family buildings",
+      "paragraphs": [
+        "Wakefield has 11750 homes. The median was built in 1956, 32 percent before 1940 and 57 percent before 1960. Single-family houses are 54 percent of the total, and 1654 homes are in two-unit buildings, with 811 more in buildings of three or four units and 2388 in buildings of five or more. Seventy-one percent are owner-occupied.",
+        "On the two-families, typically two stacked flats with front and rear porches, the exterior usually shows decades of piecemeal work: one floor's windows replaced, the other's not, aluminium on the front and original clapboard on the back. A whole-building scope brings all of it to one standard, and it is easier to flash porch roofs and window heads in one pass than floor by floor."
+      ]
+    },
+    {
+      "heading": "Nine miles from salt water",
+      "paragraphs": [
+        "The town center is about 9 miles from the coast at 102 feet of elevation. Salt in the air and wind-driven rain off the ocean shorten the life of paint on the east and north walls and corrode plain steel fasteners, so we use stainless or hot-dipped galvanized nails on wood and fiber cement here.",
+        "NOAA's 1991-2020 normals count about 117 frost nights a year in Wakefield but only 2 nights at or below zero, with 27 days that stay below freezing and 49 inches of precipitation. The design wind speed is 118 mph and the ground snow load is 50 psf."
+      ]
+    },
+    {
+      "heading": "One utility for power and gas",
+      "paragraphs": [
+        "The Wakefield Municipal Light Department supplies electricity and, together with National Grid, gas. Forty-eight percent of homes heat with gas. When a re-siding job requires a meter or service mast to come off the wall, or a gas meter to be reset, the disconnect is arranged with the utility before work starts, and we install mounting blocks so the meters sit on a flat, flashed base."
+      ]
+    },
+    {
+      "heading": "The historic record",
+      "paragraphs": [
+        "The state inventory lists 407 Wakefield properties, the oldest dated 1644. Greek Revival is most recorded with 66 entries, then Federal with 52, Italianate with 51 and Queen Anne with 50. Six places are on the National Register, among them the Common, Wakefield Park, Yale Avenue and Church - Lafayette Streets historic districts. The inventory lists no local historic district, so exterior choices on those houses are the owner's to make."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Have you worked near Wakefield?",
+      "a": "Yes. Two miles northwest in Reading we sided a gambrel-roofed addition in hand-coursed western red cedar shingles with new white trim and corner boards. Five miles southwest in Woburn we did a full exterior on a ranch with vinyl siding, new windows, a bay window and curved PVC trim."
+    },
+    {
+      "q": "How long is the trip from Charlton?",
+      "a": "It is 61 road miles, about 84 minutes without traffic, by I-90, I-95 and Route 20. We also cover Reading, Stoneham, Melrose, Saugus, Woburn and Winchester."
+    },
+    {
+      "q": "Which service fits a Wakefield two-family?",
+      "a": "Many start with siding replacement and exterior trim, because the porch and window details are where water gets in. Windows and doors can follow in the same season or later, and a single written scope can cover both units, with the work in each flat sequenced so one family always has a usable entry."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code list; MassGIS utility layers; wakefieldma.gov/377/Forms-Applications",
+  "derived": {}
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "beverly",
+ "meta": "Exterior trim in Beverly, MA: fascia and soffit after ice dams, porch parts, corner boards and Queen Anne detail rebuilt in PVC or primed wood.",
+ "answer": "Maia Construction rebuilds exterior trim on Beverly homes: fascia, soffit, rake boards, corner boards, casings, porch parts, and the shaped detail of Queen Anne and Italianate houses. Rot is opened up before it is priced, and the new stock is cellular PVC or primed wood.",
+ "housesHeading": "Where Beverly trim gives out",
+ "houses": [
+  "A Beverly winter, by the NOAA normals, brings 107 nights at or below freezing, anywhere from 74 to 126 in a given year, and 25 days that never warm above it. Every thaw sends water into the open joints of trim, and every freeze pries them a little wider. The feet of corner boards, the ends of window sills and the meeting point of fascia and rake are where wood softens first.",
+  "Ice dams make the eaves the hardest-hit trim on many houses. Meltwater refreezes at the cold roof edge, backs up beneath the shingles and runs into the fascia board and soffit. On a 1950s Cape with a shallow attic and little insulation, the soffit can be stained, sagging or soft along most of its length. We probe the rafter tails above it before any number goes on the estimate.",
+  "Older houses carry ornament that fails in its own way. The state inventory counts 107 Queen Anne and 73 Italianate buildings in Beverly. Brackets, spindle work, porch rails and the patterned shingle bands in their gables all expose tops and end grain to the weather, and none of it can be ordered ready-made."
+ ],
+ "materialHeading": "Stock for the job",
+ "material": [
+  "Cellular PVC goes wherever water lingers: fascia behind gutters, porch skirts, column bases, sill nosings. Shaped parts are copied from the originals in PVC that takes paint, or in primed wood when a period house calls for it. Replacement soffit is vented to suit the attic, sills are rebuilt with enough slope to drain, and gutters come down for the fascia work and return on solid board."
+ ],
+ "permitHeading": "Historic review and the permit",
+ "permit": "If the house stands in the city's local historic district, trim visible from a public way is under the district commission, so a change of material or profile should be approved before anything is fabricated. Everywhere else in Beverly, like-for-like trim repair is normal upkeep; where a permit does apply, it goes in through the Online Permit Center.",
+ "nearbyHeading": "A porch we rebuilt",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Trim work we have photographed includes a Dutch Colonial in Worcester, 51 miles southwest, where the front porch was rebuilt while worn cedar shingles gave way to blue-grey vinyl."
+ },
+ "faqs": [
+  {
+   "q": "My soffit is sagging. Is the roof leaking?",
+   "a": "Possibly, or last winter's ice dam pushed water in. The soffit comes down, the rafter tails and the edge of the roof deck are checked, and the cause is fixed before new soffit goes up."
+  },
+  {
+   "q": "Can decorative brackets be copied?",
+   "a": "Yes. A sound original, or even a rotted one with its outline intact, serves as the pattern, and the copy is cut in wood or PVC to the same shape."
+  },
+  {
+   "q": "Does PVC trim move with the weather?",
+   "a": "It expands with heat more than wood does, so long runs are fastened closely and joints are glued or given room, as the manufacturer specifies."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS PRISM 1991-2020 normals; Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; City of Beverly Municipal Inspections page (read 2026-12-23 via search summary); our project records."
+}

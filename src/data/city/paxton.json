@@ -1,0 +1,52 @@
+{
+ "meta": "Paxton, MA siding and windows at 1,129 feet: 48 days a year below freezing, oil-heated homes and Paxton Light meters, 16 miles from Charlton.",
+ "intro": "Paxton sits at 1,129 feet, and Maia Construction works there as a siding contractor on siding, exterior trim, windows and doors from its Charlton shop. With only 1,753 homes, nearly all detached and owner-occupied, most jobs here are a single family's house exposed to a long, hard winter.",
+ "sections": [
+  {
+   "heading": "Forty-eight days that never thaw",
+   "paragraphs": [
+    "NOAA's 1991-2020 averages put Paxton at 48 days a year when the temperature stays below freezing all day, with 125 frost nights and 50 inches of precipitation. The town is 50 miles from the coast in the upland band. The code sets 116 mph design wind, 50 psf ground snow and 35 psf flat-roof snow.",
+    "A wall up here spends weeks with snow piled against it and ice at the eaves. Siding that ends too close to the ground soaks, window sills that pitch the wrong way hold meltwater, and any gap in the trim under the roof edge lets ice-dam water into the wall. We set the starter course with clearance, pitch sills out and treat the eave trim as part of the weather barrier."
+   ]
+  },
+  {
+   "heading": "Oil, propane and no gas main",
+   "paragraphs": [
+    "Paxton has no gas utility listed, and 68% of homes heat with oil, 12% with bottled gas and 12% with electricity. On the outside of the house that shows up as oil fill and vent pipes, propane regulators and the occasional chimney for a wood stove. Each gets a mounting block and flashing when the siding goes back on, so the pipe does not become the leak."
+   ]
+  },
+  {
+   "heading": "The meter and Paxton Light",
+   "paragraphs": [
+    "Electricity comes from the Paxton Municipal Light Department, the town's own utility. If the meter sits on a wall we are re-siding, the meter base has to come loose and go back plumb on new blocking, and that is arranged with the light department before the old siding comes off."
+   ]
+  },
+  {
+   "heading": "Ranches and Capes from the 1950s and 1960s",
+   "paragraphs": [
+    "In the Census count, 21% of homes were built in the 1960s and 18% in the 1950s; the typical year is 1967. Single-family homes make up 89% of the stock and 92% are owner-occupied. Houses of those decades are typically ranches, Capes and raised ranches, and many have aged on the same original windows and a second layer of siding.",
+    "For that kind of house, full siding replacement with insulated vinyl or fiber cement, new windows and new door units are the usual plan, ideally done together so the window flashing ties into the new weather barrier. Where the siding is still sound, repair and new exterior trim may be all it needs."
+   ]
+  },
+  {
+   "heading": "The old center and Moore State Park",
+   "paragraphs": [
+    "MACRIS lists 123 Paxton buildings, and 36 of them are dated before 1800, the oldest to 1720. Greek Revival is the style recorded most often, with 32 entries, then Federal with 12. The Paxton Historic District is a local district, so visible exterior changes there go to the district commission first. Moore State Park is a National Register district.",
+    "For a Federal or Greek Revival house near the center, clapboard or cedar shingle and copied trim are the respectful choice, and the commission will want to see the profiles."
+   ]
+  },
+  {
+   "heading": "Getting there",
+   "paragraphs": [
+    "Paxton is 16 road miles from Charlton, about 29 minutes on Route 20 and Route 56. We also serve Holden, Rutland, Leicester, Spencer, Worcester and West Boylston. The closest photographed job is 7 miles southeast in Worcester, a Dutch Colonial changed from worn cedar shingles to blue-grey vinyl with a rebuilt front porch. Paxton is on the base energy code, so new windows need to meet its thermal limits; the permit is issued by the town's building office and we file it."
+   ]
+  }
+ ],
+ "faqs": [
+  {"q": "Is vinyl a good idea at Paxton's elevation?", "a": "It works if it is hung loose and handled carefully in the cold. Insulated panels are stiffer and resist wind better on exposed walls."},
+  {"q": "Who do I call about my meter?", "a": "We coordinate with the Paxton Municipal Light Department when the meter wall is being re-sided."},
+  {"q": "Does my house near the center need approval?", "a": "If it is inside the Paxton Historic District and the change shows from the street, yes, from the district commission."}
+ ],
+ "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER; MassGIS utility layers",
+ "derived": {}
+}

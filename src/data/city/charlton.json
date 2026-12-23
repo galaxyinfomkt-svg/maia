@@ -1,0 +1,54 @@
+{
+  "meta": "Siding, trim, windows and doors in Charlton, MA, from our shop at 13 Stoneybrook Rd: 1980s-2000s houses, Northside and Center districts, hill-town winters.",
+  "intro": "Charlton is where Maia Construction is based: our shop is at 13 Stoneybrook Rd, Charlton, MA 01507. We do siding, exterior trim, windows and doors on Charlton houses, and because there is no long drive, small repairs and follow-up visits are easy to fit in.",
+  "sections": [
+    {
+      "heading": "Our home town, by the numbers",
+      "paragraphs": [
+        "Charlton has 5197 homes and a median build year of 1985. The town filled up fast late in the last century: population grew about 44 percent in the 1970s and 42 percent in the 1980s, and the housing shows it, with 15 percent of homes from the 1970s, 22 percent from the 1980s and 19 percent from the 2000s. Eighty-two percent are single-family and 85 percent are owner-occupied.",
+        "Those decades left a recognisable set of exteriors. Houses of the 1970s and 1980s were often sided in hardboard lap siding or plywood panel siding, which swell and delaminate where water sits at the bottom edges and around the window trim. Later houses mostly got vinyl over OSB. The first windows in all of them are double-pane units that are now at or past the age when seals give out."
+      ]
+    },
+    {
+      "heading": "Northside and the Center",
+      "paragraphs": [
+        "The older Charlton is concentrated in two places. The Northside Village Historic District on Stafford Road has thirteen buildings, most older than 1850, including the 1797 Rider Tavern. The Charlton Center Historic District runs along Main Street between Mugget Hill Road and Masonic Home Road, with Federal and Gothic Revival houses and a 1905 Colonial Revival town hall. Both are on the National Register, and the Northside also has three local historic districts (Central, East and South), where visible exterior changes go to the historic district commission.",
+        "Statewide records list 171 Charlton properties, the oldest dated to 1726. Federal is the most recorded style with 25 entries, then Colonial Revival with 17 and Greek Revival with 14. On those houses we repair wood clapboard and trim before we think about replacing it."
+      ]
+    },
+    {
+      "heading": "A hill town winter",
+      "paragraphs": [
+        "Charlton sits high for central Massachusetts, about 885 feet at the center and 54 miles from the coast. The 1991-2020 normals give it roughly 135 frost nights a year and 38 days that never get above freezing, with 49 inches of precipitation. The building code uses a 50 psf ground snow load and a 118 mph design wind speed.",
+        "Snow that sits against the walls is the local enemy. Siding needs a clear gap above grade and above any roof it meets, and the bottom of every door frame needs a pan flashing so meltwater runs out instead of into the sill."
+      ]
+    },
+    {
+      "heading": "Permits and the energy code in Charlton",
+      "paragraphs": [
+        "Building permits are issued by Building Inspectional Services at 37 Main Street, and we file them for our jobs. Charlton has been on the stretch energy code since January 2017, which sets the efficiency the replacement windows and doors must meet.",
+        "Fifty-eight percent of homes heat with oil and 5 percent with wood, so chimneys, flue pipes and oil fill lines are common on the walls we re-side. Each one gets its own flashing and clearance before the new cladding goes on."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you look at a small problem, such as one rotted corner board?",
+      "a": "Yes. Being a short drive from most Charlton houses makes a small repair visit practical. The estimate is free and in writing, the same as for a full exterior."
+    },
+    {
+      "q": "Which service suits my 1980s Charlton house?",
+      "a": "If the original hardboard or plywood siding is swelling, it is siding replacement, often in fiber cement or vinyl. If the siding is sound and the windows fog, it is windows first. Rotted fascia and rake boards are exterior trim work."
+    },
+    {
+      "q": "Do you work in the towns around Charlton?",
+      "a": "Yes, including Oxford, Dudley, Auburn, Leicester, Spencer and Webster. Our closest photographed job is in Worcester, 12 miles northeast, where worn cedar shingles on a Dutch Colonial were replaced with blue-grey vinyl siding and the front porch was rebuilt."
+    },
+    {
+      "q": "Is my house in a local historic district?",
+      "a": "Only the three Northside districts are local districts in the state inventory. If your address is there, plan on a commission review for visible changes before the permit."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code list; CMRPC Charlton Permitting Guide (2025); Wikipedia, Charlton and Northside Village Historic District",
+  "derived": {}
+}

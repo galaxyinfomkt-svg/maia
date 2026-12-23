@@ -1,0 +1,55 @@
+{
+  "meta": "Hopkinton, MA siding and trim contractor: 282 Greek Revival buildings on record, two local historic districts, and a wave of 2010s homes.",
+  "intro": "Maia Construction takes siding, exterior trim, window and door jobs in Hopkinton, MA, a 44-minute drive from our Charlton shop. Hopkinton has two very different exteriors to care for: a state inventory dominated by Greek Revival and Italianate houses, and a fast-growing stock of homes built in the 2010s and after.",
+  "sections": [
+    {
+      "heading": "A Greek Revival town on paper",
+      "paragraphs": [
+        "MACRIS lists 635 Hopkinton buildings. Of those, 512 are dated to the 1800s, 32 to before 1800, and the oldest to 1670. The style count is lopsided: Greek Revival accounts for 282 entries and Italianate for 150, far ahead of Federal at 54.",
+        "For exterior work that means the trim carries the house. Greek Revival walls sit between wide corner boards, a frieze board under the eave and a front gable often finished like a temple front. Italianate houses add brackets under a deep overhang and tall, narrow windows with heavy caps. When the siding on one of these houses is replaced, the clapboard reveal, the corner board width and the window casings are measured first and matched, not swapped for stock parts."
+      ]
+    },
+    {
+      "heading": "Center and Woodville: district review",
+      "paragraphs": [
+        "Hopkinton has two local historic districts in the state list, the Hopkinton Center Historic District and the Woodville Historic District. Inside them, changes to siding, windows and trim visible from the street normally go before the historic district commission. We help owners prepare the material samples and profile drawings that review usually asks for, and we wait for that decision before ordering anything."
+      ]
+    },
+    {
+      "heading": "The newer half of town",
+      "paragraphs": [
+        "The Census counts 6936 homes and a typical year built of 1990. The 2010s were the busiest decade at 21%, followed by the 1990s at 18%. Single-family houses make up 70% of the stock and 87% of homes are owner-occupied.",
+        "Newer homes rarely need a full re-side. What we see on them is builder trim: finger-jointed pine casings and fascia that started rotting within a few winters, windows set without a sill pan, and deck ledgers fastened over siding with no flashing. Those are trim and window repairs, and they are smaller jobs when caught early. Some owners use the moment to change one elevation to fiber cement or cedar shingle for a different look."
+      ]
+    },
+    {
+      "heading": "Elevation and winter on the ridge",
+      "paragraphs": [
+        "Hopkinton sits at 435 feet and 30 miles from the coast. NOAA averages show 135 frost nights, 28 days below freezing all day and 49 inches of precipitation. The code assigns a ground snow load of 40 psf and a 119 mph design wind. Oil heats 33% of homes, so many walls have a fill pipe and a chimney or power vent that the siding has to be cut and flashed around.",
+        "The town has been on the stretch energy code since January 2011 and on the specialized code since January 2025. Replacement windows are held to the code's performance values; larger additions see the bigger changes."
+      ]
+    },
+    {
+      "heading": "The drive over, and the houses in between",
+      "paragraphs": [
+        "From Charlton it is 30 road miles on I-90, Route 20 and I-495. On the same run we serve Ashland, Holliston, Southborough, Framingham, Milford and Upton. The photographed jobs closest to Hopkinton are a Cape in Framingham, 6 miles northeast, re-sided in navy-blue vinyl, and a new carriage house in Marlborough, 8 miles north, clad in HardiePlank fiber cement.", "In between the two halves are the 1970s and 1980s houses, 12% and 14% of the stock. Those are the ones most likely to need a full siding replacement now, often with a second set of windows and a new entry door, since the original wood lap or early vinyl has reached the end of its life and the openings were never flashed the way they are today."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is fiber cement allowed on a house in a Hopkinton historic district?",
+      "a": "The commission decides. Some commissions accept smooth fiber cement lap at the original reveal; others ask for wood. We bring both options to the review."
+    },
+    {
+      "q": "My 2010s house has rotting trim already. Is that normal?",
+      "a": "It is common with finger-jointed pine. Replacing those pieces with cellular PVC or primed solid wood, and fixing the flashing behind them, usually ends it."
+    },
+    {
+      "q": "Who pulls the building permit?",
+      "a": "We file it with the building office under HIC #204634, after any district approval is in hand."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER adoption list",
+  "derived": {}
+}

@@ -1,0 +1,53 @@
+{
+  "meta": "Princeton, MA siding at 1,142 feet: 45 days a year below freezing, 50 psf ground snow, wood and oil heat, five village historic districts.",
+  "intro": "Maia Construction is a siding contractor for Princeton, MA, handling siding, exterior trim, windows and doors from its shop in Charlton, 31 road miles to the south. Princeton sits high and cold, and on a wall up here the weather decides more of the job than the style of the house does.",
+  "sections": [
+    {
+      "heading": "Up on the hill: what the weather does",
+      "paragraphs": [
+        "The town center stands at about 1,142 feet, some 47 miles from the coast. NOAA's 1991-2020 averages give it 45 days a year that never rise above freezing, about 136 frost nights and 50 inches of precipitation, much of it as snow. The state building code sets the ground snow load at 50 psf and the design wind at 116 mph.",
+        "On a Princeton house, that combination shows up as ice dams that drive water behind the fascia and the top siding course, snow banked against the bottom boards for most of the winter, and long freeze-thaw seasons that open every unsealed butt joint. So the details we spend time on are a generous gap between siding and grade, a kick-out flashing wherever a roof edge meets a wall, and fascia and soffit boards that are sound before new cladding is hung below them."
+      ]
+    },
+    {
+      "heading": "Houses from the 1970s and 1980s on wooded lots",
+      "paragraphs": [
+        "Princeton has 1,417 homes by the Census, 94 percent single-family and 94 percent owner-occupied. The typical year built is 1975; the 1970s and 1980s together built 40 percent of the stock, and 29 percent is older than 1940. Garrisons, raised ranches, saltboxes and a good number of contemporary designs with cedar or T1-11 plywood siding are typical of those decades.",
+        "T1-11 and other plywood panel sidings fail from the bottom edge up, where snow and splash keep the end grain wet. When the bottom few inches are delaminating all around the house, replacement is the realistic answer, and fiber cement or vinyl over a new drainable wrap is the common choice."
+      ]
+    },
+    {
+      "heading": "Wood stoves, oil tanks and the municipal light plant",
+      "paragraphs": [
+        "Princeton has no gas utility in our sheet. Seventy-one percent of homes heat with oil and 11 percent with wood. A wood stove means a chimney, often a metal flue in a framed chase on an outside wall, and siding around that chase must keep the clearance the flue maker specifies. Oil means a fill pipe and a vent on the wall. Electricity comes from the Princeton Municipal Light Department, which is the office to call when a meter or service mast has to come off the wall during a re-side."
+      ]
+    },
+    {
+      "heading": "Five villages on the National Register",
+      "paragraphs": [
+        "The state inventory lists 285 Princeton buildings, 32 dated before 1800 and the oldest to 1748. Greek Revival is the most recorded style at 43, followed by Federal at 22, Colonial Revival at 16 and Second Empire at 11. Five National Register districts are recorded: Princeton Center, East Princeton Village, West Village, Russell Corner and Four Corners with Goodnow Farm. No local district appears in our sheet. On those older houses, wood clapboard and wood trim are repaired piece by piece wherever the wood allows."
+      ]
+    },
+    {
+      "heading": "Getting there and nearby work",
+      "paragraphs": [
+        "From Charlton the run is Route 20, I-290 and I-190, about 46 minutes. Sterling, Holden, Rutland, West Boylston, Leominster and Boylston are all within ten miles. The nearest job on our site is 13 miles south in Worcester, where worn cedar shingles on a Dutch Colonial were replaced with blue-grey vinyl and the front porch was rebuilt."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can siding go up in a Princeton winter?",
+      "a": "Vinyl gets brittle in deep cold and fiber cement caulk needs temperatures above its label minimum, so we prefer to plan re-siding here between spring and late fall. Window and door replacement can run later into the season."
+    },
+    {
+      "q": "Who issues a building permit for siding in Princeton?",
+      "a": "The town's building office. We file as the contractor, HIC #204634. Princeton adopted the stretch energy code in July 2020, and it applies to the replacement windows on the same permit."
+    },
+    {
+      "q": "Is cedar a poor choice at this elevation?",
+      "a": "Not if it is kept off the ground, back-primed and given room to dry. Neglected finish is the bigger risk than the cold."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024, B25040); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR Table 301.2(2); Mass. DOER adoption list; MassGIS utility layers"
+}

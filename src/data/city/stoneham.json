@@ -1,0 +1,55 @@
+{
+  "meta": "Stoneham, MA siding contractor with photographed jobs 3 miles away in Woburn and Reading: Italianate trim, postwar homes, OpenGov permits.",
+  "intro": "Maia Construction is a siding contractor serving Stoneham, MA, with two of our photographed jobs only 3 miles from the town center. We do the exterior of the house and nothing else, siding, exterior trim, windows and doors, on Stoneham's nineteenth-century houses near Central Square and the postwar neighbourhoods around them.",
+  "sections": [
+    {
+      "heading": "Two jobs just over the line",
+      "paragraphs": [
+        "Three miles west, in Woburn, we did a full exterior on a ranch: new vinyl siding, replacement windows, a bay window, and PVC trim cut and curved on site to follow a Palladian arch. Three miles north, in Reading, we hand-coursed western red cedar shingles on a gambrel-roofed addition and finished it with new white trim and corner boards.",
+        "Neither house is in Stoneham, but both are the kinds of house found here. The Woburn ranch shows what a 1960s or 1970s house looks like with everything outside renewed at once. The Reading addition shows cedar work at the level an older Stoneham house usually calls for."
+      ]
+    },
+    {
+      "heading": "Brackets, mansards and Nobility Hill",
+      "paragraphs": [
+        "The state MACRIS inventory holds 235 Stoneham buildings, the earliest dated 1700. Italianate is the most recorded style with 42, then Greek Revival with 39, Queen Anne with 36 and Second Empire with 17. Four National Register listings touch the town: the Central Square Historic District, the Nobility Hill Historic District, and the Middlesex Fells parkway and reservoir districts. There is no local historic district.",
+        "On the Italianate and Second Empire houses the exterior is defined by the eave brackets, the window hoods and, on a mansard, the shingled lower roof slope. On a re-side, those parts should be measured and priced first, then the walls. Once brackets are thrown away they are rarely made again."
+      ]
+    },
+    {
+      "heading": "The postwar town",
+      "paragraphs": [
+        "Most of Stoneham's 10196 homes are newer than those landmarks. The typical home dates from 1964, and the 1950s, 1960s, 1970s and 1980s each added between 12 and 16 percent of the housing. Just over half are single-family; 3055 homes are in buildings of five or more units, and seven in ten households own their home.",
+        "These houses tend to fail in a predictable order. First the original single-glazed or early double-glazed windows, then the painted wood trim around them, then siding that was already a second layer. Many have aluminum over wood clapboard, which hides rot at the sills until the layer comes off.", "For those homes a siding replacement down to the sheathing, with new PVC trim and replacement windows done in the same job, is usually the sensible scope. The older houses near Central Square lean toward clapboard, cedar shingle and exterior trim repair instead."
+      ]
+    },
+    {
+      "heading": "Climate 10 miles from the coast",
+      "paragraphs": [
+        "Stoneham is 10 miles from the sea and 153 feet up. NOAA averages 117 frost nights and 49 inches of precipitation a year, with only two nights at or below zero. The state building code gives a 119 mph design wind and 40 psf ground snow. It is close enough to the coast for wet easterly storms to drive rain at the window heads, which is where interior water stains on these houses most often start."
+      ]
+    },
+    {
+      "heading": "Permit, code and the drive",
+      "paragraphs": [
+        "The Building Department is on the Garden Level of Town Hall on Central Street, and applications are accepted online through the town's OpenGov portal; inspections are booked by phone. Stoneham adopted the stretch energy code in July 2017.",
+        "From Charlton it is 61 road miles and roughly 83 minutes by Route 20, I-90 and I-95. Melrose, Wakefield, Reading, Winchester, Woburn and Malden are the neighbouring towns we cover on the same trips."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I see the Woburn and Reading jobs?",
+      "a": "Both are on our projects page with photos. We do not give out customers' addresses."
+    },
+    {
+      "q": "My house is in the Nobility Hill area. Is there a historic review for siding?",
+      "a": "Nobility Hill is a National Register district, and Stoneham has no local historic district, so the building permit is normally the approval that matters. Check with the Building Department if your lot has any other restriction."
+    },
+    {
+      "q": "Should I replace the windows before or after the siding?",
+      "a": "At the same time if possible. Windows set in a stripped wall can be flashed into the new wrap properly, which is harder to do afterward."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 5-year; MACRIS via MassGIS; Mass. DOER stretch code adoption list; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; stoneham-ma.gov/542/Building-Permits (via search summary, checked 2026-12-23); our project records"
+}

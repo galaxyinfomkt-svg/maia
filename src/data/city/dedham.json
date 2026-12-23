@@ -1,0 +1,55 @@
+{
+  "meta": "Dedham, MA siding and window work on prewar colonials, two-families and houses in the town's three local historic districts. Free written estimate.",
+  "intro": "Maia Construction is an exterior contractor for Dedham homeowners, covering siding, trim, windows and doors from our Charlton shop. Dedham's housing is older than most towns we serve, with a typical build year of 1956 and three local historic districts, so a Dedham estimate begins by asking where the house sits and what is original on it.",
+  "sections": [
+    {
+      "heading": "First question: is the house inside a district",
+      "paragraphs": [
+        "MACRIS records three local historic districts in Dedham: Connecticut Corner, Federal Hill, and Franklin Square - Court Street. Under the state's local district law, M.G.L. c. 40C, exterior changes seen from a public way in those areas generally go before the district commission before a building permit is issued. Siding material, window type and trim profile are the items most often reviewed.",
+        "The National Register lists three more areas: Dedham Village, Mother Brook Lower Mill Pond and the Stony Brook Reservation Parkways. Register listing by itself does not restrict a private owner's exterior work, but it is a good sign the house has detail worth keeping."
+      ]
+    },
+    {
+      "heading": "Three centuries on the inventory",
+      "paragraphs": [
+        "The state has inventoried 732 Dedham buildings. The oldest carries a date of 1637; 45 are dated before 1800, 350 in the 1800s and 261 in the first half of the twentieth century. Colonial Revival is by far the most recorded style with 179 entries, then Greek Revival with 106, Federal with 67 and Italianate with 47.",
+        "Those styles tell us what to expect at the eaves and corners. Colonial Revival houses carry boxed cornices and returns; Italianate ones have brackets that rot from the top where water collects. On clapboard walls of that age the reveal is often narrower than modern stock, and matching it is the difference between a repair that disappears and one that shows."
+      ]
+    },
+    {
+      "heading": "A town of colonials and two-families",
+      "paragraphs": [
+        "Of 10,828 homes, 30% were built before 1940 and 58% before 1960. Single-family houses are 65% of the stock, and 14% of homes are in two- to four-unit buildings, 786 of them in two-families. Owners occupy 73%.",
+        "A two-family brings its own exterior issues: stacked porches whose ledger boards rot at the house wall, two sets of utility penetrations, and windows from different decades on each floor. We scope each elevation separately so the owner knows what the upper porch alone will need. Gas heats 68% of Dedham homes, so most walls also carry a meter and a direct-vent cap, and both need a mounting block and clear space when the new siding goes up."
+      ]
+    },
+    {
+      "heading": "Specialized code since January 2025",
+      "paragraphs": [
+        "Dedham was on the stretch energy code from January 2011 and moved to the specialized code in January 2025. The specialized code is aimed mainly at new homes and major renovations; a window replacement or a re-side on an existing house still has to meet the energy requirements for replacement windows and for any insulation we add behind the siding.",
+        "The Building Department is at Town Hall in the Ames Building, 450 Washington Street, and applications go through the town's OpenGov permitting portal. We file them as the contractor."
+      ]
+    },
+    {
+      "heading": "Distance, neighbours and nearby work",
+      "paragraphs": [
+        "Dedham is 52 road miles from Charlton, about 70 minutes without traffic, using I-90, I-95 and Route 20. Norwood, Milton, Needham, Canton, Dover and Brookline are also on our map. Our closest photographed job is a split-level in Natick, 10 miles west, re-clad in grey vinyl above its original brick base. Dedham sits 13 miles from the coast and gets about 125 frost nights a year, with a 120 mph design wind under the state code."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put vinyl on a house in a Dedham local historic district?",
+      "a": "That is the commission's call, not ours. We prepare the material samples and drawings for the hearing and do not order anything until approval is in hand."
+    },
+    {
+      "q": "My house is in the Dedham Village National Register district. Does that limit me?",
+      "a": "National Register listing alone does not restrict private exterior work. A local district does. We check which applies to your address."
+    },
+    {
+      "q": "Do you work on two-families with tenants living there?",
+      "a": "Yes. We schedule each side and each porch so access to both units stays open."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024); MACRIS via MassGIS; M.G.L. c. 40C; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER; dedham-ma.gov building pages."
+}

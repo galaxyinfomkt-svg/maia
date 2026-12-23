@@ -1,0 +1,54 @@
+{
+ "meta": "Littleton, MA siding and window contractor: newer subdivision homes, 1950s capes, a town-owned electric utility at the meter. HIC #204634, Charlton shop.",
+ "intro": "Maia Construction is a siding contractor working in Littleton, MA, 43 road miles from our shop in Charlton. We install and repair siding, exterior trim, windows and doors. Littleton's housing is split between older capes and colonials and a large group of homes built from 2000 onward, and the two groups need very different work.",
+ "sections": [
+  {
+   "heading": "Two housing stocks in one town",
+   "paragraphs": [
+    "The Census shows 16% of Littleton's homes predating 1940 and another 16% from the 1950s, while 13% date from the 2000s, 12% from the 2010s and 3% from the 2020s. Put the last three together and 28% of the town went up from 2000 onward. The typical year built is 1977, but few houses actually date from that decade: the 1960s and 1970s are only 6% and 7%.",
+    "So a Littleton estimate tends to fall into one of two kinds. An older cape or farmhouse needs the usual repair of a long-lived wall: rotted sills, clapboard ends, storm-damaged trim, a second layer of siding. A house from the 2000s or 2010s usually has builder-grade vinyl and vinyl windows that are now wearing at the predictable points: loose or wavy panels on the sunny side, J-channel that holds water over a window, and cheap aluminum fascia wrap that has come away from the board."
+   ]
+  },
+  {
+   "heading": "The light department at the meter",
+   "paragraphs": [
+    "Littleton is one of the Massachusetts towns with its own municipal electric utility, the Littleton Electric Light & Water Department, rather than Eversource or National Grid. That matters for siding in one specific place. When the meter base and the service mast are on the wall being re-sided, the panel behind them often has to come off, and any work that disturbs the service has to be coordinated with the light department. We plan that call into the schedule rather than finding out on the day. The same goes for the cable and phone lines clipped to the old siding, which have to be loosened and reattached to the new wall."
+   ]
+  },
+  {
+   "heading": "Older Littleton buildings in the inventory",
+   "paragraphs": [
+    "MACRIS lists 353 buildings in Littleton, the oldest dated 1676, with 43 dated before 1800 and 164 in the nineteenth century. Colonial Revival is the most recorded style at 43 entries, then Victorian Eclectic at 39, Greek Revival at 38 and Federal at 33. The sheet shows no local or National Register historic district, so there is no commission review for exterior changes, but the old houses still deserve matched clapboard exposure and trim widths when they are repaired."
+   ]
+  },
+  {
+   "heading": "Climate, wind and the code",
+   "paragraphs": [
+    "At 215 feet, the town centre averages 139 frost nights a year, between 116 and 159, with 29 days that stay below freezing and 48 inches of precipitation. The building code sets a 50 psf ground snow load and a 117 mph design wind. On a two-story colonial from the 2000s, the gable ends take the full wind, and that is where loose vinyl panels usually show up first.",
+    "Littleton adopted the stretch energy code in 2016. Replacement windows have to meet its rating, and we file the building permit for siding and window work with the town's building office."
+   ]
+  },
+  {
+   "heading": "The drive and our closest photographed work",
+   "paragraphs": [
+    "The trip is about an hour without traffic by I-290, I-495 and Route 20, and it also covers Boxborough, Westford, Acton, Ayer, Harvard and Carlisle. The nearest job we have photographed is in Hudson, 11 miles south: full exterior siding in olive-green vinyl on a gambrel-roof home. The next is in Marlborough, 14 miles south, a new carriage house clad in HardiePlank fiber cement."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "My house is from the 2000s. Is the siding already due?",
+   "a": "Often only parts of it. Loose panels, failed J-channel and fascia wrap can usually be fixed without re-siding the whole house."
+  },
+  {
+   "q": "Who do I call about the electric meter during re-siding?",
+   "a": "In Littleton it is the town's Electric Light & Water Department. We coordinate it with you before the wall is opened."
+  },
+  {
+   "q": "Do older Littleton houses need historic approval?",
+   "a": "The state inventory shows no local historic district in Littleton, so it is a normal building permit. We still match profiles on an old house as a matter of good work."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25035, B25024); MACRIS via MassGIS; MassGIS utility provider layers; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER adoption list",
+ "derived": {"28": "13+12+3"}
+}

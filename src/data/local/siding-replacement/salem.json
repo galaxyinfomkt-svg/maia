@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "salem",
+ "meta": "Siding replacement in Salem, MA: full tear-off to the sheathing on old frame houses, rot repaired at a written rate, then new wrap and flashing.",
+ "answer": "Maia Construction replaces siding on Salem homes by stripping each wall to the boards, repairing what the old layers hid, and re-cladding in vinyl, fiber cement, wood clapboard or cedar. Hidden damage is billed at a rate agreed in writing before the first wall comes off.",
+ "housesHeading": "Peeling back layers on Salem walls",
+ "houses": [
+  "Six in ten Salem homes, 61% by the Census count, were put up before 1960, and the share reaches 76% for homes older than 1980. A wall of that age has normally been re-covered at least once. Taking it apart often goes in stages: vinyl or aluminum on the surface, asbestos-cement or wood shingles below that, and the original clapboard nailed to the sheathing boards at the bottom of the pile.",
+  "Every layer added thickness and weight. Window casings end up recessed into the wall, sills lose their pitch, and the nails of the newest layer may be holding only the layer under it rather than the framing. Covering that stack once more buries every problem under a fresh face, which is why stripping to the boards is nearly always the sounder plan on these houses.",
+  "Once the boards are bare, the condition of the frame can be read. Board sheathing on an old frame building is often sound across the middle of a wall and soft along the bottom courses, beside downspouts and below windows. Mud sills, and the ends of floor joists where a porch meets the wall, get a close look too. Each repair is photographed and billed at the rate written into the scope, so the final number does not rest on a guess made before the wall was open."
+ ],
+ "materialHeading": "What goes back on",
+ "material": [
+  "With the wall stripped, the cladding is an open choice. Vinyl is the lightest and asks the least upkeep. Fiber-cement lap reads as painted wood and suits a house where the original profile matters. Wood clapboard or cedar shingle belongs on the older, more detailed buildings. Whatever the face, a drainable housewrap with taped seams goes on first, a pan flashing goes under every sill, and the trim is rebuilt to the new wall thickness so casings stand proud of the siding again."
+ ],
+ "permitHeading": "Permit, asbestos and the contract",
+ "permit": "Full re-siding takes a building permit from Salem Inspectional Services, filed through the city's online portal. Mid-century houses can hide asbestos-cement shingles under a later layer, and removing and disposing of them is regulated by MassDEP under 310 CMR 7.15, so ask any bidder how that material will be handled before you sign. State law requires a written contract for this work with start and completion dates, a payment schedule and the HIC number, and caps the deposit at one-third of the price unless special-order material costs more.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our nearest photographed tear-off in Massachusetts is in Natick, 28 miles southwest: a split-level stripped of its siding and re-clad in grey vinyl over the original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "How many layers can be on my walls?",
+   "a": "There is no telling from outside. A small test opening at the estimate, usually behind a downspout or on a back wall, shows what is stacked there and how thick the stack has become."
+  },
+  {
+   "q": "Do I need to move out during a tear-off?",
+   "a": "No. The work is outside, one elevation at a time, and the house is closed up every night. Expect noise and debris on whichever side is being worked."
+  },
+  {
+   "q": "Will pulling old siding crack my plaster?",
+   "a": "It can cause small cracks where an old layer was nailed heavily. Fasteners are pulled rather than boards pried wherever possible, which keeps the shock to the inside walls down."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; M.G.L. c. 142A; City of Salem Inspectional Services pages (salemma.gov, read 2026-12-23 via search summary); our project records."
+}

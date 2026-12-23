@@ -1,0 +1,56 @@
+{
+  "meta": "Leominster, MA siding, trim and windows on Queen Anne and Victorian two-families, 1960s capes and 1980s builds, 35 road miles from Charlton.",
+  "intro": "Maia Construction is a siding contractor that takes Leominster jobs from its Charlton shop, 35 road miles away. Leominster is a city of two- and three-family houses as much as single homes, so our estimates here deal with porches, stacked windows and Victorian trim as often as with plain walls of vinyl.",
+  "sections": [
+    {
+      "heading": "Where Leominster's homes come from",
+      "paragraphs": [
+        "Of 19,255 homes in the Census count, 23% were built before 1940 and 41% before 1960. The typical year is 1967, but the 1980s are the busiest single decade after the prewar years, at 16%. Fewer than half, 47%, are single-family. Another 29% sit in buildings of two to four units, which means 3,937 homes in two-families, three-families and small multi-unit houses, and 5,129 more are in larger buildings.",
+        "Owners occupy 62% of Leominster homes. For us that often means an owner living downstairs and renting the upper floors, with a budget split across several elevations and a schedule that has to keep tenants' entrances open."
+      ]
+    },
+    {
+      "heading": "Queen Anne gables and Victorian brackets",
+      "paragraphs": [
+        "MACRIS inventories 344 Leominster buildings, the oldest from 1720. Victorian Eclectic leads with 54 records and Queen Anne follows closely at 50, then Federal at 31 and Italianate at 26. Those late nineteenth century styles put a lot of trim on a house: shingle bands in the gables, turned porch posts, bracketed cornices and tall, narrow window casings.",
+        "On many of these buildings the trim has already been wrapped in aluminum, which traps water against the wood. Before quoting new siding we lift a section of that wrap to see whether the brackets and fascia behind it can be saved or have to be remade in PVC."
+      ]
+    },
+    {
+      "heading": "Mill-era districts on the National Register",
+      "paragraphs": [
+        "Leominster's National Register listings lean industrial: Monument Square, the Cluett Peabody and Company site, the Wachusett Shirt Company, the W. S. Reed Toy Company and Wachusett Shirt Company district, and the F. A. Whitney Carriage Company complex. MACRIS shows no local historic district, so there is no district commission review recorded for exterior work on houses."
+      ]
+    },
+    {
+      "heading": "Upland weather",
+      "paragraphs": [
+        "Leominster sits at about 390 feet, 43 miles from the coast. NOAA's 1991-2020 normals give 135 frost nights, 33 days that never get above freezing and 46 inches of precipitation. The state code puts ground snow at 60 psf and design wind at 115 mph.",
+        "That much snow loads porch roofs on the multi-family houses and backs meltwater into the wall where the porch roof meets the siding. Rebuilding the flashing at that joint is part of nearly every porch-side elevation we quote here."
+      ]
+    },
+    {
+      "heading": "Matching our services to the stock",
+      "paragraphs": [
+        "A multi-family with sound framing and two old layers of cladding is a replacement project, usually in vinyl. A Queen Anne single with good clapboard often needs repair and new trim more than new siding. Window replacement on three floors of a two-family is common, and so are new entry doors at each unit. The 1980s houses mostly call for trim and window work.",
+        "Leominster has been on the stretch energy code since July 2013, and the city building office issues the permit, which we file as contractor, and the written estimate lists the rating of each replacement unit. We also serve Fitchburg, Lunenburg, Lancaster, Shirley, Sterling and Clinton. The nearest photographed jobs are in Hudson, 13 miles southeast, and Worcester, 18 miles south, where we replaced worn cedar shingles with blue-grey vinyl and rebuilt the front porch of a Dutch Colonial."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you side a two-family while both units are rented?",
+      "a": "Yes. We work one elevation at a time and keep each entry door and stair usable at the end of every day."
+    },
+    {
+      "q": "The trim on my Victorian is covered in aluminum. Should it stay covered?",
+      "a": "Usually not. Aluminum wrap hides rot. We open it at the estimate and recommend repair, PVC replacement or new wrap based on what is underneath."
+    },
+    {
+      "q": "Do the windows on every floor have to be done at once?",
+      "a": "No. Many owners start with the worst floor. We note the sizes so later units match."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed. Table 301.2(2); Mass. DOER adoption list.",
+  "derived": {"3937": "2003+1934"}
+}

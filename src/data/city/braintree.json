@@ -1,0 +1,55 @@
+{
+  "meta": "Braintree siding contractor for postwar Capes, ranches and older Colonials 5 miles from the coast. Siding, trim, windows and doors, written estimates.",
+  "intro": "Maia Construction re-sides Braintree houses and replaces their exterior trim, windows and doors, working out of a shop in Charlton. More than half of Braintree's homes were built before 1960 and the town sits 5 miles from salt water, so most of our advice here concerns older walls that take coastal wind and rain.",
+  "sections": [
+    {
+      "heading": "Where Braintree's housing comes from",
+      "paragraphs": [
+        "The Census puts the typical Braintree home at 1957. Homes from before 1940 make up 28% of the stock, the 1950s alone add 18%, and the 1940s and 1960s another 10% each, so three in four homes are older than 1980. The 9,876 detached houses are the bulk of exterior work in town, alongside 3,339 homes in buildings of five or more units, which are usually run by an association.",
+        "In this part of the state the 1950s produced mostly Capes, ranches and modest Colonials. By now a house like that has usually been re-sided once, often in vinyl laid over the first wood shingles, and its original double-hungs were swapped decades ago. What is failing today is that second generation: brittle panels on the weather side, aluminum-wrapped sills holding water against rotting wood, and replacement units with fogged glass."
+      ]
+    },
+    {
+      "heading": "Salt air and a 122 mph design wind",
+      "paragraphs": [
+        "The state building code gives Braintree a design wind of 122 mph and a ground snow load of 35 psf. NOAA counts about 105 frost nights a year and 51 inches of precipitation. In practice that means wind-driven rain matters here more than deep cold, so the effort goes into fastening schedules, housewrap laps that shed water downhill, and sealing around openings on the most exposed elevations.",
+        "Salt in the air also shortens the life of plain steel. We use corrosion-resistant fasteners and flashing on any wall that faces the water side, and we replace rusted aluminum or steel trim coil instead of painting over it."
+      ]
+    },
+    {
+      "heading": "The Town Center district and older Federal houses",
+      "paragraphs": [
+        "MACRIS inventories 744 buildings in Braintree, 26 of them dated before 1800 and the oldest dated 1663. Colonial Revival is recorded most, with 162 entries, then Queen Anne with 71, and Federal and Craftsman with 47 each. The Braintree Town Center Historic District is a local district, so a siding profile or window muntin pattern for a house inside it is settled through review before we order material.",
+        "Under later layers, the clapboard and trim on those houses usually carry old lead paint, and every surface we disturb is handled with containment and cleanup to match."
+      ]
+    },
+    {
+      "heading": "Permits and the town's own electric department",
+      "paragraphs": [
+        "Building permits are applied for online with the Town of Braintree Building Division, part of Municipal Licenses and Inspection at Town Hall on John F. Kennedy Memorial Drive, and we file as the contractor. Electricity in town comes from the Braintree Electric Light Department, so if a meter or service mast has to be loosened to slide new siding behind it, that step is arranged with the light department."
+      ]
+    },
+    {
+      "heading": "Matching the work to the house, and the trip in",
+      "paragraphs": [
+        "The 1950s and 1960s Capes and ranches are where full siding replacement and new windows usually go together, since both are on their second round. Queen Anne and Colonial Revival houses near the center respond better to clapboard or cedar shingle work with rebuilt trim, while condominium buildings tend to need siding repair and door replacement unit by unit, approved by the association.",
+        "Braintree is 64 road miles from Charlton, about 87 minutes without traffic by I-90, I-95 and I-93. We also work in Quincy, Weymouth, Milton, Randolph, Dedham and Stoughton. The photographed jobs closest to Braintree are a sliding patio door and a fiberglass entry door with sidelights in Norfolk, 18 miles southwest, and a split-level in Natick, 18 miles west, stripped and re-sided in grey vinyl over its brick base."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the coastal wind rating limit which siding I can choose?",
+      "a": "It changes how siding is fastened more than what it is. Vinyl, fiber-cement and cedar all work at 122 mph when nail type, spacing and starter strip follow the maker's high-wind instructions."
+    },
+    {
+      "q": "My house is in the Town Center district. Can I still use vinyl?",
+      "a": "That decision belongs to the district's review, not to us. We prepare a written spec with profile and trim details, and if a material is turned down we revise the scope before anything is ordered."
+    },
+    {
+      "q": "Will you take a job for one door or a few windows?",
+      "a": "Yes. A single door or a handful of windows is ordinary work for us, and we can match the exterior casing to a later siding phase so the trim reads as one job."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25024, B25034, B25035); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; MassGIS utility layers; braintreema.gov/616/Building-Division."
+}

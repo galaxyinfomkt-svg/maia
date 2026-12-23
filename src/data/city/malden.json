@@ -1,0 +1,59 @@
+{
+  "meta": "Malden, MA exterior work on two-families and older Queen Anne houses: siding, trim, windows and doors, and which permit application your building needs.",
+  "intro": "For Malden, MA homeowners and landlords, Maia Construction is a siding contractor that does exterior work only: siding, exterior trim, windows and doors. Malden is a city of two-family houses and older Victorians close to the coast, and most of what we price here is on buildings with more than one household.",
+  "sections": [
+    {
+      "heading": "A city of two-families",
+      "paragraphs": [
+        "Malden's housing looks nothing like a typical suburb. Of 27876 homes on the Census count, only 24 percent are single-family. The two-family house is the signature building: 5987 homes are in two-unit buildings, close to the count of 6622 detached houses. Another 3380 homes sit in three- and four-unit buildings. Fewer than half of homes, 41 percent, are lived in by the owner.",
+        "The age matches the form. Some 45 percent of Malden homes predate 1940, and the typical home dates from 1950. On these buildings the trouble spots are predictable: the side walls that face a neighbour a few feet away and never dry, the back stair and porch stack, and windows that have been replaced unit by unit over decades so no two floors match."
+      ]
+    },
+    {
+      "heading": "Filing the permit in Malden",
+      "paragraphs": [
+        "The city's Inspectional Services office is at Malden City Hall on Pleasant Street, and applications are filed online through the Malden Permit Portal. The application depends on the building. One- and two-family homes use the Residential Renovation/Repair application. Buildings with three or more units file under the Commercial Building application, even when the work is ordinary siding or window replacement. Owners of a three-family should expect that route."
+      ]
+    },
+    {
+      "heading": "Close to the water, low to the ground",
+      "paragraphs": [
+        "The city center is just 8 miles from the coast and only 11 feet above sea level. NOAA averages 103 frost nights a year here, far fewer than inland towns get, but 49 inches of precipitation and damp sea air keep walls wet longer. The state building code uses a 119 mph design wind and a 40 psf ground snow load for Malden. For fasteners and flashing that means stainless or hot-dipped nails on wood siding and metal flashing that will not rust out at the window heads."
+      ]
+    },
+    {
+      "heading": "Queen Anne and Colonial Revival detail",
+      "paragraphs": [
+        "MACRIS inventories 544 Malden buildings, the earliest dated 1649. Queen Anne leads with 86 recorded, then Colonial Revival with 74 and Italianate with 43. That means a lot of turned porch posts, bay windows with their own small roofs, and shingled gables over clapboard walls. The National Register listings in Malden are parkway and reservoir districts around the Middlesex Fells rather than streets of houses, and the city has no local historic district."
+      ]
+    },
+    {
+      "heading": "How we reach Malden, and the closest jobs",
+      "paragraphs": [
+        "It is a long drive from Charlton, 55 road miles and about 79 minutes on Route 20 and I-90, so we plan Malden work in full days on site. Medford, Melrose, Somerville, Cambridge, Saugus and Stoneham are all within a few miles and on our list.",
+        "Our nearest photographed jobs are 6 miles northwest in Woburn, where a ranch got new vinyl siding, replacement windows, a bay window and curved PVC trim cut to fit a Palladian arch, and 7 miles north in Reading, where we hand-coursed western red cedar shingles on a gambrel addition."
+      ]
+    },
+    {
+      "heading": "Matching the service to the building",
+      "paragraphs": [
+        "On a Malden two-family the usual combination is siding replacement with new PVC trim at the porches, plus window replacement floor by floor. Queen Anne single-families tend to need exterior trim and clapboard repair before anything else."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "I own a three-family in Malden. Is my siding permit residential?",
+      "a": "Not on the city portal. Buildings with three or more units use the Commercial Building application, while one- and two-family homes use the Residential Renovation/Repair form."
+    },
+    {
+      "q": "The side of my house is three feet from the next building. Can it still be re-sided?",
+      "a": "Usually, yes. Tight side yards need careful staging and sometimes the neighbour's permission to set ladders or planks on their side."
+    },
+    {
+      "q": "Can windows be replaced in one unit and not the other?",
+      "a": "Yes. Many owners do it unit by unit. We match the exterior color and profile so the building still reads as one house."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 5-year; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; USGS elevation; cityofmalden.org permit FAQ (via search summary, checked 2026-12-23); our project records"
+}

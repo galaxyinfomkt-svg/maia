@@ -1,0 +1,57 @@
+{
+  "meta": "Siding, trim, windows and doors in Berlin, MA: Federal and Greek Revival farmhouses next to 2000s subdivisions, and what each one needs on the outside.",
+  "intro": "Maia Construction is an exterior contractor working in Berlin from its shop in Charlton, 29 road miles away. We replace and repair siding, exterior trim, windows and doors, and in Berlin that work splits between two very different kinds of house: old farmhouses on the main roads and homes built since the 1990s.",
+  "sections": [
+    {
+      "heading": "A small town with two building booms",
+      "paragraphs": [
+        "Berlin has 1,495 homes, and the Census puts the typical one at 1992. That median hides a split. About 22% of the housing went up before 1940, then very little was built for decades, and then the town grew fast: 19% of today's homes are from the 2000s and 17% from the 2010s.",
+        "So a Berlin estimate usually starts with a simple question: which Berlin is this house from? A clapboard farmhouse from the 1800s and a vinyl-sided colonial from the 2000s fail in different places, cost different amounts of care, and call for different materials."
+      ]
+    },
+    {
+      "heading": "The older houses: Federal and Greek Revival walls",
+      "paragraphs": [
+        "The Massachusetts Historical Commission has 110 Berlin buildings in its inventory, the oldest dated 1740. Greek Revival (42 entries) and Federal (40) are by far the most recorded styles, with Italianate, Victorian Eclectic and Colonial at ten each. Twenty-one of the inventoried buildings are dated before 1800.",
+        "On houses like these the trim is the part that wears out first: wide corner boards, a frieze under the eaves, window casings with a cap. Rot tends to start at the bottom of corner boards and on the sills, where water sits. We replace those pieces to the same profile instead of covering them, because a flat aluminum wrap over a Greek Revival frieze changes how the whole front reads.",
+        "Berlin has no local historic district in the state inventory. The National Register lists the Wachusett Aqueduct Linear District, which is a waterworks corridor, not a street of houses, so most owners are dealing with the building permit only."
+      ]
+    },
+    {
+      "heading": "The newer houses: what thirty years does to a subdivision home",
+      "paragraphs": [
+        "A house from the 1990s or 2000s usually has one layer of vinyl, OSB sheathing and builder-grade double-hung windows. The siding itself often looks fine. The trouble is around openings: a window that was nailed in without proper sill flashing, a deck ledger with no flashing behind it, or a roof line that dumps water against a wall with no kick-out.",
+        "Those houses are also where window replacement makes the most sense first, because the original sashes from that era are often the weakest part of the shell. Berlin adopted the stretch energy code on January 1, 2012, so new windows go in at current efficiency ratings."
+      ]
+    },
+    {
+      "heading": "Condos and multi-unit buildings",
+      "paragraphs": [
+        "Not everything here is a single house. The Census counts 215 homes in buildings of five or more units and 300 attached single-family homes, which in Berlin mostly means newer condominium developments. On those, the association normally controls the exterior, so a siding or window project starts with the board's written approval before anything is ordered."
+      ]
+    },
+    {
+      "heading": "Weather, heat and the drive from Charlton",
+      "paragraphs": [
+        "Berlin sits at 322 feet and averages 136 frost nights a year, with about 29 days that never get above freezing (NOAA, 1991-2020). Precipitation runs near 48 inches. That freeze-thaw count is why we pay attention to the bottom course of siding and to door thresholds, where meltwater refreezes.",
+        "Oil heats 47% of occupied homes here, so many houses have a fill pipe and a vent through the wall. When we re-side, those penetrations get their own flashing block instead of a hole cut through a panel.",
+        "From Charlton the trip is about 43 minutes without traffic, by I-290 and Route 20. On the same run we work in Clinton, Bolton, Boylston, Hudson, Northborough and Marlborough. Our closest photographed job is in Hudson, 4 miles east, where we installed olive-green vinyl over a gambrel-roof home; in Marlborough, 5 miles southeast, we clad a new carriage house in HardiePlank fiber cement."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "My Berlin farmhouse has original clapboards under newer siding. Can they be saved?",
+      "a": "Sometimes. We pull test sections at the estimate. If the old clapboards are sound, repair and paint can be an option; if they are split and nailed through many times, new clapboard or fiber cement to the same reveal is usually the better path."
+    },
+    {
+      "q": "Which of your services fits a 2000s colonial in Berlin?",
+      "a": "Most often windows and a siding replacement with new flashing at the openings. If the vinyl is still in good shape, a targeted siding repair around a leak can be enough, and we will say so in the written estimate."
+    },
+    {
+      "q": "Does Berlin need a permit for siding or windows?",
+      "a": "Yes, the town's building office issues a building permit for replacement siding and windows. We file it as the contractor under our Massachusetts HIC registration, #204634."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 5-year; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; Mass. DOER energy code adoption list; 780 CMR 10th ed."
+}

@@ -1,0 +1,54 @@
+{
+  "meta": "Northborough siding, trim, windows and doors for 1970s-1990s garrisons and colonials and for Greek Revival and Georgian houses near the Common.",
+  "intro": "Maia Construction does siding, exterior trim, windows and doors for Northborough homeowners, 25 road miles from our Charlton shop. Most houses in Northborough went up between the 1970s and the 1990s, and the typical project is replacing their first cladding and windows; a smaller group of older houses near the Meeting House Common needs a more careful hand.",
+  "sections": [
+    {
+      "heading": "What Northborough's subdivisions were sided with",
+      "paragraphs": [
+        "Northborough has 6108 homes and a median build year of 1980. The 1970s account for 14 percent, the 1980s for 18 and the 1990s for 13. Three quarters are single-family, 83 percent are owner-occupied, and there are 489 attached single-family homes.",
+        "Garrisons, raised ranches and colonials of the 1970s and early 1980s were often finished in hardboard lap siding or grooved plywood panels. Both absorb water at cut edges and nail holes, then swell, flake and grow soft along the bottom of the wall and under the windows. Painting buys a few years; it does not fix a board that has already swollen. When we see that pattern across several walls, siding replacement is the honest recommendation."
+      ]
+    },
+    {
+      "heading": "Fiber cement five miles away",
+      "paragraphs": [
+        "Our closest photographed work is 5 miles east in Marlborough: HardiePlank fiber-cement siding on a new carriage house. Six miles northeast in Hudson we sided a gambrel-roof home in olive-green vinyl. Those two jobs bracket the choice most Northborough owners face.",
+        "Fiber cement is heavier, takes paint well and looks like painted wood from the street, which suits colonials and the older center. Vinyl is lighter, never needs paint and tolerates small dents and scuffs without showing a chip of bare material. On a split-level or raised ranch, either works; on a house with deep trim and returns, fiber cement lap with PVC or wood trim is usually closer to what was there."
+      ]
+    },
+    {
+      "heading": "Older houses and the Meeting House Common",
+      "paragraphs": [
+        "The state inventory has 306 Northborough properties, 40 dated before 1800 and the earliest to 1711. Greek Revival leads with 67 entries, then Victorian Eclectic with 42, Federal with 27 and Georgian with 15. The Meeting House Common Historic District is a local district, so visible exterior changes there go to the historic commission. The National Register listings in town are the Wachusett Aqueduct Linear District and the Westborough State Hospital.",
+        "A Georgian house has a symmetrical front, a center door with a pediment or transom, and a heavy cornice. Replacement windows on that front should keep the same sash division and the same reveal inside the casing, and the door surround is repaired in wood or a matching PVC profile, never covered with bent aluminium."
+      ]
+    },
+    {
+      "heading": "Climate, code and permit",
+      "paragraphs": [
+        "Northborough sits about 301 feet above sea level, 35 miles inland. NOAA's 1991-2020 normals give it about 139 frost nights a year and 27 days that stay below freezing, with 48 inches of precipitation. The building code sets a 50 psf ground snow load and a 118 mph design wind speed.",
+        "The stretch energy code has applied since July 2017, and it sets the values replacement windows must meet. The town's building office issues permits for re-siding and window work; we file them. With 41 percent of homes on oil and 35 percent on gas, there is usually a vent or fill pipe to flash on at least one wall."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long is the drive from Charlton to Northborough?",
+      "a": "About 38 minutes without traffic, 25 road miles by I-290, Route 20 and Church Street. We also serve Berlin, Shrewsbury, Westborough, Marlborough, Boylston and Hudson."
+    },
+    {
+      "q": "Can hardboard siding be repaired instead of replaced?",
+      "a": "Single boards with local damage can be swapped. When the swelling runs along whole walls, repair turns into an endless patch, and replacement is the better spend."
+    },
+    {
+      "q": "Do I need new trim when I replace the siding?",
+      "a": "Usually some of it. Corner boards, window casings and the band at the bottom of the wall are where rot hides, and they are easiest to replace while the siding is off."
+    },
+    {
+      "q": "Do you replace townhouse doors and windows?",
+      "a": "Yes, on the exterior. If the townhouse is part of an association, check its rules on color and style first."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code list",
+  "derived": {}
+}

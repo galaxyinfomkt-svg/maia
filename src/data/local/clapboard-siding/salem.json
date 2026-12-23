@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "salem",
+ "meta": "Clapboard siding in Salem, MA for Federal, Greek Revival and Colonial Revival houses: exposure matched, courses set to window heads, trim first.",
+ "answer": "Salem clapboard work at Maia Construction covers new walls and partial repairs in three materials: primed wood, fiber-cement lap and vinyl clapboard. We set out every course against the window heads, copy the old reveal where a wall is only partly redone, and fix rotted corner boards and casings ahead of the boards.",
+ "housesHeading": "Four thousand recorded buildings",
+ "houses": [
+  "MACRIS, the state's historic inventory, holds 4,251 Salem buildings, and 2,197 of them carry a date in the 1800s. Its three most frequent style labels for the city are Colonial Revival (698), Federal (518) and Greek Revival (401). All three are clapboard architecture. A Federal house tends toward a narrow exposure and thin, flat corner boards; a Greek Revival front often has wide pilaster boards and a deep frieze; a Colonial Revival wall can mix clapboard below with shingles above.",
+  "The eye reads a clapboard wall by its rows. A good layout lands a whole board, never a sliver, at the top of every window and under every sill, and the reveal may shift a hair between floors to get there. On a repair of one elevation the new boards copy the old exposure exactly, since even a small difference shows when low sun rakes across the wall.",
+  "Old clapboard is often hidden under later siding. Once uncovered, much of it may be usable in places and split or cut back in others, especially where an earlier installer trimmed corner boards flush to slip a cover over them. So the order of work is trim before boards: corner posts, casings and the sloped base board get sound wood or PVC first, since a new course nailed against soft trim rots from its ends."
+ ],
+ "materialHeading": "Which board for which house",
+ "material": [
+  "Clapboard is a shape, and the board can be made of three things. Pine or cedar, primed on all six sides, suits a house that keeps its original detail and gets repainted every so often. Fiber-cement lap holds paint longer and does not rot, but it is heavy and needs gaps, flashing behind butt joints and clearance at roofs and grade. Vinyl clapboard is the lowest-upkeep option and gives up the crisp shadow line in return. Ask the bidder to write the exposure and the board material into the estimate."
+ ],
+ "permitHeading": "Local districts and the Register",
+ "permit": "Salem's local historic districts include the McIntire and Derby Street districts, and inside them a change of siding material or exposure seen from a public way can need a certificate from the commission before work starts, under chapter 40C. A National Register listing by itself does not restrict a private owner, so the question is whether the address sits inside a local district. Old paint on these boards can contain lead, so get the containment and cleanup plan on paper before demolition. The building permit itself goes in online to Inspectional Services, filed by us.",
+ "nearbyHeading": "Lap siding we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "For a look at lap siding we installed, see the Woburn ranch 13 miles west, where vinyl clapboard went up together with new windows, a bay and a curved PVC casing. That job is vinyl on a mid-century house; it does not show wood boards on a Federal or Greek Revival wall."
+ },
+ "faqs": [
+  {
+   "q": "Yes. The existing exposure and profile are copied, and wood is primed so the new section can be painted with the rest of the house.",
+   "a": "Yes. The existing exposure and profile are copied, and wood is primed so the new section can be painted with the rest of the house."
+  },
+  {
+   "q": "The wide board at the base of the wall with a sloped cap that throws water away from the foundation. On older houses it is often the first piece to rot, and it is rebuilt before any clapboard goes above it.",
+   "a": "The wide board at the base of the wall with a sloped cap that throws water away from the foundation. On older houses it is often the first piece to rot, and it is rebuilt before any clapboard goes above it."
+  },
+  {
+   "q": "Is vinyl clapboard allowed in a historic district?",
+   "a": "That is the commission's call for its own district. Some review a material change closely, so ask before ordering, and expect a decision before work can start."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; EPA RRP rule; City of Salem Inspectional Services pages (read 2026-12-23 via search summary); our project records."
+}

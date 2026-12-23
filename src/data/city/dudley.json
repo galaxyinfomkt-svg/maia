@@ -1,0 +1,55 @@
+{
+ "meta": "Dudley, MA siding contractor 7 miles from our Charlton shop: hilltop cold, three-family mill buildings, Victorian and Greek Revival houses, oil heat.",
+ "intro": "Dudley, MA is one of the closest towns to Maia Construction, a siding contractor with its shop in Charlton, seven road miles north. We do siding, exterior trim, windows and doors on Dudley houses, from old mill-village multi-families to postwar ranches and the short drive makes a second look at a problem wall easy to arrange.",
+ "sections": [
+  {
+   "heading": "Fifteen minutes down Route 31",
+   "paragraphs": [
+    "From the shop it is about 15 minutes on Route 31. Being that close changes how a job runs: a return trip to check a sill after heavy rain, or to match one more piece of trim, costs us little. We also work in Webster, Oxford, Douglas, Auburn and Sutton, and in Charlton itself."
+   ]
+  },
+  {
+   "heading": "High ground and cold walls",
+   "paragraphs": [
+    "Dudley's town centre sits at 591 feet, and the NOAA normals for that spot read like a hill town. There are 141 frost nights in an average year, up to 156 in a cold one, 32 days that never rise above freezing and six nights at zero or below. Precipitation averages 48 inches, so there is plenty of water to freeze.",
+    "Cold like that is hard on caulked joints and on paint. Sealant at a window head that was fine in October can be split by March, and once water gets behind a casing it freezes there. On these walls we flash window heads with metal or membrane rather than relying on a bead of caulk, and we keep siding off the roof surface at dormers and porch roofs so it does not wick. The code sets ground snow at 50 psf and design wind at 119 mph."
+   ]
+  },
+  {
+   "heading": "Three-family buildings and the mill villages",
+   "paragraphs": [
+    "Of 4474 Census homes, 574 are in buildings of three or four units and 369 in two-family houses, so 26% of the town lives in small multi-family buildings. Twenty-four percent of the housing predates 1940. Many of those buildings are tall, with stacked porches on the front or the back, and the long climb means staging and a plan for each elevation.",
+    "MACRIS lists 472 buildings, the oldest dated 1726. Greek Revival leads with 71, then Victorian Eclectic with 64 and Federal with 32. The National Register includes the Dudley Hill Historic District, the Stevens Linen Works Historic District and the Black Tavern. There is no local district, so owners are not under commission review, but Victorian houses carry brackets, shaped shingles in the gables and turned porch posts, and keeping or copying those parts is a choice worth making before the estimate is written."
+   ]
+  },
+  {
+   "heading": "Oil heat and the windows",
+   "paragraphs": [
+    "Oil heats 53% of occupied homes and electricity another 20%, both costly per unit of heat. That makes window replacement one of the most common Dudley requests, especially on 1950s and 1960s ranches, which together are 26% of the housing. Dudley has been on the stretch energy code from July 2012, and a replacement unit must meet its rating. We file the permit with the town's building office."
+   ]
+  },
+  {
+   "heading": "Picking the right work for a Dudley house",
+   "paragraphs": [
+    "A three-family with peeling clapboard and soft porch floors is a trim and porch job first, and the siding decision follows. A ranch with sound vinyl and drafty windows needs windows, not new siding. A Victorian with original shingle gables may need repair in kind on the gables and new clapboard below.",
+    "Our closest photographed job is in Worcester, 16 miles northeast, where a Dutch Colonial lost its worn cedar shingles to blue-grey vinyl and got a rebuilt front porch."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why does caulking around my windows keep cracking?",
+   "a": "Dudley gets a lot of freeze-thaw nights, and caulk alone cannot keep up with the movement. Proper flashing at the head and sill carries the water out instead."
+  },
+  {
+   "q": "Can you work on a three-family while tenants live there?",
+   "a": "Yes. We plan one elevation at a time and keep entries and porches usable each evening."
+  },
+  {
+   "q": "Do you charge more for Dudley because it is close?",
+   "a": "We do not publish prices. Every estimate is written and free, and the short drive from Charlton makes repeat visits easy to fit in."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25024, B25040); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER adoption list",
+ "derived": {"26": "12+14"}
+}

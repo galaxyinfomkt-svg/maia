@@ -1,0 +1,55 @@
+{
+  "meta": "Lynn, MA siding contractor for two-families and triple-deckers: salt air 2 miles from the coast, pre-war clapboard, and permits through Lynn ISD.",
+  "intro": "Maia Construction works as a siding contractor in Lynn, MA, on the multi-family buildings and older single homes that make up most of the city. Lynn is the one place on our route where the ocean sets the rules: the city center sits about 2 miles from salt water, and almost half of its housing was built before 1940.",
+  "sections": [
+    {
+      "heading": "A city of two- and three-family buildings",
+      "paragraphs": [
+        "Lynn has 37960 homes in the Census count, with a typical year built of 1946. Two-unit buildings hold 5873 of them and three- and four-unit buildings another 6453, so 12326 homes sit in the two-families and triple-deckers that line most of the streets. Detached single houses number 13280, and 10728 homes are in buildings of five or more. Only 48% are owner-occupied.",
+        "On a triple-decker the work is mostly vertical: three stories of wall, stacked porches on the front or back, and a flat or low roof whose edge trim takes the weather. We stage the whole height, strip to the sheathing, and rebuild porch ceilings, columns and the trim where each porch roof meets the wall, because that joint is where water gets into the framing."
+      ]
+    },
+    {
+      "heading": "What salt air does to an exterior",
+      "paragraphs": [
+        "The exposure band for Lynn is coastal, at 36 feet above sea level. Salt-laden wind corrodes plain steel nails, stains wood siding from the fastener out and pits aluminum trim coil. On walls that face the water we use stainless or hot-dipped fasteners and avoid trim details that hold spray. The sea also keeps Lynn milder than inland towns, with 96 frost nights a year, but it still records 24 days that stay below freezing and 48 inches of precipitation.",
+        "The code assigns a 119 mph design wind and a 40 psf ground snow load. Wind-driven rain is the real test for a tall wall here, so the housewrap laps, window flashing and corner details have to shed water with nothing relying on caulk."
+      ]
+    },
+    {
+      "heading": "Older stock and the National Register",
+      "paragraphs": [
+        "Of Lynn homes, 46% predate 1940 and 63% predate 1960. MACRIS lists 1237 Lynn buildings, the oldest dated 1666. Colonial Revival leads with 205, Queen Anne follows with 113, and Italianate with 91. Under the vinyl or asbestos-cement shingles on many of these houses is the original clapboard, and on Queen Anne houses a band of decorative shingles in the gables that is worth saving.",
+        "Several districts are on the National Register, among them Lynn Common, Diamond, Munroe Street and Central Square. A Register listing does not by itself limit private work, and the state list shows no local historic district. Paint on houses this old often contains lead, so the work plan should say how the old layers come off and how chips are collected."
+      ]
+    },
+    {
+      "heading": "Permits at City Hall Square",
+      "paragraphs": [
+        "Building permits come from the Lynn Inspectional Services Department at City Hall, 3 City Hall Square, Room 401. Applications and payments go through the city's online ISD portal, and since January 2025 paper applications carry an administrative fee. We file online under HIC #204634."
+      ]
+    },
+    {
+      "heading": "The long trip from Charlton",
+      "paragraphs": [
+        "Lynn is 64 road miles from our shop, about 89 minutes without traffic, by I-90, Route 20 and Route 1A. The same trip reaches Saugus, Peabody, Salem, Melrose, Beverly and Malden. Our nearest photographed jobs are inland: a gambrel addition in Reading, 9 miles northwest, finished in hand-coursed western red cedar, and a ranch in Woburn, 10 miles west, with new vinyl, windows and curved PVC trim."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you side a triple-decker while tenants live there?",
+      "a": "Yes. We work one elevation at a time, keep every exit and porch usable, and close the wall at the end of each day."
+    },
+    {
+      "q": "Is vinyl a good choice this close to the ocean?",
+      "a": "Vinyl does not corrode, which helps on a salt-exposed wall. The fasteners, trim coil and flashing are what fail, so we specify those for coastal exposure."
+    },
+    {
+      "q": "Should the porches be part of the siding job?",
+      "a": "Usually. The porch roof and ceiling tie into the wall, and rebuilding them later means cutting into new siding."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER; City of Lynn ISD page (lynnma.gov/city_government/departments/isd)",
+  "derived": {"12326": "5873+6453"}
+}

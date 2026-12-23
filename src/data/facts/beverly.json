@@ -402,5 +402,11 @@
   "25040",
   "301.2",
   "650300"
- ]
+ ],
+ "researched": {
+  "permitOffice": "City of Beverly Department of Municipal Inspections / Building Department, 8 Dane Street (mailing address City Hall, 191 Cabot Street). Paper building permit applications are no longer accepted; applications go through the city's Online Permit Center.",
+  "source": "https://www.beverlyma.gov/214/Municipal-Inspections-Building-Departmen",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the city's own page (beverlyma.gov returned connection refused to direct fetch); not fetched directly. Older city documents list other street addresses."
+ }
 }

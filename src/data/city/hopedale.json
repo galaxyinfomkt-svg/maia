@@ -1,0 +1,56 @@
+{
+  "meta": "Hopedale exterior work on attached homes, early-1900s Colonial Revival and English Revival houses, and 1980s builds: siding, trim, windows and doors.",
+  "intro": "In Hopedale, Maia Construction replaces and repairs siding, exterior trim, windows and doors, driving over from our Charlton shop. The town mixes early-1900s village houses, many of them attached, with a large 1980s building wave, and each half of that mix fails in its own way.",
+  "sections": [
+    {
+      "heading": "Attached houses that share a wall and a look",
+      "paragraphs": [
+        "Of Hopedale's 2336 homes, 602 are single-family attached houses, about one in four, alongside 1283 detached houses. Where two families own the two halves of one building, exterior work needs a plan for the shared front. New siding on one half that stops at the party line leaves a visible seam, a color step and often a different reveal.",
+        "The options are to do both halves together, to choose a profile and color the neighbor can match later, or to keep the existing cladding and repair it. We price each half separately when two owners ask, and we note on the scope where the new work meets the old so the joint can be flashed and trimmed instead of butted."
+      ]
+    },
+    {
+      "heading": "Village houses from the first half of the 1900s",
+      "paragraphs": [
+        "Hopedale's historic inventory is unusual for its age profile. Of 630 recorded properties, 331 are dated to the first half of the 1900s, and 225 to the 1800s. The oldest is dated 1791. Colonial Revival dominates with 187 entries, followed by English Revival with 63, Victorian Eclectic with 60 and Bungalow with 59. The Hopedale Village Historic District and the Bancroft Memorial Library are on the National Register; no local district appears in the inventory.",
+        "Those styles want different things. Colonial Revival houses have clapboard, cornice returns and multi-pane sash, and the trim is where a cheap job shows. English Revival houses often carry stucco or half-timber panels on the upper floor, which we leave alone and flash around rather than cover. Bungalows have wide eaves, exposed rafter tails and low porches whose posts and beams rot first at the base."
+      ]
+    },
+    {
+      "heading": "The 1980s wave",
+      "paragraphs": [
+        "Building in Hopedale nearly stopped in the 1970s, at 1 percent of today's homes, then jumped to 26 percent in the 1980s. Those houses are now around forty years old. Their first vinyl or wood siding, their original windows and their entry doors are reaching the end of their service at about the same time, which is why owners of that era often ask for a combined siding, window and door estimate.",
+        "Before a full tear-off we check the sheathing at the window corners and the bottom of each wall. Soft spots there change the scope, and the agreed rate for hidden damage covers them."
+      ]
+    },
+    {
+      "heading": "Climate, code and the permit",
+      "paragraphs": [
+        "At about 288 feet and 33 miles from the coast, Hopedale sees roughly 137 frost nights a year and 25 days that stay below freezing, with 50 inches of precipitation, per NOAA's 1991-2020 normals. The code calls for a 120 mph design wind speed and a 40 psf ground snow load, so siding fastening follows the manufacturer's high-wind schedule.",
+        "Hopedale moved to the stretch energy code in January 2021. The town's building office issues the building permit, and we file it with the product specification. Sixty-five percent of homes heat with oil, which means fill and vent pipes to flash around on most walls."
+      ]
+    },
+    {
+      "heading": "Drive time and nearest photographed jobs",
+      "paragraphs": [
+        "We reach Hopedale in about 52 minutes without traffic, 36 road miles via I-90, I-495 and Route 20, and the same trip serves Milford, Mendon, Bellingham, Upton, Northbridge and Uxbridge. Eleven miles east in Norfolk we replaced a sliding patio door and installed a fiberglass entry door with sidelights, each finished with full casing. Twelve miles northeast in Framingham we replaced the vinyl siding on a Cape-style home in navy blue."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you put new siding on my half of an attached house only?",
+      "a": "Yes. We will show where the new work meets your neighbor's wall and how that joint will be trimmed, and we suggest a color and profile that can be matched later."
+    },
+    {
+      "q": "Should I cover the stucco on an English Revival house?",
+      "a": "Usually not. Stucco panels are part of the style. We repair the wood trim around them and flash the joints, and send the stucco itself to a plaster or masonry trade if it is cracked."
+    },
+    {
+      "q": "Which service do most 1980s Hopedale houses need first?",
+      "a": "It depends on what is failing. Fogged glass points to windows, cracked or loose siding points to siding replacement, and soft fascia or sills point to exterior trim."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code list",
+  "derived": {}
+}

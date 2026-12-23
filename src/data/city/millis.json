@@ -1,0 +1,55 @@
+{
+  "meta": "Millis siding contractor for 1950s Capes, 1970s raised ranches and 1980s Colonials, plus Georgian houses near the center. Exterior work only.",
+  "intro": "Maia Construction serves Millis as a siding contractor from a shop in Charlton, 41 road miles to the west, and works only on the outside of the house: siding, trim, windows and doors. Millis grew in three waves, the 1950s, 1970s and 1980s, and most exterior work in town lands on a house from one of them.",
+  "sections": [
+    {
+      "heading": "Three building waves",
+      "paragraphs": [
+        "The Census puts 16% of Millis homes in the 1950s, another 16% in the 1970s and 17% in the 1980s, so those three decades hold 49% of the 3,471 homes. Each wave left a different wall behind. Postwar Capes were usually shingled in cedar and have since been covered in vinyl or aluminum. Raised ranches of the 1970s often have plywood panel siding on the lower story, which delaminates along its bottom edge. The 1980s Colonials went up in early vinyl, now chalky and brittle on the south and west walls.",
+        "The town also has 6% of its homes from the 2020s. Those are new enough that our work on them is limited to storm damage, an added door or a color change on trim."
+      ]
+    },
+    {
+      "heading": "Georgian and Greek Revival near the center",
+      "paragraphs": [
+        "The state inventory lists 302 buildings in Millis, 35 of them dated before 1800. Colonial Revival is recorded most, with 27 entries, then Greek Revival with 22 and Georgian with 20. The Millis Center Historic District is on the National Register; there is no local district on the state list.",
+        "A Georgian house is symmetrical, with a centered entry, often a pediment over the door and a heavy cornice. Its siding job is mostly a trim job: the cornice, the door surround and the corner boards set the proportions, and they are rebuilt to the old dimensions before any new clapboard goes on."
+      ]
+    },
+    {
+      "heading": "Frost, rain and wind in Millis",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals give Millis about 137 frost nights a year, from 120 to 158, and 21 days that never rise above freezing, with 49 inches of precipitation. The state code sets a 120 mph design wind and a 40 psf ground snow load. Long frost seasons are hard on painted trim and window sills, which take water at the top and freeze from the outside in."
+      ]
+    },
+    {
+      "heading": "Matching the service to the Millis house",
+      "paragraphs": [
+        "A 1950s Cape covered in old aluminum is a classic full siding replacement, and it is the right moment to swap the windows as well. A 1970s raised ranch with failing plywood panels is a tear-off of those panels and new siding over a fresh drainage layer. Georgian and Greek Revival houses near the center call for exterior trim rebuilding and clapboard repair. Owners heating with oil, 39% of occupied homes, will also have fill and vent pipes that get flashed blocks during re-siding.",
+        "The stretch energy code has applied in Millis since July 2016, so replacement windows are ordered to its rating. On the older houses, expect lead in the first coats of paint; any wall we open is contained and cleaned up the way state and federal renovation rules require, and the 1950s Capes are where that matters most."
+      ]
+    },
+    {
+      "heading": "The trip and the nearest photographed work",
+      "paragraphs": [
+        "The drive from Charlton takes about 61 minutes without traffic by I-90, I-495 and Route 109, and we also serve Medfield, Medway, Holliston, Norfolk, Sherborn and Franklin. The closest job we have photographed is in Norfolk, 4 miles southeast, where a sliding patio door and a fiberglass entry door with sidelights were set, insulated and finished with full casing. Eight miles north, a Cape-style home in Framingham got a complete replacement in navy-blue vinyl."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is plywood panel siding worth repairing?",
+      "a": "Once the face is peeling at the bottom edge, patches rarely last. We remove the failing panels and side over a new drainage layer, either on the lower story alone or on the whole house."
+    },
+    {
+      "q": "Can new windows go in without new siding?",
+      "a": "Yes. We replace windows from outside, rebuild the exterior casing and tie new flashing into the siding that stays."
+    },
+    {
+      "q": "Who files the permit in Millis?",
+      "a": "We file it with the town's building office as the contractor, and it lists our HIC number, 204634."
+    }
+  ],
+  "derived": {"49": "16+16+17"},
+  "sources": "US Census ACS 2020-2024 (B25024, B25034, B25040); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER adoption list; our project records."
+}

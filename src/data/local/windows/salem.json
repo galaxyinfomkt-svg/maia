@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "salem",
+ "meta": "Window replacement in Salem, MA: sash-weight openings in homes from 1938 on, insert or full-frame, glass by elevation, the 2026 rebate facts.",
+ "answer": "Salem window replacement from Maia Construction is priced opening by opening, in writing. Where the old frame and sill are solid we fit an insert and keep your interior casings; where they are not, the whole frame comes out. Each new unit is set on a pan flashing and sealed with foam that will not bow the jambs.",
+ "housesHeading": "Old openings, one by one",
+ "houses": [
+  "The typical Salem home was built in 1938, according to the Census, and 51% of the city's housing predates 1940. The window that comes out of a house that age is often a wood double-hung on ropes and weights, or a later unit fitted into that old frame. Either way, the hollow channels where the counterweights rode are still there beside the jambs, letting cold air pour around the frame until they are packed with insulation.",
+  "Frames in old houses rack and settle. We take three readings across the width and three down the height and order to the tightest of them, which leaves a uniform joint to foam and caulk. When the sill is soft, or the frame too far out of square for an insert to close properly, we price a full-frame unit instead and explain why.",
+  "In an occupied apartment we finish and close one window before touching the next. Sleeping rooms get an extra check first: a replacement sash sits inside the old frame and can reduce the free area, and a bedroom needs an escape opening a person can get through in a fire."
+ ],
+ "materialHeading": "Glass and the heating bill",
+ "material": [
+  "Of Salem's 20,267 occupied homes, the Census counts 11,117 heated with utility gas, 5,078 with electricity and 3,384 with oil. Heat from electric resistance or oil is the expensive kind, so tighter glass and a well-sealed frame pay back faster in those apartments and houses. Low-e coatings are chosen per elevation: one that cuts solar gain on west walls that take the afternoon sun, and one that admits winter heat on the south. Double-pane units that have fogged between the panes have failed seals and are a replacement case on their own."
+ ],
+ "permitHeading": "Code, rebates and the permit",
+ "permit": "Salem adopted the stretch energy code in 2011, and the specialized code took effect in July 2024; replacement units have to meet the window efficiency requirements of the code in force. Both the electric and gas service here come from National Grid, a Mass Save sponsor. The 2026 Mass Save offer is $75 a window, and it applies only to single-pane windows first counted during a Home Energy Assessment and then swapped for ENERGY STAR Most Efficient units; confirm the current terms at masssave.com. The federal tax credit for windows ended with installations made by the last day of 2025. Window replacement is filed as a building permit through Salem's online portal.",
+ "nearbyHeading": "Windows we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "For photos of our window work, the nearest set is from a Woburn ranch 13 miles west: new replacement units and a bay window, installed during the same job that re-sided the house and added a curved PVC casing."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my old storm windows?",
+   "a": "They come off for the work. Over a new double-pane unit an old aluminum storm adds little, and its frame can trap water against the new sill."
+  },
+  {
+   "q": "My double-pane windows from the 1990s are foggy. Can just the glass be changed?",
+   "a": "Sometimes a new sealed unit can be fitted into a sound sash. If the frame is worn or the sash is cracked, a full replacement of that window is the better spend."
+  },
+  {
+   "q": "Do you replace windows in condominium buildings?",
+   "a": "Yes, once the association approves the style and color. Many associations set those rules in writing, so bring them to the estimate."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25040); Mass. DOER energy code adoption list; MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); City of Salem Inspectional Services pages (read 2026-12-23 via search summary); our project records."
+}

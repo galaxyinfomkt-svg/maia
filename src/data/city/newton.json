@@ -1,0 +1,59 @@
+{
+  "meta": "Newton, MA siding and trim on Colonial Revival, Queen Anne and Shingle Style houses, two-families, six local historic districts and OpenGov permits.",
+  "intro": "Maia Construction travels 45 road miles from Charlton to do siding, exterior trim, window and door work in Newton. Nearly half of Newton's homes were built before 1940, and the state lists more than seven thousand of its buildings in its historic inventory, so most of our Newton work is on older wood-sided houses with detailed trim.",
+  "sections": [
+    {
+      "heading": "7,333 buildings on the state inventory",
+      "paragraphs": [
+        "The Massachusetts Historical Commission lists 7,333 Newton buildings. Colonial Revival dominates with 1,906 entries, followed by Queen Anne (798), Postwar Traditional (704), Ranch (522), Italianate (388) and Shingle Style (367). The oldest dated building is from 1650.",
+        "That mix tells a siding contractor what to expect. Colonial Revival houses are clapboard with crisp, symmetrical trim. Queen Anne houses combine clapboard on the lower floors with fancy-cut shingles, bay windows and turned porch parts. Shingle Style houses are wrapped almost entirely in cedar shingle, with curved walls and eyebrow details that cannot be covered with a panel product without losing the house. Postwar houses and ranches are where vinyl or fiber cement makes the most sense."
+      ]
+    },
+    {
+      "heading": "Age, two-families and what fails first",
+      "paragraphs": [
+        "Of Newton's 33,959 homes, 49% predate 1940 and 67% predate 1960; the median year built is 1942. Single-family homes make up 55%, and there are 5,277 units in two-family buildings, a building type that usually means stacked porches and long side walls.",
+        "On houses this old, failure is usually local, not total. We see rot on the drip edge of porch roofs, at the base of corner boards, under window sills and on the lower courses of cedar shingle walls where snow sits. Repairing those areas with matching material, then painting or staining, is often a better answer than full replacement. When a wall has been patched many times, re-shingling or re-clapboarding that wall is the cleaner fix."
+      ]
+    },
+    {
+      "heading": "Local historic districts in Newton",
+      "paragraphs": [
+        "The state inventory names six local historic districts: Auburndale, Chestnut Hill, the Dupee Estate, the Lasell Neighborhood, Newton Upper Falls and Newtonville. Many more areas are on the National Register list, including Commonwealth Avenue, Farlow Hill and the Chestnut Hill district.",
+        "Inside a local district, an exterior change visible from the street normally needs approval from the city's historical commission before the permit. Window replacement is where owners most often run into it, so we bring the window spec and a drawing to that review."
+      ]
+    },
+    {
+      "heading": "Permits, code and weather",
+      "paragraphs": [
+        "The City of Newton Inspectional Services Department, at City Hall, 1000 Commonwealth Avenue, Room 202, handles building permits, and applications are filed online through the city's OpenGov portal. The permit holder arranges inspections, which on our jobs means us.",
+        "Newton adopted the stretch code on July 1, 2010 and the specialized code on January 1, 2024. Being 13 miles from the coast, it gets about 127 frost nights a year and 48 inches of precipitation (NOAA, 1991-2020), with a design wind of 119 mph."
+      ]
+    },
+    {
+      "heading": "Trip and nearby work",
+      "paragraphs": [
+        "We come in on I-90, Route 20 and Route 30, about 61 minutes without traffic, and group Newton visits with Waltham, Watertown, Belmont, Needham, Brookline and Wellesley. Our nearest photographed jobs are in Natick, 8 miles southwest, a split-level torn off and re-sided in grey vinyl over its brick base, and in Woburn, 10 miles north, where a ranch got new siding, windows and custom PVC trim around a Palladian arch."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which service fits a Newton Shingle Style house?",
+      "a": "Cedar shingle siding, done by hand to follow the curves, plus exterior trim repair. Covering a Shingle Style house in vinyl changes its character, and inside a local district the commission would have to approve it."
+    },
+    {
+      "q": "We own a two-family. Can the siding be done one side at a time?",
+      "a": "Yes. We can phase a two-family by elevation so both units stay usable, and we schedule access with each household."
+    },
+    {
+      "q": "Is vinyl ever a good fit in Newton?",
+      "a": "On postwar houses and ranches outside a local district, often yes. Those walls are simpler, the trim is plainer, and an insulated panel over new housewrap is a practical upgrade. We price fiber cement alongside it for owners who want a painted look."
+    },
+    {
+      "q": "Do you handle the OpenGov filing?",
+      "a": "Yes. We file the permit online as the contractor under our HIC registration #204634 and attend the inspections."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 5-year; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER adoption list; newtonma.gov/government/inspectional-services"
+}

@@ -1,0 +1,48 @@
+{
+ "meta": "Danvers, MA exterior work four miles from the coast: Greek Revival and Italianate houses, 1960s ranches, Danvers Electric meters and the permit office.",
+ "intro": "Maia Construction works as a siding contractor in Danvers on siding, exterior trim, windows and doors, with every job planned from our shop in Charlton. Danvers is only 4 miles from the coast, so the salt-laden wind shapes what we put on a wall here as much as the age of the house does.",
+ "sections": [
+  {
+   "heading": "Coastal wind on a Danvers wall",
+   "paragraphs": [
+    "Danvers falls in the coastal exposure band, at 23 feet of elevation. The state code uses a design wind of 118 mph and a ground snow load of 50 psf, and NOAA's 1991-2020 normals give 116 frost nights, 27 days that never rise above freezing and 48 inches of precipitation a year.",
+    "Close to the water, fasteners and flashing matter more than the face of the siding. We use stainless or hot-dipped nails on wood and fiber cement, keep aluminum flashing away from treated lumber, and caulk less while lapping more, because sealant dries out in salt air long before a properly lapped joint fails."
+   ]
+  },
+  {
+   "heading": "The meter belongs to Danvers Electric",
+   "paragraphs": [
+    "Electric service here comes from the Danvers Electric Division, a municipal light plant, while gas comes from National Grid. When siding comes off the wall that carries the meter, the meter base and service entrance have to be loosened or reset, and that is arranged with the town's electric division, not an outside utility.",
+    "Heating matters on the outside too: 32% of homes burn oil, so most walls have a fill pipe and a vent cap that need trim rings and clearance, and gas homes often have a sidewall vent that sets how close a new window can sit."
+   ]
+  },
+  {
+   "heading": "Old farmhouses and 1960s neighborhoods",
+   "paragraphs": [
+    "Of the 11,536 homes counted by the Census, a quarter were built before 1940 and another 19% in the 1960s; the typical year is 1963. MACRIS records 643 buildings, 57 of them dated before 1800 and the oldest to 1650. Greek Revival is the most recorded style with 153 entries, followed by Italianate with 81.",
+    "A Greek Revival house has wide corner pilasters and a deep frieze under the eaves, and an Italianate one has bracketed cornices and tall windows with heavy hoods. Trim on both is where water gets in first, so exterior trim and clapboard repair are the usual work. The 1960s ranches and split-levels tend to need full siding replacement or new windows. Danvers also has 133 mobile homes, which take lighter panels and fasteners than a framed house.",
+    "Glen Magna Estate, the Holten House and the Salem Village Historic District are local historic districts. Inside them, exterior changes you can see from the street need review before work begins."
+   ]
+  },
+  {
+   "heading": "Inspectional Services and the base code",
+   "paragraphs": [
+    "Permits are issued by Danvers Inspectional Services at Town Hall, 1 Sylvan Street. Applications can be filed online or in person by the owner or by an agent the owner authorizes in writing, which is how we file for our customers.",
+    "Danvers has stayed on the base energy code rather than the stretch or specialized versions. For exterior work that means replacement windows still have to meet the base code's thermal limits, which most current double-pane units with a low-e coat do."
+   ]
+  },
+  {
+   "heading": "A long trip from Charlton, planned once",
+   "paragraphs": [
+    "At 72 road miles and about 100 minutes on Route 20, I-90 and I-95, Danvers is one of our longer runs, so the estimate visit gathers every measurement at once. We also serve Beverly, Peabody, Salem, Lynn, Reading and Saugus. The nearest photographed job is 10 miles west in Reading, a gambrel addition in hand-coursed western red cedar shingles with new white trim and corner boards."
+   ]
+  }
+ ],
+ "faqs": [
+  {"q": "Do I need to call Danvers Electric before re-siding?", "a": "If the meter is on a wall being re-sided, yes. We coordinate the meter work with the electric division before the siding comes off that wall."},
+  {"q": "What nails do you use this close to the ocean?", "a": "Stainless or hot-dipped galvanized, matched to the siding maker's instructions, because plain steel rusts and stains in salt air."},
+  {"q": "Can I file the permit myself?", "a": "The town lets the owner apply. Most owners let us apply as their authorized agent so the scope and permit match."}
+ ],
+ "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER; MassGIS utility layers; danversma.gov/321/Inspectional-Services",
+ "derived": {}
+}

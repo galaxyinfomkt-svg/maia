@@ -1,0 +1,55 @@
+{
+  "meta": "Rutland, MA siding and window contractor: 1122 feet up, 45 days a year below freezing, oil and propane on almost every wall, and mostly newer homes.",
+  "intro": "Maia Construction is a siding contractor serving Rutland, MA, 20 road miles north of our Charlton shop on Route 56. Rutland is a hill town at 1122 feet, so its siding, trim and windows face a colder, snowier winter than almost anywhere else we drive to, on houses that are mostly from the 1970s onward.",
+  "sections": [
+    {
+      "heading": "Winter at eleven hundred feet",
+      "paragraphs": [
+        "NOAA averages for the town center show 45 days a year when the temperature never rises above freezing and 7 nights at or below zero, against 143 frost nights and 49 inches of precipitation. The building code sets Rutland's ground snow load at 50 psf with a 116 mph design wind, and the exposure band is upland, 50 miles from the coast.",
+        "Long freezes are hard on an exterior in a specific way. Snow stays banked against the bottom of the wall for weeks, so the first course of siding and the sill trim have to be held up off grade and flashed. Ice dams form at almost every eave on a house without good attic ventilation, and the water they push back soaks the fascia and soffit. Vinyl gets brittle in deep cold, so a panel struck by a shovel or a falling icicle in January cracks where it would flex in summer."
+      ]
+    },
+    {
+      "heading": "No gas main, so the wall carries the fuel",
+      "paragraphs": [
+        "The sheet shows no natural gas utility in Rutland. Oil heats 70% of homes, bottled gas 13% and wood 4%. That puts hardware on almost every exterior: an oil fill pipe and vent, propane regulators and piping, a direct-vent or power-vent termination, and on wood-heated houses a chimney with flashing that the siding meets.",
+        "Each of those needs a flashed mounting block or sleeve, and each has a clearance from windows and doors. When a window is enlarged or moved, we check the distance to any vent or regulator before cutting. Propane regulator work itself stays with your gas supplier."
+      ]
+    },
+    {
+      "heading": "Mostly single-family and mostly recent",
+      "paragraphs": [
+        "Of 3392 homes, 81% are single-family and 89% owner-occupied. The typical year built is 1990. The 1970s and the 1990s each account for 18% of the stock and the 2000s for 17%, while only 9% predates 1940. The state inventory is thin: just 23 buildings recorded, the oldest dated 1717.",
+        "That means most Rutland jobs are on garrisons, raised ranches and Colonials with their first or second exterior. The 1970s houses are due for full replacement, often going from wood lap or T1-11 panels to vinyl or fiber cement. The 1990s and 2000s houses more often need window replacement and trim repair, since builder windows and finger-jointed trim are the first things to go at this elevation."
+      ]
+    },
+    {
+      "heading": "Code and permit",
+      "paragraphs": [
+        "Rutland moved to the stretch energy code in July 2018. Replacement windows must meet the code's performance values, and in a climate this cold we look at the whole opening, including the air sealing and insulation around the frame as well as the glass. The building office issues the permit, and we file it under HIC #204634. With few recorded historic buildings and no district on the state list, the choice of siding, color and window style stays with the owner, which makes Rutland one of the simpler towns for paperwork."
+      ]
+    },
+    {
+      "heading": "The run up Route 56",
+      "paragraphs": [
+        "The trip takes about 37 minutes from Charlton on Route 20 and Route 56. Paxton, Holden, Princeton, West Boylston, Leicester and Spencer are on the same route. The closest photographed job is in Worcester, 10 miles southeast, where worn cedar shingles on a Dutch Colonial were replaced with blue-grey vinyl siding and the front porch was rebuilt."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which siding handles a Rutland winter?",
+      "a": "Fiber cement and thicker vinyl both handle the cold well when they are installed with room to move and kept off the snow line. Cedar works too if the wall is built to dry."
+    },
+    {
+      "q": "Can siding be done in winter here?",
+      "a": "Some of it. Vinyl is harder to cut and fasten in deep cold, so we plan larger jobs for spring through fall and keep winter for repairs and window work."
+    },
+    {
+      "q": "Do you move the oil fill pipe?",
+      "a": "We flash and seal around it. Relocating it is work for your oil company or a licensed plumber."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER adoption list; MassGIS utility provider layers",
+  "derived": {}
+}

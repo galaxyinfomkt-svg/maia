@@ -1,0 +1,60 @@
+{
+ "meta": "Siding contractor for Bedford, MA: postwar ranches, 1990s colonials and the historic center, with exterior work planned from our Charlton shop.",
+ "intro": "Maia Construction replaces and repairs siding, exterior trim, windows and doors on Bedford homes, working out of a shop in Charlton. Most houses in Bedford come from two building waves, the 1950s and 1960s and then the decades after 1990, and each wave needs a different plan for its walls.",
+ "sections": [
+  {
+   "heading": "Two building waves on Bedford streets",
+   "paragraphs": [
+    "The Census counts 5,970 homes in Bedford. One in five went up during the 1950s and another 13% in the 1960s, so a large share of the single-family stock is a postwar ranch, Cape or split-level. A second run followed: 13% in the 1990s, 13% in the 2000s and 12% in the 2010s, together 38% of the homes standing today.",
+    "The postwar houses were mostly sided in wood clapboard or cedar shingle and later covered, sometimes twice, with aluminum or early vinyl. When we strip one of them we tend to find board sheathing, no housewrap and window heads flashed with tar paper or nothing at all. The newer colonials began with vinyl or fiber cement over plywood or OSB, and their trouble is narrower: a leaking window head, a soft corner board, a deck ledger nobody flashed.",
+    "About 64% of Bedford homes are single-family, 12% sit in buildings of two to four units and 1,013 are in larger complexes. Association buildings usually route exterior work through a board, so the scope gets approved there before a permit is pulled."
+   ]
+  },
+  {
+   "heading": "The old center on the state inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission lists 686 Bedford buildings, the oldest dated 1638. Colonial Revival is the style recorded most often, with 174 entries, followed by Greek Revival at 53. Bedford has two local historic districts, the Bedford Historic District and the Old Burying Ground, plus seven districts on the National Register.",
+    "Under the state's local historic district law, exterior changes visible from a public way generally need a certificate from the district commission before the building permit. For siding that means keeping the clapboard exposure and corner board widths the house already has; for windows it often means matching the muntin pattern instead of a flat grid between the glass. We measure the existing reveal and casings first, so the application describes the work exactly."
+   ]
+  },
+  {
+   "heading": "Matching the work to the house",
+   "paragraphs": [
+    "On a postwar ranch with dented aluminum or brittle early vinyl, a full siding replacement is usually the sound call, because the sheathing can be fixed and a weather barrier added in the same pass. Insulated vinyl and fiber cement both suit that kind of house. On a 1990s or 2000s colonial whose cladding is still tight, siding repair and exterior trim cover most visits: a rotted rake board, a run of panels behind a downspout, a sill that holds water.",
+    "Clapboard and cedar shingle belong on the older houses near the center, where the style calls for real wood or a close match. Windows and doors run across every era. Many 1950s openings were framed for sizes no longer stocked, so we check the rough opening before quoting a unit."
+   ]
+  },
+  {
+   "heading": "Freeze, wind and code",
+   "paragraphs": [
+    "NOAA's 1991-2020 averages give Bedford 132 nights a year below freezing and 29 days when the air never climbs above it, with 48 inches of precipitation. At 18 miles from the coast the town counts as inland, and the state building code sets a design wind of 118 mph and a ground snow load of 50 psf.",
+    "Freeze cycles show up at the bottom of a wall: cladding run tight to a patio or mulch bed wicks water, the paint lets go and the sheathing behind it softens. We keep the bottom course clear of grade and flash every joint where a wall meets a roof. Bedford adopted the stretch energy code in January 2012 and the specialized code in July 2024; on a window job the inspector mainly wants the label showing each unit meets the thermal limits."
+   ]
+  },
+  {
+   "heading": "Getting to Bedford from Charlton",
+   "paragraphs": [
+    "Bedford is 54 road miles from the shop, about 74 minutes without traffic by Route 20, I-90 and I-95. We also work in Burlington, Concord, Lexington, Carlisle, Lincoln and Woburn.",
+    "The nearest photographed job is 6 miles east in Woburn, a ranch that got new vinyl siding, replacement windows, a bay window and curved PVC trim cut on site to fit a Palladian arch. Nine miles east in Reading, a gambrel-roofed addition was clad in hand-coursed western red cedar shingles with new white trim and corner boards."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does new siding in the Bedford Historic District need commission approval?",
+   "a": "If the work can be seen from the street, plan on applying to the district commission before the building permit. Outside the local districts the permit is the main approval."
+  },
+  {
+   "q": "Is the aluminum siding on my 1950s ranch worth keeping?",
+   "a": "If it is dented and chalky but dry underneath, it can be repaired or painted. If the sheathing behind it is soft, replacement is the honest answer, and we show you the photos of what we found."
+  },
+  {
+   "q": "How do you size windows for an older Bedford house?",
+   "a": "We measure the rough opening, not the old sash, since many postwar openings were built for units that are no longer standard."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024; MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER energy code adoption list",
+ "derived": {
+  "38": "13+13+12"
+ }
+}

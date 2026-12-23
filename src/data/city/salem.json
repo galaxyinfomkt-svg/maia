@@ -1,0 +1,55 @@
+{
+  "meta": "Siding contractor in Salem, MA: exterior work on Federal and Victorian houses, two- and three-families and later homes, two miles from the harbor.",
+  "intro": "Maia Construction is a siding contractor serving Salem, MA from our shop in Charlton: we replace and repair siding, exterior trim, windows and doors, and nothing inside the house. Salem's walls are old and often shared between units, so each estimate starts with two questions: who has a say over the wall, and what is hiding under its current skin.",
+  "sections": [
+    {
+      "heading": "Salem housing by age and by building type",
+      "paragraphs": [
+        "The Census counts 21,492 homes in Salem, and 51% of them were built before 1940. Later decades added far less: 4% in the 1940s, 6% in the 1950s, 8% in each of the 1960s and 1970s, 10% in the 1980s and smaller shares since. Only half of the homes are owner-occupied. By building type, 5,145 are detached houses, 1,320 are attached, 3,743 sit in two-unit buildings, 4,417 in three- and four-unit buildings and 6,862 in buildings of five or more.",
+        "Each group arrives with its own wall. The pre-war house often has its first clapboard or wood shingle buried under one or two later covers, aluminum or vinyl over asbestos-cement being a familiar sandwich in Massachusetts. A house from the 1960s or 1970s is commonly on its second cladding already. The 1980s houses tend to wear their original vinyl, and that vinyl has had enough sun and frost by now to turn brittle."
+      ]
+    },
+    {
+      "heading": "Inventoried streets and the commission's role",
+      "paragraphs": [
+        "Salem's place in the state inventory is unusual in scale: 4,251 buildings recorded in MACRIS, the oldest dated 1637 and 212 from before 1800. The list of local historic districts includes McIntire, Derby Street, Washington Square, Lafayette Street and Salem Common, and the National Register adds districts such as Chestnut Street, Federal Street and Downtown Salem.",
+        "The two kinds of listing carry different weight. Under chapter 40C, a visible exterior change inside a local district can need a certificate from the district commission before work begins, and siding material, trim profiles and window type are typical subjects. A National Register listing by itself places no limit on a private owner. For a house inside a local district, plan the commission step into the schedule before any material is ordered."
+      ]
+    },
+    {
+      "heading": "Harbor weather on a low-lying city",
+      "paragraphs": [
+        "Salem's center is about two miles from the coast at an elevation of 14 feet. NOAA's 1991 to 2020 normals give it 48 inches of precipitation, 103 frost nights in a typical year and 24 days that stay below freezing, with roughly one night a year at or below zero. The state code sets a 119 mph design wind and a 50 psf ground snow load.",
+        "For an exterior, that means wet more than deep cold. Fasteners and flashing metal need to resist corrosion, walls need a drainage path behind the cladding, and the lowest course of any siding needs clearance above soil and pavement so splashback does not wick into it."
+      ]
+    },
+    {
+      "heading": "Which of our services fits which house",
+      "paragraphs": [
+        "On a Federal or Greek Revival house, clapboard work and trim repair usually come first, because the boards and the corner and casing detail were designed together. A Colonial Revival or Queen Anne wall with shingled upper stories points to cedar. A triple-decker or two-family with tired vinyl is a candidate for full replacement, with the choice of new vinyl or fiber cement made once the old layers are off. Original sash-weight windows and shared entry doors are their own jobs, and they can be done separately or folded into a siding project so the openings are flashed once."
+      ]
+    },
+    {
+      "heading": "Code, permits and the drive in",
+      "paragraphs": [
+        "Salem adopted the stretch energy code in 2011 and moved to the specialized code in July 2024. Building permits are handled by Inspectional Services on Washington Street, and applications go in online through the Salem Portal; we file as the contractor. National Grid supplies both electricity and gas here, so if a meter has to come off the wall during re-siding, that is scheduled with them early.",
+        "From Charlton it is 69 road miles, about 97 minutes in clear traffic, by I-90, Route 20 and Route 1A. We also work in Peabody, Beverly, Danvers, Lynn, Saugus and Wakefield. We have no photographed job in Salem yet; the closest ones are western red cedar shingles on a gambrel addition in Reading, 11 miles west, and a ranch in Woburn, 13 miles west, re-sided in vinyl with new windows and a curved PVC casing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who has to sign off before a two-family or condo building is re-sided?",
+      "a": "Every owner of the building, or the condominium association where there is one. Siding covers shared walls, so the written scope is agreed by whoever controls the whole exterior."
+    },
+    {
+      "q": "How do I find out if my house is in a local historic district?",
+      "a": "Ask the city with your street address, or have us check at the estimate. If it is, the commission step is planned before materials are ordered."
+    },
+    {
+      "q": "Do you take on interior work as well?",
+      "a": "No. We work only on the outside: siding, exterior trim, windows and doors."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024); MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; Mass. DOER; MassGIS utility layers; M.G.L. c. 40C; salemma.gov Inspectional Services pages (read 2026-12-23 via search summary)."
+}

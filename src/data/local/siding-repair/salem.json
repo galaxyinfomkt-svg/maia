@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "salem",
+ "meta": "Siding repair in Salem, MA: storm damage, loose panels and leaks two miles from the water, with matching pieces taken from a hidden wall.",
+ "answer": "Maia Construction repairs damaged siding on Salem houses: wind-torn panels, cracked boards, shingles lifted by a nor'easter and leaks that show up indoors. We trace the water first, then match the repair with material borrowed from an out-of-sight wall.",
+ "housesHeading": "Salt air, rain and low ground",
+ "houses": [
+  "Salem's center sits about two miles from the coast at an elevation of 14 feet, and the NOAA normals record 48 inches of precipitation a year. Rain driven sideways off the harbor finds the weak points of a wall: the open end of a panel at a corner, a hole left where an old dish bracket was unscrewed, a split clapboard under a window. On a house this close to salt water, a small opening admits more water than the same gap would on a sheltered inland wall.",
+  "Where water appears is rarely where it gets in. A ceiling stain below a bay can start at the roof-to-wall joint above it, and a wet floor beside a door often traces back to a missing kick-out flashing where a porch roof ends against the siding. Before any piece is replaced we follow the path, which can mean opening a section next to the damage to see the wrap and flashing behind it.",
+  "Older vinyl is its own matching problem. A profile from the 1980s may no longer be made, and a color that has sat in the sun for decades never matches fresh stock. The workable fix is to take sound panels from a wall nobody looks at, such as the back of a garage, use them on the front, and put the new panels in the hidden spot. On painted wood the match is a paint question, and repaired boards are primed on all faces before they go up."
+ ],
+ "materialHeading": "When a patch stops making sense",
+ "material": [
+  "Repair is money well spent when the damage is local and the wall around it is sound. Once panels crack under a thumbnail on a cold morning, or rot runs from one opening to the next across the same elevation, piecing in new material keeps costing money on a wall that is failing as a whole. When we reach that view, the written estimate says so plainly and shows what the repair would buy against what a new wall would."
+ ],
+ "permitHeading": "Small repairs and the permit",
+ "permit": "Replacing a few damaged panels or boards is ordinary repair that the state code can exempt from a permit; larger sections, and storm work that reaches the sheathing, are filed with Salem Inspectional Services through the online portal. For an insurance claim we photograph the damage before anything is touched and again after the repair, with dates on every image.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "A storm blew panels off one wall. Can they just go back up?",
+   "a": "If the panels are not cracked and the nailing hem is intact, often yes. Torn hems mean new panels, and with new panels comes the color question."
+  },
+  {
+   "q": "Why is there a water stain inside when the siding looks fine?",
+   "a": "Flashing failures stay hidden behind intact siding. The usual suspects are window heads, roof-to-wall joints and the spot where a deck ledger is bolted to the house."
+  },
+  {
+   "q": "Can aluminum siding be repaired?",
+   "a": "Dents and small holes can be patched and loose pieces re-fastened. Old aluminum has usually chalked and faded, so a repair on a front wall may show."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS PRISM 1991-2020 normals; elevation and coast distance from the town fact sheet; 780 CMR; City of Salem Inspectional Services pages (salemma.gov, read 2026-12-23 via search summary)."
+}
