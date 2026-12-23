@@ -392,5 +392,11 @@
   "25040",
   "301.2",
   "656800"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Braintree Building Division (Municipal Licenses & Inspection), Town Hall, 1 John F. Kennedy Memorial Drive, Braintree, MA 02184. Building permits are applied for through the town's Online Permitting page.",
+  "source": "https://braintreema.gov/616/Building-Division",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (braintreema.gov/616/Building-Division and /621/Online-Permitting); direct fetch returned connection refused."
+ }
 }

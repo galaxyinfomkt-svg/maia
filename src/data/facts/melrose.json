@@ -393,5 +393,11 @@
   "25040",
   "301.2",
   "822900"
- ]
+ ],
+ "researched": {
+  "permitOffice": "City of Melrose Inspection Services, ground floor of City Hall, 562 Main Street. Building permits are applied for online through the city's Simplicity permitting portal; paper filing only in extreme circumstances. Work in the Melrose Town Center local historic district goes to the Historic District Commission for a Certificate of Appropriateness.",
+  "source": "https://www.cityofmelrose.org/198/Inspection-Services",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the city's own pages (cityofmelrose.org returned 403 to direct fetch); portal name from https://www.cityofmelrose.org/863/ADU-Information-Packet, HDC form from https://cityofmelrose.org/DocumentCenter/View/1486/."
+ }
 }

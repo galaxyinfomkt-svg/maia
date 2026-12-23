@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "braintree",
+ "meta": "Exterior trim in Braintree, MA: fascia, soffit, corner boards and porches on 1800s and early-1900s houses, with cellular PVC where water sits.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Braintree houses: fascia, soffits, corner boards, window and door casings, and porch details. Cellular PVC goes where water sits, wood where the house calls for it, and custom profiles are matched or cut on site. Estimates are free and in writing.",
+ "housesHeading": "Trim on older Braintree houses",
+ "houses": [
+  "The state inventory dates 313 Braintree buildings to the 1800s and 326 more to the first half of the twentieth century. Those houses carry the trim that wears hardest: deep cornices, moulded fascia, wide corner boards and porch columns on wood bases. Exterior rot tends to start in the trim rather than the siding, and on a house that old it can hide behind fresh paint until a screwdriver sinks in.",
+  "Ice dams are the usual culprit at the roof edge. Heat escaping through the roof melts snow, the water refreezes at the cold eave, backs up under the shingles and runs behind the gutter into fascia and soffit. The code's flat-roof snow figure for Braintree is 30 psf, a reminder that porch and bay roofs carry real weight all winter, and their trim takes that meltwater first. Rotted fascia is cut back to sound wood or replaced, and soffit venting is matched to the attic so the roof can stay cold.",
+  "Lower down, the bottom ends of corner boards and casings wick water from splashback, and sills that were never pitched hold puddles against the wall. Sills are rebuilt to shed water away from the house, and corner boards are cut clear of the surface below."
+ ],
+ "materialHeading": "Cellular PVC or wood",
+ "material": [
+  "Cellular PVC does not rot and holds paint well, which makes it right for fascia behind gutters, sills, the foot of corner boards and porch bases. It does expand with heat, so long runs are fastened and jointed to allow for movement. Wood still belongs where the profile is intricate or the character of the house depends on it, primed on all sides and painted. On a Victorian or Colonial Revival front, mouldings can be copied in PVC or wood to match the original. Ask whether old trim will be removed or simply covered, since aluminium wrap over rot only hides it."
+ ],
+ "permitHeading": "When trim work needs a permit",
+ "permit": "Trim replacement on its own is often treated as repair work, but rebuilding a porch or replacing large sections can require a building permit; we confirm with Braintree's Building Division and file online when one is needed. Old painted trim on a house of this age can contain lead, so ask how scraping and debris will be handled.",
+ "nearbyHeading": "Porch trim we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 41 miles west, a rebuilt front porch was part of a Dutch Colonial we converted from worn cedar to blue-grey vinyl, and the photographs show the porch trim as finished."
+ },
+ "faqs": [
+  {
+   "q": "Should I replace my fascia with PVC?",
+   "a": "Behind a gutter, PVC is the practical choice because it cannot rot. The board is fastened to allow for expansion and painted if you want a colour other than white."
+  },
+  {
+   "q": "What causes the paint to peel on my window sills?",
+   "a": "Water standing on a flat or back-pitched sill soaks into the end grain. A sill rebuilt with a pitch away from the house holds paint far longer."
+  },
+  {
+   "q": "Can you copy an old moulding?",
+   "a": "Yes. A section is removed or traced, and the profile is reproduced in wood or PVC, built up from stock pieces or cut on site."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; 780 CMR 10th ed. Table 301.2(2); Town of Braintree Building Division (braintreema.gov, read 2026-12-23 via search summary); our project records."
+}

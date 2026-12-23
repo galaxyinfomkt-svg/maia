@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "danvers",
+ "meta": "Fiber-cement siding in Danvers, MA: HardiePlank lap on flat, checked walls, cut edges sealed, joints flashed, and roof and grade clearances kept.",
+ "answer": "Maia Construction installs HardiePlank fiber-cement siding in Danvers. Walls are checked for flatness first, boards are cut outdoors with dust control, every butt joint gets flashing behind it, and the bottom edge stays clear of soil, roofs and decks. Estimates are written and at no charge.",
+ "housesHeading": "A painted look without the rot",
+ "houses": [
+  "Danvers has 643 buildings in the state's historic inventory, and much of the town's look comes from houses that were painted wood from the start. Fiber cement is the board that gives that look on a house that is not itself historic: a crisp lap line and a paintable face without wood's appetite for water. It also does not burn, which matters on a wall near a deck grill or a neighbor's garage.",
+  "Winters here test the details. NOAA normals put Danvers at 27 days a year that never rise above freezing, and with the town four miles from the coast, wind-driven rain comes with many storms. A raw cut edge soaks up water that later freezes, so cut ends are sealed, joints are gapped and backed with flashing, and the bottom course is held off the ground and off any roof or deck it meets.",
+  "The board's stiffness has a cost. In raking morning light, fiber cement shows every bow in the studs behind it. On a house from the 1950s or 1960s the wall is checked with a long straightedge, and high spots are planed or low spots shimmed before trim goes up. Skipping that step is a usual reason a fiber-cement wall looks wavy once the paint is on."
+ ],
+ "materialHeading": "ColorPlus or primed, and the nailing",
+ "material": [
+  "Boards come factory-finished as ColorPlus or primed for painting after installation. Factory finish saves the first paint job and arrives colour-even; primed board allows any colour but needs paint soon after it goes up. Fiber cement is much heavier than vinyl, so it is blind-nailed into framing where the profile allows, and it goes up exactly to the manufacturer's instructions, because the warranty depends on that. Ask whether the trim will be fiber cement or PVC, how the joints are flashed, and what clearance is left at each roof line."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Re-cladding in fiber cement is permit work in Danvers. Inspectional Services takes applications online or in person, and an owner's agent may apply with written authorization; we file as that agent. Before signing, check that the contract the state requires shows start and completion dates, a payment schedule and our HIC registration.",
+ "nearbyHeading": "The board we used in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "HardiePlank is what we used on the carriage house we photographed in Marlborough, 35 miles southwest of Danvers, a new building clad end to end in fiber-cement lap."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement heavier than my old wood siding?",
+   "a": "Yes, a good deal heavier, and the framing is looked at before it goes on. A sound stud wall carries it; a wall with rot in the studs or sill gets repaired first."
+  },
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Primed board needs paint after installation, and any fiber cement will want repainting over its life, less often with a factory finish. It skips the scraping and rot repair that wood demands."
+  },
+  {
+   "q": "Can I do only the garage or an addition in fiber cement?",
+   "a": "Yes. A detached garage or an addition can be clad while the house stays as it is, as long as the profile and colour are picked to sit well beside the main house."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS, PRISM 1991-2020 normals; M.G.L. c. 142A; Town of Danvers Inspectional Services (danversma.gov, read 2026-12-23 via search summary); our project records."
+}

@@ -400,5 +400,11 @@
   "26733",
   "301.2",
   "552100"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Weymouth Department of Municipal Licenses and Inspections (Building), 75 Middle Street, 1st floor, East Weymouth, MA 02189. The town's Building Permit Information page lists siding, roofing and window/door replacement among projects that need a building permit; applications use the town's printed building alteration form.",
+  "source": "https://www.weymouth.ma.us/node/3141",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (weymouth.ma.us/node/3141, /node/2071 and the application_-_building_alteration.pdf form); direct fetch refused the connection. Online vs in-person filing not confirmed on an official page, so it is not stated."
+ }
 }

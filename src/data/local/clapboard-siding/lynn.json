@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "lynn",
+ "meta": "Clapboard siding in Lynn, MA for Colonial Revival, Italianate and Second Empire houses: exposure matched, trim rebuilt, three materials compared.",
+ "answer": "For Lynn houses, Maia Construction lays clapboard in primed wood, fiber-cement lap or vinyl, set to the exposure of the original boards and fitted to corner boards, casings and a water table that are repaired first. Estimates are written and free.",
+ "housesHeading": "A clapboard city from the 1800s",
+ "houses": [
+  "The Massachusetts Historical Commission's inventory for Lynn lists 1,237 buildings, and 664 of them are dated to the 1800s. Colonial Revival leads the recorded styles with 205 entries, then Queen Anne with 113, Italianate with 91 and Second Empire with 55. Each of those styles was designed around painted clapboard, and the proportion of board to trim is part of what makes each one look like itself.",
+  "On an Italianate or Second Empire house, the clapboard runs between bold trim: wide corner boards, window hoods, a frieze under bracketed eaves. A Colonial Revival tends toward a narrower exposure and simpler casings. New boards are laid to the exposure measured on a protected original section, and courses are spaced so they reach sills and heads in full boards rather than slivers.",
+  "Decades of re-siding have hidden much of this trim. Aluminium coil bent over casings and corner boards can conceal rot for years. The coil comes off, the wood underneath is probed, and trim is repaired or remade before the first clapboard goes on, so the siding finishes against sound edges."
+ ],
+ "materialHeading": "Three ways to build the profile",
+ "material": [
+  "Primed pine or cedar clapboard is true to a period house; each board is primed on its back and ends before it goes up, so moisture from the wall does not peel the paint. Fiber-cement lap does not rot and holds paint well, but it is heavy and needs flashed joints. Vinyl clapboard costs less to maintain; a narrow exposure and full-width wood or PVC trim keep it from reading as a plastic box. On a multi-family building, the choice is made for the whole structure."
+ ],
+ "permitHeading": "Historic listings and the permit",
+ "permit": "Lynn has seven National Register listings, among them the Diamond, Lynn Common and Munroe Street historic districts, but no local historic district appears in the state inventory, and a National Register listing alone does not restrict private exterior work. Re-siding still needs a building permit from the Inspectional Services Department, which takes applications through its online portal.",
+ "nearbyHeading": "Lap siding and trim in our gallery",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 10 miles west of Lynn, a ranch received new vinyl lap siding and replacement windows, plus curved PVC trim made on site for a Palladian window. It is not a period house, but it shows our trim carpentry around a shaped opening."
+ },
+ "faqs": [
+  {
+   "q": "Is the original wood clapboard under my vinyl worth saving?",
+   "a": "Sometimes. If the boards are sound once the vinyl is off, they can be repaired, scraped and painted. Rot along the bottom courses or behind leaking trim often tips the decision to new boards."
+  },
+  {
+   "q": "What is a water table?",
+   "a": "The wide board at the base of the wall, capped with a drip, that the first course sits above. It throws water away from the foundation and often goes missing when a house is re-sided."
+  },
+  {
+   "q": "Can fiber-cement lap match an old exposure?",
+   "a": "Fiber-cement lap comes in several widths, and planks can be ripped narrower to match a period wall, with the cut edge sealed."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service National Register FAQ; M.G.L. c. 40C; City of Lynn Inspectional Services page (read via search summary 2026-12-23); our project records."
+}

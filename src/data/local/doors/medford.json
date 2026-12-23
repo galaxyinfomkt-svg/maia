@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "medford",
+ "meta": "Entry, patio and storm doors in Medford, MA: several entries per two-family, sill pans under every threshold, fiberglass or steel. Free written estimate.",
+ "answer": "Maia Construction installs entry doors, patio doors and storm doors in Medford, setting each one on a sill pan and fastening it through to the framing. On two-family and three-unit houses that can mean several entries on one building. Estimates are free and written.",
+ "housesHeading": "One house, several front doors",
+ "houses": [
+  "Only 34% of Medford's homes are single-family, and 36% sit in buildings of two to four units, with 1,832 in three- and four-unit buildings (Census ACS). A two-family typically has a front door for each unit, sometimes side by side under one porch, plus rear doors onto back stairs or porches. The rear doors take weather with little cover and are frequently the ones that fail first.",
+  "Most door problems start in the opening. A threshold set without a sill pan lets water run under it into the subfloor; framing that has settled out of square makes the door bind at the top and gap at the bottom; a threshold at the wrong height catches the sweep or lets air through. The opening is corrected before the new unit goes in, the unit is fixed through to the framing, and long screws at the hinges keep it from sagging.",
+  "With 54% of Medford homes owner-occupied, a door replaced on a two-family frequently serves a tenant as well as the owner. An opening is never left unsecured overnight, and where two units share a hall, the work is planned so both households keep a way in and out."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders and storm doors",
+ "material": [
+  "Fiberglass holds its shape, will not dent or rust, and suits an exposed rear entry. Insulated steel is a sound choice under a covered front porch. Sliding and French patio doors open onto decks and back yards; we have installed Pella sliders. A storm door adds a layer in front of an older entry and protects its finish, and a ProVia storm door we installed is mentioned in one of our Google reviews."
+ ],
+ "permitHeading": "Contract and permit for door work",
+ "permit": "Whether a door swap needs a building permit is the Building Department's determination; where it does, or where an opening is being widened for a patio door, we file online with Medford. Door work over $1,000 is covered by Chapter 142A, so you receive a written contract with dates, a payment schedule and our HIC number.",
+ "nearbyHeading": "Door work you can see",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our photographed door job is in Norfolk, 23 miles southwest: a sliding patio door replaced and a fiberglass entry door with sidelights installed, each set, insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can the two front doors on our two-family match?",
+   "a": "Yes. Ordering both together keeps the style, colour and hardware the same, and setting them at the same time keeps the thresholds level with each other."
+  },
+  {
+   "q": "Is a storm door worth adding in front of a fiberglass door?",
+   "a": "On an exposed entry it protects the finish and adds a layer against wind. On a deep covered porch it adds less. Check the door maker's guidance on storm doors over dark finishes."
+  },
+  {
+   "q": "Cold air comes in under my door. Is the door the problem?",
+   "a": "Often it is the threshold or the opening: a worn sweep, a sill that has settled, or framing out of square. Those are checked before a new door is recommended."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); M.G.L. c. 142A; our project records and Google reviews."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "braintree",
+ "meta": "Door installation in Braintree, MA: entry, patio and storm doors on sill pans, thresholds set at the right height, fiberglass or insulated steel slabs.",
+ "answer": "Maia Construction replaces entry doors, sliders, French patio doors and storm doors in Braintree. The opening is trued before the unit goes in, a sill pan goes under the threshold, and hinge screws are driven long into the framing. Nothing is left open overnight, and the written estimate is free.",
+ "housesHeading": "Problems that live in the opening",
+ "houses": [
+  "Pull out a door that sticks or leaks and the cause is usually visible in the opening itself. Settled framing throws the jambs out of square, a bare sill with no flashing lets water into the subfloor, or a threshold set too low lets rain run under the sweep. Before the new unit goes in, the opening is trued, soft sill framing is replaced, and a pan is laid so water that gets past the threshold is directed back outside.",
+  "About 15% of Braintree homes are in two- to four-family buildings, by the Census count. Houses like that often have several entries, a shared front door, a back stair door, sometimes one onto a porch, and each takes heavy use. A unit held only by its jambs will sag in time, so long screws run through the hinges into the framing to keep it hanging true.",
+  "With 78% of homes owner-occupied, most door jobs here happen while the family is living in the house. The old unit comes out, and the opening is closed, insulated, cased and locked before the crew leaves for the night."
+ ],
+ "materialHeading": "Fiberglass, steel and storm doors",
+ "material": [
+  "Fiberglass holds its shape through humid summers and cold winters, does not dent or rust, and can take a woodgrain finish, so it suits an entry facing the weather. Insulated steel is a sound pick under a covered porch where sun and rain cannot reach it. For patio openings, a slider saves floor space and French doors give a wider swing. A storm door adds a layer against wind, and ProVia storm doors are among those we have put in. Ask about threshold height, the sill pan, and whether the price includes new exterior casing."
+ ],
+ "permitHeading": "Permits for door work",
+ "permit": "Whether a like-for-like swap needs a permit is the Building Division's call; widening an opening or cutting a new one changes the framing and does. We file online with Braintree when it applies. On an older house, ask how painted casing and jamb removal will be handled for lead dust.",
+ "nearbyHeading": "A door job in our gallery",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 18 miles southwest, we replaced a sliding patio door and installed a fiberglass entry door with sidelights, each set, insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Why does water come in under my front door?",
+   "a": "The threshold sits too low or the sill was never flashed, so water runs under the sweep. A new door on a sill pan, set at the right height, fixes the cause."
+  },
+  {
+   "q": "Fiberglass or steel for a north-facing door?",
+   "a": "Either works on a shaded wall. Fiberglass handles moisture and knocks better; steel is solid and secure under a covered entry."
+  },
+  {
+   "q": "Can you swap a slider for French doors?",
+   "a": "Often, if the opening is the right width. The header and framing are checked first, since French doors swing and need clearance inside the room."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); Town of Braintree Building Division (braintreema.gov, read 2026-12-23 via search summary); our project records."
+}

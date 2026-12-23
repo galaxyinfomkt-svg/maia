@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "stoneham",
+ "meta": "Replacement windows in Stoneham, MA: insert or full-frame, sill pans, low-expansion foam, glass chosen per wall, Mass Save terms for single-pane.",
+ "answer": "Maia Construction replaces windows in Stoneham homes, setting insert units inside sound frames and full-frame units where the sill or frame has failed. Openings are measured individually, flashed underneath and foamed so the frame stays straight. We provide a written estimate at no cost.",
+ "housesHeading": "Heating bills and old glass",
+ "houses": [
+  "How a house is heated shapes the case for new windows. In Stoneham, the Census reports that 44% of occupied homes heat with gas, 29% with oil and 21% with electricity, which is 2,057 homes on electric heat. For an electrically heated home, a drafty single-pane window shows up directly on the electric bill, and for an oil-heated one, on every fill of the tank.",
+  "Old houses have their own window problems. The 25% of Stoneham homes built before 1940 were mostly fitted with wood double-hung windows on cords and weights; once the cords are cut, the weight pockets in the frame are open channels for cold air and are insulated when the new window goes in. Houses from the 1960s and 1970s often have early aluminium or wood windows whose frames have warped, and some later houses have double-pane units whose seals have failed.",
+  "The choice of method is made window by window. A tape across the top, centre and bottom of the opening shows whether it has racked; a probe into the sill shows whether it can carry an insert unit or has to come out with the frame. Under every unit goes a pan flashing that tips stray water outside, and the perimeter is filled with foam made not to bow the jambs. Bedroom openings are kept large enough for escape. The crew finishes and seals each window before removing another."
+ ],
+ "materialHeading": "Units and glass",
+ "material": [
+  "Marvin and Pella windows appear in our project photos, and we fit the line to the house: a wood interior where the trim is original and seen up close, clad or vinyl where low maintenance matters most. Low-emissivity coatings are chosen by elevation, letting winter sun in on the south and cutting summer heat on the west. Ask at the estimate which method, insert or full-frame, is quoted for each window and why."
+ ],
+ "permitHeading": "Permits, Mass Save and tax credits",
+ "permit": "Window replacement generally needs a building permit, which we file with Stoneham's Building Department through its OpenGov portal. Stoneham is served by Eversource for electricity and National Grid for gas, both Mass Save sponsors. Mass Save lists $75 per window in 2026 when single-pane windows, counted first in a Home Energy Assessment, are replaced with ENERGY STAR Most Efficient models; check masssave.com for current terms. The federal home-improvement credit covered work only through December 31, 2025.",
+ "nearbyHeading": "Windows we photographed in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Three miles west in Woburn we installed replacement windows and a bay window on a ranch and trimmed a Palladian arch with curved PVC; the gallery shows each step."
+ },
+ "faqs": [
+  {
+   "q": "Are new windows worth it if I heat with electricity?",
+   "a": "On a house with single-pane glass, they cut drafts and heat loss you are paying for at electric rates. A Home Energy Assessment shows where windows rank among your losses."
+  },
+  {
+   "q": "Can I replace windows in winter?",
+   "a": "Yes. One opening is done at a time and closed before the next, so the house stays heated."
+  },
+  {
+   "q": "Will new windows fix condensation inside?",
+   "a": "Warmer glass reduces it. Heavy condensation often also means high indoor humidity, which ventilation addresses."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com; irs.gov; Town of Stoneham Building Department (stoneham-ma.gov, read 2026-12-23); our project records."
+}

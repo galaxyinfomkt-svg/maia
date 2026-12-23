@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "randolph",
+ "meta": "Replacement windows in Randolph, MA: insert or full-frame per opening, glass for the 19% of homes on electric heat, Mass Save terms for 2026.",
+ "answer": "Maia Construction replaces windows in Randolph homes, measuring each opening separately and choosing an insert or a full-frame unit by the condition of the existing frame. Every new window sits on a sill pan and is flashed into the wall. You get a free written price for each opening.",
+ "housesHeading": "Measuring and replacing, one opening at a time",
+ "houses": [
+  "Randolph houses from the 1960s to the 1980s can still have builder-grade aluminum or early vinyl windows, or wood double-hungs with storm panels, and later replacements from the 1990s whose sealed glass has begun to fog. We measure each opening in three places each way, because even a newer house settles, and size the unit to the tightest reading so the gap can be sealed evenly.",
+  "Where the frame and sill are dry and square, an insert unit fits inside them and the interior trim stays. Where the sill is soft, the frame has racked, or the old aluminum frame is bent, we remove it to the rough opening and install a full-frame window. A raised ranch's large living-room picture window, or the windows at the half-buried lower level, often call for this.",
+  "The installation is the same either way: a sill pan under the unit, low-expansion foam in the gap, flashing tied into the housewrap, and trim finished before we leave that opening. One window is closed before the next is opened, and bedroom windows are checked for the code's emergency exit size."
+ ],
+ "materialHeading": "Glass and the way the house is heated",
+ "material": [
+  "The Census counts 12,747 occupied homes in Randolph: 7,037 heat with utility gas, 2,714 with fuel oil and 2,414, or 19%, with electricity. Electric resistance heat makes every lost unit of warmth expensive, so for those homes, and for oil-heated ones, triple-pane glass on north and west elevations is worth pricing. In a gas-heated house, double-pane low-e glass and tight air sealing usually do the job. Coatings are chosen elevation by elevation. Our job records include Marvin and Pella windows."
+ ],
+ "permitHeading": "Mass Save, code and the permit",
+ "permit": "Randolph's electricity comes from National Grid and its gas from Eversource, both of which sponsor Mass Save. In 2026 the program lists $75 per window only when single-pane windows, counted first in a Home Energy Assessment, are replaced with ENERGY STAR Most Efficient models; check masssave.com before relying on it. Federal credit eligibility ended with work completed by December 31, 2025. Randolph adopted the stretch energy code effective January 1, 2026. We file the permit with Inspectional Services at Town Hall.",
+ "nearbyHeading": "Windows we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window replacement is on a ranch in Woburn, 23 miles north of Randolph, where new windows and a bay went in during a full re-side."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace the big picture window on my raised ranch?",
+   "a": "Yes. Large fixed units are usually replaced full-frame, and we check the header and sill for sag before ordering."
+  },
+  {
+   "q": "Do I need a permit to replace windows in Randolph?",
+   "a": "Window replacement is permitted work in Massachusetts. We file the application with the town as the contractor."
+  },
+  {
+   "q": "Will new windows lower my electric heating bill?",
+   "a": "They reduce heat loss through the glass and around the frame. How much you save depends on the windows you are replacing and how the rest of the house is insulated."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Mass. DOER energy code adoption list; Town of Randolph Inspectional Services; our project records."
+}

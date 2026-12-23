@@ -1,0 +1,29 @@
+{
+ "service": "doors",
+ "city": "malden",
+ "meta": "Entry, patio and storm doors in Malden, MA: front and rear entries on multi-family houses, rebuilt sills and pan flashing, fiberglass or steel.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors on Malden homes. Each door is set on a sill pan, fixed through to the framing and finished with new casing, and an opening is never left unsecured overnight. Estimates are written and free.",
+ "housesHeading": "Doors on Malden's multi-unit houses",
+ "houses": [
+  "The Census puts 36% of Malden's homes in buildings of two to four units, and only 24% in single-family houses. A two-family or three-decker typically has a shared front entry, a rear door at each level onto a porch or back stair, and often a separate cellar door. Each of those openings faces the weather differently, and the rear doors on upper porches take rain and snow with little cover.",
+  "Door trouble here usually starts in the opening rather than the slab. Old thresholds were often set straight onto the framing with no pan beneath them, so water that gets under the sill soaks the subfloor and the rim joist below. A house that has settled for a century leaves openings out of square, and a door hung in a racked frame binds, drags and leaks air at the latch side. We pull the old unit, check the framing for square and for rot, rebuild a soft sill, and fit a sill pan before the new door goes in.",
+  "Malden also has 2,041 attached homes, such as townhouses and row units, where one entry often sits close beside the next. Hardware, threshold height and the swing of a storm door have to clear shared steps and railings, and the new door is set to the height of the finished floor inside so it does not leave a trip edge."
+ ],
+ "materialHeading": "Fiberglass, steel and patio units",
+ "material": [
+  "Fiberglass entry doors hold their shape through freeze and thaw, do not rust and resist dents, which makes them the default for an exposed entry or an upper-porch door. Insulated steel suits a covered front door and stands up well to forced entry. A patio opening takes a sliding or French unit sized to it; Pella sliding doors appear among our job photos. Storm doors, including ProVia units we have fitted, add a layer against wind-driven rain in front of an older wood entry. Every unit is fixed with long screws through the hinge side into the framing so the door stays square as the house moves."
+ ],
+ "permitHeading": "Permits and second exits",
+ "permit": "Swapping a door within the same opening is often treated as repair. Widening an opening or cutting a new one changes framing and needs a permit, which we file with Malden's Inspectional Services through the city's online portal. A rear door that serves as the second way out of an upper unit keeps at least the clear width it has now; we do not narrow it.",
+ "nearbyHeading": "Door work in our gallery",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 25 miles southwest, we replaced a sliding patio door and installed a fiberglass entry door with sidelights, each one set, insulated and finished with full casing. The photographs show both openings completed."
+ },
+ "faqs": [
+  {"q": "Can a door be replaced without touching the interior trim?", "a": "Sometimes, when the frame is sound and square. More often, replacing the whole unit including the frame is the better job, because it lets us inspect and flash the sill. New interior casing is part of that scope."},
+  {"q": "Fiberglass or steel for a rear porch door?", "a": "Fiberglass, in most cases. A door on an upper porch takes rain, snow and sun with little shelter, and steel can rust where its skin gets scratched. Steel is fine under a deep porch roof."},
+  {"q": "Is a storm door a good idea over an old wood front door?", "a": "Usually, yes. It adds a layer against driven rain and cold. Over a door with a lot of glass or a dark finish, it can trap heat against the door, so we check the maker's guidance for the door behind it."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); City of Malden permit FAQ (read via search summary 2026-12-23); our project records."
+}

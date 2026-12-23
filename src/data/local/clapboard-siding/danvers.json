@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "danvers",
+ "meta": "Clapboard siding in Danvers, MA: Greek Revival and Italianate walls restored, exposure matched, trim repaired first, and district rules checked.",
+ "answer": "Maia Construction installs and repairs clapboard on Danvers houses in primed wood, fiber-cement lap or vinyl clapboard. Corner boards, casings and the water table are fixed before boards go up, and each course is spaced to meet the window heads evenly. We give a free written estimate.",
+ "housesHeading": "A town of Greek Revival houses",
+ "houses": [
+  "Greek Revival is the style recorded most often in the Danvers historic inventory, 153 times, with Italianate next at 81, and 425 inventoried buildings date from the 1800s. Both styles wear clapboard. On a Greek Revival house the wide corner boards stand in for pilasters and the frieze board under the eave is part of the facade; on an Italianate one the boards run up to bracketed eaves and hooded windows.",
+  "Matching an existing wall starts with a tape. Older clapboard can have a narrower exposure than modern stock assumes, and on a partial wall the new courses have to line up with the old exactly. Courses are also laid out so a full board, not a sliver, meets each window head and sill, which is the detail that separates a careful wall from a quick one.",
+  "Then the trim. Clapboard butts into corner boards and casings, and if those are soft the new boards rot with them. Aluminum wrap from an earlier job can hide that rot, so the wrap comes off and the wood under it is repaired or replaced in PVC or wood before any clapboard is hung. Wood boards are back-primed so moisture from inside the wall does not cup them."
+ ],
+ "materialHeading": "One profile, three materials",
+ "material": [
+  "Primed pine or cedar suits a house that keeps its original detail and will be painted. Fiber-cement lap paints the same way and resists rot, but it is heavy and needs set clearances at roofs and grade. Vinyl clapboard has the lowest upkeep and the least ability to copy a narrow period exposure. Ask whether the quoted board matches your exposure, and how it will meet the corner boards and casings."
+ ],
+ "permitHeading": "Local districts in Danvers",
+ "permit": "Danvers has three local historic districts: Glen Magna Estate, Holten House and the Salem Village Historic District. Under chapter 40C, a change to an exterior visible from a public way inside one of them can need a certificate from the district commission before work starts, and replacing wood clapboard with another material is a change to the exterior. The State Lunatic Hospital at Danvers is on the National Register only, and a National Register listing does not, by itself, restrict a private owner. Old painted clapboard on a pre-1978 house falls under the EPA's renovation rule for lead paint; ask in writing how chips and dust will be contained.",
+ "nearbyHeading": "Lap siding on a ranch",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The closest clapboard-profile job we have photographed is a ranch in Woburn, 13 miles southwest, re-sided in vinyl lap. It does not show wood clapboard on a historic house."
+ },
+ "faqs": [
+  {
+   "q": "Is my house in a historic district?",
+   "a": "The town's three local districts are named above. If your address falls inside one, plan for the commission before the building permit, and confirm the boundary with the town before work is scheduled."
+  },
+  {
+   "q": "Can you replace rotted clapboard on one side only?",
+   "a": "Yes, with the exposure matched to the rest. Primed wood is painted to match, though the fresh paint will look brighter for a while."
+  },
+  {
+   "q": "Should I strip the vinyl and restore the clapboard underneath?",
+   "a": "Sometimes it pays. A test opening shows whether the boards were cut back or heavily nailed when the cover went on, and that decides between restoring and replacing."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; EPA RRP rule; Town of Danvers Inspectional Services (danversma.gov, read 2026-12-23 via search summary); our project records."
+}

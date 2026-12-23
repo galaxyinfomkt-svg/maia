@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "saugus",
+ "meta": "Cedar shingle siding in Saugus, MA: hand-coursed walls, stainless nails for salt air, a drying gap behind, and new shingles woven into old.",
+ "answer": "Cedar shingle walls in Saugus are new work and repair work for Maia Construction. Each shingle is set by hand with a pair of stainless or hot-dipped nails over a backing that breathes, and a weathered wall can take new shingles woven in among the old. Written estimates are free.",
+ "housesHeading": "Freeze, thaw and salt on a shingle wall",
+ "houses": [
+  "The back of a cedar shingle decides how long it lasts. The NOAA normals record 99 frost nights a year in Saugus, anywhere from 72 to 116 depending on the winter, and on many of them a wet shingle freezes overnight and thaws again by noon. Shingles nailed straight onto felt over solid sheathing stay damp behind, then curl, crack and work their nails loose. Behind ours goes a rainscreen mat or a breathable drainage wrap, opening a thin gap where air reaches the cedar between storms.",
+  "Fasteners come next, this close to salt water. Plain steel nails rust within a few seasons and leave dark streaks running down the face of the cedar. Stainless or hot-dipped galvanized fasteners, a pair to each shingle and driven where the course above covers them, stay clean and keep their grip as the wood swells and shrinks.",
+  "Layout is what makes the wall look right. Each joint lands an inch and a half or more to the side of the joints beneath it, the exposure stays even so the lines land cleanly at sills and window heads, and the first course is held up off soil and mulch. At the corners, shingles are either woven or butted to a corner board, and the house's style decides which."
+ ],
+ "materialHeading": "Red or white, natural or pre-finished",
+ "material": [
+  "Western red cedar is chosen for its stability; eastern white cedar weathers to the silver-grey of a coastal cottage. Both come bare or factory-dipped in stain or primer, coated front, back and edges. New natural shingles start pale, far lighter than a wall that has weathered for years, and need a season or two to blend in. When part of an old wall is replaced, that colour gap is expected; a bleaching stain can shorten it, and the written scope says which approach is planned."
+ ],
+ "permitHeading": "When a permit applies",
+ "permit": "A full wall of new shingles is filed with Saugus Inspectional Services as a building permit, on the town's standard application. Swapping out a handful of split shingles counts as minor repair and may need no permit; the office makes that call, and we handle the filing whenever one is needed.",
+ "nearbyHeading": "Shingle work seven miles away",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Reading, 7 miles northwest, has our nearest cedar job: an addition with a gambrel roof, shingled course by course in western red cedar and finished with white corner boards and trim. The photos show the coursing and the corners up close."
+ },
+ "faqs": [
+  {
+   "q": "How long before new shingles match my old ones?",
+   "a": "Expect the new ones to stand out through the first year or so. Untreated cedar greys at its own pace, faster on the sunny and windward sides."
+  },
+  {
+   "q": "Can you replace only the damaged shingles?",
+   "a": "Yes. Broken shingles are split out, the hidden nails are cut with a shingle ripper, and new ones are slid in and nailed so the course reads as one."
+  },
+  {
+   "q": "Does cedar need a sealer?",
+   "a": "It can be left natural, stained, or primed and painted. A finish slows weathering and must be renewed; bare cedar needs only a clear path for water and air."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020 normals; Town of Saugus Inspectional Services (read via search summary 2026-12-23); our project records."
+}

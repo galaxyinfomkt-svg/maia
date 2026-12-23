@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "cambridge",
+ "meta": "Vinyl siding in Cambridge, MA for two-families, triple-deckers and row houses: insulated or standard panels hung loose for the 120 mph code wind.",
+ "answer": "Maia Construction installs insulated and standard vinyl siding on Cambridge buildings, where only about one home in ten is a detached single-family house. Panels hang on slotted nails over a drainable housewrap with taped seams, and the estimate we leave is written and free.",
+ "housesHeading": "Vinyl on tall, close-set Cambridge walls",
+ "houses": [
+  "A vinyl job in Cambridge is seldom one house alone on a lawn. The Census counts 54,840 homes in the city; just 5,416 are in detached houses, while 6,590 sit in two-family buildings and 9,347 in buildings of three or four units. The wall in front of us is often three stories of narrow clapboard face, close to the building next door, with a side passage too tight for a lift, so staging and ladder placement are worked out before any panel is ordered.",
+  "Height changes how vinyl behaves. A long panel gains and loses roughly a quarter inch with the seasons, and on a facade where three floors of courses stack up, one course pinned tight will telegraph a ripple up the whole wall. We set each nail in the middle of its slot, leave the head a hair proud of the hem, and give each panel end room inside the channel so the sheet can slide instead of bowing.",
+  "The state code gives Cambridge a design wind speed of 120 mph, and the city lies about 8 miles from salt water. Upper floors of a three-decker can stand above the rooflines around them and catch gusts and suction on both faces. Before ordering we read the maker's published wind rating against that code figure and fasten at the spacing the maker lists for it, which on a top-floor gable is closer than on a sheltered ground floor."
+ ],
+ "materialHeading": "Foam-backed panel or standard panel",
+ "material": [
+  "Insulated vinyl has a contoured foam backer glued to the panel. The backer stiffens the sheet, so long walls look flatter and take knocks better, and it adds warmth to a wall. That warmth pays off on an old frame with empty or slumped insulation in its stud bays, which describes much of the city's pre-war stock. On a building from the last two decades the foam adds less heat, and a heavier-gauge standard panel is a reasonable choice for back and side walls. On a building with two or three owners, agree on one line and one color for the whole exterior before the order goes in."
+ ],
+ "permitHeading": "Cambridge's siding application",
+ "permit": "The City of Cambridge Inspectional Services Department, on Massachusetts Avenue, takes building permits online and keeps a separate online application for siding work. We prepare and file it as the contractor, under HIC #204634. Where a building has been divided into condominiums, have the association's written approval of product and color in hand before the application goes in.",
+ "nearbyHeading": "Finished vinyl you can look at",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not yet photographed a Cambridge job for the site. Our vinyl-only project with pictures is in Hudson, 23 miles west: olive-green siding on a gambrel-roof house, trimmed out around every opening. It is a detached house rather than a city multi-family, but the corners, channels and finish at the windows are done the same way."
+ },
+ "faqs": [
+  {
+   "q": "Can we re-side only our half of a two-family?",
+   "a": "It can be done, yet new vinyl beside weathered vinyl rarely matches in color, and the profile may no longer be made. The seam shows where the two halves meet, so it is simpler to agree on one product and side the building at once."
+  },
+  {
+   "q": "Will vinyl stay on a third-floor wall in a storm?",
+   "a": "When the panel is rated for the code wind speed and nailed at its maker's spacing. Panels that blow off upper walls usually trace back to fasteners set too far apart or driven tight, not to the vinyl itself."
+  },
+  {
+   "q": "Can vinyl go above a brick or stone ground floor?",
+   "a": "Yes. The first course starts on a starter strip above the masonry, with a flashing that turns water out past the face of the brick instead of letting it run behind."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034, B25035, B25003); 780 CMR 10th ed. Table 301.2(2); cambridgema.gov Inspectional Services, building permits (checked 2026-12-23); our project records."
+}

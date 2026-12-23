@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "wakefield",
+ "meta": "Clapboard siding in Wakefield, MA for Greek Revival, Federal and Italianate houses: matched reveal, back-primed boards, trim repaired first.",
+ "answer": "Maia Construction installs and repairs clapboard on Wakefield homes in primed wood, fiber cement lap or vinyl clapboard, matching the reveal of the boards already on the house. Corner boards, casings and the water table are fixed before new siding goes on.",
+ "housesHeading": "A long clapboard record",
+ "houses": [
+  "The Massachusetts Historical Commission has inventoried 407 buildings in Wakefield, 242 of them dated to the 1800s, and its oldest dated entry is from 1644. Greek Revival leads the styles with 66 entries, followed by Federal with 52 and Italianate with 51. All three were sided in narrow wood clapboard set between wide corner boards and a water table at the foot of the wall, and the proportions of that trim are what give each style its face.",
+  "On those houses the trim works as hard as the boards. Corner boards and casings carry the design, and they are also where decay begins: the foot of a corner board, the end grain under a window sill, the joint above a water table. That trim is repaired or replaced first, in wood where it shows, and it is not wrapped in aluminum, which holds water against wood nobody can then inspect.",
+  "Reveal is the measurement that makes or breaks a partial job. Old clapboard was often laid at a narrow exposure that drifts from wall to wall. When one elevation is redone, we measure what is there, lay out the new courses to meet window heads evenly, and carry the lines around the corners to the walls that stay."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar is right where the wood itself is the point; each board is back-primed so both faces gain and lose moisture together and the board stays flat. Fiber cement lap gives the same shadow line without rot, though its stock exposures are wider than the narrowest old boards. Vinyl clapboard is the economical choice for a later house or a rear wall, and it can meet original wood without the joint shouting, provided the reveal matches."
+ ],
+ "permitHeading": "Register districts, lead and the permit",
+ "permit": "Wakefield has six National Register districts, the Common and Yale Avenue among them, and the state inventory shows no local historic district in town; a Register listing alone does not restrict what a private owner does to a clapboard wall. Painted clapboard on a house older than 1978 can carry lead, so ask in writing how scraping, removal and cleanup will be handled. We file the siding permit online through ViewPoint Cloud.",
+ "nearbyHeading": "Clapboard profile on a Woburn ranch",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed Woburn job, 5 miles southwest, shows vinyl in a clapboard profile on a ranch, along with new windows and a curved PVC casing. It shows lap layout and trim, not the restoration of old wood clapboard."
+ },
+ "faqs": [
+  {
+   "q": "Can new clapboard match boards from the 1800s?",
+   "a": "In wood, yes: boards can be chosen or milled to the same width and laid at the same reveal. Fiber cement and vinyl come in set exposures, so they suit a whole elevation better than a patch."
+  },
+  {
+   "q": "Should old clapboards be stripped or replaced?",
+   "a": "Sound boards that only shed paint can be scraped and repainted. Boards that are split, cupped or soft at the butt come out, nails and all."
+  },
+  {
+   "q": "Will vinyl clapboard look wrong on an Italianate?",
+   "a": "It can, mostly at the trim. The deep eaves, brackets and wide casings are what the eye reads, so keep those full size in wood or PVC if vinyl goes on the walls."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); National Park Service National Register FAQ; EPA RRP rule (40 CFR 745); Town of Wakefield Inspectional Services & Zoning (read 2026-12-23 via search summary); our project records."
+}

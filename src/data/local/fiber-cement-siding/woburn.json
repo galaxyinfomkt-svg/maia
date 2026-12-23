@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "woburn",
+ "meta": "Fiber-cement siding on Woburn, MA houses: walls trued for a rigid board, flashed butt joints, sealed cuts, PVC trim and clearances at roofs and grade.",
+ "answer": "Maia Construction installs fiber-cement siding, including James Hardie's HardiePlank, on Woburn homes. We check the wall for flatness, keep the boards clear of roofs, decks and grade, flash behind each butt joint and seal every cut end. You get a written estimate without charge.",
+ "housesHeading": "A rigid board on Woburn walls",
+ "houses": [
+  "Woburn's median home value in the Census is $673,500. At that level, fiber cement is worth pricing beside wood: it takes paint like wood, is not food for rot or insects, and will not burn. Its weakness is that it reveals the wall behind it. A plank is stiff, and a wall that dips between studs throws a shadow line under every course when the sun is low.",
+  "The age of a house predicts its wall. The Census places 14% of Woburn's homes in the 1980s and 10% in the 1990s; those walls are generally plywood or OSB on regular stud spacing and close to flat. Older frame houses can bow, sag along a long wall or carry hand-laid board sheathing, so we sight down each wall and correct the worst spots with shims or new sheathing before boards go up.",
+  "Installation detail keeps the board sound. Cuts happen outdoors with a saw or shears that control silica dust. Every butt joint gets a flashing strip behind it, cut ends are sealed before the board goes up, and nails stay hidden under the course above where the profile allows. The bottom edge stops short of soil and of any roof, deck or step, because a board that wicks splash water at its end swells there and sheds its paint."
+ ],
+ "materialHeading": "Lap, shingle panel and the trim around them",
+ "material": [
+  "Fiber cement comes as lap plank in smooth or wood-grain faces, as shingle-pattern panels, and as flat sheets with battens. On a Woburn two-family or a 1990s colonial, lap below with shingle panels in the gable reads well. The trim against it should also shrug off water, such as cellular PVC, with flashing over every horizontal piece so rain cannot sit on top. Boards can be ordered primed for site painting or with James Hardie's ColorPlus factory finish, which needs touch-up only at cuts. The manufacturer's warranty hangs on installation to its instructions, so ask that the scope state clearances, joint flashing and fasteners."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "Re-siding in fiber cement needs a permit through Woburn Inspectional Services, filed on the city's CitizenServe portal; we prepare and submit it. If the old siding is painted wood on a house that predates 1978, stripping it falls under federal lead rules, and you should ask in writing how containment and cleanup will be handled. The contract is written and lists dates, payments and our HIC number.",
+ "nearbyHeading": "Fiber cement we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber-cement job is in Marlborough, 22 miles southwest of Woburn: HardiePlank siding on a newly built carriage house."
+ },
+ "faqs": [
+  {
+   "q": "Will fiber cement crack in a cold winter?",
+   "a": "Not from cold alone. Cracks tend to trace back to a nail set too close to an edge, boards butted tight with no room, or a hard knock."
+  },
+  {
+   "q": "Does fiber cement need special trim?",
+   "a": "It needs trim that handles water and flashing above horizontal pieces. Cellular PVC trim pairs well with it."
+  },
+  {
+   "q": "Is it heavier on the house?",
+   "a": "Much heavier than vinyl, but a standard stud wall carries it without change. The weight matters for handling on the staging, not for the structure."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25077); EPA RRP rule; M.G.L. c. 142A; City of Woburn Inspectional Services (woburnma.gov, applications and documents, read 2026-12-23); our project records."
+}

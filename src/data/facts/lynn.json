@@ -396,5 +396,11 @@
   "36414",
   "37960",
   "510100"
- ]
+ ],
+ "researched": {
+  "permitOffice": "City of Lynn Inspectional Services Department (ISD), Lynn City Hall, 3 City Hall Square, Room 401. Permits and payments are filed through the city's online ISD portal (lynnisdportal.com); public computers in the ISD office; paper applications carry an administrative fee since January 1, 2025.",
+  "source": "https://lynnma.gov/city_government/departments/isd",
+  "checked": "2026-12-23",
+  "note": "Read through search summaries of the city's own pages (lynnma.gov returned 403 to direct fetch). Room 401 per the ISD page and FAQ; the zoning and rental pages say Room 405."
+ }
 }

@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "burlington",
+ "meta": "Replacement windows in Burlington, MA: insert or full-frame decided at the sill, flashed pans, glass matched to the heating fuel, 2026 rebate facts.",
+ "answer": "Burlington homeowners get windows from Maia Construction fitted one opening at a time: we take width and height in several places, decide between an insert and a new frame by what the old sill and jambs look like, and seat every unit on a flashed pan with low-expansion foam in the gap. Your price comes per opening, in writing, free.",
+ "housesHeading": "Second-generation windows on first-generation houses",
+ "houses": [
+  "Many of the town's ranches and splits from the 1950s and 1960s are on their second set of windows, and it is that second set, often vinyl units from the 1990s, that is wearing out now. When the edge seal of an insulated glass unit lets go, moisture condenses between the lites and the gas fill leaks away; the haze cannot be wiped off. Original wood sills that have held water for decades go punky under the paint.",
+  "What we find at the sill sets the method. A pocket insert slides into the old frame and leaves the inside casing and stool undisturbed, which is the cleaner job when the jambs are plumb and the sill is firm. A rotted sill or a frame twisted out of shape calls for full-frame work: the old window comes out down to the studs, framing is repaired, a pan is formed under the opening, and the new frame is flashed into the wall. We take three widths and three heights and order to the tightest.",
+  "We work room by room and never leave more than one hole in the house. Bedrooms are checked against egress rules before anything is ordered, since a new unit with a fatter frame can shrink the clear opening below what an escape window must provide. Ranch picture windows and bow or bay units get a look at the header and the overhang above, where leaks often begin."
+ ],
+ "materialHeading": "Fuel, glass and orientation",
+ "material": [
+  "Fuel matters when choosing glass. The Census counts 9,974 occupied homes in Burlington; 5,199 burn utility gas, 3,176 burn fuel oil and 1,174 use electricity. Heat lost through glass often costs an oil or electric-resistance household more to replace, so a higher-grade low-e coating, or triple glazing on the north and west sides, pays back faster there. A gas-heated house is often well served by a solid double-pane window and careful sealing between frame and rough opening. Coatings are chosen per elevation, by which way the wall faces. Marvin and Pella are among the windows we have put in; your quote should name the series and the glass."
+ ],
+ "permitHeading": "Incentives, permit and old paint",
+ "permit": "Electric service in Burlington comes from Eversource and gas from National Grid, and both sponsor Mass Save. The program's 2026 window incentive, $75 a window, is limited to single-pane windows that a Home Energy Assessment has counted and that are swapped for ENERGY STAR Most Efficient units; confirm current terms at masssave.com. The federal tax credit for windows stopped with work finished by December 31, 2025. We apply for the building permit with the town. Sashes coated in old paint on a house older than 1978 come out under the EPA's lead rules.",
+ "nearbyHeading": "A window job three miles off",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Three miles southeast, on a Woburn ranch, we put in replacement windows and a new bay, then wrapped the house in vinyl siding with curved PVC trim over a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "How do you choose between an insert and a full-frame window?",
+   "a": "Firm sill and square jambs: an insert, and your inside trim stays. Rot or a twisted frame: full-frame."
+  },
+  {
+   "q": "Fog sits between my panes. Is there a repair?",
+   "a": "Occasionally the sealed glass can be replaced by itself, but on a window from the 1990s a complete new unit usually makes more sense."
+  },
+  {
+   "q": "Is a permit required for windows in Burlington?",
+   "a": "Assume so. We submit it as the contractor before the first window comes out."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; Town of Burlington Building Department (burlington.org/606/Building, read 2026-12-23 via search summary); our project records."
+}

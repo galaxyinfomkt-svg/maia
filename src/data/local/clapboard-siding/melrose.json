@@ -1,0 +1,29 @@
+{
+ "service": "clapboard-siding",
+ "city": "melrose",
+ "meta": "Clapboard in Melrose, MA: 1800s houses, the Town Center historic district, matched exposure, back-primed wood, fiber-cement or vinyl lap.",
+ "answer": "Maia Construction installs and repairs clapboard on Melrose houses in primed wood, fiber-cement lap or vinyl. We keep the original exposure and trim widths, lay the courses to the window heads, and rebuild corner boards and casings before new boards meet them. The estimate is in writing and free.",
+ "housesHeading": "Melrose clapboard, from Greek Revival to Italianate",
+ "houses": [
+  "Melrose has 681 buildings in the state's historic inventory, and 528 of them date from the 1800s. Ten more are older still, back to 1640. Italianate, with 50 buildings, and Greek Revival, with 28, are among the recorded styles, and both were most often sided with narrow clapboard against wide corner boards and heavy casings. On those houses the boards and the trim are one design.",
+  "The detail that gives a clapboard wall away is exposure, the band of each board left visible. On original work it was chosen so that a course lands right at each window head and again at the sills, and it can change slightly from the first floor to the second. We measure it on every elevation, mark the layout on a story pole, and keep it. A replacement wall that ignores the old layout leaves slivers of board above windows that the eye picks up from the street.",
+  "The trim is repaired first. Water table, corner boards and casings take most of the water on an old clapboard house, and on some Melrose houses they were covered in aluminium at an earlier re-siding. The metal hides soft wood. We strip it, replace what has rotted in matching widths, and then run the clapboard up to the trim."
+ ],
+ "materialHeading": "Choosing the clapboard material",
+ "material": [
+  "Clapboard is a shape, and three materials make it. Primed wood, pine or cedar, is back-primed and end-primed so it does not cup, and it gives the most traditional look. Fiber-cement lap paints and reads like wood, resists rot and fire, and wants a flat wall. Vinyl clapboard is the low-maintenance end, with corner posts in place of trim boards unless real trim is added. On a Greek Revival front with wide pilasters, the choice is often made by the trim, not the boards."
+ ],
+ "permitHeading": "Town Center historic district and lead paint",
+ "permit": "Melrose has a local historic district, the Melrose Town Center Historic District, where an exterior change visible from a public way needs a Certificate of Appropriateness from the Historic District Commission before work begins; replacing wood clapboard with another material is that kind of change. The building permit itself goes to Inspection Services through the city's online portal. On a house built before 1978, old painted boards bring in the EPA's Renovation, Repair and Painting rule, so ask in writing how the paint will be contained.",
+ "nearbyHeading": "Lap siding and custom trim nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 5 miles west, our gallery shows lap siding run to a curved PVC casing built on site for a Palladian window, along with new windows and a bay. The house is a ranch rather than a period home, but the trim-to-siding work is the same craft."
+ },
+ "faqs": [
+  {"q": "Our clapboards are fine but the paint keeps failing. Why?", "a": "Paint that peels to bare wood usually means moisture behind the board, from a missing flashing, a leaking trim joint or a wall with no way to dry. Fixing the moisture comes before repainting or re-siding."},
+  {"q": "Can new wood clapboard be mixed with the old on one wall?", "a": "Yes, if the profile and exposure match. Joints are staggered so new and old boards interlock, and once painted the patch disappears."},
+  {"q": "Will the Historic District Commission let us use fiber cement?", "a": "That is the commission's decision for each application. Bring a sample of the board and the trim details; matching profile and exposure makes the case easier to review."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; EPA RRP rule, 40 CFR 745; City of Melrose Inspection Services and Historic District Commission pages (read via search summary 2026-12-23); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "braintree",
+ "meta": "Cedar shingle siding in Braintree, MA: hand-coursed walls, stainless nails for coastal air, new shingles woven into Queen Anne and Craftsman walls.",
+ "answer": "Maia Construction lays cedar shingle walls course by course on Braintree houses, fastening each shingle with a pair of corrosion-resistant nails over a backing that lets the wood breathe. Damaged walls can be patched by weaving fresh shingles in, and we quote the work on paper at no charge.",
+ "housesHeading": "Shingle walls on the town's Victorian-era styles",
+ "houses": [
+  "The Massachusetts Historical Commission inventory records 71 Queen Anne buildings in Braintree and 47 Craftsman ones, two styles that leaned on wood shingles: patterned rows in Queen Anne gables, plain coursed shingles across a Craftsman wall. Where those walls survive, the job is often a repair, and a careful repair keeps the coursing, the exposure and any shaped butts that give the house its character.",
+  "Fasteners are the weak point near salt water. With the coast about five miles off, plain steel nails rust in cedar and leave dark streaks running down from each head. Stainless steel or hot-dipped galvanized nails go in, two per shingle, roughly an inch above the butt line of the next course so they stay hidden. Each joint lands an inch and a half or more to the side of the joint beneath it, so water never finds a straight path through the wall.",
+  "Cedar has to dry from the back as well as the face. Behind them goes a drainage mat or a vapour-open underlayment, so a soaked wall can dry; shingles pressed flat against plastic-faced wrap hold water, curl and crack. The bottom row stops short of dirt, mulch and any roof below, because a shingle that wicks from the ground rots from the butt upward."
+ ],
+ "materialHeading": "Red or white cedar, raw or pre-finished",
+ "material": [
+  "The western species runs darker and moves little; the eastern one weathers to the silver-grey seen on so many coastal New England houses. Untreated, either begins honey-toned and goes grey over several seasons, so a patch looks pale beside old work until the weather evens it out. Factory-dipped shingles, primed or stained before delivery, come sealed on all sides and look uniform from the first week. When comparing bids, get the species, the shingle grade, the fastener metal and the backing layer named in writing."
+ ],
+ "permitHeading": "Permit and the town centre district",
+ "permit": "Braintree's Building Division takes the permit for a re-shingled wall through its online system, and we file it. If the house stands in the Braintree Town Center Historic District, a change of material or pattern visible from the street can need a certificate from the district commission before work begins, so the address is checked at the first visit.",
+ "nearbyHeading": "Cedar work you can look at",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Reading, 22 miles north, is where our photographed cedar work stands: a gambrel addition shingled by hand in the western species, with fresh white corner boards and trim."
+ },
+ "faqs": [
+  {
+   "q": "Is a partial repair possible on my shingle wall?",
+   "a": "Yes. A broken shingle is chiselled apart, its hidden nails are sheared off with a thin blade, and a fresh one is tapped up into the gap and nailed where the row above covers it."
+  },
+  {
+   "q": "Should I stain the cedar or leave it natural?",
+   "a": "Either works on a sound wall. Natural cedar needs nothing but greys unevenly where overhangs shelter it; a stain evens the colour and is renewed every few years."
+  },
+  {
+   "q": "Why are my shingles cupping?",
+   "a": "Cupping usually means the backs stay wet. Shingles fixed tight against a wrap that does not breathe, or painted on the face only, take on and release water unevenly."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; Town of Braintree Building Division (braintreema.gov, read 2026-12-23 via search summary); our project records."
+}

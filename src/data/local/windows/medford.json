@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "medford",
+ "meta": "Replacement windows in Medford, MA: each opening sized on its own, insert or full-frame by sill condition, weight boxes filled, Mass Save 2026 terms.",
+ "answer": "Maia Construction replaces windows in Medford houses after sizing every opening separately. The sill and frame decide whether a unit goes in as an insert or full-frame; each one is set on a sill pan, sealed with low-expansion foam, and listed at its own price on a free written estimate.",
+ "housesHeading": "Medford's fuel mix and its older sashes",
+ "houses": [
+  "Utility gas heats 15,034 of Medford's 24,339 occupied homes in the Census count. The other big groups are 4,723 homes on electric heat and 3,543 on fuel oil, together 34% of the city. Every degree lost through glass costs the most in those two groups, so upgraded glass pays back fastest there, triple-pane included on cold walls. Where gas does the heating, a low-e double-pane unit with a carefully sealed perimeter is normally the sound choice.",
+  "Medford has a deep stock of old houses: 49% of its homes predate 1940. Their first double-hung windows balanced on cords running over pulleys to iron weights in boxes behind the side casings. Pull the old sash and fit an insert without dealing with those boxes, and you leave empty shafts beside the window that breathe outdoor air all winter. We lift the weights out and insulate the shafts before trimming the new unit.",
+  "A century of settling leaves few openings square. We take three readings across the width and three up the height, order to the smallest of each, and get a consistent gap that foam and sealant can close. If the sill and frame are sound, an insert saves the interior casing. Rot in the sill or a frame leaning out of plumb means the old frame comes out entirely."
+ ],
+ "materialHeading": "Low-e coatings and egress",
+ "material": [
+  "Each elevation gets its own glass. North walls and shaded rooms take a coating aimed at holding heat inside; west-facing glass gets one that also blocks late-day summer sun. Units from the 1990s that now show fog between the panes have lost their seals and are worth replacing too. Marvin and Pella are among the brands we have installed and photographed. Before ordering, we measure the clear opening of each bedroom window, because a new frame inside the old one shrinks it, and a bedroom still needs a window someone can climb out of in a fire."
+ ],
+ "permitHeading": "National Grid, Mass Save and lead-safe removal",
+ "permit": "National Grid delivers both electricity and gas in Medford and sponsors Mass Save. The program's 2026 window incentive is $75 each, limited to single-pane windows replaced by ENERGY STAR Most Efficient models that a Home Energy Assessment has inventoried first; its terms can change, so check masssave.com. The federal Energy Efficient Home Improvement Credit stopped with work completed on December 31, 2025, and windows put in during 2026 fall outside it. Taking old painted sashes out of a home built before 1978 is work under the EPA lead rule, so get the containment method in writing. We apply for the permit online with the Building Department at City Hall.",
+ "nearbyHeading": "Replacement windows five miles away",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Five miles northwest of Medford, our Woburn job paired new siding and custom trim with replacement windows and a new bay window, and the photos show the windows trimmed out with the siding."
+ },
+ "faqs": [
+  {
+   "q": "How do you decide between insert and full-frame?",
+   "a": "We look at the frame and sill. Sound and close to square, an insert goes in and your interior trim stays. A soft sill or a racked frame will not seal around an insert, so the full unit is replaced."
+  },
+  {
+   "q": "Will a room be open to the weather during the work?",
+   "a": "Never for long. We close and weatherproof one opening before taking out the next."
+  },
+  {
+   "q": "Can foggy double-pane glass be fixed without a new window?",
+   "a": "Sometimes a new glass unit or sash will do. When the rest of the window is also worn, replacing it is usually the better use of money, and we price both."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

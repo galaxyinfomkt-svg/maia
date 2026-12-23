@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "wakefield",
+ "meta": "Siding repair in Wakefield, MA: cracked or loose vinyl after hard freezes, storm damage, leaks traced to flashing, patches matched from hidden walls.",
+ "answer": "Maia Construction repairs siding on Wakefield homes: cracked or blown-off vinyl, split clapboards, loose shingles and leaks behind the wall. We find the cause before replacing a panel, and we tell you plainly when a wall is past repair.",
+ "housesHeading": "What breaks a wall here, and where to look",
+ "houses": [
+  "Cold is what cracks aging vinyl in this town. NOAA's averages give Wakefield 27 days a year that never climb above freezing and about 2 nights at or below zero. Vinyl turns stiff in that cold, and a panel that has weathered for decades can split under a snow shovel, a chunk of ice off the roof or a stray ball. That damage often surfaces in March, when the snowbanks pull back from the foundation.",
+  "Leaks are a separate problem, and the stain is rarely where the water enters. A brown ring on a ceiling or a soft spot below a window can come from a missing kick-out flashing several feet away, a window head that was never flashed, or a gap where a porch roof meets the wall. We open the siding at the likely entry, follow the water path, and correct the flashing before closing up.",
+  "Matching is the hard part of every repair. Faded siding never matches new stock, and many older vinyl profiles are discontinued. Our approach is to borrow panels from a hidden wall, behind a fence or on a rear elevation, use them where they will be seen, and put the new panels where nobody looks."
+ ],
+ "materialHeading": "Finding a match",
+ "material": [
+  "Before buying anything we take a sample piece to compare profile, exposure and thickness, then check whether the maker still runs that line. Where the original is gone, a close profile in a neutral color across one whole elevation can look more deliberate than a patch in the middle of a wall. For wood clapboard or cedar, new stock is primed to match or left to weather, and a repaired area may read differently for a season."
+ ],
+ "permitHeading": "When a repair needs a permit",
+ "permit": "Small like-for-like repairs can be exempt from a building permit, and Inspectional Services & Zoning has the final word on where that line falls; replacing a whole wall is not a small repair. For insurance claims after wind or ice damage, we photograph the damage before touching it and write a scope the adjuster can read line by line.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you fix one cracked panel?",
+   "a": "In most cases, with a zip tool that releases the courses above it. The real question is color, which is why we look for a matching panel on a hidden wall first."
+  },
+  {
+   "q": "Does storm damage mean all the siding has to go?",
+   "a": "Not always. If the damage is limited and a match exists, repair is the right spend. If several walls are cracked and the profile is gone, re-siding can make more sense, and we will say so."
+  },
+  {
+   "q": "Why does my siding rattle in the wind?",
+   "a": "Panels nailed off the studs, a starter strip that let go, or courses that were never locked. Re-fastening the affected rows fixes it when the panels themselves are sound."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR; Town of Wakefield Inspectional Services & Zoning (read 2026-12-23 via search summary)."
+}

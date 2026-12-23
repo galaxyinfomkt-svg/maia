@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "wakefield",
+ "meta": "Entry, patio and storm doors in Wakefield, MA: sill pans, openings squared before ordering, fiberglass or steel, shared entries on multi-unit houses.",
+ "answer": "On Wakefield homes, Maia Construction hangs front and back entries, gliding and hinged patio units, and storm doors. Every threshold rests on a flashed pan, every unit is screwed into the studs, and the free estimate arrives as a written scope.",
+ "housesHeading": "Doors on Wakefield houses",
+ "houses": [
+  "When a door sticks, drafts or will not latch, the cause is usually the hole it hangs in. On an older house the studs and header around an entry can drift as the frame settles, leaving the slab rubbing at the top corner, a daylight gap by the strike, and a sill that no longer meets the finished floor. Before anything is ordered we put a level and a diagonal tape on the framing, then shim, plane or reframe until the new jamb can sit plumb.",
+  "Shared entries are common here. Census tables put 2,388 Wakefield homes inside apartment buildings with five units or more, and 71% of the town's homes are owner-occupied, leaving a large rental share. A back or side door used by several households, with snow thrown against it from the stair, wants a heavy commercial-grade threshold, hinges anchored with long screws into solid wood and a closer that keeps it from slamming.",
+  "Water gets under a door from below. An unflashed sill is a frequent cause of decay in the subfloor and band joist under an entry, noticed only when the floor inside turns soft. We install a sill pan under every threshold and lap the head flashing and casing into the wall's weather barrier."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders and storm doors",
+ "material": [
+  "A fiberglass slab keeps its shape through freeze and thaw and shrugs off dents and corrosion, so it fits an entry with no roof over it. Foam-cored steel makes sense where a porch keeps the rain off. Gliding and hinged patio units need a dead-flat, flashed sill to roll smoothly and seal at the sweep. A storm door protects an old wood entry and, on a gusty side, gets a closer plus a wind chain; ProVia storm doors are among the ones on our record."
+ ],
+ "permitHeading": "Door permits in Wakefield",
+ "permit": "Wakefield's Inspectional Services & Zoning office lists door replacement among the permits it takes through ViewPoint Cloud, and the application goes in under our name. No doorway stays open after dark: if a unit shows up damaged or mis-sized, the old door is rehung or the hole is sheathed and secured.",
+ "nearbyHeading": "Entry and patio doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The door work in our photo record is 30 miles southwest, in Norfolk: a new slider at the back of the house and a fiberglass front entry flanked by sidelights, both foamed in and cased on the inside."
+ },
+ "faqs": [
+  {
+   "q": "Which slab suits a door with no porch roof?",
+   "a": "Fiberglass. A steel skin can dent, and a scratch near the bottom rail can start rust. With a roof overhead, either material does the job."
+  },
+  {
+   "q": "Could I go to a wider front door?",
+   "a": "Possibly. It means a longer header and new jack studs, which is structural work and is listed on the permit."
+  },
+  {
+   "q": "What causes a draft along the floor at the door?",
+   "a": "A flattened sweep or a sill sitting below the slab. Where the sill wood has rotted, more weatherstripping will not help; the pan and threshold get replaced."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); Town of Wakefield Inspectional Services & Zoning (read 2026-12-23 via search summary); our project records."
+}

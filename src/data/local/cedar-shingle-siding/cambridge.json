@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "cambridge",
+ "meta": "Cedar shingle siding in Cambridge, MA: hand-coursed red or white cedar, stainless nails, a drying gap behind, and single shingles woven into old walls.",
+ "answer": "On Cambridge's shingled Victorians and revival houses, Maia Construction lays new cedar walls course by course and patches old ones without stripping them. Every shingle hangs on corrosion-proof nails with its joints staggered well off the row beneath, and the estimate comes in writing, free.",
+ "housesHeading": "Where Cambridge uses shingles",
+ "houses": [
+  "Shingled walls in Cambridge belong mostly to the late Victorian and revival houses. The state inventory records 123 Queen Anne buildings in the city and 257 Colonial Revival ones, two styles that often put cedar in the gables, on towers and across whole upper stories. On those houses the shingles are ornament as much as cladding: flared courses over a belt, fish-scale or diamond butts in a gable, courses that bend around a bay.",
+  "Rain is plentiful. NOAA's 1991-2020 normals show about 48 inches of rain and melted snow falling on Cambridge each year, and cedar copes with that only if the back of each shingle can dry out. Shingles nailed hard against felt on solid boards stay damp behind, then cup, split and loosen as their nails corrode. On a new wall we put a ventilated mat or a vapor-open wrap behind the cedar, and the lowest row stays well up from dirt, pavement and lower roofs.",
+  "Repairs face a color problem for a while. Fresh cedar is pale honey next to the silver-grey of an old wall, and the patch stands out until a season or two of weather evens it. On a front gable where that contrast would bother the owner, a pre-finished grey shingle closes the gap from the first day."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Either species, western red or eastern white, works here. Untreated, the wood drifts from a warm tan to silver; factory-stained or primed stock gives an even tone from the start. Fastening is a pair of nails per piece, stainless or hot-dip galvanized, hidden by the course above, since ordinary bright nails corrode and bleed rust streaks down the face. Each joint sits an inch and a half or more to the side of the one under it, and decorative butts on a gable are copied from the originals so the pattern carries through."
+ ],
+ "permitHeading": "Permits and the historic districts",
+ "permit": "Re-shingling a wall is filed with Cambridge's Inspectional Services Department through its online siding application, which we prepare. Old Cambridge is a local historic district, where a visible change of material needs the commission's approval. Avon Hill is a National Register district, and that listing on its own does not limit what a private owner does with private money.",
+ "nearbyHeading": "Our closest shingle job",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our closest shingle work with photos is 11 miles north in Reading, where an addition with a gambrel roof was clad in western red cedar laid by hand and finished with fresh white corner boards and trim."
+ },
+ "faqs": [
+  {
+   "q": "Is it possible to fix a few cracked shingles and leave the rest?",
+   "a": "Yes. The cracked pieces are split out, their hidden nails cut with a shingle ripper, and replacements are tapped up into the gap and fastened where the row above hides the heads."
+  },
+  {
+   "q": "Should my cedar be painted or left natural?",
+   "a": "Natural or stained cedar needs far less upkeep than paint. A wall that is already painted has to stay painted, since paint on cedar fails if it is skipped once."
+  },
+  {
+   "q": "Why are the bottom shingles turning black?",
+   "a": "Water is sitting there: the course is too close to the ground, a roof or a deck, or a gutter overflows onto it. The fix starts with clearance and drainage, then new shingles."
+  }
+ ],
+ "sources": "MACRIS via MassGIS (styles); NOAA RCC-ACIS, PRISM 1991-2020; M.G.L. c. 40C; National Park Service National Register FAQ; cambridgema.gov Inspectional Services (checked 2026-12-23); our project records."
+}

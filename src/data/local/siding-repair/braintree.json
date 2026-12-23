@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "braintree",
+ "meta": "Siding repair in Braintree, MA: cracked or loose panels after about 105 frost nights a year, leaks traced to flashing, faded vinyl matched.",
+ "answer": "Maia Construction repairs siding on Braintree houses: cracked or loose vinyl, holes, storm damage and leaks behind the wall. We find the cause before patching, match panels as closely as faded siding allows, and tell you plainly when replacement is the better use of money. The estimate is free and written.",
+ "housesHeading": "Freeze, thaw and the damage they leave",
+ "houses": [
+  "NOAA's 1991-2020 normals give Braintree about 105 nights a year at or below freezing, with single years ranging from 77 to 124, and around 24 days when the temperature never rises above freezing at all. That cold is hard on aging vinyl. Panels lose flexibility over the years, and a frozen panel struck by a shovel, a ladder or a falling branch cracks instead of bending.",
+  "A stain on an inside wall or ceiling is rarely where the water gets in. The entry point is more often a failed flashing a few feet above or to one side: a window head, a roof-to-wall joint without a kick-out, a vent that was never sealed. Water then runs down the sheathing before it shows indoors. So a repair starts by removing panels around the stain and following the water back to its source.",
+  "Wind is the other common call: a panel unlocked from the course below, a corner post pulled free, a strip of soffit blown in. Loose panels are relocked and refastened with the proper gap under each nail head. A panel that buckled because it was nailed tight is reset loose so it can move with the seasons."
+ ],
+ "materialHeading": "Matching a faded wall",
+ "material": [
+  "Siding fades in the sun, so even the same colour from the same maker will not match a wall that has been up for years. The practical answer is to borrow: panels come off a hidden elevation, behind a deck or on a back wall, go onto the visible repair, and the new stock goes where nobody will see it. Older vinyl profiles are often discontinued, so a salvage match or close substitute is agreed before the work starts. When rot behind the panels has spread across a wall, we say so, because repeated patching would cost more than replacing it."
+ ],
+ "permitHeading": "Repairs, permits and insurance",
+ "permit": "Small, ordinary repairs can be exempt from a building permit, while larger sections of wall need one. Braintree's Building Division makes that call, and when a permit is required we file it online. For storm damage, we photograph the damage and the finished repair for your insurance claim.",
+ "nearbyHeading": "What our photos show, and what they do not",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have no photographed repair job yet. The nearest vinyl project with pictures, in Hudson 31 miles west, is a full installation in olive-green vinyl on a gambrel house, so it shows finished panels and trim rather than a patch."
+ },
+ "faqs": [
+  {
+   "q": "Can one cracked panel be replaced without removing the wall?",
+   "a": "Yes. A zip tool unlocks the panel above, the damaged piece is cut out, and a new one slides into place and locks back in."
+  },
+  {
+   "q": "Why does my siding rattle in the wind?",
+   "a": "Usually because panels have come unlocked or nails have backed out. Relocking and refastening the loose sections stops it."
+  },
+  {
+   "q": "Is it worth repairing siding that is twenty-five years old?",
+   "a": "If the panels still flex and most walls are sound, a repair makes sense. If panels crack when pressed on a cold day, brittleness has set in and the wall will keep failing."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; 780 CMR; Town of Braintree Building Division (braintreema.gov, read 2026-12-23 via search summary); our project records."
+}

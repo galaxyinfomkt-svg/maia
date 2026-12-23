@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "malden",
+ "meta": "Cedar shingle siding in Malden, MA: Queen Anne gables, damp air near the coast, stainless nails, a drying gap behind, and weaving new shingles into old.",
+ "answer": "Maia Construction installs and repairs hand-coursed cedar shingle walls in Malden, from a full re-shingle to new shingles woven into a damaged gable. Each shingle gets two stainless or hot-dipped nails over a layer that lets the backs dry. Estimates are written at no charge.",
+ "housesHeading": "Shingles on Queen Anne gables and low ground",
+ "houses": [
+  "Queen Anne is the style the state inventory records most often in Malden, with 86 buildings, ahead of Colonial Revival. Those houses were built to mix textures, and wood shingles, sometimes cut in fish-scale or diamond shapes, dressed the upper gables, towers and bays. Where a later owner covered the main walls in something else, the shingled gable is often the original cedar, or the first part that was patched.",
+  "Malden lies 8 miles from the coast, and the city centre sits at an elevation of 11 feet, so damp air with a trace of salt is part of life for an exterior wall. Ordinary steel nails rust in it and leave dark runs on the cedar. We fasten with stainless steel or hot-dip galvanized nails, two to a shingle, placed so the next course hides them.",
+  "The NOAA normals give the city 49 inches of precipitation a year, rain and melted snow together. Cedar that stays wet on its back side cups, splits and grows moss. We hang the wall over a breathable underlayment or a thin rainscreen mat, so water that slips behind the courses drains away and the wood dries out between storms, and the lowest course is kept well up from soil, mulch and paving."
+ ],
+ "materialHeading": "Red or white cedar, natural or finished",
+ "material": [
+  "For a whole wall, western red cedar is the usual species: it stays flat, weighs little, and its color drifts over the years from warm brown to a soft grey. Eastern white cedar goes paler as it ages and is what a great many older walls in this part of Massachusetts were shingled with. Both are sold bare, or factory-dipped in stain or primer so the color is even from the start. Each joint sits at least an inch and a half to one side of the joint below, and the new courses keep the exposure of the old so the lines run unbroken around the corners."
+ ],
+ "permitHeading": "Permits for shingle work",
+ "permit": "A full re-shingle is filed like any re-siding job, online through the Malden Permit Portal, and inspected by the city's Inspectional Services office. Replacing a handful of shingles on a gable may count as an ordinary repair; that is the office's decision, and we ask before starting rather than after. Malden has no local historic district, so the choice of species, stain or pattern does not go before a district commission.",
+ "nearbyHeading": "Shingle work a short drive north",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar work is in Reading, 7 miles north: a gambrel-roofed addition shingled by hand in western red cedar, with new white trim and corner boards. The pictures show how the courses meet the corners and what fresh cedar looks like before the weather has worked on it."
+ },
+ "faqs": [
+  {
+   "q": "Part of our gable shingles are split. Does the whole wall have to be redone?",
+   "a": "No. Damaged shingles are split out, the old nails under them are cut with a shingle ripper, and new pieces are slipped into the existing courses. Fresh cedar looks lighter than its neighbors at first and evens out as it weathers; a bleaching stain shortens the wait."
+  },
+  {
+   "q": "Do cedar shingles have to be stained?",
+   "a": "No. Left natural they turn grey on their own. A stain or factory finish gives a uniform color from the start and slows weathering, but it becomes a coat you renew."
+  },
+  {
+   "q": "What causes the black streaks under our shingles?",
+   "a": "Usually rusting fasteners: the natural extractives in cedar react with plain steel. Stainless nails prevent it on new work. On an old wall, streaks can also be mildew where shingles stay damp, which points to poor drying behind them."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS normals 1991-2020; City of Malden permit FAQ (read via search summary 2026-12-23); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "winchester",
+ "meta": "Fiber cement siding in Winchester, MA: HardiePlank laid on a checked, flat wall, gapped and flashed at butt joints, kept clear of roofs and grade.",
+ "answer": "Maia Construction installs fiber cement siding, including James Hardie HardiePlank, on Winchester homes. The board looks like painted wood, does not rot or burn, and we hang it on a wall that has been checked for plane, with every butt joint flashed. The written estimate costs you nothing.",
+ "housesHeading": "A heavy board on houses worth a lot",
+ "houses": [
+  "The Census puts the median value of a Winchester home at $1,215,200. On houses at that level, owners tend to weigh a siding choice against the look of the original wood, and fiber cement is the board that comes closest: a crisp edge, a painted surface and a lap that casts a real shadow line. It is also several times heavier than vinyl, it is cut with dust control, and it does not forgive a careless wall.",
+  "Low sun is the test. A raking light in late afternoon shows every dip and bulge in a fiber cement wall, because the board is stiff and follows the framing exactly. On an older house the studs are rarely in one plane, so before the first course goes up we run a string line or a long straightedge across each wall, shim the low spots and plane the high ones. That step is invisible in the finished job and is the reason the finished job looks straight.",
+  "Clearances are the other half of the work. The board stays off the roofing where a wall meets a lower roof, sits above the deck boards and above grade, and every butt joint gets a flashing strip behind it with a small gap left for movement. Cut ends are sealed before they are fastened. These steps are in the manufacturer's instructions for a reason, and the maker's warranty depends on them being followed."
+ ],
+ "materialHeading": "Factory colour or primed board",
+ "material": [
+  "HardiePlank comes either with a factory-applied colour (ColorPlus) or primed for field painting. The factory finish is baked on under controlled conditions and needs only touch-up on cut edges, which suits a house where you want one colour for many years. Primed board lets a painter match an exact historic colour or a trim scheme the factory does not offer, at the cost of a full paint job after installation and repainting on a normal cycle. Ask at the estimate which you are being quoted, how cut edges and nail heads will be finished, and whether the trim is PVC, wood or fiber cement, since each takes paint differently."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "A whole-wall re-side in fiber cement needs a building permit in Winchester. The Building Department, at Town Hall, receives applications only through the online ViewPoint Cloud system, and we file ours as the contractor. Any residential contract over $1,000 must be written, with start and completion dates, a payment schedule and our HIC number; state law caps the deposit at one-third of the price, or the cost of special-order material if that is higher.",
+ "nearbyHeading": "A HardiePlank job we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber cement work is in Marlborough, 22 miles west: HardiePlank on a new carriage house, laid in straight courses with the trim set around it."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement worth it over vinyl on an older house?",
+   "a": "It depends on the look you want and the state of the wall. Fiber cement reads as painted wood up close; vinyl costs less and moves more. If the wall is badly out of plane, the extra prep for fiber cement belongs in the comparison."
+  },
+  {
+   "q": "Does fiber cement need to be painted?",
+   "a": "Factory-finished board does not need paint for many years beyond touch-up. Primed board must be painted soon after it goes up."
+  },
+  {
+   "q": "Is the dust from cutting it dangerous?",
+   "a": "Cutting fiber cement releases silica dust, so it is cut outdoors with dust-collecting saws or shears, and the cutting station is kept away from open windows and from your family."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (median home value); M.G.L. c. 142A; manufacturer installation instructions; Town of Winchester Building Department (winchester.us, read 2026-12-23); our project records."
+}

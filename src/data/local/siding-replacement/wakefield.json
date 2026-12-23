@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "wakefield",
+ "meta": "Siding replacement in Wakefield, MA: tear-off to the sheathing, stacked old layers, asbestos-cement shingles, sheathing repair, new wrap and flashing.",
+ "answer": "When a Wakefield house needs new siding, Maia Construction takes the walls back to bare sheathing, fixes the wood that the old layers were hiding, and closes them up with fresh wrap and flashing. Any concealed damage is shown to you in photos and billed at a unit rate fixed in advance.",
+ "housesHeading": "What comes off a Wakefield wall",
+ "houses": [
+  "The Census places 57% of Wakefield's homes before 1960, with 9% built in the 1940s and 16% in the 1950s. Houses of that age have frequently been re-sided once or twice, so a wall we open can hold vinyl over aluminum over the original wood, each layer nailed through the one beneath. All of it comes off. New siding laid over old inherits the waves of the layers below and seals in whatever moisture is already trapped between them.",
+  "Mid-century houses are also where asbestos-cement shingles turn up, either as the cladding the house was built with or buried under a later layer. MassDEP rules at 310 CMR 7.15 govern how that material is taken off and disposed of, so a sample should be tested and the work planned before any wall is opened. Ask that the written scope say how it will be handled.",
+  "With the wall bare, the true condition shows: soft sheathing under a window that never had a sill pan, a decayed sill plate along the foundation, a band joist stained where a deck ledger was lagged on without flashing. Each repair is photographed before it is covered and priced at the agreed rate, which leaves you a record of what stood behind the old siding."
+ ],
+ "materialHeading": "Choosing the new cladding",
+ "material": [
+  "The replacement is the owner's choice of vinyl, fiber cement, cedar shingle or wood clapboard. Each goes over a new drainable wrap with taped seams, flashing at every opening and a kick-out wherever a roof edge dies into a wall. On a house heated by oil, which the Census reports for 33% of Wakefield's occupied homes, a tear-off is the one time the outside of the wall is open, so it is also the moment to air-seal the sheathing and consider an insulated siding."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Re-siding a whole Wakefield house is permitted work, applied for through ViewPoint Cloud, and we submit it under HIC #204634. Under Chapter 142A, a home improvement job above $1,000 needs a signed contract naming when work begins and ends and how payments are staged; the up-front payment is capped at a third of the total, or the price of special-order stock if that is greater.",
+ "nearbyHeading": "A tear-off photographed in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "The nearest full re-side in our photo record is 21 miles southwest in Natick. The split-level there lost its worn siding down to the wall, kept its brick lower story, and now wears grey vinyl set off by black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Which signs say the old siding is done?",
+   "a": "Vinyl that snaps under thumb pressure in winter, aluminum that leaves chalk on your hand, wood that sheds a new paint job within a year, and damp showing on an inside wall."
+  },
+  {
+   "q": "Can we live in the house during a tear-off?",
+   "a": "Yes. Work moves elevation by elevation, and an opened wall is covered with wrap before the crew leaves for the night."
+  },
+  {
+   "q": "What happens if you find rot?",
+   "a": "We stop, photograph it, show you, and repair it at the unit rate written into the scope you signed. Nothing hidden is added to the bill without that record."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); 310 CMR 7.15; M.G.L. c. 142A; Town of Wakefield Inspectional Services & Zoning (read 2026-12-23 via search summary); our project records."
+}

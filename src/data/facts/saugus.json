@@ -383,5 +383,11 @@
   "25040",
   "301.2",
   "603400"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Saugus Inspectional Services Department, Saugus Town Hall, 298 Central Street. The town's Forms and Fees page posts the fee list and a standard permit application as downloadable forms; payments are by check only, payable to the Town of Saugus.",
+  "source": "https://www.saugus-ma.gov/node/27",
+  "checked": "2026-12-23",
+  "note": "Read through search summaries of the town's own pages (saugus-ma.gov/node/27 and /node/93 Forms and Fees); saugus-ma.gov returned 403 to direct fetch. Street address from the Town Hall listing and a town guide marked obsolete; no online permit portal found."
+ }
 }

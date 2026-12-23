@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "danvers",
+ "meta": "Cedar shingle siding in Danvers, MA: hand-laid courses for Colonial and older houses, woven repairs, and corrosion-proof nails near the coast.",
+ "answer": "Maia Construction lays new cedar shingle walls and weaves repairs into old ones in Danvers. Every shingle gets two stainless or hot-dipped nails, joints are offset course to course, and a breathable layer behind the wall lets the cedar dry. The estimate is written and free.",
+ "housesHeading": "From 1650 to the present",
+ "houses": [
+  "The oldest dated building in the Danvers inventory goes back to 1650, and 57 inventoried buildings date from before 1800. Houses of that age have usually been reshingled or reclad many times, and on one of them the right job is often repair in kind: pull the failed shingles, keep the sound ones, and weave new cedar into the old courses with every joint offset at least an inch and a half from the one below.",
+  "Rot starts behind the shingle. Cedar that stays wet on its back face cups and splits, so new walls go over a rainscreen mat or breathable underlayment, and the first course stays clear of grade and mulch. Nails are stainless or hot-dipped galvanized, two to a shingle, hidden by the course above. Plain steel rusts and bleeds long stains down the face, and salt air four miles from the coast speeds that up.",
+  "New and old cedar will not match on day one. Fresh shingles start honey-coloured and turn silver-grey with sun and weather, so a woven patch reads lighter for a season or two. On a Colonial, one of 23 such houses in the inventory, it can make sense to redo a full elevation at once so the whole face weathers evenly."
+ ],
+ "materialHeading": "Species, grade and finish",
+ "material": [
+  "Western red cedar gives a tight, even wall and holds stain evenly; white cedar is the traditional New England shingle that greys on its own. Both come plain or pre-finished. On an early house left natural, white cedar keeps the weathered look its neighbors already have. Ask what grade of shingle is quoted, at what exposure, and whether the corners will be woven shingles or corner boards, since that choice changes the look of the whole house."
+ ],
+ "permitHeading": "Before the first course",
+ "permit": "A full re-shingle needs a building permit from Danvers Inspectional Services, which we file; swapping a few split shingles is an ordinary repair. If the house sits inside one of the town's local historic districts, ask the district commission before the job is scheduled, because a change to a wall seen from the street can need its certificate first.",
+ "nearbyHeading": "Cedar we hand-coursed in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Ten miles west in Reading, our crew hand-coursed western red cedar shingles on a gambrel-roofed addition and trimmed it in white. That is the cedar job in our photo record."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the shingles on my antique house?",
+   "a": "Species, size and exposure can be matched. Colour catches up as the new cedar weathers, which takes a season or two."
+  },
+  {
+   "q": "Do new shingles need a treatment?",
+   "a": "Natural cedar can be left to weather. A clear or stained finish slows the greying, but it has to be renewed as it wears."
+  },
+  {
+   "q": "The bottom courses of my shingles are curling. Why?",
+   "a": "The lowest courses catch splash-back and stay wet longest. Curling there points to wood that cannot dry, often because the shingles run too close to the ground or a planting bed."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; Town of Danvers Inspectional Services (danversma.gov, read 2026-12-23 via search summary); our project records."
+}

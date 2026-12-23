@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "somerville",
+ "meta": "Siding replacement in Somerville, MA: old layers stripped to the boards, asbestos-cement handled under MassDEP rules, rot repaired, new wrap and cladding.",
+ "answer": "When siding on a Somerville house has reached the end of its life, Maia Construction takes it all off, down to the sheathing, repairs the wood found underneath at a rate set in the contract, and puts the wall back with new wrap, flashing and the cladding you choose. The estimate is written and free.",
+ "housesHeading": "Layers on an old Somerville wall",
+ "houses": [
+  "The typical Somerville home was built in 1938, the Census reports, and 69% of the city's housing dates from before 1960; 80% is older than 1980. Over that much time a wall collects layers. The original clapboard may sit under asbestos-cement shingles from a mid-century update, with aluminum or vinyl added over both later on. Pulling the outer skin off often reveals the next one.",
+  "Asbestos-cement shingles are hard, brittle and usually stamped with a wood-grain texture. They turn up under later siding on mid-century work, and their removal and disposal are regulated by MassDEP (310 CMR 7.15). If we find them, work on that layer stops until it is handled under those rules. Lead paint on the old clapboard is the other issue for a house of this age; ask how disturbed paint will be contained, and get the answer in writing.",
+  "Once the wall is bare, the sheathing, sills and band joist are inspected. Rot gathers at the base of the wall, under window sills and where porch ledgers were bolted on without flashing, which on a three-decker means at every floor. We photograph each damaged area, show it to you, and repair it at the agreed rate before new wrap goes on."
+ ],
+ "materialHeading": "What goes back on",
+ "material": [
+  "The new cladding can be vinyl, fiber cement or wood; the tear-off makes any of them possible. What matters more is what goes under it: a drainable housewrap with taped seams, pan flashing at windows and doors, flashing at each porch ledger, and kick-out flashing where a roof edge meets a wall. Siding over the old layers would skip that work, along with any look at the wood behind, so we rarely suggest it."
+ ],
+ "permitHeading": "The permit for a full re-side",
+ "permit": "A whole-house replacement is filed with the Building Division of Somerville's Inspectional Services Department through CitizenServe. On a building with three or more units the division requires a licensed contractor to file, and we do. Any asbestos-cement work follows MassDEP's separate rules.",
+ "nearbyHeading": "A full tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 15 miles southwest, we tore the siding off a split-level and re-clad it in grey vinyl above the original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "How many layers are under my siding?",
+   "a": "Often more than one on a house this old. We pull a small section during the estimate, where it can be closed again neatly, so the quote reflects what is actually there."
+  },
+  {
+   "q": "Do the tenants have to move out during a re-side?",
+   "a": "No. The work is outside, though windows near the work area stay closed while debris comes down and access to porches can be limited for part of the job."
+  },
+  {
+   "q": "Is my sheathing likely to need replacing?",
+   "a": "Only where it is soft or missing. Board sheathing on old houses is often sound across most of the wall, with rot concentrated around openings and at the base."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP Rule, 40 CFR 745; somervillema.gov ISD Building Division (checked 2026-12-23); our project records."
+}

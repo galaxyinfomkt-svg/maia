@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "randolph",
+ "meta": "Fiber-cement siding in Randolph, MA, nine miles from the coast with a 122 mph design wind: fastening, clearances, flat walls and sealed cut edges.",
+ "answer": "Maia Construction installs fiber-cement lap and panel siding on Randolph houses, fastened into framing for the town's design wind, gapped and flashed at every joint, and kept clear of roofs, decks and soil. Cut edges are sealed and the dust is controlled on site. You receive a written price at no charge.",
+ "housesHeading": "Wind, height and a heavy board",
+ "houses": [
+  "Randolph lies about nine miles from the coast, and the state code gives it a design wind speed of 122 mph. The town centre also sits around 217 feet above sea level, so houses on open lots can take the full force of a storm. Fiber cement is heavy and rigid; it does not flap or pull off its lock the way a light panel can, but it only holds if every board is nailed into studs or solid sheathing at the spacing the manufacturer specifies for that wind zone.",
+  "The board shows the wall it covers. On a long, flat elevation of a 1960s house lit by low winter sun, a bowed stud or a sunken sheet of sheathing reads as a ripple. We check each wall with a long straightedge, correct high and low spots, and replace damaged sheathing before the first course goes up.",
+  "Clearances are where fiber cement installations most often go wrong. The bottom edge stays well above the soil and any patio, and a gap is left above every roof surface where a wall rises from it, so the board never sits in water or snowmelt. Each butt joint gets a flashing strip behind it, and each cut edge is coated before it goes on the wall."
+ ],
+ "materialHeading": "ColorPlus or primed board",
+ "material": [
+  "James Hardie HardiePlank, the brand in our project records, is sold with a baked factory finish (ColorPlus) or primed for painting after installation. Factory color holds longer between repaints and is applied in controlled conditions; primed board allows any custom color. Against a Census median home value of $496,400, the gap in price between fiber cement and vinyl is a real decision, so we can price both in the same estimate. The maker's warranty depends on the installation following its written instructions."
+ ],
+ "permitHeading": "Dust control and Randolph's permit",
+ "permit": "Cutting fiber cement releases silica dust, so boards are cut outdoors with shears or a saw fitted with dust collection, and the waste is bagged. A re-side in fiber cement is permitted work: we submit the application to Randolph's Inspectional Services at Town Hall, where staff review it and set the inspections by appointment.",
+ "nearbyHeading": "A HardiePlank job we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber-cement work is a new carriage house in Marlborough, 29 miles northwest of Randolph, sided in HardiePlank with matching trim. It is new construction, so it shows the board and finish rather than flattening an older wall."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement worth it over vinyl in Randolph?",
+   "a": "It resists impact, does not burn and looks like painted wood, but it costs more and must be installed exactly to spec. Seeing both priced side by side helps you decide."
+  },
+  {
+   "q": "Can fiber cement go on a house with a brick lower level?",
+   "a": "Yes, above a flashed transition at the top of the masonry, with the same clearance and drainage you would give it above soil."
+  },
+  {
+   "q": "Does it need painting?",
+   "a": "Factory-finished board goes many years between coats. Primed board is painted once installed and then repainted on the paint maker's schedule."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); USGS elevation; US Census ACS 2020-24; James Hardie installation instructions; Town of Randolph Inspectional Services; our project records."
+}

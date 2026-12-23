@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "weymouth",
+ "meta": "Entry, patio and storm doors in Weymouth, MA: sill pans, framing squared first, fiberglass for exposed entries, townhouse and condo doors.",
+ "answer": "Weymouth homeowners hire Maia Construction for entry doors, sliding and hinged patio doors and storm doors. We set every unit on a flashed sill pan, screw it through to the framing and trim it with full casing, and the estimate is written and free.",
+ "housesHeading": "Openings first, doors second",
+ "houses": [
+  "Weymouth has a sizable stock of attached and multi-unit housing. The Census counts 1,276 single-family attached homes, such as townhouses, and 8,733 homes in buildings of five or more units, while 67% of all homes are owner-occupied. Doors on attached units often share a wall and a stoop with the neighbor's, so a new door has to sit at the same height and in the same plane, and the condominium or owners' association may have its own rules for color and style.",
+  "Most door complaints are opening complaints. A door that sticks, drafts or will not lock usually hangs in an opening that has settled out of square, or sits on a sill that rotted because it was never flashed. We check the rough opening for plumb and square, repair the sill and subfloor where needed, and only then set the new unit.",
+  "Every threshold goes on a sill pan, the unit is shimmed and fastened through to the framing, and long screws go through the hinges into the studs so the door does not sag. Head flashing is tied into the wall wrap above."
+ ],
+ "materialHeading": "Fiberglass, steel and patio doors",
+ "material": [
+  "Fiberglass holds its shape, does not dent or rust, and suits an entry exposed to coastal weather. Insulated steel works well under a covered porch. Sliding and French patio doors need a level, flashed sill to slide and seal properly. A storm door protects an older wood door and, on a windy side, needs a closer and wind chain; we have installed ProVia storm doors."
+ ],
+ "permitHeading": "Door permits in Weymouth",
+ "permit": "Door replacement is listed with windows on Weymouth's Building Permit Information page as work that needs a permit, and we file it with the Department of Municipal Licenses and Inspections (Building). We never leave an opening unsecured overnight.",
+ "nearbyHeading": "Doors we photographed in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 21 miles west of Weymouth, we replaced a sliding patio door and installed a fiberglass entry door with sidelights, both insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can you match my neighbor's door on a townhouse?",
+   "a": "We can match size, style and color closely, and we set it at the same height. Check your association's rules first."
+  },
+  {
+   "q": "Why is the floor soft inside my back door?",
+   "a": "Usually water has been getting under an unflashed sill. The fix is to remove the door, repair the subfloor and band joist, and install a sill pan."
+  },
+  {
+   "q": "Should I add a storm door?",
+   "a": "Over an older wood door on an exposed side, a storm door protects the finish and cuts drafts. Over a new fiberglass door, it is mostly optional."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); Town of Weymouth Building Permit Information (read 2026-12-23 via search summary); our project records."
+}

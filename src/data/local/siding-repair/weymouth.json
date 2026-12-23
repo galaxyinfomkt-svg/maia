@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "weymouth",
+ "meta": "Siding repair in Weymouth, MA: storm-torn vinyl, freeze cracks, leaks traced to flashing, and color matching from a hidden wall.",
+ "answer": "Maia Construction fixes siding on Weymouth houses after storms, freezes and leaks: torn or missing vinyl, cracked panels, split boards and loose shingles. We trace a leak to its source first, and we tell you honestly when repair is no longer the better spend.",
+ "housesHeading": "Symptoms and their causes",
+ "houses": [
+  "Coastal storms do most of the visible damage. A gust that lifts a single panel can unzip a run of courses, and the panels that come down are often cracked beyond reuse. When that happens, we check why it let go: nails that missed framing, a starter strip never fastened, or a panel nailed tight that could not move and so tore at its slots.",
+  "Cold does the rest. NOAA averages give Weymouth 103 nights a year at or below freezing, in a range of 77 to 122, and 23 days that stay below freezing all day. Vinyl that has aged for decades turns brittle in those spells, so a ladder, a shovel or a falling chunk of ice can crack it. Cracks tend to show up after a hard freeze, low on the wall and near walkways.",
+  "Leaks rarely enter where the stain appears. Water that shows on a ceiling or under a window often comes from a missing kick-out, an unflashed window head or a deck ledger several feet away. We open the wall at the likely entry, follow the path and fix the flashing along with the panel."
+ ],
+ "materialHeading": "Making the patch disappear",
+ "material": [
+  "New stock never matches siding that has been in the sun for years. We look for the profile and maker first; on 1980s houses, which the Census puts at 11% of Weymouth's homes, many original lines are discontinued. Where a match exists, we take faded panels from a hidden wall, use them on the front, and put new ones out of sight. Where it does not, re-siding one whole elevation in a close profile often reads better than a patch."
+ ],
+ "permitHeading": "Repairs, permits and claims",
+ "permit": "Small like-for-like repairs can be exempt from a permit; Weymouth's Department of Municipal Licenses and Inspections makes that call, and a full wall or more is siding replacement. For insurance claims we photograph damage before touching it and provide a written scope the adjuster can follow.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "What should I do right after a panel blows off?",
+   "a": "Keep the pieces if they are whole, photograph the wall for your insurer, and look for exposed wrap or sheathing. Then call us for a written repair scope."
+  },
+  {
+   "q": "My siding is wavy. Is that damage?",
+   "a": "Usually it is installation: panels nailed tight that buckle when they warm. Re-hanging those courses with proper slot nailing fixes it if the panels are sound."
+  },
+  {
+   "q": "Can you repair aluminum siding?",
+   "a": "Small sections, if matching pieces can be salvaged from a hidden wall. When the damage is wide and no match can be found, replacement is the honest answer."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; US Census ACS 2020-24 (B25034); Town of Weymouth Building Permit Information (read 2026-12-23 via search summary)."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "wakefield",
+ "meta": "Vinyl siding in Wakefield, MA: panels matched to the 118 mph design wind, hung loose for 117 frost nights a year. Insulated or standard. HIC #204634.",
+ "answer": "Maia Construction installs vinyl siding on Wakefield houses, insulated or standard, over taped drainable housewrap with flashing at each window and door. Our own crew hangs it, and the estimate comes to you in writing at no charge.",
+ "housesHeading": "What a Wakefield wall asks of a vinyl panel",
+ "houses": [
+  "Wakefield sits about 9 miles from the ocean, close enough that the state building code assigns it a design wind speed of 118 mph. On a vinyl wall that figure bites in two places: the gable ends, where wind strikes a tall flat face with nothing to break it, and the outside corners, where suction pulls at panel edges. A panel's published wind rating holds only when it is nailed at the maker's spacing into solid wood, so we read that rating against the code figure before picking a line, then nail each course to the schedule.",
+  "Temperature is the second load. NOAA's 1991-2020 averages give the town centre 117 nights a year at or below freezing, and a humid August afternoon can follow a winter full of them. Vinyl lengthens and shortens with every swing, by about a quarter inch between a January night and a July afternoon. Each nail is therefore left slightly proud in the middle of its slot and each panel end keeps room inside the J-channel. A wall nailed tight looks fine on the day it goes up and ripples by its first summer.",
+  "The age of the houses sets the third condition. The Census puts the typical Wakefield home at 1956, so the frame behind today's cladding can carry board sheathing and thin or empty stud cavities. Before the first course goes on, we sight along the wall for plane and shim the hollows, because vinyl follows whatever surface sits under it and shows every dip in raking light."
+ ],
+ "materialHeading": "Insulated or standard panel for these walls",
+ "material": [
+  "On a mid-century wall with little cavity insulation, the foam-backed panel is worth its extra cost: the backer adds a continuous layer outside the studs, stiffens the face against wind flutter and lets a long elevation read straight. A standard panel in a heavier gauge suits a garage, a recent addition already insulated to code, or a project where the money is better spent on trim and flashing. Either way, the written scope names the line, the profile, the exposure and the color, so the order on the truck is the one you approved."
+ ],
+ "permitHeading": "Filing the siding permit in Wakefield",
+ "permit": "Wakefield's Inspectional Services & Zoning office at 1 Lafayette Street takes siding permit applications online through ViewPoint Cloud, and we file ours there as the contractor. The 118 mph figure we size panels against comes from 780 CMR, the state building code, Table 301.2(2).",
+ "nearbyHeading": "Vinyl we hung 5 miles away",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed vinyl job closest to Wakefield is a ranch in Woburn, 5 miles southwest: new vinyl siding, replacement windows, a bay, and PVC trim curved on site around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Will vinyl stay on a gable during a nor'easter?",
+   "a": "When the panel's wind rating meets the code figure and the nailing follows the maker's schedule, it should. Blow-offs tend to trace back to nails driven tight, nails that missed the studs, or a starter strip that was never fastened."
+  },
+  {
+   "q": "Does vinyl fade on the south side?",
+   "a": "Every vinyl color gives up some depth to the sun over the years, and dark shades show it sooner. Ask for the maker's fade terms on the exact color you pick, and keep a few spare panels in the basement for later repairs."
+  },
+  {
+   "q": "What should I move before the crew arrives?",
+   "a": "Clear a path along the walls and take down anything hung on the siding: hose reels, lights, flags, planters. We cover beds and walkways, and the yard gets a magnet sweep for nails before we leave each evening."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035); 780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020; Town of Wakefield Inspectional Services & Zoning (read 2026-12-23 via search summary); our project records."
+}

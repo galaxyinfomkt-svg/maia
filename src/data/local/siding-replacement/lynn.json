@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "lynn",
+ "meta": "Siding replacement in Lynn, MA: tear-off to the sheathing on 1940s and older houses, stacked layers, asbestos-cement and hidden repairs.",
+ "answer": "When Maia Construction replaces siding in Lynn, every old layer comes off down to the sheathing, what the tear-off uncovers is repaired, and the house is re-clad over new wrap and flashing. Repairs are photographed and charged at the rate agreed in our free written estimate.",
+ "housesHeading": "Layers on Lynn's older walls",
+ "houses": [
+  "The Census dates the typical Lynn home to 1946, and 46% of the housing was standing before 1940. A house that old started with wood clapboard or shingles and has very likely been covered at least once since. Tear-offs on houses of that generation can turn up three skins: the original wood, a mid-century layer of asbestos-cement or asphalt shingle, and aluminium or vinyl on top.",
+  "Asbestos-cement is the layer to plan for. It was a popular re-siding product in the 1940s and 1950s, and with 18% of Lynn's homes built in those two decades, plus older houses re-sided then, it can appear under later siding. Its removal and disposal are regulated by MassDEP under 310 CMR 7.15, so the estimate deals with it before any work begins.",
+  "With the wall stripped, the board sheathing on these houses is checked one board at a time. Corners where gutters overflowed, the area under each window, and the sill and band joist at the base are where decay gathers. Every repair is photographed and billed at the agreed rate, and new drainable wrap goes on only over sound wood."
+ ],
+ "materialHeading": "Same base, any cladding",
+ "material": [
+  "The new cladding can be whatever material suits the house: vinyl, fiber cement, cedar or wood clapboard. The base underneath is the same for all of them: taped drainable wrap, a sill pan and head flashing at each opening, kick-out flashing at roof-to-wall joints, and new trim where the old has failed. Re-siding over the old layers is seldom wise on Lynn's older houses; it traps whatever decay is there, adds thickness so windows look sunken, and leaves another layer for the next owner."
+ ],
+ "permitHeading": "Permit, contract and lead",
+ "permit": "Lynn requires a building permit for re-siding, filed online with the Inspectional Services Department; we file it as the contractor. State law has the written contract show when work starts and finishes, how payments are scheduled and our HIC registration, and it limits the deposit to one-third of the price, or the cost of special-order material if higher. On a house painted before 1978, the old siding and trim may carry lead paint; ask your contractor in writing how containment and cleanup will work.",
+ "nearbyHeading": "A full tear-off we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our gallery's Worcester project, 46 miles west, is a Dutch Colonial whose worn cedar shingles came off before blue-grey vinyl went on, along with a rebuilt front porch. It shows an older wall taken back and re-clad."
+ },
+ "faqs": [
+  {
+   "q": "Can tenants stay in the building during a tear-off?",
+   "a": "Yes. The work is outside, entrances are kept clear and protected, and debris goes straight into a container."
+  },
+  {
+   "q": "How is asbestos siding handled?",
+   "a": "It has to be identified and dealt with under MassDEP rules before the wall is opened. When we suspect it, the estimate names it as a separate item."
+  },
+  {
+   "q": "Does new siding mean new trim?",
+   "a": "Usually the trim is rebuilt in the same job, since the siding meets it at every edge. Trim that is still sound can stay."
+  }
+ ],
+ "derived": {
+  "18": "8+10"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; M.G.L. c. 142A; EPA RRP rule (40 CFR 745); City of Lynn Inspectional Services page (read via search summary 2026-12-23); our project records."
+}

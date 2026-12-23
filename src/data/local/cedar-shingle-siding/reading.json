@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "reading",
+ "meta": "Cedar shingle siding in Reading, MA, where we hand-coursed a gambrel addition in red cedar. New walls, woven patches, stainless nails, a wall that dries.",
+ "answer": "Maia Construction hand-courses cedar shingle walls in Reading and has a photographed job in town: western red cedar on a gambrel-roofed addition with new white trim. We fasten each shingle with two stainless or hot-dipped nails over an underlayment that lets it dry, and the estimate is free and written.",
+ "housesHeading": "Shingles on Reading's period houses",
+ "houses": [
+  "Among the 419 Reading buildings in the state's historic inventory, 46 are recorded as Queen Anne and 37 as Craftsman. Both styles used cedar shingles freely: whole upper storeys, gable ends cut in fishscale or diamond butts, walls that sweep out in a flare over a porch roof or wrap a turret. On such a house the shingle work is part of the architecture. Before a course comes off, the exposures, the pattern rows and the line of any flare are measured and photographed, so the new wall goes back with the same rhythm instead of a flattened version of it.",
+  "A shingle wall keeps water out by overlap and survives by drying. New shingles go over a breathable underlayment or a rainscreen mat that leaves an air path behind them. Each joint is kept at least an inch and a half from the joint in the course below, so water running down a seam lands on solid wood. Two nails go into every shingle, set high enough that the next course hides them, and they are stainless or hot-dipped galvanized. Bright steel rusts within a season and paints a black streak below each head.",
+  "Not every tired wall needs stripping. Shingles fail locally where water concentrates: below a gutter that overflows, behind a downspout, along the edge of a deck or a lower roof. Those can be split out and new shingles woven into the old courses. The patch will read lighter at first, because fresh cedar begins a warm honey color and takes a season or two to weather toward the grey of the wall around it."
+ ],
+ "materialHeading": "Red or white cedar for this wall",
+ "material": [
+  "Western red cedar holds its shape and resists decay well, and left bare it weathers darker. Eastern white cedar starts pale and goes the familiar silver of a coastal shingle wall. Either comes raw, for stain or paint on site, or pre-finished at the mill with primer or stain on all faces. A wall that will be painted, as many Queen Anne gables are, needs a shingle primed on the back as well as the face, or the paint lifts as the wood takes up moisture from behind. Ask at the estimate which species and grade are quoted and which nail is in the specification."
+ ],
+ "permitHeading": "Historic districts and the permit",
+ "permit": "Reading has three local historic districts on record: Kemp Place, Summer Avenue and West Street. Inside them, changing a shingle wall in a way visible from a public way can need a certificate from the district commission before work starts, and swapping cedar for another material is the kind of change that gets reviewed. A full re-shingle is filed with the Building Department in Town Hall through the online permit system; replacing a few shingles is often an ordinary repair.",
+ "nearbyHeading": "Our cedar job in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "About a mile from the town center, our crew hand-coursed western red cedar shingles on a gambrel-roofed addition and finished it with new white trim and corner boards. The photographs show the coursing, the corners and how the shingles meet the trim."
+ },
+ "faqs": [
+  {
+   "q": "Can new shingles be blended into my old wall?",
+   "a": "Yes, by weaving them into the existing courses. The new ones will look lighter for a season or two, then weather in. Staining the patch to match is possible but tends to show as the old and new age differently."
+  },
+  {
+   "q": "Why are my shingles cupping and splitting?",
+   "a": "Usually because the backs stay wet. Shingles nailed tight to sheathing with no air path, or painted only on the face, take up water from behind. A whole wall doing it points to replacement over a drying layer."
+  },
+  {
+   "q": "Do shingle walls handle hard cold?",
+   "a": "Cedar copes with cold well when it can dry. NOAA's averages give Reading about 3 nights a year at or below zero; the damage comes from moisture freezing in wood that never dries out, not from the cold itself."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; NOAA RCC-ACIS 1991-2020; Town of Reading Building Department (readingma.gov, read 2026-12-23 via search summary); our project records."
+}

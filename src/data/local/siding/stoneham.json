@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "stoneham",
+ "meta": "Vinyl siding in Stoneham, MA for 1960s, 1970s and 1980s houses: insulated or standard panels, hung free to move, over taped housewrap.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding on Stoneham houses, from post-war Capes to 1980s Colonials. The panels are fastened loosely enough to move with the seasons, over a drainable housewrap and flashed openings, and our own crew does the whole job. Your estimate comes in writing and costs nothing.",
+ "housesHeading": "Three decades of Stoneham houses",
+ "houses": [
+  "Stoneham's housing stock is spread evenly across the middle of the last century. The Census gives each of the 1960s, the 1970s and the 1980s 12% of the town's homes, 36% together, and the typical home dates from 1964. Houses from those years were usually sheathed in plywood or boards over standard studs, and many are now on their first or second skin of siding: original wood or aluminium on the older ones, early vinyl on the newer. That first-generation vinyl is often chalky on the sunny walls and stiff enough to crack in a cold snap.",
+  "Much of the town sits on high ground; the centre stands about 153 feet above sea level, and houses on the slopes facing open woodland or the reservation catch the wind. The state code sets a design wind speed of 119 mph for Stoneham. A vinyl wall resists that through its fastening, so the panel's published wind rating is compared with the code figure and the nail spacing follows what the maker requires for that rating, closer on exposed gables.",
+  "Every vinyl wall has to be hung, not pinned. A panel grows and shrinks with temperature, so each nail sits in the centre of its slot and stops short of the hem by the thickness of a coin, and panel ends are cut to leave room inside the trim channel. When we take off old vinyl, panels that were nailed hard against the wall are easy to spot: they show buckled waves along each course."
+ ],
+ "materialHeading": "Which panel suits a 1960s wall",
+ "material": [
+  "A foam-backed insulated panel is stiffer and lies straighter on a long ranch or split-level wall, it resists dents from a basketball or a snowblower's spray, and it adds a layer of insulation outside the studs. On a 1960s or 1970s house with thin wall insulation, that layer makes a noticeable difference; on a 1980s house with fuller cavities, a heavier standard panel can be the better value. Ask at the estimate for the panel's thickness, the wind rating it carries, the colour of the trim coil and whether new soffit and fascia are in the scope."
+ ],
+ "permitHeading": "The permit in Stoneham",
+ "permit": "Stoneham's Building Department is on the garden level of Town Hall on Central Street, and it accepts applications online through the town's OpenGov portal; inspections are booked by phone. As the contractor, we file the permit, and our HIC registration goes on the application.",
+ "nearbyHeading": "Vinyl work three miles away",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Three miles west in Woburn we re-clad a ranch in vinyl, replaced its windows, added a bay and shaped a PVC casing on site for a Palladian window. The project photos show the finished walls and the trim details."
+ },
+ "faqs": [
+  {
+   "q": "Can new vinyl go over my old aluminium siding?",
+   "a": "It can be done, but we do not recommend it. Covering an old layer hides any rot behind it and leaves an uneven base, so new panels show waves and the trim depth grows awkward at windows."
+  },
+  {
+   "q": "Which colours fade least?",
+   "a": "Lighter colours hold their look longest on a south or west wall. Darker panels are made with fade-resistant pigments now, but they still run hotter and move more."
+  },
+  {
+   "q": "Is insulated vinyl harder to repair later?",
+   "a": "No. A damaged insulated panel unlocks and comes out the same way as a standard one; keep a few spare panels from the job in the garage for that day."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed., Table 301.2(2); Town of Stoneham Building Department (stoneham-ma.gov, read 2026-12-23); our project records."
+}

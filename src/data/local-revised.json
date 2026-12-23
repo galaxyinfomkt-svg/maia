@@ -3,6 +3,10 @@
   "date": "2026-12-17",
   "sha": "a24e53fc0f"
  },
+ "cedar-shingle-siding/arlington": {
+  "date": "2026-12-23",
+  "sha": "5681315bdb"
+ },
  "cedar-shingle-siding/ashland": {
   "date": "2026-12-08",
   "sha": "800c4664ee"
@@ -47,9 +51,21 @@
   "date": "2026-12-08",
   "sha": "9cc174b496"
  },
+ "cedar-shingle-siding/braintree": {
+  "date": "2026-12-23",
+  "sha": "354db578fc"
+ },
  "cedar-shingle-siding/brookline": {
   "date": "2026-12-23",
   "sha": "31a033a434"
+ },
+ "cedar-shingle-siding/burlington": {
+  "date": "2026-12-23",
+  "sha": "6549f06eec"
+ },
+ "cedar-shingle-siding/cambridge": {
+  "date": "2026-12-23",
+  "sha": "178212403a"
  },
  "cedar-shingle-siding/canton": {
   "date": "2026-12-23",
@@ -74,6 +90,10 @@
  "cedar-shingle-siding/concord": {
   "date": "2026-12-14",
   "sha": "f75dc7961d"
+ },
+ "cedar-shingle-siding/danvers": {
+  "date": "2026-12-23",
+  "sha": "7c4f9dabec"
  },
  "cedar-shingle-siding/dedham": {
   "date": "2026-12-23",
@@ -167,6 +187,14 @@
   "date": "2026-12-08",
   "sha": "939dd0a969"
  },
+ "cedar-shingle-siding/lynn": {
+  "date": "2026-12-23",
+  "sha": "36272b3024"
+ },
+ "cedar-shingle-siding/malden": {
+  "date": "2026-12-23",
+  "sha": "33d99b1565"
+ },
  "cedar-shingle-siding/marlborough": {
   "date": "2026-12-08",
   "sha": "a5834b39bb"
@@ -179,9 +207,17 @@
   "date": "2026-12-08",
   "sha": "43e3018c74"
  },
+ "cedar-shingle-siding/medford": {
+  "date": "2026-12-23",
+  "sha": "e7617cbde1"
+ },
  "cedar-shingle-siding/medway": {
   "date": "2026-12-08",
   "sha": "d590c4b15d"
+ },
+ "cedar-shingle-siding/melrose": {
+  "date": "2026-12-23",
+  "sha": "373c9f0094"
  },
  "cedar-shingle-siding/mendon": {
   "date": "2026-12-08",
@@ -198,6 +234,10 @@
  "cedar-shingle-siding/millis": {
   "date": "2026-12-08",
   "sha": "acfd4627c7"
+ },
+ "cedar-shingle-siding/milton": {
+  "date": "2026-12-23",
+  "sha": "a11ddcf729"
  },
  "cedar-shingle-siding/natick": {
   "date": "2026-12-08",
@@ -235,13 +275,33 @@
   "date": "2026-12-08",
   "sha": "7d483f8055"
  },
+ "cedar-shingle-siding/peabody": {
+  "date": "2026-12-23",
+  "sha": "7a4033ddb5"
+ },
  "cedar-shingle-siding/princeton": {
   "date": "2026-12-08",
   "sha": "896b8dbca1"
  },
+ "cedar-shingle-siding/quincy": {
+  "date": "2026-12-23",
+  "sha": "d94162736a"
+ },
+ "cedar-shingle-siding/randolph": {
+  "date": "2026-12-23",
+  "sha": "912be9a374"
+ },
+ "cedar-shingle-siding/reading": {
+  "date": "2026-12-23",
+  "sha": "878dac362e"
+ },
  "cedar-shingle-siding/rutland": {
   "date": "2026-12-08",
   "sha": "3b51bb4f99"
+ },
+ "cedar-shingle-siding/saugus": {
+  "date": "2026-12-23",
+  "sha": "c6ed5913fc"
  },
  "cedar-shingle-siding/sharon": {
   "date": "2026-12-14",
@@ -259,6 +319,10 @@
   "date": "2026-12-08",
   "sha": "18449caf8c"
  },
+ "cedar-shingle-siding/somerville": {
+  "date": "2026-12-23",
+  "sha": "3cff649692"
+ },
  "cedar-shingle-siding/southborough": {
   "date": "2026-12-08",
   "sha": "5da54b15cd"
@@ -270,6 +334,10 @@
  "cedar-shingle-siding/sterling": {
   "date": "2026-12-08",
   "sha": "b916339f44"
+ },
+ "cedar-shingle-siding/stoneham": {
+  "date": "2026-12-23",
+  "sha": "f029cdb7bf"
  },
  "cedar-shingle-siding/stoughton": {
   "date": "2026-12-23",
@@ -294,6 +362,10 @@
  "cedar-shingle-siding/uxbridge": {
   "date": "2026-12-08",
   "sha": "8cef0cfb78"
+ },
+ "cedar-shingle-siding/wakefield": {
+  "date": "2026-12-23",
+  "sha": "e471375212"
  },
  "cedar-shingle-siding/walpole": {
   "date": "2026-12-14",
@@ -335,6 +407,18 @@
   "date": "2026-12-17",
   "sha": "37cd7571bf"
  },
+ "cedar-shingle-siding/weymouth": {
+  "date": "2026-12-23",
+  "sha": "c5fed45312"
+ },
+ "cedar-shingle-siding/winchester": {
+  "date": "2026-12-23",
+  "sha": "c141dfcc5d"
+ },
+ "cedar-shingle-siding/woburn": {
+  "date": "2026-12-23",
+  "sha": "30c2f90e2c"
+ },
  "cedar-shingle-siding/worcester": {
   "date": "2026-12-08",
   "sha": "6961342c62"
@@ -346,6 +430,10 @@
  "clapboard-siding/acton": {
   "date": "2026-12-17",
   "sha": "0fd7fe8745"
+ },
+ "clapboard-siding/arlington": {
+  "date": "2026-12-23",
+  "sha": "3184988c74"
  },
  "clapboard-siding/ashland": {
   "date": "2026-12-08",
@@ -391,9 +479,21 @@
   "date": "2026-12-08",
   "sha": "a40bd7040f"
  },
+ "clapboard-siding/braintree": {
+  "date": "2026-12-23",
+  "sha": "16a38f48a2"
+ },
  "clapboard-siding/brookline": {
   "date": "2026-12-23",
   "sha": "246bac77f6"
+ },
+ "clapboard-siding/burlington": {
+  "date": "2026-12-23",
+  "sha": "6c5b8b5104"
+ },
+ "clapboard-siding/cambridge": {
+  "date": "2026-12-23",
+  "sha": "aab9e8c031"
  },
  "clapboard-siding/canton": {
   "date": "2026-12-23",
@@ -418,6 +518,10 @@
  "clapboard-siding/concord": {
   "date": "2026-12-14",
   "sha": "02f26f9f68"
+ },
+ "clapboard-siding/danvers": {
+  "date": "2026-12-23",
+  "sha": "0483d0bf9d"
  },
  "clapboard-siding/dedham": {
   "date": "2026-12-23",
@@ -511,6 +615,14 @@
   "date": "2026-12-08",
   "sha": "177b67e9ba"
  },
+ "clapboard-siding/lynn": {
+  "date": "2026-12-23",
+  "sha": "2744b3b525"
+ },
+ "clapboard-siding/malden": {
+  "date": "2026-12-23",
+  "sha": "169a28991c"
+ },
  "clapboard-siding/marlborough": {
   "date": "2026-12-08",
   "sha": "ebd48e71eb"
@@ -523,9 +635,17 @@
   "date": "2026-12-08",
   "sha": "282a6d1def"
  },
+ "clapboard-siding/medford": {
+  "date": "2026-12-23",
+  "sha": "6910885615"
+ },
  "clapboard-siding/medway": {
   "date": "2026-12-08",
   "sha": "523102ad55"
+ },
+ "clapboard-siding/melrose": {
+  "date": "2026-12-23",
+  "sha": "7a9688c309"
  },
  "clapboard-siding/mendon": {
   "date": "2026-12-08",
@@ -542,6 +662,10 @@
  "clapboard-siding/millis": {
   "date": "2026-12-08",
   "sha": "c90b99329f"
+ },
+ "clapboard-siding/milton": {
+  "date": "2026-12-23",
+  "sha": "4c2f40fe4b"
  },
  "clapboard-siding/natick": {
   "date": "2026-12-08",
@@ -579,13 +703,33 @@
   "date": "2026-12-08",
   "sha": "6e5cc8d65e"
  },
+ "clapboard-siding/peabody": {
+  "date": "2026-12-23",
+  "sha": "5afc52ccfb"
+ },
  "clapboard-siding/princeton": {
   "date": "2026-12-08",
   "sha": "f30e6694ff"
  },
+ "clapboard-siding/quincy": {
+  "date": "2026-12-23",
+  "sha": "c8b71ad802"
+ },
+ "clapboard-siding/randolph": {
+  "date": "2026-12-23",
+  "sha": "2ac187572b"
+ },
+ "clapboard-siding/reading": {
+  "date": "2026-12-23",
+  "sha": "387562997d"
+ },
  "clapboard-siding/rutland": {
   "date": "2026-12-08",
   "sha": "f93d7d554a"
+ },
+ "clapboard-siding/saugus": {
+  "date": "2026-12-23",
+  "sha": "1ee58e99d1"
  },
  "clapboard-siding/sharon": {
   "date": "2026-12-14",
@@ -603,6 +747,10 @@
   "date": "2026-12-08",
   "sha": "20e77b1af7"
  },
+ "clapboard-siding/somerville": {
+  "date": "2026-12-23",
+  "sha": "3a31132fa5"
+ },
  "clapboard-siding/southborough": {
   "date": "2026-12-08",
   "sha": "267ab32875"
@@ -614,6 +762,10 @@
  "clapboard-siding/sterling": {
   "date": "2026-12-08",
   "sha": "e06608fe1b"
+ },
+ "clapboard-siding/stoneham": {
+  "date": "2026-12-23",
+  "sha": "2d7063e4e8"
  },
  "clapboard-siding/stoughton": {
   "date": "2026-12-23",
@@ -638,6 +790,10 @@
  "clapboard-siding/uxbridge": {
   "date": "2026-12-08",
   "sha": "217b7f8651"
+ },
+ "clapboard-siding/wakefield": {
+  "date": "2026-12-23",
+  "sha": "a9df16b6da"
  },
  "clapboard-siding/walpole": {
   "date": "2026-12-14",
@@ -679,6 +835,18 @@
   "date": "2026-12-17",
   "sha": "9813dd5454"
  },
+ "clapboard-siding/weymouth": {
+  "date": "2026-12-23",
+  "sha": "f13bc5bfaa"
+ },
+ "clapboard-siding/winchester": {
+  "date": "2026-12-23",
+  "sha": "81ae812ebc"
+ },
+ "clapboard-siding/woburn": {
+  "date": "2026-12-23",
+  "sha": "e50c96020a"
+ },
  "clapboard-siding/worcester": {
   "date": "2026-12-08",
   "sha": "2727d8d89c"
@@ -690,6 +858,10 @@
  "doors/acton": {
   "date": "2026-12-17",
   "sha": "411864a3b9"
+ },
+ "doors/arlington": {
+  "date": "2026-12-23",
+  "sha": "67bcd86201"
  },
  "doors/ashland": {
   "date": "2026-12-08",
@@ -735,9 +907,21 @@
   "date": "2026-12-08",
   "sha": "97db21e47b"
  },
+ "doors/braintree": {
+  "date": "2026-12-23",
+  "sha": "72099319f4"
+ },
  "doors/brookline": {
   "date": "2026-12-23",
   "sha": "c717056833"
+ },
+ "doors/burlington": {
+  "date": "2026-12-23",
+  "sha": "873de1257e"
+ },
+ "doors/cambridge": {
+  "date": "2026-12-23",
+  "sha": "bd2a05db5b"
  },
  "doors/canton": {
   "date": "2026-12-23",
@@ -762,6 +946,10 @@
  "doors/concord": {
   "date": "2026-12-14",
   "sha": "19f6bd07f5"
+ },
+ "doors/danvers": {
+  "date": "2026-12-23",
+  "sha": "964b5304a7"
  },
  "doors/dedham": {
   "date": "2026-12-23",
@@ -855,6 +1043,14 @@
   "date": "2026-12-08",
   "sha": "f751f6dcbd"
  },
+ "doors/lynn": {
+  "date": "2026-12-23",
+  "sha": "dcf420177e"
+ },
+ "doors/malden": {
+  "date": "2026-12-23",
+  "sha": "99e9c4d995"
+ },
  "doors/marlborough": {
   "date": "2026-12-08",
   "sha": "e9d99de731"
@@ -867,9 +1063,17 @@
   "date": "2026-12-08",
   "sha": "ab7ec6c616"
  },
+ "doors/medford": {
+  "date": "2026-12-23",
+  "sha": "73482a35a1"
+ },
  "doors/medway": {
   "date": "2026-12-08",
   "sha": "1e26106bae"
+ },
+ "doors/melrose": {
+  "date": "2026-12-23",
+  "sha": "096fd64cc1"
  },
  "doors/mendon": {
   "date": "2026-12-08",
@@ -886,6 +1090,10 @@
  "doors/millis": {
   "date": "2026-12-08",
   "sha": "27a2e42ddc"
+ },
+ "doors/milton": {
+  "date": "2026-12-23",
+  "sha": "2c6791eb1d"
  },
  "doors/natick": {
   "date": "2026-12-08",
@@ -923,13 +1131,33 @@
   "date": "2026-12-08",
   "sha": "4fc0427ef7"
  },
+ "doors/peabody": {
+  "date": "2026-12-23",
+  "sha": "ebbbcd620f"
+ },
  "doors/princeton": {
   "date": "2026-12-08",
   "sha": "814bead07b"
  },
+ "doors/quincy": {
+  "date": "2026-12-23",
+  "sha": "b9200c5277"
+ },
+ "doors/randolph": {
+  "date": "2026-12-23",
+  "sha": "7ee9d6434a"
+ },
+ "doors/reading": {
+  "date": "2026-12-23",
+  "sha": "9c7ddeb534"
+ },
  "doors/rutland": {
   "date": "2026-12-08",
   "sha": "75d7f2c4a8"
+ },
+ "doors/saugus": {
+  "date": "2026-12-23",
+  "sha": "1f7f5554d6"
  },
  "doors/sharon": {
   "date": "2026-12-14",
@@ -947,6 +1175,10 @@
   "date": "2026-12-08",
   "sha": "98acc5f2c0"
  },
+ "doors/somerville": {
+  "date": "2026-12-23",
+  "sha": "d570be161a"
+ },
  "doors/southborough": {
   "date": "2026-12-08",
   "sha": "6aefb451b0"
@@ -958,6 +1190,10 @@
  "doors/sterling": {
   "date": "2026-12-08",
   "sha": "b087fa6d4d"
+ },
+ "doors/stoneham": {
+  "date": "2026-12-23",
+  "sha": "9953aad228"
  },
  "doors/stoughton": {
   "date": "2026-12-23",
@@ -982,6 +1218,10 @@
  "doors/uxbridge": {
   "date": "2026-12-08",
   "sha": "1511e4bff0"
+ },
+ "doors/wakefield": {
+  "date": "2026-12-23",
+  "sha": "a767edd693"
  },
  "doors/walpole": {
   "date": "2026-12-14",
@@ -1023,6 +1263,18 @@
   "date": "2026-12-17",
   "sha": "6907f892ef"
  },
+ "doors/weymouth": {
+  "date": "2026-12-23",
+  "sha": "6cb76e06e5"
+ },
+ "doors/winchester": {
+  "date": "2026-12-23",
+  "sha": "fcb703fe02"
+ },
+ "doors/woburn": {
+  "date": "2026-12-23",
+  "sha": "1d5b2ca119"
+ },
  "doors/worcester": {
   "date": "2026-12-08",
   "sha": "38089ae4c1"
@@ -1034,6 +1286,10 @@
  "exterior-trim/acton": {
   "date": "2026-12-17",
   "sha": "c78e6385e8"
+ },
+ "exterior-trim/arlington": {
+  "date": "2026-12-23",
+  "sha": "5271184ae8"
  },
  "exterior-trim/ashland": {
   "date": "2026-12-08",
@@ -1079,9 +1335,21 @@
   "date": "2026-12-08",
   "sha": "f294c3378f"
  },
+ "exterior-trim/braintree": {
+  "date": "2026-12-23",
+  "sha": "19bd51c5bd"
+ },
  "exterior-trim/brookline": {
   "date": "2026-12-23",
   "sha": "f82ec78cfb"
+ },
+ "exterior-trim/burlington": {
+  "date": "2026-12-23",
+  "sha": "60d103e533"
+ },
+ "exterior-trim/cambridge": {
+  "date": "2026-12-23",
+  "sha": "c98d798f38"
  },
  "exterior-trim/canton": {
   "date": "2026-12-23",
@@ -1106,6 +1374,10 @@
  "exterior-trim/concord": {
   "date": "2026-12-14",
   "sha": "5633edd3e3"
+ },
+ "exterior-trim/danvers": {
+  "date": "2026-12-23",
+  "sha": "6d518b56cf"
  },
  "exterior-trim/dedham": {
   "date": "2026-12-23",
@@ -1199,6 +1471,14 @@
   "date": "2026-12-08",
   "sha": "a55f6581ec"
  },
+ "exterior-trim/lynn": {
+  "date": "2026-12-23",
+  "sha": "c0acb6d82e"
+ },
+ "exterior-trim/malden": {
+  "date": "2026-12-23",
+  "sha": "a72d387b9b"
+ },
  "exterior-trim/marlborough": {
   "date": "2026-12-08",
   "sha": "f071b6b604"
@@ -1211,9 +1491,17 @@
   "date": "2026-12-08",
   "sha": "d9c1a758f9"
  },
+ "exterior-trim/medford": {
+  "date": "2026-12-23",
+  "sha": "7901d759df"
+ },
  "exterior-trim/medway": {
   "date": "2026-12-08",
   "sha": "73eba184d0"
+ },
+ "exterior-trim/melrose": {
+  "date": "2026-12-23",
+  "sha": "d7f961dbfb"
  },
  "exterior-trim/mendon": {
   "date": "2026-12-08",
@@ -1230,6 +1518,10 @@
  "exterior-trim/millis": {
   "date": "2026-12-08",
   "sha": "5730db3ced"
+ },
+ "exterior-trim/milton": {
+  "date": "2026-12-23",
+  "sha": "1f00be3afd"
  },
  "exterior-trim/natick": {
   "date": "2026-12-08",
@@ -1267,13 +1559,33 @@
   "date": "2026-12-08",
   "sha": "44517fe50e"
  },
+ "exterior-trim/peabody": {
+  "date": "2026-12-23",
+  "sha": "be0b0fa1c5"
+ },
  "exterior-trim/princeton": {
   "date": "2026-12-08",
   "sha": "81e7076171"
  },
+ "exterior-trim/quincy": {
+  "date": "2026-12-23",
+  "sha": "e04e9b27fa"
+ },
+ "exterior-trim/randolph": {
+  "date": "2026-12-23",
+  "sha": "14965fefea"
+ },
+ "exterior-trim/reading": {
+  "date": "2026-12-23",
+  "sha": "cab52c6f48"
+ },
  "exterior-trim/rutland": {
   "date": "2026-12-08",
   "sha": "3be9d93586"
+ },
+ "exterior-trim/saugus": {
+  "date": "2026-12-23",
+  "sha": "61cef5748c"
  },
  "exterior-trim/sharon": {
   "date": "2026-12-14",
@@ -1291,6 +1603,10 @@
   "date": "2026-12-08",
   "sha": "a45ca5bbc4"
  },
+ "exterior-trim/somerville": {
+  "date": "2026-12-23",
+  "sha": "1ea800e20c"
+ },
  "exterior-trim/southborough": {
   "date": "2026-12-08",
   "sha": "fbe6d19d27"
@@ -1302,6 +1618,10 @@
  "exterior-trim/sterling": {
   "date": "2026-12-08",
   "sha": "e766f330b3"
+ },
+ "exterior-trim/stoneham": {
+  "date": "2026-12-23",
+  "sha": "5740b2a5ed"
  },
  "exterior-trim/stoughton": {
   "date": "2026-12-23",
@@ -1326,6 +1646,10 @@
  "exterior-trim/uxbridge": {
   "date": "2026-12-08",
   "sha": "85ce8983c4"
+ },
+ "exterior-trim/wakefield": {
+  "date": "2026-12-23",
+  "sha": "df01db9251"
  },
  "exterior-trim/walpole": {
   "date": "2026-12-14",
@@ -1367,6 +1691,18 @@
   "date": "2026-12-17",
   "sha": "02c3713965"
  },
+ "exterior-trim/weymouth": {
+  "date": "2026-12-23",
+  "sha": "eb31b450a3"
+ },
+ "exterior-trim/winchester": {
+  "date": "2026-12-23",
+  "sha": "158451b538"
+ },
+ "exterior-trim/woburn": {
+  "date": "2026-12-23",
+  "sha": "d02ff6acb0"
+ },
  "exterior-trim/worcester": {
   "date": "2026-12-08",
   "sha": "70d50195ad"
@@ -1378,6 +1714,10 @@
  "fiber-cement-siding/acton": {
   "date": "2026-12-17",
   "sha": "7418e34cad"
+ },
+ "fiber-cement-siding/arlington": {
+  "date": "2026-12-23",
+  "sha": "2fb7709cde"
  },
  "fiber-cement-siding/ashland": {
   "date": "2026-12-08",
@@ -1423,9 +1763,21 @@
   "date": "2026-12-08",
   "sha": "8cf9815065"
  },
+ "fiber-cement-siding/braintree": {
+  "date": "2026-12-23",
+  "sha": "cb80e028f3"
+ },
  "fiber-cement-siding/brookline": {
   "date": "2026-12-23",
   "sha": "8903ea44bd"
+ },
+ "fiber-cement-siding/burlington": {
+  "date": "2026-12-23",
+  "sha": "7448ed943d"
+ },
+ "fiber-cement-siding/cambridge": {
+  "date": "2026-12-23",
+  "sha": "e8c4c8f81d"
  },
  "fiber-cement-siding/canton": {
   "date": "2026-12-23",
@@ -1450,6 +1802,10 @@
  "fiber-cement-siding/concord": {
   "date": "2026-12-14",
   "sha": "c6f94abb03"
+ },
+ "fiber-cement-siding/danvers": {
+  "date": "2026-12-23",
+  "sha": "5120cd6a1c"
  },
  "fiber-cement-siding/dedham": {
   "date": "2026-12-23",
@@ -1543,6 +1899,14 @@
   "date": "2026-12-08",
   "sha": "a200282a16"
  },
+ "fiber-cement-siding/lynn": {
+  "date": "2026-12-23",
+  "sha": "a6124f458d"
+ },
+ "fiber-cement-siding/malden": {
+  "date": "2026-12-23",
+  "sha": "b987f6657c"
+ },
  "fiber-cement-siding/marlborough": {
   "date": "2026-12-08",
   "sha": "9975566294"
@@ -1555,9 +1919,17 @@
   "date": "2026-12-08",
   "sha": "88e83b60d1"
  },
+ "fiber-cement-siding/medford": {
+  "date": "2026-12-23",
+  "sha": "03421bbbec"
+ },
  "fiber-cement-siding/medway": {
   "date": "2026-12-08",
   "sha": "e3ad495524"
+ },
+ "fiber-cement-siding/melrose": {
+  "date": "2026-12-23",
+  "sha": "be7f8432c7"
  },
  "fiber-cement-siding/mendon": {
   "date": "2026-12-08",
@@ -1574,6 +1946,10 @@
  "fiber-cement-siding/millis": {
   "date": "2026-12-08",
   "sha": "ea2d6463c2"
+ },
+ "fiber-cement-siding/milton": {
+  "date": "2026-12-23",
+  "sha": "0dcf725e9a"
  },
  "fiber-cement-siding/natick": {
   "date": "2026-12-08",
@@ -1611,13 +1987,33 @@
   "date": "2026-12-08",
   "sha": "9f9c9716ca"
  },
+ "fiber-cement-siding/peabody": {
+  "date": "2026-12-23",
+  "sha": "6adcf82c5b"
+ },
  "fiber-cement-siding/princeton": {
   "date": "2026-12-08",
   "sha": "4621875d48"
  },
+ "fiber-cement-siding/quincy": {
+  "date": "2026-12-23",
+  "sha": "a0d721cfe3"
+ },
+ "fiber-cement-siding/randolph": {
+  "date": "2026-12-23",
+  "sha": "17e35b9f25"
+ },
+ "fiber-cement-siding/reading": {
+  "date": "2026-12-23",
+  "sha": "5743abdc41"
+ },
  "fiber-cement-siding/rutland": {
   "date": "2026-12-08",
   "sha": "ed05dc00d2"
+ },
+ "fiber-cement-siding/saugus": {
+  "date": "2026-12-23",
+  "sha": "2cc742ed3b"
  },
  "fiber-cement-siding/sharon": {
   "date": "2026-12-14",
@@ -1635,6 +2031,10 @@
   "date": "2026-12-08",
   "sha": "8f1dea4158"
  },
+ "fiber-cement-siding/somerville": {
+  "date": "2026-12-23",
+  "sha": "e602bad4b4"
+ },
  "fiber-cement-siding/southborough": {
   "date": "2026-12-08",
   "sha": "7895fcfb7f"
@@ -1646,6 +2046,10 @@
  "fiber-cement-siding/sterling": {
   "date": "2026-12-08",
   "sha": "8c5c7be3cb"
+ },
+ "fiber-cement-siding/stoneham": {
+  "date": "2026-12-23",
+  "sha": "335450e05b"
  },
  "fiber-cement-siding/stoughton": {
   "date": "2026-12-23",
@@ -1670,6 +2074,10 @@
  "fiber-cement-siding/uxbridge": {
   "date": "2026-12-08",
   "sha": "cae21b1a30"
+ },
+ "fiber-cement-siding/wakefield": {
+  "date": "2026-12-23",
+  "sha": "3425242617"
  },
  "fiber-cement-siding/walpole": {
   "date": "2026-12-14",
@@ -1711,6 +2119,18 @@
   "date": "2026-12-17",
   "sha": "5f1a64bca4"
  },
+ "fiber-cement-siding/weymouth": {
+  "date": "2026-12-23",
+  "sha": "2fc5ee9433"
+ },
+ "fiber-cement-siding/winchester": {
+  "date": "2026-12-23",
+  "sha": "e955773b37"
+ },
+ "fiber-cement-siding/woburn": {
+  "date": "2026-12-23",
+  "sha": "e86cc939b0"
+ },
  "fiber-cement-siding/worcester": {
   "date": "2026-12-08",
   "sha": "7ff5e2e878"
@@ -1722,6 +2142,10 @@
  "siding-repair/acton": {
   "date": "2026-12-17",
   "sha": "571a7509c0"
+ },
+ "siding-repair/arlington": {
+  "date": "2026-12-23",
+  "sha": "c26f8e5b68"
  },
  "siding-repair/ashland": {
   "date": "2026-12-08",
@@ -1767,9 +2191,21 @@
   "date": "2026-12-08",
   "sha": "95d93a6b25"
  },
+ "siding-repair/braintree": {
+  "date": "2026-12-23",
+  "sha": "67993f79aa"
+ },
  "siding-repair/brookline": {
   "date": "2026-12-23",
   "sha": "668c0a18d3"
+ },
+ "siding-repair/burlington": {
+  "date": "2026-12-23",
+  "sha": "f6cafa3c35"
+ },
+ "siding-repair/cambridge": {
+  "date": "2026-12-23",
+  "sha": "ed9db51900"
  },
  "siding-repair/canton": {
   "date": "2026-12-23",
@@ -1794,6 +2230,10 @@
  "siding-repair/concord": {
   "date": "2026-12-14",
   "sha": "cc12bc0bc7"
+ },
+ "siding-repair/danvers": {
+  "date": "2026-12-23",
+  "sha": "b92d4119ce"
  },
  "siding-repair/dedham": {
   "date": "2026-12-23",
@@ -1887,6 +2327,14 @@
   "date": "2026-12-08",
   "sha": "d858ef6b1c"
  },
+ "siding-repair/lynn": {
+  "date": "2026-12-23",
+  "sha": "bc90e63014"
+ },
+ "siding-repair/malden": {
+  "date": "2026-12-23",
+  "sha": "9cce2f1727"
+ },
  "siding-repair/marlborough": {
   "date": "2026-12-08",
   "sha": "8a05228be8"
@@ -1899,9 +2347,17 @@
   "date": "2026-12-08",
   "sha": "bf2f765e7e"
  },
+ "siding-repair/medford": {
+  "date": "2026-12-23",
+  "sha": "ca20b36c35"
+ },
  "siding-repair/medway": {
   "date": "2026-12-08",
   "sha": "32407dec22"
+ },
+ "siding-repair/melrose": {
+  "date": "2026-12-23",
+  "sha": "be97691aab"
  },
  "siding-repair/mendon": {
   "date": "2026-12-08",
@@ -1918,6 +2374,10 @@
  "siding-repair/millis": {
   "date": "2026-12-08",
   "sha": "372c4362aa"
+ },
+ "siding-repair/milton": {
+  "date": "2026-12-23",
+  "sha": "5889d3cc27"
  },
  "siding-repair/natick": {
   "date": "2026-12-08",
@@ -1955,13 +2415,33 @@
   "date": "2026-12-08",
   "sha": "6900d2dd4f"
  },
+ "siding-repair/peabody": {
+  "date": "2026-12-23",
+  "sha": "7468c54239"
+ },
  "siding-repair/princeton": {
   "date": "2026-12-08",
   "sha": "2a76d2a009"
  },
+ "siding-repair/quincy": {
+  "date": "2026-12-23",
+  "sha": "5e4d6c82ac"
+ },
+ "siding-repair/randolph": {
+  "date": "2026-12-23",
+  "sha": "3ee8adae9c"
+ },
+ "siding-repair/reading": {
+  "date": "2026-12-23",
+  "sha": "a2caf3fc64"
+ },
  "siding-repair/rutland": {
   "date": "2026-12-08",
   "sha": "a77ef88730"
+ },
+ "siding-repair/saugus": {
+  "date": "2026-12-23",
+  "sha": "eca34151ec"
  },
  "siding-repair/sharon": {
   "date": "2026-12-14",
@@ -1979,6 +2459,10 @@
   "date": "2026-12-08",
   "sha": "ae8f4dd42c"
  },
+ "siding-repair/somerville": {
+  "date": "2026-12-23",
+  "sha": "ee2d3a1a44"
+ },
  "siding-repair/southborough": {
   "date": "2026-12-08",
   "sha": "d67cb94b29"
@@ -1990,6 +2474,10 @@
  "siding-repair/sterling": {
   "date": "2026-12-08",
   "sha": "6ed5cbfd3d"
+ },
+ "siding-repair/stoneham": {
+  "date": "2026-12-23",
+  "sha": "a8457a2044"
  },
  "siding-repair/stoughton": {
   "date": "2026-12-23",
@@ -2014,6 +2502,10 @@
  "siding-repair/uxbridge": {
   "date": "2026-12-08",
   "sha": "8f41f7b7e2"
+ },
+ "siding-repair/wakefield": {
+  "date": "2026-12-23",
+  "sha": "8cd4a2fa42"
  },
  "siding-repair/walpole": {
   "date": "2026-12-14",
@@ -2055,6 +2547,18 @@
   "date": "2026-12-17",
   "sha": "7f525b8778"
  },
+ "siding-repair/weymouth": {
+  "date": "2026-12-23",
+  "sha": "0548ee95a0"
+ },
+ "siding-repair/winchester": {
+  "date": "2026-12-23",
+  "sha": "bde849a9a4"
+ },
+ "siding-repair/woburn": {
+  "date": "2026-12-23",
+  "sha": "953912c504"
+ },
  "siding-repair/worcester": {
   "date": "2026-12-08",
   "sha": "dd19163e56"
@@ -2066,6 +2570,10 @@
  "siding-replacement/acton": {
   "date": "2026-12-17",
   "sha": "74c2974fd3"
+ },
+ "siding-replacement/arlington": {
+  "date": "2026-12-23",
+  "sha": "0579e68052"
  },
  "siding-replacement/ashland": {
   "date": "2026-12-08",
@@ -2111,9 +2619,21 @@
   "date": "2026-12-08",
   "sha": "c647fa5606"
  },
+ "siding-replacement/braintree": {
+  "date": "2026-12-23",
+  "sha": "6ef84e7fa9"
+ },
  "siding-replacement/brookline": {
   "date": "2026-12-23",
   "sha": "aecc6e1823"
+ },
+ "siding-replacement/burlington": {
+  "date": "2026-12-23",
+  "sha": "307b9f0a6a"
+ },
+ "siding-replacement/cambridge": {
+  "date": "2026-12-23",
+  "sha": "8d57573cb0"
  },
  "siding-replacement/canton": {
   "date": "2026-12-23",
@@ -2138,6 +2658,10 @@
  "siding-replacement/concord": {
   "date": "2026-12-14",
   "sha": "190e5f8335"
+ },
+ "siding-replacement/danvers": {
+  "date": "2026-12-23",
+  "sha": "b366054b51"
  },
  "siding-replacement/dedham": {
   "date": "2026-12-23",
@@ -2231,6 +2755,14 @@
   "date": "2026-12-08",
   "sha": "d3f084c445"
  },
+ "siding-replacement/lynn": {
+  "date": "2026-12-23",
+  "sha": "50f7e1f093"
+ },
+ "siding-replacement/malden": {
+  "date": "2026-12-23",
+  "sha": "6aea93ad79"
+ },
  "siding-replacement/marlborough": {
   "date": "2026-12-08",
   "sha": "b263c8272f"
@@ -2243,9 +2775,17 @@
   "date": "2026-12-08",
   "sha": "3dd58fecd8"
  },
+ "siding-replacement/medford": {
+  "date": "2026-12-23",
+  "sha": "8a13dcd677"
+ },
  "siding-replacement/medway": {
   "date": "2026-12-08",
   "sha": "e23f8a09ce"
+ },
+ "siding-replacement/melrose": {
+  "date": "2026-12-23",
+  "sha": "db0fa91597"
  },
  "siding-replacement/mendon": {
   "date": "2026-12-08",
@@ -2262,6 +2802,10 @@
  "siding-replacement/millis": {
   "date": "2026-12-08",
   "sha": "33a3880e4b"
+ },
+ "siding-replacement/milton": {
+  "date": "2026-12-23",
+  "sha": "1ffc320e99"
  },
  "siding-replacement/natick": {
   "date": "2026-12-08",
@@ -2299,13 +2843,33 @@
   "date": "2026-12-08",
   "sha": "407e2a906a"
  },
+ "siding-replacement/peabody": {
+  "date": "2026-12-23",
+  "sha": "478bb60ea9"
+ },
  "siding-replacement/princeton": {
   "date": "2026-12-08",
   "sha": "d75980a43d"
  },
+ "siding-replacement/quincy": {
+  "date": "2026-12-23",
+  "sha": "e6886977e7"
+ },
+ "siding-replacement/randolph": {
+  "date": "2026-12-23",
+  "sha": "350d09b9ba"
+ },
+ "siding-replacement/reading": {
+  "date": "2026-12-23",
+  "sha": "592488b29b"
+ },
  "siding-replacement/rutland": {
   "date": "2026-12-08",
   "sha": "460c334360"
+ },
+ "siding-replacement/saugus": {
+  "date": "2026-12-23",
+  "sha": "f3c1679858"
  },
  "siding-replacement/sharon": {
   "date": "2026-12-14",
@@ -2323,6 +2887,10 @@
   "date": "2026-12-08",
   "sha": "a9ad81136c"
  },
+ "siding-replacement/somerville": {
+  "date": "2026-12-23",
+  "sha": "242954a86f"
+ },
  "siding-replacement/southborough": {
   "date": "2026-12-08",
   "sha": "54f98e0e9c"
@@ -2334,6 +2902,10 @@
  "siding-replacement/sterling": {
   "date": "2026-12-08",
   "sha": "0ed8c1b5ca"
+ },
+ "siding-replacement/stoneham": {
+  "date": "2026-12-23",
+  "sha": "89e0b43655"
  },
  "siding-replacement/stoughton": {
   "date": "2026-12-23",
@@ -2358,6 +2930,10 @@
  "siding-replacement/uxbridge": {
   "date": "2026-12-08",
   "sha": "b594c23a05"
+ },
+ "siding-replacement/wakefield": {
+  "date": "2026-12-23",
+  "sha": "a54a963e84"
  },
  "siding-replacement/walpole": {
   "date": "2026-12-14",
@@ -2399,6 +2975,18 @@
   "date": "2026-12-17",
   "sha": "e88ffd562d"
  },
+ "siding-replacement/weymouth": {
+  "date": "2026-12-23",
+  "sha": "185ad0ada6"
+ },
+ "siding-replacement/winchester": {
+  "date": "2026-12-23",
+  "sha": "0fa03feb68"
+ },
+ "siding-replacement/woburn": {
+  "date": "2026-12-23",
+  "sha": "b103be8675"
+ },
  "siding-replacement/worcester": {
   "date": "2026-12-08",
   "sha": "cc6cdac4d8"
@@ -2410,6 +2998,10 @@
  "siding/acton": {
   "date": "2026-12-17",
   "sha": "43e29455f5"
+ },
+ "siding/arlington": {
+  "date": "2026-12-23",
+  "sha": "86899ba786"
  },
  "siding/ashland": {
   "date": "2026-12-08",
@@ -2455,9 +3047,21 @@
   "date": "2026-12-08",
   "sha": "e526544c24"
  },
+ "siding/braintree": {
+  "date": "2026-12-23",
+  "sha": "6f30ee3be0"
+ },
  "siding/brookline": {
   "date": "2026-12-23",
   "sha": "1a82c03f2f"
+ },
+ "siding/burlington": {
+  "date": "2026-12-23",
+  "sha": "19fef9001f"
+ },
+ "siding/cambridge": {
+  "date": "2026-12-23",
+  "sha": "bf0fde5654"
  },
  "siding/canton": {
   "date": "2026-12-23",
@@ -2482,6 +3086,10 @@
  "siding/concord": {
   "date": "2026-12-14",
   "sha": "a8bcea2855"
+ },
+ "siding/danvers": {
+  "date": "2026-12-23",
+  "sha": "35a84a4aa8"
  },
  "siding/dedham": {
   "date": "2026-12-23",
@@ -2575,6 +3183,14 @@
   "date": "2026-12-08",
   "sha": "835cbf491f"
  },
+ "siding/lynn": {
+  "date": "2026-12-23",
+  "sha": "c6af857d14"
+ },
+ "siding/malden": {
+  "date": "2026-12-23",
+  "sha": "460f55a145"
+ },
  "siding/marlborough": {
   "date": "2026-12-08",
   "sha": "55573d9fab"
@@ -2587,9 +3203,17 @@
   "date": "2026-12-08",
   "sha": "7e136cb638"
  },
+ "siding/medford": {
+  "date": "2026-12-23",
+  "sha": "5460833e6c"
+ },
  "siding/medway": {
   "date": "2026-12-08",
   "sha": "14507e550d"
+ },
+ "siding/melrose": {
+  "date": "2026-12-23",
+  "sha": "5cd4ac5f42"
  },
  "siding/mendon": {
   "date": "2026-12-08",
@@ -2606,6 +3230,10 @@
  "siding/millis": {
   "date": "2026-12-08",
   "sha": "5b3f10e456"
+ },
+ "siding/milton": {
+  "date": "2026-12-23",
+  "sha": "24b12020c9"
  },
  "siding/natick": {
   "date": "2026-12-08",
@@ -2643,13 +3271,33 @@
   "date": "2026-12-08",
   "sha": "197835dbd4"
  },
+ "siding/peabody": {
+  "date": "2026-12-23",
+  "sha": "1ac69a9557"
+ },
  "siding/princeton": {
   "date": "2026-12-08",
   "sha": "7e0a475c93"
  },
+ "siding/quincy": {
+  "date": "2026-12-23",
+  "sha": "c6f92b0548"
+ },
+ "siding/randolph": {
+  "date": "2026-12-23",
+  "sha": "132297e8b2"
+ },
+ "siding/reading": {
+  "date": "2026-12-23",
+  "sha": "363a50dda7"
+ },
  "siding/rutland": {
   "date": "2026-12-08",
   "sha": "45a0fe911a"
+ },
+ "siding/saugus": {
+  "date": "2026-12-23",
+  "sha": "a7cf836ac9"
  },
  "siding/sharon": {
   "date": "2026-12-14",
@@ -2667,6 +3315,10 @@
   "date": "2026-12-08",
   "sha": "8b5c253833"
  },
+ "siding/somerville": {
+  "date": "2026-12-23",
+  "sha": "40cf06ef9a"
+ },
  "siding/southborough": {
   "date": "2026-12-08",
   "sha": "21824ba3ae"
@@ -2678,6 +3330,10 @@
  "siding/sterling": {
   "date": "2026-12-08",
   "sha": "a31444463d"
+ },
+ "siding/stoneham": {
+  "date": "2026-12-23",
+  "sha": "ddab240665"
  },
  "siding/stoughton": {
   "date": "2026-12-23",
@@ -2702,6 +3358,10 @@
  "siding/uxbridge": {
   "date": "2026-12-08",
   "sha": "f9998f0def"
+ },
+ "siding/wakefield": {
+  "date": "2026-12-23",
+  "sha": "b99e75700d"
  },
  "siding/walpole": {
   "date": "2026-12-14",
@@ -2743,6 +3403,18 @@
   "date": "2026-12-17",
   "sha": "a6941007ca"
  },
+ "siding/weymouth": {
+  "date": "2026-12-23",
+  "sha": "5e1a98e3eb"
+ },
+ "siding/winchester": {
+  "date": "2026-12-23",
+  "sha": "e89f879bda"
+ },
+ "siding/woburn": {
+  "date": "2026-12-23",
+  "sha": "a920a5c13f"
+ },
  "siding/worcester": {
   "date": "2026-12-08",
   "sha": "4ff7871cd1"
@@ -2754,6 +3426,10 @@
  "windows/acton": {
   "date": "2026-12-17",
   "sha": "52db2b3e8d"
+ },
+ "windows/arlington": {
+  "date": "2026-12-23",
+  "sha": "f583af1288"
  },
  "windows/ashland": {
   "date": "2026-12-08",
@@ -2799,9 +3475,21 @@
   "date": "2026-12-08",
   "sha": "72ff9eb454"
  },
+ "windows/braintree": {
+  "date": "2026-12-23",
+  "sha": "aa045d9ff0"
+ },
  "windows/brookline": {
   "date": "2026-12-23",
   "sha": "df3fefbd2c"
+ },
+ "windows/burlington": {
+  "date": "2026-12-23",
+  "sha": "5e014ba122"
+ },
+ "windows/cambridge": {
+  "date": "2026-12-23",
+  "sha": "51ae12784f"
  },
  "windows/canton": {
   "date": "2026-12-23",
@@ -2826,6 +3514,10 @@
  "windows/concord": {
   "date": "2026-12-14",
   "sha": "e66655357f"
+ },
+ "windows/danvers": {
+  "date": "2026-12-23",
+  "sha": "a0f76faf46"
  },
  "windows/dedham": {
   "date": "2026-12-23",
@@ -2919,6 +3611,14 @@
   "date": "2026-12-08",
   "sha": "7f7e606f2b"
  },
+ "windows/lynn": {
+  "date": "2026-12-23",
+  "sha": "3c94f3c011"
+ },
+ "windows/malden": {
+  "date": "2026-12-23",
+  "sha": "aa70c5c31f"
+ },
  "windows/marlborough": {
   "date": "2026-12-08",
   "sha": "bf85cd8202"
@@ -2931,9 +3631,17 @@
   "date": "2026-12-08",
   "sha": "0913efb4d0"
  },
+ "windows/medford": {
+  "date": "2026-12-23",
+  "sha": "1778f1a9db"
+ },
  "windows/medway": {
   "date": "2026-12-08",
   "sha": "6963983a38"
+ },
+ "windows/melrose": {
+  "date": "2026-12-23",
+  "sha": "97f93fb796"
  },
  "windows/mendon": {
   "date": "2026-12-08",
@@ -2950,6 +3658,10 @@
  "windows/millis": {
   "date": "2026-12-08",
   "sha": "809fe8eeb6"
+ },
+ "windows/milton": {
+  "date": "2026-12-23",
+  "sha": "770c362594"
  },
  "windows/natick": {
   "date": "2026-12-08",
@@ -2987,13 +3699,33 @@
   "date": "2026-12-08",
   "sha": "42daa090d3"
  },
+ "windows/peabody": {
+  "date": "2026-12-23",
+  "sha": "fadbaca6f1"
+ },
  "windows/princeton": {
   "date": "2026-12-08",
   "sha": "a6c8616785"
  },
+ "windows/quincy": {
+  "date": "2026-12-23",
+  "sha": "4360142ebb"
+ },
+ "windows/randolph": {
+  "date": "2026-12-23",
+  "sha": "2df59c879b"
+ },
+ "windows/reading": {
+  "date": "2026-12-23",
+  "sha": "04d2edc29b"
+ },
  "windows/rutland": {
   "date": "2026-12-08",
   "sha": "41dfdbd29a"
+ },
+ "windows/saugus": {
+  "date": "2026-12-23",
+  "sha": "df648c449d"
  },
  "windows/sharon": {
   "date": "2026-12-14",
@@ -3011,6 +3743,10 @@
   "date": "2026-12-08",
   "sha": "ebd310f904"
  },
+ "windows/somerville": {
+  "date": "2026-12-23",
+  "sha": "21aa8f8b51"
+ },
  "windows/southborough": {
   "date": "2026-12-08",
   "sha": "3d3098d759"
@@ -3022,6 +3758,10 @@
  "windows/sterling": {
   "date": "2026-12-08",
   "sha": "6a596a0592"
+ },
+ "windows/stoneham": {
+  "date": "2026-12-23",
+  "sha": "1be07ae3c4"
  },
  "windows/stoughton": {
   "date": "2026-12-23",
@@ -3046,6 +3786,10 @@
  "windows/uxbridge": {
   "date": "2026-12-08",
   "sha": "9b740bac8d"
+ },
+ "windows/wakefield": {
+  "date": "2026-12-23",
+  "sha": "3eb52e1e16"
  },
  "windows/walpole": {
   "date": "2026-12-14",
@@ -3086,6 +3830,18 @@
  "windows/weston": {
   "date": "2026-12-17",
   "sha": "6e203a6549"
+ },
+ "windows/weymouth": {
+  "date": "2026-12-23",
+  "sha": "d23bcb3356"
+ },
+ "windows/winchester": {
+  "date": "2026-12-23",
+  "sha": "b36b6bcc2d"
+ },
+ "windows/woburn": {
+  "date": "2026-12-23",
+  "sha": "80f2788372"
  },
  "windows/worcester": {
   "date": "2026-12-08",

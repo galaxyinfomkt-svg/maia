@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "woburn",
+ "meta": "Replacement windows in Woburn, MA, where we replaced a ranch's windows and added a bay. Sash pockets insulated, sill pans, 2026 rebate terms.",
+ "answer": "Maia Construction replaces windows in Woburn homes and has photographed work here: replacement windows and a new bay on a Woburn ranch. Each opening is measured on its own, set on sill pan flashing and sealed with low-expansion foam, and we pick insert or full-frame by the state of the old frame. You get a written per-opening price for free.",
+ "housesHeading": "From sash weights to fogged glass",
+ "houses": [
+  "In a city where 41% of homes predate 1960, original wood double-hungs on sash cords and iron weights can still turn up. The weights hang in hollow pockets on each side of the frame, and those pockets leak cold air straight into the wall. When the old sashes come out, so do the weights, and the pockets are packed with insulation before the new unit goes in; if the sill is soft, the whole frame goes instead.",
+  "Newer homes have their own failure. The 14% of Woburn homes built in the 1980s are often on original double-pane glass or a first replacement by now, and when an insulated unit's seal fails, the glass clouds and the gas fill escapes; no amount of cleaning clears it. Frames from those decades are usually still square, which makes an insert replacement practical.",
+  "On two-family and multi-unit buildings, upper windows are reached from inside or from staging, and each opening is closed before the next is opened, so no apartment is left open to the weather. Every bedroom window is checked for egress size before ordering, because a smaller replacement can leave a bedroom without a legal exit."
+ ],
+ "materialHeading": "Heating fuel and the glass package",
+ "material": [
+  "The Census counts 16,432 occupied homes in Woburn: 8,316 heat with utility gas, 4,686 with fuel oil and 2,723 with electricity. Those 2,723 electric households, and the oil users, stand to recover the most from better glass, because the heat escaping through a window tends to cost them more. For them a strong low-e coating, or triple glazing on the colder north and west faces, is worth pricing. A gas-heated home often does well with a good double-pane unit and tight air sealing at the frame. We set the coating for each wall by its orientation; brands we have installed include Marvin and Pella."
+ ],
+ "permitHeading": "Mass Save, the tax credit and the permit",
+ "permit": "Woburn gets electricity from Eversource and gas from National Grid, and both utilities sponsor Mass Save. For 2026 the program offers $75 a window only where a Home Energy Assessment has first counted single-pane windows and they are replaced with ENERGY STAR Most Efficient units; check masssave.com for current terms. The federal efficiency credit ended with installations made through December 31, 2025. We file the window permit with Inspectional Services on CitizenServe. Painted sashes on a pre-1978 home are removed under federal lead-safe rules.",
+ "nearbyHeading": "Windows on our Woburn ranch",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our Woburn ranch project included replacement windows and a bay window, along with new vinyl siding and curved PVC trim around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace windows in a rented unit?",
+   "a": "Yes. Each opening is closed before the next is opened, and we set times with the tenants in advance."
+  },
+  {
+   "q": "Is a bay window replaced as one unit?",
+   "a": "It can be, as a factory-assembled bay with its own head and seat. The joints between its windows and the roof above get flashing, because that is where older bays leak."
+  },
+  {
+   "q": "Do empty sash-weight pockets need insulating?",
+   "a": "Yes, once the weights are out. Left empty, they are open channels of cold air beside every window."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; City of Woburn Inspectional Services (woburnma.gov, applications and documents, read 2026-12-23); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "peabody",
+ "meta": "Vinyl siding in Peabody, MA: panels hung loose against coastal wind, foam-backed options for 1960s walls, and drainable wrap behind every course.",
+ "answer": "Maia Construction installs standard and insulated vinyl siding on Peabody houses, hung on slotted nails so each panel can move, over a drainable housewrap with every opening flashed. The free written estimate names the panel line, the gauge and the trim package.",
+ "housesHeading": "Wind off the harbor and a 1966 median",
+ "houses": [
+  "Peabody sits about three miles from salt water, and the state building code assigns it a design wind speed of 119 mph. On vinyl, wind does its damage at the edges: a gust gets under a loose bottom course or a panel that never fully locked, and the wall starts to unzip from there. The defense is mechanical. Each course locks completely into the one below, nails go in at the spacing the panel maker publishes for high-wind installs, and the starter strip at the foundation is fastened as carefully as anything above it.",
+  "The Census puts the typical Peabody home at 1966, with 18% of the housing stock from the 1960s alone. Houses from that decade were framed with modest wall cavities and thin insulation by present standards, so re-cladding is a reasonable moment to gain some warmth through the wall. A ranch or split-level of that age can also be wearing an older vinyl or aluminum skin that has gone chalky and stiff.",
+  "Vinyl grows and shrinks with temperature; a panel can change length by about a quarter inch between a January night and a July afternoon. Panels nailed tight cannot slide, so they bow in August and crack in February. We leave each nail head slightly proud in the center of its slot and leave room at every J-channel and corner post so the panel floats."
+ ],
+ "materialHeading": "Standard panel or foam-backed panel",
+ "material": [
+  "Insulated vinyl carries a contoured foam backer glued to the panel. On a mid-century Peabody wall the backer earns its keep twice: it warms a wall that has little insulation, and it stiffens the panel so long runs lie straighter and shrug off a thrown stone. On houses from the 1980s or 2000s, which make up a quarter of the stock, the walls already hold more insulation and a heavier-gauge standard panel is often the sensible spend. At the estimate, ask to hold a sample of each, ask what gauge is quoted, and ask whether the price covers soffit, fascia cover and window trim or only the flat wall."
+ ],
+ "permitHeading": "Filing in Peabody",
+ "permit": "Re-siding a house in Peabody needs a building permit, and the city accepts applications only through its online OpenGov portal; the Building Department at City Hall, 24 Lowell Street, takes no walk-ins. We file as the contractor, with our registration, HIC #204634, on the application.",
+ "nearbyHeading": "A split-level we re-clad in vinyl",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have not photographed a Peabody job yet. The closest vinyl project from the same era is in Natick, 27 miles southwest: a split-level stripped to the sheathing and re-clad in grey vinyl above its original brick base, with white trim and black shutters."
+ },
+ "faqs": [
+  {
+   "q": "Will vinyl stand up to the wind this close to the coast?",
+   "a": "It holds when it goes up to the maker's high-wind instructions: full lock on every course, nails at the published spacing, a fastened starter strip. Ask which wind rating the quoted panel carries and compare it with the code figure for Peabody."
+  },
+  {
+   "q": "What happens around my outside lights and the dryer vent?",
+   "a": "Each one gets a mounting block sized for it, so the fixture sits flat and the panel can still move behind the trim ring. Cutting a hole through the panel and screwing the fixture down pins it, and pinned vinyl cracks."
+  },
+  {
+   "q": "How can I tell if my current vinyl is finished?",
+   "a": "Press a thumbnail into a panel on the north side on a cold morning. Old vinyl goes brittle, and if it chips under that pressure, patching will not keep up with it."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed. Table 301.2(2); City of Peabody Building Inspectors page (peabody-ma.gov, read 2026-12-23); our project records."
+}

@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "danvers",
+ "meta": "Siding replacement in Danvers, MA: every layer stripped to the sheathing on 1950s and 1960s homes, hidden repairs priced at an agreed rate, new wrap.",
+ "answer": "For a Danvers re-side, Maia Construction takes the house back to its sheathing, mends whatever decay that reveals at unit prices written into the scope, and installs the new cladding over fresh housewrap with every window and door flashed. You get photos of the damage first, and the estimate costs nothing.",
+ "housesHeading": "What comes off a mid-century wall",
+ "houses": [
+  "Per the Census, 69% of the housing in Danvers predates 1980, and 34% went up in the 1950s and 1960s. On houses of that age, a first coat of wood or mineral shingle frequently sits under a second coat of aluminum or vinyl. Expect to pull both before reaching the boards. Leaving any of it in place means trapping old problems and giving the new cladding a crooked bed.",
+  "Mineral shingle made with asbestos changes the order of work. MassDEP rules in 310 CMR 7.15 control its removal and disposal, so the scope names the method before the crew touches that elevation. Ask at the estimate whether the bottom layer has been identified, so nobody discovers it with a pry bar.",
+  "Bare framing gets inspected at the spots that fail: boards below windows, the mudsill, and the rim joist behind a deck. Anything soft is pictured, walked through with you, and swapped at the price per piece already in writing. The wall is then wrapped with seams taped, openings are flashed, and a diverter is fitted wherever a porch or garage roof runs into siding."
+ ],
+ "materialHeading": "What goes back on the wall",
+ "material": [
+  "Once the wall is prepared, any of four claddings will go on it: vinyl, fiber cement, clapboard or cedar shingle; the choice comes down to upkeep, the style of the house and the trim you want. On a 1960s ranch or split-level, vinyl or fiber-cement lap suit the plain walls; on an older house, the trim decides whether wood clapboard or shingles are worth it. Ask for one scope that names the material, the wrap, the flashing and the rate for each type of hidden repair."
+ ],
+ "permitHeading": "Permit and the written contract",
+ "permit": "Inspectional Services at Danvers Town Hall issues the permit a whole-house re-side requires, and we apply on the owner's behalf under written authorization. Chapter 142A requires a signed agreement naming start and finish dates, the payment stages and our HIC number, and it limits what can be collected upfront to one-third, or the price of special-order stock if greater.",
+ "nearbyHeading": "A split-level taken to the sheathing",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our nearest photographed tear-off is in Natick, 30 miles southwest: a split-level stripped to the sheathing and re-clad in grey vinyl above its original brick base."
+ },
+ "faqs": [
+  {
+   "q": "How do I know my siding needs replacing instead of repair?",
+   "a": "Vinyl that cracks under a thumbnail, aluminum that chalks and dents, painted wood that will not hold paint, or asbestos-cement that is cracking: each means the siding has reached the end of its life."
+  },
+  {
+   "q": "Will you find rot?",
+   "a": "On a house this age, some is possible around windows and at the sill. The agreed rate means you know what each piece costs before anything is found."
+  },
+  {
+   "q": "Should the windows be replaced at the same time?",
+   "a": "It is not required, but it is the easiest moment, because the openings are bare and can be flashed into the new wrap. Windows that stay are flashed and trimmed as they are."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; M.G.L. c. 142A; Town of Danvers Inspectional Services (danversma.gov, read 2026-12-23 via search summary); our project records.",
+ "derived": {
+  "34": "15+19"
+ }
+}

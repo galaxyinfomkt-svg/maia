@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "malden",
+ "meta": "Fiber-cement siding on Malden, MA houses: checking old walls for plane, clearances at porch roofs and grade, joint flashing, factory or field paint.",
+ "answer": "Maia Construction installs fiber-cement lap siding, including James Hardie's HardiePlank, on Malden homes. The board shows every dip in an old wall, so we check the wall for plane before quoting, then flash each butt joint and hold the boards off roofs and grade. The estimate is in writing and free.",
+ "housesHeading": "What an old Malden wall asks of a rigid board",
+ "houses": [
+  "The Census dates 45% of Malden's homes to before 1940. Walls of that age are usually sheathed in boards rather than plywood, and decades of settling leave them uneven: a stud bowed outward here, a corner leaning there. Vinyl forgives some of that. Fiber cement forgives none. It is stiff, and in low winter sun each hollow under a course throws a shadow along the full length of the wall.",
+  "So the first visit includes a long straightedge and a level. Where the wall is out by more than the board can bridge, the remedy is furring or shimming behind the siding, or new sheathing where the old boards are damaged, and that work is written into the scope at the start instead of being discovered on the staging. When the old cladding is coming off anyway, this is the cheapest moment to make the wall true.",
+  "Fiber cement is far heavier than vinyl, and on Malden's two- and three-story frames every board travels up the staging by hand. Boards are fastened into framing at the manufacturer's spacing, blind-nailed under the next course where the profile allows, and cut with dust collection on a saw set well away from open windows, because cutting releases silica dust. Where a porch roof, deck ledger or walkway meets the wall, the bottom edge is held clear so the board never sits in water."
+ ],
+ "materialHeading": "Factory finish or field paint",
+ "material": [
+  "The board comes primed for painting on site or with a baked factory finish such as ColorPlus. Factory color skips a painting season and weathers evenly; primed board lets you choose any color and repaint it the way you would wood. Behind every butt joint goes a flashing strip, and each cut end is sealed before it is hung, since a raw cut takes on water. The manufacturer's warranty depends on following its written installation instructions, so those instructions are part of our scope. With a median home value of $633,500 in Malden, the Census figure, a cladding that reads like painted clapboard and does not rot is often worth pricing next to vinyl."
+ ],
+ "permitHeading": "Permit and the papers to keep",
+ "permit": "New cladding in Malden needs a building permit, applied for online through the city's permit portal and inspected by Inspectional Services at City Hall. We file it as the contractor. Keep the manufacturer's instructions with the permit card and the contract: state law requires a written contract for any job over $1,000, carrying our HIC number, start and completion dates and the payment schedule.",
+ "nearbyHeading": "A fiber-cement job in our gallery",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The closest fiber-cement work we have photographed is 25 miles west in Marlborough: HardiePlank on a new carriage house. That was new framing, flat from the start. On an older Malden wall, expect the plane check and any furring described above to be part of the job."
+ },
+ "faqs": [
+  {"q": "Does fiber cement make sense when the next house is a few feet away?", "a": "It is one reason people choose it: the board does not burn. It still needs the same flashing and clearances as anywhere else, because a board that cannot catch fire can still let water reach the sheathing behind it."},
+  {"q": "Can fiber cement go over our existing siding?", "a": "We advise against it. A stiff board laid over an older layer copies every bump in that layer, and its nails need solid framing behind them. Stripping first also lets the sheathing be inspected and repaired."},
+  {"q": "How often will it need painting?", "a": "Primed board takes its finish coats soon after installation and is then repainted like good exterior paint on wood. Factory finishes are made to go longer before the first repaint; the maker's literature for the product chosen gives its own figures."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25077); James Hardie installation instructions; M.G.L. c. 142A; City of Malden permit FAQ (read via search summary 2026-12-23); our project records."
+}

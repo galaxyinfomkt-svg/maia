@@ -396,5 +396,11 @@
   "25040",
   "301.2",
   "1215200"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Winchester Building Department, Winchester Town Hall (Municipal Building), 71 Mount Vernon Street. All permit applications are filed online through the town's ViewPoint Cloud (OpenGov) portal, winchesterma.viewpointcloud.com.",
+  "source": "https://www.winchester.us/899/Online-Building-Permits",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (winchester.us/899/Online-Building-Permits and winchester.us/146/Building-Department); direct fetch returned connection refused."
+ }
 }

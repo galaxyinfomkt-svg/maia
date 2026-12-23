@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "wakefield",
+ "meta": "Cedar shingle siding in Wakefield, MA: hand-coursed walls, woven-in repairs, stainless nails and a drying gap. Photographed job 2 miles off in Reading.",
+ "answer": "Maia Construction lays cedar shingle walls by hand on Wakefield houses, in red or white cedar, and patches tired walls by working fresh shingles in among the old ones. Our nearest photographed shingle job is 2 miles away in Reading, and the estimate is free and in writing.",
+ "housesHeading": "Shingle walls in Wakefield",
+ "houses": [
+  "Cedar is woven into the town's building history. The Historical Commission lists 50 Queen Anne and 30 Craftsman buildings in Wakefield, two styles that often dressed gables, bays and whole upper stories in cedar, sometimes with fish-scale or diamond butts. When one of those walls is repaired, the coursing, exposure and butt shape are copied so the patch reads as part of the original pattern rather than a later fix.",
+  "How fast a wall dries sets its lifespan. NOAA records put Wakefield's yearly rain and snowmelt at about 49 inches, and cedar kept damp from behind cups, cracks and turns green. We hang new work over a vapor-open wrap or a ventilated drainage mat, start the bottom row well above the planting beds, and drive two corrosion-resistant nails, stainless or hot-dipped, into each piece.",
+  "Coursing is hand work from the first row. Joints are offset at least an inch and a half from the course below, and the exposure is adjusted slightly so courses land evenly at window heads and sills. On a gambrel or a Cape with dormers, shingles wrap the dormer cheeks, where step flashing and shingle must overlap without a gap."
+ ],
+ "materialHeading": "Red cedar, white cedar, natural or pre-finished",
+ "material": [
+  "Western red cedar gives a warm, even wall that weathers from honey to grey; eastern white cedar turns the silver-grey seen on old New England houses. Pre-finished shingles, stained or primed on all sides at the mill, reduce site painting and even out the color. New natural cedar stays lighter than weathered neighbors for a season or two, so a repair on a south wall will stand out at first and blend as it ages."
+ ],
+ "permitHeading": "Permits for a shingle wall",
+ "permit": "A full reshingle in Wakefield needs a building permit, applied for online through ViewPoint Cloud with Inspectional Services & Zoning at 1 Lafayette Street, and we take care of that filing. Weaving a handful of shingles into a sound wall can count as ordinary repair, which is the inspector's call.",
+ "nearbyHeading": "Shingles hand-coursed in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Two miles northwest, in Reading, our crew shingled a gambrel addition course by course in western red cedar, then boxed it with fresh white corner boards and trim."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace only the shingles that split?",
+   "a": "Yes. We split out the damaged pieces, cut the hidden nails with a ripper slid up under the course, and tuck replacements into the gap. They will look paler than the rest until the weather evens them out."
+  },
+  {
+   "q": "Should the new cedar be stained?",
+   "a": "It is a choice, not a requirement. Bare cedar needs only drainage and airflow behind it; a stain or primer evens the tone but has to be renewed on a cycle, so decide at the start and stick with it."
+  },
+  {
+   "q": "What leaves dark runs down a cedar wall?",
+   "a": "Most often the fasteners. Bare steel reacts with the tannins in cedar and bleeds a stain below each nail head; stainless steel or galvanized nails avoid it."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); NOAA RCC-ACIS 1991-2020; Town of Wakefield Inspectional Services & Zoning (read 2026-12-23 via search summary); our project records."
+}

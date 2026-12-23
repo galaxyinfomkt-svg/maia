@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "woburn",
+ "meta": "Cedar shingle siding in Woburn, MA: Queen Anne and Craftsman shingle walls renewed or patched, hand-coursed with stainless nails over a drying gap.",
+ "answer": "Maia Construction lays and repairs cedar shingle siding in Woburn, coursing red or white cedar by hand with two corrosion-resistant nails per shingle over an underlayment that lets the wall dry. We can renew a whole wall or weave replacement shingles into an old one. The estimate is written and costs nothing.",
+ "housesHeading": "Shingle walls on Woburn's Victorian and Craftsman houses",
+ "houses": [
+  "Among the styles the Massachusetts Historical Commission records in Woburn are Queen Anne with 90 entries, Victorian Eclectic with 49 and Craftsman with 34. Houses like those often carry shingles somewhere: a fully shingled upper story, a gable filled with fancy-cut shapes, or porch walls in shingle over a clapboard first floor. Repairing that work means matching more than the cedar: the pattern, the course height and the way the shingles wrap the corners.",
+  "Woburn averages about 49 inches of precipitation a year in the NOAA normals. A shingle wall sheds nearly all of it, but water always finds the back of the shingles at the joints, and the wall stays healthy only if that hidden face can dry. We install over a rainscreen mat or a breathable underlayment, never hard against a surface that traps moisture, so the wood dries instead of cupping or splitting.",
+  "Each joint is offset by an inch and a half or more from the joint in the course below. Each shingle gets two stainless or hot-dipped galvanized nails, set where the next course covers them; plain steel reacts with cedar and bleeds black streaks down the wall. The first course stays above the soil, and where a shingled wall meets a roof, step flashing goes behind the shingles."
+ ],
+ "materialHeading": "Weaving in or starting over",
+ "material": [
+  "When a wall is mostly sound, we pull the split, cupped or rotted shingles and weave new ones in, staggering joints with their neighbors. New cedar is pale honey at first and drifts toward the gray of the old wall over a season or two, unless it is pre-finished. When the old shingles are thin and brittle across the wall, or the sheathing behind them is wet, starting over gives a better result. Fancy-cut shapes such as fish-scale and diamond can be bought or cut to a sample, and we match the original exposure. Ask whether the quote covers red or white cedar, natural or pre-stained, and which underlayment."
+ ],
+ "permitHeading": "When shingle work needs a permit",
+ "permit": "Weaving in a few shingles can count as a small ordinary repair, which may not need a permit; re-shingling a full wall should be expected to need one. Woburn Inspectional Services, at City Hall on Common Street, makes that decision, and we file through the CitizenServe portal when a permit is required. Contracts above $1,000 are written, with dates, a payment schedule and our HIC registration.",
+ "nearbyHeading": "Shingles four miles northeast",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our nearest photographed shingle job is in Reading, four miles northeast of Woburn: western red cedar coursed by hand on a gambrel-roofed addition, with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can you copy the fish-scale shingles in my gable?",
+   "a": "Yes. We measure the shape and exposure, then order matching cut shingles or cut them to the pattern."
+  },
+  {
+   "q": "Should I stain new shingles or leave them natural?",
+   "a": "Natural cedar weathers to gray on its own. Stain or a factory finish slows the change and helps new shingles blend sooner. Either way the backs need room to dry."
+  },
+  {
+   "q": "Why are my shingles cupping?",
+   "a": "Cupping usually means the back stays wetter than the face, from a wall that cannot dry or shingles nailed too tight. Sometimes the shingles were simply too thin."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS, PRISM 1991-2020 normals; M.G.L. c. 142A; City of Woburn Inspectional Services (woburnma.gov, applications and documents, read 2026-12-23); our project records."
+}

@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "milton",
+ "meta": "Siding replacement in Milton, MA: full tear-off on 1940s and 1950s houses, counting hidden layers, sheathing repair at a set rate, lead and asbestos.",
+ "answer": "Replacing siding on a Milton house means stripping every layer to the sheathing, repairing the wall, and rebuilding the weather barrier before any new cladding goes up. Maia Construction puts the tear-off, the hidden-damage rate and the new siding into one written scope, and the estimate is free.",
+ "housesHeading": "Mid-century walls and what hides under them",
+ "houses": [
+  "According to the Census, the typical Milton home was built in 1945, 69% of homes predate 1960, and 81% predate 1980. The 1940s and 1950s alone account for 23% of the housing stock. The inventory also records 371 Postwar Traditional buildings in town. Houses from that period often received a second cladding in the 1960s, 1970s or 1980s, and the original was frequently left in place underneath.",
+  "That is why a tear-off on these houses is priced after looking, not before. We pull a test section at a corner or the bottom course and count what is there: vinyl over wood, aluminum over cedar, or asbestos-cement shingles that were themselves applied over clapboard. Two or three layers change the disposal, the labor and what you might find on the sheathing.",
+  "Once the wall is bare, it tells its own story. Soft sheathing under windows, a stained sill plate where splashback never dried, and a band joist darkened behind an old deck ledger are the usual findings. Each repair is photographed before it is covered, and priced at the rate already written into your contract, so nothing appears on the bill that you have not seen."
+ ],
+ "materialHeading": "Starting over on a bare wall",
+ "material": [
+  "With the old siding gone, the choice of new cladding is open: vinyl, fiber cement, cedar shingle or primed clapboard all start from the same prepared wall. That preparation is drainable housewrap with taped seams, pan flashing under each window and door, and head flashing above. Covering over existing siding is quicker and some bids propose it. We rarely recommend it, because it locks in moisture and leaves window and door casings recessed behind a thicker wall."
+ ],
+ "permitHeading": "Lead, asbestos and filing in Milton",
+ "permit": "On homes dating from before 1978, stripping painted siding falls under the EPA renovation rule for lead, and you should get each bidder's containment plan in writing. Asbestos-cement shingles uncovered under a later layer are regulated by MassDEP for removal and disposal. The re-side is filed with Milton Inspectional Services through the town's online permit portal, by us as the contractor.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "The nearest full replacement in our gallery is a split-level in Natick, 14 miles west of Milton. All the old siding came off down to the walls, and the house went back in grey vinyl above its original brick base, with black shutters."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if there is asbestos under my siding?",
+   "a": "Asbestos-cement shingles are common under later siding on mid-century houses, but only a lab test confirms what yours are. Removal and disposal follow MassDEP rules."
+  },
+  {
+   "q": "Can I replace one side now and the rest later?",
+   "a": "It can be done, but the second phase rarely matches the first in color, and the line where old meets new tends to show at the corners."
+  },
+  {
+   "q": "Will the house be open to weather during the work?",
+   "a": "No. We strip only what can be wrapped and closed the same day, so the sheathing is never left exposed overnight."
+  }
+ ],
+ "derived": {
+  "23": "9+14"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25035); Massachusetts Historical Commission inventory (MACRIS); EPA RRP rule; 310 CMR 7.15; Town of Milton Inspectional Services; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "quincy",
+ "meta": "Exterior trim in Quincy, MA: fascia and soffit behind ice dams, corner boards, sills and porch trim on early-1900s houses, in cellular PVC or wood.",
+ "answer": "Maia Construction rebuilds exterior trim on Quincy houses: fascia, soffits, corner boards, window and door casings, sills and porch details. We use cellular PVC where water sits and wood where the design needs it, and the estimate is written and free.",
+ "housesHeading": "Where Quincy's trim lets water in",
+ "houses": [
+  "The state inventory dates 826 Quincy buildings to the first half of the twentieth century, the era of deep eaves, porches stacked on every level and broad trim boards. That trim is where exterior water damage usually starts. Fascia behind a gutter, the foot of a corner board and the top of a porch column all stay damp after rain, and painted pine in those spots softens from the inside out.",
+  "Snow adds to it. The code assigns Quincy a ground snow load of 40 psf. Snow that melts on the roof from attic heat refreezes at the eave into an ice dam, and the meltwater behind it is pushed under shingles and into the soffit and fascia. Replacing rotted fascia is only half the job: soffit venting is matched to the attic so the roof deck stays cold enough to slow the melting.",
+  "Window and door sills need a pitch away from the house. A sill that has settled flat holds water against the wall, and the casing beneath it rots next. Rebuilt sills are pitched to shed water, and corner boards are cut to clear the surface below so they cannot wick."
+ ],
+ "materialHeading": "Picking trim stock",
+ "material": [
+  "Cellular PVC cannot rot, so it goes where moisture lingers: fascia, rake boards, sills, the bottom of corner boards, porch skirts and column bases. It expands in heat, so long boards are fastened and joined with that movement in mind, and darker paint colours need a product rated for them. Wood, primed on every face, stays in use for detailed mouldings and where the original character depends on it. Profiles no longer made can be cut on site or built up from stock pieces. Ask whether rotted trim will be removed and replaced or just covered, since aluminium wrap only hides rot."
+ ],
+ "permitHeading": "Trim work and the permit office",
+ "permit": "Trim repair alone is often a minor job, while rebuilding a porch or a large part of the building envelope can call for a permit from Inspectional Services; we check and file online when it is required. On early-1900s houses the old paint can contain lead, so ask in writing how scraping and removal debris will be contained.",
+ "nearbyHeading": "Trim work in our photo gallery",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The curved PVC trim we cut on site to fit a Palladian arch on a Woburn ranch, 17 miles northwest, is the trim work in our photo gallery, shown alongside that house's new siding and windows."
+ },
+ "faqs": [
+  {
+   "q": "What is the board under my gutter that keeps rotting?",
+   "a": "That is the fascia. Water from a clogged gutter or an ice dam soaks it from behind; replacing it in cellular PVC and correcting the gutter breaks the cycle."
+  },
+  {
+   "q": "Can porch columns be repaired rather than replaced?",
+   "a": "Often the rot is only at the base. The bottom section is cut out and replaced with a rot-proof base while the column is supported."
+  },
+  {
+   "q": "Will new soffit vents stop ice dams?",
+   "a": "They help by keeping the roof cold, working alongside attic insulation and air sealing. Venting matched to the attic is part of every soffit job we do."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; 780 CMR 10th ed. Table 301.2(2); City of Quincy Inspectional Services Department (quincyma.gov, read 2026-12-23 via search summary); our project records."
+}

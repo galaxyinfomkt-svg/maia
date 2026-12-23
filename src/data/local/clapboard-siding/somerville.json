@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "somerville",
+ "meta": "Clapboard siding in Somerville, MA: Italianate and Greek Revival walls re-clad in primed wood, fiber-cement lap or vinyl, laid to the original exposure.",
+ "answer": "Maia Construction re-clads and repairs clapboard on Somerville houses in primed wood, fiber-cement lap or vinyl clapboard. Courses are laid to the original exposure and lined up with window heads, and rotted corner boards and casings are fixed before the boards go back. The estimate is free and written.",
+ "housesHeading": "A nineteenth-century city of clapboard",
+ "houses": [
+  "Somerville's historic housing is overwhelmingly from one century. Of the 1,152 buildings in the state inventory for the city, 805 are dated to the 1800s and only 8 before 1800; the oldest recorded date is 1704. The Italianate style alone accounts for 150 inventoried buildings, and Greek Revival for 64, and both were built as clapboard houses with narrow courses framed by wide trim.",
+  "The exposure is the signature of the wall. Older clapboard was often laid with a narrow reveal, sometimes varying slightly from floor to floor, and new boards at a different exposure stand out the moment the paint dries. We measure each elevation, set a story pole from the sill to the frieze, and space the courses so a full board meets each window head.",
+  "Behind clapboard on a house this old there may be no sheathing paper at all, or brittle paper over board sheathing. Where boards come off, a drainable wrap goes on, and flashing is set over each window head and at the water table, the board at the base of the wall that throws water away from the foundation."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in a clapboard profile",
+ "material": [
+  "Primed wood, pine or cedar, back-primed on all sides before nailing, behaves and looks like the original and is the material most likely to satisfy a historic district. Fiber-cement lap does not rot and holds paint longer, though it is heavier and has a flatter edge. Vinyl clapboard needs no paint but reads as plastic up close, which matters on a front elevation. Whatever the board, corner boards and casings are repaired first; aluminum wrap over old trim can hide rot, so we take it off rather than wrap again."
+ ],
+ "permitHeading": "Permits and commission review",
+ "permit": "Clapboard replacement is building work in Somerville: the Building Division of Inspectional Services, 1 Franey Rd, takes the application online through CitizenServe, and we file it. In a local historic district such as Columbus Avenue - Warren Avenue or Dane Street, replacing wood clapboard with another material on a wall visible from the street needs a certificate from the district commission. A National Register listing alone does not limit what an owner does.",
+ "nearbyHeading": "Clapboard-style work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our Woburn project, 7 miles northwest, shows clapboard-profile vinyl laid around replacement windows and a curved PVC casing for a Palladian arch. It is a modern ranch, not an Italianate house, but it shows the course layout around shaped openings."
+ },
+ "faqs": [
+  {
+   "q": "Can just the rotten boards be replaced?",
+   "a": "Yes. Damaged boards are cut out between studs and new ones of the same profile are woven in, primed and painted."
+  },
+  {
+   "q": "Should new wood clapboard be pre-primed?",
+   "a": "Yes, on all faces and cut ends. Back-priming keeps the board from cupping and helps paint last."
+  },
+  {
+   "q": "Will fiber-cement clapboard pass a historic commission?",
+   "a": "Sometimes, but it is the commission's call, not ours. We bring samples and drawings to the application rather than guess."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; somervillema.gov ISD Building Division (checked 2026-12-23); our project records."
+}

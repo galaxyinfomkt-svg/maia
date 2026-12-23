@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "randolph",
+ "meta": "Siding replacement in Randolph, MA: tear-off on 1950s to 1970s houses, hidden layers and asbestos-cement, sheathing repair at an agreed rate.",
+ "answer": "Replacing siding on a Randolph house starts with taking every old layer down to the sheathing, repairing the wall and installing a new weather barrier. Maia Construction writes the tear-off, the rate for hidden damage and the new cladding into one scope, and the estimate is free.",
+ "housesHeading": "Three decades that built Randolph",
+ "houses": [
+  "The Census dates 17% of Randolph's homes to the 1950s, 19% to the 1960s and 13% to the 1970s, so nearly half the town went up in those thirty years, and 70% of all homes predate 1980. Houses from that era were often first clad in wood clapboard, cedar shingle or asbestos-cement shingle, and many were re-sided in aluminum or vinyl later on, frequently right over the original.",
+  "That makes layers the first question on a replacement. Before we price, we open a small section at a corner or along the bottom course and look at the edge of each cladding. One layer, two layers, or asbestos-cement under vinyl each mean different labor, disposal and handling.",
+  "With the wall stripped, the sheathing and framing are inspected directly. Typical problems are soft sheathing below windows that were never flashed, a sill plate darkened by splashback, and a band joist rotted where a deck ledger was bolted on without flashing. We photograph each one, repair it at the rate stated in your contract, and close it in only after you have seen it."
+ ],
+ "materialHeading": "A clean wall, any cladding",
+ "material": [
+  "A full tear-off frees you to choose any cladding: vinyl, fiber cement, cedar shingle or clapboard in wood or composite. Each begins on the same prepared wall, with drainable housewrap taped at the seams, a pan under every window and door, and head flashing above. Siding laid over the old layer saves the tear-off but hides whatever is wrong underneath, adds thickness that leaves casings sunk, and is rarely what we recommend."
+ ],
+ "permitHeading": "Lead, asbestos and Randolph's permit",
+ "permit": "Where paint dating from before 1978 is disturbed, the EPA lead renovation rule applies, so ask every bidder for their dust containment and cleanup in writing. Asbestos-cement shingle found beneath a later layer is regulated by MassDEP for removal and disposal. The re-side is filed with Randolph's Inspectional Services, whose staff review the plans and inspect by appointment.",
+ "nearbyHeading": "A full replacement we photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Our nearest documented tear-off in Massachusetts is a Cape in Framingham, 21 miles northwest of Randolph, which lost all of its old siding and was re-clad in navy-blue vinyl."
+ },
+ "faqs": [
+  {
+   "q": "Why does the price depend on how many layers there are?",
+   "a": "Each layer adds removal time and disposal weight, and asbestos-cement adds regulated handling. Counting layers first keeps the estimate honest."
+  },
+  {
+   "q": "What if you find rot that was not in the estimate?",
+   "a": "You see the photographs before anything is closed, and the repair is charged at the rate already written into the contract. Nothing extra is done without your signature."
+  },
+  {
+   "q": "Is new housewrap really needed if the old paper looks fine?",
+   "a": "Old building paper is usually torn during the tear-off and was never taped. A new drainable wrap with flashed openings is what keeps the new siding's wall dry."
+  }
+ ],
+ "derived": {
+  "49": "17+19+13"
+ },
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule; 310 CMR 7.15; Town of Randolph Inspectional Services; our project records."
+}

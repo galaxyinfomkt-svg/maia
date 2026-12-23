@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "weymouth",
+ "meta": "Vinyl siding in Weymouth, MA, 2 miles from the coast: panels rated for a 122 mph design wind, insulated backer on 1960s and 1970s walls.",
+ "answer": "In Weymouth, Maia Construction hangs insulated and standard vinyl siding with a free-floating fastening pattern, over taped drainable wrap and flashed openings. Trim, soffit and fascia are part of the same written scope, and the estimate is free.",
+ "housesHeading": "Coastal wind and a mid-century housing stock",
+ "houses": [
+  "Weymouth's town centre lies about 2 miles from salt water, and 780 CMR, the state building code, gives the town a design wind speed of 122 mph. Gusts coming in off the water load the windward walls and pry at the panel locks along rakes and corners. So the first thing we check on a vinyl line for this town is its tested wind rating, and the second is the fastener schedule that rating depends on: nail type, spacing, and penetration into solid framing.",
+  "A coastal wall also sees rain driven sideways, which finds every unflashed seam. Behind the vinyl, the drainable wrap is lapped shingle-fashion and taped; each window and door gets head flashing tucked under the wrap above it; and wherever a lower roof meets a sidewall, a kick-out diverter steers water into the gutter instead of down the wall. Vinyl is a rain screen, not a seal, and it is the layer behind it that keeps the house dry.",
+  "The Census puts the typical Weymouth home at 1964, with 12% of houses from the 1960s and 13% from the 1970s. Ranches, raised ranches and garrisons of those decades can still carry their first siding, often thin vinyl or aluminum that has chalked and gone brittle. Their walls tend to be plywood on studs, flat enough for vinyl without much furring, but with modest insulation by current standards."
+ ],
+ "materialHeading": "Foam-backed or standard vinyl",
+ "material": [
+  "For a 1960s or 1970s Weymouth wall, the insulated panel is often the sensible pick. The contoured foam behind each course adds a continuous thermal layer over the studs, makes the panel stiffer against wind pressure, and dampens the hollow sound a thin panel makes in a gust. Standard vinyl in a thicker gauge suits a detached garage or a wall sheltered from the bay. Whichever line you choose, panels hang loose in their slots so they can move with the seasons; vinyl nailed tight buckles."
+ ],
+ "permitHeading": "The siding permit",
+ "permit": "Weymouth's Building Permit Information page names siding among the projects that need a building permit. Applications go to the Department of Municipal Licenses and Inspections (Building) at 75 Middle Street in East Weymouth, and we prepare and submit ours as the contractor, with our state HIC registration on the form.",
+ "nearbyHeading": "A vinyl re-side we photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have not photographed a Weymouth job for the site yet. The nearest vinyl example in our gallery is in Framingham, 25 miles west: a Cape re-clad end to end in navy-blue vinyl."
+ },
+ "faqs": [
+  {
+   "q": "Is vinyl a good choice this close to the ocean?",
+   "a": "It can be. Vinyl does not rot or need paint, and a panel rated for the code wind speed, fastened to the maker's schedule, holds on an exposed wall. The flashing and wrap behind it matter as much as the panel."
+  },
+  {
+   "q": "Can new vinyl go over my old aluminum?",
+   "a": "We take the old cladding off. Going over it hides whatever is behind and leaves the new panels following the dents and waves of the old."
+  },
+  {
+   "q": "Which colors hold up in full sun?",
+   "a": "Lighter shades show fading least. If you want a dark color, ask to see the maker's written fade terms for that exact color before you decide."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); US Census ACS 2020-24 (B25034, B25035); Town of Weymouth Building Permit Information (read 2026-12-23 via search summary); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "cambridge",
+ "meta": "Exterior trim in Cambridge, MA: mansard cornices, Italianate brackets, fascia, soffits and porch parts rebuilt in PVC or wood to the original profile.",
+ "answer": "Maia Construction repairs and rebuilds exterior trim on Cambridge homes, from mansard cornices and brackets to fascia, soffits, corner boards and casings. Rotted wood goes back in cellular PVC where water sits and in wood where the house calls for it, with shaped pieces copied from the originals. Estimates are written and free.",
+ "housesHeading": "Cornices, rows and ice",
+ "houses": [
+  "Period houses in Cambridge are heavy with trim. The state inventory lists 122 Second Empire buildings and 99 Italianate ones in the city, styles built on deep cornices, brackets under the eaves and hooded window heads. On a Second Empire house the mansard meets the wall at a cornice that often carries the gutter as well, and that joint is where the wood goes soft first.",
+  "The inventory also counts 56 row houses. On a row the trim is shared in practice: one cornice runs across several owners, and an overflowing gutter on one unit rots the fascia on the next. A repair goes better when the neighbors know what is being opened and where new work will meet old.",
+  "Winter adds ice. Heat leaking from an attic melts roof snow, the meltwater refreezes at the cold eave, and the dam pushes water under the roofing, behind the fascia and into the soffit. Paint peeling in a line under the gutter, stained soffit boards and icicles that form on the same stretch every year point to it. Trim lasts longer once soffit venting is matched to the attic."
+ ],
+ "materialHeading": "PVC where water sits, wood where it shows",
+ "material": [
+  "At sills, at fascia behind gutters and at the bottom of corner boards, cellular PVC is the practical replacement: it does not rot and takes paint. A carved bracket or molded cornice in a local historic district is copied in wood, or in PVC milled to the same profile if the commission accepts it. Window sills are rebuilt with a pitch that sheds water away from the wall, and the gutter goes back on sound board, sloped to its outlet."
+ ],
+ "permitHeading": "Trim and historic review",
+ "permit": "Trim repair in kind can count as ordinary repair; when it reaches rafters or framing, Cambridge's Inspectional Services Department can say whether a permit applies, and we file it if so. In the local historic districts, among them Old Cambridge, Cambridge Common and Berkeley Street, cornices, brackets and casings seen from the street are exactly what the district commission reviews, so a change from wood to PVC should be approved before pieces are made.",
+ "nearbyHeading": "Trim carpentry we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 36 miles west, we rebuilt the front porch of a Dutch Colonial as part of a re-siding with new trim. It shows porch and trim carpentry on an older house; it does not show a mansard cornice."
+ },
+ "faqs": [
+  {
+   "q": "Can a rotted bracket be copied?",
+   "a": "Yes. We take the profile from the original, or from a sound twin on the same house, and cut the copy in wood or PVC."
+  },
+  {
+   "q": "Why does the paint on my fascia peel so fast?",
+   "a": "Water is getting behind it: an overflowing gutter, a missing drip edge or ice backing up. Paint will not hold on wood that stays wet."
+  },
+  {
+   "q": "Does the gutter come off when fascia is replaced?",
+   "a": "Yes. The gutter is taken down, the fascia replaced, and the gutter rehung on the new board with its pitch checked."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; M.G.L. c. 40C; cambridgema.gov Inspectional Services (checked 2026-12-23); our project records."
+}

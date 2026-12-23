@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "randolph",
+ "meta": "Entry, patio and storm doors in Randolph, MA for houses, townhouses and multi-unit buildings: sill pans, square framing, fiberglass or steel.",
+ "answer": "On Randolph homes, Maia Construction replaces front and back entries, patio sliders and French doors, and storm doors. We rebuild the opening where it needs it, pan-flash the floor under every threshold and anchor the frame into the studs. A door is never left open to the street at night, and our estimate is free and written.",
+ "housesHeading": "Doors across a mixed housing stock",
+ "houses": [
+  "Randolph's housing is varied. Census tables list 8,233 detached houses, 1,272 attached single-family homes such as townhouses, 801 two-family buildings and 2,481 homes in complexes of five units or more, with 71% of homes lived in by their owners. A townhouse or condominium entry often has to match its neighbors in style and color, so the door choice can involve an association as well as the owner.",
+  "In a raised ranch, the front door usually opens onto a split landing and sits under a small overhang or none at all, so it takes the weather directly. Side and rear doors on these houses often step down to a patio or deck, and the threshold there is the first thing to check: when it sits below the outside surface, meltwater and rain find their way beneath it into the floor.",
+  "Doors rarely fail on their own; the opening fails them. A threshold laid straight on the subfloor with no pan lets water into the rim joist. A header that has dropped, or jambs that have shifted, pull the slab out of line until it drags and the seals gap. We put a level and a square on the rough opening first, true it up, then set the new unit and drive long screws through the hinge side into solid framing so it stays hung."
+ ],
+ "materialHeading": "Fiberglass, steel or a patio door",
+ "material": [
+  "A fiberglass door stays straight from winter to summer, resists dents and corrosion, and can be painted or stained with a grain. Steel with a foam core is the economical pick for a sheltered entry or the door from the garage into the house. On the deck side, sliders and hinged French units are both options; Pella sliders appear among our job photos. For a front entry with no roof over it, a storm door shields the main door, and ProVia is one make we have put in."
+ ],
+ "permitHeading": "Door work and the permit",
+ "permit": "Swapping a door for one of the same size is commonly handled as repair. Widening an opening, adding sidelights or cutting a new doorway changes the framing, and that calls for a building permit. Randolph's Inspectional Services reviews those plans and sets inspections by appointment; we file whenever the job requires it.",
+ "nearbyHeading": "Door work in our gallery",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Fifteen miles west in Norfolk, our crew took out an old patio slider and put in a new one, then hung a fiberglass front door flanked by sidelights, insulating each frame and casing it fully."
+ },
+ "faqs": [
+  {
+   "q": "Can a new door be installed in a condominium without the association?",
+   "a": "That depends on the association's rules. Exterior doors are often common elements, so check before ordering."
+  },
+  {
+   "q": "Why does my door let in water at the bottom?",
+   "a": "Usually the threshold has no pan beneath it or sits too low. A new door on the same flawed sill will leak the same way."
+  },
+  {
+   "q": "Fiberglass or steel for a back door?",
+   "a": "Steel works well where the door is sheltered. Where it faces sun and weather, fiberglass holds up better and does not rust."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); Town of Randolph Inspectional Services; Google review, July 2026; our project records."
+}

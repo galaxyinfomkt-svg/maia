@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "somerville",
+ "meta": "Cedar shingle siding in Somerville, MA: Queen Anne gables and towers re-shingled by hand, fancy butts matched, walls left able to dry behind the cedar.",
+ "answer": "Maia Construction re-shingles and repairs cedar walls in Somerville, from plain sidewalls to the fancy-cut gables of Queen Anne houses. Shingles are coursed by hand, fixed with two stainless or galvanized nails each, and given a drying space behind them. Your estimate is written and free.",
+ "housesHeading": "Somerville's shingled Victorians",
+ "houses": [
+  "Queen Anne is the style the state inventory records most often in Somerville, with 168 buildings, and another 58 are listed as Victorian Eclectic. Builders of that period mixed materials on one facade: clapboard on the first floor, cedar shingles above, fish-scale or sawtooth butts in the gable, and shingles wrapped around the curve of a turret. Repairing such a wall means reading the pattern and copying it course for course.",
+  "Rain is the test of a shingle wall. Somerville receives about 49 inches of precipitation in an average year (NOAA, 1991-2020). Cedar sheds water well from the face, but if the back cannot dry, the shingles cup, split along the grain and pull their nails. On new work we use a ventilated mat or a breathable underlayment, and keep the lowest course well up from soil, steps and any porch roof.",
+  "Weathered and new cedar look different at first. A repaired patch is pale against a grey wall and blends after a season or two in the sun. When that wait would bother an owner, pre-stained shingles can be ordered close to the weathered tone."
+ ],
+ "materialHeading": "Species, nails and patterns",
+ "material": [
+  "Western red cedar is stable and resists decay; eastern white cedar is lighter in color and weathers to grey. Either can be bought natural, stained or primed. Nails are stainless steel or hot-dipped galvanized, two to a shingle, placed where the next course covers them, because plain steel rusts and runs. Side joints are staggered by an inch and a half or more from the course below. For a fancy-cut gable we trace an original butt and cut replacements to match it."
+ ],
+ "permitHeading": "Permit and the local districts",
+ "permit": "Somerville's Building Division at 1 Franey Rd lists only painting, tiling and flooring as work that needs no permit, so re-shingling a wall is filed through the city's CitizenServe portal, and we handle the filing. Several Somerville neighborhoods, among them East Somerville and Aldersey - Summit, are local historic districts, where a visible change of siding material needs the commission's approval.",
+ "nearbyHeading": "The shingle job we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Ten miles north, in Reading, we hand-coursed western red cedar onto an addition with a gambrel roof and set new white trim and corner boards around it."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the fish-scale shingles in my gable?",
+   "a": "Yes. Fancy-cut shingles are still made in common patterns, and for an unusual one we cut the butts by hand to match a sample from the wall."
+  },
+  {
+   "q": "My shingles are painted. Can they be stained instead?",
+   "a": "Not without stripping or replacing them. Stain needs bare wood to soak into, so a painted wall is either repainted or re-shingled."
+  },
+  {
+   "q": "How do I know a shingle wall needs replacing, not repair?",
+   "a": "When shingles crumble when pressed, split across large areas, or the nails have rusted through on whole walls, repair stops making sense."
+  }
+ ],
+ "sources": "MACRIS via MassGIS (styles); NOAA RCC-ACIS, PRISM 1991-2020; M.G.L. c. 40C; somervillema.gov ISD Building Division (checked 2026-12-23); our project records."
+}

@@ -387,5 +387,11 @@
   "25040",
   "301.2",
   "496400"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Randolph Inspectional Services (Building Department), Town Hall, 41 South Main Street, second floor. Staff review plans, issue permits and perform inspections; inspections are by appointment.",
+  "source": "https://randolph-ma.gov/166/Building-Department",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (randolph-ma.gov/166 and /360); randolph-ma.gov refused the direct fetch."
+ }
 }

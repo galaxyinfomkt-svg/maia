@@ -391,5 +391,11 @@
   "25040",
   "301.2",
   "671900"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Stoneham Building Department, Town Hall, 35 Central Street, Garden Level. Applications are accepted online through the town's OpenGov portal, stonehamma.portal.opengov.com; inspections are scheduled by phone.",
+  "source": "https://stoneham-ma.gov/542/Building-Permits",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (stoneham-ma.gov/542/Building-Permits and the Building Department directory page); direct fetch returned connection refused."
+ }
 }

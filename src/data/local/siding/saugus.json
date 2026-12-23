@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "saugus",
+ "meta": "Vinyl siding in Saugus, MA, five miles from the coast: wind-rated panels, loose nailing and an insulated backer for older walls. Free written estimate.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding on Saugus houses, over taped drainable housewrap with flashing at every window, door and roof-to-wall joint. Saugus lies five miles from open water and carries a design wind speed of 119 mph in the state code, so panel rating and nail spacing are settled on paper before the order goes in. Estimates are free and come in writing.",
+ "housesHeading": "Salt wind on a detached Saugus house",
+ "houses": [
+  "The Census counts 7,476 detached houses among the 11,402 homes in Saugus, and a detached house shows all four of its walls to the weather. The east and north elevations take the brunt of a nor'easter, and a gable rake stands higher than the roofs around it. Vinyl gives way in wind along its fastening line: a nail hem torn through, a course that never locked into the one below, or a crooked starter strip that leaves the whole wall hanging from a weak first row.",
+  "780 CMR gives Saugus a design wind speed of 119 mph. Every vinyl line publishes a wind-load rating, and that figure is compared with the code before colour is even discussed. The installer then follows the maker's nailing schedule, which often tightens the spacing within a few feet of corners and along the gable, where suction on the wall is strongest.",
+  "Movement is the other half of the job. A panel grows and shrinks with the temperature, enough over a long wall that a nail driven tight turns into a ripple by August. Nails go in the centre of the slot, square to the wall, with a gap under the head about the thickness of a dime, and panel ends stop short of the corner posts so they can slide. Behind them, wrap seams are taped and every window head is flashed over the wrap, so rain that slips past a lap runs down and out."
+ ],
+ "materialHeading": "Choosing a panel for a Saugus wall",
+ "material": [
+  "Close to half of the town's housing, 47%, went up before 1960, when walls were often framed with little or no insulation in the stud bays. On that kind of wall a foam-backed insulated panel earns its keep twice: it adds a layer of warmth outside the sheathing, and its stiffness bridges the waves of an old wall so the courses read straight from the street. On the newer houses of the 1970s and 1980s, which already have batts in the cavities, a heavy-gauge standard panel is usually the sensible spend. Dark colours soak up more heat and move further, so a deep shade on a south wall is checked against the manufacturer's colour limits first."
+ ],
+ "permitHeading": "Saugus Inspectional Services",
+ "permit": "Re-siding in Saugus goes through the Inspectional Services Department at Town Hall on Central Street. The town posts its standard permit application and fee list on its Forms and Fees page and takes payment by check made out to the Town of Saugus. We prepare and file the application as the contractor under HIC #204634.",
+ "nearbyHeading": "A vinyl house in our gallery",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not photographed a Saugus job yet. The Hudson project, 29 miles west, is a gambrel-roof home sided in olive-green vinyl; its photos show how the corners, the window trim and the tall gable end were finished."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl handle the salt air this close to the ocean?",
+   "a": "The vinyl itself does not corrode, so salt worries us less than wind. The fasteners are the weak point, which is why the nails specified for a coastal wall are corrosion-resistant."
+  },
+  {
+   "q": "Does insulated vinyl lower a heating bill?",
+   "a": "It adds some insulation to the wall, and the gain is largest on a house whose stud bays are empty. It does not equal insulation blown into the cavities, so on an uninsulated wall the two are often worth doing together."
+  },
+  {
+   "q": "How should vinyl siding be cleaned?",
+   "a": "Wash it from the top down with a soft brush and a garden hose. Avoid aiming a pressure washer up under the laps; that pushes water behind the panels."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034); 780 CMR 10th ed. Table 301.2(2); Town of Saugus Inspectional Services and Forms and Fees pages (read via search summary 2026-12-23); our project records."
+}

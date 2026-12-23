@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "danvers",
+ "meta": "Window replacement in Danvers, MA: insert or full-frame by sill condition, sill pans and foam, and the 2026 rebate facts for Danvers Electric.",
+ "answer": "Maia Construction replaces windows in Danvers, sizing each opening from several readings and choosing between an insert and a full-frame unit by how sound the sill and frame are. Every window is bedded on a pan flashing and sealed with low-expansion foam. Written estimates are free.",
+ "housesHeading": "The opening before the window",
+ "houses": [
+  "A house from the early 1960s, which is the Danvers median by the Census, can be on its second set of windows already: the original wood sashes long gone, replaced by aluminum or early vinyl. Many of those replacements are insulated units from the 1990s that now fog as their seals give out. Under them, the original sill may be sound or soft, and it is probed before quoting, because a soft sill calls for a full-frame unit down to the rough opening.",
+  "Width and height are each measured at three points, and the unit is sized to the smallest reading so the gap around it is even. A pan goes under every window so water that gets past the frame drains out instead of into the wall, and low-expansion foam seals the gap without bowing the jambs. The crew finishes one opening before it opens the next.",
+  "Glass is picked wall by wall. The Census counts 5,343 Danvers homes heated by gas and 1,633 by electricity, alongside the oil homes. In the electric ones, the glass weighs more heavily on the bill, so a better coating or a third pane on the north and west sides is worth pricing. Bedroom windows are checked for egress so the replacement still lets someone climb out in a fire."
+ ],
+ "materialHeading": "Rebates and Danvers Electric",
+ "material": [
+  "Electricity in Danvers comes from the Danvers Electric Division, a municipal light plant, so Mass Save's electric incentives do not reach these homes; gas customers are with National Grid, a program sponsor. In 2026 the window incentive listed by Mass Save is $75 each, and only where an energy assessment has counted single-pane windows that are then replaced with ENERGY STAR Most Efficient units; confirm current terms on masssave.com. The federal energy credit for home improvements ended with work done by December 31, 2025, and windows set in 2026 cannot claim it."
+ ],
+ "permitHeading": "Permit and energy code",
+ "permit": "Replacement windows call for a building permit in Danvers. Inspectional Services at Town Hall, 1 Sylvan Street, accepts the application online or in person, and we file it with the owner's written authorization. The town is on the base state energy code, not the stretch code.",
+ "nearbyHeading": "Windows and a bay in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window replacement is in Woburn, 13 miles southwest, where a ranch got new windows, a new bay and fresh siding as one project."
+ },
+ "faqs": [
+  {
+   "q": "Are triple-pane windows worth it here?",
+   "a": "On an electric-heated house and on the north or west walls, they are often worth pricing. On a gas-heated house with good air sealing, a double-pane low-e unit usually does the job."
+  },
+  {
+   "q": "Does the trim inside get replaced?",
+   "a": "With an insert, the interior trim stays where it is. With full-frame replacement, the inside casing comes off and new casing goes on."
+  },
+  {
+   "q": "My old windows have ropes and weights. What happens to the pockets?",
+   "a": "Once the weights come out, the hollow pockets beside the frame are packed with insulation so they stop pulling cold air into the room."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Mass. DOER adoption list (2026-11-03); Town of Danvers Inspectional Services (danversma.gov, read 2026-12-23 via search summary); our project records."
+}

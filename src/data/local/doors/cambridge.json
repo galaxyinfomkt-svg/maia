@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "cambridge",
+ "meta": "Entry, patio and storm doors in Cambridge, MA: sill pans, frames fixed to the framing, and rear porch doors on multi-family buildings set to stay square.",
+ "answer": "Maia Construction installs entry, patio and storm doors in Cambridge, setting each one on a sill pan and fastening it through to the framing. On the city's multi-family buildings that can mean front, unit and rear porch doors on several floors. The estimate is written and free.",
+ "housesHeading": "Doors on Cambridge buildings",
+ "houses": [
+  "In Cambridge, 40% of homes are in buildings of two to four units, and 3,549 more are attached single-family houses such as row houses and townhouses, by the Census count. Buildings like that have many doors: a shared front entry, unit doors off the stair hall and back doors onto porches at each floor. The rear doors take the weather and the hardest use, and they often fail first.",
+  "When a door fails, the cause usually sits around it rather than in it. With nothing under the sill to catch water, rain seeps beneath and rots the floor framing. A settled frame pinches the slab in humid months and lets light through in cold ones. A sill set too high or too low collects water or trips people. Porch decks are sometimes raised over the years, so the height is measured against the finished floor outside before a unit is ordered.",
+  "Cambridge is low and flat, about 22 feet above sea level at its center, and on flat ground water does not run away from a doorway by itself. The landing outside should slope away from the sill, and the pan under the threshold turns back out any water that gets past the door."
+ ],
+ "materialHeading": "Fiberglass, steel or a slider",
+ "material": [
+  "Fiberglass keeps its shape, will not dent and will not rust, which makes it the sensible slab for an exposed rear door. Insulated steel suits a covered front entry out of the weather. For a deck or porch there are sliders and hinged French units; on a period entry, a full-view storm door protects the old door from weather. Our own work includes ProVia storm doors and Pella sliders. Frames are anchored to the studs, and the hinge side gets screws long enough to reach solid wood, which keeps the slab hanging true."
+ ],
+ "permitHeading": "Permits and front doors in the districts",
+ "permit": "Door work that alters the opening or its framing goes through the online permit system of Cambridge's Inspectional Services Department, and we handle that filing wherever a permit applies. On the front of a house in a local historic district, a new door, sidelights and casing are visible from the street and can need the district commission's approval first.",
+ "nearbyHeading": "Doors we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our door photos come from Norfolk, 21 miles southwest: a new slider out to the patio and a fiberglass front door flanked by sidelights, both foamed in and cased."
+ },
+ "faqs": [
+  {
+   "q": "Will my doorway be left open overnight?",
+   "a": "No. From our Charlton shop it is 51 road miles to Cambridge, about 71 minutes on I-90 without traffic, so the day is planned so every opening is closed and locked before the crew leaves."
+  },
+  {
+   "q": "Fiberglass or steel for a back porch door?",
+   "a": "Fiberglass, if the door faces the weather. Steel is fine under a deep porch roof but can dent and, once scratched, rust."
+  },
+  {
+   "q": "My door sticks every summer. Does it need replacing?",
+   "a": "Not always. Sticking that comes and goes with the seasons usually means framing out of square or a settled threshold, and sometimes the opening is corrected and the door kept."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034, B25035, B25003); cambridgema.gov Inspectional Services (checked 2026-12-23); our project records."
+}

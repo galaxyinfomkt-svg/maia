@@ -391,5 +391,10 @@
   "25040",
   "301.2",
   "596200"
- ]
+ ],
+ "researched": {
+  "permitOffice": "City of Peabody Building Department (Inspectional Services Department), City Hall, 24 Lowell Street, first floor. Building permit applications are accepted only through the city's OpenGov online permitting portal; no walk-ins.",
+  "source": "https://www.peabody-ma.gov/inspectors.html",
+  "checked": "2026-12-23"
+ }
 }

@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "malden",
+ "meta": "Exterior trim in Malden, MA: fascia and soffit behind ice dams, porch columns and cornices on Colonial Revival houses, stacked porches, PVC or wood.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Malden houses: fascia, soffit, rake boards, corner boards, casings and porch trim. Rotted wood goes back in cellular PVC where water sits and in wood where the house calls for it, with shaped pieces copied from the originals. The written estimate is free.",
+ "housesHeading": "Where Malden trim takes the water",
+ "houses": [
+  "The state building code sets Malden's ground snow load at 40 psf. Snow of that weight sitting on an eave, melted from below by an attic that leaks heat, refreezes over the cold overhang and builds an ice dam. Meltwater backs up behind it, under the roof edge and into the fascia and soffit. Fascia that rots from the top down behind a gutter is the result, and it stays hidden until the gutter pulls away.",
+  "Colonial Revival is the second most recorded style in Malden's state inventory, with 74 buildings, and Classical Revival adds 33 more. Those houses carry the heavy trim: columned porches, boxed cornices with crown and dentil runs, corner pilasters and pediments over the door. Their joints trap water, especially where a porch roof meets a column cap or a cornice return dies into the wall.",
+  "Stacked porches are a case of their own. A two-family or three-decker carries a porch floor, rail and ceiling at each level, and the trim at the floor edges and column bases sits in splash water and drifted snow. We check those first, along with any trim wrapped in aluminium, which can keep a clean face over soft wood for years."
+ ],
+ "materialHeading": "PVC where water sits, wood where it shows",
+ "material": [
+  "Cellular PVC goes where water stays: fascia, the bottoms of corner boards, sills, porch skirts and column bases. It is white through and takes paint well, so on a period house it is painted to match the rest. Shaped pieces such as brackets, crown and dentil courses are copied in PVC or wood from the originals or cut on site. New soffit is vented to suit the attic so warm air leaves at the ridge instead of melting snow at the eave, and every sill is pitched to shed water away from the wall."
+ ],
+ "permitHeading": "When trim work needs a permit",
+ "permit": "Trim replaced in kind is often treated as ordinary repair, while rebuilding a porch, or replacing soffit and fascia together with the siding, is more likely to need a permit. Malden's Inspectional Services decides, and when a permit is required we file it through the city's online portal as the contractor, so the homeowner has nothing to submit.",
+ "nearbyHeading": "Curved trim made on the job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The Woburn ranch in our gallery, 6 miles northwest, has a Palladian window whose curved head trim was made on the job from PVC, because no stock piece fit the arch. The photographs show the finished arch with the new siding around it."
+ },
+ "faqs": [
+  {"q": "Why does our gutter keep pulling away from the house?", "a": "Gutters are screwed through the fascia into the rafter ends. When the fascia rots, the screws lose their grip. Rehanging a gutter on rotted wood buys a season; replacing the fascia, and the end of a rafter if it is soft, fixes it."},
+  {"q": "Can porch columns be repaired instead of replaced?", "a": "Often. Rot usually starts at the base, where the column stands on the porch floor. The bottom can be cut away and a new base fitted with a gap for drainage; a column soft along its length is replaced."},
+  {"q": "Will soffit vents stop ice dams?", "a": "Venting helps keep the roof deck cold, but ice dams also come from heat escaping through the ceiling below. Vents, attic insulation and air sealing work together; we handle the venting at the trim and can point you to an energy assessment for the rest."}
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; City of Malden permit FAQ (read via search summary 2026-12-23); our project records."
+}

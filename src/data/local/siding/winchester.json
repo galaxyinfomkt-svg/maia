@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "winchester",
+ "meta": "Vinyl siding in Winchester, MA: insulated or standard panels hung loose, rated for the town's 119 mph design wind, over taped housewrap.",
+ "answer": "Maia Construction installs insulated and standard vinyl siding on Winchester houses. Each panel is hung so it can slide as it warms and cools, over a drainable housewrap with taped seams and flashed openings. Our own crew does the work, and the estimate is written and free.",
+ "housesHeading": "Wind and movement on a Winchester wall",
+ "houses": [
+  "Winchester lies about 11 miles from the coast, inside the near-coastal band, and Table 301.2(2) of 780 CMR gives the town a design wind speed of 119 mph. For vinyl that number matters more than colour or grain. A panel is held only by its nailing hem and by its lock with the course below, and on a tall gable or an exposed corner a northeast gust tries to lift the lower edge away from the wall. The fix is a panel whose published wind rating meets the code figure, fastened at the spacing its maker requires for that rating, with the starter strip and corner posts set to match.",
+  "Vinyl also changes length with temperature. Between a cold winter night and a hot summer afternoon a long panel can grow or shrink by roughly a quarter of an inch, so fasteners go in the middle of the slots and are left a hair proud, and the ends of each panel stop short inside the J-channel. A wall nailed tight looks fine the day it is finished and shows waves by its first August.",
+  "Behind the panel, the wall itself has to shed water. The town centre sits only about 22 feet above sea level, and much of it is low, built-up ground where wind-driven rain is a normal design condition. We wrap the sheathing in drainable housewrap with taped seams, flash the head and sill of every window and door, and set kick-out flashing wherever a roof edge ends against a wall, which is the spot where hidden rot most often begins on a sided house."
+ ],
+ "materialHeading": "Insulated or standard panel",
+ "material": [
+  "Insulated vinyl has a contoured foam backer glued to the panel. The backer makes the panel stiffer, so a long wall lies flatter and a stray ball or a leaning ladder leaves no dent, and it adds a continuous layer of insulation outside the studs. That warmth pays most on an old wall with little in its cavities, which describes a good share of Winchester's pre-war houses. A heavier-gauge standard panel is the reasonable choice on a newer wall that is already insulated, or on a detached garage. At the estimate, ask which panel line is quoted and what wind rating it carries, whether soffit and fascia are included, and how the new colour will sit next to any trim that stays."
+ ],
+ "permitHeading": "Filing the permit in Winchester",
+ "permit": "Winchester's Building Department is based at Town Hall on Mount Vernon Street, and every permit application goes through the town's online ViewPoint Cloud portal. We file it as the contractor, with our HIC registration on the form, and the inspection dates are set through the same account.",
+ "nearbyHeading": "Vinyl we photographed two miles away",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The closest job in our photo gallery is in Woburn, 2 miles northwest: a ranch re-clad in vinyl, with replacement windows, a new bay window and a curved PVC casing cut on site to follow a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl go on a house inside one of Winchester's National Register districts?",
+   "a": "Yes. A National Register listing does not by itself limit what a private owner does with private money, and the state inventory lists no local historic district in Winchester. On a period street, a narrow clapboard profile and wide trim help the house keep its proportions."
+  },
+  {
+   "q": "How can I tell a careful vinyl job from a rushed one?",
+   "a": "Push a panel sideways near its centre: it should slide slightly. Laps should face away from the main view, corner posts should be plumb, and the flashing above each window should be in place before the J-channel covers it."
+  },
+  {
+   "q": "Does vinyl need any upkeep?",
+   "a": "Very little. A rinse with a garden hose and a soft brush once a year keeps mildew off the north side. Keep grills and mulch beds a little away from the wall, since heat and constant damp both shorten a panel's life."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); National Park Service, National Register FAQ; Town of Winchester Building Department (winchester.us, read 2026-12-23); our project records."
+}

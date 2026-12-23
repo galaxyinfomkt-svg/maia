@@ -415,5 +415,11 @@
   "35715",
   "37756",
   "911300"
- ]
+ ],
+ "researched": {
+  "permitOffice": "City of Somerville Inspectional Services Department (ISD), Building Division, 1 Franey Rd, Somerville, MA 02145. Permits are applied for online through the city's CitizenServe portal (somervillema.gov/citizenserve). The Building Division FAQ says a building permit is required for all interior and exterior work except painting, tiling and flooring, and that licensed contractors must file for properties with three or more units.",
+  "source": "https://www.somervillema.gov/departments/isd/building-division",
+  "checked": "2026-12-23",
+  "note": "Fetched directly from the city's Building Division page. The page does not name siding or windows; they are simply not in its exempt list."
+ }
 }

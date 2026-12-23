@@ -393,5 +393,11 @@
   "25040",
   "301.2",
   "723500"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Wakefield Inspectional Services & Zoning (Building Department), 1 Lafayette Street, Wakefield, MA 01880. Permits for siding, windows, doors, roofing and insulation are applied for online through ViewPoint Cloud; other building permits are filed in person on printed forms.",
+  "source": "https://www.wakefieldma.gov/377/Forms-Applications",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (wakefieldma.gov/377/Forms-Applications, /455/Applications, /273/Inspectional-Services-Zoning); direct fetch returned 403."
+ }
 }

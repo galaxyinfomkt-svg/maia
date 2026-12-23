@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "saugus",
+ "meta": "Window replacement in Saugus, MA: insert or full-frame, flashing for coastal rain, glass chosen by heating fuel, and the 2026 Mass Save terms.",
+ "answer": "Maia Construction replaces windows in Saugus homes, measuring each opening at three points, flashing every unit with a sill pan and finishing it inside and out. Insert or full-frame is decided per opening, by the state of the sill and frame. Estimates are free and written per opening.",
+ "housesHeading": "Openings in Saugus houses",
+ "houses": [
+  "Rain that reaches a window here often comes sideways off the water, so the sill is where windows fail. At the estimate, the sill is probed for rot and the frame checked for square. A sound frame takes an insert replacement, which keeps the interior casings and plaster intact. A soft sill or a racked frame calls for full-frame replacement, so the opening can be rebuilt with a proper sill pan and head flashing lapped into the housewrap.",
+  "Older double-hungs carry their own problem: hollow weight pockets beside each sash, open to the cold once the cords and weights are gone. Those cavities are filled with insulation before the new unit goes in. On double-pane windows installed in the 1990s, a failed seal shows as fog between the panes; once that happens the glass cannot be cleared, and the sash or unit is replaced.",
+  "Each bedroom window is checked for egress, because a smaller clear opening can leave a bedroom short of what the code requires for escape in a fire. Low-expansion foam goes around the frame so it seals without bowing the jambs, and no second opening is started until the first is closed in."
+ ],
+ "materialHeading": "Glass chosen by the heating bill",
+ "material": [
+  "The Census counts 10,958 occupied homes in Saugus: 6,001 heat with utility gas, 2,427 with oil and 2,114 with electricity. Oil and electric resistance heat cost more per unit of warmth than gas, so in those homes a higher-performance glass package pays back sooner, particularly on north and windward walls. Low-e coatings are chosen by elevation, allowing more solar gain through south glass and less on west walls that overheat in summer. Saugus adopted the state's stretch energy code in January 2016, according to the Department of Energy Resources adoption list."
+ ],
+ "permitHeading": "Rebates, the permit and lead paint",
+ "permit": "Saugus gets both electricity and gas from National Grid, a Mass Save sponsor. Mass Save's 2026 listing pays $75 a window in one case only: single-pane units, first counted during a Home Energy Assessment, swapped for ENERGY STAR Most Efficient models. Terms change, so confirm at masssave.com. The federal efficiency credit covered work finished by December 31, 2025, and no later. Inspectional Services issues the building permit that window replacement needs. In a house from before 1978, sashes and trim that are removed should be handled with lead-safe practices; ask in writing how that will be done.",
+ "nearbyHeading": "Replacement windows in our gallery",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window work closest to Saugus is the Woburn ranch, 7 miles west, where replacement windows and a new bay went in along with the siding."
+ },
+ "faqs": [
+  {
+   "q": "Insert or full-frame: which do I need?",
+   "a": "That is decided opening by opening. A dry, square frame takes an insert; rot at the sill or a frame out of square needs full-frame."
+  },
+  {
+   "q": "Will I qualify for the Mass Save window rebate?",
+   "a": "Only if the windows coming out are single-pane, were counted in a Home Energy Assessment, and are replaced with ENERGY STAR Most Efficient units. Double-pane windows do not qualify under the 2026 listing."
+  },
+  {
+   "q": "Can you match the grille pattern of my old windows?",
+   "a": "Grilles between the glass or applied to the sash can reproduce a six-over-six or similar pattern; the options depend on the window line chosen."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); Mass. DOER stretch code adoption list; MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

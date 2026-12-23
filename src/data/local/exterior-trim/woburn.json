@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "woburn",
+ "meta": "Exterior trim in Woburn, MA, including the curved PVC arch we cut on site for a Woburn ranch: fascia, soffit, sills, corner boards and porches.",
+ "answer": "Maia Construction replaces and repairs exterior trim on Woburn homes: fascia, soffit, rake boards, corner boards, casings, sills and porch trim. On a Woburn ranch we cut curved PVC trim on site to fit a Palladian arch, and we profile custom pieces the same way when stock trim will not match. The estimate is in writing and free.",
+ "housesHeading": "Where Woburn trim gives out",
+ "houses": [
+  "Trim fails where water lingers. On a Woburn house that tends to mean the fascia behind a gutter, the soffit under an overflowing eave, the foot of each corner board where snow banks against it, and window sills that hold water instead of shedding it. Those spots rot from the back, so paint can look sound over wood a screwdriver goes straight through.",
+  "Winter adds load. The state code gives Woburn a ground snow load of 50 pounds for each square foot and a flat-roof figure of 30, and NOAA's normals count about 27 days a year that never get above freezing. Snow that lingers melts over a warm attic, refreezes at the eave and forms an ice dam, which pushes meltwater behind the fascia and into the soffit. A low-slope porch roof holds snow longer than a steep main roof, so porch fascia and ceiling boards deserve a close look.",
+  "Curved and decorative pieces are where older houses test a trim carpenter. On the ranch in our photos, a Palladian window needed an arched casing; instead of faking the curve with short straight pieces, we traced it and cut PVC on site to follow it. The same method covers brackets, crown moldings and window hoods on older houses, which we match from stock or cut to a sample."
+ ],
+ "materialHeading": "PVC where water sits, wood where detail matters",
+ "material": [
+  "We reach for cellular PVC at fascia, sills, the bottoms of corner boards and porch skirting: it takes in no water, so it cannot rot. Because it lengthens in summer heat, long runs get glued scarf joints and closely spaced fasteners. Painted wood remains the answer for period details that must be copied exactly or will be painted together with wood siding; each piece is primed on all sides and sills are cut with a pitch to drain. Where soffit is replaced, intake vents are laid out to suit the attic so warm air exits at the ridge. Ask about sub-fascia repair, gutter removal and rehanging, and the vent layout before signing."
+ ],
+ "permitHeading": "Permits, paint and paperwork",
+ "permit": "Trim replaced in kind is often an ordinary repair. Rebuilding a porch, or trim work bundled with new siding, should be expected to require a permit from Woburn Inspectional Services, which we file through CitizenServe. Old trim is often the most heavily painted part of a house, and on a home dating from before 1978, scraping or removing it falls under federal lead-safe rules; ask how the area will be contained. Jobs over $1,000 come with a written contract listing dates, payments and our HIC registration.",
+ "nearbyHeading": "The arch we cut in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed trim job is that Woburn ranch: curved PVC trim made on site for a Palladian arch, installed together with new vinyl siding, replacement windows and a bay window."
+ },
+ "faqs": [
+  {
+   "q": "Can a curved window head be trimmed in PVC?",
+   "a": "Yes. PVC can be cut and shaped to a traced curve on site, as we did over the Palladian window on the Woburn ranch."
+  },
+  {
+   "q": "Why does my porch ceiling stain every spring?",
+   "a": "Usually an ice dam or a clogged gutter at the porch roof edge pushes water behind the fascia. We check the roof edge, drip edge and fascia together."
+  },
+  {
+   "q": "Should I replace all my wood trim with PVC?",
+   "a": "Not always. PVC belongs where water sits; on detailed period trim that stays painted, repaired wood can be the better match."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); NOAA RCC-ACIS, PRISM 1991-2020 normals; EPA RRP rule; M.G.L. c. 142A; City of Woburn Inspectional Services (woburnma.gov, applications and documents, read 2026-12-23); our project records."
+}

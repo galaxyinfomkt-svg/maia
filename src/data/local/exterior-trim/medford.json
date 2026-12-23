@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "medford",
+ "meta": "Exterior trim in Medford, MA: fascia and soffit after ice dams, porch trim on two-family houses, pitched sills and cellular PVC. Free written estimate.",
+ "answer": "Maia Construction repairs and replaces exterior trim in Medford: fascia, soffit, corner boards, casings, sills and porch trim, in cellular PVC where water sits and wood where the house calls for it. Estimates are free and written, with any hidden rot priced at an agreed rate.",
+ "housesHeading": "Snow load, ice dams and the board behind the gutter",
+ "houses": [
+  "The state building code sets Medford's ground snow load at 40 psf and its flat-roof snow load at 30 psf. Snow that sits on a roof melts from attic heat, refreezes at the cold eave and builds an ice dam. Meltwater backs up behind the dam, under the shingles and into the fascia and soffit. Fascia rot on an older house starts behind the gutter, out of sight from the ground, and is often noticed only when the gutter begins to pull away.",
+  "Medford's two-family houses often carry a porch on each floor, and every porch brings its own trim: columns, railings, ceiling boards and skirt boards. The base of a porch column and the ends of a railing sit in standing water after each storm, so those are the first pieces to soften. We replace them in a material that will not wick, and pitch horizontal surfaces so they shed.",
+  "Window sills and corner boards are the other common failures. A sill that was laid flat, or has settled level, holds water against the casing; the new sill is pitched away from the wall. Where a corner board was wrapped in aluminium decades ago, the wood underneath is often soft, and the wrap comes off so the rot can be cut out instead of covered again."
+ ],
+ "materialHeading": "Cellular PVC, painted wood and custom profiles",
+ "material": [
+  "Cellular PVC does not rot and takes paint, so it goes where water lingers: fascia behind gutters, sills, the bottom of corner boards, porch skirts and column bases. Painted wood still belongs on a facade where the profile or grain matters, or where a district commission asks for it. Older Medford trim often uses mouldings no supplier stocks, and those can be matched by milling or cut on site. Soffit venting is matched to the attic, because warm air that cannot escape melts roof snow from below and feeds the next ice dam."
+ ],
+ "permitHeading": "Permits and old paint on trim",
+ "permit": "Patching a short run of trim is often treated as ordinary repair, while replacing fascia, soffit and porch trim along a whole elevation is normally filed with Medford's Building Department together with any siding work; we handle the online application. Cutting and scraping old painted trim on an older house can release lead dust, so ask us in writing how the work area will be contained and cleaned.",
+ "nearbyHeading": "Custom trim in our gallery",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "On the Woburn job, 5 miles northwest, the trim work included curved PVC cut on site to fit a Palladian arch, alongside new siding and windows. It is the closest photographed example of custom trim to Medford."
+ },
+ "faqs": [
+  {
+   "q": "Should every piece of wood trim become PVC?",
+   "a": "Not necessarily. PVC is the right call wherever water sits. On a front facade with detailed mouldings, painted wood can be the better match, especially inside a historic district."
+  },
+  {
+   "q": "Will new fascia stop my ice dams?",
+   "a": "New fascia repairs the damage. Stopping the dam depends on keeping the roof deck cold, which means soffit and attic ventilation matched to each other. We look at the vents while the fascia is open."
+  },
+  {
+   "q": "Can you rebuild an old porch's trim?",
+   "a": "Yes: columns, rails, ceilings and skirts. The Worcester project in our gallery included a rebuilt front porch on a Dutch Colonial."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); EPA RRP rule; our project records."
+}

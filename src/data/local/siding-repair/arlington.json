@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "arlington",
+ "meta": "Siding repair in Arlington, MA: wind-loosened vinyl, cracked panels and leaks traced to their source, matched with panels borrowed from a hidden wall.",
+ "answer": "Maia Construction repairs siding on Arlington homes: panels unzipped by wind, cracked or holed vinyl, broken shingles and leaks behind the wall. We find the cause before patching, match the color by borrowing panels from a hidden side, and put the price in writing.",
+ "housesHeading": "Wind, water and an exposed wall",
+ "houses": [
+  "Arlington sits 11 miles from the coast, and the state building code assigns it a design wind speed of 119 mph. A strong nor'easter or summer squall tests the weakest course on a wall, usually a gable end or the top run under the eaves, where a panel that was nailed tight or short of the nailing spacing lifts and unlocks. Once one panel unzips, the wind gets under the next, so a small loose spot is worth fixing before the following storm.",
+  "Much of the town sits low, at about 70 feet above sea level at its center, and rain driven sideways by that wind finds every gap. A brown stain on an inside wall is often traced to a flashing failure a few feet away from it: a window head with no drip cap, a roof edge without a kick-out, a deck ledger set behind the siding. We pull the panels around the stain until the water path is clear, then fix the flashing first and the siding second.",
+  "Then there is the match. Faded siding will never look like new stock, so the new panels go on a wall that is out of sight, such as the back of a garage, and the weathered panels taken from there move to the front. Older profiles are often discontinued, and when no one makes the shape any longer we say so before anyone takes a wall apart."
+ ],
+ "materialHeading": "Matching what is already on the house",
+ "material": [
+  "We bring a piece of the existing panel to the supplier to compare profile, exposure and butt height. Vinyl that cracks when flexed on a cold day will keep breaking around any patch, and on a wall like that, or one where rot has spread through the sheathing, we tell you that replacing the elevation is the better spend. For insurance claims after a storm, each damaged area is photographed before and after the repair."
+ ],
+ "permitHeading": "Small repairs and the permit",
+ "permit": "Ordinary small repairs can be exempt from a building permit, and Arlington's Inspectional Services Department at 51 Grove Street decides when one is needed; larger work is applied for on the town's online portal. A repair contract over $1,000 is in writing with our HIC registration number on it.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Two panels blew off in the last storm. Can you put back the same ones?",
+   "a": "If they were found intact, yes, and that is the closest color match there is. If they are cracked, we borrow matching panels from a hidden wall and put new stock there."
+  },
+  {
+   "q": "Will a repair void the siding manufacturer's coverage?",
+   "a": "Terms differ by maker, so bring the paperwork to the estimate if you have it. Repairs are made with compatible parts and the maker's nailing spacing."
+  },
+  {
+   "q": "Can you repair the siding on our half of a two-family only?",
+   "a": "Yes. The work stops at a corner or a natural break, and we tell the other owner in advance when the staging will be up if it sits near their side."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); Town of Arlington Inspectional Services (read 2026-12-23 via search summary); M.G.L. c. 142A."
+}

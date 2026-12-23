@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "somerville",
+ "meta": "Entry, patio and storm doors in Somerville, MA: sill pans under every threshold, frames screwed to the framing, rear porch doors on multi-family homes.",
+ "answer": "Maia Construction installs entry, patio, porch and storm doors in Somerville, setting each on a sill pan and fixing the frame to the framing so it stays square. Multi-family buildings get the same treatment for every unit door that opens to the outside, and the estimate is written and free.",
+ "housesHeading": "Many doors per building",
+ "houses": [
+  "Somerville's homes are mostly in shared buildings. The Census counts 11,294 homes in buildings of five or more units and 1,608 in attached single-family houses, beside 3,959 detached ones. A typical multi-family has a front door to a common hall and a rear door for each unit onto a stacked porch, and those porch doors face the wind and rain and are used constantly.",
+  "Door failure usually starts with the opening. A threshold without a pan lets water reach the subfloor; a frame racked by settlement makes the door bind or leave a gap; a threshold set at the wrong height for the porch floor traps water. Older porches are often rebuilt at a different height than the original, so the threshold height is measured against the porch decking before ordering.",
+  "Steps and porches outside a door should drain away from the threshold, and the flashing at the porch ledger has to sit over the siding, not behind it, or water gets into the wall below the door."
+ ],
+ "materialHeading": "Slab and frame",
+ "material": [
+  "Fiberglass holds its shape, resists dents and does not rust, which suits a weather-beaten rear porch door. Insulated steel works for a covered front entry. Sliding and French doors open onto decks; a storm door protects an older wood entry door. We have installed ProVia storm doors and Pella sliding doors. Each frame is screwed through to the framing, with long screws at the hinges."
+ ],
+ "permitHeading": "Permit for door work",
+ "permit": "Somerville's Building Division at 1 Franey Rd lists only painting, tiling and flooring as exempt from a permit, so door replacement is filed through CitizenServe, by a licensed contractor on buildings of three or more units. We file it. On the front of a house in a local historic district, a new door and its trim may need the district commission's approval first.",
+ "nearbyHeading": "Doors we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 22 miles southwest, we replaced a sliding patio door and installed a fiberglass entry door with sidelights, each insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Will my door be secure overnight during the job?",
+   "a": "Yes. The shop in Charlton is 52 road miles away, about 74 minutes on I-90 and Route 20 without traffic, so each door is planned to be hung, closed and locked before the crew heads back."
+  },
+  {
+   "q": "Which material is right for a rear porch door?",
+   "a": "Fiberglass, because it takes weather without denting or rusting. Steel suits a door under a deep porch roof."
+  },
+  {
+   "q": "Can a door be widened when it is replaced?",
+   "a": "Sometimes, if the wall framing allows it. Widening changes the structure, so it is planned with the permit."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); somervillema.gov ISD Building Division (checked 2026-12-23); our project records."
+}

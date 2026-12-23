@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "somerville",
+ "meta": "Replacement windows in Somerville, MA: old double-hungs swapped insert or full-frame, sash weight pockets insulated, Mass Save and code terms explained.",
+ "answer": "Maia Construction replaces windows in Somerville homes, sizing each opening on its own and deciding between insert and full-frame installation by the condition of the old frame. Pan flashing, low-expansion foam and insulated weight pockets are part of every job, and the estimate is written and free.",
+ "housesHeading": "Windows in pre-war Somerville",
+ "houses": [
+  "More than half of Somerville's homes, 59% by the Census, were built before 1940. Their original windows were typically wood double-hungs hung on cords and weights. Once the cords are gone, the weight pockets beside the frame sit empty, and air moves through them into the wall; we insulate them when the new unit goes in.",
+  "A triple-decker can have dozens of windows of slightly different sizes, because frames have moved with the house over the years. We measure each opening across the top, middle and bottom and check the diagonals. An insert unit fits inside a sound frame and keeps the interior trim; a soft sill or a racked frame means a full-frame replacement on a new sill pan.",
+  "Gas heats 70% of Somerville's occupied homes, electricity 19% and oil 6%, according to the Census. Whatever the fuel, a loose sash is lost heat, and so is a double-pane unit whose seal has failed and fogged. Replacement is planned so one window at a time is open."
+ ],
+ "materialHeading": "Choosing the unit and glass",
+ "material": [
+  "Glass coatings differ by elevation: more heat kept in on the north side, less sun let in on the west. Bedroom windows are checked against egress size before ordering. On a house in a local historic district, the commission looks at the sash profile and the muntin pattern visible from the street, so the unit's profile matters as much as its glass. Marvin and Pella windows appear in our job photos."
+ ],
+ "permitHeading": "Permit, code and utilities",
+ "permit": "Window replacement is filed with the Building Division of Somerville's Inspectional Services Department through CitizenServe; we file it. Somerville moved to the stretch energy code in 2012 and adopted the specialized code in 2023, so ask that each window's U-factor appear on the estimate.",
+ "nearbyHeading": "Windows we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our Woburn job, 7 miles northwest, included replacement windows, a new bay window and a Palladian arch trimmed in curved PVC cut on site, all finished inside new vinyl siding."
+ },
+ "faqs": [
+  {
+   "q": "Who sponsors Mass Save in Somerville?",
+   "a": "Both Eversource and National Grid serve parts of the city for gas, and both sponsor Mass Save. In 2026 Mass Save offers $75 per window only for single-pane windows, counted in a Home Energy Assessment, that are replaced with ENERGY STAR Most Efficient models. Check masssave.com for current terms."
+  },
+  {
+   "q": "Can I still get the federal tax credit?",
+   "a": "Not for windows installed in 2026. The Energy Efficient Home Improvement Credit applied to improvements made through December 31, 2025."
+  },
+  {
+   "q": "Can one unit's windows be replaced without the others?",
+   "a": "Yes. Each opening is its own job; the building's other owners only need to agree if the exterior look changes."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); Mass. DOER energy code adoption list (2026-11-03); irs.gov; masssave.com; MassGIS utility layers; somervillema.gov ISD Building Division (checked 2026-12-23); our project records."
+}

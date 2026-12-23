@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "reading",
+ "meta": "Vinyl siding for Reading, MA: insulated or standard lines, loose-hung for movement, fastened to the 118 mph code wind. Free written estimate, HIC #204634.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding on Reading homes over taped drainable housewrap, with flashing at each window, door and roof-to-wall joint. Our crew comes from the Charlton shop, 61 road miles away by I-90 and I-95, and the estimate is written and free.",
+ "housesHeading": "Open walls, coastal wind and a moving panel",
+ "houses": [
+  "Out of Reading's 9,951 homes, the Census counts 7,085 detached houses. A freestanding house has four exposed faces and two gable peaks, and on each peak the wind both pushes on the windward side and sucks at the leeward one. The state code sets the design wind for Reading at 118 mph, and the town sits only 11 miles from salt water. Before a panel line is chosen, its published wind rating is compared with that figure, and the nailing schedule on the gables follows the rating the maker lists, which is often tighter than the schedule on a sheltered first-floor wall.",
+  "A vinyl panel is a strip of plastic that grows in the sun and shrinks in the cold, by roughly a quarter inch over a full length between deep winter and high summer. It is therefore hung on its nails, never pinned. Each fastener goes through the center of the slot and stops short of the flange, leaving the panel free to slide, and each end stops shy of the receiving channel with room to travel. Driven home, the nails lock it, and the first heat wave pushes the wall into ripples.",
+  "The accessories carry as much of the work as the panels do. A level starter strip sets the first course. J-channel frames the openings and is notched and lapped at the head so water drains outward. Light fixtures, hose bibs, dryer vents and the electric meter each get a mounting block that is flashed into the wrap, and a kick-out diverter goes wherever a lower roof ends against a wall. A wall missing any of them can take water for years before a stain shows inside."
+ ],
+ "materialHeading": "Choosing the panel line",
+ "material": [
+  "Insulated vinyl has a contoured foam backer glued to the panel. The backer stiffens it, so long runs lie straighter and the face shrugs off a ladder or a baseball, and it adds a layer of continuous insulation over the studs. That extra layer earns its keep on a wall with thin or no cavity insulation. On a newer house with full stud bays, a heavier standard panel gives most of the stiffness for less material. At the estimate, ask for the line, the panel thickness and its wind rating in writing, and ask whether new wrap and every flashing piece are included in the scope."
+ ],
+ "permitHeading": "Filing the permit in Reading",
+ "permit": "Reading's Building Department is in Town Hall on Lowell Street, and building permits there are applied for through the town's online permitting system, with the signed contract and the contractor's registration uploaded to the application. We file it as the contractor, using our HIC number. Massachusetts law also requires a written contract for any home improvement over $1,000, with start and finish dates and a payment schedule.",
+ "nearbyHeading": "Vinyl next door in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Four miles southwest of Reading's center, our crew re-sided a Woburn ranch in new vinyl and replaced its windows and bay at the same time. The pictures show the panel work, the window trim and a curved PVC casing we cut on site for a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if my vinyl was nailed too tight?",
+   "a": "Push a panel sideways in the middle of a wall. Properly hung vinyl shifts a little on its nails. If it will not move at all, or if the wall shows waves on a warm afternoon that flatten out at night, the fasteners were driven home."
+  },
+  {
+   "q": "Is insulated vinyl worth it on my house?",
+   "a": "It depends on what is inside the walls. If the stud bays are empty or thinly filled, the foam backer adds real warmth. If they are already full, its main benefit is a stiffer, straighter wall."
+  },
+  {
+   "q": "Can the old housewrap stay?",
+   "a": "Rarely. Wrap that has been behind siding for decades is often torn at the openings and missing its tape. New drainable wrap goes on so the flashing at each window and door can be lapped into it correctly."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 142A; Town of Reading Building Department (readingma.gov, read 2026-12-23 via search summary); our project records."
+}

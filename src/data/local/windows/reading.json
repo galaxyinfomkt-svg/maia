@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "reading",
+ "meta": "Window replacement in Reading, MA: oil-heated homes, insert or full-frame per opening, sill pans, weight pockets filled, RMLD and Mass Save in 2026.",
+ "answer": "In Reading, Maia Construction replaces windows opening by opening: each is measured separately, set over a sill pan and sealed with low-expansion foam. An insert is quoted where the old frame is sound and a full-frame unit where it is not, and the written estimate, priced per window, is free.",
+ "housesHeading": "A town that still burns a lot of oil",
+ "houses": [
+  "Fuel oil heats 4,088 of the 9,740 occupied homes in Reading, the Census reports. That is 42%, almost level with the 43% on utility gas, and another 10% heat with electricity. Oil and electric heat are expensive to lose, so drafts around a loose frame and the chill of single glazing show up on the delivery bill within one winter. Better glass helps, but the seal between the new frame and the rough opening matters just as much.",
+  "By Census count, 75% of the town's houses were up before 1980, and plenty keep their first wood double-hung windows. On the oldest, each sash is counterweighted with rope and iron inside a hollow channel next to the jamb, a channel open to outdoor air. An insert dropped in without attention to those channels sits between two cold flues, so we take the weights out and fill the space with insulation first. Each rough opening gets three width and three height readings, and we order to the smallest so the margin is even on all sides.",
+  "An insert leaves the old frame and the interior trim in place, the right call when the sill is hard and the frame square. A spongy sill or a frame pushed out of shape gets a full-frame job instead, pulling everything back to the studs so the opening can be flashed from scratch. Either way, every unit sits on a sill pan, and we finish one opening before starting the next, so no room stays open overnight."
+ ],
+ "materialHeading": "Glass, the light department and 2026 incentives",
+ "material": [
+  "Coatings are matched to orientation: a low-e that keeps heat inside on north-facing glass, and one with more solar control where south and west walls catch the afternoon. Reading's electricity comes from the Reading Municipal Light Department, a municipal plant that sits outside Mass Save for electric programs, while gas customers are served by National Grid, which does sponsor it. Mass Save's 2026 window money is $75 a unit and applies only to single-pane windows swapped out for ENERGY STAR Most Efficient models, once a Home Energy Assessment has logged them; masssave.com has the current terms. The federal tax credit ended with installations completed by December 31, 2025, so 2026 work does not qualify."
+ ],
+ "permitHeading": "Filing, lead dust and bedroom egress",
+ "permit": "Replacing windows needs a permit in Reading. It is filed through the town's online system with the Building Department at Town Hall on Lowell Street, and we submit it as the contractor. On a house built before 1978, old sashes and painted casings bring the EPA renovation rule into play, so ask how dust will be kept contained. Bedroom windows are measured for egress before ordering, since a smaller clear opening in a replacement unit can drop below the code minimum.",
+ "nearbyHeading": "Windows we replaced in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Four miles southwest of Reading, on a Woburn ranch, we replaced the windows, added a bay and re-sided the house in vinyl. The photographs show the new units, the bay and the PVC trim shaped around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "There is fog between the panes of our double-glazed windows. Is it fixable?",
+   "a": "The edge seal has failed and the insulating gas has leaked out. Sometimes a new glass unit or sash is enough; on 1990s windows with other wear, replacing the window usually makes more sense."
+  },
+  {
+   "q": "Which will our house need, insert or full-frame?",
+   "a": "That comes down to the sill and frame. Solid and square, an insert works and the inside trim stays. Rot or racking means full-frame."
+  },
+  {
+   "q": "Do you install Marvin or Pella?",
+   "a": "Yes, we have put in both. The estimate lists the product line and glass for each opening."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; Town of Reading Building Department (readingma.gov, read 2026-12-23 via search summary); our project records."
+}

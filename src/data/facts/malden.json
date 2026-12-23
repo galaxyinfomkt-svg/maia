@@ -393,5 +393,11 @@
   "27876",
   "301.2",
   "633500"
- ]
+ ],
+ "researched": {
+  "permitOffice": "City of Malden Inspectional Services, Malden City Hall, 215 Pleasant Street, 3rd Floor, Room 330. Applications are filed online through the Malden Permit Portal (permits.cityofmalden.org); one- and two-family homes use the Residential Renovation/Repair application, buildings with three or more units use the Commercial Building application.",
+  "source": "https://www.cityofmalden.org/994/FAQ-When-Applying-for-a-Permit-Slideshow",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the city's own pages (cityofmalden.org refused direct fetch); not fetched directly."
+ }
 }

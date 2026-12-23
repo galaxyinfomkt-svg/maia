@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "randolph",
+ "meta": "Clapboard siding in Randolph, MA on Greek Revival and Victorian houses: matching exposure, back-primed wood, trim rebuilt before boards go up.",
+ "answer": "Maia Construction installs and repairs clapboard on Randolph houses in primed wood, fiber-cement lap and vinyl clapboard. We match the exposure of the existing boards, back-prime wood before installation, and repair corner boards, casings and the water table first. The estimate is free and in writing.",
+ "housesHeading": "Randolph's nineteenth-century clapboard",
+ "houses": [
+  "Only 14% of Randolph's homes predate 1940, according to the Census, but the older ones carry a lot of the town's character. The state inventory dates 326 Randolph buildings to the nineteenth century and records 54 Greek Revival and 52 Victorian Eclectic houses. Both styles were built with wood clapboard, wide corner boards and substantial casings. The Greek Revival front usually has a broad frieze under the eaves; a Victorian wall may change from clapboard to shingle at the gable.",
+  "Clapboard is a profile, and the eye judges it by the exposure. On a partial repair we measure the exposure on that wall, match the board thickness and texture, and lay out the courses so they meet window heads and sills cleanly. A replacement section that runs a fraction of an inch off at each course is plain to see from across the street.",
+  "The trim is repaired before any new clapboard goes on. Corner boards, casings and the water table hold the ends of every board, and soft wood there rots the new clapboard it touches. Earlier remodels often covered trim in aluminum; we take it off, because the wrap can hide decay running back into the framing."
+ ],
+ "materialHeading": "Which clapboard for an old house",
+ "material": [
+  "Primed pine or cedar clapboard is the authentic choice and can match almost any original profile; every board is primed on the back and the cut ends before installation so it moves less with moisture. Fiber-cement lap gives the same shadow line in a board that will not rot and holds paint longer. Vinyl clapboard needs the least upkeep, though its wider trim pieces change how a Greek Revival corner or a Victorian casing looks."
+ ],
+ "permitHeading": "Historic status, lead and the permit",
+ "permit": "The state's list shows no local historic district and no National Register district in Randolph, so no district commission reviews a change of siding here. Replacing clapboard is still permitted work, and we file it with Inspectional Services at Town Hall on South Main Street. Old clapboard carries old paint; on a house that predates 1978, ask each bidder how lead dust will be kept contained.",
+ "nearbyHeading": "Clapboard-profile work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest clapboard-profile job in our gallery is a ranch 23 miles north in Woburn, done in vinyl lap with PVC trim. It does not show wood clapboard repair on a period house."
+ },
+ "faqs": [
+  {
+   "q": "My clapboard is sound but the paint keeps failing. Should I replace it?",
+   "a": "Not necessarily. Paint fails from moisture behind the boards, missing back-priming or worn-out old coats. If most boards are sound, repairing the cause and repainting can be enough."
+  },
+  {
+   "q": "Can new wood clapboard match my 1800s siding?",
+   "a": "Usually close enough to read as one wall once painted. We match exposure, thickness and surface, and source the closest available profile."
+  },
+  {
+   "q": "Can I switch from wood to fiber cement on a Greek Revival?",
+   "a": "Yes. With no local historic district in Randolph, the choice is yours. A fiber-cement lap in a smooth face with wide trim keeps the look."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; EPA RRP rule; Town of Randolph Inspectional Services; our project records."
+}

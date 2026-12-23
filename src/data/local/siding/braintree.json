@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "braintree",
+ "meta": "Vinyl siding for Braintree, MA houses five miles from the coast: panels rated for a 122 mph design wind, foam backers on older walls. HIC #204634.",
+ "answer": "Maia Construction installs vinyl siding on Braintree homes, standard or insulated, hung loose on its nails over taped drainable housewrap with flashing at every opening. Our own crew does the work, and the written estimate is free.",
+ "housesHeading": "Wind, open exposure and a vinyl wall in Braintree",
+ "houses": [
+  "Braintree sits about five miles from open coast, and the state building code assigns it a design wind speed of 122 mph. For vinyl, that figure matters more than any colour chart. Blow-off resistance comes from the panel's nail hem, its locking edge and the nailing schedule, so the published wind rating of the line we propose is compared with the code number before anything is ordered. Gable ends and upper walls facing east take the hardest gusts, and they are where lifted starter strips and loose corners tend to show first.",
+  "Of the town's 15,163 homes, the Census counts 9,876 as detached single-family houses. A freestanding house is exposed on every side, so the back and side elevations get the same fastening discipline as the street face. Vinyl changes length with temperature, roughly a quarter inch over a long panel between a January night and a July afternoon, so each nail is centred in its slot with a slight gap under the head. A panel pinned tight cannot slide, and it ripples in the first warm spell.",
+  "Behind the panels, the wall gets drainable housewrap with taped seams, head flashing and flashing tape at each window and door, and a kick-out wherever a roof edge dies into a sidewall. Vinyl sheds most rain, yet wind-driven water always reaches the wrap somewhere; the wrap and flashing decide whether it drains back out or soaks the sheathing."
+ ],
+ "materialHeading": "Standard or insulated panel for this housing stock",
+ "material": [
+  "The Census puts 55% of Braintree homes before 1960. Walls from that period were often framed with little or no insulation, and that is where a foam-backed insulated panel pays its way: the backer stiffens the face against impact and gusts, keeps it flatter over uneven old sheathing, and adds a modest layer of warmth to a cold wall. On a newer house with filled cavities, a heavier-gauge standard panel can be the sensible spend. At the estimate, ask for the panel's wind rating and thickness, and whether the price includes new J-channel, starter strip and corner posts or reuses the old accessories."
+ ],
+ "permitHeading": "Filing the permit at Town Hall",
+ "permit": "Re-siding a house calls for a building permit. Braintree's Building Division, at Town Hall on 1 John F. Kennedy Memorial Drive, takes applications through the town's online permitting page. Maia Construction files it as the contractor, with HIC #204634 on the application, so the inspection record sits under our registration rather than the homeowner's.",
+ "nearbyHeading": "A vinyl job we photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Our closest photographed vinyl job is a Cape-style house in Framingham, 22 miles west, re-sided in navy-blue vinyl. The pictures show the panel lines, the corners and the trim as finished."
+ },
+ "faqs": [
+  {
+   "q": "Will vinyl hold up to nor'easters this close to the water?",
+   "a": "It can, when the panel's rated wind speed meets or exceeds the code figure for Braintree and every course is fastened at the spacing the manufacturer specifies. Wind damage on vinyl nearly always traces back to how it was hung."
+  },
+  {
+   "q": "Does dark vinyl work on a sunny south wall?",
+   "a": "Darker colours absorb more heat and move more. Choose a line made with heat-resistant pigments and keep the nailing loose; a dark panel fastened tight warps sooner than a light one."
+  },
+  {
+   "q": "What happens to the trim around my windows?",
+   "a": "The written estimate lists each opening and whether it gets new J-channel against the existing casing or a new PVC casing, so nothing about the trim is left to be decided on the day of the job."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034); 780 CMR 10th ed. Table 301.2(2); Town of Braintree Building Division (braintreema.gov, read 2026-12-23 via search summary); our project records."
+}

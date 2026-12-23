@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "peabody",
+ "meta": "Exterior trim in Peabody, MA: fascia and soffit rebuilt after ice dams, rot cut out, cellular PVC where water sits and attic venting matched.",
+ "answer": "Maia Construction rebuilds exterior trim on Peabody houses: fascia, soffit, rake boards, corner boards, window casings and porch trim. Rotted wood is cut out, cellular PVC goes where water sits and wood where the design needs it, and soffit venting is matched to the attic. The estimate is free and in writing.",
+ "housesHeading": "Roof snow, frost and the eave",
+ "houses": [
+  "Under the state code, Peabody carries a ground snow load of 50 psf, with 30 psf for flat roofs. Snow lying on a roof that long is the raw material of ice dams: attic heat melts its underside, the water creeps down to the cold overhang and freezes, and the next melt backs up behind that ridge of ice into the fascia and soffit.",
+  "The freeze-thaw cycle keeps it going. NOAA normals give the city about 110 frost nights in an average year, ranging from 81 to 127, and around 2 nights at or below zero Fahrenheit. Each thaw and refreeze lifts paint, opens miter joints and drives water into end grain. The first places to fail are predictable: fascia behind a gutter, the bottom foot of a corner board, a window sill with no pitch, the base of a porch post.",
+  "On older houses here, trim carries the architecture. A Second Empire house, one of 15 recorded in the city's inventory, has a heavy cornice and brackets under its mansard roof; a Federal house has slim casings and a delicate eave. Before anything is priced, the soft sections are opened, because paint and caulk routinely hide how far rot has gone."
+ ],
+ "materialHeading": "PVC, wood and the venting behind the soffit",
+ "material": [
+  "Cellular PVC does not rot and is white through its thickness, so it belongs on fascia, sills, the base of corner boards and anything near a roof edge. Brackets, crown and shaped casings are copied in PVC cut on site or in wood when the profile calls for it. Sills are pitched to drain. When a soffit is replaced, its intake venting is sized to the attic, since a stuffy attic keeps the roof deck warm and feeds the next ice dam. We avoid aluminum wrap over rotten wood; it hides the problem and holds water against it. Ask the estimator to mark which pieces are replaced and which are only covered."
+ ],
+ "permitHeading": "When trim needs a permit",
+ "permit": "Replacing trim in kind generally counts as an ordinary repair, which the state code can exempt. When the work grows into a porch rebuild or new framing, a permit goes in through Peabody's online portal and we file it. No local historic district commission reviews trim in Peabody.",
+ "nearbyHeading": "A porch rebuilt with the siding",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our photographed trim work closest in kind is in Worcester, 48 miles west, where a Dutch Colonial got a rebuilt front porch along with new blue-grey vinyl siding."
+ },
+ "faqs": [
+  {
+   "q": "Icicles hang from my soffit, as well as the gutter. What does that mean?",
+   "a": "Water is getting behind the gutter and into the soffit, usually from an ice dam. The soffit and the fascia behind it need opening, and the attic venting and insulation deserve a look at the same time."
+  },
+  {
+   "q": "Can you copy the brackets under my roofline?",
+   "a": "Yes. A sound bracket comes down as a pattern, and the new ones are made to match in PVC or wood, then painted with the rest of the trim."
+  },
+  {
+   "q": "Does the whole corner board have to go if only the bottom is soft?",
+   "a": "Often not. The rotted foot is cut out and a PVC piece spliced in with a sloped joint, and the sound upper part stays."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); NOAA RCC-ACIS, PRISM 1991-2020 normals; Massachusetts Historical Commission inventory (MACRIS); City of Peabody Building Inspectors page (peabody-ma.gov, read 2026-12-23); our project records."
+}

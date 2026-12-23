@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "winchester",
+ "meta": "Entry, patio and storm doors in Winchester, MA: diagonals measured, sill probed, a pan under the threshold, hinge jamb screwed into the framing.",
+ "answer": "Maia Construction replaces front entries, back doors, sliding and French patio doors and storm doors in Winchester. Before we price a door we measure the opening's diagonals, probe the sill and check the floor height, because those three things decide whether the new door will close well for years. You get a written estimate without charge.",
+ "housesHeading": "Front doors on owner-occupied streets",
+ "houses": [
+  "Winchester is a town of owners: the Census counts 82% of its homes as owner-occupied and 69% as single-family houses. On those streets the front entry is a long-term purchase, often a heavy door with sidelights or a transom, and the quality of the hanging matters as much as the slab. The town also has 727 attached homes, and 11% of its housing sits in buildings of two to four units. On a townhouse or a condominium, the association documents may fix the style, the colour and even the lockset, so read them before anything is ordered.",
+  "Three checks come before any catalogue. First, the diagonals of the rough opening are measured corner to corner; if they differ, the framing has racked and a new door will bind at the head or gap at the latch. Second, the finished floor is measured against the old threshold, so the new sill clears a rug and still seals at the bottom. Third, the sill and the subfloor below it are probed with an awl. Soft wood there means water has been running under the old threshold, and it is repaired before the new unit goes in.",
+  "Back doors and patio doors take more weather than the front. A slider that opens onto a deck sits only a few inches above the boards, and a deck pitched the wrong way drains straight at it. When one of those is replaced we look at the ledger flashing beside the opening as well as the door itself."
+ ],
+ "materialHeading": "Choosing the slab and the frame",
+ "material": [
+  "A fiberglass entry is the steady choice for a door that faces open weather: it stays flat through hot and cold seasons and will not rust at the bottom rail. Insulated steel costs less and does well under a deep porch roof, where sun and rain rarely reach it. Our patio installs include Pella sliders, and the storm door one customer chose was a ProVia. The installation details that make any of them last are a formed sill pan, shims at every hinge and at the strike, and screws long enough to pass through the jamb into the stud. At the estimate, ask what happens if the sill turns out to be rotted and whether interior and exterior casing are part of the price."
+ ],
+ "permitHeading": "What the town requires",
+ "permit": "Swapping a door into the same opening is usually ordinary repair, while cutting a new opening or widening an old one means a header and a building permit. In Winchester that permit is applied for online through the Building Department's ViewPoint Cloud portal, and we file it as the contractor. For any door job above $1,000, the contract is written and shows the dates, the payment schedule and our HIC number.",
+ "nearbyHeading": "A door installation in our gallery",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The door work in our photographs was done in Norfolk, 25 miles southwest: a sliding patio door changed out and a fiberglass entry with sidelights set, insulated and trimmed with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my sidelights and replace only the door?",
+   "a": "Sometimes, if the frame is sound and square. On older entries the frame is often the problem, and a complete prehung unit with new sidelights fits and seals better."
+  },
+  {
+   "q": "Why does my front door stick only in summer?",
+   "a": "Humidity swells a wood door, and a frame that has racked leaves no room for that. Fiberglass moves much less, and squaring the opening fixes the bind."
+  },
+  {
+   "q": "Is the house secure while you work?",
+   "a": "Yes. The old door stays in place until the new one is ready to set, and every opening is closed and locked before the crew leaves."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); M.G.L. c. 142A; Google review, July 2026; Town of Winchester Building Department (winchester.us, read 2026-12-23); our project records."
+}

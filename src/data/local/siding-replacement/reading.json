@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "reading",
+ "meta": "Siding replacement in Reading, MA: tear-off to the sheathing, repairs photographed and priced at an agreed rate, new wrap and flashing. Free estimate.",
+ "answer": "Maia Construction replaces siding on Reading homes by stripping every old layer down to the sheathing, repairing what is found behind it and re-cladding over new drainable wrap and flashing. Hidden damage is photographed and priced at a rate agreed in writing before work begins. The estimate is free.",
+ "housesHeading": "What comes off a 1960 house",
+ "houses": [
+  "The Census gives Reading a typical year built of 1960, and 51% of its homes were standing before that year. A house of that age has usually been re-sided at least once. The common pattern is layers: original wood clapboard or shingles, then aluminum or an early vinyl nailed straight over them, sometimes with a third covering on one elevation where a repair was made. Each layer adds thickness at the windows and corners and hides whatever has happened to the wall since the first one went on.",
+  "The houses from the 1950s, 15% of the town's stock, and the 1960s, another 13%, are also the years when asbestos-cement shingles were a popular siding. Those brittle, pressed shingles often turn up under a later layer of vinyl or aluminum. Their removal and disposal are regulated by MassDEP, so an estimate on a house from those decades should say plainly what has been seen under the current siding and how a discovery would be handled.",
+  "Once the wall is bare, the real condition shows. Typical repairs are soft sheathing below windows that were never flashed, a rotted sill plate or band joist where the siding met a concrete step, and gaps where old boards were patched. Each is photographed and priced at the agreed rate, and nothing is closed up until it is sound. New drainable housewrap goes on with taped seams, then flashing at every opening and kick-outs at roof edges, before the first new course is hung."
+ ],
+ "materialHeading": "Tear off or cover over",
+ "material": [
+  "Nailing new siding over the old saves the tear-off but keeps every problem behind it: wet sheathing stays wet, rot keeps spreading, and the extra depth leaves window casings recessed and trim looking shallow. It is rarely the better spend. Replacement also frees the choice of material, since vinyl, fiber cement, cedar shingle or clapboard each go onto the same prepared wall. Ask any contractor at the estimate whether the price assumes a full tear-off, how many layers they expect, and what rate applies to sheathing and framing repair."
+ ],
+ "permitHeading": "Permit, contract and the paint rule",
+ "permit": "Full siding replacement in Reading is permitted work, filed with the Building Department at Town Hall through the online system with the contract and HIC registration attached. We file as the contractor. On a house dating from before 1978, tearing off painted wood comes under the EPA lead rule, so ask in writing how dust and debris will be contained. Any job over $1,000 needs a written contract, and the deposit is capped at one-third of the price or the cost of special-order material.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our closest photographed replacement is a split-level in Natick, 21 miles southwest. The old siding was stripped and the house re-clad in grey vinyl over its original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "How do I know there are several layers on my house?",
+   "a": "Look at the window and door casings. If the siding sits flush with or beyond the trim, or the trim has been built out, there is likely more than one layer. A small inspection cut at the estimate confirms it."
+  },
+  {
+   "q": "What if asbestos shingles are under my siding?",
+   "a": "Their removal falls under MassDEP rules. The estimate should identify them where visible and set out how they will be handled before any work starts."
+  },
+  {
+   "q": "Will you replace rotted sheathing?",
+   "a": "Yes. It is photographed, shown to you and priced at the rate in the written scope, so the cost of hidden damage is known before the job begins."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP rule (40 CFR 745); M.G.L. c. 142A; Town of Reading Building Department (readingma.gov, read 2026-12-23 via search summary); our project records."
+}

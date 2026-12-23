@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "cambridge",
+ "meta": "Replacement windows in Cambridge, MA: insert or full-frame by sill condition, weight pockets insulated, glass chosen per side. Mass Save terms explained.",
+ "answer": "For Cambridge homes, Maia Construction swaps out worn windows one opening at a time. Whether a unit drops into the old frame or the frame comes out too depends on how sound the sill is, and every installation is sealed with a pan below and gentle foam around it. You get the quote on paper, at no charge.",
+ "housesHeading": "Old openings, new sashes",
+ "houses": [
+  "The Census dates 47% of Cambridge homes to before 1940. Sashes in houses of that vintage slide on sash cord over pulleys, balanced by cast-iron weights, and on each side of the frame is a hollow pocket where the weights ran. When the cords are cut and a replacement goes in, that pocket becomes an open flue in the wall, so the hollow is packed full before the interior trim is nailed back.",
+  "Old openings are rarely square. Frames shift as a house settles, so each window is measured across the top, middle and bottom and on both diagonals. With a sound frame and sill, an insert unit keeps the original interior trim, worth keeping in a parlor with molded casings. When the sill is soft or the frame racked, the window comes out to the rough opening and a full-frame unit is set on a pan that pitches to the outside.",
+  "Gas heats 64% of the city's occupied homes and electricity 28%. Either way, a leaky sash is heat paid for and lost. Insulated glass from that era's renovations loses its seal with age and clouds over inside, and a fogged unit is worth replacing even where its frame is still good."
+ ],
+ "materialHeading": "Glass, profile and egress",
+ "material": [
+  "Low-e coatings differ by side of the house: on a north wall the job is keeping heat in, on a west wall it is keeping late-day sun out. Every bedroom opening is measured against egress rules first. On a house in a local historic district, the sash profile and muntin pattern seen from the street come under review, so a simulated divided lite with the right profile is often the route. Our job photos include Marvin and Pella units. No room is left with two holes in its wall at once."
+ ],
+ "permitHeading": "Permit and energy code",
+ "permit": "Window replacement in Cambridge is filed as a building permit with the Inspectional Services Department, online; we submit it. The city adopted the state's stretch energy code in 2010 and the specialized code in 2023, so ask that your estimate list the U-factor of each unit being quoted.",
+ "nearbyHeading": "Windows we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 8 miles north, we installed replacement windows and a bay window on a ranch and trimmed a Palladian arch in curved PVC cut on site. The photos show the openings finished within the new siding."
+ },
+ "faqs": [
+  {
+   "q": "Can I still claim the federal credit for new windows?",
+   "a": "Not for this year's work. The IRS credit for energy-efficient home improvements ended with projects completed by December 31, 2025, so a 2026 installation is outside it."
+  },
+  {
+   "q": "Does Mass Save help with windows in Cambridge?",
+   "a": "Cambridge homes are served by Eversource, one of the program's sponsors. The 2026 window offer is narrow: $75 for each single-pane window that a Home Energy Assessment has counted and that is then replaced with an ENERGY STAR Most Efficient unit. Terms change, so confirm them on masssave.com."
+  },
+  {
+   "q": "Should I restore my old wood sashes instead?",
+   "a": "If the sash wood is sound and only the cords and glazing have failed, restoration can make sense. We say so at the estimate rather than quote replacement by default."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); Mass. DOER energy code adoption list (2026-11-03); irs.gov; masssave.com; MassGIS utility layers; cambridgema.gov Inspectional Services (checked 2026-12-23); our project records."
+}

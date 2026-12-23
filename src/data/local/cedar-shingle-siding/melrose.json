@@ -1,0 +1,29 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "melrose",
+ "meta": "Cedar shingles in Melrose, MA: patterned Queen Anne and Victorian gables, coursing and nails that do not stain, and patching shingle walls.",
+ "answer": "Maia Construction shingles and repairs cedar walls on Melrose houses, from a complete re-shingle to a few courses woven into a gable. Shingles are coursed by hand, fastened with stainless or hot-dipped nails and laid over a layer that lets the wall breathe. Every estimate is written and free.",
+ "housesHeading": "A Victorian town and its shingled gables",
+ "houses": [
+  "The Massachusetts Historical Commission records 162 Queen Anne buildings in Melrose and 104 more classed as Victorian Eclectic, the two most common styles in the town's inventory. Both were built at the height of the shingle's popularity. Their gables, towers and bay walls were often covered in cedar cut to shapes such as fish-scale, sawtooth and diamond, laid in bands between plain courses.",
+  "Patterned shingle work wears unevenly. The bottom courses of a gable sit just above a roof or a porch and take splash and snow; the upper courses dry fast and last. When we repair a patterned band, the replacement shingles are cut to the existing shape and width, and the band is carried around the wall at the same height so the pattern does not jump. A shaped butt that has been sanded or painted for decades is traced from the original before the new ones are cut.",
+  "Water is the rest of the story. NOAA's averages give Melrose 49 inches of precipitation a year, and cedar that stays damp from behind will cup and split. New walls go up over a breathable underlayment or a rainscreen mat so the backs can dry, with the lowest course well clear of the ground. Nails are stainless or hot-dipped, two per shingle, set where the course above covers them; bright steel nails rust and leave dark streaks on cedar."
+ ],
+ "materialHeading": "Species, finish and how new cedar ages",
+ "material": [
+  "Western red cedar is the choice for a full wall where stability and a rich color are wanted; it ages slowly to grey if left bare. Eastern white cedar is lighter in color and turns silver more quickly. Both are available pre-stained, pre-primed or natural. A patterned gable on a Queen Anne is usually painted or stained to match the trim, so primed shingles save a coat. Joints are kept at least an inch and a half from those in the course below."
+ ],
+ "permitHeading": "Permit and historic review",
+ "permit": "Re-shingling a wall is filed with Melrose Inspection Services through the online Simplicity portal; a few replacement shingles may be an ordinary repair, which the office decides. In the Melrose Town Center local historic district, changing the shingle pattern or swapping cedar for another material on a street-facing wall needs the Historic District Commission's approval first. Matching the existing pattern in cedar is the simplest case to bring before it.",
+ "nearbyHeading": "Cedar coursing in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Five miles northwest in Reading, we covered a gambrel-roofed addition in hand-coursed western red cedar and trimmed it in white, corner boards included. The gallery shows the courses fresh, before any weathering."
+ },
+ "faqs": [
+  {"q": "Can you match the fish-scale shingles on our gable?", "a": "Yes. Fish-scale and other shaped shingles are sold pre-cut in common sizes, and where the old ones are a different width or curve, we cut to a template taken from the wall."},
+  {"q": "Should new shingles be painted to match the old ones?", "a": "If the gable is painted, yes, once primed. If the wall is natural cedar, the new shingles will look lighter for a season or two and then blend as they weather."},
+  {"q": "How long do shingles take to turn grey?", "a": "It depends on exposure. A sunny, wet south wall greys faster than a sheltered one. Left bare, the change is gradual and uneven at first, which is why some owners choose a stain for an even color."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS normals 1991-2020; M.G.L. c. 40C; City of Melrose Inspection Services page (read via search summary 2026-12-23); our project records."
+}

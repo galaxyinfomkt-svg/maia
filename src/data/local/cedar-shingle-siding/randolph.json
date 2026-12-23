@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "randolph",
+ "meta": "Cedar shingle siding in Randolph, MA: hand-coursed walls on older houses and additions, a drying space behind, stainless nails, woven repairs.",
+ "answer": "Maia Construction hand-courses cedar shingles on Randolph houses, both full walls and small repairs woven into a weathered face. We use two corrosion-resistant nails per shingle, a breathable layer behind so the backs dry out, and a first course held off the ground. The estimate is written and free.",
+ "housesHeading": "Shingles on older Randolph houses",
+ "houses": [
+  "Randolph is mostly a postwar town, but its older core runs back a long way. The state inventory dates 12 buildings to before 1800, with the oldest recorded in 1713, and it lists 58 Colonial Revival houses. Shingle walls belong on houses like these, on their additions and ells, and on garages and outbuildings built to match.",
+  "Rain is what a shingle wall has to manage. The NOAA normals for 1991 to 2020 record 51 inches of precipitation a year at the town centre. A shingle sheds water well from its face, but if the back stays wet it cups, splits and loosens its nails. We install over a rainscreen mat or a breathable underlayment that leaves a small air space, and stop the bottom course well clear of soil and mulch.",
+  "Coursing is done by hand. Each joint is set at least an inch and a half sideways from the joint below, the courses are spaced so they meet window heads and sills evenly, and the nails sit just above where the next course will cover them. Two stainless or hot-dipped galvanized nails go in each shingle. Plain steel nails rust and run dark stains down the wall within a few seasons."
+ ],
+ "materialHeading": "Choosing the shingle",
+ "material": [
+  "Western red cedar is dimensionally stable and naturally resistant to decay. White cedar is the classic New England shingle that turns silver-gray in the weather. Left natural, either one weathers from honey to gray over several seasons, faster on the walls that face the weather. Pre-finished shingles, primed or stained on every face at the factory, hold an even color from the start and slow that change. When we weave new shingles into an old wall, the new wood will read lighter for a season or two."
+ ],
+ "permitHeading": "Repairs, re-shingling and the permit",
+ "permit": "Re-shingling a whole wall or house is filed as a building permit with Randolph's Inspectional Services on the second floor of Town Hall, and we file it as the contractor. A small patch of woven shingles is ordinary repair, and the town's inspectors determine whether a particular job needs a permit. If painted trim is disturbed on an older house, ask how lead dust will be contained.",
+ "nearbyHeading": "Hand-coursed cedar we installed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "In Reading, 25 miles north of Randolph, we shingled a gambrel-roofed addition in western red cedar coursed by hand, then trimmed it with new white corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace a few damaged shingles without redoing the wall?",
+   "a": "Yes. Split or missing shingles are cut out, the old nails are cut flush, and new shingles are slid into the gap and nailed. They weather to match over time."
+  },
+  {
+   "q": "Do I need to stain new cedar shingles?",
+   "a": "No. Untreated cedar weathers naturally. A stain or a pre-finished shingle slows the color change and gives an even look sooner."
+  },
+  {
+   "q": "What causes black streaks on my shingle wall?",
+   "a": "Rusting nails are the usual cause. Plain steel fasteners corrode and stain below each head, which is why we only use stainless or hot-dipped galvanized nails."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 normals; Town of Randolph Inspectional Services; our project records."
+}

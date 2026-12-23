@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "arlington",
+ "meta": "Clapboard siding in Arlington, MA: wood, fiber cement or vinyl lap, courses set from the window heads, soft trim rebuilt, district rules checked.",
+ "answer": "In Arlington, Maia Construction puts up new clapboard and patches old clapboard walls, in primed pine or cedar, fiber cement lap or vinyl. We set out each course from the window heads, rebuild soft corner boards and casings before any board is nailed, and the estimate comes in writing at no charge.",
+ "housesHeading": "Where Arlington's clapboard came from",
+ "houses": [
+  "Of the 1,222 Arlington buildings on the Massachusetts Historical Commission's list, 595 carry an 1800s date and 506 a date in the first half of the 1900s; the earliest goes back to 1637. Colonial Revival heads the recorded styles with 307 entries, and there are 82 Greek Revival houses. Both styles were built in narrow lapped boards, and with 47% of homes here dating before 1940 (Census), a good share of Arlington walls started life as clapboard, whatever covers them today.",
+  "Old carpenters did not run every course at one fixed height. They nudged the reveal up or down a little until a butt edge met the top and bottom of each window. We work the same way: a story pole is marked from the head casings and the sills and the layout comes off that stick. When we patch one section, we read the reveal on the surviving boards and repeat it, because a course that drifts even slightly leaves a jog in the shadow lines that shows from the sidewalk.",
+  "Every edge of a clapboard wall butts into trim, so the trim gets inspected first. Corner boards, casings and the water table shed the water running down the face. Arlington has plenty of houses where those pieces were capped in aluminium coil a generation ago, and moisture caught under the metal rots the casing and then the board ends next to it. We pull the coil off, cut out soft wood, replace it, and fit the new clapboards against solid stock."
+ ],
+ "materialHeading": "Choosing the board",
+ "material": [
+  "The lap profile stays the same whichever material carries it. Pine or cedar, primed on the face, back and cut ends, is the true match for an old wall and the only choice that vanishes into a patch once the paint goes on. Fiber cement lap is heavier, cannot rot and keeps a paint film longer and suits a whole elevation. Vinyl clapboard sits at the low-maintenance end, but up close its thicker butt and overlapping joints give it away next to original wood."
+ ],
+ "permitHeading": "District commissions and the building permit",
+ "permit": "Seven local historic districts sit inside Arlington: Avon Place, Broadway, Central Street, Jason-Gray, Mount Gilboa-Crescent Hill, Pleasant Street and Russell Street. For a house in one of them, swapping wood for another siding on a wall that faces a public way may require approval from that district's commission, so we settle that before ordering. Sitting inside a National Register district, such as Arlington Center or Kensington Park, puts no such limit on a private owner. Inspectional Services takes building permit applications through the town's online portal; we prepare and submit ours.",
+ "nearbyHeading": "Our closest photographed lap job, in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "About four miles north of Arlington, in Woburn, we re-sided a ranch, replaced its windows and built a curved PVC casing on site for a Palladian arch. The photographs show lap courses running into custom trim. The siding there is vinyl, so they show layout and trim work rather than wood clapboard."
+ },
+ "faqs": [
+  {
+   "q": "One wall of our house needs new clapboards. Will they match the rest?",
+   "a": "In wood, nearly always. We read the reveal and the butt thickness off the old boards, and a profile no lumberyard stocks can be milled to order. Painted with the wall, the new courses blend in."
+  },
+  {
+   "q": "Does clapboard need a rain screen gap?",
+   "a": "A thin drainage space, made by a textured housewrap or narrow furring strips, lets the back of each board dry, which helps paint last. It pushes the face out slightly, so casing depth is worked out at the same time."
+  },
+  {
+   "q": "Cedar or primed pine?",
+   "a": "Cedar holds up to decay and swells less in wet weather. Finger-jointed pine, primed at the mill, is cheaper and takes paint well. Both last when every face is primed and the bottom course stays well above the soil."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+}

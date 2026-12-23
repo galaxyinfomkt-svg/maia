@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "medford",
+ "meta": "Siding repair in Medford, MA: cracked vinyl after deep freezes, leaks traced to the source, storm damage photographed for insurance. Free estimate.",
+ "answer": "Maia Construction repairs siding in Medford: cracked or blown-off vinyl, split clapboards, leaks behind a wall and storm damage, tracing the cause before anything is patched. We come from our Charlton shop, 55 road miles by I-90 and Route 20, and give a free written estimate.",
+ "housesHeading": "Deep cold, brittle panels and leaks that travel",
+ "houses": [
+  "Medford averages 26 days a year when the temperature never climbs above freezing, and about 2 nights at or below zero (NOAA PRISM, 1991-2020). Vinyl stiffens as it ages, and on those days an old panel shatters instead of flexing: a ladder leaned against it, a shovel, a hockey puck. A crack that appears in January usually says as much about the panel's age as about the blow, and the repair plan takes that into account.",
+  "A stain on an inside wall rarely sits under the opening that let the water in. Water that gets past a missing kick-out flashing or an unflashed window head runs down the sheathing and surfaces several feet away, sometimes a floor lower. Before replacing anything we look above and to each side of the damage, and on a two-family that can mean checking the upstairs unit as well.",
+  "Matching is the hard part of every vinyl repair. Faded siding never matches new stock from the same line, and profiles sold a few decades ago are often discontinued. The usual answer is to borrow sound panels from a hidden elevation, the back wall or behind a porch, use them at the repair, and put the new panels where nobody looks. When rot has spread far enough that patching costs more than it saves, the estimate says so plainly."
+ ],
+ "materialHeading": "Matching the piece to the wall",
+ "material": [
+  "For vinyl we take a sample of the existing panel to compare profile, exposure and colour. For wood clapboard we match board width and reveal and back-prime the new piece. For cedar we weave single shingles into the course. Fasteners follow the original system: vinyl hung loose, wood face-nailed, cedar with stainless. A repair that ignores the wrap behind the panel only moves the leak, so torn housewrap is patched and taped before the siding goes back on."
+ ],
+ "permitHeading": "Small repairs, larger repairs and insurance",
+ "permit": "The state code exempts small ordinary repairs from a building permit, and where that line falls on a given job is up to Medford's Building Department. A larger section of wall, or storm work an insurer is paying for, is handled as permit work and we file it online. For insurance claims we photograph the damage before, during and after the repair, and the written estimate lists each damaged area separately.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "A storm pulled panels off my house. What first?",
+   "a": "Photograph every side of the house before anything is moved, keep the loose pieces if you can, and keep water off any exposed sheathing. Then call for an estimate; the photographs help both the repair and the claim."
+  },
+  {
+   "q": "Can one cracked panel be replaced by itself?",
+   "a": "Usually. The course above is unlocked with a zip tool, the damaged panel is cut out and a matching one is hung and locked back in, without disturbing the rest of the wall."
+  },
+  {
+   "q": "Why does a new panel look different from the old ones?",
+   "a": "Years of sun shift the colour of vinyl. New stock starts at the original shade, which is why we move older panels from a hidden wall to the repair and put the new ones out of sight."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS PRISM 1991-2020; 780 CMR; our route from the Charlton shop; our project records."
+}

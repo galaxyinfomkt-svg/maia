@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "weymouth",
+ "meta": "Clapboard siding in Weymouth, MA for Greek Revival and Colonial Revival houses: matched reveal, period trim kept, wood, fiber cement or vinyl.",
+ "answer": "On Weymouth houses Maia Construction puts up lapped clapboard in wood, fiber cement or vinyl, set to the exposure the house already shows. Rotted corner boards, casings and water tables on older homes get fixed before a single new board is nailed.",
+ "housesHeading": "Clapboard on Weymouth's older streets",
+ "houses": [
+  "The town's paper trail runs deep. Weymouth holds 1,190 entries in the state's historic inventory, with 672 dating from the 1800s and the earliest from 1636. Greek Revival tops the list at 180, then Colonial Revival at 132 and Italianate at 86, and each of those styles wears lapped siding boxed in by broad corner pilasters, a sloped water table at the sill line and window casings proportioned to the front.",
+  "Five National Register districts lie in town, including Central Square, Front Street and Sea Street. A Register listing does not by itself limit what an owner can do to a private house, and the state inventory shows no local historic district in Weymouth. Owners there still often want the clapboard to look right, and that comes down to reveal and trim more than to material.",
+  "Exposure comes first. Antique boards can show as little as a few inches and change from the street side to the back. We tape the existing courses, adjust the layout so a board edge lands at each window head and sill, and wrap the lines around to the walls that stay."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Wood clapboard in pine or cedar belongs where the old wood defines the house, and every board is sealed on both faces before hanging so it stays flat. Fiber cement lap gives a crisp shadow line and does not rot, though its stock reveals start wider than the narrowest antique boards. Vinyl clapboard works on a later house or a secondary wall. Trim comes first in every case: corner boards and casings are repaired or remade in wood or PVC, and old aluminum wrap is removed so the wood beneath can be inspected."
+ ],
+ "permitHeading": "Lead, permits and the Register",
+ "permit": "Layers of old paint on a pre-1978 house can include lead, so get a written answer on how scraping, tear-off and cleanup will be managed. Siding replacement is on Weymouth's list of work that needs a building permit, and we file it with the Department of Municipal Licenses and Inspections (Building).",
+ "nearbyHeading": "Lap siding and trim in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 21 miles northwest, we sided a ranch in vinyl clapboard and fitted a curved PVC casing over a Palladian window. It shows lap layout and trim; it is not a wood clapboard restoration."
+ },
+ "faqs": [
+  {
+   "q": "Can you repair part of a clapboard wall?",
+   "a": "Yes. Split or rotted boards are cut out at staggered joints and new boards of the same width are woven in, then primed and painted with the wall."
+  },
+  {
+   "q": "Will fiber cement look right on a Greek Revival?",
+   "a": "On the walls it can, if the reveal is kept narrow and the wide corner boards and frieze stay. The trim carries the style."
+  },
+  {
+   "q": "Is a historic district review needed?",
+   "a": "The state inventory lists no local historic district in Weymouth, and National Register status alone does not require review. The building permit still applies."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); National Park Service National Register FAQ; EPA RRP rule (40 CFR 745); Town of Weymouth Building Permit Information (read 2026-12-23 via search summary); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "woburn",
+ "meta": "Clapboard siding in Woburn, MA: Italianate and Colonial Revival trim kept, exposure matched, rot repaired first, Baldwin Homestead district rules noted.",
+ "answer": "Maia Construction installs and restores clapboard on Woburn homes in primed wood, fiber-cement lap or vinyl clapboard. We repair corner boards, casings and the water table first, match the existing exposure, and line up the courses with the window heads. The written estimate is free.",
+ "housesHeading": "Woburn's nineteenth-century clapboard",
+ "houses": [
+  "The state's historic inventory lists 841 Woburn buildings, and 492 of them date from the 1800s. The styles recorded most are Colonial Revival with 99 entries, Italianate with 93 and Greek Revival with 68, and the oldest dated building goes back to 1642. The Census adds that 19% of today's homes were built before 1940. Together those figures describe a deep stock of clapboard houses whose trim carries the style: bracketed cornices and tall window hoods on Italianate fronts, wide corner pilasters on Greek Revival.",
+  "On that kind of house, siding is the easy part and trim is the hard part. Before boards go on, we inspect the corner boards, casings, water table and frieze, repair or remake rotted pieces to their original dimensions, and strip any aluminum that was bent over them, since that cladding traps water and hides soft wood. The new clapboard then meets trim that is sound and correctly sized.",
+  "Exposure is matched to the house. Older clapboard was often laid with a narrow reveal, and we measure it wall by wall. When a full wall is replaced, courses are laid out from bottom to top so a board edge lands at each window head and sill, avoiding slivers. On partial walls, the new boards are feathered into the old with staggered joints."
+ ],
+ "materialHeading": "Picking the board",
+ "material": [
+  "For a house in the inventory, or any period house that will stay painted, primed pine or cedar clapboard, back-primed before it goes up, is the faithful choice, and it can be milled to match an old profile. Fiber-cement lap delivers the painted-board look without rot, but it is heavy and exposes every wave in the wall. Vinyl clapboard is the low-upkeep option, though its seams and fat bottom edge show up close, and beside ornate trim it can look flat. Our Woburn photos show the vinyl route done with care: lap siding finished against custom PVC trim."
+ ],
+ "permitHeading": "Historic district, permit and lead",
+ "permit": "Woburn has two local historic districts, the Baldwin Homestead Historic District and its expanded area. Inside them, an exterior change visible from a public way can need a certificate from the district commission before work begins. Elsewhere, National Register listings such as the Middlesex Canal district do not by themselves restrict a private owner. The building permit goes to Inspectional Services on the CitizenServe portal, filed by us. Stripping painted clapboard on a house built before 1978 is covered by federal EPA lead-safe rules, so ask in writing how the work will be contained.",
+ "nearbyHeading": "The clapboard job in our photos",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The lap-and-trim job we photographed is a Woburn ranch: vinyl siding, replacement windows, a bay window, and curved PVC trim made on site for a Palladian arch. It shows the detailing in vinyl, not wood."
+ },
+ "faqs": [
+  {
+   "q": "My house is in the Baldwin Homestead district. Can I switch to vinyl?",
+   "a": "That is the commission's decision, not ours. Ask before choosing a material; we can supply product samples and drawings for the application."
+  },
+  {
+   "q": "Can you mill clapboard to match my old boards?",
+   "a": "Wood clapboard can be ordered or milled to a matching width and thickness. We bring a piece of the original to the supplier."
+  },
+  {
+   "q": "Why do you repair trim before siding?",
+   "a": "New siding fits against the trim. If the trim is rotten or the wrong size, the siding locks the problem in."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); M.G.L. c. 40C; National Park Service, National Register FAQ; EPA RRP rule; City of Woburn Inspectional Services (woburnma.gov, applications and documents, read 2026-12-23); our project records."
+}

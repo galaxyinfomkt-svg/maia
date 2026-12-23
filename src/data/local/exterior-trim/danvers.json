@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "danvers",
+ "meta": "Exterior trim in Danvers, MA: rotted fascia, soffit, corner boards and casings rebuilt in PVC or wood, ice-dam damage fixed and vents matched.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Danvers homes, from fascia and soffit to corner boards, rake boards, window casings and porch parts. Rot is cut back to sound wood, PVC goes where water sits, and shaped profiles are matched or cut on site. Estimates are written and free.",
+ "housesHeading": "Frost, thaw and the joints in the trim",
+ "houses": [
+  "NOAA's 1991-2020 normals give Danvers about 116 frost nights a year, anywhere from 90 to 133, and around 2 nights at or below zero. Trim lives through every one of those cycles. Paint cracks at a miter, water enters the end grain, freezes, and opens the joint a little further. The failures collect at the same points: fascia behind gutters, the lower end of corner boards, flat sills and the bases of porch posts.",
+  "The roof adds its share. The code sets a ground snow load of 50 psf for Danvers, so snow can sit on roofs through long cold spells, and when attic heat melts it from below, the water refreezes at the eave into an ice dam. Backed-up water soaks the fascia and soffit, and the first signs are peeling paint in a stripe under the gutter, a sagging soffit, or icicles growing out of the soffit vents.",
+  "Ornament is part of the trim here. The historic inventory lists 31 Victorian Eclectic buildings in town, houses with brackets, turned posts and patterned boards, beside far more Greek Revival and Italianate houses with heavy cornices. Copying a profile means taking a sound piece as a pattern, not ordering the nearest stock molding."
+ ],
+ "materialHeading": "Cellular PVC, wood and attic air",
+ "material": [
+  "Cellular PVC goes on fascia, sills, the foot of corner boards and anything near a roof, because it cannot rot and holds paint well. Where a profile is shaped, it is reproduced in PVC cut on site or in wood. Sills get a pitch away from the wall. New soffit gets intake venting sized for the attic, so the roof deck stays cold and ice dams lose their fuel. Rotten wood is never wrapped in aluminum on our jobs. Ask the estimator to show which boards are being replaced and how far the rot is assumed to run."
+ ],
+ "permitHeading": "Trim inside a historic district",
+ "permit": "Replacing trim in kind is normally an ordinary repair. Inside the Glen Magna Estate, Holten House or Salem Village local historic districts, though, a visible change to cornices, casings or porch parts can need the district commission's certificate first. Where framing is involved, such as a porch rebuild, we file a building permit with Inspectional Services. On a pre-1978 house, scraping painted trim brings in the EPA's lead-paint renovation rule.",
+ "nearbyHeading": "An arched casing shaped on site",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The trim job we have photographed nearest Danvers is in Woburn, 13 miles southwest. Its arched Palladian window got a curved PVC casing that we shaped on site to the opening, because no stock piece fit."
+ },
+ "faqs": [
+  {
+   "q": "Paint keeps peeling on my window sills. Is the paint the problem?",
+   "a": "Usually the sill is. A flat sill holds water, and paint will not stay on wet wood. Rebuilding the sill with a pitch, in PVC or sound wood, fixes the cause."
+  },
+  {
+   "q": "Can a porch column be repaired instead of replaced?",
+   "a": "Often the rot is only at the base. The bottom is cut off and a new base made, raised so the end grain does not sit in water."
+  },
+  {
+   "q": "Does new soffit change anything in the attic?",
+   "a": "It can, for the better. Vented soffit lets outside air into the attic, and the venting is sized so the attic can breathe."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020 normals; 780 CMR 10th ed. Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; EPA RRP rule; Town of Danvers Inspectional Services (danversma.gov, read 2026-12-23 via search summary); our project records."
+}

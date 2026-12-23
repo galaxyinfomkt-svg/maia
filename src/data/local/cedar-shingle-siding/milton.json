@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "milton",
+ "meta": "Cedar shingle siding in Milton, MA: hand-coursed walls for Capes and Craftsman houses, stainless nails, a drying gap, and weaving in single shingles.",
+ "answer": "Maia Construction hand-courses red and white cedar shingles on Milton homes, from a full wall on a Cape to a few dozen shingles woven into a weathered gable. Each shingle gets two corrosion-resistant nails over a breathable layer that lets its back dry. The written estimate is free.",
+ "housesHeading": "Fifty-one inches of rain on a wood wall",
+ "houses": [
+  "The NOAA climate normals for 1991 to 2020 put Milton's yearly precipitation at 51 inches, with much of it falling in long autumn and spring storms. A cedar shingle handles water well as long as it can dry from both faces. Shingles nailed straight onto building paper over tight sheathing stay damp on the back, cup, and split along the grain. We install over a rainscreen mat or a breathable underlayment, so each course has a thin air space behind it.",
+  "The state inventory lists 306 Craftsman buildings in Milton and 168 Capes, two forms where shingle walls belong. A Craftsman often pairs shingles above with lap siding below, or flares the bottom course over a belt board; a Cape is frequently shingled on every face. Coursing is laid out so the lines meet window heads and sills evenly, and every joint sits at least an inch and a half from the joint in the course below.",
+  "Fasteners decide how a shingle wall ages. Plain steel nails rust within a few seasons and leave a dark streak under each head. We use stainless or hot-dipped galvanized nails, two per shingle, set just above the next course so they are hidden."
+ ],
+ "materialHeading": "Red or white, natural or pre-finished",
+ "material": [
+  "Western red cedar stays more stable and resists decay; white cedar is the traditional coastal shingle and silvers to the gray seen on older New England houses. Natural shingles weather from honey to silver over a few seasons, unevenly at first, with the sheltered walls changing slowest. Pre-finished shingles arrive primed or stained on all sides, which slows that change and gives a uniform color from the first day. On a repair, new natural cedar will look lighter than its neighbors for a season or two before it catches up."
+ ],
+ "permitHeading": "Permits for shingle work",
+ "permit": "A full re-shingle is filed as a building permit with Milton Inspectional Services, and the town accepts those applications only through its online portal; we submit it as the contractor. Weaving a handful of shingles into an existing wall is ordinary repair, and the inspectors are the ones who say whether a given job needs paperwork. On older painted trim around the shingles, ask how disturbed paint will be contained.",
+ "nearbyHeading": "A shingle wall we coursed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar work is in Reading, 19 miles north of Milton: western red cedar shingles coursed by hand on a gambrel-roofed addition, finished with new white corner boards and trim."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace only the split shingles on my gable?",
+   "a": "Yes. Damaged shingles are cut out, the nails beneath are sheared off, and new ones are slid in and fastened. Expect the new pieces to look brighter until they weather."
+  },
+  {
+   "q": "Should cedar shingles be painted or left natural?",
+   "a": "Either works. Natural or stained shingles need the least upkeep. Solid paint looks crisp but has to be renewed and can trap moisture if the back cannot dry."
+  },
+  {
+   "q": "Why do my shingles curl at the bottom?",
+   "a": "Cupping usually means the back stays wetter than the face: no drying space, a missing first-course clearance, or a gutter overflow. Fixing the cause comes before new shingles."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 normals; Massachusetts Historical Commission inventory (MACRIS); Town of Milton Inspectional Services; our project records."
+}

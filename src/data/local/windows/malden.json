@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "malden",
+ "meta": "Replacement windows in Malden, MA: insert or full-frame, sash-weight pockets, glass by elevation, electric heat and the 2026 Mass Save rules.",
+ "answer": "Maia Construction installs replacement windows in Malden homes. Every opening gets its own measurements and its own decision, an insert where the old frame is sound or a full-frame unit where it is not, and each new window sits on a flashed sill pan. You receive a written price for each opening at no charge.",
+ "housesHeading": "Old frames, electric heat and three floors of openings",
+ "houses": [
+  "Many older Malden windows are original wood double-hungs that still run on sash cords. Behind the side casings are the hollow channels where the counterweights travel, and those channels connect to outside air. Leave them empty behind a new unit and the window has a cold flue on either side. With the cords and counterweights pulled, we pack the channels with insulation or a foam made for window work, one that will not bow the new frame.",
+  "Heating fuel shapes the glass decision here. Among Malden's 26,042 occupied homes, the Census finds 16,006 on utility gas, 6,068 (23%) on electricity and 2,553 on oil. Electric resistance heat is an expensive way to warm a room, so in an electrically heated apartment the drafts around sash and frame are worth chasing first, and better glass second.",
+  "On a two-family or three-decker, the openings on each floor were framed by hand and seldom agree to the fraction, however alike they look. We take three readings across and three top to bottom on every opening and size the unit to the tightest. A soft sill or a frame pushed out of square means a full-frame replacement for that opening. Bedroom openings are checked so the new sash leaves enough clear space to escape through in a fire."
+ ],
+ "materialHeading": "Glass, coatings and the 2026 rebate picture",
+ "material": [
+  "Coatings are picked wall by wall. North- and west-facing glass loses the most heat, so a lower U-factor pays off there; on a south wall, a coating that lets winter sun through can help. National Grid supplies both Malden's electricity and its gas, and it sponsors Mass Save. The 2026 Mass Save offer of $75 a window is narrow: the old windows must be single-pane and counted first in a Home Energy Assessment, and the new ones must be ENERGY STAR Most Efficient models. Terms change, so confirm at masssave.com. On the federal side, the Energy Efficient Home Improvement Credit ended with improvements made through December 31, 2025; a window put in during 2026 earns nothing from it."
+ ],
+ "permitHeading": "Permit, energy code and old paint",
+ "permit": "We file the window permit with Malden's Inspectional Services through the city's online portal. On the state's energy code list, Malden is shown as a stretch code community from January 1, 2017. Old sashes usually carry layers of paint that may contain lead, and taking them out falls under the EPA's RRP rule; get the containment and cleanup plan in writing.",
+ "nearbyHeading": "Window work six miles away",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest window job in our photo gallery is 6 miles northwest in Woburn: a ranch that got replacement windows and a bay as part of a full exterior, with PVC trim around the bay."
+ },
+ "faqs": [
+  {
+   "q": "Do all the windows in our building have to be done at once?",
+   "a": "No. Windows can be replaced floor by floor or unit by unit. Ordering the same model, color and grille pattern for each phase keeps the building consistent from the street."
+  },
+  {
+   "q": "Condensation shows up between the two panes. What does that mean?",
+   "a": "The seal around the insulated glass has let go and moist air got in, a frequent failure in double-glazed units made in the 1990s. If sash and frame are still sound, a new glass unit can sometimes be fitted; if they are worn too, replacing the whole window is the sounder choice."
+  },
+  {
+   "q": "When does a window need full-frame replacement?",
+   "a": "When the sill is soft, the frame has racked, or the interior trim is coming off anyway. An insert slides into the old frame and leaves the inside casing alone, which works only if that frame is solid and square. The call is made separately for each opening."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Mass. DOER stretch code adoption list (2026-11-03); EPA RRP rule; City of Malden permit FAQ (read via search summary 2026-12-23); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "weymouth",
+ "meta": "Exterior trim in Weymouth, MA: Victorian Eclectic brackets and cornices, fascia behind gutters, vented soffit, PVC sills and casings.",
+ "answer": "Maia Construction rebuilds exterior trim on Weymouth homes, from the cornices and brackets of a Victorian house to the fascia and soffit of a ranch. Rot-prone pieces are remade in cellular PVC, and visible profiles are copied in wood or PVC.",
+ "housesHeading": "Where trim fails in Weymouth",
+ "houses": [
+  "The state inventory counts 105 Victorian Eclectic buildings in Weymouth, a style that piled on trim: bracketed cornices, turned porch posts, spindle friezes, decorative gable boards. Each of those pieces has end grain and joints that hold water. Decay usually begins at the top of a bracket where it meets the soffit, the base of a porch post and the ends of rails, places you see only from a ladder.",
+  "Snow and ice add to the load at the roof edge. The building code sets Weymouth's ground snow load at 35 psf, and when that snow melts against a cold eave it can freeze into a dam. The dam pushes water up under the shingles and behind the fascia, and the rot shows later as a soft board behind the gutter or a soffit sagging between rafter tails.",
+  "On post-war houses the trim is plainer but fails the same way: a plywood soffit that delaminates, a fascia rotted behind an aluminum gutter, a corner board soft at the bottom where it meets the grade or a deck."
+ ],
+ "materialHeading": "Choosing PVC or wood, piece by piece",
+ "material": [
+  "Cellular PVC goes where water sits: fascia, the lower part of corner boards, window sills, porch skirt boards and rail caps. Sills are pitched away from the wall. Where a historic profile is visible, it is copied in wood or in PVC milled to the same shape and painted to match. New soffit is vented and the vent area matched to the attic, so the roof stays colder and the gutter goes back on solid PVC."
+ ],
+ "permitHeading": "Trim and the building office",
+ "permit": "Like-for-like trim repair is usually ordinary repair work in Weymouth; porch rebuilds and trim replaced as part of a siding job fall under a building permit from the Department of Municipal Licenses and Inspections at 75 Middle Street. We remove old aluminum wrap to inspect the wood beneath, and we photograph rot before covering it.",
+ "nearbyHeading": "Curved PVC trim made on site",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "A Woburn ranch, 21 miles northwest, had a Palladian window with an arched head no stock casing would fit. We laid out the curve on the house, cut and joined PVC to it in the driveway, and set it before siding the wall."
+ },
+ "faqs": [
+  {
+   "q": "Can rotted brackets be copied?",
+   "a": "Yes. A sound bracket, or the most intact surviving piece, serves as the template, and new ones are cut in wood or PVC to the same profile."
+  },
+  {
+   "q": "Why is paint peeling only along my eaves?",
+   "a": "Moisture is getting into the fascia or soffit from behind, often from a gutter or an ice dam. Repainting will not hold until that is fixed."
+  },
+  {
+   "q": "Will PVC trim look plastic?",
+   "a": "Painted, it looks like painted wood. Left white, its surface is smooth and even, which suits a plain modern house better than an old one."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); 780 CMR Table 301.2(2); Town of Weymouth Building Permit Information (read 2026-12-23 via search summary); our project records."
+}

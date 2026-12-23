@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "lynn",
+ "meta": "Exterior trim in Lynn, MA: three-decker porches, fascia and soffit, corner boards and casings rebuilt in PVC or wood, attic venting checked.",
+ "answer": "Exterior trim on Lynn houses is rebuilt by Maia Construction: fascia, soffit, rakes, corner boards, window casings, and the porches and columns of two-families and three-deckers. Wet spots get cellular PVC; period profiles are copied in wood or PVC. The written estimate is free.",
+ "housesHeading": "Porches, eaves and edges",
+ "houses": [
+  "Stacked porches are the signature of a Lynn three-decker, and the Census counts 6,453 homes in the city's three- and four-unit buildings. Each porch level has a ceiling, a beam, columns or posts and a roof edge where it meets the main wall. Water collects at column bases and where the porch roof dies into the siding, and those joints rot first. A porch repair often means new column bases and new trim around the beam.",
+  "Winter adds the roof edge. The building code sets Lynn's ground snow load at 40 psf, and NOAA counts 24 days a year when the temperature stays below freezing. In those spells, attic heat melts snow on the roof, the water freezes again at the eave, and the ice dam that builds there pushes water into the fascia and soffit.",
+  "Wrapped trim needs opening. Aluminium coil over casings and fascia was a common fix on older houses, and water behind it cannot dry. Stains at the seams, loose metal and soft spots when pressed are signs that the wood behind it is going."
+ ],
+ "materialHeading": "PVC for wet spots, copied profiles for the front",
+ "material": [
+  "Cellular PVC suits the parts of a Lynn house that stay wet: porch skirts and column bases, fascia behind gutters, the bottom of corner boards and window sills. It can be painted to match. On an Italianate or Queen Anne front, brackets, crown and casing profiles are reproduced in wood or PVC to match the originals. Soffits are vented to the attic when replaced, so cold air at the eaves keeps the roof edge from melting snow."
+ ],
+ "permitHeading": "When trim work needs a permit",
+ "permit": "Trim repair in kind is usually an ordinary repair; porch rebuilding or changes to the roof edge can need a permit. Lynn's Inspectional Services Department, in City Hall, Room 401, decides, and it accepts applications through its online portal.",
+ "nearbyHeading": "Trim on a rebuilt porch",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 46 miles west, our crew rebuilt the front porch of a Dutch Colonial and trimmed it out along with new blue-grey vinyl siding. The photos show the porch and trim details."
+ },
+ "faqs": [
+  {
+   "q": "Can a three-decker porch be trimmed in PVC?",
+   "a": "Yes. Skirts, column wraps and beam trim can all be PVC, which handles the water that collects on each level. Structural posts and beams stay wood or are replaced in kind."
+  },
+  {
+   "q": "Why does my soffit sag?",
+   "a": "Usually water from the roof edge has softened the soffit or its nailers. The fix is to cure the roof-edge leak and replace the damaged wood."
+  },
+  {
+   "q": "Does PVC trim need painting?",
+   "a": "It comes white and needs no paint, but it can be painted when a colour is wanted; light colours are the safer choice in full sun."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); NOAA RCC-ACIS 1991-2020 normals; 780 CMR 10th ed. Table 301.2(2); City of Lynn Inspectional Services page (read via search summary 2026-12-23); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "wakefield",
+ "meta": "Window replacement in Wakefield, MA: sash-weight openings in older houses, insert or full-frame, and the rebate picture under the municipal light plant.",
+ "answer": "For Wakefield homes, Maia Construction sizes each replacement window to its own opening, flashes it with a pan beneath the sill and seals it with low-expansion foam. The written estimate prices every opening separately and says whether it gets an insert or a new frame.",
+ "housesHeading": "Old openings, new units",
+ "houses": [
+  "About 32% of Wakefield's houses were built before 1940, according to the Census, and windows of that era hung on ropes and iron weights. Pulling the old sash leaves the weight pockets on each side open to outdoor air. We remove the weights and fill the pockets with insulation before the new unit goes in, so the replacement does not sit between two cold voids.",
+  "Frames that have stood for generations are seldom square. We take width and height at top, middle and bottom, then order to the tightest reading so the gap around the new unit stays even and seals well. A rotted sill or a twisted jamb rules out an insert, because it will never latch tight; those openings come out down to the rough framing and get a new frame. In bedrooms we confirm the escape opening before ordering, since a bulky insert can make it too small for the code.",
+  "Fuel decides how much better glass is worth. The Census counts 48% of Wakefield's occupied homes heated with gas, 33% with oil and 15% with electricity. Oil and electric heat cost the most per unit of warmth lost, so in those houses the glass coating is picked for the way each wall faces and the gap around every frame is sealed with care."
+ ],
+ "materialHeading": "Glass and frame choices",
+ "material": [
+  "A double-glazed unit with a low-e coat handles most Wakefield openings; triple glazing earns a place on the shaded, windward sides of an electrically heated house. When the old frame is solid, the insert route leaves the plaster and interior casings untouched. Insulated glass from the 1990s that has turned milky has a failed seal. Marvin and Pella units appear in our job photos, and the scope names the make and model you are getting."
+ ],
+ "permitHeading": "Rebates and the window permit",
+ "permit": "Power in town is supplied by the Wakefield Municipal Light Department, and a municipal light plant sits outside the electric side of Mass Save, while National Grid, which serves gas customers here, is a sponsor. The 2026 Mass Save window offer is $75 an opening, and it applies only where single glazing logged in a Home Energy Assessment gives way to ENERGY STAR Most Efficient units; confirm the terms at masssave.com before counting on it. The federal tax credit stopped at installations finished by December 31, 2025. The town takes window permit applications online through ViewPoint Cloud.",
+ "nearbyHeading": "Replacement windows in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The full exterior we photographed in Woburn, 5 miles southwest of Wakefield, included replacement windows and a new bay alongside the siding."
+ },
+ "faqs": [
+  {
+   "q": "Should I keep my old wood windows?",
+   "a": "Sound sashes can be weatherstripped and paired with a storm panel. Soft sills, loose glazing and rotted sash joints point toward replacement."
+  },
+  {
+   "q": "Can windows be replaced in winter?",
+   "a": "Yes. We finish and seal one window before removing the next, which keeps the heat in and every room closed up."
+  },
+  {
+   "q": "Does window work need a permit in Wakefield?",
+   "a": "Yes. Window replacement is on the town's list of permits applied for online, and we handle the application as the contractor."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Town of Wakefield Inspectional Services & Zoning (read 2026-12-23 via search summary); our project records."
+}

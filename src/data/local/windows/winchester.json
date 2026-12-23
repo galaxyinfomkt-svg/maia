@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "winchester",
+ "meta": "Replacement windows in Winchester, MA: insert or full-frame, sill pan flashing, sash-weight pockets insulated, Mass Save rules for single-pane windows.",
+ "answer": "Maia Construction replaces windows in Winchester homes, as insert units that keep the interior trim or as full-frame units where the sill is soft. Every opening is measured at three points, flashed with a sill pan and sealed with low-expansion foam. Estimates are written and free.",
+ "housesHeading": "Pre-war windows and how they are replaced",
+ "houses": [
+  "The Census dates 39% of Winchester's homes to before 1940, and houses of that age were built with double-hung wood windows hung on cords and iron weights. The weights ride in hollow pockets on each side of the frame, and once the cords are gone those pockets are empty channels that let cold air into the wall. A replacement is the chance to fill them with insulation before the new unit is set.",
+  "No two openings on an old house are quite alike, so each one is measured across the top, middle and bottom and up both sides, and the new unit is sized to the tightest reading. Where the original frame and sill are solid, an insert unit slides into the old frame and the plaster-side casing stays untouched, which matters on a house with good period woodwork. Where the sill gives under a screwdriver or the frame has racked, everything comes out to the studs, the opening is rebuilt, and a full-frame window is set with new casing outside.",
+  "Rain that gets past any window has to leave the wall, so a formed pan goes under each unit and directs it outward. The gap around the frame is filled with a foam made to expand gently, so the jambs stay straight and the sash still slides. Glass coatings are picked wall by wall, letting more winter sun in on the south face and holding back afternoon heat on the west. Sleeping rooms keep an opening large enough for escape, and only one hole in the house is open at any time."
+ ],
+ "materialHeading": "Window lines and glass",
+ "material": [
+  "Marvin and Pella units appear in our job photos, and the choice between lines follows the house: a wood interior where period trim surrounds the sash, a clad or vinyl unit where low upkeep counts for more. Insulated glass made in the 1990s tends to cloud over once its edge seal gives out, and a clouded unit is replaced, not cleaned. In Winchester about 24% of homes burn oil for heat and 58% burn gas, so every drafty sash shows up on a fuel bill. Before signing, ask which installation method is quoted for each opening and the reason for it."
+ ],
+ "permitHeading": "Permits, rebates and the end of the tax credit",
+ "permit": "Window replacement usually needs a building permit in Winchester, filed online through the town's ViewPoint Cloud portal; we file it as the contractor. Eversource and National Grid serve the town and both sponsor Mass Save, which lists $75 per window in 2026 when single-pane windows, counted first in a Home Energy Assessment, are replaced with ENERGY STAR Most Efficient models; check masssave.com for current terms. The federal home-improvement credit ended for work after December 31, 2025.",
+ "nearbyHeading": "Windows we photographed in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest window photographs are from Woburn, 2 miles northwest, where a ranch got new replacement units throughout, a bay at the front and a curved PVC casing shaped around its Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "My sashes are original. Is restoring them an option?",
+   "a": "Yes, if the wood is sound. Reglazing, new cords and a good storm window keep the look of a period house. Sashes that are rotted through, or frames that have racked, are better replaced."
+  },
+  {
+   "q": "Will the inside trim be disturbed?",
+   "a": "Not with an insert unit, which is installed from the frame inward. A full-frame job removes the old frame, and the interior casing is reset or replaced."
+  },
+  {
+   "q": "What does a Home Energy Assessment have to do with windows?",
+   "a": "Mass Save counts single-pane windows during the assessment, and only those counted can qualify for its per-window incentive. Book it before the windows are ordered."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); masssave.com; irs.gov; MassGIS utility layers; Town of Winchester Building Department (winchester.us, read 2026-12-23); our project records."
+}

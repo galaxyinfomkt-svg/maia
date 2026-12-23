@@ -394,5 +394,10 @@
   "25040",
   "301.2",
   "673500"
- ]
+ ],
+ "researched": {
+  "permitOffice": "City of Woburn Inspectional Services, City Hall, 10 Common Street, Woburn, MA 01801. Applications are fully digital and processed through the city's CitizenServe Online Permitting Portal.",
+  "source": "https://www.woburnma.gov/government/inspectional-services/applications-documents/",
+  "checked": "2026-12-23"
+ }
 }

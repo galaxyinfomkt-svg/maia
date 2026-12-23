@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "quincy",
+ "meta": "Clapboard siding in Quincy, MA for Colonial Revival, Four-square and Italianate houses: matched exposure, trim first, and local historic district rules.",
+ "answer": "Maia Construction installs clapboard on Quincy houses in primed wood, fiber-cement lap or vinyl clapboard, matching the existing exposure and planning courses to meet window heads evenly. Corner boards, casings and water tables are repaired before the siding, and the estimate is free and written.",
+ "housesHeading": "Quincy's 1,344 inventoried buildings",
+ "houses": [
+  "Quincy has 1,344 buildings in the Massachusetts Historical Commission inventory. Colonial Revival leads with 501 entries, and the list also holds 79 Four-squares and 50 Italianate houses. Each style leans on clapboard and trim in its own way: the Four-square on plain, even courses and wide corner boards, the Italianate on tall windows with heavy caps and deep eaves, the Colonial Revival on crisp casings and a water table at the base.",
+  "Matching the profile is the core of the work. Exposure is measured at several points, because old walls were not always consistent, and the new boards follow it. Courses are planned so that a full board, not a sliver, lands at the top of each window and door. Wood boards are primed on the back and ends before they go up, which keeps them from cupping as they take on and give off moisture.",
+  "The trim is fixed before any board is hung. Rotted corner boards, casings and water tables are replaced in kind; wrapping them in aluminium simply traps water against the decay and makes it harder to find."
+ ],
+ "materialHeading": "Three ways to get a clapboard wall",
+ "material": [
+  "The clapboard look can come from primed pine or cedar, from smooth fiber-cement lap, or from vinyl clapboard. Real wood fits a house where the trim and the street call for it and the owner is ready to paint on schedule. Fiber-cement lap paints like wood and does not rot. Vinyl needs no paint but brings thicker corners and channels, which change the look most around Italianate window caps and Colonial Revival casings. Ask how each option will meet the existing trim before choosing."
+ ],
+ "permitHeading": "Local districts and the permit",
+ "permit": "Quincy has three local historic districts: Adams Birthplace, the Adams National Historic Site Complex and the Quincy Center Local Historic District. Inside them, an exterior change visible from a public way can need a certificate from the district commission before work starts. National Register listings such as the Baxter Street Historic District do not on their own restrict a private owner. With any certificate in hand, we file the building permit online with Inspectional Services.",
+ "nearbyHeading": "Clapboard profile on a photographed job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Vinyl in a clapboard profile went onto a Woburn ranch 17 miles northwest of Quincy, as part of a full exterior that also included replacement windows and curved PVC trim cut on site around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "My house is near Quincy Center. Can I change the siding?",
+   "a": "Possibly, but a visible change can need the district commission's certificate first. We check the address before quoting and plan the material around what the commission will review."
+  },
+  {
+   "q": "Can new clapboard match the old on part of a wall?",
+   "a": "Yes. The new boards take the measured exposure of the old ones, and the seam between old and new is placed at a corner or a window where it reads naturally."
+  },
+  {
+   "q": "Why prime the back of a wood clapboard?",
+   "a": "An unprimed back soaks up moisture from the wall while the painted face cannot release it. The board cups and the paint fails; back-priming keeps both faces moving together."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; City of Quincy Inspectional Services Department (quincyma.gov, read 2026-12-23 via search summary); our project records."
+}

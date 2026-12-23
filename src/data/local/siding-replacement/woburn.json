@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "woburn",
+ "meta": "Siding replacement in Woburn, MA: old layers stripped to the sheathing, asbestos-cement handled under state rules, rot photographed and repaired.",
+ "answer": "Maia Construction replaces siding on Woburn homes from the sheathing out: every old layer is removed, damage behind it is photographed and fixed at a rate set in the contract, and the wall gets new drainable wrap and flashed openings before the new siding. You get a free written estimate.",
+ "housesHeading": "Two or three skins deep",
+ "houses": [
+  "Per the Census, 63% of Woburn's homes date from before 1980 and 41% from before 1960. On houses that age, the siding you see is often the second or third skin. An early-1900s house may still have its original clapboard under asbestos-cement shingles from mid-century, with aluminum or vinyl over both. Each layer added thickness and buried whatever was wrong underneath, so our tear-off goes all the way to the boards.",
+  "Asbestos-cement shingles are the material to plan for on a Woburn tear-off. Their removal and disposal fall under MassDEP regulation 310 CMR 7.15, which governs how the work is done and where the waste goes. If our inspection or a lab test shows them, the scope is revised to handle that material under the rule, and the rest of the job is sequenced around it.",
+  "Behind old siding, the weak points are predictable: the sill plate and band joist just above the foundation, sheathing under windows that were never flashed, and the wall below any roof edge without kick-out flashing. We photograph each area, repair it at the contract rate, then install drainable housewrap with taped seams and flash each window and door before new cladding goes up."
+ ],
+ "materialHeading": "Replacing with what",
+ "material": [
+  "With the wall bare, the choice of new cladding is open: standard or insulated vinyl, fiber cement, wood clapboard or cedar shingles. A 1950s cape with no wall insulation gains most from an insulated panel, while an early-1900s two-family with tall walls may suit fiber cement or clapboard that keeps its period look. We write each option into the scope on its own line. When you compare bids, look for full removal of every layer, a named rate for sheathing repair, photo documentation and a stated plan for anything hazardous found under the old siding."
+ ],
+ "permitHeading": "Permit, lead and the written contract",
+ "permit": "Siding replacement in Woburn requires a building permit from Inspectional Services, which accepts applications only in digital form through CitizenServe; we file it. On a home that predates 1978, tearing off painted siding disturbs paint that may contain lead, and federal EPA rules apply, so ask how dust and chips will be contained and cleaned up. The written contract carries start and completion dates, a payment schedule and HIC #204634.",
+ "nearbyHeading": "A replacement we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "The nearest replacement in our photo set is a split-level in Natick, 17 miles southwest, where the old siding was torn off and gray vinyl went up above the original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "How many layers could be on my house?",
+   "a": "On older houses, two or three are possible. We open a small section at the estimate so you know before signing."
+  },
+  {
+   "q": "What does asbestos-cement siding look like?",
+   "a": "Stiff, flat shingles, often gray or white, with a pressed texture or a wavy bottom edge, nailed in overlapping rows. Do not break or sand them; ask for a test."
+  },
+  {
+   "q": "What happens to the old siding?",
+   "a": "It leaves the site with us. A container stays in the driveway during the tear-off, plants and walks are covered, and the ground is swept for nails at the end."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP rule (40 CFR 745); M.G.L. c. 142A; City of Woburn Inspectional Services (woburnma.gov, applications and documents, read 2026-12-23); our project records."
+}

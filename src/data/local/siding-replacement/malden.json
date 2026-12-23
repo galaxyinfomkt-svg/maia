@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "malden",
+ "meta": "Siding replacement in Malden, MA: stripping old layers to the sheathing on 1950-era houses, asbestos-cement shingles, rot repair at an agreed rate.",
+ "answer": "Maia Construction replaces siding on Malden houses by stripping every layer down to the sheathing, repairing what turns up, and installing new wrap, flashing and siding in the material you choose. Hidden damage is billed at a rate set in the written estimate, which costs nothing.",
+ "housesHeading": "Layers under a Malden wall",
+ "houses": [
+  "The typical Malden home was built in 1950, according to the Census, and 56% of the city's housing predates 1960. A house that old has often been re-clad at least once. A common sequence is original wood clapboard or shingle, then a mid-century layer of asbestos-cement or aluminium, then sometimes vinyl on top. When a wall is opened, two layers are expected and three are planned for.",
+  "Asbestos-cement shingles are the layer to identify first. They are hard, flat and often textured on the face, and they can turn up on houses from the 1940s and 1950s, which together make up 11% of Malden's homes, as well as on older houses re-sided in those years. Their removal and disposal are regulated by MassDEP under 310 CMR 7.15, so the shingles are identified before any tear-off is scheduled and the removal plan is settled in writing.",
+  "With the old cladding gone, the boards underneath show where water has been. Rot concentrates below old windows, at outside corners, and down at the mudsill and rim joist where the wall meets the foundation. We photograph each damaged section and bill it at the unit rate agreed before work began, so any addition to the total comes with a picture and a measurement. Then taped, drainable wrap covers the wall, each opening gets its flashing, and the new siding goes onto framing that is sound and dry."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "A stripped wall leaves every option open. Vinyl is the lowest-cost choice and needs no paint; fiber cement reads like painted clapboard and does not rot; cedar shingles suit a Queen Anne or a shingled gable. Covering the old siding instead of stripping it saves the tear-off but buries whatever is wrong underneath, adds a layer the new nails must pass through, and leaves window and door casings sunk behind the new surface. We rarely recommend it."
+ ],
+ "permitHeading": "Permit, contract and deposit",
+ "permit": "A full replacement needs a building permit in Malden, filed online through the city's permit portal and inspected by Inspectional Services. For a building of three units or more, the city uses its Commercial Building application in place of the residential form, which applies to many of the three- and four-unit buildings here. The written contract states the dates, the payment schedule and a deposit capped at one-third of the price, or the cost of special-order materials when that is higher.",
+ "nearbyHeading": "A full tear-off in our gallery",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our gallery has a full strip-and-reclad in Natick, 18 miles southwest: a split-level that now wears grey vinyl above its original brick, finished with white trim and black shutters. The photos show the completed house."
+ },
+ "faqs": [
+  {
+   "q": "Is there a way to spot asbestos-cement siding myself?",
+   "a": "Look at a chipped edge or where the siding ends at the foundation: asbestos-cement is grey, brittle and nearly as hard as slate, often with a pressed pattern. Only a lab test confirms it. Do not drill, sand or break it to find out."
+  },
+  {
+   "q": "What happens if you find rot nobody expected?",
+   "a": "We stop, photograph it and show you before repairing it. The repair is billed at the unit rate in your estimate, so the cost of each piece of hidden work is known before the wall is opened."
+  },
+  {
+   "q": "Do we have to move out while the siding is replaced?",
+   "a": "No. Work moves one elevation at a time, walkways stay clear, and any opened section is closed up and wrapped before the crew leaves each day."
+  }
+ ],
+ "derived": {
+  "11": "5+6"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; M.G.L. c. 142A; City of Malden permit FAQ (read via search summary 2026-12-23); our project records."
+}

@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "burlington",
+ "meta": "Siding repair in Burlington, MA: cracked or loose panels, leaks traced back to the flashing, faded color matched from a hidden wall, insurance photos.",
+ "answer": "Maia Construction repairs siding on Burlington homes: cracked or blown-off panels, holes, leaks and storm damage. We trace water to its cause before patching, match color by borrowing panels from a hidden wall, and document damage with photos for an insurance claim. A written estimate costs nothing.",
+ "housesHeading": "Cold, cracking and where leaks really start",
+ "houses": [
+  "NOAA's normals give Burlington about 130 frost nights a year, ranging from 106 to 150, and an average of 4 nights at or below zero. Vinyl loses flexibility as it gets cold, so a panel that would bend in July can crack in January when a ladder leans on it, a shovel catches it or a gust works a loose seam. Vinyl that has baked in the sun for decades is more brittle still, and cracks tend to gather on the south and west walls.",
+  "A stain on an inside wall or ceiling is rarely under the spot where it shows. Water that gets past a missing kick-out flashing at a roof edge, or behind a window head with no flashing, can run along the wrap and appear several feet away. We take panels off and follow that path back to its source before replacing anything, because a new panel over an open flashing fault just hides the leak again.",
+  "Matching is the hard part of any repair on older siding. Faded vinyl never matches new stock from the same line, and many profiles sold in the 1980s and 1990s have been discontinued. So we take sound panels from a hidden elevation, behind a deck or on a side wall facing the trees, use them where the damage shows, and put the new panels where nobody looks. When the damage is wide or the sheathing behind it is soft, we say plainly that replacing the wall is the better use of money."
+ ],
+ "materialHeading": "Patching vinyl, wood and fiber cement",
+ "material": [
+  "Vinyl is repaired with a zip tool that unlocks the course above, so one panel can be cut out and a new one locked in without disturbing the rest. Wood clapboard is fixed by cutting out the damaged length, staggering the new joint from those above and below, back-priming the new board and painting it to match. Fiber-cement boards are swapped the same way, with flashing slipped behind the new butt joints. After a storm, we photograph every affected wall with a scale reference and give you a written scope your insurer can read line by line."
+ ],
+ "permitHeading": "Does a repair need a permit",
+ "permit": "Massachusetts lets small ordinary repairs go ahead without a building permit, and patching a few panels usually falls there. When the work spreads to a full wall, Burlington's Building Department at the Town Hall Annex on Center Street makes the call, and we ask before starting. Any repair contract over $1,000 is written, names start and completion dates and a payment schedule, and carries our state registration.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you fix one cracked panel?",
+   "a": "Yes, if a matching panel can be found or borrowed. On faded siding we take one from a hidden wall and put the new stock there."
+  },
+  {
+   "q": "Will insurance pay for wind damage to siding?",
+   "a": "That depends on your policy. What we provide is photos of every damaged area and a written scope for the adjuster."
+  },
+  {
+   "q": "Why does the same corner keep leaking?",
+   "a": "Repeated leaks at one spot usually point to flashing: a roof-to-wall joint without a kick-out, or a window head left open. Caulk alone will not hold it."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020 normals; 780 CMR; M.G.L. c. 142A; Town of Burlington Building Department (burlington.org/606/Building, read 2026-12-23 via search summary)."
+}

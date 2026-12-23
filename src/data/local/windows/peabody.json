@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "peabody",
+ "meta": "Window replacement in Peabody, MA: insert or full-frame, sill pans, glass chosen per wall, and the 2026 rebate picture with a municipal light plant.",
+ "answer": "For Peabody homes, Maia Construction sizes each replacement window from three width and three height readings, then decides between an insert and a full-frame unit after probing the old sill. Every new window is seated over a pan flashing and sealed with foam that will not bow the jamb. Estimates are free, written and itemized per window.",
+ "housesHeading": "Heating fuel and the glass you choose",
+ "houses": [
+  "Of Peabody's 22,390 occupied homes, the Census counts 51% heated with utility gas, 24% with oil and 20% with electricity, which is 4,370 households. Where a furnace burns oil or baseboards run on electricity, heat leaking out through glass is often the pricier kind to make up, so those houses deserve the most care over glazing: a low-e coat picked for whichever way a wall looks, and extra insulating value on the shaded sides.",
+  "An insert leaves plaster and inside casings untouched, which is its whole appeal, but it only works over a solid frame. On a mid-century house, probe the sill: if a screwdriver sinks in, the window comes out to the studs and a new pan goes under the replacement. Where old sashes still hang on cords, the empty weight cavities get stuffed with insulation after the weights are pulled.",
+  "Insulated glass made thirty years ago now shows its age as a milky haze trapped inside, the sign of a broken seal. Swapping only that glass in a worn sash rarely pays. Before any bedroom unit is ordered, its escape opening is measured against code, since a smaller frame can quietly make a sleeping room illegal."
+ ],
+ "materialHeading": "Rebates in a light-plant city",
+ "material": [
+  "Power in Peabody is sold by the Peabody Municipal Light Plant, which is not among the Mass Save sponsors, so that program's electric incentives stop at the city line; on the gas side, National Grid does sponsor it. The 2026 window incentive is narrow: $75 apiece, paid only when an energy assessor has first recorded single-pane sashes and they give way to units rated ENERGY STAR Most Efficient. Terms change, so confirm on masssave.com. The federal tax credit for efficient home improvements ended with projects finished by December 31, 2025; nothing put in this year can claim it."
+ ],
+ "permitHeading": "Permit and energy code",
+ "permit": "Expect a building permit for new windows here. Peabody wants it submitted on its OpenGov site, with no paper filing at City Hall, and our office handles that submission. Peabody adopted the stretch version of the state energy code effective January 1, 2024.",
+ "nearbyHeading": "Replacement windows in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Twelve miles west, a Woburn ranch got new windows plus a bay, and the siding was redone around them in the same project. No window job closer to Peabody is in our photo record."
+ },
+ "faqs": [
+  {
+   "q": "Will a room be open to the weather while you work?",
+   "a": "No. Our crew finishes and seals each window before removing another, so the house is shut tight at the end of every day."
+  },
+  {
+   "q": "Will new windows change how my rooms look inside?",
+   "a": "An insert sits inside the old frame, so the glass gets a little smaller while the inside casing stays put. Going full-frame preserves the glass size, at the cost of new casing indoors."
+  },
+  {
+   "q": "I heat with gas. Does Mass Save pay toward my windows?",
+   "a": "Only under the narrow single-pane rule above, and only after a Home Energy Assessment. Check masssave.com for what applies to your account."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Mass. DOER adoption list (2026-11-03); City of Peabody Building Inspectors page (peabody-ma.gov, read 2026-12-23); our project records."
+}

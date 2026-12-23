@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "saugus",
+ "meta": "Exterior trim in Saugus, MA: fascia and soffit rot from ice dams, corner boards and sills rebuilt in cellular PVC or wood, attic venting matched.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Saugus homes: fascia, soffit, rake boards, corner boards, window casings and porch trim. Rotted wood is replaced with cellular PVC where water sits, or with primed wood where the house calls for it, and the estimate is written and free.",
+ "housesHeading": "Where Saugus trim lets water in",
+ "houses": [
+  "Ice dams are a common cause of fascia and soffit rot. The NOAA normals give Saugus 25 days a year that never climb above freezing, and the building code sets its ground snow load at 40 psf. When snow sits on a roof through a cold spell, heat from the attic melts the underside, the water refreezes at the cold eave, and the ridge of ice behind the gutter pushes meltwater back under the shingles, into the fascia board and down into the soffit.",
+  "The damage hides. Fascia behind an aluminium gutter can stay soft for years before anything shows, and a soffit that looks fine from the yard may be sagging along the joint where it meets the wall. Peeling paint in a straight line under the gutter, a drooping soffit panel and a gutter pulling away are the outward signs. The bottoms of corner boards and window sills that hold water fail too, because end grain drinks every time snow melts against it.",
+  "Venting matters as much as the boards. An attic that cannot breathe runs warmer, which feeds the ice dam. When soffit is replaced, vented panels or a continuous vent strip are sized to the attic, so air enters at the eave and leaves at the ridge."
+ ],
+ "materialHeading": "PVC where it stays wet, wood where it shows",
+ "material": [
+  "Cellular PVC suits the parts of a house that stay wet: fascia, the lower ends of corner boards, window sills and the skirt boards near the ground. It does not rot and takes paint. On a Saugus Victorian or Craftsman, where brackets, crown mouldings and casing profiles are part of the style, those shapes are copied in wood or milled from PVC to match the originals. Sills are pitched away from the wall, and joints are glued and fastened so they stay closed through the cold months."
+ ],
+ "permitHeading": "Trim and the building permit",
+ "permit": "Like-for-like trim repair is usually an ordinary repair; replacing large sections or changing the roof edge can call for a building permit. Saugus Inspectional Services, at Town Hall, decides, and we file when one is needed.",
+ "nearbyHeading": "Custom trim built on site",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Seven miles west of Saugus, in Woburn, a Palladian window needed a curved casing no supplier stocks. We traced the arch against the opening, cut the curve from PVC on site and set it before the vinyl went up around it."
+ },
+ "faqs": [
+  {
+   "q": "Can fascia be replaced without new gutters?",
+   "a": "Yes, if the gutter is still sound. It is taken down, the board behind it replaced, and the gutter rehung on the new fascia."
+  },
+  {
+   "q": "What could aluminium wrap be hiding on my trim?",
+   "a": "Sometimes nothing, sometimes rot. Water that gets behind the wrap cannot dry out. Bulging, stained seams or soft spots when pressed mean the trim should be opened."
+  },
+  {
+   "q": "Will new soffit stop ice dams?",
+   "a": "Venting helps, but ice dams also come from house heat leaking into the attic. Soffit vents are one part of the fix; air sealing and insulation in the attic are the other."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020 normals; 780 CMR 10th ed. Table 301.2(2); Town of Saugus Inspectional Services (read via search summary 2026-12-23); our project records."
+}

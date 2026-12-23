@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "stoneham",
+ "meta": "Entry, patio and storm doors in Stoneham, MA for single-family homes, two-families and condos: square openings, sill pans, fiberglass or steel.",
+ "answer": "Maia Construction replaces entry doors, patio sliders, French doors and storm doors in Stoneham. We square the opening, set a sill pan under each threshold and screw the frame through to the framing so the door stays put. The estimate is written and free.",
+ "housesHeading": "Front doors, back doors and shared entries",
+ "houses": [
+  "Stoneham's housing is mixed. The Census counts 71% of homes as owner-occupied and 54% as single-family houses, while 15% sit in buildings of two to four units, including 785 homes in two-unit buildings and 413 in three- and four-unit buildings. On a two-family, each unit may have its own front door and its own back stair door, and the doors to a shared hall face different rules than a private entry. On a condominium building, the association often sets the door style and colour.",
+  "A sticking or drafty door is usually telling you about its frame. On a house from the 1960s, framing has had decades to shrink and settle, and a jamb that leans a quarter inch puts the slab against the head on one side and off the weatherstrip on the other. We hold a level to both jambs and the head, measure the drop from the old threshold to the finished floor, and press into the sill and the subfloor beneath it for soft wood. Whatever is wrong there gets fixed before a new unit is ordered, since a perfect door hung in a crooked opening fails the same way the old one did.",
+  "Rear doors take the worst of the water. A second-floor back door on a two-family often opens onto a porch landing, and a ground-floor slider onto a deck; when either surface tilts toward the house, every storm runs at the sill. Replacing one of those doors includes looking at how the landing or ledger is flashed where it meets the wall."
+ ],
+ "materialHeading": "Door materials",
+ "material": [
+  "For an entry exposed to sun and driving rain, fiberglass is the material we reach for: it neither warps nor rusts and it can carry a wood-grain finish. Under a covered porch or on a back stair, insulated steel does the job for less. Our gallery and reviews include Pella sliding doors and a ProVia storm door. The unit matters less than how it is set: a formed pan beneath the threshold, shims behind each hinge and at the strike, screws driven past the jamb into solid framing, and gentle foam in the gap. At the estimate, ask how the new sill height will meet your floor and whether inside and outside casing are included."
+ ],
+ "permitHeading": "Permits and the contract",
+ "permit": "A door replaced in the same opening is usually an ordinary repair; a new or enlarged opening needs a permit. Stoneham's Building Department decides, and we file through the town's OpenGov portal when it is required. A door job over $1,000 has a written contract with dates, a payment schedule and our HIC number, and the deposit is limited by state law.",
+ "nearbyHeading": "Door work in our gallery",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our photographed door job is in Norfolk, 27 miles southwest: a sliding patio door replaced and a fiberglass entry door with sidelights set and trimmed with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Does a two-family need fire-rated doors?",
+   "a": "Doors between units or into a shared hall can have code requirements that a private entry does not. We confirm with the Building Department before ordering."
+  },
+  {
+   "q": "Can a storm door damage my front door?",
+   "a": "A dark glass storm door on a sunny entry can trap heat against the main door. A vented storm door, or a lighter colour, avoids it."
+  },
+  {
+   "q": "Will the house be secure overnight?",
+   "a": "Yes. No opening is left unsecured; the door is set and locked before the crew leaves."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); M.G.L. c. 142A; Google review, July 2026; Town of Stoneham Building Department (stoneham-ma.gov, read 2026-12-23); our project records."
+}

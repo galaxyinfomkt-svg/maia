@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "lynn",
+ "meta": "Window replacement in Lynn, MA: occupied apartments and older houses, insert or full-frame, egress, glass by fuel type and 2026 Mass Save terms.",
+ "answer": "In Lynn homes and apartment buildings, Maia Construction replaces windows one at a time, measuring each opening at three points and setting the new unit on a flashed sill pan. Each opening is judged for insert or full-frame on its own condition. Estimates are free, in writing and priced per opening.",
+ "housesHeading": "Apartments, old sashes and sea wind",
+ "houses": [
+  "Much of Lynn's window work happens inside occupied apartments. Only one opening is open at a time, and it is closed in before the next is started; floors and furniture near the window are covered, and the tenant knows which rooms are worked on when.",
+  "A house from the first half of the 1900s may still have its original wood frames. In those, the hollow pockets that held the sash weights are filled with insulation once the cords are cut. Frames are measured at three points across width and height, and a racked frame or a soft sill moves that opening to full-frame replacement.",
+  "Egress is checked in every bedroom, which matters in apartments where a window can be the second way out. Window-rated foam goes around the frame so the jambs stay straight, and the sill pan drains to the outside."
+ ],
+ "materialHeading": "What the heating fuel says about glass",
+ "material": [
+  "Of Lynn's 36,414 occupied homes, the Census counts 20,599 heated by utility gas, 7,834 by electricity and 6,348 by oil. Electric resistance heat and oil cost more to run, so those households gain the most from better glass. Coatings are chosen by the direction each wall faces, and a triple-pane unit can make sense on the north walls of electrically heated apartments. Lynn adopted the state's stretch energy code in 2020, according to the state's adoption list."
+ ],
+ "permitHeading": "Rebates and the permit",
+ "permit": "Lynn buys both gas and electricity from National Grid, a Mass Save sponsor. Under the 2026 listing, Mass Save pays $75 a window only where single-pane windows, first recorded in a Home Energy Assessment, give way to ENERGY STAR Most Efficient units; confirm current terms at masssave.com. The federal credit covered work finished by December 31, 2025. Window replacement needs a building permit, filed online with the Inspectional Services Department. Removing old sashes and casings can disturb lead paint; ask in writing how it will be contained.",
+ "nearbyHeading": "Replacement windows we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The closest photographed window job is in Woburn, 10 miles west: a ranch that received replacement windows and a new bay along with its siding."
+ },
+ "faqs": [
+  {
+   "q": "Do tenants have to leave during window work?",
+   "a": "No. They need to clear the area in front of each window and give access to each room on the agreed day."
+  },
+  {
+   "q": "Will new windows cut street noise?",
+   "a": "Laminated glass, or panes of different thickness, reduce noise more than standard double-pane glass. It is an option to raise at the estimate."
+  },
+  {
+   "q": "Can the rebate apply to an apartment building?",
+   "a": "Mass Save terms depend on the program and the building type, so check masssave.com or ask National Grid before ordering."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); Mass. DOER stretch code adoption list; MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "melrose",
+ "meta": "Window replacement in Melrose, MA: oil-heated older houses, insert or full-frame, historic district windows, and Mass Save rules for 2026.",
+ "answer": "Maia Construction replaces windows in Melrose houses one opening at a time: each is measured, judged for insert or full-frame, flashed with a sill pan and sealed with low-expansion foam. The price is written for every opening, and the estimate is free.",
+ "housesHeading": "Oil heat, old sashes and the cost of a draft",
+ "houses": [
+  "Heating oil still warms a fifth of Melrose. Of 12,401 occupied homes, the Census counts 2,487, or 20%, heated with oil, alongside 7,832 on utility gas and 1,755 on electricity. In an oil- or electric-heated house, a leaky window costs more each winter, so the work around the frame, the foam, the sealant and the insulation of empty weight pockets, matters as much as the glass.",
+  "Older Melrose houses often still have original wood double-hung sashes on pulleys and weights. When those are replaced with inserts, the cords and weights come out, and the hollow pockets beside the frame are filled before the new unit is set. Where the sill is sound and the frame square, an insert keeps the interior casings and plaster intact. Where the sill is rotted or the frame has racked, a full-frame unit replaces everything to the rough opening.",
+  "Each opening is measured at the top, middle and bottom in both directions, and the unit is ordered to the smallest size. Bedroom windows are checked for emergency escape, so a replacement does not end up with a smaller clear opening than the code requires. Before ordering, the glass coating is chosen for the wall the window faces."
+ ],
+ "materialHeading": "Glass, Mass Save and the federal credit",
+ "material": [
+  "National Grid provides Melrose's electricity and gas, and as a Mass Save sponsor its customers can use the program. In 2026, the Mass Save window incentive is $75 per window, and only for single-pane windows replaced with ENERGY STAR Most Efficient units after a Home Energy Assessment has recorded them; terms can change, so check masssave.com. The federal Energy Efficient Home Improvement Credit covered improvements through December 31, 2025, and does not apply to windows installed in 2026. Marvin and Pella windows appear in our job photos."
+ ],
+ "permitHeading": "Permits, energy code and the historic district",
+ "permit": "Window replacement is permitted through Melrose Inspection Services, filed online in the Simplicity portal; we file it. The state's adoption list shows Melrose on the stretch energy code from January 1, 2011, and on the specialized opt-in code from July 1, 2024. In the Melrose Town Center local historic district, new windows on a street-facing wall need the Historic District Commission's approval first. Old painted sashes come under the EPA's RRP rule; ask how dust will be contained.",
+ "nearbyHeading": "Replacement windows five miles west",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 5 miles west, our photographed job includes replacement windows and a new bay window, installed with new siding and PVC trim as one exterior project."
+ },
+ "faqs": [
+  {
+   "q": "Can we keep the look of our old windows?",
+   "a": "Yes. Grille patterns, sash proportions and exterior colors can be chosen to match the originals, which also matters for a review by the Historic District Commission."
+  },
+  {
+   "q": "Is it worth replacing windows in an oil-heated house?",
+   "a": "Drafty single-pane windows are where an older house loses a lot of heat, and oil makes that loss costly. An energy assessment will show where windows rank against attic insulation and air sealing."
+  },
+  {
+   "q": "Do you replace storm windows too?",
+   "a": "When the primary windows are replaced, old storm windows usually come off, since a modern double-pane unit does not need them. We remove them and patch the holes in the casing."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Mass. DOER energy code adoption list (2026-11-03); M.G.L. c. 40C; EPA RRP rule; City of Melrose Inspection Services page (read via search summary 2026-12-23); our project records."
+}

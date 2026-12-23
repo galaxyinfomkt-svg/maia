@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "quincy",
+ "meta": "Fiber-cement siding for Quincy, MA two-families and multi-unit buildings: HardiePlank on tall walls, joint flashing, clearances, a board that cannot burn.",
+ "answer": "Maia Construction installs fiber-cement lap siding, including James Hardie HardiePlank, on Quincy houses and multi-unit buildings. Each plank is cut under dust control, gapped and flashed at its joints, sealed where it was cut and kept clear of roofs, decks and soil. We price it in writing for free.",
+ "housesHeading": "Fiber cement on a city of shared buildings",
+ "houses": [
+  "Quincy is a city of shared walls. By the Census, 26% of its homes are in two- to four-family buildings, and 19,464 more sit in buildings of five or more units. Taller and longer than a single-family house, those buildings present broad, flat elevations where fiber cement reads well, and they often stand only a few feet from the next building. Fiber cement does not burn, a property worth weighing on a wall that close to a neighbour.",
+  "A tall, flat wall also exposes every fault in its plane. Low sun raking across a big elevation picks out each bowed stud and sunken sheathing board, and a rigid plank will not hide them the way a flexible vinyl panel does. Each wall is checked with a string line before material is ordered, and high and low spots are shimmed or planed so the courses run true.",
+  "Butt joints get a flashing strip behind them, cut ends are sealed, and planks are blind-nailed where the profile allows. The bottom course stays above soil and above every roof, deck or stair landing, with a kick-out wherever a roof meets the wall. On buildings with back porches and stairs at several levels, those clearances add up to many small details, and each one is a place where water would otherwise get in."
+ ],
+ "materialHeading": "Board, finish and installation spec",
+ "material": [
+  "HardiePlank is sold factory-finished as ColorPlus or primed for painting on site. ColorPlus arrives with a baked coat and needs touch-up only at cuts; primed plank allows any colour and is painted once it is up. Because fiber cement weighs far more than vinyl, staging is planned around the building's height and how the crew can reach each wall. The maker's coverage depends on installation to its specification, so ask for the clearances and joint method in writing."
+ ],
+ "permitHeading": "Permit and silica dust",
+ "permit": "Re-cladding a Quincy building goes through the Inspectional Services Department, and the permit is filed online through the city's portal; we file as the contractor. Cutting this material releases silica dust, so cuts are made outdoors with dust-collecting saws or shears, away from the open windows of occupied units.",
+ "nearbyHeading": "HardiePlank we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber-cement job is a carriage house in Marlborough, 29 miles west of Quincy, clad in HardiePlank; the pictures show plank, corners and trim on a finished wall."
+ },
+ "faqs": [
+  {
+   "q": "Can fiber cement go on just one side of a two-family?",
+   "a": "It can, but the change of material will show where the two halves meet. One cladding across the whole building gives a consistent front."
+  },
+  {
+   "q": "How long between paint jobs?",
+   "a": "Factory-finished plank holds its colour longer than site-painted plank, but both eventually need repainting. Caulked joints are inspected whenever the building is painted."
+  },
+  {
+   "q": "Does the weight call for extra framing?",
+   "a": "Not on a sound wall with ordinary studs. The wall that needs work is one that is out of plane, because a heavy plank shows every dip."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); James Hardie installation literature; City of Quincy Inspectional Services Department (quincyma.gov, read 2026-12-23 via search summary); our project records."
+}

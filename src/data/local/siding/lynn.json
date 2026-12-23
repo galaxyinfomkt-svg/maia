@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "lynn",
+ "meta": "Vinyl siding in Lynn, MA for two-families and three-deckers two miles from the coast: panel ratings, nailing and wrap on tall walls. HIC #204634.",
+ "answer": "Lynn's two-families, three-deckers and single-family homes get vinyl siding from Maia Construction, hung loose on its nails over taped housewrap and flashed openings. The city sits two miles from the coast with a code wind speed of 119 mph, so each panel is matched against that figure before it is ordered. Our estimate is written and costs nothing.",
+ "housesHeading": "Tall walls near the water",
+ "houses": [
+  "Lynn is a city of multi-unit houses. The Census puts 38% of its homes in two- to four-unit buildings, and only 35% are single-family. A three-decker raises a wall three full stories above the sidewalk, and its side elevations often run the depth of a narrow lot with nothing to break them up. Height and length decide how vinyl behaves there: wind pressure climbs as the wall goes up, and thermal movement adds up along every long course.",
+  "Storms reach this part of the North Shore with little to slow them. The state code sets the city's design wind speed at 119 mph, and the top floor and gable of a three-decker catch that wind with no shelter from neighbouring roofs. Panels are chosen by their published wind rating, and the nailing schedule is followed to the letter, with closer spacing where the maker calls for it near corners and roof edges. Working three stories up means staging along the wall, and the estimate plans for it.",
+  "On a long elevation, laps are turned away from the main line of sight, each nail sits in the middle of its slot with the head left a little proud, and a gap is left at every channel so a hot afternoon cannot buckle the course. Wrap seams are taped and window heads are flashed over the wrap, so water that works behind the vinyl drains out at the bottom of the wall."
+ ],
+ "materialHeading": "Panel choice for a Lynn multi-family",
+ "material": [
+  "Insulated vinyl, with its foam backer, gives a stiffer panel that shrugs off ladders and bicycles in a tight side yard and lies straighter on an old, wavy wall. A heavy-gauge standard panel suits a tighter budget and performs well when it is hung right. On a two-family, colour and profile are settled for the whole building, since a change halfway along a shared wall shows from the street. Very dark colours move more in the sun, so a south-facing wall is checked against the maker's colour limits before ordering."
+ ],
+ "permitHeading": "Lynn Inspectional Services",
+ "permit": "Lynn's Inspectional Services Department, at City Hall, 3 City Hall Square, takes building permits through its online portal, lynnisdportal.com, and charges an extra processing fee for paper applications. We file for vinyl re-siding as the contractor under HIC #204634.",
+ "nearbyHeading": "Vinyl over brick in our gallery",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "There is no Lynn job in our gallery yet. In Natick, 24 miles southwest, a split-level got new grey vinyl above its brick lower storey, with black shutters and white trim; the photos show how the panels meet brick, corners and window casings."
+ },
+ "faqs": [
+  {
+   "q": "Can one side of a two-family be re-sided while the other waits?",
+   "a": "It can, but the line between old and new will show, and colours seldom match later. If both owners agree, doing the whole building at once gives one finish."
+  },
+  {
+   "q": "What happens to the meters, vents and hose bibs on the wall?",
+   "a": "Each gets a mounting block, so the siding fits cleanly around it and the panels can still expand and contract."
+  },
+  {
+   "q": "Will insulated vinyl keep an apartment warmer?",
+   "a": "A little, on walls whose stud bays are empty. In an older apartment the larger gains usually come from air sealing and insulating the cavities."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); City of Lynn Inspectional Services page (read via search summary 2026-12-23); our project records."
+}

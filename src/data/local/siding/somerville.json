@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "somerville",
+ "meta": "Vinyl siding for Somerville, MA two-families and triple-deckers: panels rated for the 119 mph code wind, nailed loose, over taped drainable wrap.",
+ "answer": "Maia Construction hangs insulated and standard vinyl on Somerville's two-families and triple-deckers, the buildings that hold most of the city's homes. Each panel floats on its nails over a taped, drainable wrap, with flashing at every opening, and the price comes to you in writing at no cost.",
+ "housesHeading": "The triple-decker as a vinyl job",
+ "houses": [
+  "Somerville is a city of stacked flats. According to the Census, 64% of its homes are in buildings of two to four units: 10,654 in two-families and 10,189 in three- and four-unit buildings, against 3,959 in detached single-family houses. For vinyl that means walls three floors tall, long side elevations with a column of porches at the back, and a narrow alley along the lot line where staging has to fit.",
+  "A tall wall multiplies small mistakes. Vinyl expands and contracts along its length, and a panel fastened hard to the wall has no room to do it, so it bows. On a single-story ranch one wavy course is a nuisance; on a three-decker it repeats up thirty feet of wall and catches the light from the street. Our crew drives each nail into the center of the slot, stops short of snug, and leaves a gap at both ends of every panel inside its trim.",
+  "The state building code assigns Somerville a design wind speed of 119 mph. A top-floor wall on one of the city's hills stands above most of what surrounds it, and wind lifts panels by suction as much as it pushes them. We order a panel whose published rating covers the code figure and nail it at the maker's spacing for that rating, then check the top courses under the soffit, where blow-offs start."
+ ],
+ "materialHeading": "Picking a panel for a multi-family",
+ "material": [
+  "A foam-backed panel is rigid enough to stay straight across a long side wall and adds insulation to old balloon framing that may have little in its cavities. A standard panel in a thicker gauge costs less and suits a rear wall under porches. Color counts more on a multi-family than on a house: owners of separate condos share one exterior, so the choice is made once, in writing, before ordering. Ask at the estimate for the line, the gauge, the wind rating and whether the J-channel, starter and mounting blocks are part of the quote."
+ ],
+ "permitHeading": "Somerville's permit rule for siding",
+ "permit": "Somerville's Inspectional Services Department handles building permits through its Building Division at 1 Franey Rd, and applications are made online through the city's CitizenServe portal. The division's FAQ requires a permit for all exterior work except painting, tiling and flooring, and on a property with three or more units the filing has to come from a licensed contractor. We file it under our HIC registration, #204634.",
+ "nearbyHeading": "Vinyl we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Seven miles northwest, in Woburn, we re-sided a ranch in vinyl and replaced its windows, including a bay and a Palladian arch cased in curved PVC. It is a one-story house, not a three-decker, but the channel work and window finish are what a Somerville wall would get."
+ },
+ "faqs": [
+  {
+   "q": "Do all three floors have to be sided at the same time?",
+   "a": "It is the cleaner job. Staging goes up once, the color comes from one production run, and the wrap and flashing run continuously from foundation to roof."
+  },
+  {
+   "q": "Can the back porches stay up while the wall is sided?",
+   "a": "Usually, yes. Panels are cut and fitted around the porch framing, and the ledger where each porch meets the wall is flashed so water stays out."
+  },
+  {
+   "q": "Is vinyl allowed on a house in a local historic district?",
+   "a": "That is the district commission's decision, made before work starts. Vinyl on a visible wall of a protected house may not be approved, so we ask first."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 40C; somervillema.gov ISD Building Division (checked 2026-12-23); our project records."
+}

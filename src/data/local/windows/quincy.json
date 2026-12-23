@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "quincy",
+ "meta": "Window replacement in Quincy, MA: insert or full-frame, glass for electrically heated homes, 2026 Mass Save terms with National Grid, egress checks.",
+ "answer": "Maia Construction replaces windows in Quincy homes, sizing each opening from several measurements and bedding the new unit on a sill pan sealed with low-expansion foam. Sound frames get an insert unit; soft sills or racked frames get a full-frame replacement. We write the estimate for free.",
+ "housesHeading": "Electric heat and window glass",
+ "houses": [
+  "Electric heat is unusually common here. Of Quincy's 45,285 occupied homes, the Census counts 13,409 heated by electricity, about 30%, next to 24,617 on utility gas and 5,414 on oil. A leaky window costs more in a home on electric resistance heat, which makes the glass package a bigger decision in those units. Low-e coatings are specified per wall: north and windward sides favour holding heat in, while south and west sides weigh summer sun.",
+  "Because frames move as a house settles, the opening is measured across the top, middle and bottom and up both sides and the centre, and the unit is ordered to the smallest figure. An insert keeps the existing frame and interior trim when the wood is sound. A full-frame replacement removes the old frame entirely so the rough opening can be flashed with a pan and the new unit set plumb.",
+  "Older sash windows leave hollow weight pockets behind the trim, which are insulated once the cords are cut. Units with fogged glass have lost their seal. Bedroom openings are checked for egress before anything is ordered, and the crew finishes and seals one opening before taking out the next, so no room is left open."
+ ],
+ "materialHeading": "Choosing frames for owners and landlords",
+ "material": [
+  "Just 45% of Quincy homes are owner-occupied by the Census count, so many window jobs are in rented units, where low upkeep and durable hardware count for a lot. Our installs include Marvin and Pella windows; a wood-interior unit suits a period room, while a clad or vinyl frame needs little care. Triple pane is worth pricing on the coldest walls of an electrically heated unit. Before signing, ask for each opening to be listed as insert or full-frame, with the sill flashing method and the agreed rate for rotted framing."
+ ],
+ "permitHeading": "Mass Save, the tax credit and the permit",
+ "permit": "National Grid supplies both electricity and gas in Quincy and is a Mass Save sponsor. The 2026 Mass Save incentive pays $75 a window, but only for single-pane windows that a Home Energy Assessment has counted and that are replaced with models rated ENERGY STAR Most Efficient; check masssave.com before relying on it. On the federal side, the Energy Efficient Home Improvement Credit stopped at December 31, 2025, so a 2026 installation earns no credit. We file the window permit online with Inspectional Services.",
+ "nearbyHeading": "Window work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "On a ranch in Woburn, 17 miles northwest, we put in replacement windows and framed a new bay window into fresh siding, and the photographs show the openings trimmed out."
+ },
+ "faqs": [
+  {
+   "q": "I rent out my unit. Which windows need the least attention?",
+   "a": "A vinyl or clad frame with tilt-in sashes for cleaning needs very little. Wood interiors look warmer but need occasional refinishing."
+  },
+  {
+   "q": "Can a window be replaced in winter?",
+   "a": "Yes. Openings are done one at a time and each is closed and sealed before the next comes out, so the heat loss is brief."
+  },
+  {
+   "q": "My bedroom window is small. Does the new one have to be bigger?",
+   "a": "When a bedroom window is replaced, the egress opening is checked. If the existing size falls short, a different unit style or a larger opening may be needed, which is discussed at the estimate."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040, B25003); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); City of Quincy Inspectional Services Department (quincyma.gov, read 2026-12-23 via search summary); our project records."
+}

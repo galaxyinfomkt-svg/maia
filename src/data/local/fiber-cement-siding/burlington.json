@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "burlington",
+ "meta": "Fiber-cement siding on Burlington, MA homes: wall flatness checked first, butt joints flashed, cut edges sealed, boards held off roofs, decks and soil.",
+ "answer": "Maia Construction installs fiber-cement siding on Burlington homes, including James Hardie's HardiePlank, which we used on a carriage house in Marlborough. Each butt joint is flashed, every cut edge is sealed, and the boards stop short of roofs, decks and soil. The written estimate is free.",
+ "housesHeading": "Where fiber cement fits Burlington's housing",
+ "houses": [
+  "The Census puts the median value of a Burlington home at $740,600, a level at which owners tend to weigh siding against resale as well as upkeep. Fiber cement reads as painted wood from the street, will not rot or feed a fire, and barely moves with temperature, so owners comparing it often set it beside wood rather than vinyl.",
+  "Newer houses are a real share of the town: 9% of homes date from the 2000s and 14% from the 2010s. Their walls are generally plywood or OSB on regular stud spacing and close to flat, which suits a rigid board. Older ranches and splits are another matter. A plank laid over a wall that bows between studs shows every dip once low winter sun rakes across it, so we run a straightedge over each elevation and shim or re-sheathe the worst spots before the first course goes up.",
+  "Weight changes the logistics. A fiber-cement plank is far heavier and more brittle than a vinyl panel, so it is carried on edge to keep it from snapping. Every cut is made outdoors with a dust-collecting saw or with shears, away from open windows, because the fine silica dust from dry cutting is a hazard to breathe."
+ ],
+ "materialHeading": "Factory color or primed board",
+ "material": [
+  "HardiePlank comes either primed for painting on site or with a baked-on factory finish called ColorPlus. The factory finish is applied and cured indoors and needs only touch-up at field cuts; primed board lets you pick any paint but needs two coats on site in suitable weather. Either way the manufacturer's warranty depends on the board being installed to its printed instructions, so ask that the written scope spell those out: clearance above the roofline and finished grade, flashing behind each butt joint, the nail type and where it goes, and sealed field cuts."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Re-siding with fiber cement is filed with Burlington's Building Department, the office of the Inspector of Buildings, whose page on the town website links to online permit submission; we file as the contractor. Pulling old painted siding off a house that predates 1978 disturbs paint that may contain lead. Federal rules govern that work, so ask in writing how dust and chips will be contained and cleaned up. Any contract above $1,000 must be written and list the dates, the payments and our HIC number.",
+ "nearbyHeading": "The fiber-cement job we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber-cement work is 21 miles southwest in Marlborough: HardiePlank siding on a newly built carriage house, put up to stand New England weather."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement too heavy for my walls?",
+   "a": "On a normal stud wall, no. The concern is flatness, not strength: the board shows waves that a vinyl panel hides."
+  },
+  {
+   "q": "How often will it need paint?",
+   "a": "Plan on repainting someday either way. A sound paint film and sealed cut ends are what keep the board from soaking up water at its edges."
+  },
+  {
+   "q": "Can the siding run right down to my patio?",
+   "a": "No. The bottom course stops above the patio, deck or soil so the board is not sitting in splash and snowmelt; the gap is closed with trim or flashing."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25077); EPA RRP rule (40 CFR 745); M.G.L. c. 142A; Town of Burlington Building Department (burlington.org/606/Building, read 2026-12-23 via search summary); our project records."
+}

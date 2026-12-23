@@ -1,0 +1,41 @@
+{
+ "service": "siding",
+ "city": "burlington",
+ "meta": "Vinyl siding for Burlington, MA ranches and split-levels built from the 1950s to the 1970s: insulated or standard panels, hung loose, wind-rated.",
+ "answer": "Maia Construction installs insulated and standard vinyl siding on Burlington houses, hung loose on its nailing slots over a taped, drainable housewrap so each panel can slide as the seasons change. Our own crew does the work, and the estimate you get is written and free.",
+ "housesHeading": "A town built mostly between 1950 and 1980",
+ "houses": [
+  "Burlington grew fast after the war. The Census puts 23% of its homes in the 1950s, 17% in the 1960s and 15% in the 1970s, so 55% of the housing went up in those three decades, and the typical year built is 1972. Walls from that era were framed with thin batts or none at all, and plenty of them have been re-clad once already, in aluminum or an early vinyl that has since turned chalky and stiff.",
+  "That history shapes how a vinyl job starts. Before ordering, we lift a test section to see what the panels will be fastened through: board sheathing, plywood, or soft fiberboard. Board sheathing from the 1950s grips a nail well. Fiberboard does not, so on those walls the fasteners are located over studs, where they have real wood to bite into.",
+  "Wind is the load that pulls vinyl off a wall. Massachusetts code assigns Burlington a design wind speed of 118 mph, and the long gable of a ranch or the tall end wall of a split-level catches it square. Every vinyl line publishes a wind rating; we compare it with the code figure and follow the maker's nail spacing for that rating, leaving about the thickness of a dime between nail head and panel so the vinyl can still move."
+ ],
+ "materialHeading": "Foam-backed panel or heavier standard gauge",
+ "material": [
+  "On a wall framed before modern energy rules, the foam-backed insulated panel pays its way: the backer spans small hollows in old sheathing, resists dents from a ladder foot or a thrown ball, and lays an unbroken layer of foam across the studs that the original batts never covered. A thicker standard panel without foam is the sensible pick on walls that were already insulated when the house was built. When you compare quotes, ask for the product line and panel thickness by name, whether housewrap seams get taped, how the J-channel over each window is flashed, and whether soffit and fascia are inside the price or listed separately."
+ ],
+ "permitHeading": "Filing in Burlington",
+ "permit": "Re-siding in Burlington goes through the Building Department, which works out of the Town Hall Annex on Center Street; the town's building page links to online submission for permits. We prepare and file the application as the contractor. A job over $1,000 is put in a written contract with start and finish dates, a payment schedule and our registration, HIC #204634, and the deposit stays inside the one-third limit set by state law.",
+ "nearbyHeading": "Vinyl we installed three miles away",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The closest vinyl job in our photo set is a ranch in Woburn, three miles southeast of Burlington's center: new vinyl siding, replacement windows, a bay, and curved PVC trim cut on site to follow a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Why does my old vinyl rattle on windy nights?",
+   "a": "Often the panels were nailed too tight, or the locking edges have let go. Once vinyl turns brittle it also cracks where it flexes. Panels hung loose at the maker's nail spacing stay put."
+  },
+  {
+   "q": "Does insulated vinyl lower a heating bill?",
+   "a": "It helps most on a wall with little insulation behind it, such as many from the 1950s and 1960s. It is one piece of the picture; attic air leaks and windows matter as well."
+  },
+  {
+   "q": "Is a dark color a bad idea on a south wall?",
+   "a": "Dark vinyl absorbs more heat and moves more. Ask which colors the manufacturer rates for full sun before you settle on a deep shade."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR Table 301.2(2); M.G.L. c. 142A; Town of Burlington Building Department (burlington.org/606/Building, read 2026-12-23 via search summary); our project records.",
+ "derived": {
+  "55": "23+17+15"
+ }
+}

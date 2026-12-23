@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "peabody",
+ "meta": "Door replacement in Peabody, MA: entry, patio and storm doors set on a sill pan, fixed to the framing, and never left open overnight.",
+ "answer": "On Peabody houses, Maia Construction swaps out front and side entries, deck sliders, French doors and storm doors. Under every threshold goes a pan flashing; the hinge side is anchored into the studs with extra-long screws; and the sill height is set to the floor and step. The estimate is free and on paper.",
+ "housesHeading": "Entries on single houses and condos",
+ "houses": [
+  "Peabody's housing splits into two worlds: the Census counts 11,700 detached houses and 6,526 homes in buildings of five or more units, plus 1,120 single-family attached homes. A detached house usually has a front entry, a side or kitchen door and often a slider to the deck. A condo or townhouse owner may control only the unit entry and a patio door, and condo documents may limit colour or style, so check them before ordering.",
+  "Most door trouble is really opening trouble. A threshold that leaks usually sits on a sill with no pan flashing, so water that slips past the weatherstrip runs straight into the floor framing. A door that binds or refuses to latch often hangs in framing that has settled out of square. Replacing the slab alone treats the symptom; the cure is a pan under the threshold, framing brought back to plumb, and the unit screwed through to the studs.",
+  "Threshold height is the other common mistake. Set too low, a sill collects water and ice against the door; set too high, it becomes a trip edge. Height is set against the finished floor inside and the step outside, and the sill is pitched to shed water. Storm doors over an exposed entry get the same care, with the closer and sweep adjusted so the door seals and does not slam in a gust."
+ ],
+ "materialHeading": "Choosing the slab and the patio unit",
+ "material": [
+  "A fiberglass slab stays straight, shrugs off dents and cannot rust, so it earns its place on an entry that takes salt wind head-on. Foam-filled steel is fine tucked under a porch roof. Out back, sliders keep floor space free while French pairs swing open to the full width. Pella sliding units and ProVia storm doors are among what our crew has hung. Before signing, ask exactly how the sill gets flashed and what happens if rotten framing turns up."
+ ],
+ "permitHeading": "Doors and the permit",
+ "permit": "A like-for-like swap can count as ordinary repair. Make the hole wider, or cut a new one, and framing changes, which means a building permit; ours go in through Peabody's online system. Above $1,000, state law calls for a signed contract carrying our HIC registration, and the deposit cannot top one-third of the total.",
+ "nearbyHeading": "Patio and entry doors we installed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "For door work, our photos come from Norfolk, 35 miles southwest, where an old slider gave way to a new one and a fiberglass front door went in flanked by sidelights, both foamed and cased."
+ },
+ "faqs": [
+  {
+   "q": "Will a new entry door stop the draft in my front hall?",
+   "a": "If air sneaks past tired weatherstripping, a new unit cures it. If it pours in beneath the sill or around the jamb, the opening itself has to be sealed and flashed, and that is included in our installation."
+  },
+  {
+   "q": "Do my sidelights have to be replaced with the door?",
+   "a": "If they are part of the same unit, yes. A prehung door with sidelights comes as one frame, so the whole assembly is replaced and flashed together."
+  },
+  {
+   "q": "What if rotten framing shows up once the old door is out?",
+   "a": "We repair it at the rate set in the written scope. No opening is ever left unsecured overnight; if the repair runs long, a door or a locked panel goes back in first."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); M.G.L. c. 142A; City of Peabody Building Inspectors page (peabody-ma.gov, read 2026-12-23); our project records."
+}

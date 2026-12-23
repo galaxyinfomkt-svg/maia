@@ -405,5 +405,11 @@
   "25040",
   "301.2",
   "933800"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Arlington Inspectional Services Department, 51 Grove Street, first floor. Building permits are applied for through the town's online permitting portal.",
+  "source": "https://www.arlingtonma.gov/departments/inspectional-services",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (arlingtonma.gov returned 403 to direct fetch); not fetched directly."
+ }
 }

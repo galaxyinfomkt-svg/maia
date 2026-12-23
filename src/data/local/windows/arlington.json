@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "arlington",
+ "meta": "Window replacement in Arlington, MA: insert or full-frame per opening, weight pockets insulated, glass chosen by wall and heating fuel, 2026 rebate facts.",
+ "answer": "Maia Construction installs replacement windows in Arlington homes one opening at a time. We size each from its own measurements, decide between an insert and a full-frame unit from the state of the sill and frame, seat it on a sill pan, seal it with low-expansion foam and price every opening in writing.",
+ "housesHeading": "Heating fuel decides how much the glass matters",
+ "houses": [
+  "Gas heats 59% of Arlington's 20,005 occupied homes, according to the Census, but 3,646 burn oil and 3,608 use electric heat, nearly a fifth of the town apiece. Those are the households where a drafty window costs the most each winter, so they get the most back from a tight install and better glazing. For an electrically heated room facing north or west, triple-pane is worth pricing; in a gas-heated house, a low-e double-pane sealed well at the frame usually does the job.",
+  "Many Arlington houses still have their first sashes: wood double-hungs hung on sash cord with cast-iron counterweights. The weights ride in hollow boxes inside the side jambs, and those boxes vent straight to the outdoors. We pull the weights and pack the boxes with insulation before an insert goes in. Skip that step and each new window sits between two chimneys of cold air.",
+  "Frames that have stood since the 1800s or early 1900s are seldom true. Width and height are each taken at top, middle and bottom, and we order to the tightest reading so the perimeter gap comes out uniform and seals cleanly. A rotted sill or a frame pushed out of square gets a full-frame quote instead. Bedroom openings are checked against egress size, and no room is left with more than one hole in the wall at a time."
+ ],
+ "materialHeading": "Matching glass to each side of the house",
+ "material": [
+  "We pick the coating wall by wall. North elevations get a low-e that holds room heat in; a west wall that cooks in the late afternoon gets one that cuts solar gain. Double-pane windows from the 1990s are now old enough for their edge seals to give out, which is the fog you see between the panes, and when the frame is still solid an insert replaces them cleanly. Among the makes we have installed are Marvin and Pella."
+ ],
+ "permitHeading": "Mass Save, lead paint and filing",
+ "permit": "In Arlington, Eversource supplies the electricity and National Grid the gas, and both fund Mass Save. Its 2026 window offer is $75 a window, paid only when single-pane windows give way to ENERGY STAR Most Efficient units counted beforehand in a Home Energy Assessment; terms change, so confirm at masssave.com. The federal tax credit applied only to work finished by December 31, 2025. On a pre-1978 house the old sashes count as painted surfaces under the EPA lead rule, so ask for the handling plan in writing. We file the replacement with Inspectional Services through the online portal.",
+ "nearbyHeading": "Replacement windows four miles north",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, four miles north of Arlington, our photographed full exterior included new replacement windows and a bay, installed with the new siding and a curved PVC casing over a Palladian window."
+ },
+ "faqs": [
+  {
+   "q": "Our two-family has a tenant. Can you work in the rented unit?",
+   "a": "Yes, and it is common here: the Census puts owner-occupancy in Arlington at 62%. We finish and close each window before opening the next, and protect the floor and furniture beside it."
+  },
+  {
+   "q": "How do we know whether we need inserts or full-frame?",
+   "a": "If the frame and sill are solid, an insert works and the interior trim stays. If the sill is rotted or the frame is out of square, the whole unit comes out to the rough opening."
+  },
+  {
+   "q": "Windows put in a few years ago are fogging inside the glass. What failed?",
+   "a": "The seal around the insulated glass. Often the glass or the sash can be replaced, sometimes under the manufacturer's coverage, without changing the whole window."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040, B25003); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; Town of Arlington Inspectional Services (read 2026-12-23 via search summary); our project records."
+}

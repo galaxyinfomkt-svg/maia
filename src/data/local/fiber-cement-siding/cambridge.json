@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "cambridge",
+ "meta": "Fiber-cement siding in Cambridge, MA: HardiePlank lap kept clear of roofs and decks, flashed at every butt joint, on walls checked for flat first.",
+ "answer": "Maia Construction installs fiber-cement lap siding such as James Hardie's HardiePlank on Cambridge homes, where the painted-wood look fits streets of nineteenth-century houses. Boards are cut with dust control, flashed behind each butt joint and held clear of roofs, decks and grade. The estimate is written and free.",
+ "housesHeading": "What fiber cement has to survive in Cambridge",
+ "houses": [
+  "On a Cambridge house the siding is examined from the sidewalk. The Census puts the city's median home value at $1,092,100, and an owner investing in a building of that worth often wants the crisp lines of painted clapboard without wood's appetite for rot. Fiber cement gives that look, will not burn, and holds up on walls that stand close to the next building.",
+  "Snow is the condition that ruins it. The state code sets Cambridge's ground snow load at 40 psf and its flat-roof figure at 30, and much of that snow ends up banked against dormer cheeks, ells and the wall above a porch roof. A board that touches the shingles wicks meltwater into its cut end and swells. We keep every bottom edge up off the roofing, seal each cut, and run step flashing and a kick-out so water is carried out to the gutter.",
+  "The other condition is the wall itself. A frame that has settled for a century is seldom flat, and stiff fiber-cement planks reveal every hollow once a low winter sun rakes across them. Before the first course, the wall is checked with a long straightedge; low spots are shimmed or furred so the boards land in one plane."
+ ],
+ "materialHeading": "ColorPlus finish or primed board",
+ "material": [
+  "The board comes two ways. ColorPlus is James Hardie's factory-applied finish, baked on and supplied with matching touch-up for cut ends. Primed board lets an owner choose any paint color, which suits a house in a local historic district where the color is part of the record, but it needs a full finish coat soon after it goes up. Either way the planks weigh far more than vinyl, so they are fastened into studs, blind-nailed where the profile allows, and each butt joint gets a flashing strip behind it. The maker's warranty depends on that installation detail, so ask to see how the joints and clearances will be handled."
+ ],
+ "permitHeading": "Permit and historic review",
+ "permit": "Re-siding in fiber cement is permitted through the Inspectional Services Department's online system, which has its own siding application; we file it. Inside a local historic district such as Old Cambridge or Fort Washington, replacing wood on a wall seen from a public way with fiber cement can need a certificate from the district commission first, under M.G.L. c. 40C.",
+ "nearbyHeading": "A fiber-cement job with photos",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "In Marlborough, 23 miles west, we clad a new carriage house in HardiePlank. The photos show lap lines, trim joints and the gap at grade on a new frame. They do not show an old wall being straightened, which is the first step on most Cambridge houses we would quote."
+ },
+ "faqs": [
+  {
+   "q": "How often does fiber cement need paint?",
+   "a": "Factory-finished board holds its color far longer than painted wood; primed board must be painted soon after installation and then kept up like any painted wall. Caulked joints and cut ends are the places to inspect each spring."
+  },
+  {
+   "q": "Is the cutting dust a problem on a tight city lot?",
+   "a": "Cutting fiber cement releases silica dust, so boards are cut with a dust-collecting saw or with shears, outdoors and downwind, away from open windows next door."
+  },
+  {
+   "q": "Can fiber cement go on a three-story building?",
+   "a": "Yes. Its weight is carried by nailing into the studs, and staging is planned so heavy planks are lifted safely to the upper floors."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (median home value); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 40C; MACRIS via MassGIS; cambridgema.gov Inspectional Services (checked 2026-12-23); our project records."
+}

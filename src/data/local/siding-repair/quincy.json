@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "quincy",
+ "meta": "Siding repair in Quincy, MA: cracked or loose vinyl, storm damage and hidden leaks, with matching panels borrowed from a hidden wall.",
+ "answer": "Maia Construction repairs siding on Quincy homes, from a single cracked panel to storm damage and leaks that show up indoors. The cause is found before anything is patched, new panels are matched as closely as weathered siding allows, and the written estimate is free.",
+ "housesHeading": "Cold snaps and what breaks",
+ "houses": [
+  "Quincy averages about 97 nights a year at or below freezing, between 71 and 111 depending on the winter, and about 23 days when the air stays below freezing all day, according to NOAA's 1991-2020 normals. Vinyl stiffens in that cold. An aging panel that would flex in July can shatter in February when a ladder, a snow shovel or a chunk of ice hits it.",
+  "Leaks inside the house often start somewhere else. A brown mark on a bedroom ceiling may come from an unflashed window head one bay over, a roof-to-wall corner missing its kick-out, or a dryer vent cut through the siding without a mounting block. The repair begins by opening the siding around the damage and tracing the water path upward and sideways to where it gets in.",
+  "After a storm, the damage is often panels unlocked from the row below, corner posts pulled loose and soffit panels blown out. Each loose panel is relocked and refastened with room to move. Panels that were nailed tight originally are reset loose, since tight nailing is why they buckled or tore."
+ ],
+ "materialHeading": "Finding a match",
+ "material": [
+  "New siding will not match a wall that has weathered for years, even in the same colour from the same maker. The workaround is to take panels from a wall nobody sees, behind a porch or on the rear, use them for the visible repair, and put the new panels where they will be hidden. Older profiles may no longer be made; then a salvage source or the closest current profile is agreed before work starts. If water damage behind the panels has spread across a wall, we say so plainly, because repeated patches would cost more than replacing that wall."
+ ],
+ "permitHeading": "Small repairs, bigger repairs",
+ "permit": "Quincy's Inspectional Services Department sets whether a repair is small enough to skip a permit; a larger section of wall will need one, and we file it online through the city's portal. For storm or insurance claims, the damage and the finished repair are photographed for your adjuster.",
+ "nearbyHeading": "What our photos show, and what they do not",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "No repair job of ours has been photographed yet. The nearest vinyl pictures are from Hudson, 30 miles west, where we sided a gambrel house in olive-green vinyl; they show finished panels and trim, not a repair."
+ },
+ "faqs": [
+  {
+   "q": "How do you replace a single cracked panel?",
+   "a": "The panel above is unhooked with a zip tool, the broken piece is cut free, and a new panel is slid in, nailed in its slot and hooked back under the row above."
+  },
+  {
+   "q": "Why did my siding pop off after a windy night?",
+   "a": "Panels come unlocked when they were nailed too tight, too far apart or into a failing starter strip. Relocking and correct fastening is usually enough."
+  },
+  {
+   "q": "Should I repair or replace older vinyl?",
+   "a": "If the panels still bend without cracking and the damage is local, repair. If they crack under thumb pressure on a cold day, the vinyl has gone brittle and will keep breaking."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; 780 CMR; City of Quincy Inspectional Services Department (quincyma.gov, read 2026-12-23 via search summary); our project records."
+}

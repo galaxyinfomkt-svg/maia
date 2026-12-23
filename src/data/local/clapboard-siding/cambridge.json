@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "cambridge",
+ "meta": "Clapboard siding in Cambridge, MA: wood, fiber-cement or vinyl lap laid to the original exposure, with corner boards and casings repaired first.",
+ "answer": "Maia Construction installs clapboard on Cambridge houses in primed wood, fiber-cement lap or vinyl clapboard, with the courses laid out to meet window heads and sills evenly. Corner boards, casings and the water table are repaired before any board goes up. Estimates are written and free.",
+ "housesHeading": "Clapboard on the city's oldest houses",
+ "houses": [
+  "Lapped boards are the oldest skin in Cambridge. Of the 1,325 buildings the state has inventoried in the city, 37 carry dates before 1800 and 677 date from the nineteenth century, and the earliest recorded date is 1630. Greek Revival, with 152 buildings, is the second most recorded style, and it is a clapboard style: narrow, even courses running between broad corner boards meant to read as pilasters.",
+  "On houses like these, exposure is part of the architecture. A wall patched with a wider reveal, or re-clad without the courses lining up at the window heads, looks off from across the street even to a passer-by who could not name the reason. We measure the existing exposure on each elevation and lay the courses out from a story pole so they land evenly at sills, heads and the frieze.",
+  "The trim frame comes before the boards. Corner boards, casings and the water table are where water gets into a clapboard wall first, and where they were wrapped in aluminum at some point, the wrap can hide soft wood for years. It comes off, the wood is repaired or remade, and the new clapboard is then fitted tight against sound trim."
+ ],
+ "materialHeading": "Three materials, one profile",
+ "material": [
+  "Clapboard names a profile, not a material. Primed pine or cedar, back-primed before installation so it does not cup, is the closest match to what these houses were built with, which counts inside a local historic district. Fiber-cement lap holds paint longer and will not rot, with more weight and a slightly flatter face. Vinyl clapboard needs the least upkeep but reads as vinyl up close, and on the front of a period house that shows. At the estimate, ask which exposure is being quoted and whether the trim repair is priced separately from the boards."
+ ],
+ "permitHeading": "Clapboard and the district commissions",
+ "permit": "Cambridge files siding permits online through the Inspectional Services Department, and we submit the application. The Harvard Yard, Cambridge Common and Old Cambridge areas are local historic districts: there, swapping wood clapboard on a wall seen from the street for another material can require a certificate from the district commission before any board comes off. Like-for-like repair is the simpler case, and the commission can tell you whether it needs review.",
+ "nearbyHeading": "Clapboard-profile work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The Woburn job, 8 miles north, shows clapboard-profile vinyl on a ranch, carried around replacement windows and a Palladian arch whose curved PVC casing was cut on site. It is not a period wood house, but it shows how courses are laid out around shaped openings."
+ },
+ "faqs": [
+  {
+   "q": "Can new clapboard match the old on one wall?",
+   "a": "In wood, yes: the profile and exposure are matched and paint does the rest. In vinyl, an exact match on an older wall is less likely because profiles and colors change."
+  },
+  {
+   "q": "Why does paint keep peeling off my clapboard?",
+   "a": "Paint that lifts in sheets usually means moisture pushing out from inside the wall: boards never back-primed, a leak at a window head, or a damp wall with no way to dry. Repainting alone will peel again."
+  },
+  {
+   "q": "Is the original clapboard worth saving?",
+   "a": "Often, when the boards are sound and only the paint has failed. Split or rotted boards are replaced with the same profile and the rest are kept and repainted."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; M.G.L. c. 40C; cambridgema.gov Inspectional Services (checked 2026-12-23); our project records."
+}

@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "arlington",
+ "meta": "Siding replacement in Arlington, MA: old layers stripped to the boards, asbestos tested first, rot fixed at a written rate, new wrap and flashing.",
+ "answer": "For Arlington homeowners whose siding has given out, Maia Construction strips the wall to bare sheathing, tests any suspect layer, fixes rot at a rate agreed in writing and installs new cladding over taped housewrap and fresh flashing. The permit is ours to pull and the estimate costs nothing.",
+ "housesHeading": "Layers on an Arlington wall",
+ "houses": [
+  "Arlington's housing is older than it looks from the street. The Census gives 1945 as the typical year built, and 86% of homes went up before 1980, 65% before 1960. Over eight decades a wall collects coverings: the original wood boards or shingles, then something added after the war, then vinyl or aluminium over the lot. We take those off in order, and nobody can quote the framing repair honestly until the sheathing is bare.",
+  "About 18% of homes in town date from the 1940s and 1950s, the years asbestos-cement shingle was a common siding product, and crews of that era often applied it over existing clapboard too. MassDEP rules in 310 CMR 7.15 govern how that material comes off and where it goes. If a layer looks suspect, a sample goes to a lab while we estimate, so any abatement is planned into the schedule instead of stopping the job halfway.",
+  "Walls of that age are mostly sheathed in planks, not plywood, and the trouble spots sit low: the mudsill and band joist, where decades of leaks collect. We cut out what is punky, put in new wood, send you photos and bill it at the contract rate. Only then does the wall get a drainable wrap taped at the laps, plus new flashing over every window and door head and along each roof edge."
+ ],
+ "materialHeading": "Replace or cover over?",
+ "material": [
+  "Signs that cladding has reached its end: vinyl so brittle it snaps in January, aluminium with dents and a chalky film, cracked asbestos-cement shingle, wood that peels within a year or two of a paint job. Covering any of these with another layer looks cheaper at signing and costs more later, since hidden rot keeps working under the new skin and the added thickness buries the window trim. Down at the sheathing, vinyl, fiber cement, wood or shingle can all go back on, and seeing the boards usually makes the choice clearer."
+ ],
+ "permitHeading": "Permit, lead paint and deposit",
+ "permit": "Inspectional Services, at 51 Grove Street, issues the building permit a full re-side requires; applications go through the town's online portal, and we file as the registered contractor. Paint on a house older than 1978 may contain lead, so get the containment and cleanup plan in writing under the EPA renovation rule. State law caps the contract deposit at one-third of the price, unless special-order materials cost more than that.",
+ "nearbyHeading": "A full tear-off in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our nearest photographed replacement is fourteen miles southwest of Arlington, in Natick: a split-level taken down to sheathing and re-sided in grey vinyl, keeping its brick base, finished with white trim and black shutters. No Arlington replacement is in our photo record yet."
+ },
+ "faqs": [
+  {
+   "q": "Could our house have asbestos siding?",
+   "a": "Look at a broken edge by a corner or a vent. Asbestos-cement shingles are hard, flat, grey or white, often with a pressed texture. Only a lab test confirms it, and we can take the sample during the estimate."
+  },
+  {
+   "q": "Will the house be open to rain while you work?",
+   "a": "We strip one wall at a time and wrap it before leaving each night."
+  },
+  {
+   "q": "What happens if the damage is worse than the estimate?",
+   "a": "The contract already fixes the rate for hidden repairs, and you see photos of the damage before we fix it."
+  }
+ ],
+ "derived": {
+  "18": "6+12"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP rule; M.G.L. c. 142A; Town of Arlington Inspectional Services (read 2026-12-23 via search summary); our project records."
+}

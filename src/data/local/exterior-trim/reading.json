@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "reading",
+ "meta": "Exterior trim in Reading, MA: fascia and soffit rotted by ice dams, corner boards, window casings and porch trim rebuilt in cellular PVC or wood.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Reading homes: fascia, soffit, rake boards, corner boards, window casings and porch trim. Rotted wood comes out, cellular PVC goes where water sits, and profiles are matched or cut on site. The written estimate costs nothing.",
+ "housesHeading": "Snow load, ice dams and the roof edge",
+ "houses": [
+  "The state building code puts Reading's ground snow load at 50 psf, with 30 psf for a flat roof. A heavy snowpack on a roof that leaks heat melts from below, runs to the cold eave and freezes into an ice dam. Meltwater then backs up under the shingles and behind the gutter, straight into the fascia board and the soffit above the wall. The rot it causes is easy to miss: peeling paint along the fascia line, a soffit panel that has started to sag, or dark staining down the face of the board behind the gutter.",
+  "Trim further down the wall fails for other reasons. Corner boards rot from the bottom where rain splashes back off a walk or a mulch bed. Window sills hold water when they have lost their pitch, and the casing joints above them open up as the paint fails. Porch trim takes the most weather of all, with column bases sitting in puddles and railing caps that collect water along their length. Each is probed with an awl before it is priced, because painted wood can look sound until the point goes in.",
+  "Rot rarely stops at the board. Behind a soft fascia the rafter tails or the subfascia may be wet as well, and behind a rotted corner board the sheathing edge can be gone. Opening the area before quoting the full repair is what keeps the price honest."
+ ],
+ "materialHeading": "Cellular PVC where water sits, wood where it shows",
+ "material": [
+  "Cellular PVC does not rot or take up water, which makes it the sound choice for fascia, the bottom of corner boards, sills, water tables and porch skirts. It takes paint and can be routed to a profile, and on a curved head it can be heat-bent. Where a period house depends on a crisp molded casing or a carved bracket, new wood primed on every face can match the original and be painted with the rest. Soffits are vented to suit the attic, because a soffit that blocks airflow encourages the warm roof that starts ice dams. Ask whether aluminum wrap is planned; it often traps water against the wood it covers."
+ ],
+ "permitHeading": "Trim and the permit office",
+ "permit": "Like-for-like trim repair is generally an ordinary repair. A full rebuild alongside siding or window work goes on that job's permit, which is filed with the Reading Building Department at Town Hall through the online system. In the town's local historic districts, a visible change to trim profile or material can need review by the district commission first.",
+ "nearbyHeading": "Trim we cut in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Four miles southwest of Reading, on a ranch in Woburn, we cut curved PVC trim on site to follow a Palladian arch, alongside new vinyl siding, replacement windows and a bay. The photographs show the arch casing up close."
+ },
+ "faqs": [
+  {
+   "q": "Is my fascia rot from the gutters?",
+   "a": "Often, but the gutter is usually the messenger. Ice dams and overflowing gutters push water behind the fascia. Fixing the board without addressing attic venting or gutter pitch lets it happen again."
+  },
+  {
+   "q": "Can PVC trim match my old wood casings?",
+   "a": "Flat stock and simple profiles, yes. A complex molded casing can be built up from several PVC pieces, or copied in primed wood where an exact match matters."
+  },
+  {
+   "q": "Do you repair porch columns and railings?",
+   "a": "Yes. Rotted column bases, railing caps, skirt boards and porch ceilings are part of exterior trim, and each is rebuilt with a way for water to run off."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); M.G.L. c. 40C; Town of Reading Building Department (readingma.gov, read 2026-12-23 via search summary); our project records."
+}

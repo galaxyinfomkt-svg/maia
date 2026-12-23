@@ -1,0 +1,30 @@
+{
+ "service": "siding-replacement",
+ "city": "melrose",
+ "meta": "Replacing siding on Melrose, MA houses: tear-off to the boards, mid-century asbestos-cement layers, sheathing and sill repair, new wrap and flashing.",
+ "answer": "Maia Construction replaces siding on Melrose homes from the sheathing out: every old layer removed, damaged boards and sills repaired at an agreed unit rate, new drainable wrap and flashing, and new siding in vinyl, fiber cement, wood or cedar. The written estimate is free.",
+ "housesHeading": "Replacing siding on a 1938 house",
+ "houses": [
+  "The Census gives 1938 as the typical year a Melrose home was built, and 70% of the housing predates 1960. Houses that old have rarely kept their first siding untouched. A Melrose wall opened today may show original clapboard or shingle, a later layer of asbestos-cement shingle or aluminium, and vinyl over the lot. Each layer adds thickness at the windows and hides the condition of the one below.",
+  "The postwar years left a mark here: 6% of homes date from the 1940s and 12% from the 1950s, 18% together, the period when asbestos-cement siding was in wide use, both on new houses and as a re-siding over older wood. If any layer might be asbestos-cement, it is identified before the tear-off is scheduled. Its removal and disposal are regulated by MassDEP under 310 CMR 7.15, and the plan for it is written into the contract.",
+  "Under the layers, the wall is assessed board by board. Typical trouble spots are the sheathing below windowsills, the corners, and the mudsill and rim joist at the base. Damaged wood is replaced and photographed, and the charge follows the unit rate in the estimate. Then the wall is wrapped in drainable housewrap with taped seams, openings are flashed, and the new siding goes on a wall you have seen with your own eyes."
+ ],
+ "materialHeading": "Re-cladding options once the wall is open",
+ "material": [
+  "A bare wall is the one moment every cladding is on the table. Vinyl costs least and never needs paint. Fiber cement looks most like painted wood and resists rot and fire. Cedar shingle suits Queen Anne and shingle-style houses, of which Melrose has many. Wood clapboard keeps a period house original. Siding over the old layers is cheaper up front, but it buries any rot, pushes window trim deeper into the wall and gives new nails a poor grip, so we seldom advise it."
+ ],
+ "permitHeading": "Permit, district review and contract",
+ "permit": "A full replacement needs a building permit from Melrose Inspection Services, filed online through the Simplicity portal; we file it. In the Melrose Town Center local historic district, the new material must be approved by the Historic District Commission before work starts. The contract lists the start and finish dates, the payment schedule and a deposit of no more than one-third of the price, or the cost of special-order materials if higher.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Natick, 19 miles southwest, is our nearest photographed tear-off: the old siding came off a split-level and grey vinyl went on over the brick base, with white trim and black shutters."
+ },
+ "faqs": [
+  {"q": "Is it safe to remove old asbestos-cement siding?", "a": "Intact asbestos-cement is stable; the risk comes from breaking, cutting or sanding it. That is why its removal is regulated and planned before work begins. Do not try to take it off yourself."},
+  {"q": "How do you price damage you cannot see yet?", "a": "The estimate sets a unit rate, per sheet of sheathing or per length of sill, for example. Whatever is found is photographed, measured and billed at that rate, so there are no open-ended extras."},
+  {"q": "Can we replace the siding in stages?", "a": "Yes, one or two elevations at a time, as long as the transitions land on corners. Matching color and profile is easier if the whole order is placed at once."}
+ ],
+ "derived": {"18": "6+12"},
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; M.G.L. c. 40C and c. 142A; City of Melrose Inspection Services page (read via search summary 2026-12-23); our project records."
+}

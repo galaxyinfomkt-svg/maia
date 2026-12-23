@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "milton",
+ "meta": "Siding repair in Milton, MA after frost and storms: cracked and loose panels, leaks traced to flashing, color matching on faded walls, photos for insurers.",
+ "answer": "Maia Construction repairs siding on Milton houses: cracked or blown-off vinyl, split wood, loose corners and leaks behind the wall. We trace water to its source first, match profile and color as closely as faded siding allows, and document storm damage for an insurance claim. The estimate is written and costs you nothing.",
+ "housesHeading": "Cold-weather damage and where water goes",
+ "houses": [
+  "The NOAA normals for the town centre record about 110 nights a year at or below freezing, ranging from 83 in a mild year to 126 in a hard one, and roughly 24 days when the air never rises above freezing. Old vinyl loses flexibility in that cold. A panel that flexed in July can crack in January from a snow shovel, a ladder or a thrown branch, and the crack usually starts at a nail hole or lock.",
+  "A leak inside is rarely right behind the visible damage. Water that slips past a cracked panel runs down the housewrap and along the top of a window head, then shows up as a stain several feet away. We start from the stain and work outward, removing panels above and beside it, checking the window flashing and the joint where a roof edge meets the wall, and fix the cause before closing up.",
+  "Matching is the hard part of a repair. Siding that has faced the sun for years has shifted color, and older vinyl profiles are often discontinued. On a two-family house, of which Milton has 1,070, the side walls are usually long, so we borrow sound panels from a less visible elevation to patch the front and put the new stock where it is hard to see."
+ ],
+ "materialHeading": "Repair or replace the wall",
+ "material": [
+  "Repair makes sense when the damage is local and the rest of the wall is sound: a few cracked panels, a loose corner post, a split clapboard. When a press of the thumb cracks vinyl on a cold day, or when rot reaches the sheathing across much of a wall, repair money is spent on siding that will fail again soon. We tell you plainly which side of that line your wall is on."
+ ],
+ "permitHeading": "Small repairs and the permit",
+ "permit": "Replacing a few panels or boards is ordinary repair, and Milton's inspectors decide when a repair has grown into re-siding a wall and needs a permit; when one does, we file it online with Inspectional Services. Opening painted trim to chase a leak on an older house can disturb lead paint, so ask how the work area will be contained.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you photograph storm damage for my insurer?",
+   "a": "Yes. We photograph each damaged section before and after the repair, with a written description, which you can send with your claim."
+  },
+  {
+   "q": "My siding blew off in a storm. Can the same panels go back up?",
+   "a": "If they are intact and the locks are undamaged, yes. Panels blown off usually mean tight or missing nails, so the whole course is checked."
+  },
+  {
+   "q": "Why is there a stain inside when the siding looks fine?",
+   "a": "Often the water enters at a window head or a roof-to-wall joint some distance away. Finding that path is the first part of the job."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 normals; US Census ACS 2020-24 (B25024); Town of Milton Inspectional Services; our project records."
+}

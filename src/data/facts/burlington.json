@@ -384,5 +384,11 @@
   "25040",
   "301.2",
   "740600"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Burlington Building Department (Office of the Inspector of Buildings), Town Hall Annex, 25 Center Street, Burlington, MA 01803. The town's building page links to online submission for all permits.",
+  "source": "https://www.burlington.org/606/Building",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (burlington.org refused direct fetch, ECONNREFUSED); not fetched directly. Online portal name not confirmed."
+ }
 }

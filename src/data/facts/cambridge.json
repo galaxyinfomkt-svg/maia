@@ -412,5 +412,10 @@
   "49444",
   "54840",
   "1092100"
- ]
+ ],
+ "researched": {
+  "permitOffice": "City of Cambridge Inspectional Services Department, 831 Massachusetts Avenue. Building permits are filed online; the city lists a separate online application for siding permits.",
+  "source": "https://www.cambridgema.gov/inspection/buildingelectricplumbingpermits/buildingpermits/buildingpermitallother",
+  "checked": "2026-12-23"
+ }
 }

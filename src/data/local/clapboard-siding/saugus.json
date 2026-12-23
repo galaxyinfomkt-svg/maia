@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "saugus",
+ "meta": "Clapboard siding in Saugus, MA for Victorian, Greek Revival and Craftsman houses: exposure matched to the original and trim repaired first.",
+ "answer": "Maia Construction installs clapboard on Saugus houses in primed wood, fiber-cement lap or vinyl clapboard, matching the exposure of the original boards and repairing the corner boards, casings and water table before any siding goes on. Estimates are written and free.",
+ "housesHeading": "The older clapboard houses of Saugus",
+ "houses": [
+  "The Massachusetts Historical Commission has inventoried 317 buildings in Saugus, and its records lean toward the 1800s and early 1900s: 132 are dated to the 1800s and 134 to the first half of the 1900s. The styles recorded most often are Victorian Eclectic and Craftsman, 33 each, followed by Greek Revival and Italianate at 29 apiece. Each of those styles was built around a clapboard wall with its own rhythm of boards and trim.",
+  "On a Greek Revival house the trim is broad and flat: wide corner boards, a deep frieze under the eaves, a water table at the base. Italianate and Victorian houses add window caps and brackets, while a Craftsman often changes exposure or material between the first floor and the gables. When new clapboard goes on, the exposure is measured from surviving boards and laid out so a course lines up with the window heads instead of leaving a sliver of board just above a casing.",
+  "Many of these houses were later covered in aluminium or vinyl, with the old trim bent over in metal. Wrap hides rot. Before new clapboard is ordered, the wrap comes off, the corner boards, sills and casings are probed, and the trim is repaired or remade so the new boards butt against sound wood."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "The profile can be made in three materials. Primed pine or cedar clapboard looks right on a period house and has to be primed on the back and ends before it goes up, so moisture from inside the wall does not lift the paint. Fiber-cement lap holds paint longer and does not rot, at the cost of weight and careful flashing at the joints. Vinyl clapboard is the low-maintenance choice; on an older house, a narrow exposure and real trim boards keep it from looking flat. The written estimate can price more than one."
+ ],
+ "permitHeading": "No district review, one building permit",
+ "permit": "Saugus has no local historic district in the state inventory, so clapboard work there goes to no district commission. The two National Register entries in town, the Breakheart Reservation Parkways and the Lynn Fells Parkway, do not limit what a private owner does with private money. A building permit through Inspectional Services still applies to re-siding.",
+ "nearbyHeading": "Lap siding and trim we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The Woburn job, 7 miles west, put new vinyl lap siding and replacement windows on a ranch and added curved PVC trim cut on site for a Palladian arch. It shows how we build trim around an unusual opening, though the house is a ranch rather than a period home."
+ },
+ "faqs": [
+  {
+   "q": "What exposure should my clapboard have?",
+   "a": "The one already on the house. Original boards are measured on a sheltered wall, and the new layout is worked out so courses meet window heads evenly."
+  },
+  {
+   "q": "Can vinyl clapboard look right on an old Saugus house?",
+   "a": "It comes close when the exposure is narrow and the corner boards and casings are full-width trim instead of thin vinyl channel."
+  },
+  {
+   "q": "Do you keep original trim?",
+   "a": "Where it is sound, yes. Rotted sections are cut out and replaced with matching wood or cellular PVC milled to the same profile."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

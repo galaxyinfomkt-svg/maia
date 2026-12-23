@@ -408,5 +408,11 @@
   "25040",
   "301.2",
   "933200"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Milton Inspectional Services, Town Hall, 525 Canton Avenue. Building permit applications are filed online only, through the town's permitting portal.",
+  "source": "https://miltonma.gov/280/Inspectional-Services",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (miltonma.gov/280 and /292 Solar Checklist); miltonma.gov refused the direct fetch."
+ }
 }

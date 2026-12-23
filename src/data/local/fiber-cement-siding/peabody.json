@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "peabody",
+ "meta": "Fiber-cement siding in Peabody, MA: HardiePlank gapped, flashed and kept off grade for freeze-thaw winters, on walls checked for plane first.",
+ "answer": "Maia Construction installs James Hardie fiber-cement lap siding on Peabody homes, with every butt joint flashed, cut ends sealed and the bottom course held clear of grade, roofs and decks. Each wall is checked for flatness before the first board goes up, and the written estimate is free.",
+ "housesHeading": "Wet winters and a board that dislikes standing water",
+ "houses": [
+  "NOAA's 1991-2020 normals give Peabody about 48 inches of precipitation a year and 26 days on which the temperature never climbs above freezing. Fiber cement does not rot, but a cut edge left raw will drink water, and water that freezes in the face of the board can flake it. That is why the clearances matter more than the board itself: the manufacturer wants the bottom edge held off the ground and off any roof or deck surface it meets, and every cut end sealed before it goes up.",
+  "The second issue is the wall underneath. A fiber-cement plank is stiff and heavy, and in low winter sun it shows every hump and hollow in the sheathing that vinyl would have hidden. On a house from the 1950s or 1960s, studs can be out of line by enough to read through a long run of lap. A straightedge goes across each elevation, and high spots are planed or low spots shimmed before trim and siding go back.",
+  "Peabody also has a sizable newer stock: the Census counts 12% of homes from the 1980s and 13% from the 2000s. Those walls tend to be flatter and sheathed in plywood or OSB, which makes them good candidates for a fiber-cement upgrade once the original vinyl reaches the brittle stage."
+ ],
+ "materialHeading": "Factory finish or primed board",
+ "material": [
+  "HardiePlank comes factory-finished as ColorPlus or primed for paint on site. The factory finish arrives colour-even and skips the first paint job; primed board lets you choose any colour, but it should be painted soon after it goes up. Either way, boards are cut outdoors with dust control, blind-nailed where the profile allows, and hung to the maker's installation instructions, because the manufacturer warranty depends on them. At the estimate, ask how butt joints will be flashed, what clearance will be left above the roof at each dormer, and which trim material is quoted alongside the board."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "Fiber-cement re-cladding comes under a building permit in Peabody. The city's Inspectional Services Department handles it, and applications go in online only; we submit it as the contractor. State law also requires a written contract for any home job over $1,000, with start and completion dates, a payment schedule and our HIC number, and it caps the deposit at one-third of the price or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "HardiePlank on a carriage house",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The fiber-cement job we have photographed is in Marlborough, 34 miles west of Peabody: a newly built carriage house clad in HardiePlank lap siding."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement worth the extra weight over vinyl?",
+   "a": "It is heavier to carry, slower to hang and needs paint over its life. In exchange it looks like painted wood, does not burn and does not rot. On a flat wall where you want a painted look, that trade often makes sense."
+  },
+  {
+   "q": "Can fiber cement run down to the ground like my old siding?",
+   "a": "No. The bottom edge stays off the soil, and the same goes where the wall meets a roof, a deck or a driveway. If the grade is high against the foundation, the fix is regrading or a trim band, not burying the board."
+  },
+  {
+   "q": "Is the cutting dusty?",
+   "a": "Fiber cement gives off silica dust when it is cut, so our crew cuts it outside with dust control and keeps the cutting station away from open windows and parked cars."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020 normals; US Census ACS 2020-24 (B25034); M.G.L. c. 142A; City of Peabody Building Inspectors page (peabody-ma.gov, read 2026-12-23); our project records."
+}

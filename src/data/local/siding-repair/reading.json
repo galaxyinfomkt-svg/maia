@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "reading",
+ "meta": "Siding repair in Reading, MA: cracked or loose vinyl, storm damage, leaks traced to their source, and matching panels borrowed from a hidden wall.",
+ "answer": "Maia Construction repairs siding on Reading homes: cracked and blown-off vinyl, damaged clapboard or shingle, and walls that let water inside. We find the cause before replacing anything, match the color by borrowing panels from a hidden elevation, and give a written estimate at no charge.",
+ "housesHeading": "Cold snaps, brittle panels and hidden leaks",
+ "houses": [
+  "NOAA's 1991-2020 averages for Reading count about 27 days a year when the temperature never climbs above freezing. Old vinyl loses flexibility as it ages, and on those days a panel that would bend in July snaps when a ladder leans on it, a snow shovel catches it or a branch falls against it. A single cracked panel is a repair, not a re-side. The broken piece is unlocked from the course above with a zip tool, the nails are pulled, and a new panel is hooked in and hung so it can still move.",
+  "Wind damage looks different. A panel that lifts off in a storm usually leaves the ones around it loose, because the locking edge has been bent or the nails were driven tight and tore through. Repair means checking the neighboring courses and the nailing, not only snapping one panel back in. Where the wrap underneath has torn, it is patched and taped before the wall is closed.",
+  "Water inside is the hardest repair to get right. A stain on a ceiling or a soft spot on an inside wall often starts several feet from where it shows, at a window head with no flashing, a roof line with no kick-out diverter or a hose bib with no mounting block. The siding around the stain is opened and the path is traced to its source. Patching only the visible spot leaves the leak running behind the new piece."
+ ],
+ "materialHeading": "Matching faded or discontinued siding",
+ "material": [
+  "Siding that has been in the sun for years never matches a new panel of the same nominal color, and older vinyl profiles are often discontinued. The workable answer is to borrow: panels are taken from a hidden elevation, such as behind a deck or on a side wall facing a fence, and moved to the damaged front, while new stock goes where nobody sees it. For wood clapboard and cedar shingle, new pieces are cut to the old exposure and finished to blend. When rot or damage has spread so far that repair costs approach a new wall, we say so in the estimate."
+ ],
+ "permitHeading": "When a repair needs a permit",
+ "permit": "Replacing a few panels or shingles is usually treated as an ordinary repair, while re-covering a full wall is permitted work. The Reading Building Department at Town Hall makes that call, and permits are filed through the town's online system. On an older house with painted wood, ask how the paint will be handled under the EPA renovation rule before any old surface is cut or scraped.",
+ "nearbyHeading": "Siding work nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not photographed a siding repair for the site. Our nearest siding job is four miles southwest in Woburn, where the photographs show a complete vinyl re-side with new windows. That is full replacement; the photos do not show a siding repair."
+ },
+ "faqs": [
+  {
+   "q": "Can you photograph the damage for my insurance claim?",
+   "a": "Yes. We photograph the damaged wall before, during and after the repair and write up what was found, which gives the adjuster a clear record."
+  },
+  {
+   "q": "Will a new panel stand out on an old wall?",
+   "a": "A new panel next to faded ones usually shows. That is why we borrow matching panels from a hidden side of the house and put the new ones out of sight."
+  },
+  {
+   "q": "My siding is cracking in several places. Repair or replace?",
+   "a": "Scattered cracks on one wall can be repaired. Cracks across several walls in winter mean the vinyl has gone brittle throughout, and repairs will keep coming."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020 normals; EPA RRP rule (40 CFR 745); Town of Reading Building Department (readingma.gov, read 2026-12-23 via search summary); our project records."
+}

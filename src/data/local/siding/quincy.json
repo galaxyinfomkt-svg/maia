@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "quincy",
+ "meta": "Vinyl siding on Quincy, MA homes four miles from open water: panels rated for a 121 mph design wind, slotted nailing, taped wrap. HIC #204634.",
+ "answer": "Maia Construction hangs vinyl siding on Quincy houses, in standard or foam-backed panels, over a taped drainable wrap with flashing around every opening. Each panel is fastened so it can slide as it warms and cools, our own crew does the installation, and we write up the estimate at no charge.",
+ "housesHeading": "Low ground near the coast, and what it asks of vinyl",
+ "houses": [
+  "Quincy's centre stands about 36 feet above sea level and roughly four miles from the coast, and the state code sets its design wind speed at 121 mph. Low, open ground near the water gives gusts a long run at the walls. Before a vinyl line is proposed, its published wind-load rating is set beside that code speed, and a panel that falls short is not offered for the exposed sides of the house.",
+  "Wind failures on vinyl begin at the edges: the starter strip, the corners, the top row under a soffit. Starter goes on dead straight and fully fastened, since every course above hangs from it. Corner posts are nailed at the top of their slots, and panels are cut short enough to grow into them without binding. Under the soffit, the last row is held with utility trim and snap-locks rather than face nails, which split the vinyl and let water in.",
+  "Vinyl lengthens and shrinks with the seasons, about a quarter inch along a full panel between deep winter and high summer. That is why each nail lands in the middle of its slot with a small gap beneath the head. On a sunny south wall, a panel pinned tight will show waves within one season."
+ ],
+ "materialHeading": "Panel weight and backing for Quincy",
+ "material": [
+  "A thicker panel lies flatter on an old, wavy wall and keeps its lock better in gusts. An insulated panel, with a foam backer fitted behind the face, is stiffer again and adds a little insulation, which counts most on houses whose wall cavities were never filled. The Census counts 15,717 detached houses in the city alongside many attached and multi-unit buildings, so the choice also depends on how much of a wall stands open to weather and how much is sheltered by the building next door. At the estimate, ask which line is quoted, its wind rating, and whether new J-channel and corner posts are included."
+ ],
+ "permitHeading": "Permits through the city portal",
+ "permit": "Quincy's Inspectional Services Department issues the building permit for re-siding, and the city has moved its permits to online filing through its ViewPoint Cloud portal. We submit the application as the contractor under HIC #204634, so the inspections are booked and answered by us.",
+ "nearbyHeading": "Closest vinyl job in our gallery",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have not photographed a Quincy vinyl job yet. The nearest finished vinyl project in our gallery is a Cape in Framingham, 21 miles west, sided in navy blue, with its trim and corners shown up close."
+ },
+ "faqs": [
+  {
+   "q": "Is vinyl a sound choice this close to the ocean?",
+   "a": "Yes, provided the panel's rating meets the city's design wind and the installer follows the manufacturer's nailing schedule. Blow-offs almost always trace to fastening, not to the product."
+  },
+  {
+   "q": "Will insulated vinyl lower my heating bill?",
+   "a": "It adds some insulation to the wall, which helps most where the cavities are empty. It does not replace attic or cavity insulation, but it takes the chill off a cold wall."
+  },
+  {
+   "q": "What colour holds up in strong sun?",
+   "a": "Lighter shades show fading less. For a dark colour, pick a line made with heat-resistant pigments and expect the installer to leave extra room for movement."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); US Census ACS 2020-24 (B25024); City of Quincy Inspectional Services Department (quincyma.gov, read 2026-12-23 via search summary); our project records."
+}

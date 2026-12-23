@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "medford",
+ "meta": "Clapboard siding in Medford, MA: matching exposure on 1800s houses, repairing trim first, and the city's three local historic districts. Free estimate.",
+ "answer": "Maia Construction installs and restores clapboard siding on Medford houses in primed wood, fiber-cement lap or vinyl clapboard, matching the existing reveal and repairing corner boards, casings and water tables first. Estimates are free and in writing.",
+ "housesHeading": "Medford's inventory of clapboard houses",
+ "houses": [
+  "The Massachusetts Historical Commission has inventoried 2,153 buildings in Medford: 876 dated to the 1800s, 975 to the first half of the 1900s, and the oldest dated entry going back to 1645. The styles recorded most are Colonial Revival (323), Italianate (152) and Greek Revival (100), and each was designed around narrow lap boards framed by wide trim. On these houses clapboard and trim are a single composition; the proportions of the corner boards and casings are what make a Greek Revival front read correctly.",
+  "Exposure is the first measurement we take. Old clapboard can run a tighter reveal near the foundation and widen higher up, or differ between the front and the sides. On a partial wall the new boards copy the existing reveal exactly. On a full wall the courses are laid out so a board edge lands cleanly at the head and sill of each window instead of leaving a thin sliver.",
+  "Trim comes before boards. Corner boards, casings and the water table at the base of the wall are repaired or remade first, because the clapboard butts into them. Aluminium wrapped over that trim hides rot rather than stopping it, and the inventory lists 81 Medford buildings as altered beyond recognition, a reminder of how far covering-up can erase a house's character."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in a clapboard profile",
+ "material": [
+  "Clapboard is a profile, not a material. Primed pine or cedar is the faithful choice for a historic facade; boards are primed on the back and ends before installation so they do not cup. Fiber-cement lap gives the same shadow line, holds paint longer and does not rot, though it is heavier and wants a flat wall. Vinyl clapboard is the low-maintenance option, and its thinner butt edge is noticeable from the sidewalk on a street of painted wood, so it often suits a rear wall or a house outside a district better than a prominent front."
+ ],
+ "permitHeading": "Historic districts, lead paint and the permit",
+ "permit": "Medford has three local historic districts in the state inventory: Hillside Avenue, Marm Simonds Hill and the Jonathan Fletcher House. Inside them, changing the siding material or trim visible from a public way can require a certificate from the district commission before work starts, separate from the building permit we file online with the Building Department. A National Register listing such as the Old Ship Street Historic District does not by itself restrict a private owner. Painted boards of this age should be treated as lead-painted until shown otherwise; ask us in writing how the paint will be contained and cleaned up.",
+ "nearbyHeading": "Lap siding we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The Woburn exterior, 5 miles northwest, used vinyl lap siding on a ranch together with replacement windows and curved PVC trim cut on site for a Palladian arch. It shows how lap courses meet trim, on a newer house than most of Medford's inventoried buildings."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace just the rotted clapboards?",
+   "a": "Yes, where the surrounding boards are sound. Replacement boards are slipped in at the existing reveal, back-primed and painted, and the joints are staggered so the patch does not line up."
+  },
+  {
+   "q": "What is under the aluminium on my corner boards?",
+   "a": "Often soft wood. The wrap traps water against the trim. We remove it, cut out the rot, and price any repair at the rate agreed in the contract."
+  },
+  {
+   "q": "Does a house on Hillside Avenue need commission approval?",
+   "a": "If it sits within the local district and the work changes something visible from the street, plan on it. We confirm the address against the district map at the estimate."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission MACRIS via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; EPA RRP rule; our project records."
+}

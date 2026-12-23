@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "malden",
+ "meta": "Siding repair in Malden, MA: vinyl cracked in cold snaps, storm-loosened panels, leaks traced to flashing, and matching weathered siding.",
+ "answer": "Maia Construction repairs siding on Malden homes: cracked or blown-off vinyl, split clapboards, broken shingles and leaks that show up indoors. We find the cause before patching, match the existing material as closely as it allows, and say plainly when a wall is past repair. The estimate is free and written.",
+ "housesHeading": "Cold nights, brittle panels and hidden leaks",
+ "houses": [
+  "NOAA's 1991-2020 normals put Malden's centre at 103 nights a year below freezing, varying from 77 to 120 across those years, with 25 days when the air never rises above freezing. Vinyl loses flexibility as it ages, and on a cold morning an old panel can crack from a thrown ball, a ladder foot or a shovel of snow that would only have dented it in July. A crack like that is fixed by replacing the panel, not by caulking it.",
+  "A stain on an interior wall rarely sits right behind the failure. Water that enters at a window head, a roof edge with no kick-out or a gap around a vent hood runs down the sheathing and appears several feet away. We open the siding where the evidence points, trace the water to where it gets in, and correct the flashing there. New panels at the stain without that step leave the leak exactly where it was.",
+  "Matching is the hard part. Siding that has faced the sun for years never matches new stock, and many older vinyl profiles are discontinued. The workable answer is to borrow panels from a hidden elevation, behind a porch or along a narrow side yard, use them on the visible wall, and put the new ones where nobody looks. The Census counts 41% of Malden's homes as owner-occupied, so many buildings are run by owners who live elsewhere; we photograph the damage and the finished repair for them, and the same pictures serve an insurance claim."
+ ],
+ "materialHeading": "Repairing in the material that is there",
+ "material": [
+  "The repair follows the wall. On vinyl we look for the same profile and exposure first, then choose between a borrowed panel and the nearest new color. Split clapboard is replaced with primed boards of the same width, joints staggered. Broken cedar is woven in shingle by shingle. Where several courses are soft behind the siding, or old panels crack wherever they are handled, the money is better spent on replacement, and the estimate says so instead of pricing a patch that will not last."
+ ],
+ "permitHeading": "Repairs, permits and insurance",
+ "permit": "Small ordinary repairs can fall outside the permit requirement; Malden's Inspectional Services makes that call, and a larger repair is filed through the city's online portal like other exterior work. For storm damage, the wall is photographed before anything is touched so your adjuster has a record. Any repair over $1,000 is done on a written contract with our HIC number, dates and payment schedule, as state law requires.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "A panel blew off in a storm. Can the same one go back up?", "a": "If it is whole and its lock is intact, yes, with new fasteners. If it cracked on the way down, we find a match, borrowing from a hidden wall if needed, and check the courses around it, since a missing panel usually means the one above or below was loose too."},
+  {"q": "Why is there water inside when the siding looks fine?", "a": "Siding sheds most rain, but it is not the waterproof layer; the wrap and flashing behind it are. A leak behind intact siding usually points to failed flashing at a window, a roof edge or a pipe or vent."},
+  {"q": "Can the repair be limited to my unit of a two-family?", "a": "Yes, a repair can stop at the damaged area. If the building is a condominium, check whether the association handles exterior walls before the work is booked."}
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM normals 1991-2020; US Census ACS 2020-24 (B25003); M.G.L. c. 142A; City of Malden permit FAQ (read via search summary 2026-12-23)."
+}

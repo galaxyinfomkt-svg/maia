@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "reading",
+ "meta": "Clapboard siding in Reading, MA for Greek Revival and Federal houses: exposure matched, boards back-primed, corner boards and casings repaired first.",
+ "answer": "Maia Construction installs and repairs clapboard on Reading houses in primed wood, fiber cement lap or vinyl clapboard. We match the existing exposure, lay the courses out to meet window heads evenly, and fix the corner boards and casings before any new board goes up. The estimate is written and free.",
+ "housesHeading": "Clapboard on a town that dates to 1694",
+ "houses": [
+  "The Massachusetts Historical Commission has 41 Reading buildings dated before 1800 on its inventory, the oldest from 1694, and the styles it records most often are Greek Revival, with 74 entries, and Federal, with 55. Both were built to be clapboarded. On a Federal house the boards are often narrow, with a tight exposure that gives the wall a fine, even texture. Greek Revival fronts pair clapboard with wide corner pilasters, a deep frieze board under the eaves and heavy window casings. The profile of the wall and the width of that trim are what make the style read from the street.",
+  "On a partial job, the first step is measuring the existing exposure in several places, since old walls often vary a little from bottom to top. New boards are laid out to that measurement and adjusted so a course lands cleanly at the head and sill of each window rather than leaving a thin sliver above the casing. On a full wall, the layout starts from the window heads and works out. Wood clapboards are primed on the back and on every cut end before nailing, so they take up and release moisture evenly and stay flat.",
+  "The trim comes before the boards. Corner boards rot from the bottom where splash hits them, the water table at the base of the wall holds water if its drip edge is gone, and casings open at the joints. Each is repaired or replaced in kind first. Aluminum wrap over old trim is a warning sign, because it often hides soft wood that has kept rotting underneath."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Clapboard is a profile, and three materials can carry it. Primed pine or cedar is the original and the right choice where the house's character depends on a crisp painted board and true trim details. Fiber cement lap reproduces the painted look, does not rot and holds paint longer, though it is heavier and wants a flat wall. Vinyl clapboard is the lightest and needs no paint, but its exposure options are limited and its trim pieces are bulkier. At the estimate, ask what exposure is proposed and how the corners and casings will be finished."
+ ],
+ "permitHeading": "Historic districts in Reading",
+ "permit": "The Reading Common and Woburn Street historic districts are on the National Register, and that listing by itself does not limit what a private owner does with private money. The local historic districts, Kemp Place, Summer Avenue and West Street, are different: there a visible change of siding material or trim can need a commission certificate before work begins. A building permit for re-siding is filed with the Building Department in Town Hall through the online system.",
+ "nearbyHeading": "Lap siding next door",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest photographed clapboard-profile work is four miles southwest in Woburn: a ranch re-sided in vinyl lap siding with new windows, a bay and a curved PVC casing cut on site to follow a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the clapboard on one wall of an old house?",
+   "a": "Usually, by measuring the exposure and ordering boards to the same profile. Wood clapboard can be milled to match, and new boards are primed and painted with the rest of the wall."
+  },
+  {
+   "q": "Should old clapboard be covered with vinyl?",
+   "a": "Covering it hides rot and buries the trim that defines the house. If the boards are past saving, removing them and choosing a new material is the sounder course."
+  },
+  {
+   "q": "Why prime the back of a wood clapboard?",
+   "a": "A board primed on one side only absorbs moisture from behind and cups. Back-priming keeps both faces moving together, so paint lasts longer on the front."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; M.G.L. c. 40C; Town of Reading Building Department (readingma.gov, read 2026-12-23 via search summary); our project records."
+}

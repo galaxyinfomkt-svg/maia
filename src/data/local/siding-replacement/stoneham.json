@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "stoneham",
+ "meta": "Siding replacement in Stoneham, MA: old layers stripped to the sheathing, rot repaired at a written rate, new wrap and flashing, any material.",
+ "answer": "Maia Construction replaces siding on Stoneham homes by removing every old layer down to the sheathing, repairing rotted wood at a rate agreed in advance, and rebuilding the wall with new wrap and flashing before the new siding goes on. The estimate is written and free.",
+ "housesHeading": "What comes off a Stoneham wall",
+ "houses": [
+  "Seven in ten Stoneham homes, 70% in the Census figures, were built before 1980, and 46% before 1960. On houses that old, siding is seldom on its first round. A tear-off often finds vinyl or aluminium nailed over wood clapboard or shingles, and occasionally two older layers stacked under the newest one. Each layer hides what is below, so the true condition of the wall is only known once everything is off.",
+  "Post-war houses add one more possibility. The 1950s account for 16% of Stoneham's homes, and that era used asbestos-cement shingles widely: rigid, flat, often with a pebbled or wood-grain face. They are common under later siding. Their removal and disposal are regulated by MassDEP under 310 CMR 7.15, and the plan for them is made before the work starts.",
+  "With the wall bare, sheathing, window sills and the band joist at the foundation are inspected. Damaged wood is replaced, photographed for your records and charged at the rate written in the contract. The wall is then covered with new drainable housewrap, flashed at every opening, and ready for the new siding. Installing new siding over old skips that inspection, which is why we rarely recommend it."
+ ],
+ "materialHeading": "What goes back on",
+ "material": [
+  "A replacement opens every choice: insulated or standard vinyl for low upkeep, fiber cement for the look of painted wood, cedar shingles or wood clapboard for an older house. A bare wall is also the time to add insulation outside the studs, either with insulated vinyl or with rigid foam under another cladding, which matters most on a house from before 1960. Ask at the estimate what the agreed rate for hidden damage is, how the trim will be treated and what happens to the debris."
+ ],
+ "permitHeading": "Permits and safety rules",
+ "permit": "Replacing siding needs a building permit, which we file with Stoneham's Building Department through its OpenGov portal. On a house painted before 1978, the EPA's Renovation, Repair and Painting rule applies when painted surfaces are disturbed, so ask in writing how dust and debris will be contained.",
+ "nearbyHeading": "A replacement we photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "In Framingham, 21 miles southwest, we replaced all the siding on a Cape with navy-blue vinyl; the project photos show the house before and after."
+ },
+ "faqs": [
+  {
+   "q": "Is replacement better than repair for my house?",
+   "a": "When siding is brittle, failing on several walls, or covers a wall with leaks you cannot trace, replacement is usually the better spend. A few damaged panels on sound siding call for repair."
+  },
+  {
+   "q": "How is hidden rot priced?",
+   "a": "At a rate set in the contract before work starts. Each repair is photographed so you see what was found and why it was charged."
+  },
+  {
+   "q": "What happens to my garden during the tear-off?",
+   "a": "Beds and walkways are covered, debris goes into a container on site, and the yard is swept with a magnet for nails at the end."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP Rule, 40 CFR 745; Town of Stoneham Building Department (stoneham-ma.gov, read 2026-12-23); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "somerville",
+ "meta": "Fiber-cement siding in Somerville, MA: HardiePlank on hilltop walls and old frames, held clear of porch roofs, every butt joint flashed, walls trued first.",
+ "answer": "Maia Construction installs fiber-cement lap boards, including James Hardie's HardiePlank, on Somerville houses for owners who want the look of painted wood without the rot. The boards are kept off porch roofs and steps, each butt joint gets a flashing piece behind it, and the estimate is free and on paper.",
+ "housesHeading": "Hills, old frames and snow on the porch roofs",
+ "houses": [
+  "Somerville is a city of hills. The town center sits about 104 feet above sea level, and houses on the slopes stand high and open to weather from more than one side. The Spring Hill area is listed on the National Register for its nineteenth-century houses, and on streets like those a wall clad in fiber cement can read as fresh painted clapboard from the sidewalk. With a median home value of $911,300, owners here often weigh appearance as heavily as upkeep.",
+  "Fiber cement shows the wall it is fastened to. The boards are stiff, and an old balloon frame that has crowned at one stud and sagged at the next shows up in low sun as waves in every course. Our crew runs a straightedge across each wall first and shims or furs the low spots, so the boards go on flat.",
+  "Snow does the rest of the damage. The code sets Somerville's ground snow load at 40 psf and the flat-roof load at 30, and on a three-decker each porch roof becomes a shelf where that snow sits against the wall. A board that rests on roofing soaks up meltwater through its cut edge and swells. Ours stop short of every roof surface, and each cut end is sealed before it goes up."
+ ],
+ "materialHeading": "Finish and fastening",
+ "material": [
+  "James Hardie sells the board factory-finished in its ColorPlus colors or primed for site painting. Factory finish saves a paint coat and comes with touch-up for cut ends; primed board lets an owner match an exact historic color but needs paint within months. Fiber cement is heavy compared with vinyl, so the boards are nailed into framing, blind-nailed where the profile permits, and cut outdoors with a dust-control saw because the dust contains silica. The manufacturer's warranty depends on these details being followed."
+ ],
+ "permitHeading": "Filing in Somerville",
+ "permit": "Re-cladding needs a building permit from the Building Division of Somerville's Inspectional Services Department, at 1 Franey Rd, applied for online through CitizenServe; we prepare the application. Inside one of the city's local historic districts, such as Bow Street or Flint Street, a change from wood to fiber cement on a wall seen from the street needs the district commission's approval first.",
+ "nearbyHeading": "HardiePlank we installed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber-cement job is a new carriage house in Marlborough, 23 miles west, clad in HardiePlank. A new frame needs no straightening, so it shows the board work and trim joints, not the wall preparation an older Somerville house calls for."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement heavier to put up on a three-story wall?",
+   "a": "Yes, much heavier than vinyl. It is lifted with staging rather than carried up ladders, and each board is nailed into the studs."
+  },
+  {
+   "q": "Does fiber cement need gutters to work?",
+   "a": "It holds up far longer with them. Water dumping off a roof edge splashes back onto the lowest boards, so we look at gutters and downspouts during the estimate."
+  },
+  {
+   "q": "Can fiber cement be painted a darker color later?",
+   "a": "Yes. Both primed and factory-finished boards accept acrylic exterior paint, and a dark color on fiber cement does not warp the board the way it can distort vinyl."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (median home value); PRISM grid elevation; 780 CMR 10th ed. Table 301.2(2); MACRIS via MassGIS; M.G.L. c. 40C; somervillema.gov ISD Building Division (checked 2026-12-23); our project records."
+}

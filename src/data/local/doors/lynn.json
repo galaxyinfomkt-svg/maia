@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "lynn",
+ "meta": "Entry, patio and storm doors in Lynn, MA: shared entries on multi-family buildings, sill pans, square openings and secure thresholds.",
+ "answer": "Entry doors, patio doors and storm doors are installed by Maia Construction across Lynn, on single-family homes and on the front and rear entries of two-families and three-deckers. Each opening is squared, a sill pan goes under the threshold, and the frame is fastened to the structure. The estimate is free and written.",
+ "housesHeading": "Doors that see a lot of traffic",
+ "houses": [
+  "Of Lynn's 37,960 homes, 10,728 are in buildings of five or more units and 13,280 are detached houses, with much of the rest in two- to four-family buildings. A shared front door on a multi-family is opened many times a day by different households, and its hinges, lockset and threshold wear faster than a single-family's. Long screws through the hinges into the framing, a strike plate anchored into the stud, and a threshold set to clear the floor keep it closing.",
+  "Old openings move. Framing that has settled for decades leaves the head out of level and the jambs out of plumb. A new pre-hung door set into that opening without correction will bind or leave a gap. The opening is checked first, shimmed straight, and the frame fixed through to the studs.",
+  "Water at the sill is the hidden failure. Without a pan under the threshold, rain running off the door works into the subfloor, and rear entries off porches are especially exposed. Each threshold gets a flashed sill pan, and the bottom of the frame is sealed to it."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders and storm doors",
+ "material": [
+  "Fiberglass suits Lynn's exposed entries: it holds its shape, does not dent and will not rust in salt air. Insulated steel is fine under a covered porch. For a rear deck or yard, a sliding patio door saves space and a hinged French door opens wider. A storm door adds a layer in front of an exposed entry; ProVia is among the storm doors we have installed. Locksets and hardware are chosen for heavy use on shared entries."
+ ],
+ "permitHeading": "Permits for door work",
+ "permit": "Swapping a door in the same opening is often an ordinary repair; a new or wider opening means framing and a building permit from Lynn's Inspectional Services Department, filed online. No opening is left unsecured overnight.",
+ "nearbyHeading": "Door work in our gallery",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our photographed door job is in Norfolk, 31 miles southwest of Lynn: a patio slider replaced and a fiberglass entry door with sidelights installed, both trimmed with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can a rear porch door be replaced in winter?",
+   "a": "Yes. The old door comes out and the new one is set, flashed and locked before the day ends, so the opening is not left open."
+  },
+  {
+   "q": "Steel or fiberglass for the front of a two-family?",
+   "a": "Fiberglass, if the entry faces the weather. Steel is fine under a roof but can dent, and it rusts where the finish is scratched."
+  },
+  {
+   "q": "Can you match my building's existing door style?",
+   "a": "Panel layouts, glass and colours can usually be matched closely, and the estimate lists the exact model."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); City of Lynn Inspectional Services page (read via search summary 2026-12-23); our project records."
+}

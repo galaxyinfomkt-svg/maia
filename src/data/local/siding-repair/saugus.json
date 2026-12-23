@@ -1,0 +1,39 @@
+{
+ "service": "siding-repair",
+ "city": "saugus",
+ "meta": "Siding repair in Saugus, MA: storm-loosened vinyl, cracked panels, leaks traced to flashing, and colour matching on older and multi-family walls.",
+ "answer": "Maia Construction repairs siding on Saugus homes: blown-off or cracked vinyl, damaged clapboard and shingles, and leaks that show up as stains inside. We find the cause before patching the symptom and say plainly when a wall needs replacing rather than repair. The written estimate is free.",
+ "housesHeading": "Repairs on Saugus walls",
+ "houses": [
+  "A coastal storm tends to strip siding from the top down: a gable panel lifts, the wind gets under the course below, and a strip of wall is bare by morning. The same wind drives rain into gaps around the trim. Before panels are replaced, the wall is checked for torn housewrap and for nails driven tight, because a panel that cannot move will crack again in the next cold snap.",
+  "Leaks are traced, not guessed. A stain on a ceiling or under a window can start several feet away, at a missing kick-out flashing where a roof meets the wall or at a window head with nothing over it. Opening the siding at the source and fixing the flashing is the repair; caulking the stain from outside only moves the water somewhere else.",
+  "Matching is the hard part on older vinyl. Houses from the 1970s and 1980s make up 25% of the town's housing, and many siding profiles from those years are no longer made. Faded panels never match new stock either. The usual answer is to borrow sound panels from a hidden wall, behind a deck or on a rear elevation, use them on the visible repair, and put the new stock where nobody will see it.",
+  "The Census also counts 882 homes in two-unit buildings and 436 in three- and four-unit buildings. On those houses one side may belong to a different owner, and a repair should still match the whole building. Where a maker's label or a spare panel survives, the profile and colour name can be identified and ordered."
+ ],
+ "materialHeading": "Fixing it in the material that is there",
+ "material": [
+  "The repair follows the wall. Vinyl panels are released with a zip tool and new ones locked into the course above, nailed in the centre of the slots. Split clapboards are cut out and replaced with primed boards of the same exposure, then painted. Cedar shingles are split out and slid in. Where rot has reached the sheathing over a wide area, or the vinyl is so brittle it cracks as soon as a panel is unlocked, patching becomes poor value, and the estimate says so."
+ ],
+ "permitHeading": "Small repairs and insurance photos",
+ "permit": "Small like-for-like repairs are ordinary repairs that can be exempt from a building permit; Saugus Inspectional Services decides where that line falls. For storm damage, photographs of each wall before and after the repair help an insurance claim, and we take them as part of the job.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you replace a single cracked panel?",
+   "a": "Usually. The panel is unlocked from the course above and a new one locked in. Whether it matches depends on the age of the siding, so we look at it first."
+  },
+  {
+   "q": "Is a ceiling stain under a window a siding problem?",
+   "a": "Often it is a flashing problem behind the siding. The wall is opened at the window head and sill to find where the water gets in."
+  },
+  {
+   "q": "Does homeowner's insurance cover wind-damaged siding?",
+   "a": "That depends on your policy. We supply photographs and a written scope you can send to your adjuster."
+  }
+ ],
+ "derived": {
+  "25": "11+14"
+ },
+ "sources": "US Census ACS 2020-24 (B25024, B25034); Town of Saugus Inspectional Services (read via search summary 2026-12-23); our project records."
+}

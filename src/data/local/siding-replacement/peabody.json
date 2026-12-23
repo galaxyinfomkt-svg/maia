@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "peabody",
+ "meta": "Siding replacement in Peabody, MA: full tear-off to the sheathing on mid-century houses, asbestos-cement layers flagged, hidden repairs at an agreed rate.",
+ "answer": "When a Peabody house needs new siding, Maia Construction pulls off everything down to bare boards, fixes the rot it uncovers at prices fixed in advance on paper, and closes the wall back up over fresh drainable wrap and new flashing. You see photos of each problem before the repair. The estimate is free.",
+ "housesHeading": "Two layers deep, sometimes more",
+ "houses": [
+  "Census figures date 31% of Peabody's homes to the two postwar decades, 13% to the fifties and 18% to the sixties. A house of that vintage may wear its original wood or mineral shingle with a later skin of aluminum or vinyl nailed over it, so stripping one can mean peeling back two coats before plywood or plank appears. Nailing yet another cover on top hides any decay and gives the new cladding a lumpy surface to lie on, which is why we seldom advise it.",
+  "Plan around asbestos-cement shingle, a mid-century product that often hides beneath newer siding. MassDEP governs how it is taken off and disposed of, under 310 CMR 7.15. Should the estimate visit spot it, the scope must spell out its handling before anyone pulls a single board from that side.",
+  "Stripped walls show what years of leaks did. Spongy boards beneath a sill, a decayed plate, a rim joist soaked behind a deck ledger: you get a picture of each one, and the fix is billed at the unit price written into the scope, so surprises stay bounded. After that comes drainable wrap with every seam taped, flashing around all openings, and a diverter at each spot where a roofline dies into a wall."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "Because everything is coming off anyway, a re-side is the natural time to switch cladding. With 64% of the city's homes older than 1980, plenty of walls are on their first or second covering, and any option is open. Vinyl is the low-upkeep route, fiber cement gives a painted look, and clapboard or cedar shingle fits an older house. The decision often turns on the trim: if corner boards, casings and fascia are being rebuilt anyway, any of the four will sit properly. Ask that the estimate list the material, the wrap, and the rate for each kind of hidden repair."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "Re-siding a whole house in Peabody requires a permit, submitted through the Building Department's online system; our office takes care of it. Massachusetts law also wants a signed agreement for a project this size listing when work begins and ends, how payments are staged, and our HIC #204634, with the upfront deposit held to a third of the total unless special-order materials run higher.",
+ "nearbyHeading": "A Cape stripped and re-clad",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Thirty miles southwest in Framingham, we took the old siding off a Cape-style house and replaced it with navy-blue vinyl. It is the closest full replacement we have photographed to Peabody."
+ },
+ "faqs": [
+  {
+   "q": "Can I stay in the house during a full tear-off?",
+   "a": "Yes. One elevation is opened and closed at a time, and windows and doors stay usable. Expect noise; the yard is covered and swept with a magnet for nails."
+  },
+  {
+   "q": "What if mineral shingles show up beneath the vinyl?",
+   "a": "Work on that wall stops until the handling is set out in writing under MassDEP's rules. You hear from us before any of those shingles is disturbed."
+  },
+  {
+   "q": "How do I know the sheathing repairs were real?",
+   "a": "Each repair is photographed while open, before it is closed up, and the photos come with the final invoice beside the agreed rate for each piece."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; M.G.L. c. 142A; City of Peabody Building Inspectors page (peabody-ma.gov, read 2026-12-23); our project records.",
+ "derived": {
+  "31": "13+18"
+ }
+}

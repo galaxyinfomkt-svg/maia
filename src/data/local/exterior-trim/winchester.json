@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "winchester",
+ "meta": "Exterior trim in Winchester, MA: fascia, soffit, rake and corner boards rebuilt in PVC or wood, Craftsman rafter tails and brackets matched.",
+ "answer": "Maia Construction repairs and rebuilds exterior trim on Winchester houses: fascia, soffit, rake and corner boards, window casings and porch trim. Rotted wood is replaced in cellular PVC where water sits and in wood where the house calls for it, with shaped pieces matched to the originals. We give you a written estimate at no cost.",
+ "housesHeading": "Snow, ice and the edge of the roof",
+ "houses": [
+  "The state building code assigns Winchester a ground snow load of 40 psf and a flat-roof figure of 30 psf. Snow that sits on a roof melts from the heat below, runs down to the cold eave and refreezes into an ice dam. Water backs up behind the ice, under the shingles and into the fascia and soffit, and that is where most trim rot on these houses begins: at the board behind the gutter, the soffit beneath it and the tail of each rafter.",
+  "The state inventory counts 147 Craftsman buildings in Winchester, a style built around exposed rafter tails, deep eaves and heavy brackets. On those houses the trim is structure on view, and it weathers on the cut end grain that faces the rain. We sound each tail and bracket, replace only those that are soft, and copy the profile in wood or PVC so the line of the eave stays true.",
+  "The lower trim fails too. A corner board that sits on the ground or on mulch wicks water up from its end; a window sill that tilts back toward the house holds water against the frame. These are cut back, replaced and set so water runs off, with the bottoms held clear of grade."
+ ],
+ "materialHeading": "PVC where water sits, wood where it shows",
+ "material": [
+  "Cellular PVC does not rot, holds paint and can be milled or bent, so it suits fascia, the bottoms of corner boards, sills and anything near a roof or the ground. Primed wood remains the right material for a delicate moulding or a period profile that has to match the original exactly. Soffit work includes matching the vent area to the attic, since a soffit that cannot breathe makes ice dams worse. At the estimate, ask which pieces will be PVC and which wood, and how the gutters come off and go back."
+ ],
+ "permitHeading": "Trim and the permit",
+ "permit": "Like-for-like trim repair is generally ordinary repair. Winchester's Building Department at Town Hall decides whether a larger job, such as rebuilding a porch, needs a permit; applications go through the town's online portal, and we file as the contractor. On paint older than 1978, ask in writing how dust and chips will be contained and cleaned up.",
+ "nearbyHeading": "Custom PVC trim we built in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 2 miles northwest, a Palladian window needed a curved casing nobody sells. We templated the arch on site, cut and assembled it in PVC and fitted it before the vinyl siding went on around it."
+ },
+ "faqs": [
+  {
+   "q": "Can rotted fascia be replaced without new gutters?",
+   "a": "Yes. The gutters come off, the fascia and any soft rafter tails are replaced, and the same gutters go back if they are sound."
+  },
+  {
+   "q": "Does PVC trim look plastic?",
+   "a": "Painted, at a few feet away it reads as painted wood. Smooth or woodgrain finishes are available."
+  },
+  {
+   "q": "How do I stop ice dams damaging the trim?",
+   "a": "Trim repair treats the damage. The cause is heat escaping into the attic, so ventilation and insulation at the eaves are what stop the dams forming."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); Town of Winchester Building Department (winchester.us, read 2026-12-23); our project records."
+}

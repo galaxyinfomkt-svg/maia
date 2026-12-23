@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "somerville",
+ "meta": "Exterior trim in Somerville, MA: mansard cornices, porch columns, fascia, soffits and casings rebuilt in PVC or wood, with district approval where needed.",
+ "answer": "Maia Construction rebuilds the trim on Somerville houses: Second Empire cornices, porch columns and railings, fascia, soffits, corner boards and window casings. Rotten wood is replaced with cellular PVC where water collects and with wood where the house needs it, and the estimate is written and free.",
+ "housesHeading": "Trim on Somerville's Victorian streets",
+ "houses": [
+  "Second Empire is the second most recorded style in Somerville's state inventory, with 155 buildings, and Colonial Revival follows with 137. A Second Empire house carries its trim high, in a box cornice under the mansard with brackets and a built-in gutter; a Colonial Revival carries it lower, in porch columns, pediments and wide corner boards. Each fails in its own place: built-in gutters leak into the cornice, and porch columns rot from the base where water sits.",
+  "The city has a long list of local historic districts, from East Somerville and Bow Street to Columbus Avenue - Warren Avenue and Flint Street. In those districts the trim seen from the street is what gives a house its character, and the district commission reviews changes to it, including a switch from wood to PVC.",
+  "Ice dams add to the wear. Heat escaping into the attic melts snow on the roof, the water refreezes at the cold eave, and the ice forces water under the shingles and behind the fascia. Trim soaked from above every winter rots no matter how often it is painted, so we check the soffit vents against the attic when we replace fascia."
+ ],
+ "materialHeading": "Copying what was there",
+ "material": [
+  "We copy shaped trim from the original. A bracket, a column base or a section of crown is traced, then cut in wood or in cellular PVC milled to the same profile. Flat stock in wet places, such as fascia behind gutters, window sills and the bottom of corner boards, goes back in PVC. Sills are pitched away from the wall, and gutters are rehung on sound boards with a pitch that empties them."
+ ],
+ "permitHeading": "Permit and district approval",
+ "permit": "Somerville's Building Division, at 1 Franey Rd, requires a permit for exterior work other than painting, tiling and flooring, and applications are made online through CitizenServe. We file it. In a local historic district, the commission's approval of a material change comes before the permit, so we prepare drawings and samples for that step first.",
+ "nearbyHeading": "Trim work we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 37 miles west, we rebuilt the front porch of a Dutch Colonial along with its new siding and trim. It shows porch carpentry and trim on an older house, not a mansard cornice."
+ },
+ "faqs": [
+  {
+   "q": "Can a built-in gutter be kept?",
+   "a": "Yes, if the wood box is sound enough to reline. Where the box has rotted, it can be rebuilt to the same profile, which keeps the cornice looking original."
+  },
+  {
+   "q": "Are PVC porch columns a good idea?",
+   "a": "For the base and plinth, where water sits, PVC lasts much longer than wood. Whether the full column can be PVC on a protected house is up to the district commission."
+  },
+  {
+   "q": "How do I know if my fascia is rotten?",
+   "a": "Push a screwdriver into the board behind the gutter. If it sinks in easily, or the gutter spikes have pulled loose, the fascia needs replacing."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; M.G.L. c. 40C; somervillema.gov ISD Building Division (checked 2026-12-23); our project records."
+}

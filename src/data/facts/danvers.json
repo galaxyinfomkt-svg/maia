@@ -394,5 +394,11 @@
   "25040",
   "301.2",
   "644200"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Danvers Inspectional Services, Town Hall, 1 Sylvan Street. Building permit applications can be filed online or in person; the owner or an agent authorized in writing by the owner may apply.",
+  "source": "https://www.danversma.gov/321/Inspectional-Services",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (danversma.gov returned 403 to direct fetch); not fetched directly."
+ }
 }

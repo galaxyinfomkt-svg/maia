@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "woburn",
+ "meta": "Siding repair in Woburn, MA two-families and single homes: storm damage, cracked vinyl, leaks traced to flashing, insurance photos, plain advice.",
+ "answer": "Maia Construction repairs siding on Woburn homes, from a single cracked panel to storm damage high on a two-family's gable. We find where the water is getting in before patching, match faded siding with panels borrowed from a hidden side, and photograph damage for your insurance claim. Estimates are written and free.",
+ "housesHeading": "Multi-family walls, cold nights and hidden leaks",
+ "houses": [
+  "Woburn has a large stock of small multi-unit houses: the Census counts 2,212 homes in two-family buildings and 1,077 in buildings of three or four units, 24% of all homes together, and 56% of homes are owner-occupied. Repairs on those buildings often involve a landlord, tenants on each floor and a tall wall that needs staging or a lift. A loose panel high on a third-floor gable gets worse with every wind until it tears off.",
+  "Cold is the other factor. NOAA's normals put Woburn at about 124 frost nights a year, anywhere from 101 to 143, and around 3 nights at or below zero. Old vinyl turns brittle in that cold; it cracks at nail slots and seams when it flexes, and each crack lets water reach the wrap. Wood clapboard opens at its joints as it dries and swells through the seasons, and paint fails there first.",
+  "Interior leaks seldom start where they appear. We remove siding around the stain and trace the water, often to a window head without flashing, a missing kick-out where a porch roof meets the wall, or an open trim joint. Then we fix the source, not only the panel. When rot has spread far enough that patching no longer pays, we tell you so."
+ ],
+ "materialHeading": "Matching what is already on the wall",
+ "material": [
+  "Weathered siding will not match fresh stock, and many older vinyl profiles are out of production. Where a hidden elevation exists, such as a rear wall behind a porch or a side facing a neighbor's fence, we harvest panels there for the visible repair and install the new ones in their place. For wood, we cut out the damaged length, stagger the new joint, back-prime and paint. On a two-family, work is scheduled around the tenants, and exits and stairs stay clear throughout. Storm damage is photographed wall by wall, and the written scope is laid out so an adjuster can follow it."
+ ],
+ "permitHeading": "Permits for repairs",
+ "permit": "Massachusetts exempts small ordinary repairs from a building permit, while a repair that grows into re-siding a whole elevation should be expected to need one. Woburn Inspectional Services decides; when a permit is needed, we file it on the city's CitizenServe portal. Landlords should keep the contract and photos with the property records: work over $1,000 needs a written contract with dates, a payment schedule and our HIC number.",
+ "nearbyHeading": "Related work in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not photographed a repair job for the site. The closest related work is our full exterior on a Woburn ranch, with new vinyl siding, windows and custom PVC trim; it shows new installation, not repair."
+ },
+ "faqs": [
+  {
+   "q": "A storm blew panels off my two-family. What should I do first?",
+   "a": "Photograph the damage from the ground, call your insurer and keep any loose panels. We can close the exposed wall and write a scope for the adjuster."
+  },
+  {
+   "q": "Can you reach a third-floor gable?",
+   "a": "Yes, with staging or a lift, depending on access. We look at the site during the estimate."
+  },
+  {
+   "q": "Can faded siding be matched?",
+   "a": "Not with new stock. We borrow panels from a hidden side and put the new ones there."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); NOAA RCC-ACIS, PRISM 1991-2020 normals; 780 CMR; M.G.L. c. 142A; City of Woburn Inspectional Services (woburnma.gov, applications and documents, read 2026-12-23)."
+}

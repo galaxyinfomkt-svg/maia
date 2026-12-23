@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "weymouth",
+ "meta": "Window replacement in Weymouth, MA: insert or full-frame by opening, glass for electric-heated homes, Mass Save 2026 terms and the permit.",
+ "answer": "Window jobs in Weymouth homes are done by Maia Construction opening by opening: a flashed pan goes under each unit and gentle foam fills the gap at the frame. The written estimate carries a line per window and states which ones need a whole new frame.",
+ "housesHeading": "Heat, glass and older frames",
+ "houses": [
+  "Heating fuel shapes the window decision in Weymouth. The Census counts 6,197 of the town's 25,759 occupied homes, about 24%, heated by electricity, along with 6,874 on oil and 11,730 on utility gas. In an electric-heated house, every bit of warmth that leaves through glass is bought back at electric rates, so a low-e coating chosen for each side of the house, and triple-pane units on the cold, windward walls, are worth weighing.",
+  "The typical Weymouth home was built in 1964, so many openings already hold a second generation of windows: aluminum or early vinyl units, or double-pane glass from the 1990s that has fogged because the seal failed. Removing those is usually straightforward. In older houses, the original sash still hangs on weights, and the hollow pockets beside the frame are insulated once the cords and weights come out.",
+  "We take three widths and three heights at every opening and order to the smallest. When the jamb and sill are solid, an insert slides into the old frame and the plaster-side casing stays put; a punky sill or a racked jamb calls for pulling the whole frame. Bedrooms get an escape-size check before anything is ordered."
+ ],
+ "materialHeading": "Frame and glass by elevation",
+ "material": [
+  "Glazing is picked wall by wall: more solar gain on a south face that welcomes winter sun, less on a west face that bakes in July. Frame choices run from vinyl to fiberglass to wood with an exterior cladding, and our job photos include Marvin and Pella units. A room is never left open, since each window is sealed in before the next one comes out."
+ ],
+ "permitHeading": "Mass Save, the tax credit and the permit",
+ "permit": "National Grid supplies both power and gas in Weymouth and sponsors Mass Save, so households here are inside the program on both sides. Its 2026 window incentive is $75 an opening, paid only where single glazing, first logged during a Home Energy Assessment, is swapped for ENERGY STAR Most Efficient units; confirm at masssave.com, since terms change. The federal home-improvement tax credit ended for work completed after December 31, 2025, so a 2026 installation earns nothing there. The town lists window and door replacement as work that needs a building permit, and we pull it.",
+ "nearbyHeading": "Windows in a full exterior",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window job in our photo record sits 21 miles northwest, in Woburn, where new windows and a bay went in during a complete re-side of a ranch."
+ },
+ "faqs": [
+  {
+   "q": "Does triple glazing pay off in Weymouth?",
+   "a": "It can on an electrically heated house, on the shaded and windward sides. With gas heat, a sound double-glazed unit plus tight air sealing at the frame tends to be enough."
+  },
+  {
+   "q": "My windows are already double-pane. Is there a rebate?",
+   "a": "Under the 2026 Mass Save terms, no: the window incentive is tied to removing single glazing. Better glass can still lower an electric bill, which is the reason to weigh it."
+  },
+  {
+   "q": "Will my inside trim be disturbed?",
+   "a": "Not with an insert in a healthy frame. Pulling the full frame means new casing on the room side as well."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Town of Weymouth Building Permit Information (read 2026-12-23 via search summary); our project records."
+}

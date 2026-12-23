@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "arlington",
+ "meta": "Exterior trim in Arlington, MA: ice-dam fascia and soffit, Italianate brackets, cornices and porch parts remade in PVC or primed wood.",
+ "answer": "Maia Construction fixes the trim on Arlington houses, from fascia, soffit and rake boards to corner boards, window casings and porch parts. We match old profiles, replace rotten pieces in cellular PVC or primed wood, and put the estimate in writing free of charge.",
+ "housesHeading": "Why Arlington eaves rot",
+ "houses": [
+  "Under the state building code, Arlington designs for a 40 psf ground snow load and 30 psf on flat roofs. A deep snowpack does more than sit there. Heat leaking from the living space thaws its underside, the meltwater runs down to an overhang with no heat under it, and it freezes into a ridge of ice. Water ponding behind that ridge works back under the roof shingles and soaks the fascia and soffit. By April it shows: a stripe of blistered paint below the gutter, a drooping soffit, a fascia gone soft around the old gutter screws.",
+  "Arlington also has a lot of decorated eaves. MACRIS lists 83 Italianate and 98 Victorian Eclectic buildings in town, and those houses wear paired brackets, built-up cornices and turned porch columns. Most of that work is old-growth wood buried in paint, and it decays in hidden spots: the upper face of a bracket tucked against the soffit, the rear of a crown, the foot of a column sitting in a puddle on the porch floor.",
+  "Porches take more weather than any other trim. Every joint in a rail, post, skirt board or porch beam is a place for water to wait. Many Arlington two-families stack a porch on each floor, and the upper ones rarely get a close look, so we inspect them from staging and price the soft wood before it reaches the framing."
+ ],
+ "materialHeading": "Picking PVC or wood piece by piece",
+ "material": [
+  "We put cellular PVC wherever wood stays wet: the fascia behind a gutter, sills, the lowest foot of a corner board, porch skirting. It cannot rot, holds paint, and can be routed or heat-bent into curves. A profile that people see from the sidewalk is reproduced in wood, or in PVC that paints identically. Replacement soffit gets venting sized to the attic, and new sills are sloped outward so rain drains off."
+ ],
+ "permitHeading": "Permits and the historic districts",
+ "permit": "Replacing trim with matching trim usually counts as ordinary repair, and Inspectional Services at 51 Grove Street makes the call on whether a permit is needed. Inside one of Arlington's seven local historic districts, changing a visible bracket or cornice from wood to another material may require the district commission's sign-off before we start making parts, so materials are settled first.",
+ "nearbyHeading": "Curved trim we made in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Four miles north, on a Woburn ranch, a Palladian window called for a curved casing no supplier carries. We traced the arch on site, cut and built the piece from PVC, and installed it ahead of the new siding."
+ },
+ "faqs": [
+  {
+   "q": "Why does our fascia keep rotting?",
+   "a": "Most often ice dams, or a gutter spilling over its back edge. A PVC board with a drip edge behind the gutter stops the rot; better attic insulation and ventilation stop the ice."
+  },
+  {
+   "q": "A bracket on our porch has rotted. Can it be copied?",
+   "a": "Yes. We take the shape from a sound bracket, or from what is left of the bad one, and make a new one in wood or PVC."
+  },
+  {
+   "q": "Should aluminium-covered trim be opened up?",
+   "a": "If the metal bulges, stains at the seams or feels soft when pressed, yes. Rot often hides under it."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; our project records."
+}

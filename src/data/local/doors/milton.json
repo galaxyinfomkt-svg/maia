@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "milton",
+ "meta": "Entry, patio and storm doors in Milton, MA: sill pans under every threshold, framing checked for square, fiberglass or steel, two-family entries.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors on Milton homes. Each threshold sits on a sill pan, the unit is fastened through to the framing with long hinge screws, and an opening is never left unsecured overnight. You get a free written estimate.",
+ "housesHeading": "Front doors, back doors and side entries",
+ "houses": [
+  "The Census counts 7,042 detached single-family houses in Milton, along with 1,070 two-family buildings and 679 homes in buildings of five or more units, and 85% of homes are owner-occupied. A two-family usually has a front entry, a side or rear entry, and often a back porch door on each floor, each one weathered differently. Owners replacing one door often find the others are near the same point.",
+  "Most door trouble starts in the opening rather than the door. A threshold that was set without a pan lets water into the subfloor; framing that has settled out of square makes the door rub and the weatherstrip leak; a threshold set too low lets snowmelt run under it. We check the sill and framing for level and square before ordering, and correct them before the new unit goes in.",
+  "Long screws through the hinge jamb into the framing keep a heavy door from sagging. The latch side is shimmed solid at the strike, the gap is sealed with low-expansion foam, and the casing is reinstalled or replaced so the opening is finished inside and out."
+ ],
+ "materialHeading": "Fiberglass, steel and patio doors",
+ "material": [
+  "Fiberglass entry doors keep their shape through seasonal swings, do not dent and do not rust, and can be stained to look like wood on a Colonial Revival front. Insulated steel suits a covered side or rear entry. For patio openings we install sliding and French doors; Pella sliding doors appear in our job records. A storm door adds a layer of protection to an exposed front entry; ProVia storm doors are among those we have installed."
+ ],
+ "permitHeading": "When a door job needs a permit",
+ "permit": "A same-size door replacement is often treated as repair; changing the size of the framed opening is building work and needs a permit. Milton Inspectional Services makes that call, and we file applications through the town's online portal. On older houses, removing painted casings can disturb lead paint, so ask how the work will be contained.",
+ "nearbyHeading": "A door installation we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "In Norfolk, 16 miles southwest of Milton, we replaced a sliding patio door and installed a fiberglass entry door with sidelights, each set, insulated and trimmed with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace just the door and keep the frame?",
+   "a": "A slab-only replacement is possible when the frame is sound and square, but a pre-hung unit with a new sill pan usually solves draft and water problems that a slab alone cannot."
+  },
+  {
+   "q": "Do sidelights need to be replaced with the door?",
+   "a": "When they are part of the same frame, yes. Separate sidelights can sometimes stay, but matching new glass and finish is easier with a complete unit."
+  },
+  {
+   "q": "Is a storm door worth it on a fiberglass entry?",
+   "a": "On an exposed front with no overhang, it shields the door and its finish from weather. Under a deep covered porch it adds less, and the money may be better spent elsewhere."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); Town of Milton Inspectional Services; Google review, July 2026; our project records."
+}

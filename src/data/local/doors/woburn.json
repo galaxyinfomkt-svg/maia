@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "woburn",
+ "meta": "Entry, patio and storm doors in Woburn, MA: sill pans, frames squared, fiberglass or steel, and district review for Baldwin Homestead houses.",
+ "answer": "In Woburn, Maia Construction hangs front and side entry doors, gliding and hinged patio doors, and storm doors. We correct the opening first, set the threshold on a sill pan at the right height for the floor, and fasten the frame into the framing. The estimate is free and comes in writing.",
+ "housesHeading": "Doors on a mixed housing stock",
+ "houses": [
+  "Woburn's housing is mixed: the Census counts 7,932 detached houses, 1,552 attached homes such as townhouses, and 4,254 homes in buildings of five or more units. A detached owner chooses freely; a townhouse or condo owner often needs association sign-off on a new entry door's style or color, and a landlord replacing doors on a multi-family has tenants coming and going through the work.",
+  "Entry problems tend to begin below the door. Without a flashed pan beneath it, a sill lets wind-driven rain creep under the threshold and rot the subfloor and sill plate, which shows up as a soft spot just inside. A threshold high or low against the finished floor either trips feet or leaks air. An older house that has settled racks its door frames, so the slab scrapes at the top and shows a gap along the strike side no matter how often it is planed.",
+  "Patio doors bring their own risks. A slider over a deck that slopes toward the house takes water at the sill in every rain. When we replace one, we inspect the rough opening and the deck ledger beside it, install a sill pan and flash the jambs into the wrap. French doors need swing room inside, so the floor plan near the opening is part of the choice."
+ ],
+ "materialHeading": "Choosing the door",
+ "material": [
+  "Fiberglass resists dents and rust and keeps its shape on a sunny or exposed entry, and it can carry a wood-grain texture that suits an older house. Under a porch roof, an insulated steel door does the job well. We have installed Pella patio doors and a ProVia storm door; a storm door protects an exposed entry and adds an air layer against drafts. Whatever the slab, we drive long screws through the hinge jamb into the framing, fill the gap with low-expansion foam and finish with new casing, so the door stays square after the first winter."
+ ],
+ "permitHeading": "District review and the permit",
+ "permit": "Within the Baldwin Homestead Historic District and its expanded area, a new front door visible from a public way can need a certificate from the district commission first, so ask before ordering. Elsewhere in Woburn, a door swapped in the same opening is often ordinary repair; resizing the opening is a structural change that should be expected to need a permit from Inspectional Services, which we file on CitizenServe. Any door contract above $1,000 is put in writing with the dates work starts and ends and how payments fall, and state law caps the deposit.",
+ "nearbyHeading": "Door work we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The door project in our photo set is 26 miles south of Woburn, in Norfolk: a slider swapped for a new patio unit, and a fiberglass front door with sidelights, both foamed, sealed and cased in full."
+ },
+ "faqs": [
+  {
+   "q": "My condo association approves doors. What do they need?",
+   "a": "Usually the style, color and size. We can provide the product sheet and a short description for their review."
+  },
+  {
+   "q": "Why does my front door stick every summer?",
+   "a": "Humidity swells wood doors, but a door that sticks at the same corner all year sits in a racked frame. Squaring the frame or replacing the unit fixes it; planing only buys time."
+  },
+  {
+   "q": "Do you install storm doors on their own?",
+   "a": "Yes. A storm door can be added to an existing entry without replacing the main door."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); M.G.L. c. 40C; M.G.L. c. 142A; Google review, July 2026; City of Woburn Inspectional Services (woburnma.gov, applications and documents, read 2026-12-23); our project records."
+}

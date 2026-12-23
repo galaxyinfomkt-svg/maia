@@ -1,0 +1,29 @@
+{
+ "service": "exterior-trim",
+ "city": "melrose",
+ "meta": "Exterior trim in Melrose, MA: Second Empire cornices and brackets, porch trim, ice-dam damage to fascia and soffit, rebuilt in PVC or wood.",
+ "answer": "Maia Construction rebuilds exterior trim on Melrose houses: cornices and brackets, fascia and soffit, corner boards, casings and porches. Damaged pieces are copied in cellular PVC or wood, soffits are vented for the attic, and sills are pitched to drain. The estimate is free and written.",
+ "housesHeading": "Cornices, brackets and porches",
+ "houses": [
+  "The state inventory lists 48 Second Empire buildings in Melrose, a style that puts its money into trim: a mansard roof with a deep cornice, paired brackets under the eave, and heavy hoods or casings at the windows. Add 99 Colonial Revival buildings, with their columned porches and boxed cornices, and the town has a lot of trim that was made by hand from thick wood and has been painted for a century or more.",
+  "That trim fails at its joints. On a mansard, the water collects where the steep roof meets the cornice and in the gutters built into it, and rot spreads unseen into the brackets and the crown below. On a Colonial Revival porch, the weak points are the column bases sitting on the floor, the porch ceiling under a leaking roof edge, and the rail bottoms. We probe the joints before quoting, because paint holds a soft piece together until a screwdriver goes in.",
+  "Snow is the other load. The state code sets Melrose's ground snow load at 40 psf, and snow piled on a cold eave over a warm attic is where ice dams form. Meltwater backed up behind the ice runs under the roof edge into fascia and soffit. A sagging soffit, peeling paint under the gutter, or stained ceiling boards on a porch are the signs."
+ ],
+ "materialHeading": "Copying old trim in PVC or wood",
+ "material": [
+  "Flat stock that sits in water, fascia, porch skirts, column bases and sills, goes back in cellular PVC, which does not rot and takes paint. Shaped trim, brackets, crown and window hoods, is copied from the original: we take a profile or a whole sample, and the new piece is made in wood or built up in PVC to match. New soffit is vented to suit the attic below, so it runs cold, and sills are given a pitch away from the house. All of it is painted to the house's existing scheme."
+ ],
+ "permitHeading": "Trim work in a historic district",
+ "permit": "Repairing trim in kind is often ordinary repair; a porch rebuild or a full soffit and fascia replacement is more likely to need a permit, which Melrose Inspection Services decides and we file online through the city's portal. In the Melrose Town Center local historic district, changing the shape or material of street-facing trim goes to the Historic District Commission first; matching it in kind is the easier route.",
+ "nearbyHeading": "Custom PVC trim we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Five miles west in Woburn, a Palladian window needed a curved head casing that is not sold anywhere. Ours was cut and built up from PVC on that job, and the gallery shows it finished, with the siding brought to it."
+ },
+ "faqs": [
+  {"q": "Our brackets are cracked. Do they all have to be replaced?", "a": "No. Each is inspected; sound brackets are repaired and painted, and only rotted ones are copied. Matching a bracket from a good original keeps the row identical."},
+  {"q": "Should trim be PVC on an old house?", "a": "Where it sits in water, PVC lasts far longer than wood and, once painted, looks the same from the street. Where the profile is complex or the district asks for wood, we use wood and prime all six sides."},
+  {"q": "What causes the stains on our porch ceiling?", "a": "Usually a leak at the porch roof edge or a gutter that overflows behind the fascia. The ceiling boards are replaced once the leak is found and fixed."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 40C; City of Melrose Inspection Services page (read via search summary 2026-12-23); our project records."
+}

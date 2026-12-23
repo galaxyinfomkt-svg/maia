@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "weymouth",
+ "meta": "Siding replacement in Weymouth, MA: full strip to the sheathing, older layers and asbestos-cement shingles, sheathing repair before new wrap.",
+ "answer": "A siding replacement in Weymouth, done by Maia Construction, starts with removing every old layer down to the sheathing. We repair rotted wood at a rate fixed in the written scope, wrap and flash the wall, and then install the new siding of your choice.",
+ "housesHeading": "Decide, then open the wall",
+ "houses": [
+  "Replacement is the right call when the first cladding is at the end of its life: vinyl that cracks when pressed in cold weather, aluminum that dents and chalks, wood that will not hold paint, or a wall where water is getting in. Covering it with a new layer is seldom worth it, because the old layer keeps any trapped moisture and every wave in the wall.",
+  "Weymouth's age profile tells you what may be under there. The Census dates 46% of the town's homes before 1960, including 8% from the 1940s and 16% from the 1950s. On houses of that era, asbestos-cement shingles were a common cladding and are sometimes found beneath a later layer of vinyl or aluminum. Their removal and disposal are regulated by MassDEP under 310 CMR 7.15, so testing and a removal plan should be in place before the tear-off begins.",
+  "Once the wall is open, the sheathing and framing are checked in daylight. Typical repairs are a rotted sill plate along the foundation, soft boards below windows that had no sill pan, and band joists stained where a deck was attached without flashing. Each repair is photographed before it is covered and billed at the unit rate in the scope."
+ ],
+ "materialHeading": "What goes back on",
+ "material": [
+  "The new cladding can be vinyl, fiber cement, cedar shingle or clapboard in wood. Whatever you choose, the wall gets new drainable wrap with taped seams, pan flashing at every window and door, and kick-outs where roofs meet walls. With 24% of Weymouth's occupied homes heated by electricity, according to the Census, a tear-off is also the chance to seal air leaks in the sheathing and choose an insulated siding while the wall is bare."
+ ],
+ "permitHeading": "Permit and contract terms",
+ "permit": "Weymouth requires a building permit for siding replacement; we file it with the Department of Municipal Licenses and Inspections at 75 Middle Street. Massachusetts law requires a written contract for home improvement work over $1,000, giving start and completion dates, a payment schedule and the contractor's HIC number, ours being #204634. The deposit is limited to one-third of the price, or the cost of special-order materials if higher.",
+ "nearbyHeading": "A strip-and-re-side in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our nearest photographed replacement is a split-level in Natick, 21 miles west. The old siding came off completely, and the house was re-clad in grey vinyl above its original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Will you find asbestos under my siding?",
+   "a": "Only a test can say. If the house dates from the 1940s or 1950s and has a flat, grey, brittle shingle under its current siding, plan for testing before the job starts."
+  },
+  {
+   "q": "Do you haul away the old siding?",
+   "a": "Yes. A container stays on site, landscaping is covered, and nails are swept with a magnet before the crew leaves."
+  },
+  {
+   "q": "Can I change the look completely?",
+   "a": "Yes. With the wall stripped, you can switch from shingle to lap, change the color and rebuild trim at the same time."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); 310 CMR 7.15; M.G.L. c. 142A; Town of Weymouth Building Permit Information (read 2026-12-23 via search summary); our project records."
+}

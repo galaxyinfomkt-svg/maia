@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "burlington",
+ "meta": "Siding replacement in Burlington, MA: every layer off to the sheathing, rot repaired at an agreed rate, new wrap and flashing at each opening.",
+ "answer": "Maia Construction replaces siding on Burlington houses by stripping every old layer down to the sheathing, repairing what turns up there at a rate agreed in writing beforehand, and closing the wall with drainable wrap and flashing at each opening before the new siding goes up. The estimate is written and free.",
+ "housesHeading": "What comes off a mid-century wall",
+ "houses": [
+  "By the Census count, 62% of Burlington's homes were built before 1980 and 30% before 1960. A house that old has often been re-sided at least once, and the earlier cladding was seldom removed: aluminum or early vinyl went straight over the original wood clapboard or shingles, sometimes over a second layer below that. Pulling the top skin is only the start; we take the wall down to sheathing so nothing wet gets buried again.",
+  "Mid-century houses can hold a particular surprise. Asbestos-cement shingles, stiff gray or white tiles with a pressed texture, turn up under later siding on houses of that age. Their removal and disposal are regulated by MassDEP under 310 CMR 7.15, so if a test section shows them, the job pauses and the scope is rewritten to deal with that material under those rules before tear-off continues.",
+  "Once the wall is open, we photograph it before anything is covered. Soft sheathing near the sills, a rotted band joist above the foundation, or staining under a window gets marked on the photos and priced at the agreed rate, so you see what was repaired and why. Then comes new drainable housewrap with taped seams, flashing at every window and door, and kick-out flashing wherever a roof edge dies into a wall."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "A replacement is a material decision as much as a removal job. Vinyl, fiber cement, wood clapboard and cedar shingles all go onto the same prepared wall, and the right one depends on the style of the house, the upkeep you will accept, and how flat the framing proves to be once it is bare. We price the options side by side in the written scope. When other contractors bid the same work, ask whether the figure covers removal of every layer, what rate applies to sheathing repair, how many photos you will receive, and how a find like asbestos-cement is handled."
+ ],
+ "permitHeading": "Permit, lead and the contract",
+ "permit": "Replacing siding needs a building permit from the Burlington Building Department; its page on the town's website links to online submission, and we file as the contractor. Tearing off painted siding on a home built before 1978 disturbs paint that may contain lead, and federal EPA rules cover that work, so ask in writing how it will be handled. Your contract will be written with dates, a payment schedule and HIC #204634, and the deposit is held to the state's one-third cap.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our nearest photographed replacement is a split-level in Natick, 17 miles southwest: the old siding came off entirely and gray vinyl went back over the original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can the new siding simply go over the old?",
+   "a": "Covering traps any moisture already in the wall and hides rot we would otherwise repair. It also adds thickness that throws off the window and door trim."
+  },
+  {
+   "q": "How do I know what is under my siding?",
+   "a": "We open a small section during the estimate, at a spot that can be closed neatly, so the price reflects the real layers."
+  },
+  {
+   "q": "What if the sheathing is worse than expected?",
+   "a": "We stop, photograph it and show you before repairing. The cost follows the rate already written into the contract."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP rule (40 CFR 745); M.G.L. c. 142A; Town of Burlington Building Department (burlington.org/606/Building, read 2026-12-23 via search summary); our project records."
+}

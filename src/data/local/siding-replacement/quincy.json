@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "quincy",
+ "meta": "Siding replacement in Quincy, MA: tear-off to sheathing on pre-war and 1950s houses, asbestos-cement under later siding, wood repairs at an agreed rate.",
+ "answer": "Maia Construction replaces siding on Quincy houses by removing every old layer, repairing and photographing any damaged wood, and fitting new drainable wrap and flashing before the new cladding goes on. Repairs found behind the old siding are charged at a rate fixed in our free estimate.",
+ "housesHeading": "Old walls in an old city",
+ "houses": [
+  "The Census places 37% of Quincy's homes before 1940 and gives the city a typical build year of 1958. Houses that old have rarely kept their first siding untouched. Removal may uncover vinyl over aluminium, or cement shingles over the original wood clapboard, each layer nailed through the ones below. All of it comes off so the new siding sits on a flat, sound base.",
+  "Asbestos-cement shingles are the material to identify before work begins. Rigid and brittle, they were widely applied in the middle of the last century and are commonly found under newer siding. MassDEP regulates their removal and disposal under 310 CMR 7.15, which shapes how and when the job can be scheduled.",
+  "With the studs' outer skin exposed, the condition of the wood is plain: board sheathing, window sills, the rim joists at the foundation. Damage clusters under windows that were never flashed, at inside corners where roofs dump water, and along the base where splashback soaked the wood. Each repair is photographed and billed at the rate agreed on paper. Since the Census puts 68% of Quincy homes before 1980, painted layers may contain lead, and the method for containing dust should be written down before work begins."
+ ],
+ "materialHeading": "When replacement beats another layer",
+ "material": [
+  "First siding that has reached its end announces it: vinyl that cracks when pressed on a cold morning, aluminium that is dented and chalky, wood that peels again within a year of painting. Siding over an old layer is seldom wise, since it buries rot, thickens the wall beyond the window trim and gives the new siding a poor nailing base. Taking everything off also lets you change material freely, to vinyl, fiber cement, cedar or wood clapboard, on a wall prepared for it."
+ ],
+ "permitHeading": "Permit and contract terms",
+ "permit": "Whole-house re-siding requires a building permit from Quincy's Inspectional Services Department, filed online; we file it. Massachusetts law requires a written contract for home improvement work over $1,000, with start and completion dates, a payment schedule and the contractor's HIC registration, and it caps the deposit at one-third of the price, or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "A full tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "A split-level in Natick, 18 miles west of Quincy, shows a full tear-off: the old siding stripped away and the house clad again in grey vinyl over its brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can you tell what is under my siding before the job?",
+   "a": "Often. Removing a vent cover or looking at the edge near the foundation can show older layers. Anything that looks like a cement shingle is tested before the schedule is set."
+  },
+  {
+   "q": "What happens if the sheathing is rotten?",
+   "a": "It is cut out and replaced, photographed for you, and billed at the rate in the estimate, so the cost of hidden damage is known in advance."
+  },
+  {
+   "q": "Is a tear-off messy for neighbours on a tight lot?",
+   "a": "Debris goes straight into a container, nearby beds and walkways are covered, and the ground is swept with a magnet for nails at the end of each stage."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; M.G.L. c. 142A; EPA RRP rule; City of Quincy Inspectional Services Department (quincyma.gov, read 2026-12-23 via search summary); our project records."
+}

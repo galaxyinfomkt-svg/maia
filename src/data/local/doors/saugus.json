@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "saugus",
+ "meta": "Entry, patio and storm doors in Saugus, MA: sill pans, openings squared and thresholds set right on settled older framing.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Saugus homes. Each opening is checked for square and level, a sill pan goes under every threshold, and the unit is fixed through to the framing. The estimate is free and written.",
+ "housesHeading": "Why Saugus doors stick and leak",
+ "houses": [
+  "Door trouble usually starts in the opening rather than the slab. In Saugus 72% of homes are owner-occupied, and an owner can live for years with a door that drags at the top corner or lets a draft in along the floor. The Census median year built is 1962, so half the town's houses are at least that old, and framing around an entry has had decades to settle out of square. A new door hung in that opening without correction will bind just as the old one did.",
+  "Water is the other enemy. A threshold set without a sill pan lets rain running down the door face soak into the subfloor and rim joist, and the first sign is often a spongy spot just inside. Every new threshold gets a pan flashed into the wrap, set at a height that clears the finished floor and sheds water outward.",
+  "Patio doors at the back of a house open onto decks that were often added later, sometimes with the ledger badly lapped against the wall. When a slider is replaced, the opening and the ledger joint below it are inspected together."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders and storms",
+ "material": [
+  "Fiberglass entry doors hold their shape through humid summers and cold winters, do not dent and do not rust; they come smooth or grained to look like wood, stained or painted. Insulated steel is a sound choice under a covered porch. For patio openings, a slider saves floor space and a hinged French door gives a wider clear opening. Long screws through the hinges into the framing keep any of them from sagging. A storm door adds a layer against wind-driven rain on an exposed entry; ProVia is one of the storm doors we have installed."
+ ],
+ "permitHeading": "Same opening or a new one",
+ "permit": "Replacing a door in the same opening is often treated as an ordinary repair; enlarging an opening or adding one changes the framing and needs a building permit. Saugus Inspectional Services decides, and when an application is required we file it. An opening is never left unsecured overnight.",
+ "nearbyHeading": "Door installations we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The nearest door job in our gallery is in Norfolk, 29 miles southwest: a sliding patio door replaced and a fiberglass entry door with sidelights installed, each with full casing."
+ },
+ "faqs": [
+  {
+   "q": "My new door is drafty. Is the door or the installation at fault?",
+   "a": "Usually the installation. Check whether the weatherstrip touches the door evenly all around; a gap at one corner means the frame was set out of square."
+  },
+  {
+   "q": "Can sidelights be added to my entry?",
+   "a": "That means widening the opening and adding a header, which is framing work and needs a permit. It is possible on many houses and is priced in the estimate."
+  },
+  {
+   "q": "Do I need a storm door with a new fiberglass door?",
+   "a": "Not for insulation. A storm door is worth it on an entry that faces the wind or has no roof over it. Some door makers limit storm doors over dark doors because of trapped heat, so check before ordering."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25035); Town of Saugus Inspectional Services (read via search summary 2026-12-23); our project records."
+}

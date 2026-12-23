@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "arlington",
+ "meta": "Vinyl siding in Arlington, MA for two-family and pre-war walls: insulated or standard panels, hung loose over taped housewrap. Free written estimate.",
+ "answer": "Maia Construction installs vinyl siding on Arlington houses, from tall two-family walls to single-family Colonials, and picks insulated or standard panel wall by wall. Every panel is hung loose enough to move over taped drainable housewrap, and the estimate comes in writing at no cost.",
+ "housesHeading": "Tall walls and shared houses",
+ "houses": [
+  "Arlington is a town of two-family houses as much as single ones. The Census counts 4,957 homes in two-unit buildings and 1,151 in buildings of three or four units, so a third of the town's homes (33%) sit in small multi-family structures, next to 7,856 detached single-family homes. For vinyl, that means height. A side wall on a two-and-a-half-story two-family can climb from the foundation past two porch levels to a gable peak, and one course of panels may run the full depth of the house.",
+  "Long runs are where vinyl succeeds or fails. A panel grows and shrinks by about a quarter inch between a January night and a July afternoon, so each one is nailed in the center of the slot with the head left a hair proud, and the laps are set with room to slide. Panels driven tight against a corner post or J-channel have nowhere to go, and on a long wall that shows up as a ripple visible from the sidewalk on the first hot day.",
+  "Stacked porches bring their own detail. Where a porch roof meets the wall at each floor, water runs down the cladding and into the joint, so the wrap is lapped over the step flashing shingle-fashion and a kick-out is set where each roof edge stops against the wall. On a two-family that detail repeats on every level, and a missing kick-out on the upper floor can show up years later as a stain on the porch ceiling below."
+ ],
+ "materialHeading": "Insulated or standard panel on an Arlington wall",
+ "material": [
+  "The foam-backed panel earns its place on an older wall with little or nothing in its stud bays, which is often the case on houses from the first half of the last century. The foam stiffens the panel, so a long wall reads flatter, and it adds a continuous layer outside the framing. On a wall that already has insulation, a heavier-gauge standard panel is a fair choice. Profile (double four, double five, Dutch lap or board-and-batten for a gable), color and the width of the window surrounds are settled at the estimate, with samples held against the house in daylight."
+ ],
+ "permitHeading": "Filing in Arlington",
+ "permit": "Re-siding a house in Arlington goes through the Inspectional Services Department at 51 Grove Street, and the application is made on the town's online permitting portal. We file it as the contractor, with our HIC registration on it. The work itself runs on a written contract that names start and completion dates and the payment schedule.",
+ "nearbyHeading": "Vinyl four miles away",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Four miles north in Woburn we re-sided a ranch in vinyl, replaced its windows and a bay, and cut a curved PVC casing on site for a Palladian arch. It is a one-story house, so the photos show panel and trim work rather than the height of an Arlington two-family."
+ },
+ "faqs": [
+  {
+   "q": "Can we side one half of our two-family now and the other half later?",
+   "a": "It can be done, but vinyl color shifts between production runs and with sun, so the second phase may not match the first. If the work must be split, stopping at an outside corner hides the difference."
+  },
+  {
+   "q": "Will new vinyl make the house warmer?",
+   "a": "Standard panel adds very little on its own. Most of the gain comes from the taped housewrap, which cuts drafts, and from the foam backer if insulated panel is chosen."
+  },
+  {
+   "q": "What happens to our porches while you work?",
+   "a": "Staging goes up beside them and the porch floors are covered. Railings, columns and ceilings stay in place unless they are part of the written scope."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); Town of Arlington Inspectional Services (read 2026-12-23 via search summary); M.G.L. c. 142A; our project records."
+}

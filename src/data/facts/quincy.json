@@ -403,5 +403,11 @@
   "45285",
   "48072",
   "618500"
- ]
+ ],
+ "researched": {
+  "permitOffice": "City of Quincy Inspectional Services Department, Building Department. All permits have been converted to online permits, filed through the city's ViewPoint Cloud (OpenGov) portal. The Building Department page lists City Hall, 1305 Hancock Street; the department's homeowner clinics are held at the DPW Complex, 55 Sea Street.",
+  "source": "https://www.quincyma.gov/departments/inspectional_services/inspectional_services_departments/building.php",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the city's own pages (direct fetch returned 403). The two addresses on the page differ, so the pages name the office and the online filing, not a street address."
+ }
 }

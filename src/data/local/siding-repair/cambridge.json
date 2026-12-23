@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "cambridge",
+ "meta": "Siding repair in Cambridge, MA: cracked vinyl, split clapboard and missing shingles fixed at the cause, with matching panels borrowed from a hidden wall.",
+ "answer": "Maia Construction repairs siding on Cambridge homes: cracked or loose vinyl, split clapboard, missing shingles and leaks traced to where the water really enters. Matching material is borrowed from a hidden wall so the patch does not show, and the estimate is written and free.",
+ "housesHeading": "Why Cambridge siding breaks",
+ "houses": [
+  "Cambridge averages 109 frost nights a year, anywhere from 84 to 126 depending on the winter, plus 25 days when the air never rises above freezing (NOAA, 1991-2020). Each cycle works on the siding. Water caught in a split clapboard freezes and pries it wider; vinyl stiffens in the cold, so a ladder, a shovel or a thrown chunk of ice that would bounce off in July cracks a panel in February.",
+  "A stain inside is seldom under the leak. Water that gets behind siding travels down and sideways along the wrap until it finds a gap, so a wet ceiling corner can start at an unflashed window head or a roof edge several feet away. We open the siding above and beside the damage and follow the water back to where it enters before replacing anything.",
+  "Ownership shapes repairs here too. Only 33% of the city's homes are occupied by their owners, according to the Census, so the person who notices a loose panel is often a tenant, and minor damage can sit through a winter. We photograph each repair together with its cause, which gives a landlord, a condominium board or an insurer a clear record."
+ ],
+ "materialHeading": "Making a patch disappear",
+ "material": [
+  "Weathered siding never matches new stock, and many older vinyl profiles are out of production. The cleanest repair borrows panels from a wall nobody looks at, behind a porch or on a rear elevation, moves them to the damaged spot, and puts the new stock where it will not be seen. Split clapboards are replaced with the same profile and painted to match; cedar shingles are woven in one by one. When soft sheathing runs past a few panels, we say plainly that replacing the wall is the better spend."
+ ],
+ "permitHeading": "When a repair needs a permit",
+ "permit": "Small ordinary repairs can be exempt from a building permit in Cambridge. Where a repair grows into sheathing or framing, we check with the Inspectional Services Department on Massachusetts Avenue and file through its online siding application if a permit applies. Inside a local historic district, a repair that changes material on a visible wall should be cleared with the district commission first.",
+ "nearbyHeading": "About our project photos",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed projects are whole exteriors, not repairs, so none shows a patch. The closest is in Woburn, 8 miles north: new vinyl siding and windows on a ranch. It shows how panels are hung and finished, not how a repair is matched."
+ },
+ "faqs": [
+  {
+   "q": "Will insurance pay for storm damage to my siding?",
+   "a": "That depends on your policy. We document the damage with photos and a written scope you can send to the adjuster."
+  },
+  {
+   "q": "Can one cracked vinyl panel be replaced?",
+   "a": "Yes. The panel above is unlocked with a zip tool, the cracked one is unnailed and slid out, and a replacement is hung and locked back in without disturbing the rest of the wall."
+  },
+  {
+   "q": "When is repair no longer worth it?",
+   "a": "When the siding is brittle across a whole elevation, or rot behind it keeps spreading, patching costs more over time than replacing the wall. We tell you which side of that line the house is on."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; US Census ACS 2020-24 (B25003); cambridgema.gov Inspectional Services (checked 2026-12-23); our project records."
+}

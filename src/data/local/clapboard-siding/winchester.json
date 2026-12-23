@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "winchester",
+ "meta": "Clapboard siding in Winchester, MA for Colonial Revival, Queen Anne and Italianate houses: exposure matched, trim repaired first, in three materials.",
+ "answer": "Maia Construction installs and repairs clapboard siding on Winchester's older houses, in primed wood, fiber cement lap or vinyl clapboard. We match the existing exposure, lay courses out to meet the window heads, and repair corner boards and casings before any siding goes back. You receive a written estimate at no charge.",
+ "housesHeading": "A town with an inventory of 1,642 buildings",
+ "houses": [
+  "The Massachusetts Historical Commission has inventoried 1,642 buildings and sites in Winchester. Of those with a recorded date, 691 belong to the nineteenth century and 728 to the first half of the twentieth century, and the oldest recorded date is 1640. The styles named most often are Colonial Revival, with 488 entries, Queen Anne with 193 and Italianate with 86. Nearly all of these were built with wood clapboard, and the clapboard is a large part of how they read from the street.",
+  "On a house like that, the profile is what matters. Clapboard is a shape, a lapped board that is thicker at its bottom edge, and it can be made of wood, fiber cement or vinyl. The detail that gives it away is the exposure, the height of board showing in each course. Colonial Revival walls often carry a narrow exposure that tightens near the foundation; a Queen Anne may switch from clapboard to shingles at the second floor. On a partial job we measure the old exposure and keep it, and on a full job we lay the courses out so a board line meets each window head cleanly.",
+  "The trim around the clapboard comes first. Corner boards, window casings and the water table at the base are repaired or rebuilt before new boards go up, because a wall of fresh clapboard against a soft corner board will fail at that joint. Old aluminium wrap over trim often hides rot, so we take it off and look."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar clapboard, back-primed before it goes on so both faces resist moisture, is the faithful choice for an inventoried house and takes paint the way the original did. Fiber cement lap gives the same crisp shadow line with no rot and a longer paint cycle. Vinyl clapboard is the lowest-upkeep option and works when its profile and exposure suit the house. At the estimate, ask to see a sample of the exposure next to your existing boards and ask how the corner boards will be handled."
+ ],
+ "permitHeading": "National Register districts and the permit",
+ "permit": "Winchester has seven National Register districts, among them Wedgemere, Winchester Center and Firth - Glengarry. A National Register listing by itself does not restrict a private owner's work, and the state inventory shows no local historic district in the town, so no commission certificate applies. The work itself is permitted through the Building Department at Town Hall, which takes applications online; we file as the contractor.",
+ "nearbyHeading": "Clapboard-profile work nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest photographed job is in Woburn, 2 miles northwest. It shows vinyl siding in a clapboard profile on a ranch, with new windows and a PVC casing built on site around a Palladian window, rather than wood clapboard on a period house."
+ },
+ "faqs": [
+  {
+   "q": "Will new clapboard match my old boards on a partial wall?",
+   "a": "The exposure and profile can be matched. Wood will need painting to match colour, and a painted wall shows a repair less than a stained or vinyl one."
+  },
+  {
+   "q": "Is wood clapboard still a sensible choice?",
+   "a": "On a period house it is the faithful one. Back-primed boards over a drainable wrap, with sound trim and good paint, hold up for decades."
+  },
+  {
+   "q": "Should I remove the aluminium siding over my original clapboard?",
+   "a": "Often the original clapboard and trim survive underneath and can be repaired. We open a test area first to see what is there before recommending removal."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; M.G.L. c. 40C; Town of Winchester Building Department (winchester.us, read 2026-12-23); our project records."
+}

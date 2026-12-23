@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "winchester",
+ "meta": "Cedar shingle siding in Winchester, MA: hand-coursed red or white cedar, stainless nails, a rainscreen behind, and repairs woven into old walls.",
+ "answer": "Maia Construction hand-courses cedar shingle siding on Winchester homes and weaves new shingles into worn walls. We use two stainless or hot-dipped nails per shingle and a rainscreen or breathable underlayment behind, so the backs dry out between storms. The estimate is written and free.",
+ "housesHeading": "What frost and rain do to cedar here",
+ "houses": [
+  "Cedar fails from the back and from the bottom, and Winchester's weather works on both. The NOAA record for the town centre averages 118 nights a year at or below freezing, ranging from 96 in a mild winter to 136 in a hard one, and about 49 inches of precipitation. A shingle that soaks up water in a November rain and then freezes overnight swells, splits along the grain and cups at its butt. Repeat that through a winter and the bottom courses and the areas under a dripping roof edge go first.",
+  "The remedy is to let the shingle dry. We fasten each course over a rainscreen mat or a breathable underlayment that leaves a path for air and water behind the shingle, start the first course well above the soil or the mulch, and keep shingles clear of roofs and decks where water collects. Joints are offset at least an inch and a half from the course below, so no seam lines up with the one under it.",
+  "Nails decide how a cedar wall ages. Plain steel rusts within a few seasons, leaving black streaks down the face and a fastener that no longer holds. Stainless or hot-dipped galvanized nails, two per shingle and set just above the line where the next course will cover them, keep the wall tight and clean."
+ ],
+ "materialHeading": "Red or white cedar, natural or finished",
+ "material": [
+  "Two species cover nearly every wall. Western red cedar stays flat and steady through wet and dry spells and starts out a warm reddish brown; eastern white cedar is paler, a little more prone to cupping, and is the shingle New England houses wore for generations. Left bare, both turn from honey to silver-grey over a few years. Mill-applied stain or primer coats every face, front, back and edges, before the bundle arrives, so colour is even from the start. Grade matters as much as species: clear, edge-grain shingles lie flatter and split less than lower grades. Get the species, the grade and the finish written into the quote, along with what goes behind the shingles."
+ ],
+ "permitHeading": "Permits for a cedar wall",
+ "permit": "Re-shingling a whole house generally calls for a building permit; replacing a few split shingles usually counts as minor repair. Winchester's Building Department, at Town Hall on Mount Vernon Street, makes that call, and its permits are filed online through ViewPoint Cloud. When one is needed, we file it as the contractor.",
+ "nearbyHeading": "Cedar shingles five miles north",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "For pictures of our shingle work, the closest set is in Reading, 5 miles north: a gambrel addition clad course by course in western red cedar, framed by fresh white corner boards and trim."
+ },
+ "faqs": [
+  {
+   "q": "Can a few bad shingles be fixed without redoing the wall?",
+   "a": "Yes. The damaged pieces are split out, the old nails are cut with a hacksaw blade slipped underneath, and new shingles are slid in at the same exposure. They read lighter for a while, then catch up."
+  },
+  {
+   "q": "Why are my shingles turning black?",
+   "a": "Usually mildew on a shaded wall, or rust from steel nails. Mildew cleans off; rust streaks mean the fasteners are failing and the shingles will loosen."
+  },
+  {
+   "q": "Do I have to stain new cedar?",
+   "a": "No. Bare cedar weathers to grey on its own and lasts well if it can dry. Stain is for owners who want to hold a colour, and it needs renewing every few years on the sunny sides."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; manufacturer and trade installation guidance; Town of Winchester Building Department (winchester.us, read 2026-12-23); our project records."
+}

@@ -391,5 +391,11 @@
   "25040",
   "301.2",
   "809000"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Reading Building Department (Building Division), Town Hall, 16 Lowell Street, Reading, MA 01867. Building permits are applied for through the town's online permitting system (OpenGov); signed contract, HIC registration, CSL, workers' comp affidavit and insurance certificate are uploaded with the application.",
+  "source": "https://www.readingma.gov/497/Permitting-Application-Information",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (readingma.gov/186/Building-Division, /497/Permitting-Application-Information, Directory DID=18); direct fetch refused (ECONNREFUSED)."
+ }
 }

@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "reading",
+ "meta": "Fiber cement siding in Reading, MA: HardiePlank lap boards gapped and flashed at each joint, held off roofs and grade, cut edges sealed. Written estimate.",
+ "answer": "Maia Construction installs fiber cement lap siding, including James Hardie HardiePlank, on Reading houses. Each butt joint is flashed, every cut edge is sealed, and the boards are held clear of roofs, decks and soil. You receive a written scope and price at no charge.",
+ "housesHeading": "A cement board in a wet, freezing climate",
+ "houses": [
+  "Fiber cement is sand, cement and cellulose fiber pressed into a plank. It will not rot, insects ignore it and it does not burn, which is why it appeals on a house that once wore painted pine. Its weak point is water drawn into an edge. NOAA's 1991-2020 normals for the town center give Reading about 49 inches of precipitation a year and 122 frost nights, ranging from 98 to 140 across those winters. A board edge that sits wet and then freezes, night after night, can swell and flake, and the paint on it fails first.",
+  "So the detailing is about edges. Each board stops a gap above any roof surface, deck or patio and stays well clear of the soil, because a plank that touches a shingle or wicks from a mulch bed stays damp through the thaw. Behind every butt joint goes a strip of flashing, so water that finds the seam drains onto the wrap instead of into the sheathing. Each cut end gets the manufacturer's sealer or primer before it goes up. Where the profile allows, the boards are blind-nailed, so the heads sit under the next course and do not need filling.",
+  "The board is also unforgiving of a wavy wall. Fiber cement is rigid and its painted face shows every dip in the sheathing when low winter sun rakes across it. On an older house the wall is checked with a straightedge before siding starts, and low spots are shimmed or the sheathing is corrected. The planks are heavy enough that cutting and carrying them is two-person work, and every cut is made with dust collection because the dust contains silica."
+ ],
+ "materialHeading": "Primed board or factory color",
+ "material": [
+  "HardiePlank comes primed, for painting on site, or with a ColorPlus factory finish baked on in the plant. The factory finish arrives with the color already on every face, which removes the weather risk of field painting and keeps the coating even, with touch-up for cut ends. Primed board suits a house where the color is still undecided or will be matched to existing trim. Either way, the maker's warranty depends on installation to its written specification, so ask at the estimate which clearances, nails and joint details are being followed, and whether trim boards are fiber cement or cellular PVC."
+ ],
+ "permitHeading": "Reading's permit and the paperwork",
+ "permit": "Re-cladding a wall in fiber cement needs a building permit from the Reading Building Department at Town Hall. The application goes through the town's online system, and the contractor uploads the signed contract, HIC registration and insurance paperwork with it. We file as the contractor. On a house whose old painted siding is coming off, ask in writing how the paint will be handled under the EPA renovation rule.",
+ "nearbyHeading": "HardiePlank we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "We have no Reading fiber cement job in our photo records yet. The closest one is in Marlborough, 26 miles southwest: HardiePlank lap siding on a new carriage house, where the pictures show the board layout, the joints and the trim."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Primed board must be painted soon after installation. A factory-finished board does not need paint at install, though it will need a fresh coat eventually, and cut ends get touch-up when it goes on."
+  },
+  {
+   "q": "Can fiber cement go over my old siding?",
+   "a": "It should go over a flat, sound wall with new wrap. Old siding underneath adds lumps and hides wet sheathing, and this board shows any unevenness underneath it."
+  },
+  {
+   "q": "Is fiber cement heavier than vinyl?",
+   "a": "Much heavier. That weight gives it a solid look and feel, and it also means the wall and the fastening schedule have to suit it."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020 normals; James Hardie installation literature; EPA RRP rule (40 CFR 745); Town of Reading Building Department (readingma.gov, read 2026-12-23 via search summary); our project records."
+}

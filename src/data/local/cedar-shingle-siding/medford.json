@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "medford",
+ "meta": "Cedar shingle siding in Medford, MA: hand-coursed red and white cedar, a drying gap behind every course, and weaving repairs into Queen Anne gables.",
+ "answer": "Maia Construction hand-courses red and white cedar shingles on Medford houses, two stainless or hot-dipped nails per shingle, over a rainscreen or breathable underlayment so the backs can dry. We also weave new shingles into an existing wall. Estimates are free and written.",
+ "housesHeading": "Freeze, thaw and the back of a shingle",
+ "houses": [
+  "PRISM climate data give Medford about 110 frost nights in an average year, and anywhere from 87 to 127 depending on the winter. A cedar shingle that cannot dry from behind holds water through each of those cycles, then cups, splits and grows moss on the shaded side of the house. The cure is behind the shingle: a rainscreen mat or a breathable underlayment that leaves a path for air and water, so each shingle dries from both faces.",
+  "Shingled walls in Medford cluster on particular styles. The state inventory records 289 Queen Anne and 122 Craftsman buildings in the city, two styles that often put shingles in the gables, across an upper storey or over the whole house. On those houses the shingle is part of a pattern: straight courses on the body, fancy-cut butts in the gable, sometimes a flared course over the water table. Before any repair or re-shingle, the exposure and pattern are measured so the new work reads like the old.",
+  "The failures come from small details. Each joint must sit at least an inch and a half off the joint in the course below, or water runs straight down the stack. Plain steel nails rust within a few seasons and leave a dark streak under every shingle. The first course is kept clear of grade, and beside a driveway or walk the gap matters even more, because splash from pavement soaks the lowest courses."
+ ],
+ "materialHeading": "Red or white cedar, bare or pre-finished",
+ "material": [
+  "Western red cedar is the usual pick for a wall that will be stained or left to weather; it stays stable and resists decay. White cedar weathers toward the silver-grey long associated with shingle houses. Either can be ordered pre-finished, with stain or primer applied at the mill, which evens out the colour from the start and spares a first coat on a tall gable. Left bare, new cedar starts honey-coloured and turns grey by itself, so a woven-in repair will look lighter than the surrounding wall for a season or two."
+ ],
+ "permitHeading": "When a shingle job needs a permit",
+ "permit": "Re-shingling a whole wall counts as siding work, and we file the application online with Medford's Building Department under our HIC number. Replacing a handful of split shingles may fall under the state code's exemption for small ordinary repairs; that call belongs to the department, and we ask before starting.",
+ "nearbyHeading": "A cedar job close by",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our cedar work in the gallery is 7 miles north in Reading: western red cedar shingles hand-coursed on a gambrel-roofed addition, finished with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the fancy shingles in my gable?",
+   "a": "Shape and exposure can usually be matched, and common butt patterns such as fish-scale and diamond can be bought or cut. Colour is the part that takes time, since new cedar has to weather before it blends."
+  },
+  {
+   "q": "Should I stain the cedar or leave it natural?",
+   "a": "Natural cedar turns grey and needs little care. Stain or pre-finish gives a steadier colour but has to be renewed. The choice depends on how you want the house to look in ten years."
+  },
+  {
+   "q": "What are the black streaks below my shingles?",
+   "a": "Usually rusting nails. Plain steel fasteners corrode in cedar, and the streak runs down from each nail. New work uses stainless or hot-dipped fasteners for that reason."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS PRISM 1991-2020; Massachusetts Historical Commission MACRIS via MassGIS; 780 CMR; our project records."
+}

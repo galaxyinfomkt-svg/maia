@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "winchester",
+ "meta": "Siding replacement in Winchester, MA: full tear-off to the sheathing, rot repaired at an agreed rate, new wrap and flashing before any new siding.",
+ "answer": "Maia Construction replaces siding on Winchester houses by stripping every layer down to the sheathing, repairing what we find at a rate agreed in writing, and installing new wrap and flashing before the new siding. Our own crew handles the tear-off and the rebuild. Estimates are free and written.",
+ "housesHeading": "Mid-century houses and what is under them",
+ "houses": [
+  "The typical Winchester home dates from 1954, according to the Census, and 32% of the town's homes were built in the 1940s, 1950s and 1960s combined. Siding on houses of that age has usually been changed at least once, and what lies under the current skin is the reason a replacement is priced only after inspection. It is common to find vinyl or aluminium fastened straight over the original wood, and sometimes a second layer under that.",
+  "Houses of that period can also carry asbestos-cement shingles, the hard, flat, grey or white shingles with a slightly textured face that were popular after the war. They often turn up under later siding. Removal and disposal are regulated by MassDEP under 310 CMR 7.15, so if your wall has them, the plan for handling them is set before the tear-off begins.",
+  "Once the wall is open, we look at the sheathing, the window sills and the band joist where the wall meets the foundation. Soft wood is cut out and replaced, photographed so you see what was found, and charged at the rate written into the contract beforehand. Then the whole wall gets new drainable housewrap and flashing at every opening. Covering old siding with new is rarely a good idea, because it hides exactly the damage this step exists to find."
+ ],
+ "materialHeading": "Choosing the new siding",
+ "material": [
+  "With the wall stripped, the choice of material is open. Vinyl, insulated or standard, is the lowest-maintenance option; fiber cement looks like painted wood and does not rot; cedar shingles and wood clapboard suit the older houses that make up much of the town. Since 78% of Winchester's homes were built before 1980, many of them have little insulation in the walls, so a replacement is also the moment to consider insulated vinyl or a layer of rigid foam under another cladding. Ask at the estimate how hidden damage will be priced and how the trim will be dealt with."
+ ],
+ "permitHeading": "Permit, lead paint and the contract",
+ "permit": "Full siding replacement needs a building permit. Winchester's Building Department, at Town Hall on Mount Vernon Street, takes applications online through ViewPoint Cloud, and we file as the contractor. Older painted trim and siding can contain lead, and EPA's Renovation, Repair and Painting rule covers houses from before 1978, so ask for the containment and cleanup plan in writing.",
+ "nearbyHeading": "A full tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our photographs of a full tear-off come from Natick, 16 miles southwest: a split-level stripped to the sheathing and re-clad in grey vinyl above its original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "How do I know my siding is at the end of its life?",
+   "a": "Vinyl that cracks when pressed on a cold day, aluminium that is chalky and dented, wood that no longer holds paint, or asbestos-cement shingles that are cracking all point to replacement over repair."
+  },
+  {
+   "q": "What if you find rot behind the old siding?",
+   "a": "It is photographed, shown to you and repaired at the rate in your contract. You are not surprised with a new number mid-job."
+  },
+  {
+   "q": "Can I stay in the house during the work?",
+   "a": "Yes. The tear-off is noisy and the yard is busy, but walls are covered by the end of each day and the interior is untouched."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP Rule, 40 CFR 745; Town of Winchester Building Department (winchester.us, read 2026-12-23); our project records.",
+ "derived": {
+  "32": "6+14+12"
+ }
+}

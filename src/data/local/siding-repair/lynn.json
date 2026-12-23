@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "lynn",
+ "meta": "Siding repair in Lynn, MA for owners and landlords: storm damage, cracked vinyl, leaks at flashing and matching panels on rental buildings.",
+ "answer": "Maia Construction repairs siding across Lynn, including the city's rented two-families and three-deckers: wind-torn vinyl, cracked or missing panels, split clapboard and shingles, and leaks that begin behind the siding. The cause is found before anything is patched. Estimates are free and written.",
+ "housesHeading": "Repairs on rented and owned buildings",
+ "houses": [
+  "Fewer than half of Lynn's homes, 48%, are owner-occupied, so many siding repairs are requested by landlords for buildings with tenants inside. That shapes the work: yard access is arranged around residents, entrances stay usable, and the repair is documented with photographs for an owner who may not live nearby.",
+  "Wind is the usual cause of sudden damage. Storms come in off the water and peel vinyl from the top of a gable or from a corner where panels were never locked in. Before new panels go up, the wall is checked for torn wrap and for nails driven too tight, which crack panels on the next cold morning.",
+  "Leaks call for some detective work. A stain inside a third-floor apartment may come from a window head above it, a missing kick-out where a porch roof meets the wall, or a gap at a vent. The siding is opened where the water enters, the flashing fixed and the panels put back. Caulk applied outside, without fixing the flashing, rarely lasts."
+ ],
+ "materialHeading": "Matching old siding",
+ "material": [
+  "Matching is where repairs succeed or fail. Older vinyl fades, and many profiles have been discontinued, so a new panel stands out. Sound panels are taken from a hidden spot, such as behind a porch or on a rear wall facing the next building, moved to the damaged face, and new panels go where they will not be seen. Split clapboard is replaced board by board, primed on all sides; damaged shingles are split out and new ones slipped in. When siding is brittle enough to crack the moment it is unlocked, or the rot behind it is widespread, we say a repair is no longer good value."
+ ],
+ "permitHeading": "Permits and storm photos",
+ "permit": "Lynn's Inspectional Services Department decides whether a repair needs a permit; small like-for-like repairs can be exempt. When one is needed, it goes through the city's online portal. For insurance claims after a storm, we photograph the damage before and after the work.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can the siding be repaired without tenants moving out?",
+   "a": "Yes, it is exterior work. Residents will hear it and may need to keep windows on that wall shut for part of the day."
+  },
+  {
+   "q": "My vinyl is cracking everywhere. Repair or replace?",
+   "a": "Widespread cracking means the vinyl has gone brittle with age. A repair can cover one wall, but the rest will keep cracking."
+  },
+  {
+   "q": "Do you photograph storm damage for the insurer?",
+   "a": "Yes. Each damaged area is photographed before and after, and the written scope lists the work for the adjuster."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003); City of Lynn Inspectional Services page (read via search summary 2026-12-23); our project records."
+}

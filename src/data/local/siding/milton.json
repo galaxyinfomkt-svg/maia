@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "milton",
+ "meta": "Vinyl siding in Milton, MA, seven miles from the coast: panel wind ratings for a 121 mph design zone, insulated backer on older walls, hung loose.",
+ "answer": "Maia Construction installs standard and insulated vinyl siding on Milton homes, hung on a drainable housewrap with every opening flashed. On a town seven miles from salt water the panel and its nailing are chosen for the wind, and the price comes to you as a free written estimate.",
+ "housesHeading": "Wind off the harbor and what it asks of a panel",
+ "houses": [
+  "Milton sits about seven miles inland from the coast, close enough that the state building code assigns it a design wind speed of 121 mph. Vinyl panels are tested and published with a wind rating, and that rating holds only when the panel is fastened at the spacing its maker prints. On windward gables and tall exposed walls we read the product sheet against the code figure before an order is placed, and nail every course to it.",
+  "Hanging the panel matters as much as the panel. Vinyl grows and shrinks with temperature, by roughly a quarter inch over a long run between a January night and a July afternoon, so each nail is left slightly proud in the center of the slot. A panel driven tight cannot slide; it ripples in summer and can pull off its lock in a gale. Starter strip, J-channel and corner posts are set with the same allowance.",
+  "Behind the vinyl goes a drainable housewrap with taped seams, head and sill flashing at each window, and kick-out flashing wherever a porch or garage roof ends against a wall. Wind-driven rain gets behind any siding eventually. The goal is that it drains out at the bottom instead of soaking the sheathing."
+ ],
+ "materialHeading": "When the foam backer earns its place",
+ "material": [
+  "Insulated vinyl carries a contoured foam backer that stiffens the panel and adds a layer of insulation to the wall. Its value depends on what the wall already has. Many Milton houses date from the middle of the last century, and walls of that age were often built with little or no cavity insulation. The Census also counts 1,997 Milton homes heated with fuel oil, 22% of occupied homes, and a thinner heat loss through the walls matters most where each gallon is bought by delivery. On a newer, well insulated wall, a heavier gauge standard panel is the practical choice and keeps the budget for flashing and trim."
+ ],
+ "permitHeading": "Filing the siding permit in Milton",
+ "permit": "Re-siding a house is permitted work in Milton. The town's Inspectional Services office at Town Hall on Canton Avenue takes building permit applications only through its online permitting portal, and we submit ours there as the contractor, with our HIC registration on the application. The contract you sign lists start and finish dates and a payment schedule, as state home improvement law requires.",
+ "nearbyHeading": "Vinyl we installed and photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our closest photographed vinyl job is a ranch in Woburn, 16 miles north of Milton: new vinyl on every wall, replacement windows and a bay, with PVC trim cut on site around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Will vinyl stand up to a nor'easter in Milton?",
+   "a": "A panel rated at or above the town's design wind speed, fastened at its listed spacing and locked fully at each course, is built for it. When vinyl does come off in a storm, the cause is commonly tight nailing or a lock that was never engaged."
+  },
+  {
+   "q": "Does insulated vinyl stop drafts?",
+   "a": "It helps the wall, but drafts mostly come through gaps at windows, sills and the band joist. The housewrap with taped seams and the sealing around openings do more for drafts than the foam does."
+  },
+  {
+   "q": "Can new vinyl go over my old wood clapboard?",
+   "a": "We rarely advise it. Covering hides rot and leaves the casings sunk behind the new face. The estimate covers what a full strip involves, so you can compare."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-24 (B25040); Town of Milton Inspectional Services; M.G.L. c. 142A; our project records."
+}

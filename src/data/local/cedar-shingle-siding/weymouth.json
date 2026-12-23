@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "weymouth",
+ "meta": "Cedar shingle siding in Weymouth, MA: hand-laid courses on Bungalow and Queen Anne walls, repairs woven in, nails that suit coastal air.",
+ "answer": "On Weymouth homes Maia Construction lays red and white cedar shingles by hand, from whole walls to small patches threaded into an existing course. The estimate is written and free, and it names the cedar grade, the nails and what goes behind the shingles.",
+ "housesHeading": "Where shingles appear on Weymouth houses",
+ "houses": [
+  "The Historical Commission's inventory lists 69 Bungalow and 43 Queen Anne buildings in Weymouth, and both styles leaned on cedar. A bungalow may be shingled from sill to eave, with wide exposures and plain butts; a Queen Anne tends to save its shingles for the gables and bays, often cut into scallops or diamonds above a clapboard first story. A repair on either keeps the original exposure, butt shape and course line, so it reads as part of the wall.",
+  "Near the coast, fasteners matter as much as the wood. Ordinary steel nails rust in damp salt air and bleed black streaks down the face; we fasten with stainless steel or hot-dipped galvanized nails, two per shingle, placed so the course above hides them. The wall behind gets a vapor-open underlayment or a drainage mat, because cedar that cannot dry from the back cups and splits.",
+  "Layout is done by eye and by rule. Each joint sits at least an inch and a half to the side of the joint below, courses are spaced to land evenly at window heads, and the first course is held above soil, mulch and the snow that piles against a foundation."
+ ],
+ "materialHeading": "Which cedar, which finish",
+ "material": [
+  "Red cedar weathers to a warm brown-grey and is the usual pick for a stained or natural wall; white cedar turns the pale silver of a shore cottage. Mill-primed or pre-stained shingles, coated on all faces, cut down the painting and even out color across a full wall. Fresh natural cedar is lighter than the shingles around it, so a woven-in repair shows for a season or two before it catches up."
+ ],
+ "permitHeading": "Shingles and the permit",
+ "permit": "Re-shingling a wall is siding work, which Weymouth's Building Permit Information page lists as needing a permit; we file it with the Department of Municipal Licenses and Inspections at 75 Middle Street. A few shingles replaced on a sound wall can count as an ordinary repair, and the building office decides where that line sits.",
+ "nearbyHeading": "Hand-laid cedar in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed shingle work is in Reading, 23 miles north of Weymouth: a gambrel-roofed addition covered in western red cedar laid course by course, finished with white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "How long before new shingles match the old?",
+   "a": "Natural cedar greys over a season or two on a sunny wall, longer on a shaded one. Pre-stained shingles can match from the start."
+  },
+  {
+   "q": "Can you replace one damaged area?",
+   "a": "Yes. The broken shingles are split out, their nails cut with a ripper, and new ones slid into the course and nailed under the row above."
+  },
+  {
+   "q": "Is moss on my shingles a problem?",
+   "a": "It holds water against the wood. Trim back shrubs, clean the wall gently, and check that the shingles can dry from behind."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); Town of Weymouth Building Permit Information (read 2026-12-23 via search summary); our project records."
+}

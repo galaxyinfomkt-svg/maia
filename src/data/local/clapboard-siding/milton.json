@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "milton",
+ "meta": "Clapboard siding in Milton, MA on houses up to three centuries old: matched exposure, back-primed boards, and corner boards and casings repaired first.",
+ "answer": "Maia Construction installs and repairs clapboard on Milton houses in primed wood, fiber-cement lap or vinyl clapboard. We match the exposure of the boards already on the wall, back-prime wood before it goes up, and repair the corner boards, casings and water table before new siding meets them. The estimate is in writing and costs nothing.",
+ "housesHeading": "Clapboard with a long record",
+ "houses": [
+  "Milton has one of the deepest building records near Boston. The state inventory catalogues 4,634 buildings in town, including 70 dated before 1800 and 732 from the nineteenth century, and its oldest dated entry is from 1640. The Census places 46% of Milton's homes before 1940. On a house that old the clapboard has usually been patched, partly replaced or painted many times, and the trim around it has done much of the aging.",
+  "Clapboard is a profile, not a material. What makes it look right is the exposure, the visible height of each board, and how the courses line up with the windows. On an older house the exposure can differ from one elevation to the next, and the courses were laid out to meet window heads and sills at full boards. On a partial wall we measure the exposure on each elevation and carry it through, so a repaired section does not stand out by a quarter inch at every course.",
+  "Trim comes first. Corner boards, window casings and the water table at the base hold the ends of every clapboard, and a soft corner board will rot the new boards it touches. Where earlier work wrapped trim in aluminum, we open it, because the wrap often hides rot that has spread unseen behind it."
+ ],
+ "materialHeading": "Wood, fiber-cement lap or vinyl clapboard",
+ "material": [
+  "Primed wood (pine or cedar) is the authentic choice on an early house and can be matched to any profile; each board is primed on the back and cut ends as well as the face. Fiber-cement lap reproduces the look in a board that does not rot and holds paint well. Vinyl clapboard costs less to maintain but cannot reproduce a narrow or graduated exposure, and its trim pieces are bulkier. On a house with old paint, every option involves disturbing pre-1978 coatings; ask any bidder to describe in writing how lead dust will be contained."
+ ],
+ "permitHeading": "National Register districts and the permit",
+ "permit": "The state list names twelve National Register districts and listings in Milton, among them Milton Hill, Milton Centre and Brush Hill. A Register listing does not by itself restrict a private owner, and the state list shows no local historic district in Milton, so there is no district commission review for siding. The work is still permitted; Inspectional Services takes applications online and we file ours there.",
+ "nearbyHeading": "Clapboard-profile work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest job in our gallery with clapboard-profile siding is a Woburn ranch 16 miles north. It shows vinyl lap and custom PVC trim; it is not a wood clapboard restoration on an early house."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the old clapboard on one side of my house?",
+   "a": "Usually. We measure the exposure and board thickness on that wall and source wood clapboard close to the older profile. Paint ties new and old together."
+  },
+  {
+   "q": "Is it worth keeping original wood clapboard?",
+   "a": "When most boards are sound, repairing and repainting keeps the original wall. When paint no longer holds and many boards are split, replacement is the better spend, and we say which applies."
+  },
+  {
+   "q": "Does a National Register district stop me from using fiber cement?",
+   "a": "Not by itself. Listing on the Register does not control a private owner's materials; only a local historic district would, and Milton has none on the state list."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); National Park Service, National Register FAQ; EPA RRP rule; our project records."
+}

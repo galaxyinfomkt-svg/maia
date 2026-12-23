@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "braintree",
+ "meta": "Window replacement in Braintree, MA: insert or full-frame units, glass chosen for oil and gas heat, Mass Save terms with a municipal light plant.",
+ "answer": "Maia Construction puts new windows into Braintree homes, setting every unit on a pan flashing and sealing the gap with low-expansion foam. Whether a window goes in as an insert or with a whole new frame depends on what the old jambs and sill look like, and our estimate is written up at no cost.",
+ "housesHeading": "Heating fuel and the glass package",
+ "houses": [
+  "Braintree has 14,432 occupied homes, and the Census splits their heat three main ways: 7,393 on piped gas, 4,532 on oil, 1,893 on electric. That mix bears on the glass. Where heat comes from oil or electric resistance, each unit of warmth lost through a window costs more, so a higher-performance glass package recovers its cost sooner than in a gas-heated house. Low-e coatings are then specified wall by wall: a north wall is tuned to hold heat in, while a west wall that bakes in afternoon sun gets glass that rejects more of it.",
+  "Frames in older houses drift as the structure settles, so every opening is measured top, middle and bottom, side to side and up both jambs, and the order goes in at the tightest dimension. If the jambs and sill are solid, an insert slides into the old frame and the plaster-side trim never moves. If the sill is punky or the frame has racked, everything comes out to the studs, a pan is fitted to the rough sill, and fresh casing is applied on both faces.",
+  "Weight-and-pulley windows hide hollow channels beside the jambs; when the sash cords are cut, those voids get stuffed with insulation before the replacement is set. Insulated glass from the 1990s that has turned milky inside has a broken edge seal. Sleeping rooms get an egress check before anything is ordered, and the crew seals up one hole in the wall before cutting into the next."
+ ],
+ "materialHeading": "Brands, frames and three questions",
+ "material": [
+  "Marvin and Pella are the window brands our own installs include. In an old parlour with painted woodwork, a unit with a wood inside face keeps the look; in a busy family house, a clad or vinyl frame needs less care. Triple glazing is worth pricing on the north and east walls of an oil-heated house, less so elsewhere. Three things to settle before signing: how each opening is classed, how the sill gets flashed, and what rate applies to rotted framing found once the old unit is out."
+ ],
+ "permitHeading": "Rebates, the federal credit and the permit",
+ "permit": "Power in Braintree is sold by the Braintree Electric Light Department, a municipal light plant, which leaves the electric side outside Mass Save; gas service is National Grid, which sponsors the program. The 2026 Mass Save rebate, $75 a window, is paid only where single-glazed sash counted in an energy assessment of the home gives way to models on the ENERGY STAR Most Efficient list; read masssave.com for today's terms. A federal tax break for this work no longer exists: that credit covered improvements through December 31, 2025. The Building Division receives our window permit online.",
+ "nearbyHeading": "Window work in our photo gallery",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "On a Woburn ranch, 19 miles northwest, our photographs show replacement windows and a bay window set into fresh siding as part of a whole exterior."
+ },
+ "faqs": [
+  {
+   "q": "My windows fog between the panes. Can that be fixed?",
+   "a": "The seal has failed. On some sashes the glass unit alone can be swapped, but on an older window the frame often needs attention too, and a new unit is usually the cleaner fix."
+  },
+  {
+   "q": "Will the woodwork inside my rooms be disturbed?",
+   "a": "Not when the old frame is solid enough for an insert. Tearing out the whole frame usually means new casing on the room side."
+  },
+  {
+   "q": "Do I need to replace every window at once?",
+   "a": "No. Start with the units that are rotted, stuck or fogged. Doing one side of the house at a time keeps glass and exterior trim uniform on that elevation."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Town of Braintree Building Division (braintreema.gov, read 2026-12-23 via search summary); our project records."
+}

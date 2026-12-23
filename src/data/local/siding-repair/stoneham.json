@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "stoneham",
+ "meta": "Siding repair in Stoneham, MA: cracked and loose panels, storm damage and leaks; matching for condo buildings and two-families, photos for claims.",
+ "answer": "Maia Construction repairs damaged siding in Stoneham, from a single cracked panel to a storm-stripped gable, and finds the cause of any leak before closing the wall. Matching panels are taken from a hidden wall when colours have faded, and we tell you plainly when a wall is past repair. Estimates are free and in writing.",
+ "housesHeading": "Cold damage and shared walls",
+ "houses": [
+  "NOAA's averages for Stoneham show about 27 days a year when the temperature never rises above freezing and 2 nights that reach zero or colder. Old vinyl turns stiff in that cold and cracks from an impact that would only flex it in summer, so a lot of panel damage dates from January and February. Wood clapboard that soaks up water splits when it freezes, usually at the nail lines and the board ends.",
+  "Leaks are traced before anything is patched. The stain on the inside rarely sits right behind the hole outside. More often the water came in a few feet away, at a roof edge without kick-out flashing, a window head with no cap, or a deck ledger lapped the wrong way, and ran along the sheathing. We open the wall where the water starts and fix the flashing there.",
+  "Stoneham has 3,055 homes in buildings of five or more units, according to the Census. Siding on a condominium building is usually the association's responsibility, and a repair has to match the whole building. Faded vinyl never matches new stock exactly, so on any building we look for sound panels on a hidden wall to move to the visible spot."
+ ],
+ "materialHeading": "Finding a match",
+ "material": [
+  "Matching is the hard part of a siding repair. Many vinyl profiles from the 1980s and 1990s are discontinued, and even an exact profile in the original colour will look brighter than panels that have weathered for years. The answer is to borrow from a hidden elevation, behind a shed, a fence or a deck, and put new panels there. Wood is matched for profile and painted. For insurance claims we photograph the damage and the repair and write up the scope. Ask at the estimate where the matching material will come from."
+ ],
+ "permitHeading": "Repair and the permit",
+ "permit": "Small, ordinary repairs are usually exempt from a building permit, while larger sections of wall may need one. Stoneham's Building Department decides, and we file through the town's OpenGov portal when it is required. A condominium repair often also needs written approval from the association before work starts.",
+ "nearbyHeading": "Our nearest photographed work",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have no repair job in our photo gallery. The nearest siding work with photographs is a full replacement in Natick, 19 miles southwest, which shows how we install new walls rather than how we repair one."
+ },
+ "faqs": [
+  {
+   "q": "Can you fix just one cracked panel?",
+   "a": "Yes. The panel above is unlocked with a zip tool, the cracked one is replaced, and the course is relocked."
+  },
+  {
+   "q": "Why did my siding blow off in a storm?",
+   "a": "Usually because it was nailed too tight, the locks were worn, or the panel was too thin for an exposed wall. We look for the cause while making the repair."
+  },
+  {
+   "q": "Do you work with condominium associations?",
+   "a": "Yes. We provide the written scope and photos the board needs, and schedule the work around residents."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; US Census ACS 2020-24 (B25024); Town of Stoneham Building Department (stoneham-ma.gov, read 2026-12-23); our project records."
+}

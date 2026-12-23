@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "danvers",
+ "meta": "Door replacement in Danvers, MA: entry, patio and storm doors on flashed sills, framing squared, thresholds set to the step, secured every night.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors, and storm doors in Danvers homes. Each unit goes in on a pan flashing, anchored into square framing with long screws through the hinge jamb, with the threshold set to the right height. Estimates are written and free.",
+ "housesHeading": "Where Danvers doors take the weather",
+ "houses": [
+  "More than half of Danvers homes are detached houses, 6,643 by the Census count, so a typical door job here means a front entry, a side or garage door into the kitchen, and a slider or French door to a deck. Another 2,759 homes sit in buildings of five or more units, where an owner's door choices may be limited by the association; get those rules in hand before ordering.",
+  "A door that leaks, binds or will not latch is usually telling you about its opening. The sill under it may have no pan flashing, so water past the sweep runs into the subfloor. The framing may have settled out of square. A new slab in an old frame carries the problem forward. The full fix is a pan under the threshold, framing brought true, and the unit fastened through to the studs.",
+  "Rain is steady here, about 48 inches a year by NOAA's normals, and an entry with no roof over it takes that head-on. The threshold is set to shed water rather than collect it, measured against the floor inside and the step outside. A storm door over an exposed entry shields the main door, and its closer is adjusted so it does not slam in a gust."
+ ],
+ "materialHeading": "Fiberglass, steel or a patio pair",
+ "material": [
+  "Fiberglass is the material for an exposed entry: it keeps its shape, takes knocks without denting, and has nothing in it to rust. Insulated steel suits an entry under a porch roof. Patio doors come as sliders, which save floor space, or French pairs, which open wider. Among the units our crew has set are Pella sliding doors and ProVia storm doors. At the estimate, ask how the sill will be flashed and what happens to the opening if a problem shows up in the framing."
+ ],
+ "permitHeading": "Permit for a door",
+ "permit": "Replacing a door in the same opening is generally an ordinary repair. Widening an opening or cutting a new one alters framing and needs a permit from Danvers Inspectional Services, which we file. A door job over $1,000 still gets a written contract with our HIC registration and a deposit no higher than one-third of the price.",
+ "nearbyHeading": "Door work in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "We photographed a door job in Norfolk, 37 miles southwest of Danvers: a new sliding patio door and a fiberglass entry door with sidelights, both insulated and cased."
+ },
+ "faqs": [
+  {
+   "q": "Is a slider or a French door better for my deck?",
+   "a": "A slider needs no swing room and suits a tight deck or kitchen. A French pair opens the full width but needs clear floor space for the doors to swing."
+  },
+  {
+   "q": "Should my new entry door have a storm door?",
+   "a": "On an exposed entry, a storm door shields the main door and threshold from driving rain. Under a covered porch it matters less."
+  },
+  {
+   "q": "Will I be without a door overnight?",
+   "a": "No. An opening is never left unsecured overnight; the new door is in, or the old one is back, before the crew leaves."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); NOAA RCC-ACIS, PRISM 1991-2020 normals; M.G.L. c. 142A; Town of Danvers Inspectional Services (danversma.gov, read 2026-12-23 via search summary); our project records."
+}

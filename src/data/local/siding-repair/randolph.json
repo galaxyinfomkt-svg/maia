@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "randolph",
+ "meta": "Siding repair in Randolph, MA: cold-cracked vinyl, storm damage, leaks traced to flashing, and matching panels on attached homes and townhouses.",
+ "answer": "Maia Construction repairs siding on Randolph homes: cracked and blown-off vinyl, loose corners, split boards and leaks behind the wall. The source of the water is found before anything is patched, panels are matched as closely as weathered siding allows, and storm damage is photographed for insurance. The written estimate is free.",
+ "housesHeading": "Cracks, leaks and attached walls",
+ "houses": [
+  "Randolph's town centre averages about 117 frost nights a year in the NOAA normals, between 95 and 132 depending on the winter, with about 24 days that never get above freezing and 2 nights at or below zero. Vinyl turns brittle in that cold. A panel that would flex in summer can crack in January when a ladder leans on it or ice slides off the roof, and the crack tends to run from a nail slot or lock.",
+  "A stain on an inside wall seldom lines up with the crack outside. Water that gets past the siding runs along the housewrap and the top of the nearest window, then shows up a few feet off. We start where the stain is and open the siding around it, check the window flashing and any roof-to-wall joint nearby, and repair the path the water took as well as the panel.",
+  "Matching is harder on shared walls. The Census counts 1,272 single-family attached homes in Randolph, townhouses and similar buildings where one owner's wall continues into the neighbor's. A repair there has to blend with siding the homeowner does not own, so we look for the same profile and color first and, where it is discontinued, borrow panels from a hidden spot on the same unit and use new stock out of sight."
+ ],
+ "materialHeading": "When repair stops making sense",
+ "material": [
+  "A repair is worth it when the damage is in one place and the surrounding siding is sound. If vinyl cracks when you press it with a thumb on a cold morning, or rot runs into the sheathing along a whole wall, patching will not hold for long. We tell you which applies, and on an attached unit we note what the shared walls look like so you can raise it with neighbors or an association before deciding."
+ ],
+ "permitHeading": "Repairs and the permit",
+ "permit": "Replacing a few damaged panels is ordinary repair. When a repair grows into a wall of new siding, it becomes permitted work, and Randolph's Inspectional Services makes that call; we file the application when one is needed. Opening painted trim on an older house to reach a leak can disturb lead paint, so ask how dust will be kept in.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you document storm damage for an insurance claim?",
+   "a": "Yes. We photograph each damaged area before and after the work and give you a written description to send with the claim."
+  },
+  {
+   "q": "A few panels blew off. Is the rest of the wall loose too?",
+   "a": "Possibly. Blow-offs usually trace to tight nailing or unlocked courses, so we check the neighboring courses before putting panels back."
+  },
+  {
+   "q": "Can you match siding that was installed by a builder decades ago?",
+   "a": "Sometimes exactly, often only closely. If the profile has been discontinued, panels moved from a hidden wall match the front far more closely than new stock."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 normals; US Census ACS 2020-24 (B25024); Town of Randolph Inspectional Services; our project records."
+}

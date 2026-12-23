@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "winchester",
+ "meta": "Siding repair in Winchester, MA: leaks traced to their source, cracked or loose panels replaced, colour matched from a hidden wall, photos for claims.",
+ "answer": "Maia Construction repairs siding on Winchester houses: cracked or blown-off panels, holes, loose corners and the leaks behind them. We trace each leak to its cause before patching, match faded colour by borrowing panels from a hidden wall, and tell you plainly when replacement is the better spend. The estimate is written and costs nothing.",
+ "housesHeading": "How cold breaks siding",
+ "houses": [
+  "In an average Winchester winter, about 27 days never climb above freezing, and on 2 nights the thermometer reaches zero or below, according to NOAA's averages for the town centre. Vinyl that has been in the sun for twenty or thirty years becomes brittle, and in that cold a hockey puck, a snow shovel or a falling branch can crack it like a plate. Wood that has absorbed water freezes and splits. Both kinds of damage tend to show up in late winter.",
+  "Wind adds the rest. The state code puts the town's design wind speed at 119 mph, and in a strong storm a panel that was nailed tight, or whose lock has worn, can unzip and peel off a whole course along a gable. When that happens we reset what can be saved and replace what cannot, and look at why the panel let go.",
+  "Leaks are the repair that matters most. A water stain on a ceiling or a soft spot in a wall is often traced to flashing a few feet away from the visible damage: a missing kick-out at a roof edge, a window head without a drip cap, or a gap where a deck ledger meets the wall. Patching the siding without fixing that source only hides the problem, so we open, look and fix the cause first."
+ ],
+ "materialHeading": "Matching old siding",
+ "material": [
+  "Faded siding never matches new stock straight from the box, and many older vinyl profiles are discontinued. The working method is to take sound panels from a hidden elevation, such as behind a shed or under a deck, use them on the visible repair, and put the new panels where they will not be noticed. Wood clapboard and cedar shingles are matched for profile and exposure, then painted or left to weather. For storm damage, we photograph the wall before and after, so your insurer has a clear record. Ask at the estimate where the replacement panels will come from and how the colour will be judged."
+ ],
+ "permitHeading": "When a repair needs a permit",
+ "permit": "Small, ordinary repairs are usually exempt from a building permit; replacing large sections of wall may not be. Winchester's Building Department, which files permits online through ViewPoint Cloud, decides which applies, and we file when one is required. Any repair priced above $1,000 must come with a written contract that shows our HIC registration.",
+ "nearbyHeading": "Our nearest photographed job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have no repair job in our photo gallery. The nearest photographed work is in Woburn, 2 miles northwest, a full exterior with new vinyl, windows and custom PVC trim; it shows how we install siding, not a repair."
+ },
+ "faqs": [
+  {
+   "q": "Can one damaged panel be replaced without removing the wall?",
+   "a": "Usually. A vinyl panel is unlocked from the course above with a zip tool, replaced and relocked. Wood is cut out and a new board or shingle is woven in."
+  },
+  {
+   "q": "Will my insurance pay for storm damage?",
+   "a": "That depends on your policy. We document the damage with photos and a written scope to support your claim."
+  },
+  {
+   "q": "When is repair not worth it?",
+   "a": "When rot runs through the sheathing over a large area, or the siding has gone brittle everywhere, patches keep failing and replacement is the better use of money. We tell you that plainly."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; 780 CMR 10th ed., Table 301.2(2); M.G.L. c. 142A; Town of Winchester Building Department (winchester.us, read 2026-12-23); our project records."
+}

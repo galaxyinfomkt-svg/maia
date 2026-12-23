@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "stoneham",
+ "meta": "Cedar shingle siding in Stoneham, MA: new walls and repairs, hand-coursed red or white cedar, corrosion-proof nails, a drying gap behind.",
+ "answer": "Maia Construction installs new cedar shingle walls in Stoneham and repairs old ones by weaving matching shingles into the existing courses. Each shingle gets two stainless or hot-dipped nails, and a rainscreen or breathable layer behind lets it dry after each storm. We put the estimate in writing at no charge.",
+ "housesHeading": "Cedar in a cold, wet climate",
+ "houses": [
+  "A cedar wall in Stoneham lives through about 117 freezing nights in an average year, between 97 in an easy winter and 135 in a long one, and roughly 49 inches of rain and melted snow, according to NOAA's averages for the town centre. Water is cedar's problem only when it cannot leave. A shingle wet on both faces dries; a shingle held wet against the sheathing swells, cups and finally splits when the water inside it freezes.",
+  "So the wall is built to drain and breathe. Behind the shingles goes a rainscreen mat or a breathable underlayment that holds a small air gap. The first course starts well above the soil so splash-back never reaches it, and shingles stop short of any roof, deck or step where water pools. Each course breaks its joints at least an inch and a half away from the joints below, and side gaps are left so the shingles can swell in wet weather without buckling.",
+  "On a repair, the job is weaving. Broken shingles are split out, the nails behind them are cut, and new shingles are slipped in to the same exposure, fastened under the course above. The patch stands out as fresh, pale wood at first and settles toward the colour of the wall within a season or two."
+ ],
+ "materialHeading": "Species, grade and fasteners",
+ "material": [
+  "Western red cedar holds its shape through wet and dry cycles and starts out a warm brown; eastern white cedar is lighter in colour and the classic shingle of the region. Grade matters: higher grades are clear and edge-grained, and lie flatter on the wall. Fasteners are stainless steel or hot-dipped galvanized, since ordinary nails rust and bleed dark streaks down the wall within a few seasons. Shingles can be left to weather to silver-grey or bought pre-stained on all sides. Ask at the estimate for the species, grade, fastener and what goes behind the shingles."
+ ],
+ "permitHeading": "Permits for shingle work",
+ "permit": "Re-shingling a house needs a building permit; swapping out a handful of shingles normally does not. Stoneham's Building Department makes the call and takes applications through the town's OpenGov portal, and we file whenever one is needed. A job above $1,000 is written up as a contract with our HIC registration on it.",
+ "nearbyHeading": "Cedar we photographed in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed shingle job is 3 miles north in Reading: western red cedar hand-coursed on a gambrel-roofed addition, with new white trim and corner boards around it."
+ },
+ "faqs": [
+  {
+   "q": "Should cedar shingles be painted?",
+   "a": "Paint traps moisture in cedar and peels. A penetrating stain or a natural finish lets the wood breathe and lasts better."
+  },
+  {
+   "q": "What causes the green growth on my north wall?",
+   "a": "Moss and algae grow where shingles stay damp and shaded. Cleaning helps, but trimming back plants and improving drying behind the shingles keeps it from returning."
+  },
+  {
+   "q": "Can cedar shingles go on a house that has clapboard now?",
+   "a": "Yes. The clapboard comes off, the wall is wrapped or fitted with a rainscreen, and the trim is adjusted for the shingle thickness."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; trade installation guidance; Town of Stoneham Building Department (stoneham-ma.gov, read 2026-12-23); our project records."
+}

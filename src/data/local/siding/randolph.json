@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "randolph",
+ "meta": "Vinyl siding in Randolph, MA for raised ranches, split-levels and 1960s Contemporaries: brick-to-vinyl transitions, insulated or standard panel.",
+ "answer": "Maia Construction hangs standard and insulated vinyl siding on Randolph homes, with a drainable housewrap behind it and flashing at every window and door. Much of the town was built in the 1950s and 1960s, and those split-levels and raised ranches have particular details we plan for. The written estimate is free.",
+ "housesHeading": "Raised ranches, split-levels and the joint at the brick",
+ "houses": [
+  "Randolph is a mid-century town. The Census puts its typical year built at 1966, and the state's historic inventory shows what that looks like on the street: its most recorded styles are Contemporary, with 253 entries, and Split-Level or Raised Ranch, with 162. Those houses share a layout that matters for vinyl. The upper story is framed and sided, while the lower level is often brick, block or a short band of masonry at the front.",
+  "The line where vinyl meets masonry is the detail that fails first. Water running down the panels has to be carried out over the top of the brick, not into the gap behind it. We install a flashing ledge along that transition, start the first course on a starter strip set above it, and leave the weep gap open so the wall can drain.",
+  "These houses also have long, plain walls, wide garage doors cut into the lower level, and low-pitched roofs that end against the wall at a side entry. A long run of vinyl moves more with temperature, so panels are nailed loose in the center of each slot and lapped with the correct allowance at every joint. Kick-out flashing goes in at every roof-to-wall corner."
+ ],
+ "materialHeading": "Insulated panel or standard on a 1960s wall",
+ "material": [
+  "Houses from the 1960s were built with some cavity insulation, though less than today's code requires, so an insulated vinyl panel with a foam backer still adds measurable warmth on these walls. The backer also stiffens the panel, which keeps a long, flat Contemporary elevation from looking wavy in low light. A heavier-gauge standard panel over a new housewrap is a sound option where budget matters more, and the trim, soffit and fascia are priced in either way."
+ ],
+ "permitHeading": "The permit at Randolph Town Hall",
+ "permit": "Re-siding is permitted work in Randolph. The Inspectional Services office, also called the Building Department, is on the second floor of Town Hall on South Main Street; its staff review the application, issue the permit and schedule inspections by appointment. We file as the contractor, and the contract lists our HIC registration, the start and finish dates and the payment schedule.",
+ "nearbyHeading": "A split-level we re-sided",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "The closest match in our gallery sits 18 miles northwest in Natick: a split-level stripped of its old siding and re-clad in grey vinyl above the original brick base, finished with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl go right down to the brick on my raised ranch?",
+   "a": "It goes down to a flashed ledge just above the masonry, so water sheds over the brick face. Vinyl tucked behind or tight against the brick traps water at the bottom course."
+  },
+  {
+   "q": "Will a darker vinyl color warp on a south wall?",
+   "a": "Dark panels absorb more heat and move more, so we check the product sheet for that color on a sunny wall and keep every nail loose in its slot."
+  },
+  {
+   "q": "Does new vinyl come with new soffit and fascia?",
+   "a": "We price the trim, soffit and fascia with the siding, because covering old wood trim and leaving it to rot behind new panels undermines the job."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; Town of Randolph Inspectional Services; M.G.L. c. 142A; our project records."
+}

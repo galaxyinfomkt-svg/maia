@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "wakefield",
+ "meta": "Exterior trim in Wakefield, MA: fascia and soffit after ice dams, stacked porch trim on two-families, corner boards and casings in PVC or wood.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Wakefield homes: fascia, soffit, rake boards, corner boards, window casings and porch trim. Cellular PVC goes where water sits, and wood stays where the house calls for it.",
+ "housesHeading": "Snow, porches and period trim",
+ "houses": [
+  "The state code sets Wakefield's ground snow load at 50 psf, and a roof carrying that much snow makes ice dams at the eaves. An ice dam forces meltwater up under the roof edge and behind the fascia. The first damage tends to hide behind the gutter: a fascia board gone soft, a soffit panel that sags between rafters, paint lifting in a line along the eave.",
+  "The housing mix adds porches. The Census counts 1,654 homes in two-unit buildings and 811 in buildings of three or four units, and older frame houses of that kind can carry stacked front porches, each with its own columns, rails, skirt boards and beadboard ceiling. Porch trim takes rain on every face, and the foot of a column and the end of a rail are where decay starts.",
+  "On the earlier houses, trim is part of the style: wide corner boards, a frieze under the eave, pedimented window heads. That trim is copied in matching profiles rather than replaced with a flat board, and paintable PVC takes the same finish as the wood beside it, so the swap does not show from the sidewalk."
+ ],
+ "materialHeading": "PVC where water sits, wood where it shows",
+ "material": [
+  "Cellular PVC goes where water stays: fascia behind a gutter, the bottom foot of a corner board, window sills and porch skirts. Sills are pitched to throw water clear of the wall. Soffit is replaced with vented panels sized to the attic's intake, which helps keep the roof deck cold. Wood stays where a molded profile or a historic paint finish matters more than upkeep."
+ ],
+ "permitHeading": "Trim work and the building office",
+ "permit": "Like-for-like trim work on a Wakefield house is generally treated as ordinary repair; a porch rebuild, or trim done with new siding, goes on a permit filed with Inspectional Services & Zoning, and we file it. Old aluminum wrap over fascia or casings is removed so the wood underneath can be seen, and rot is photographed before anything is covered.",
+ "nearbyHeading": "A curved PVC casing in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Five miles southwest in Woburn, a Palladian window needed an arched casing no supplier stocks. We traced the curve, built the piece from PVC on site and set it in place before the vinyl siding went up around it."
+ },
+ "faqs": [
+  {
+   "q": "Why does my fascia rot behind the gutter?",
+   "a": "Water from ice dams and overflowing gutters soaks the back of the board, where paint cannot protect it. Replacing it in PVC with a drip edge above stops the cycle."
+  },
+  {
+   "q": "Can you match the brackets on my porch?",
+   "a": "Yes. A damaged bracket serves as the pattern, and a new one is cut in PVC or wood to the same outline."
+  },
+  {
+   "q": "Do vented soffits stop ice dams?",
+   "a": "They help by moving air under the roof deck, but attic insulation and air sealing matter as much. Vent area is sized to the attic, not added at random."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); US Census ACS 2020-24 (B25024); Town of Wakefield Inspectional Services & Zoning (read 2026-12-23 via search summary); our project records."
+}

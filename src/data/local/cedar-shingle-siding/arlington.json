@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "arlington",
+ "meta": "Cedar shingle siding in Arlington, MA for Queen Anne and Craftsman walls: hand-coursed, stainless nails, a drying gap, and repairs woven into old courses.",
+ "answer": "Maia Construction installs and repairs cedar shingle walls on Arlington houses, hand-coursing red or white cedar with stainless nails over a breathable underlayment. Damaged shingles can be woven into an existing wall, and the estimate is written and free.",
+ "housesHeading": "Shingle styles and a wet, freezing winter",
+ "houses": [
+  "Shingled walls belong to the late-Victorian and early-twentieth-century houses Arlington has in numbers. The state inventory records 128 Queen Anne and 100 Craftsman buildings in town. Queen Anne houses often mix shingles with clapboard, with patterned courses in the gables; Craftsman houses frequently carry shingles down the whole wall. Those patterns are part of the house, and a repair has to keep the course lines and any fancy-cut rows where they were.",
+  "Cedar lasts when its back can dry. NOAA averages give Arlington about 48 inches of precipitation a year and around 120 frost nights, ranging from 97 to 138 depending on the winter. A shingle that stays wet against tar paper or foam freezes, swells and cups, then splits along the grain. A rainscreen mat or a breathable underlayment behind new shingles gives the wood a path to dry between storms, and the first course is held well clear of the ground and any roof below.",
+  "The nails matter as much as the wood. Each shingle takes two stainless or hot-dipped nails, set high enough to be covered by the course above. Plain steel rusts and leaves a black streak running down from every nail, which is often how a cheap job gives itself away within a couple of winters. Joints are offset by at least an inch and a half from those in the course below, so water never finds a straight channel through the wall."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Western red cedar is the stable, decay-resistant choice and weathers from honey to a silver grey. White cedar is the traditional New England shingle and greys more evenly. Pre-finished shingles arrive primed or stained on all sides, which slows weathering and suits a house that will be painted or stained a set color. On a repair, new cedar starts lighter than the weathered wall around it and blends over a season or two."
+ ],
+ "permitHeading": "Permit and district review",
+ "permit": "A whole cedar wall in Arlington is filed for a building permit on the town's online portal, through Inspectional Services at 51 Grove Street, and we make the application. In one of the town's seven local historic districts, switching a shingled wall to another material where the street can see it can require a certificate from the district commission first; like-for-like cedar repair is the simpler path there.",
+ "nearbyHeading": "Hand-coursed cedar in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Eight miles north in Reading, we hand-coursed western red cedar shingles on a gambrel-roofed addition and finished it with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace only the split shingles on our wall?",
+   "a": "Yes. Broken shingles are cut out and new ones woven into the existing courses, with the nails hidden under the row above. Expect the new ones to look lighter for a season or two."
+  },
+  {
+   "q": "Should we stain the shingles or let them weather?",
+   "a": "Either works. Left natural, cedar turns silver grey; a stain or pre-finish holds a color and slows the change. Paint over old shingles has to be kept up."
+  },
+  {
+   "q": "Our shingles have black streaks under every nail. What does that mean?",
+   "a": "The nails are plain steel and rusting. The streaks will continue, and the nail holding power drops as the rust eats the shank."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS, PRISM 1991-2020; M.G.L. c. 40C; our project records."
+}

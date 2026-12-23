@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "medford",
+ "meta": "Siding replacement in Medford, MA: tearing off two or three old layers, asbestos-cement on 1940s houses, and repairing the sheathing beneath. HIC #204634.",
+ "answer": "Maia Construction replaces siding on Medford homes by stripping every old layer to the sheathing, repairing what is underneath at an agreed rate, and re-cladding over new wrap and flashing. The typical Medford home was built in 1942, so the tear-off often finds more than one layer. Estimates are free and written.",
+ "housesHeading": "What comes off a 1942 wall",
+ "houses": [
+  "Census figures give Medford a typical year built of 1942, with 49% of its homes built before 1940 and 64% before 1960. A house that old has seldom kept its first skin. The original was wood clapboard or shingle; later owners added aluminium, vinyl or another layer of shingle over it, each nailed through the one beneath. The wall we open can be three materials deep, with furring strips or old felt sandwiched between them.",
+  "The 1940s and 1950s add another 15% of the housing stock (6% and 9%), the era of asbestos-cement shingles: hard, brittle, faintly textured, and frequently found under later vinyl or aluminium. Removal and disposal of asbestos-cement are regulated by MassDEP under 310 CMR 7.15, so when the material or a test points to it, the plan for that layer is settled in writing before the tear-off begins.",
+  "Once the wall is bare, the sheathing tells the story. Boards beside windows that were never flashed, sills and band joists at the base of the wall, and corners under old gutters are where soft wood usually turns up. Each repair is photographed and priced at the rate set in the contract, so nothing found behind the siding becomes an open-ended bill. Then new drainable housewrap goes on, every opening is flashed, and the new cladding goes up."
+ ],
+ "materialHeading": "Why we strip rather than cover over",
+ "material": [
+  "Covering old siding saves the tear-off on paper. On a Medford wall that already carries two layers, it means nailing through three skins into framing nobody has seen in decades, sealing in any rot, and thickening the wall until window and door trim no longer sits right. We recommend covering over only rarely. The new material is a separate decision, vinyl, fiber cement, cedar or a clapboard profile, and the estimate prices the tear-off and the new cladding as separate lines."
+ ],
+ "permitHeading": "Contract and permit for a full re-side",
+ "permit": "A whole-house re-side is permit work in Medford. We file it online with the Building Department and keep the permit posted while the job is open. For any home improvement over $1,000, Chapter 142A requires a written contract with start and completion dates, a payment schedule, our HIC registration and a deposit no larger than one-third of the price, or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our nearest photographed tear-off is 16 miles southwest in Natick: a split-level stripped of its old siding and re-clad in grey vinyl above the original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "How do I tell if my siding is at the end of its life?",
+   "a": "Vinyl that cracks when pressed on a cold day, aluminium that is dented and chalky, painted wood that will not hold paint, or layers that bulge away from the wall. Any of those usually means replacement rather than repair."
+  },
+  {
+   "q": "Could there be asbestos under my vinyl?",
+   "a": "On a Medford house from the 1940s or 1950s, it is possible. If it is there, it is identified before tear-off and handled under MassDEP rules."
+  },
+  {
+   "q": "Can we stay in the house during the work?",
+   "a": "Yes. Everything happens outside. Plantings and walks are protected under tarps, debris goes straight into a container, and nails are picked up with a magnetic sweeper at the end of each day."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; M.G.L. c. 142A; City of Medford Building Department (search summary 2026-12-23); our project records.",
+ "derived": {
+  "15": "6+9"
+ }
+}

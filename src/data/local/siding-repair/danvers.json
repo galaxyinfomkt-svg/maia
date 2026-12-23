@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "danvers",
+ "meta": "Siding repair in Danvers, MA: loose or holed panels, wind damage and wall leaks traced to the source, with colour matched from hidden walls.",
+ "answer": "Maia Construction repairs siding in Danvers: storm-torn or loose panels, cracked or holed boards, and leaks that show inside. We trace water to the flashing that let it in, match faded panels by swapping from a hidden wall, and document damage for an insurance claim. Written estimates cost nothing.",
+ "housesHeading": "Patching a wall that has faded",
+ "houses": [
+  "The Census counts 800 two-family buildings and 488 three- or four-family buildings in Danvers, 18% of its homes in all. In a two- or three-family, repairs often fall to one unit or one owner at a time, so the patch has to sit beside old siding that is staying. Faded siding never matches new stock, even in the same colour. The fix is to take panels from a wall nobody looks at, use them on the damaged face, and put the new panels where they will not be seen.",
+  "Water inside is the most misleading symptom. A ceiling stain or a soft spot in a floor can trace back to a window head without a drip cap, a missing kick-out flashing where a roof edge meets a wall, or a hose bib with no seal. We open the wall where the water enters, which may be several feet from the stain, and correct the flashing before anything is closed.",
+  "On vinyl, a panel that blew loose is unlocked with a zip tool and re-hung; a cracked one is swapped. Older vinyl often comes in a profile that is no longer made, and then the repair ends at a corner or a trim line where a change reads as deliberate. When damage spreads over most of a wall, we say plainly that replacement is the better use of the money."
+ ],
+ "materialHeading": "Matching the wall's own material",
+ "material": [
+  "Each repair uses what the wall is made of: vinyl of the same profile and reveal, fiber-cement board spliced over a flashed joint, wood clapboard primed on every face, or cedar shingles woven into the courses. Fasteners match too, stainless or hot-dipped for cedar and the panel maker's nail for vinyl. Photos of the damage, the cause and the finished repair go to you for the insurance file."
+ ],
+ "permitHeading": "Do repairs need a permit",
+ "permit": "Small repairs in kind, a few panels or boards, are generally ordinary repairs exempt from a permit, and Danvers Inspectional Services has the final word on what qualifies. If the repair grows into re-siding an elevation, we apply for the permit. Even a small job gets a written price; one over $1,000 gets the full contract the state requires.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you fix only the panels the tree branch hit?",
+   "a": "Yes, if the profile is still made or panels can be borrowed from a hidden wall. The work is planned so new and old do not sit side by side on the front."
+  },
+  {
+   "q": "Will insurance pay for my siding damage?",
+   "a": "That depends on your policy. We document the damage and its cause in photos and give a written repair price for the adjuster."
+  },
+  {
+   "q": "Water gets in only during big storms. Where should I look?",
+   "a": "Around the windows on the wall that faces the storm, at any roof-to-wall joint, and at vents and light fixtures. Wind-driven rain finds gaps that ordinary rain misses."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR; M.G.L. c. 142A; Town of Danvers Inspectional Services (danversma.gov, read 2026-12-23 via search summary)."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "medford",
+ "meta": "Fiber-cement siding in Medford, MA: HardiePlank clearances, joint flashing and flat walls on older houses in a low-lying city. Free written estimate.",
+ "answer": "Maia Construction installs fiber-cement lap siding such as HardiePlank on Medford homes, with the clearances, joint flashing and sealed cut edges the board needs. It is heavier than vinyl, does not rot or burn, and reads like painted wood on an older Medford facade. Estimates are free and in writing.",
+ "housesHeading": "A low-lying city and a board that hates standing water",
+ "houses": [
+  "Medford's town centre sits only 13 feet above sea level, and the area averages 48 inches of precipitation a year in the NOAA 1991-2020 normals. Fiber cement itself does not rot, but a cut end that touches soil, paving or roof shingles wicks water and the finish fails there first. The bottom course is held clear of grade, walks and driveways, and the boards stop short of the roof surface wherever a dormer or porch roof meets the wall, with the gap the manufacturer specifies. Where soil or mulch has crept up against a foundation over the years, it is pulled back before the first course goes on.",
+  "The board is stiff, and stiffness exposes the wall behind it. In low morning or evening sun, a wall that bows between studs or a corner that has settled shows up as wavering shadow lines under every course. Older framing is seldom dead flat, so before anything is hung we run a straightedge and string line across each wall and shim or plane the high and low spots.",
+  "Joints get their own detail. Every butt joint is gapped as specified, with a flashing strip behind it so water reaching the seam is turned back out. Fasteners are blind-nailed where the profile allows, hidden under the course above. Cutting is done outdoors with a saw that captures the dust, because the board contains silica, and where houses stand close together the cutting station is set where dust cannot drift toward a neighbour's open window."
+ ],
+ "materialHeading": "Factory-finished or primed board",
+ "material": [
+  "The Census puts the median Medford home value at $755,500, and fiber cement is often chosen on houses where the owner wants the look of painted lap siding without regular scraping. Factory-finished ColorPlus board arrives with its paint already cured and is touched up only at cuts. Primed board is painted on site, which opens every colour but adds a painting step now and a repaint later. HardiePlank is the product on our photographed Marlborough job. The manufacturer's warranty depends on installation to its instructions, so clearances, nailing and joint flashing follow the written specification exactly."
+ ],
+ "permitHeading": "Permit and district review",
+ "permit": "Fiber cement going onto a Medford house is siding work, and we apply for the building permit online with the city's Building Department. If the property lies inside a local historic district, swapping wood clapboard for a cement board visible from the street is the kind of change that can need the district commission's certificate before work begins, so we check the address first.",
+ "nearbyHeading": "Fiber cement in our gallery",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber-cement job is in Marlborough, 23 miles west: HardiePlank on a new carriage house. It is new framing rather than an old wall, so it shows the board, the trim details and the finished joints, not the wall straightening an older Medford house can need."
+ },
+ "faqs": [
+  {
+   "q": "Why pick fiber cement over vinyl for my house?",
+   "a": "It weighs more and takes longer to install, but it does not move with temperature, does not burn, and holds a painted finish well. On a house where the look of painted lap boards matters, owners often decide the extra weight is worth carrying."
+  },
+  {
+   "q": "Can it be installed over my old wood clapboard?",
+   "a": "We advise against it. The board needs a flat, sound wall with proper housewrap behind it, and old clapboard provides neither. Stripping the wall also shows what shape the sheathing is in."
+  },
+  {
+   "q": "What about the dust when you cut it?",
+   "a": "Cuts are made outside with dust collection, away from doors and windows, and the offcuts are cleared at the end of each day."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (median home value); NOAA RCC-ACIS PRISM 1991-2020; MACRIS via MassGIS (local historic districts); M.G.L. c. 40C; our project records."
+}

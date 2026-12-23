@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "burlington",
+ "meta": "Cedar shingle siding in Burlington, MA: hand-coursed walls, stainless nails, a drying gap behind, and single shingles woven into an existing wall.",
+ "answer": "In Burlington, Maia Construction lays new cedar shingle walls and mends old ones, setting every course by hand with a pair of corrosion-resistant nails per shingle over a backing that lets the wood breathe. We can lay a full wall or weave single shingles into one you already have, and the price comes in writing at no charge.",
+ "housesHeading": "Rain, drying and a shingle wall",
+ "houses": [
+  "Burlington averages about 48 inches of precipitation a year in the NOAA normals, rain and melted snow together, and the life of a cedar wall depends on how quickly it dries out after each soaking. Shingles fastened hard against plain felt or bare sheathing stay wet on their hidden face; they curl, crack and turn green along the north elevation. We put a drainage mat or a vapor-open underlayment behind them, which keeps a thin gap where air moves and the back of each shingle can dry along with the front.",
+  "The town sits roughly 15 miles inland at about 217 feet, out of the salt spray that eats fasteners on the shore. Plain steel nails still fail in cedar, because the wood itself corrodes them and leaves black streaks running down from each nail head. We fasten with stainless or hot-dip galvanized nails, a pair to each shingle, driven high enough that the following course covers the heads, which prevents both the staining and nails pulling through.",
+  "Coursing is where hand work shows. Every joint stays an inch and a half or more away from the joint beneath it so water cannot track straight through two courses, the exposure is held even across the wall, and the first course stays clear of the ground and of any roof the wall meets. On a gambrel or a cape with dormers, the shingles are fitted around dormer cheeks and valleys with flashing tucked behind them, never caulked over."
+ ],
+ "materialHeading": "Red or white cedar, natural or finished",
+ "material": [
+  "We work in western red cedar and eastern white cedar. Both can be hung bare, or bought factory-coated with stain or primer on every face, which slows the color change and protects the backs. New shingles start a pale honey shade and take a season or two to drift toward the silver of a weathered wall, so a woven repair looks patchy at first and evens out with time. At the estimate, ask what grade of shingle is quoted, whether it is natural or pre-finished, and exactly which underlayment will let the wall breathe."
+ ],
+ "permitHeading": "What Burlington requires",
+ "permit": "Weaving a handful of shingles into a sound wall is the kind of small ordinary repair that can be exempt from a permit. Re-shingling a whole elevation should be expected to need one. Burlington's Building Department at the Town Hall Annex decides, takes applications online, and we file when a permit is required. For any job over $1,000 you get a written contract with dates, a payment schedule and our HIC registration.",
+ "nearbyHeading": "Cedar shingles five miles east",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed shingle work is in Reading, five miles east of Burlington: western red cedar laid course by course on an addition with a gambrel roof, finished with white trim and new corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can you match shingles that have weathered gray?",
+   "a": "We match the size, the exposure and the species; the color takes time. New cedar starts lighter and moves toward the silver of the old wall over a season or two."
+  },
+  {
+   "q": "Why are there black streaks below my nails?",
+   "a": "Those are rust stains from plain steel nails reacting with the cedar. Replacing the stained shingles with stainless fasteners stops it on the new work."
+  },
+  {
+   "q": "Is moss on the north wall a problem?",
+   "a": "It holds water against the shingles and shortens their life. The cause is often a wall that cannot dry from behind, or shrubs and a dripping gutter keeping it wet."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020 normals; Town of Burlington Building Department (burlington.org/606/Building, read 2026-12-23 via search summary); M.G.L. c. 142A; our project records."
+}

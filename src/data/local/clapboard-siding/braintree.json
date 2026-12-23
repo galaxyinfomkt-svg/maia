@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "braintree",
+ "meta": "Clapboard siding in Braintree, MA: exposure matched on Federal, Greek Revival and Colonial Revival houses; wood, fiber cement or vinyl lap; district rules.",
+ "answer": "Maia Construction installs and repairs clapboard on Braintree houses in primed wood, fiber-cement lap or vinyl clapboard. Exposure is matched to the existing wall, courses are laid out to meet window heads evenly, and corner boards and casings are repaired before any siding goes up. The estimate is free and in writing.",
+ "housesHeading": "A town with 744 inventoried buildings",
+ "houses": [
+  "Braintree has 744 buildings in the state's historic inventory, 26 of them dated before 1800 and the oldest to 1663. The most recorded style is Colonial Revival, with 162 entries, and further down the list sit 47 Federal and 42 Greek Revival buildings. All three are clapboard styles at heart: narrow, evenly spaced lap boards framed by corner boards, a water table at the base and flat or moulded casings around the windows.",
+  "On houses like these the profile is the architecture. Exposure, the visible height of each board, was often narrow on early houses and sometimes widens toward the top of the wall. Where part of a wall is redone, new boards follow the old exposure exactly, and courses are planned so a full board meets each window head instead of a thin sliver. Wood clapboard is back-primed before it goes up so moisture from behind cannot cup it.",
+  "Trim comes first. A rotted corner board or a soft water table cannot be buried under new siding, and covering it in aluminium only hides the decay while it spreads. Those pieces are repaired or replaced in kind, and the clapboard is then fitted to them."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Clapboard is a shape, not a material. Primed pine or cedar is the choice when the house calls for the real thing; smooth fiber-cement lap gives a painted look without rot; vinyl clapboard needs no paint but reads differently up close, particularly at corners and window trim. On a Federal or Greek Revival front, the trim details usually settle the question, so ask at the estimate how corner boards and casings will be finished with each option."
+ ],
+ "permitHeading": "District commission, then the building permit",
+ "permit": "The Braintree Town Center Historic District is a local district under Chapter 40C, so an exterior change there that can be seen from a public way can need a certificate from the district commission before work starts. The Blue Hills Reservation Parkways listing on the National Register does not by itself limit what an owner does with a private house. Once any certificate is in hand, we file the building permit through the town's online system.",
+ "nearbyHeading": "Clapboard profile on a job nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Clapboard-profile vinyl is part of a full exterior we photographed in Woburn, 19 miles northwest of Braintree, along with curved PVC trim cut on site to follow a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Can you match my old clapboard exposure?",
+   "a": "Yes. The existing exposure is measured on several walls, since it can vary, and new boards are set to match on any wall that keeps some original siding."
+  },
+  {
+   "q": "Is wood clapboard still a sensible choice?",
+   "a": "It is on a house whose trim and style call for it, provided the boards are back-primed and painted on schedule. Fiber cement is the lower-upkeep alternative with a similar painted look."
+  },
+  {
+   "q": "Do I need approval to change siding near the town centre?",
+   "a": "Inside the local historic district, a visible change can need a certificate first. We check the address and, where it applies, the commission's decision comes before the permit."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; Town of Braintree Building Division (braintreema.gov, read 2026-12-23 via search summary); our project records."
+}

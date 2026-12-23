@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "cambridge",
+ "meta": "Siding replacement in Cambridge, MA: every layer stripped to the sheathing, rot repaired at an agreed rate, then new wrap, flashing and cladding.",
+ "answer": "Maia Construction replaces siding on Cambridge homes by removing every layer down to the sheathing, repairing what is found behind it at a rate agreed in writing, and re-cladding over new drainable wrap and flashing. The estimate is written and free.",
+ "housesHeading": "What comes off a Cambridge wall",
+ "houses": [
+  "By the Census count, 54% of Cambridge homes were built before 1960 and 68% before 1980. A wall that old has often been re-sided at least once, and the later layer was commonly nailed straight over the earlier one: vinyl or aluminum over mineral shingles, those over the first clapboard. A tear-off can go through two or three skins before the sheathing appears.",
+  "The middle layer needs care. Asbestos-cement shingles, hard and brittle with a pressed grain, turn up under later siding on mid-century work, and their removal and disposal are regulated by MassDEP under 310 CMR 7.15. When they are found, the job pauses at that layer until it is handled under those rules. Old paint is the second question: ask in writing how painted surfaces will be handled, since federal EPA rules apply when lead paint is disturbed on pre-1978 housing.",
+  "Behind the layers we inspect sheathing, window sills and the band joist above the foundation. On a balloon-framed house from the 1800s the wall may be rough boards with gaps between them, and rot collects under windows and at corners where gutters spill. Each bad section is photographed, shown to the owner and repaired at the contract rate before any wrap goes on."
+ ],
+ "materialHeading": "Choosing the new cladding",
+ "material": [
+  "With the wall open, the choice of cladding is free. Vinyl keeps upkeep low on a rental two- or three-family; fiber cement or wood suits a house where the original look matters or a district commission will review it. Whatever goes back starts from a clean wall: drainable housewrap taped at the seams, flashing at every window and door, kick-out flashing where a roof meets the wall. Siding over the old layers instead skips the tear-off, but it buries the rot and the flashing faults and makes the next replacement harder, so we rarely recommend it."
+ ],
+ "permitHeading": "The replacement permit",
+ "permit": "A full re-siding in Cambridge needs a building permit, filed online with the Inspectional Services Department, which publishes a dedicated application for siding; we prepare and submit it. Asbestos-cement, if found, is handled under MassDEP rules, a separate track from the building permit.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "In Framingham, 17 miles west, we stripped a Cape-style house and re-sided it in navy-blue vinyl. The photos show the finished elevations of a wall that was taken back to bare sheathing first."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "It can, and it saves the tear-off, but nobody sees the sheathing, the sills or the flashing. On a house this age we rarely recommend it."
+  },
+  {
+   "q": "How can I tell if my old shingles contain asbestos?",
+   "a": "Hard, flat mineral shingles on a mid-century wall are suspect, but only a lab test of a sample confirms it. Do not break, drill or sand them in the meantime."
+  },
+  {
+   "q": "What if the rot is worse than expected?",
+   "a": "The repair rate is written into the contract before work begins. We photograph what we find, show it to you, and repair only what you approve."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034, B25035, B25003); 310 CMR 7.15; EPA RRP Rule, 40 CFR 745; cambridgema.gov Inspectional Services (checked 2026-12-23); our project records."
+}

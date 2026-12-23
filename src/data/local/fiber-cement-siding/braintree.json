@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "braintree",
+ "meta": "Fiber-cement siding in Braintree, MA: HardiePlank clearances for a 35 psf snow load and 51 inches of yearly rain and snow, joint flashing, wall checks.",
+ "answer": "Maia Construction installs fiber-cement lap siding, including James Hardie HardiePlank, on Braintree houses. Boards are cut with dust control, held clear of roofs and grade, flashed behind every butt joint and sealed at each cut edge, and the written estimate costs nothing.",
+ "housesHeading": "Snowbanks, rain and where a cement board fails",
+ "houses": [
+  "The code gives Braintree a ground snow load of 35 psf (pounds on each square foot of ground), and that snow does not stay put. It slides off into banks along the foundation, drifts against low walls and sits on porch and addition roofs where they meet the house. Fiber cement is cement, sand and wood fibre; it will not rot, but a buried bottom edge soaks up slush and its paint lets go. So the lowest course is held well above finished grade, and every board that lands on a roof surface stops short of the shingles, with a kick-out at the eave.",
+  "Water arrives from above too: NOAA's 1991-2020 normals put the town at about 51 inches of precipitation a year. Each butt joint between two boards gets a flashing strip behind it, and each factory or field cut is sealed before it goes up, because a raw edge is where coating fails first. Blind nailing, wherever the profile permits, keeps the fastener heads under the course above and out of the weather.",
+  "This board is heavy and rigid. A long plank will not bend to follow a sagging wall as vinyl does, and in low winter sun every dip in the sheathing casts a shadow line. Before ordering, each elevation is checked for plane with a straightedge and string, and bowed studs or soft spots are corrected first. On a mid-century wall that has settled, that check sets how much prep the job needs."
+ ],
+ "materialHeading": "Factory colour or primed board",
+ "material": [
+  "HardiePlank comes either factory-finished in ColorPlus or primed for field paint. The factory coat is baked on under controlled conditions and arrives ready, with touch-up kits for cut ends; primed plank lets you pick any paint colour and is painted once it is on the wall. Smooth and woodgrain faces, in several exposures, let the board follow the look of the street. The manufacturer's coverage depends on installing to its published specification, so ask at the estimate how clearances, joint flashing and nailing will be handled and whether the crew works to the current Hardie instructions."
+ ],
+ "permitHeading": "Paperwork and dust",
+ "permit": "A change of cladding like this goes through Braintree's online permitting system, and we submit it under our HIC registration. Cutting fiber cement makes silica dust, so cuts happen outdoors with a dust-collecting saw or shears, away from open windows and the neighbours' yards.",
+ "nearbyHeading": "Fiber cement in our gallery",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "HardiePlank is what we installed on a new carriage house in Marlborough, 29 miles west of Braintree. Its photographs show the lap lines, corner trim and cut ends on a finished fiber-cement wall."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement worth the extra weight on an older house?",
+   "a": "The weight rarely troubles a sound wall framed with ordinary studs. Flatness matters more, since a heavy plank shows every wave in the sheathing beneath it."
+  },
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Factory-finished plank holds its colour for years but will eventually want a repaint; primed plank is painted right after it goes up. Caulked joints get checked at each repaint."
+  },
+  {
+   "q": "Can the boards run right down to my patio?",
+   "a": "No. The siding stops above hard surfaces and soil so it can drain and dry, and that gap is finished with trim or left as a clean reveal."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); NOAA RCC-ACIS normals 1991-2020; James Hardie installation literature; Town of Braintree Building Division (braintreema.gov, read 2026-12-23 via search summary); our project records."
+}

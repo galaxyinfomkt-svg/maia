@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "quincy",
+ "meta": "Doors in Quincy, MA: front, back-porch, patio and storm doors for attached homes and two-families, set on sill pans with thresholds that keep rain out.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Quincy homes, attached houses and multi-family buildings. Every threshold is bedded on a pan, every frame is screwed through to the studs at the hinges, and the house is locked up each night. Our quote is free and in writing.",
+ "housesHeading": "Entries that see heavy use",
+ "houses": [
+  "In a city where the Census counts 2,415 attached single-family homes and 26% of homes are in two- to four-family buildings, one house can have several doors in daily use: a front entry, a hall door to the stairs, a back porch door on each floor. Doors that serve more than one household get slammed, propped and leaned on. A unit fastened only through its jambs works loose; long screws through the hinges into the framing hold it plumb.",
+  "When a door drags or leaks, the slab is seldom the real culprit. The causes sit in the opening: framing settled out of square, a sill never flashed, a threshold set so low that rain runs underneath. With the old unit out, the opening is checked for level and plumb, soft subfloor at the sill is replaced, and a pan goes down so water that gets past the threshold drains outward.",
+  "Entries that face the prevailing storms take wind-driven rain head on. A drip cap over the head casing, weatherstripping that seals all round, and a sweep that meets the threshold evenly keep that water outside."
+ ],
+ "materialHeading": "Door types for Quincy homes",
+ "material": [
+  "Fiberglass is the practical choice for an exposed entry: it keeps its shape through damp summers and cold winters, does not dent or rust, and takes a painted or woodgrain finish. Insulated steel is solid and secure where a porch roof shelters it. Patio openings take sliders where floor space is tight, or French doors where a wide, swinging opening suits the room. Storm doors add protection to an older entry, and we have installed ProVia storm doors. Compare quotes on threshold height, the sill pan and the exterior casing."
+ ],
+ "permitHeading": "Permits for doors",
+ "permit": "Changing the size of an opening, or adding one, alters the framing and needs a permit from Quincy's Inspectional Services Department, filed online. For a replacement in the same opening, we confirm with the department whether a permit applies. In a shared building, work on a common entry is scheduled with the other occupants so the door is never left open.",
+ "nearbyHeading": "The door job in our gallery",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The door work in our gallery is in Norfolk, 19 miles southwest: a sliding patio door replaced and a fiberglass entry door with sidelights installed, both insulated and cased."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace a back door on the second floor?",
+   "a": "Yes. Upper-level doors onto porches are set on a sill pan like any other, and the porch floor at the threshold is checked for rot and pitch first."
+  },
+  {
+   "q": "Fiberglass or steel for a door that faces the street?",
+   "a": "If the entry takes sun and rain, fiberglass. If a porch roof covers it, insulated steel is a solid choice."
+  },
+  {
+   "q": "Is a storm door worth adding over a new entry door?",
+   "a": "On an exposed entry it adds a buffer against wind and rain. Behind a deep porch it matters less; check the entry door maker's guidance on storm doors over dark finishes."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); City of Quincy Inspectional Services Department (quincyma.gov, read 2026-12-23 via search summary); our project records."
+}

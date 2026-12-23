@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "woburn",
+ "meta": "Vinyl siding in Woburn, MA, where we re-clad a ranch in vinyl with new windows and PVC trim. Panels hung free over taped housewrap, wind-rated.",
+ "answer": "Maia Construction hangs insulated and standard vinyl siding on Woburn houses, and one of our photographed jobs is a Woburn ranch we re-clad in vinyl. Panels go over a drainable housewrap with taped seams and flashed openings, nailed so they can still slide as they warm and cool. The estimate is free and in writing.",
+ "housesHeading": "Vinyl on a city of postwar houses",
+ "houses": [
+  "Woburn's typical home was built in 1968, according to the Census, and 19% of its housing went up in the 1950s alone. Ranches, capes and early colonials from those years were framed with little or no wall insulation and sheathed in boards or fiberboard. Plenty of them now wear tired aluminum or a first-generation vinyl that has faded and stiffened, which is the kind of wall a new vinyl job often starts from.",
+  "Vinyl grows and shrinks with temperature, so each panel is hung rather than pinned. Nails go in the center of the slots and stop short of the face, leaving the panel free to travel; driven tight, it ripples in August and splits in February. Ends get room to move inside the trim channels, and where the house allows, laps are arranged to face away from the street so the seams are less visible.",
+  "Woburn lies about 12 miles from the coast, and the state code gives the city a design wind speed of 118 mph. A tall gable on a cape or a two-family takes that pressure head on. We compare the panel's published wind rating with the code value and space fasteners to the manufacturer's schedule for that rating, with extra attention at corners and gable ends where suction peaks."
+ ],
+ "materialHeading": "Profiles, color and the insulated panel",
+ "material": [
+  "Vinyl comes in several faces: traditional lap, Dutch lap with a cove along the top of each course, beaded, and vertical board-and-batten that suits a gable. On a tall two-family, a second profile in the gable or around the porch breaks up the wall. An insulated panel, with a foam layer fixed to its back, makes the most sense over an uninsulated 1950s wall and also resists dents; over a wall that is already insulated it adds less. Deep colors soak up sun and expand more, so ask whether your chosen color is rated by the manufacturer for heat, and whether the starter strip, J-channel and utility trim come from the same line as the panel."
+ ],
+ "permitHeading": "The city permit",
+ "permit": "Woburn handles building permits through its Inspectional Services department at City Hall, 10 Common Street, and applications are filed digitally on the city's CitizenServe Online Permitting Portal. We submit ours as the contractor. Before work, you sign a written contract with start and completion dates, a payment schedule and our HIC registration, #204634; state law caps the deposit at one-third of the price or the cost of special-order materials.",
+ "nearbyHeading": "Our Woburn vinyl job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "This page's photographed project is right here in Woburn: a ranch that received new vinyl siding, replacement windows, a bay window, and curved PVC trim shaped on site around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Why is my vinyl wavy on the sunny side?",
+   "a": "Often it was nailed too tight to move, or the wall behind it is uneven. Heat makes a pinned panel bow. Re-hanging with proper slot nailing fixes the first; the second needs the wall trued."
+  },
+  {
+   "q": "Can a two-family be re-sided while both units are occupied?",
+   "a": "Yes. The work is on the outside; we coordinate doors, decks, driveways and parking with both households."
+  },
+  {
+   "q": "Do soffit and fascia come with a vinyl job?",
+   "a": "They can. We list soffit, fascia and trim as separate lines in the written scope so you can see what each part covers."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR Table 301.2(2); M.G.L. c. 142A; City of Woburn Inspectional Services (woburnma.gov, applications and documents, read 2026-12-23); our project records."
+}

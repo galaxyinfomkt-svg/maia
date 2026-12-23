@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "milton",
+ "meta": "Exterior trim in Milton, MA: fascia and soffit rot behind gutters and ice dams, 40 psf snow design, corner boards, sills and porch trim in PVC or wood.",
+ "answer": "In Milton, Maia Construction rebuilds the trim that frames a house: eave fascia and soffit, gable rakes, corner boards, casings, sills and porch details. Wood that has rotted goes back as cellular PVC in wet spots and as primed wood where the design asks for it, and moldings are matched or cut to fit. Our estimate is free and in writing.",
+ "housesHeading": "Snow on the roof, water in the eaves",
+ "houses": [
+  "Milton's design figures under the state code are 40 psf of ground snow and 30 psf on a flat roof. A deep snowpack on a roof that leaks attic heat melts from below; the meltwater runs down to the overhang, which stays cold, and freezes into a ridge of ice. More melt pools behind that ridge, climbs under the roofing and soaks the board that carries the gutter and the soffit beneath it. Blistered paint along the eave, a drooping soffit and a spongy board behind the gutter are the signs to look for after a long winter.",
+  "The town centre stands about 125 feet above sea level, and houses on higher, open lots can take more wind and drifting snow on their exposed sides. Rake boards on those gables, and the lower ends of corner boards where snow lies against the wall, deserve a close look each spring.",
+  "Rot rarely starts in the middle of a board. It starts at ends and joints: the foot of a corner board drawing water up from the ground, a sill pitched back toward the house so rain collects on it, the base of a porch post standing in water. Paint can make a decayed piece look sound, so every suspect board is probed with an awl before a number is written down."
+ ],
+ "materialHeading": "Choosing PVC or wood, piece by piece",
+ "material": [
+  "Cellular PVC takes no water in, which makes it the right stock for eave boards, sill noses, the lower length of a corner board and porch skirting, and it holds paint like wood. Where a Colonial Revival cornice or a turned porch detail defines the house, the old profile is copied in wood or PVC so the look survives the repair. A new soffit gets vent openings sized to the attic, because a ventilated attic stays colder and forms less of the ice that started the damage."
+ ],
+ "permitHeading": "Trim and the building permit",
+ "permit": "Like-for-like trim repair is ordinarily treated as repair, while rebuilding a porch or changing the roof edge can need a building permit; Milton Inspectional Services decides, and we apply through the town's online portal when one is required. Scraping or removing old painted trim on a house from before 1978 should be done with lead-safe containment, so ask for the method in writing.",
+ "nearbyHeading": "Custom trim from one of our jobs",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "On a Woburn ranch 16 miles north, the trim around a Palladian window had to follow its arch. Our crew traced the curve, shaped the casing from PVC in the yard and set it in place ahead of the siding."
+ },
+ "faqs": [
+  {
+   "q": "Will new trim stop ice dams?",
+   "a": "Not on its own. Ice dams form when attic heat melts the snow. Balanced soffit venting and attic insulation cut them back, and PVC fascia shrugs off the water that still gets behind the gutter."
+  },
+  {
+   "q": "Can you match the molding on my old cornice?",
+   "a": "Yes. We take a sample or a profile gauge reading and cut or source a matching piece in wood or PVC."
+  },
+  {
+   "q": "Is aluminum-wrapped trim a problem?",
+   "a": "The metal can hold water against the wood beneath it. Loose seams, stains or soft spots under the wrap mean it should be opened and checked."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); EPA RRP rule; our project records."
+}

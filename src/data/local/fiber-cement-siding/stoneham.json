@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "stoneham",
+ "meta": "Fiber cement siding in Stoneham, MA: HardiePlank on trued walls, joints flashed, edges sealed, clear of roofs and grade, factory colour or primed.",
+ "answer": "Maia Construction installs HardiePlank and other fiber cement siding on Stoneham homes. It has the look of painted wood and will not rot or burn, but it is heavy and unforgiving, so we true the wall, flash every butt joint and seal every cut end. The estimate is in writing and free.",
+ "housesHeading": "Where fiber cement earns its weight",
+ "houses": [
+  "The median Stoneham home is valued at $671,900 by the Census, and the town's housing runs from pre-war houses near the centre to the 7% built in the 2010s. Fiber cement fits across that range. On an older house it gives back the shadow line and painted surface of wood clapboard; on a newer one it trades vinyl's flex for a rigid board that keeps its line on a tall wall and takes a knock without denting.",
+  "The board's weight changes how the job runs. A twelve-foot plank is a two-person carry, it is cut outside with saws that capture the silica dust, and it needs solid nailing into studs or sheathing that will hold. Because it is stiff, it shows the wall underneath: in low evening light a bowed stud reads as a shadow across several courses. Before the first board, each wall is checked with a long straightedge and the bad spots are shimmed or planed.",
+  "Water management is in the details. Every butt joint is backed with a flashing strip; the bottom course stays up off the grade and off any roof or deck surface, so the board's end is never sitting in water; and the factory edges are kept, with any cut end sealed before it is fastened. Those steps follow the manufacturer's instructions, and the maker's warranty depends on them."
+ ],
+ "materialHeading": "ColorPlus or primed for paint",
+ "material": [
+  "James Hardie sells its plank with a baked factory finish, ColorPlus, or primed for painting on site. The factory finish arrives ready, with a matched touch-up for cuts and nail heads, and it holds its colour longer than most field paint. Primed board is the route when a homeowner wants a custom colour, a two-tone scheme or a match to existing painted trim, and it needs a painter booked as soon as the siding is up. Ask which finish is quoted, what trim material goes with it, and how the corners will be made."
+ ],
+ "permitHeading": "Permit, energy code and contract",
+ "permit": "A full re-side needs a building permit. Stoneham's Building Department, at Town Hall, takes it through the OpenGov portal, and we file as the contractor. Stoneham adopted the state's stretch energy code in 2017, so ask whether the scope adds insulation that the code would review. Any contract over $1,000 must be written, with dates, a payment schedule and our HIC number, and the deposit is capped by M.G.L. c. 142A.",
+ "nearbyHeading": "Our photographed HardiePlank job",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The fiber cement job in our gallery is a carriage house in Marlborough, 25 miles west, sided in HardiePlank from the ground up."
+ },
+ "faqs": [
+  {
+   "q": "How long does fiber cement paint last?",
+   "a": "Factory finish typically outlasts field paint by a wide margin. Primed and field-painted board is repainted on a normal exterior cycle, which depends on sun and paint quality."
+  },
+  {
+   "q": "Can fiber cement go on a house with an uneven wall?",
+   "a": "Yes, after the wall is trued. On a badly bowed wall that prep is part of the price, and vinyl may be the simpler choice."
+  },
+  {
+   "q": "Is fiber cement fireproof?",
+   "a": "It does not burn, which is one reason it is chosen near decks, grills and wooded lots. The wall behind it still contains wood framing."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, median home value); Mass. DOER stretch-code adoption list; M.G.L. c. 142A; manufacturer installation instructions; Town of Stoneham Building Department (stoneham-ma.gov, read 2026-12-23); our project records."
+}

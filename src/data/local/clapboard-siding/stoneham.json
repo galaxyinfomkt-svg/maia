@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "stoneham",
+ "meta": "Clapboard siding in Stoneham, MA for Italianate, Greek Revival and Queen Anne houses: exposure matched, trim rebuilt, wood, fiber cement or vinyl.",
+ "answer": "Maia Construction installs and repairs clapboard siding on Stoneham houses in back-primed wood, fiber cement lap or vinyl clapboard. We keep the original exposure, line the courses up with window heads and fix the corner boards and casings before the boards go on. Your written estimate is free.",
+ "housesHeading": "Nineteenth-century Stoneham",
+ "houses": [
+  "The state's historic inventory for Stoneham lists 235 buildings and sites. Of those with a date, 172 come from the nineteenth century and 8 from before 1800, and the oldest recorded date is 1700. The styles listed most are Italianate with 42, Greek Revival with 39, Queen Anne with 36 and Second Empire with 17. Each was a clapboard house when new, and each uses the boards differently.",
+  "A Greek Revival house usually has flush, wide corner boards treated as pilasters and a deep frieze under the eaves, with clapboard filling the field between them. Italianate and Second Empire houses add heavy cornices and window hoods. Queen Anne houses mix clapboard with shingle bands and change the exposure from one floor to the next. On any of them, the exposure is measured and copied, the courses are planned so a board edge meets the window heads and sills, and the corner boards and water table are sound before the field boards go up.",
+  "Many of these houses were covered in aluminium or early vinyl in the last century. The original clapboard is often still there underneath, along with trim that has been cut back to fit the covering. When we open a wall, we look at what survived before deciding whether to repair it or replace it."
+ ],
+ "materialHeading": "Three ways to build a clapboard wall",
+ "material": [
+  "Primed wood clapboard, pine or cedar, painted on all sides before it goes up, is the faithful choice for an inventoried house and takes paint like the original. Fiber cement lap reproduces the profile with no rot and longer paint life. Vinyl clapboard costs less to keep up and suits houses where the wider exposure of most vinyl does not change the look. Ask to see the proposed exposure held against your current boards before you choose."
+ ],
+ "permitHeading": "National Register districts and permits",
+ "permit": "Stoneham has four National Register districts, including Central Square, Nobility Hill and the Middlesex Fells Reservoirs. A National Register listing does not by itself limit what a private owner may do, and the state inventory shows no local historic district in Stoneham, so no district certificate is needed. The work itself is permitted through the Building Department, which takes applications online, and we file as the contractor.",
+ "nearbyHeading": "A clapboard-profile job nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Three miles west in Woburn, our nearest photographed job, a ranch was sided in vinyl in a clapboard profile with a custom curved PVC casing. It shows the profile on a modern house, not wood clapboard on a period one."
+ },
+ "faqs": [
+  {
+   "q": "What exposure is right for my house?",
+   "a": "The one the house was built with. We measure it on the original boards, often found under later siding, and match it."
+  },
+  {
+   "q": "Can fiber cement replace wood clapboard on an old house?",
+   "a": "Yes, and it can look very close. The thicker corner boards and casings of a period house are rebuilt so the new boards sit correctly against them."
+  },
+  {
+   "q": "Do I need to replace the trim too?",
+   "a": "Only the pieces that are soft or split. Trim is repaired first so the new clapboard meets solid wood."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; M.G.L. c. 40C; Town of Stoneham Building Department (stoneham-ma.gov, read 2026-12-23); our project records."
+}

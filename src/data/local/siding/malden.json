@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "malden",
+ "meta": "Vinyl siding for Malden, MA two-families and three-deckers: panel choice, the 119 mph wind figure and nailing on tall walls. HIC #204634.",
+ "answer": "Maia Construction hangs standard and foam-backed vinyl siding on Malden houses, from two-family homes to three-unit and four-unit buildings, over taped drainable wrap with every opening flashed. The work is done by our own crew, and the estimate is written and free.",
+ "housesHeading": "Tall walls, many units, close neighbors",
+ "houses": [
+  "Malden is a city of multi-unit wooden buildings. Of its 27,876 homes, the Census places 5,987 in two-unit buildings and 3,380 in buildings of three or four units, against 6,622 detached single-family houses. For a vinyl job that means height. The side wall of a two-family or a three-decker can climb two and a half or three stories from foundation to eave, and every course on it is hung from staging so it can be set level, locked and checked by hand.",
+  "The state code assigns Malden a design wind speed of 119 mph, and height makes the figure bite. The top courses of a three-story wall, and the gable above them, stand clear of the neighboring rooflines. That is where a panel with a weak lock or nails spaced too wide lets go first in a nor'easter. Before ordering, we compare the panel's published wind-pressure rating with the code value and follow the closer fastening schedule the maker lists for high walls and corners.",
+  "Lots here can be tight, with a driveway's width between buildings. Two things follow. The narrow side elevation, rarely seen from the street, is the sensible place to set aside a few spare panels from the order for future repairs. And because a neighbor's wall may stand a few feet from the staging, the plan for falling material, ladders and debris is agreed before work starts."
+ ],
+ "materialHeading": "Picking a panel for a Malden multi-family",
+ "material": [
+  "Insulated vinyl carries a rigid foam backer that stiffens the panel and slows heat moving through the wall. On a two-family framed long before wall insulation was routine, that backer pays its way: it bridges the small waves of an old board-sheathed wall so the courses read straight, and it adds warmth to stud bays that may hold nothing at all. A thicker standard panel is the alternative where the wall is flat and already insulated. Color matters on the tall south and west faces, because a dark panel gains more heat and grows longer; the maker's limits for dark shades are read against the elevation, and every panel is fastened loose enough to slide."
+ ],
+ "permitHeading": "Filing the permit in Malden",
+ "permit": "Re-siding in Malden is permitted by the city's Inspectional Services office at City Hall on Pleasant Street, and applications go in online through the Malden Permit Portal. The form depends on the building: a one- or two-family house is filed on the Residential Renovation/Repair application, while a building with three or more units uses the Commercial Building application. We file as the contractor under HIC #204634.",
+ "nearbyHeading": "Vinyl on a job six miles away",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "No Malden job is in our photo gallery yet. The nearest is in Woburn, 6 miles northwest: a ranch that received new vinyl siding along with replacement windows, a bay window and curved PVC trim made on site for a Palladian arch. It is a one-story house, so it shows our corners, channel and trim details rather than staging on a three-story wall."
+ },
+ "faqs": [
+  {"q": "Our two-family is a condo. Can each owner re-side only their half?", "a": "It can be done, but a vertical line where new vinyl meets old will show for as long as the old siding stays up, because weathered panels never match new stock. Condo documents often treat exterior walls as common property, so check whether the association must approve the work first."},
+  {"q": "What makes vinyl rattle or flap in the wind?", "a": "Panels that were never snapped into the course below, or nails spaced farther apart than the maker allows. Each course is locked into the one beneath and tested by hand before the next goes up, starting from a level starter strip at the bottom of the wall."},
+  {"q": "Is the trim included with the siding?", "a": "Yes, the estimate lists window and door trim, corner posts, soffit and fascia with the panels, so the whole wall is priced as one written scope."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); City of Malden permit FAQ (read via search summary 2026-12-23); our project records."
+}

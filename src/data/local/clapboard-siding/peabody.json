@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "peabody",
+ "meta": "Clapboard siding in Peabody, MA: wood, fiber-cement or vinyl lap laid out to window heads, with corner boards and casings rebuilt first.",
+ "answer": "Maia Construction installs and restores clapboard on Peabody houses in primed wood, fiber-cement lap or vinyl clapboard. We match the existing exposure on partial walls, lay courses to line up with window heads, and repair corner boards, casings and the water table before new boards go on. The estimate is written and free.",
+ "housesHeading": "Greek Revival fronts and Italianate brackets",
+ "houses": [
+  "The Massachusetts Historical Commission has inventoried 334 buildings in Peabody, and 238 of them date from the 1800s. The style recorded most often is Greek Revival, with 67 entries, followed by Italianate with 50. Both were built around clapboard: narrow exposures and wide corner boards dressed as pilasters on Greek Revival fronts, deep cornices and window hoods on Italianate ones. On these houses the boards and the trim are a single design, and changing one without the other shows from the sidewalk.",
+  "The Census adds that 22% of the city's homes predate 1940. Houses of that age can have their original clapboard hidden under aluminum, asbestos-cement or vinyl, sometimes with aluminum bent over the trim as well. Wrap hides rot, so trim is opened before the job is priced. Where corner boards or the water table have softened, they are repaired or replaced first; clapboard laid against failing trim fails with it.",
+  "Layout is what makes clapboard look right. Courses are spaced so a full board meets the top of each window rather than a sliver, and on a partial wall the new exposure matches the old to the eighth of an inch. Wood boards are primed on the back and edges before they go up, so moisture moving out through the wall does not cup them."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Clapboard is a profile, so the material is a separate choice. Primed pine or cedar is the right call on a house whose trim and detail are original and which will be repainted on a schedule. Fiber-cement lap gives the same painted look with no rot, at the price of weight and careful clearances. Vinyl clapboard needs the least upkeep but cannot reproduce a narrow, crisp exposure or a deep shadow line as convincingly. Ask at the estimate what exposure is quoted and how the boards will meet each corner."
+ ],
+ "permitHeading": "Historic listing and the permit",
+ "permit": "Peabody's two National Register districts are Peabody Civic Center and the Washington Street Historic District. A National Register listing on its own does not restrict what a private owner does with private money, and the city has no local historic district under chapter 40C, so clapboard work here goes through the building permit alone, which we file online. Disturbing old painted clapboard on a pre-1978 house brings in the EPA's Renovation, Repair and Painting rule; ask any contractor, in writing, how dust and chips will be contained.",
+ "nearbyHeading": "Vinyl clapboard on a ranch",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The clapboard-profile job we have photographed is in Woburn, 12 miles west: a ranch re-clad in vinyl lap, with replacement windows and curved PVC trim cut on site for a Palladian arch. It shows vinyl clapboard, not wood boards on a period house."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace clapboard on just the front of my house?",
+   "a": "Yes. The existing exposure and profile are matched, and wood is primed so the new section can be painted with the rest."
+  },
+  {
+   "q": "There is old siding over my clapboard. Is the wood underneath worth saving?",
+   "a": "Sometimes. It depends on how much was cut back or nailed through when the cover went on. A test opening shows whether restoration or new boards make more sense."
+  },
+  {
+   "q": "What is a water table?",
+   "a": "The wide board at the bottom of the wall, with a sloped cap that throws water away from the foundation. On older houses it is often the first piece to rot, and it is rebuilt before clapboard starts above it."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); National Park Service National Register FAQ; M.G.L. c. 40C; EPA RRP rule; City of Peabody Building Inspectors page (peabody-ma.gov, read 2026-12-23); our project records."
+}

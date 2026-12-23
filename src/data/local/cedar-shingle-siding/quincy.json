@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "quincy",
+ "meta": "Cedar shingle siding in Quincy, MA: hand-laid red or white cedar, corrosion-resistant nails near the shore, repairs worked into Queen Anne gables.",
+ "answer": "Maia Construction installs and repairs cedar shingle siding on Quincy homes, laying red or white cedar by hand with two corrosion-resistant nails in every shingle over a layer that lets the wall breathe. Damaged areas are rebuilt shingle by shingle into the existing wall, and the written estimate is free.",
+ "housesHeading": "Cedar near the shore",
+ "houses": [
+  "NOAA's normals give Quincy roughly 51 inches of precipitation a year, and with the coast about four miles away much of it is driven by wind. Cedar copes with wet weather as long as it can dry. A shingle kept wet from behind cups, splits and grows mildew, so the wall gets a drainage mat or a vapour-open underlayment behind the shingles, and the lowest row stops well above soil, paving and roofs.",
+  "Nails matter as much as wood. In damp salt air, ordinary steel nails rust and bleed dark streaks down the face of each row. Every shingle gets two stainless steel or hot-dipped galvanized nails, placed where the next row covers them. Joints in each row sit an inch and a half or more away from the joints below, so water cannot run straight down through the wall.",
+  "The historic inventory lists 98 Queen Anne and 58 Craftsman buildings in Quincy. Those styles often carry shingle work: fish-scale or diamond patterns in a Queen Anne gable, straight coursed walls on a Craftsman bungalow. On those houses a repair is planned row by row, matching exposure and butt shape so the patch disappears into the pattern."
+ ],
+ "materialHeading": "Species, finish and how cedar ages",
+ "material": [
+  "Eastern white cedar weathers to a soft silver-grey; western red cedar starts darker and stays dimensionally steady. Untreated, both move from honey to grey over a few seasons, and fresh shingles worked into a weathered wall stand out until they catch up. Pre-finished shingles come primed or stained on every face and edge from the mill, which evens the colour and protects the edges from the start. Before signing, confirm the species, the grade, the nail metal and what sits behind the shingles."
+ ],
+ "permitHeading": "Permit, parkways and districts",
+ "permit": "Inspectional Services issues permits for re-shingling a wall, and filings are made online through the city's portal; we handle the filing. Quincy Shore Drive and Furnace Brook Parkway are on the National Register, but that listing alone does not restrict a private owner. A house inside one of the city's local historic districts is a different matter, so the address is checked first.",
+ "nearbyHeading": "Our cedar job",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Twenty miles north, in Reading, we hand-coursed western red cedar on a gambrel-roofed addition and fitted new white trim and corner boards; that job is the cedar work in our photo gallery."
+ },
+ "faqs": [
+  {
+   "q": "Why are dark streaks running down my shingles?",
+   "a": "Usually rusting nails. Plain steel fasteners corrode in damp, salty air and stain the wood below; the cure is replacing those shingles with stainless or hot-dipped nails."
+  },
+  {
+   "q": "Can a few shingles be swapped without redoing the wall?",
+   "a": "Yes. Broken pieces are split out, the old nails are cut off flush under the row above, and new shingles are slipped in and nailed."
+  },
+  {
+   "q": "Will a cedar wall need upkeep?",
+   "a": "Natural cedar asks for little beyond clear gutters and plants kept back from the wall. Stained or painted cedar needs recoating every few years to stay even."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service National Register FAQ; City of Quincy Inspectional Services Department (quincyma.gov, read 2026-12-23 via search summary); our project records."
+}

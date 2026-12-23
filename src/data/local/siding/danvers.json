@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "danvers",
+ "meta": "Vinyl siding in Danvers, MA: foam-backed panels for oil-heated older walls, loose nailing rated for 118 mph design wind, and a drained wall behind.",
+ "answer": "In Danvers, Maia Construction hangs standard and foam-backed vinyl siding over taped, drainable housewrap, with flashing at each window and door and kick-out flashing at every roof-to-wall joint. Nails sit in the middle of their slots so panels can travel. The written estimate costs nothing.",
+ "housesHeading": "Oil heat, older walls and the case for foam",
+ "houses": [
+  "Danvers still burns a lot of heating oil: the Census counts 3,504 occupied homes, 32% of the total, warmed by oil, beside 49% on utility gas. When the fuel is expensive, the wall matters more, and that is the strongest argument for insulated vinyl in this town. The foam molded to the back of each panel puts a layer outside the studs, over framing that cavity insulation never covers.",
+  "The Census puts the median Danvers home at 1963. A wall of that age was framed with shallow cavities and modest insulation, which is exactly where a foam-backed panel adds the most comfort. Newer houses, the 10% built in the 2000s and 6% in the 2010s, gain less warmth from the foam and more from the stiffness it gives the panel on long, unbroken walls.",
+  "The state code assigns Danvers a design wind speed of 118 mph. Vinyl lets go in wind at its locks and its fastenings, so every course is snapped fully into the one below, nails go at the maker's published spacing, and the starter strip is set dead level and secured. Panels are never driven tight: a run of vinyl can grow or shrink by about a quarter inch between a January night and a July afternoon, and a pinned panel buckles."
+ ],
+ "materialHeading": "Gauge, foam and the parts around the panel",
+ "material": [
+  "Standard vinyl comes in several thicknesses; a heavier gauge resists dents and lies flatter. Insulated vinyl adds the foam and is stiffer again. Beyond the panel itself, the quote should name the soffit, the fascia cover, the window and door trim and the corner posts, since those parts carry as much of the finished look as the siding does. Ask how mounting blocks will be fitted for lights, outlets, hose bibs and dryer vents, and how the J-channel will be lapped above each window so water drains outward."
+ ],
+ "permitHeading": "The Danvers permit",
+ "permit": "In Danvers, building permits go through Inspectional Services at Town Hall, 1 Sylvan Street, and can be filed online or at the counter. We apply as the contractor, with the owner's written authorization and our registration, HIC #204634, on the application.",
+ "nearbyHeading": "Vinyl on a ranch in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "No Danvers job is on the site yet. The nearest photographed vinyl work is 13 miles southwest in Woburn: a ranch re-clad in new vinyl siding, with replacement windows and a bay window installed in the same project."
+ },
+ "faqs": [
+  {
+   "q": "Is insulated vinyl really warmer?",
+   "a": "It adds a layer of foam over the studs, which helps most on an older wall with thin cavity insulation. It does not stand in for attic insulation or air sealing, which usually matter more."
+  },
+  {
+   "q": "Can vinyl go up in winter?",
+   "a": "Yes, with care. Cold panels are more brittle, so they are cut and handled gently, and the gaps at the channels are set for the summer expansion still to come."
+  },
+  {
+   "q": "My vinyl is cracked near the ground. Why?",
+   "a": "Mowers and string trimmers throw stones, and older vinyl turns brittle in the cold. A few panels can be swapped if the profile still exists; if the whole wall is brittle, new siding is the honest answer."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035, B25040); 780 CMR 10th ed. Table 301.2(2); Town of Danvers Inspectional Services (danversma.gov, read 2026-12-23 via search summary); our project records."
+}

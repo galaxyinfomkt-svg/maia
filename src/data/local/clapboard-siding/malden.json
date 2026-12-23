@@ -1,0 +1,29 @@
+{
+ "service": "clapboard-siding",
+ "city": "malden",
+ "meta": "Clapboard siding in Malden, MA: matching exposure on 1800s houses, wood, fiber-cement or vinyl lap, and trim repaired before the boards go on.",
+ "answer": "Maia Construction replaces and repairs clapboard on Malden houses in primed wood, fiber-cement lap or vinyl clapboard. On older houses we match the original exposure, lay the courses out to meet window heads evenly, and repair corner boards and casings before any new board goes up. The estimate is free and in writing.",
+ "housesHeading": "Nineteenth-century clapboard and its layout",
+ "houses": [
+  "Of the 544 Malden buildings in the Massachusetts Historical Commission inventory, 333 are dated to the 1800s and 157 to the first half of the twentieth century, and the oldest dated entry is from 1649. Italianate, with 43 recorded buildings, and Greek Revival, with 23, are among the styles listed, and both were typically clad in narrow wood clapboard set against broad, flat trim.",
+  "On a house of that age the clapboard is a layout as much as a material. The builder chose the exposure, the visible height of each board, so that a course lands on the head of each window and lines up again at the sills of the floor above. A new wall at a different exposure throws those lines off, and the eye catches it at every opening. We measure the existing exposure on each elevation and story-pole the courses before the first board is nailed.",
+  "Trim comes before boards. Corner boards, window casings and the water table at the base of the wall are where old clapboard houses take in water, and on many Malden houses they were wrapped in aluminium during an earlier job. The wrap can hide soft wood for years. We remove it, repair or replace the trim, and only then run the clapboard up to it."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Clapboard is a profile, so the material is your choice. Primed pine or cedar stays closest to the original look and is back-primed before it goes up so it does not cup. Fiber-cement lap reads like painted wood from the sidewalk and does not rot, though it needs a flat wall. Vinyl clapboard costs least and never needs paint, but its exposure options are narrower and its corners are finished with posts rather than mitred or butted boards. On an Italianate or Greek Revival front, trim widths matter as much as the boards, so they are drawn into the scope before ordering."
+ ],
+ "permitHeading": "Historic listings, permits and old paint",
+ "permit": "Malden has no local historic district. The four Fells-area districts on the National Register are parkways and reservation land, and a National Register listing by itself does not restrict what a private owner does with private money. Re-cladding is filed online with Inspectional Services through the city's portal. Old painted clapboard is where the EPA's Renovation, Repair and Painting rule comes in: on a home built before 1978, ask in writing how paint dust will be contained and cleaned up.",
+ "nearbyHeading": "Lap siding fitted to custom trim",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our gallery job in Woburn, 6 miles northwest, is a ranch with new lap siding, replacement windows and a curved PVC casing for a Palladian arch. It is not a period house, but it shows how we bring lap courses to meet shaped trim."
+ },
+ "faqs": [
+  {"q": "Can you replace just the rotten clapboards?", "a": "Yes, when the damage is local. Boards are cut out with the joints staggered, and new primed boards are matched to the existing profile and exposure. If the rot started at trim or flashing above, that is fixed first, or the new boards fail the same way."},
+  {"q": "Is wood clapboard worth it over fiber cement?", "a": "Wood repairs board by board and takes paint the traditional way, but it needs repainting on a regular cycle. Fiber cement holds paint longer and does not rot, but it is heavier and wants a flat wall. Where the original trim stays, either works."},
+  {"q": "Will the new boards match our old profile?", "a": "Common profiles and exposures are stock items. Where an old board has an unusual bead or thickness, we take a sample to the estimate and confirm a match before ordering; if nothing matches, we say so and show the closest option."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service National Register FAQ; EPA RRP rule, 40 CFR 745; City of Malden permit FAQ (read via search summary 2026-12-23); our project records."
+}

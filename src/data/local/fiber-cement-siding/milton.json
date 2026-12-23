@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "milton",
+ "meta": "Fiber-cement siding in Milton, MA for Colonial Revival and Garrison houses: painted-wood lines, flat-wall checks, clearances and sealed cut edges.",
+ "answer": "Maia Construction installs fiber-cement lap and shingle siding on Milton houses that should look painted but stop rotting. The boards are cut with dust control, gapped and flashed at the joints, held clear of roofs and grade, and installed to the maker's instructions. You receive a written price at no cost.",
+ "housesHeading": "A painted-wood town",
+ "houses": [
+  "The Massachusetts Historical Commission has recorded 1,583 Colonial Revival buildings in Milton and 430 Garrison Colonials, the overhanging second floor version of the same idea. Both styles were designed around narrow painted lap siding, crisp corner boards and a cornice that casts a clean shadow. Fiber cement is the replacement board that holds those lines: a smooth or lightly grained lap at a narrow reveal reads as wood from the sidewalk, and it does not swell, rot or feed insects.",
+  "The board is unforgiving in one way. Low winter sun across a long side wall shows every dip in the framing beneath it, and older houses rarely have dead flat walls. We string and straightedge each elevation before ordering, shim or plane the high and low spots, and mark where sheathing has to be replaced so the finished wall lies true.",
+  "Weight is the other difference. Fiber cement is far heavier than vinyl, so it is carried and hung by two people, fastened into framing, and never left leaning against a wall in the rain. On a Garrison, the overhang above the first floor gets its own flashing detail, because water dripping off that ledge lands right on the course below."
+ ],
+ "materialHeading": "Factory color or primed and painted",
+ "material": [
+  "James Hardie HardiePlank is the brand we have documented installing. It comes either with a baked factory finish (ColorPlus) or primed for field paint. The factory finish lasts longer between paint jobs and arrives in a fixed palette; primed board lets you match an exact historic color. Where the Census median home value is $933,200, as in Milton, the added cost of a longer-lasting finish is a small share of what the house is worth. Every cut edge is sealed either way, and the butt joints are backed with flashing so water at a seam has somewhere to go."
+ ],
+ "permitHeading": "Clearances, dust and the permit",
+ "permit": "Fiber cement needs a gap above any roof surface, deck or patio and a clearance above the soil, and those dimensions are written into the scope before work begins. Cutting the board throws silica dust, so it is cut outdoors with a dust-collecting saw or shears. The re-side itself is permitted work; we file it with Milton Inspectional Services through the town's online portal.",
+ "nearbyHeading": "HardiePlank we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The fiber-cement job in our gallery is 26 miles west in Marlborough: HardiePlank on a newly built carriage house. It shows the board, trim and finish, not the flattening work an older Milton wall can need."
+ },
+ "faqs": [
+  {
+   "q": "Can fiber cement copy the narrow clapboard on a Colonial Revival?",
+   "a": "Lap boards come in several reveals and in smooth or grained faces. We measure the existing exposure at the estimate and pick the closest profile."
+  },
+  {
+   "q": "Is fiber cement worth it on a Garrison with a deep overhang?",
+   "a": "The overhang protects the lower wall from some weather, but the drip line below it stays wet. A board that does not rot suits that spot well, as long as the flashing above it is right."
+  },
+  {
+   "q": "How often does it need paint?",
+   "a": "Factory-finished board goes much longer between coats than site-painted wood. Primed board is painted after installation and then follows the paint maker's schedule."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24; James Hardie installation instructions; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "peabody",
+ "meta": "Cedar shingle siding in Peabody, MA: hand-coursed red or white cedar, stainless or hot-dipped nails for salt air, and a drying gap behind the wall.",
+ "answer": "Maia Construction installs and repairs cedar shingle walls in Peabody, laying each course by hand with two corrosion-resistant nails per shingle and a breathable layer behind so the backs can dry. Single shingles can also be woven into an existing wall. Estimates are written and free.",
+ "housesHeading": "Salt air, rain and the back of the shingle",
+ "houses": [
+  "At three miles from the coast, Peabody falls in the coastal exposure band. Salt carried on the wind attacks plain steel, and a shingle hung with ordinary nails grows a rust streak under every head. On cedar we use stainless or hot-dipped galvanized nails only, two per shingle, placed where the next course covers them.",
+  "Cedar fails from the back. A shingle that stays damp on its hidden face cups, splits and lets go, and the city's roughly 48 inches of yearly rain and snowmelt give it plenty of chances. A rainscreen mat or a breathable underlayment behind the courses lets air move and the wood dry between storms. The first course stays clear of the ground and the mulch beds, where splash-back would keep it wet.",
+  "Joints matter as much as nails. Each shingle's edge sits at least an inch and a half from the joint in the course below, so no water path runs straight down the wall. On a gambrel, a dormer cheek or a curved bay, that layout is done by eye and by hand, which is why cedar is slower to hang than any panel product and why the courses on a good wall look even from the street."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Western red cedar gives a tight, uniform wall; white cedar weathers to the silver-grey that suits a shingled cottage. Both come natural or pre-finished. Natural shingles start out honey-coloured and turn grey at a pace set by sun and wind, and a patch woven into an old wall will look lighter for a season or two before it blends. Pre-finished shingles hold a stained colour from the first day. Ask at the estimate which species and grade are quoted, what exposure the courses will have, and what nail is specified."
+ ],
+ "permitHeading": "Permit for a shingle wall",
+ "permit": "Re-shingling a whole wall is siding work and needs a Peabody building permit, filed online through the city's portal; weaving in a handful of replacement shingles is an ordinary repair and can be exempt. Peabody has no local historic district, so no commission review stands between you and a shingle job.",
+ "nearbyHeading": "Hand-coursed cedar nine miles west",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar work is in Reading, nine miles west: western red cedar shingles hand-coursed on a gambrel-roofed addition, finished with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Some shingles on my wall have split. Does the whole side have to be redone?",
+   "a": "No. Split or missing shingles are pulled and new ones woven into the existing courses with offset joints. The new ones read lighter for a season or two."
+  },
+  {
+   "q": "Should I stain the cedar or leave it natural?",
+   "a": "Natural asks the least of you and turns grey on its own. Stain or a pre-finished shingle fixes the colour, but the finish wears and has to be renewed, sooner on a wall that faces the weather."
+  },
+  {
+   "q": "Why are there rust streaks under my shingles?",
+   "a": "Those are plain steel nails rusting. The streaks keep spreading; the cure is stainless or hot-dipped fasteners, which on a badly streaked wall usually means new shingles."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020 normals; coastal distance from our fact sheet; City of Peabody Building Inspectors page (peabody-ma.gov, read 2026-12-23); our project records."
+}

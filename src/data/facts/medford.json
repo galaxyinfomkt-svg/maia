@@ -402,5 +402,11 @@
   "25587",
   "301.2",
   "755500"
- ]
+ ],
+ "researched": {
+  "permitOffice": "City of Medford Building Department, City Hall (Room 115A), 85 George P. Hassett Drive, Medford, MA 02155; phone 781-393-2509. Building, plumbing and gas, electrical and sheet metal/mechanical applications are filed online.",
+  "source": "https://www.medfordma.org/departments/building-department",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the city's own pages (medfordma.org returned 403 to direct fetch); not fetched directly. The search tool flagged the page as several years old, so the online filing detail should be re-confirmed."
+ }
 }

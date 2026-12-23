@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "somerville",
+ "meta": "Siding repair in Somerville, MA: storm-cracked vinyl, split clapboard and leaks traced to the flashing, with patches matched from a hidden wall.",
+ "answer": "Maia Construction fixes damaged siding on Somerville homes: cracked vinyl, loose panels, split clapboards, missing shingles and leaks that start at a flashing. We match the patch with material taken from a wall out of sight, and you get a written estimate at no charge.",
+ "housesHeading": "Freeze, thaw and shared buildings",
+ "houses": [
+  "NOAA's 1991-2020 normals give Somerville 99 nights a year at or below freezing, with a range of 71 to 118, and 24 days when the temperature stays below freezing all day. That cycle is hard on siding: water in a crack freezes and widens it, caulk shrinks away from trim, and cold vinyl shatters where a ball, a ladder or a shovel hits it.",
+  "Leaks rarely show where they start. Water behind the siding runs along the wrap and down the framing before it appears inside, so a stain on a second-floor ceiling can trace to a window head or a porch ledger above and to the side. We remove siding around the damage until we find the entry point, fix the flashing there, and only then close the wall.",
+  "Only 34% of Somerville's homes are owner-occupied, according to the Census, and a three-decker can have three owners or one landlord and several tenants. Whoever is paying, a repair goes better with a record: we photograph the damage, the cause and the finished patch so a condo association, an owner living elsewhere or an insurer can see exactly what was done."
+ ],
+ "materialHeading": "Matching old siding",
+ "material": [
+  "New siding seldom matches old: color fades and many vinyl profiles from past decades are no longer made. We take panels or boards from a hidden wall, such as behind a rear porch, to patch the visible damage, and put new material where nobody looks. Wood clapboard is matched by profile and painted; shingles are woven in. If the damage keeps spreading under the siding, we will tell you that replacement is the better use of money."
+ ],
+ "permitHeading": "Repairs and the permit rule",
+ "permit": "Somerville's Building Division FAQ requires a permit for exterior work except painting, tiling and flooring, so even a siding repair may need one; applications go through CitizenServe, and for buildings of three or more units a licensed contractor must file. We confirm with the division at 1 Franey Rd when a job is borderline.",
+ "nearbyHeading": "About our project photos",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have no repair job among our photographed projects; they are all full exteriors. The closest is 7 miles northwest in Woburn, new vinyl siding and windows on a ranch, which shows panel work but not a matched patch."
+ },
+ "faqs": [
+  {
+   "q": "A storm blew panels off my third floor. Can those be replaced alone?",
+   "a": "Usually, if matching panels can be found or borrowed from a hidden wall. We also check the nailing on the panels that stayed, since loose ones nearby are next."
+  },
+  {
+   "q": "Can you work on just our unit's section of the building?",
+   "a": "Yes, though the wall belongs to the whole building, so the condo association or other owners should agree on the repair and any change of material."
+  },
+  {
+   "q": "Why does my siding crack every winter in the same spot?",
+   "a": "Something keeps hitting it or water keeps entering there: a downspout freezing, snow piled from shoveling, or a missing flashing. We fix the cause along with the panel."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; US Census ACS 2020-24 (B25003); somervillema.gov ISD Building Division (checked 2026-12-23); our project records."
+}

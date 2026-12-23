@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "burlington",
+ "meta": "Exterior trim in Burlington, MA: fascia, soffit, corner boards and sills rebuilt in cellular PVC or wood, with ice dams and attic venting in mind.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Burlington homes: fascia, soffit, rakes, corner boards, window casings, sills and porch trim. We use cellular PVC where water sits and wood where the house calls for it, and cut custom profiles on site when stock pieces will not match. You receive a free written estimate.",
+ "housesHeading": "Snow, ice and the edges of a roof",
+ "houses": [
+  "The state code sets Burlington's ground snow load at 50 pounds for each square foot, and NOAA's normals count about 28 days a year when the temperature never climbs above freezing. Snow that sits on a roof through a stretch like that melts from the warm attic up, refreezes at the cold eave and builds an ice dam. Meltwater backs up behind it, under the shingles and behind the gutter, and the fascia board and soffit below are the first wood to rot.",
+  "Rot keeps to the same handful of places: the fascia behind a gutter that overflows, the bottom few inches of a corner board where splash and snowmelt sit, and a window sill that was set flat or tipped toward the house. When we open trim, we probe those spots first, cut back to sound wood, and replace the length instead of filling it.",
+  "Soffit venting ties the trim to the attic. A soffit with no intake, or vents painted shut or choked with insulation, keeps the attic warm and the ice dam growing. When we replace soffit, the vented area is matched to the attic's exhaust, so outside air enters at the eave and leaves at the ridge or gable."
+ ],
+ "materialHeading": "Cellular PVC or wood",
+ "material": [
+  "Cellular PVC does not absorb water, so it belongs at the fascia, the base of corner boards, sills and porch skirts, anywhere snow or splash lingers. It grows and shrinks with temperature, so long runs are joined with glued scarf joints and fastened at the maker's spacing. Wood is still right where a profile has to match an older house or where the trim will be painted along with wood clapboard; we back-prime it and pitch every sill away from the wall. Ask whether the bid includes rotted sub-fascia, what happens to the gutters during the work, and whether the new soffit will be vented."
+ ],
+ "permitHeading": "Trim and the building permit",
+ "permit": "Trim replaced in kind is often small ordinary work that can be exempt from a permit. Rebuilding a porch, or trim work done together with re-siding, should be expected to need one from Burlington's Building Department, filed through the online submission on its town page, and we prepare that filing. Scraping or pulling painted trim on an older house brings in federal lead-safe practice, so ask in writing how the work area will be contained. Work over $1,000 comes under a written contract with dates and our HIC number.",
+ "nearbyHeading": "Custom trim three miles away",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The custom trim we photographed is on a Woburn ranch, three miles southeast: curved PVC trim shaped on site to fit a Palladian arch, installed along with new vinyl siding, replacement windows and a bay window."
+ },
+ "faqs": [
+  {
+   "q": "Can you wrap my rotted trim in aluminum?",
+   "a": "We do not cover rot. Aluminum wrap traps water against the wood and hides the decay while it spreads; we replace the rotted pieces instead."
+  },
+  {
+   "q": "Will new fascia stop ice dams?",
+   "a": "No. Ice dams come from attic heat melting snow above a cold eave. New fascia and vented soffit help the eave survive them, while air sealing and insulation deal with the cause."
+  },
+  {
+   "q": "Can you match a decorative molding?",
+   "a": "Usually. We take a sample profile and either source a matching stock piece or cut the shape from PVC or wood on site."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); NOAA RCC-ACIS, PRISM 1991-2020 normals; EPA RRP rule; M.G.L. c. 142A; Town of Burlington Building Department (burlington.org/606/Building, read 2026-12-23 via search summary); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "milton",
+ "meta": "Replacement windows in Milton, MA: insert or full-frame decided per opening, glass chosen for oil, gas or electric heat, and the 2026 Mass Save terms.",
+ "answer": "Maia Construction replaces windows in Milton homes and decides opening by opening whether an insert or a full-frame unit is right. Every new window is set on a sill pan and flashed into the wall, and each opening gets its own line in a free written estimate.",
+ "housesHeading": "What comes out of a Milton window opening",
+ "houses": [
+  "Two kinds of window turn up most in a town with this much early housing. One is the original wood double-hung, still hung on cords and iron weights, its sash loose in the track and its glazing putty gone. The other is a vinyl or wood replacement from the 1980s or 1990s whose insulated glass has lost its seal, so the panes fog and the gas fill has leaked away. Both can be replaced; they are not replaced the same way.",
+  "Before ordering, every opening is measured across the top, middle and bottom and up both sides and the center. A frame that leans or bows shows up in those readings, and the unit is sized to the smallest figure so the perimeter gap is even and can be sealed. Ordering from a single measurement is how windows end up shimmed crooked or packed with foam on one side.",
+  "If the existing frame and sill are solid, an insert slides inside them and the interior casing stays, which keeps plaster and trim untouched. If the sill gives under a screwdriver or the frame has twisted, we take the whole unit out to the rough opening and install full-frame. Old weight pockets get stuffed with insulation, the sill gets a pan, the gap gets low-expansion foam, and the outside is flashed and trimmed before we move to the next window."
+ ],
+ "materialHeading": "Matching the glass to the fuel",
+ "material": [
+  "Of Milton's 9,094 occupied homes, the Census lists 6,077 on utility gas, 1,997 on fuel oil and 766 on electricity. Oil and electric resistance heat cost more per unit of warmth, so a house burning oil recovers the price of better glass sooner. On those houses, triple glazing on the north and west walls is worth pricing. A gas-heated house is usually well served by double glazing with a low-e coat and tight air sealing at the frame. Coatings are picked wall by wall, since a south wall gains useful winter sun that a north wall never sees. Marvin and Pella units appear in our job records."
+ ],
+ "permitHeading": "Mass Save, the energy code and Milton's permit",
+ "permit": "Eversource supplies Milton's electricity and National Grid its gas, and both sponsor Mass Save. Its 2026 window incentive is $75 a window, limited to single-pane windows that a Home Energy Assessment has counted and that are swapped for ENERGY STAR Most Efficient units; confirm the current rules on masssave.com. The federal tax credit ended with work done by December 31, 2025. Milton adopted the stretch energy code in 2011 and the specialized code in 2025. The window permit is filed online with Inspectional Services.",
+ "nearbyHeading": "Windows we replaced and photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The window job in our gallery is 16 miles north in Woburn: a ranch that received replacement windows and a bay window while it was being re-sided."
+ },
+ "faqs": [
+  {
+   "q": "Should I replace my original wood windows?",
+   "a": "Not always. Sound sashes in sound frames can be restored and paired with storm windows. When the frame is rotted or the sashes no longer stay up, replacing them is the practical choice."
+  },
+  {
+   "q": "Does a window swap need a permit in Milton?",
+   "a": "Replacing windows is permitted work in Massachusetts. We submit the application as the contractor through the town's online portal."
+  },
+  {
+   "q": "Why is there fog between the panes of my double-glazed windows?",
+   "a": "The edge seal of the glass unit has failed and moist air has entered. It no longer insulates as designed, so the sash or the whole window needs replacing."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Mass. DOER energy code adoption list; Town of Milton Inspectional Services; our project records."
+}

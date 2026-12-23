@@ -1,0 +1,29 @@
+{
+ "service": "siding",
+ "city": "melrose",
+ "meta": "Vinyl siding on Melrose, MA single-family homes: foam-backed panels for pre-1940 walls, color limits, wind rating and fastening. Free written estimate.",
+ "answer": "Maia Construction installs vinyl siding on Melrose homes, insulated or standard, hung so each panel can move with the temperature, over taped housewrap that drains. Trim, soffit and fascia are priced in the same written scope, and the estimate costs nothing.",
+ "housesHeading": "A town of detached houses on old frames",
+ "houses": [
+  "Melrose is mostly single-family. The Census counts 6,772 detached houses among its 12,771 homes, 53% of the total, and 67% of homes are lived in by their owners. That shapes a vinyl job in a practical way: one family decides on color, profile and trim for the whole house, and the work can be planned elevation by elevation around the people living there.",
+  "The frames are old. More than half of Melrose's housing, 52%, was built before 1940, when stud walls were usually left empty and sheathed in boards. A wall like that has two weaknesses vinyl must answer. It has little or no insulation, and after many decades of settling it is rarely flat. Panels laid over it follow every wave unless the wall is checked and shimmed first, and the long horizontal shadow lines of vinyl make an uneven wall look worse in raking light.",
+  "Wind matters too. The state code gives Melrose a design wind speed of 119 mph, and the town sits 8 miles from the coast. Before a panel is ordered, its rated wind pressure is compared with that figure, and the fastening schedule the maker lists for corners and gable ends is followed course by course. Starter strip is set dead level, because every course above inherits its line."
+ ],
+ "materialHeading": "Foam-backed or standard vinyl for a pre-1940 wall",
+ "material": [
+  "On an uninsulated board-sheathed wall, insulated vinyl does two jobs at once. The contoured foam behind each panel stiffens it, so it bridges the dips of an old wall and lies straighter, and it slows heat loss through the studs. A heavier standard panel over a flat, insulated wall is a fair alternative on later houses and additions. Darker colors absorb more sun and expand more, so the manufacturer's restrictions on dark shades are checked for each sunny elevation before the order goes in, and nails are left slightly proud so each course can slide."
+ ],
+ "permitHeading": "Permits through Melrose Inspection Services",
+ "permit": "Melrose Inspection Services works from the ground floor of City Hall on Main Street, and building permits are applied for online through the city's Simplicity portal. We file the application as the contractor. If the house stands in the Melrose Town Center local historic district, a change of exterior material visible from the street goes to the Historic District Commission for a Certificate of Appropriateness before work begins.",
+ "nearbyHeading": "Vinyl work five miles west",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The closest vinyl job in our gallery is in Woburn, 5 miles west of Melrose: a ranch re-sided in vinyl at the same time as its windows were replaced, with a new bay and curved PVC trim fitted around a Palladian arch."
+ },
+ "faqs": [
+  {"q": "Will insulated vinyl lower our heating bill?", "a": "On an older wall with empty stud bays it adds measurable resistance to heat loss, but the larger gains in an old house usually come from air sealing and attic insulation. We treat the foam backer as a bonus to a straighter wall, not as a substitute for those."},
+  {"q": "Can vinyl look right on an older Melrose house?", "a": "It depends on the trim. Wide casings, proper corner boards and a narrow clapboard profile keep the proportions of an old house; thin aluminium-wrapped trim and wide panels are what make vinyl look out of place."},
+  {"q": "How should vinyl be cleaned?", "a": "A soft brush, mild soap and a garden hose. Pressure washers aimed upward can drive water behind the laps, so we advise against them."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024, B25034); 780 CMR 10th ed. Table 301.2(2); City of Melrose Inspection Services page (read via search summary 2026-12-23); our project records."
+}

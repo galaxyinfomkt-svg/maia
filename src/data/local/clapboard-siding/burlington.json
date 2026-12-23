@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "burlington",
+ "meta": "Clapboard siding for Burlington, MA homes in wood, fiber-cement lap or vinyl: exposure matched, trim repaired first, Greek Revival lines kept.",
+ "answer": "Maia Construction installs clapboard on Burlington homes in primed pine or cedar, fiber-cement lap, or vinyl clapboard. We match the exposure of the existing boards, lay the courses out to meet window heads evenly, and repair corner boards and casings before any siding goes back. Estimates are written and free.",
+ "housesHeading": "Clapboard on Burlington's older houses",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 98 Burlington buildings: 21 dated before 1800, 41 from the 1800s and 20 from the first half of the 1900s, with the oldest recorded at 1640. Greek Revival is the style entered most often, 21 times, followed by Colonial Revival with 13. Those are clapboard houses with wide corner boards, a water table at the base and flat or pedimented casings, and the siding only looks right while that trim survives.",
+  "On a house like that, we treat the trim as the frame of the job. Corner boards and casings are probed for rot and repaired or remade to their original width before new boards go on, because a skinny stock corner or an aluminum cover over a soft casing changes the proportions the style depends on. Old aluminum wrap comes off, since it traps water and hides decay.",
+  "Exposure, the depth of each board left showing, varies from house to house and sometimes from wall to wall. On a partial wall we measure the existing reveal and match it exactly. On a full wall we lay out the courses from sill to eaves so a board line falls at the window heads and sills instead of leaving a thin sliver above a casing."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Primed wood is right for an older house that will stay painted and true to its period; we back-prime every board so it does not cup when the face gets wet while the back stays dry. Fiber-cement lap gives a close painted look without rot, though it is heavy to hang and asks for a straight wall. Vinyl clapboard needs the least upkeep and comes in narrow and Dutch-lap profiles, but its thicker bottom edge and visible seams read differently up close. On a 1960s colonial any of the three can be right; on an inventoried Greek Revival house, wood or fiber cement keeps the lines."
+ ],
+ "permitHeading": "Historic listing and the permit",
+ "permit": "Burlington has neither a local historic district nor a National Register district, so no district commission reviews new clapboard here. The step that does apply is the building permit: re-siding is filed with the Building Department at the Town Hall Annex, through the online submission linked from the town's building page, and we handle that filing. Stripping painted clapboard on a pre-1978 house falls under federal lead-safe work practices, so ask how containment and cleanup will be done.",
+ "nearbyHeading": "Lap siding and trim close by",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, three miles southeast, we re-sided a ranch in vinyl and cut curved PVC trim on site to fit a Palladian arch above the windows. It shows lap siding and custom trim worked together, though in vinyl rather than wood."
+ },
+ "faqs": [
+  {
+   "q": "Can new clapboard match my old reveal?",
+   "a": "Yes. We measure the existing exposure on each wall and set the new boards to it; on a full wall we may adjust slightly so the courses line up with the windows."
+  },
+  {
+   "q": "Is the aluminum over my trim hiding anything?",
+   "a": "Often it hides soft wood. We take it off, repair or replace what is underneath, and finish the trim so it can be painted and inspected."
+  },
+  {
+   "q": "Where should clapboard nails go?",
+   "a": "Through the board into the studs, just above the lap of the board below rather than through it, so each board can move with moisture without splitting."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; EPA RRP rule; Town of Burlington Building Department (burlington.org/606/Building, read 2026-12-23 via search summary); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "randolph",
+ "meta": "Exterior trim in Randolph, MA: fascia and soffit damaged by ice dams under a 35 psf snow load, corner boards, sills and porch posts in PVC or wood.",
+ "answer": "Maia Construction replaces and repairs exterior trim on Randolph houses: fascia, soffit, rake boards, corner boards, window and door casings, sills and porch trim. Rotted wood is replaced with cellular PVC where it stays wet and with new wood where the house calls for it, with profiles matched on site. The estimate is in writing and free.",
+ "housesHeading": "Where Randolph trim gives way",
+ "houses": [
+  "The state code gives Randolph a ground snow load of 35 psf, with 30 psf for a flat roof. When attic heat melts that snow from below, the water runs to the cold eave and refreezes as an ice dam, and the water that backs up behind it finds the fascia board, the gutter fastening and the soffit. On a long, low-pitched ranch or split-level roof, a single bad section of eave can let water travel a long way before it shows.",
+  "The Census dates 15% of Randolph's homes to the 1980s. Trim on houses from that decade is often finger-jointed pine or plywood soffit, and after this many winters it tends to fail at the joints and ends: the bottom of a corner board near the ground, a garage door casing hit by splashback, a fascia joint where two boards meet behind the gutter.",
+  "Older houses have different trim but the same weak points. A window sill that holds water, a porch post base that sits in a puddle, a frieze board under a leaking gutter. We probe every suspect piece before pricing, because paint can hide rot until it gives under an awl."
+ ],
+ "materialHeading": "PVC, wood and venting",
+ "material": [
+  "Cellular PVC does not absorb water and holds paint, so it is our choice for fascia, sill noses, corner board ends, garage door casings and porch skirting. On a Greek Revival frieze or a Victorian porch, the visible profile is reproduced in wood or PVC so the house keeps its look. A replacement soffit is vented in proportion to the attic it serves, which helps keep the roof deck cold and reduces the ice that caused the damage."
+ ],
+ "permitHeading": "Permits for trim work",
+ "permit": "Replacing trim in kind is normally treated as repair; rebuilding a porch or altering a roof edge is building work that needs a permit. Randolph's Inspectional Services on the second floor of Town Hall decides which applies, and we file when required. Scraping old painted trim on a house from before 1978 needs lead-safe containment, so ask for the method in writing.",
+ "nearbyHeading": "Trim work from our gallery",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "On a Dutch Colonial in Worcester, 40 miles west of Randolph, we rebuilt the front porch and its trim while the worn cedar shingles came off and blue-grey vinyl went on."
+ },
+ "faqs": [
+  {
+   "q": "Does new fascia fix ice dams?",
+   "a": "No. Ice dams come from heat escaping into the attic. Soffit venting matched to the attic, plus insulation, reduces them, and PVC fascia resists the water that still gets in."
+  },
+  {
+   "q": "My soffit is sagging. Is that only cosmetic?",
+   "a": "Often it means the panel or the wood behind it is wet. We open it to check the rafter tails and fascia before deciding what to replace."
+  },
+  {
+   "q": "Should I replace wood trim with PVC everywhere?",
+   "a": "Not necessarily. PVC suits the places that stay wet. On a period house, wood in the visible profiles may suit the house better."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-24 (B25034); EPA RRP rule; Town of Randolph Inspectional Services; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "stoneham",
+ "meta": "Exterior trim in Stoneham, MA: fascia, soffit, rake boards, corner boards and window casings rebuilt in PVC or wood after ice dam damage.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Stoneham homes: fascia and soffit, rake boards, corner boards, window casings and porch trim. We use cellular PVC where water collects, wood where a profile must match, and vent the soffit to suit the attic. The estimate is free and written.",
+ "housesHeading": "Ice dams and the eaves",
+ "houses": [
+  "Stoneham's ground snow load under the state code is 40 psf, with 30 psf for a flat roof. Snow at those depths, warmed from below by an under-insulated attic, melts and runs to the eave, where it refreezes as an ice dam. Water then backs up under the roofing and into the fascia board behind the gutter, the soffit under it and the rafter ends. Peeling paint in a line just under the gutter, a soffit panel that sags, or stains on the fascia face are the early signs.",
+  "With a typical home dating from 1964, much of the town's trim is the plain kind of the post-war years: a flat fascia, a plywood soffit, rake boards and narrow casings. Plywood soffit delaminates once it gets wet, and the fascia behind an aluminium gutter can rot for years before it shows. We take the gutter down, probe the fascia and rafter tails, and replace what is soft.",
+  "Lower down, corner boards rot where they touch the ground or a mulch bed, and window sills rot where they pitch back toward the house. These are cut out and replaced with their bottoms held above grade and sills sloped to drain."
+ ],
+ "materialHeading": "Cellular PVC or wood",
+ "material": [
+  "Cellular PVC does not absorb water, so it belongs at the fascia, the soffit, the bottom of corner boards and any piece that sits near a roof or the ground. It cuts and mills like wood, can be bent with heat for a curve, and takes paint. Primed wood still makes sense for a moulding or bracket that has to match the original on an older house. Soffit replacement is the moment to add vents matched to the attic, since a ventilated eave runs colder and forms fewer ice dams. Ask at the estimate which pieces will be PVC, how the gutters will be handled and whether the attic venting is included."
+ ],
+ "permitHeading": "Trim and paperwork",
+ "permit": "Replacing trim in kind is generally an ordinary repair; rebuilding a porch or changing a roof edge may need a permit. Stoneham's Building Department decides and receives applications online, and we file as the contractor. On old paint, ask how chips and dust will be kept out of the soil and gardens.",
+ "nearbyHeading": "A trim job we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 3 miles west, we built a curved casing in PVC for a Palladian window, templated and cut on site because no stock piece fit, and set it before the siding went on."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace only the rotted section of fascia?",
+   "a": "Yes, if the rest is sound. The joint is scarfed and sealed so it does not open, and the new piece is painted to match."
+  },
+  {
+   "q": "Do I need new gutters with new fascia?",
+   "a": "Not always. Sound gutters come off and go back on the new board. Gutters that leak at the seams are worth replacing at the same time."
+  },
+  {
+   "q": "Why is my soffit stained black?",
+   "a": "Usually moisture from an ice dam or a leaking gutter, sometimes mould from poor attic ventilation. Both are worth opening up to find out."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-24 (B25035); Town of Stoneham Building Department (stoneham-ma.gov, read 2026-12-23); our project records."
+}

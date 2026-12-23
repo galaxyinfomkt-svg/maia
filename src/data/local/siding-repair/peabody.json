@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "peabody",
+ "meta": "Siding repair in Peabody, MA: storm-loosened panels, holes and leaks traced to the flashing, with matching panels borrowed from a hidden wall.",
+ "answer": "Maia Construction repairs siding in Peabody: panels blown loose, cracked or holed, leaks behind the wall, and storm damage. We find the cause before patching, match faded colour by moving panels from a hidden wall, and photograph damage for insurance. Estimates are written and free.",
+ "housesHeading": "Repairs on shared walls and gusty days",
+ "houses": [
+  "The Census counts 2,055 two-unit buildings and 1,135 three- or four-unit buildings in Peabody, so 18% of its homes sit in two-to-four-family structures. On a two-family, one owner's side may be repaired while the other's is not, and the patch has to look right beside siding nobody plans to replace. That is where matching becomes the whole job.",
+  "Faded siding never matches new stock, even under the same colour name. The practical answer is to take panels from an elevation nobody sees, such as a back wall behind a fence or the inside of a porch, put them where the damage is, and install the new panels in the hidden spot. Older vinyl profiles are often discontinued; when no match exists, the repair is planned to break at a corner or a window line, where a change reads as intentional.",
+  "A leak inside usually starts a few feet away from the stain. Water on a ceiling under a second-floor window can come from a missing kick-out flashing at a roof edge or a window head with no drip cap. We open the siding where the water enters the wall, not where it shows, and fix the flashing before closing up. When rot has run far enough that patching is money poorly spent, we say so plainly."
+ ],
+ "materialHeading": "What a repair is made of",
+ "material": [
+  "A repair uses the same family of material as the wall: a vinyl panel of the matching profile, a fiber-cement board, a wood clapboard or a cedar shingle. A zip tool unlocks vinyl without tearing it; wood and fiber cement are cut out at a stud and spliced with flashing behind the joint. After a wind event, the record matters as much as the fix, so we photograph the damage, the cause and the finished work for an insurance adjuster."
+ ],
+ "permitHeading": "Small repairs and the permit",
+ "permit": "A small repair in kind, a few panels or a section of clapboard, is usually an ordinary repair that the state code can exempt from a permit, and Peabody's Inspectional Services Department makes that call. When a repair grows into re-siding a wall, we file the permit through the city's online portal. Every repair still gets a written price, and anything over $1,000 gets the full contract state law requires.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "A storm blew off a few panels. Can you put the same ones back?",
+   "a": "If they were not cracked or bent, yes. Old vinyl that has gone brittle often breaks when it is re-locked, so we come with matching stock or a plan to borrow from a hidden wall."
+  },
+  {
+   "q": "My neighbor's half of our two-family has different siding. Can my repair blend in?",
+   "a": "The repair is matched to your half, not your neighbor's. Where the two halves meet, the work ends at a trim board so the line between them stays clean."
+  },
+  {
+   "q": "When is repair no longer worth it?",
+   "a": "When the damage covers most of a wall, when the profile is discontinued and no hidden wall has panels to spare, or when the sheathing is soft in many places. Then replacing the wall is the better spend, and we tell you that."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR; M.G.L. c. 142A; City of Peabody Building Inspectors page (peabody-ma.gov, read 2026-12-23)."
+}

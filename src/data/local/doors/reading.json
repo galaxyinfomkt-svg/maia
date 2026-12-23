@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "reading",
+ "meta": "Entry, patio and storm doors in Reading, MA: sill pans under every threshold, units fixed to the framing, fiberglass or insulated steel. Written estimate.",
+ "answer": "Maia Construction replaces entry doors, sliding and French patio doors and storm doors in Reading homes. Every threshold sits on a sill pan, each unit is fastened through to the framing with long hinge screws, and no opening is left unsecured overnight. The estimate is written and free.",
+ "housesHeading": "Front doors, side doors and shared entries",
+ "houses": [
+  "Most of Reading is owner-occupied, 82% by the Census, and 71% of its homes are single-family houses, so a typical door job here is the front entry, a kitchen side door or the slider onto a back deck. The town also has 1,856 homes in buildings of five or more units, plus 377 in two-family and 323 in three- or four-unit buildings, where a shared entry or a set of back doors gets heavy daily use and has to close and latch every time.",
+  "A door that sticks, drafts or lets water under it is usually suffering from its opening, not its slab. The common causes are a threshold set with no sill pan, so water finds the subfloor; framing that has settled out of square, so the door binds at the head; and a threshold at the wrong height for the floor inside. Replacing the door without correcting those leaves the new unit with the same problem. The rough opening is checked for level and plumb before the new unit is ordered, and the sill is probed for rot.",
+  "Installation follows the same order on every door. A formed or flexible sill pan goes in first, turned up at the back and sides. The unit is set, shimmed at the hinges and the strike, and fixed through to the framing, with long screws through the top hinge into the stud so the door does not sag. The gap is filled with low-expansion foam, the exterior is flashed into the wall, and the casing is finished inside and out."
+ ],
+ "materialHeading": "Fiberglass, steel, patio and storm",
+ "material": [
+  "A fiberglass entry door holds its shape through freeze and thaw, does not dent or rust, and can be finished with a wood-grain stain or paint. Insulated steel is a sound choice for a covered entry where it is shaded from direct sun and splash. Sliding patio doors suit a deck with limited swing room, while French doors give a wider opening and a more traditional look. A storm door protects a wood or painted front door and adds a layer against drafts. At the estimate, ask for the threshold detail and the frame material in writing."
+ ],
+ "permitHeading": "Permits for door work",
+ "permit": "Replacing a door in an existing opening the same size is often treated as a repair, while widening an opening or adding a new door is permitted work. The Reading Building Department at Town Hall rules on which one applies; applications go through the town's online system with the contract attached. Inside a local historic district, a visible change to a front entry can need commission review first.",
+ "nearbyHeading": "Doors we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "We have not yet photographed a Reading door job. Our door project on record is in Norfolk, 30 miles southwest: a sliding patio door replacement and a fiberglass entry door with sidelights, each set, insulated and cased."
+ },
+ "faqs": [
+  {
+   "q": "Do you install ProVia storm doors?",
+   "a": "Yes, we have installed ProVia storm doors. The estimate names the model, glass and hardware chosen for your entry."
+  },
+  {
+   "q": "My door leaks at the bottom in heavy rain. Is it the door?",
+   "a": "More often it is the threshold or the missing sill pan beneath it. Water runs under a threshold set flat on the subfloor and rots the sill, and the fix starts there."
+  },
+  {
+   "q": "Can a new slider go where my old one is?",
+   "a": "Yes, in most cases. The opening is measured and checked for square, and a new pan and flashing go in before the unit is set."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); Town of Reading Building Department (readingma.gov, read 2026-12-23 via search summary); Google review (July 2026); our project records."
+}

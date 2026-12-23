@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "braintree",
+ "meta": "Siding replacement in Braintree, MA: full tear-off to sheathing on 1940s and 1950s houses, asbestos-cement layers, sheathing repair at an agreed rate.",
+ "answer": "On a Braintree re-side, Maia Construction strips the walls to bare sheathing, fixes and documents any rotted boards or sills, then wraps and flashes the house before new cladding goes up. Rot that only shows once the old siding is off is charged at a rate set down in our free estimate.",
+ "housesHeading": "Layers on a Braintree house from 1957",
+ "houses": [
+  "The Census gives Braintree a typical build year of 1957, and the decades around it are heavy: 10% of the town's homes date from the 1940s and 18% from the 1950s. Houses from those years have often been covered over once already. Stripping one can expose vinyl or aluminium laid over the first cladding, and now and then two coverings stacked on top, each fastened through the one beneath.",
+  "Mid-century houses are also where asbestos-cement shingles turn up. Those hard, brittle shingles were common on postwar homes and are frequently hidden under later siding. MassDEP regulates how that material is taken off and disposed of (310 CMR 7.15), so it is identified before any date is set and dealt with under those rules, never snapped off and thrown in a dumpster.",
+  "With the old skin gone, the boards, sills and the rim framing at the foundation can finally be judged. Plank sheathing from this era can stay dry for decades, then go soft and black under a leaking window or at a corner where gutters spilled over. Every fix is photographed and charged at the price per item settled beforehand, so the bill never runs open. Because 75% of local homes predate 1980 by the Census count, old paint may hold lead; get the dust and debris plan for your house on paper."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "Stripping to the sheathing frees you to choose a cladding on its merits: vinyl for low upkeep, fiber cement for a painted look that does not rot, cedar or wood clapboard where the style of the house asks for it. Laying a new skin over an old one seldom makes sense, since rot and old nails stay buried and the wall grows thicker than the window casings. The signs that a first siding has reached its end are plain enough: vinyl gone brittle and cracking in the cold, aluminium dented and chalking, painted wood that will no longer hold paint."
+ ],
+ "permitHeading": "Permit and the written contract",
+ "permit": "A whole-house re-side is permitted work; Braintree's Building Division accepts the application on its online permitting page, and Maia Construction submits it. Under Chapter 142A, any home improvement job above $1,000 needs a signed contract naming when work begins and ends, how payments fall and our HIC registration, with the deposit held to a third of the total or the cost of special-order material if that is more.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our Natick job, 18 miles west, is the tear-off we have pictures of: a split-level taken down to sheathing, then sided again in grey vinyl over the brick it was built with, finished with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Could there be asbestos under my siding?",
+   "a": "An exposed edge, around a vent or a dryer outlet, often shows a second layer. If it looks like a hard, flat cement shingle, it is tested before the job is planned."
+  },
+  {
+   "q": "Will you replace rotten sheathing?",
+   "a": "Yes. Damaged sheathing, sills and band joists are cut out and replaced, photographed for your records, and billed at the rate written into the estimate."
+  },
+  {
+   "q": "Does a full tear-off affect my windows?",
+   "a": "The trim around every window is redone, and each opening gets new flashing tied into the new wrap. Replacing the windows themselves is a separate decision."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; M.G.L. c. 142A; EPA RRP rule; Town of Braintree Building Division (braintreema.gov, read 2026-12-23 via search summary); our project records."
+}

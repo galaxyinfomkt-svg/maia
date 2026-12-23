@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "weymouth",
+ "meta": "Fiber cement siding in Weymouth, MA: HardiePlank lap and panel, clearances on a wet coastal site, flashed joints, flat-wall checks.",
+ "answer": "Maia Construction puts up fiber cement siding on Weymouth houses, including James Hardie HardiePlank, with every butt joint flashed, cut edges sealed and the bottom course held off grade. Your estimate is free and spells out board, finish and wall prep.",
+ "housesHeading": "A heavy board on a wet site",
+ "houses": [
+  "Fiber cement looks like painted wood, holds paint well and will not rot, but it is a mineral board that can draw water through any edge left raw. That matters in Weymouth, where NOAA's 1991-2020 normals give the town centre about 52 inches of precipitation a year and the town sits at a modest 79 feet above sea level. Low lots near marsh and shore stay damp longer after a storm, so the board's clearances are not optional.",
+  "Those clearances run in four places. The lowest course stands well above finished grade and mulch; boards stop short of roof shingles where a porch or garage roof meets a wall, with step flashing behind; a gap is kept above deck boards and patios; and each butt joint gets a flashing strip behind it. Every cut made on site is sealed before the board goes up.",
+  "The board is also unforgiving of a wall that is not flat. In low sun, fiber cement shows each hollow and crown in the framing behind it, more than vinyl does. On an older Weymouth frame we string each wall, mark the high and low studs and fur or plane before the first board is fastened, because no amount of caulk hides a wave once the siding is painted."
+ ],
+ "materialHeading": "ColorPlus, primed and the trim around them",
+ "material": [
+  "ColorPlus boards come with a baked factory finish and only need touch-up at cut ends. Primed boards are painted after they go up, which suits an owner who wants a custom color or a period scheme on a house in one of the town's Register districts. Corners and casings are usually built from matching fiber cement trim or cellular PVC. The board is heavier than vinyl and is fastened into studs, blind-nailed where the profile allows, to the maker's printed instructions, which also govern its warranty."
+ ],
+ "permitHeading": "Permit, dust and the neighbors",
+ "permit": "A fiber cement re-side needs a building permit in Weymouth, filed with the Department of Municipal Licenses and Inspections (Building) on Middle Street; we submit it. Cutting the board raises silica dust, so ask where the cutting station will be set up and how dust is captured, particularly on a tight lot where the next house is close.",
+ "nearbyHeading": "HardiePlank on a carriage house",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber cement job is in Marlborough, 33 miles west: HardiePlank on a newly built carriage house. It shows the board, joints and trim on fresh framing rather than an older coastal wall."
+ },
+ "faqs": [
+  {
+   "q": "Does salt air bother fiber cement?",
+   "a": "The board itself is cement, sand and cellulose fiber, and it does not corrode. Fasteners and flashing are what to watch near the shore, so the scope should name corrosion-resistant nails and metal."
+  },
+  {
+   "q": "Lap or shingle-style panels?",
+   "a": "Lap suits most walls; shingle panels give a cedar look on gables and dormers without cedar's upkeep. Both are fastened and flashed the same way."
+  },
+  {
+   "q": "Can I paint ColorPlus later?",
+   "a": "Yes, it takes paint like primed board. Many owners leave it alone for years and repaint when they want a new color."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; James Hardie installation instructions; Town of Weymouth Building Permit Information (read 2026-12-23 via search summary); our project records."
+}

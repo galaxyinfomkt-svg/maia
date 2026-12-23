@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "lynn",
+ "meta": "Cedar shingle siding in Lynn, MA: shingled gables on Queen Anne and Craftsman houses, stainless nails near the shore, repairs woven into old walls.",
+ "answer": "Maia Construction shingles new cedar walls and mends old ones in Lynn. Courses are laid by hand with offset joints, two corrosion-resistant nails per shingle and a breathable backing, and damaged patches are woven into what is already on the house. Estimates are written and free.",
+ "housesHeading": "Shingle walls in a seaside city",
+ "houses": [
+  "Shingles belong to Lynn's late-Victorian and early-1900s houses. The state inventory records 113 Queen Anne and 66 Craftsman buildings in the city, two styles that often put cedar on upper floors and gables above a clapboard first storey, sometimes cut into fish-scale or diamond patterns. Repairing those walls means matching the shape as well as the size and colour.",
+  "Salt and frost attack from opposite sides. Near the shore, bare steel nails corrode and bleed rust down the cedar, so stainless or hot-dipped galvanized nails go in, two to a shingle, hidden by the course above. Frost works on the back: the NOAA normals give Lynn 96 frost nights a year, as few as 68 or as many as 113 in a given winter, and a shingle that cannot dry behind cups and splits after repeated freezing. A rainscreen mat or breathable wrap leaves room for air.",
+  "Good coursing shows from the sidewalk. Joints are staggered by an inch and a half or more from the course below, exposure stays even from corner to corner, and courses are planned so they meet window heads. The lowest course is kept up off the soil so it does not wick water from the ground."
+ ],
+ "materialHeading": "Species, finish and fancy cuts",
+ "material": [
+  "Red cedar holds its shape and takes stain well; white cedar weathers to the grey of a beach cottage. Pre-finished shingles, dipped in stain or primer at the mill, save a painting step and protect every face of each shingle. Fancy-cut shingles for gables come in the old patterns. New natural shingles start much lighter than a weathered wall and blend in over time; on a repair, that difference is part of the plan."
+ ],
+ "permitHeading": "Filing for a shingle job",
+ "permit": "Re-shingling a wall or a whole house is permitted through Lynn Inspectional Services at City Hall, which takes applications online at lynnisdportal.com. A few replaced shingles count as an ordinary repair, which can be exempt; the department makes that call.",
+ "nearbyHeading": "Cedar coursing we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our closest shingle job lies 9 miles northwest of Lynn, in Reading. There, western red cedar was laid course by course on an addition with a gambrel roof, and white corner boards and trim finished the walls."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the fish-scale shingles on my gable?",
+   "a": "Yes. Fancy-cut shingles are made in several standard shapes, and odd patterns can be cut by hand from square shingles."
+  },
+  {
+   "q": "Why are my shingles cupping?",
+   "a": "Usually moisture trapped behind them, or shingles that are too wide and nailed too far from the edges. On a wall with no drying gap, cupping tends to come back after replacement unless the backing is changed."
+  },
+  {
+   "q": "Should I paint or stain new cedar?",
+   "a": "Either works. Stain soaks in and wears away gradually; paint forms a film that must be scraped when it fails. Bare cedar needs neither."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS 1991-2020 normals; City of Lynn Inspectional Services page (read via search summary 2026-12-23); our project records."
+}

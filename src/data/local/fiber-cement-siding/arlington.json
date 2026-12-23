@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "arlington",
+ "meta": "Fiber cement siding in Arlington, MA: a painted-wood look with no rot, walls checked flat first, every joint flashed, clearances kept at roofs.",
+ "answer": "Maia Construction installs fiber cement siding on Arlington homes, including James Hardie HardiePlank, cut with dust control and flashed behind every butt joint. Walls are checked for flatness before the first board, clearances are held at roofs and decks, and the written estimate is free.",
+ "housesHeading": "A heavy board on an older frame",
+ "houses": [
+  "Arlington's median home value in the Census is $933,800, and on houses worth that much owners often want a painted-wood look that will not rot or need scraping every few years. Fiber cement delivers that look, but it is a heavier and more rigid board than vinyl or wood, and it shows every dip in the wall it is nailed to. On an older frame, where studs may have bowed and boards have shrunk, low sun across a long wall will pick out each high and low spot.",
+  "So the wall is checked before anything is ordered. A long straightedge and a string line along the wall show where shims or a planed stud are needed, and those corrections are made on the sheathing. Skipping that step is the most common reason a fiber cement job looks wavy even when every board was installed to spec.",
+  "Clearances are the second rule. Fiber cement must be held off the ground, off a roof where a wall rises above it, and off a deck or porch floor, because the cut ends wick water. On a house with a porch roof at each floor that is several transitions to plan, each with a kick-out flashing and a gap above the shingles. Every butt joint gets a flashing strip behind it, cut edges are sealed, and boards are blind-nailed where the profile allows."
+ ],
+ "materialHeading": "Factory color or primed board",
+ "material": [
+  "Boards come factory-finished (ColorPlus) or primed for painting on site. Factory color has a baked finish and arrives with matching touch-up paint for cut ends; primed board lets you pick any color and is painted once the wall is up. Lap is the usual profile, with panel and shingle forms for gables. The maker's warranty depends on installing to its instructions, which is one more reason the clearances and joint flashing are non-negotiable."
+ ],
+ "permitHeading": "Permit and dust",
+ "permit": "New siding in Arlington is filed for a building permit with Inspectional Services through the online portal, and we submit it. Cutting fiber cement makes fine silica dust, so boards are cut with a dust-collecting saw or shears, and on a tight lot the cutting station is set away from the neighbor's windows.",
+ "nearbyHeading": "HardiePlank we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Twenty-one miles west in Marlborough, we sided a new carriage house in HardiePlank fiber cement. It is new construction, so it shows the board, joints and trim rather than the wall correction an older Arlington frame needs."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement worth it over vinyl on our house?",
+   "a": "It costs more and weighs more, and in return it does not rot, does not burn, and looks like painted wood up close. On a house where the painted look matters, it usually makes sense."
+  },
+  {
+   "q": "Will it need painting?",
+   "a": "Factory-finished board holds its color for many years; primed board is painted like wood but holds paint longer, because the board does not move with moisture."
+  },
+  {
+   "q": "Can fiber cement go over our old siding?",
+   "a": "No. It needs a flat, sound wall to fasten to, so the old layers come off first."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (median value); Town of Arlington Inspectional Services (read 2026-12-23 via search summary); James Hardie installation instructions; our project records."
+}

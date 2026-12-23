@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "saugus",
+ "meta": "Siding replacement in Saugus, MA: full tear-off to the sheathing on 1960s houses, old layers and asbestos-cement underneath, repairs priced in advance.",
+ "answer": "On a Saugus re-side, Maia Construction takes the house down to bare sheathing, every old layer included, fixes what that exposes, then builds the wall back up with new drainable wrap and flashed openings. Hidden damage is photographed and billed at a rate fixed in advance in the free written estimate.",
+ "housesHeading": "What comes off a Saugus wall",
+ "houses": [
+  "The typical home in Saugus was built in 1962, according to the Census, and 72% of the housing predates 1980. A house of that age has usually been re-sided at least once, and the first siding was rarely taken off. A tear-off can uncover vinyl over aluminium, aluminium over wood clapboard, or a mid-century layer of asbestos-cement shingles beneath all of it.",
+  "Asbestos-cement shingles were a common cladding in the 1950s and 1960s, decades that together hold 26% of the town's homes. Their removal and disposal fall under MassDEP rules, 310 CMR 7.15, and have to be planned before the job starts rather than discovered with a pry bar. When the old layer is in doubt, a sample is tested first.",
+  "With the siding gone, the sheathing shows what the years did. Boards on older framing may be split or loose; plywood can be delaminated under openings nobody flashed. The mudsill and rim joist along the foundation get probed wherever water has run down behind the cladding. Every repair is photographed, and its cost follows the rate set in the estimate, so a soft sill never turns into a blank check."
+ ],
+ "materialHeading": "Starting over on a clean wall",
+ "material": [
+  "With everything off, switching material takes little extra effort. Whatever goes back on, whether vinyl, cedar, clapboard or fiber-cement plank, sits on the same base: drainable housewrap with taped seams, sill pans and head flashing at every window and door, and kick-out flashing where a roof edge meets the wall. Covering old siding with new is rarely the right call; it buries damaged sheathing, leaves window and door casings recessed behind the new face, and leaves the next owner one more layer to remove."
+ ],
+ "permitHeading": "Permit, contract and old paint",
+ "permit": "Saugus treats re-siding as building-permit work, filed with Inspectional Services at Town Hall on the town's standard form; we submit it as the contractor. Under c. 142A the contract has to name a start date and a completion date, a payment schedule and our HIC number, and the deposit cannot exceed a third of the price unless special-order material costs more. Painted siding and trim on an older house may carry lead, so ask in writing how containment and cleanup will be handled.",
+ "nearbyHeading": "A tear-off in our gallery",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Twenty-one miles southwest, in Natick, our gallery has a split-level taken down to its sheathing. Grey vinyl now runs above its original brick, set off by black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell whether there is asbestos siding under my vinyl?",
+   "a": "Look behind a removed vent cover or at the edge of a corner board. Flat, rigid shingles with a pressed texture are a warning sign; only a lab test confirms it."
+  },
+  {
+   "q": "Should windows be replaced at the same time?",
+   "a": "If they are near the end of their life, do both together: flashing each opening is far simpler while the walls are open. Window choices are covered on our windows page."
+  },
+  {
+   "q": "What happens if you find rot?",
+   "a": "It is photographed, shown to you, and repaired at the rate written into the estimate before any new wrap goes on."
+  }
+ ],
+ "derived": {
+  "26": "12+14"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; M.G.L. c. 142A; EPA RRP rule (40 CFR 745); Town of Saugus Inspectional Services (read via search summary 2026-12-23); our project records."
+}
