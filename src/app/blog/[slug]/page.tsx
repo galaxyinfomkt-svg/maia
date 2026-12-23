@@ -1629,6 +1629,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 </Link>
               </p>
 
+              {/* Closing call and social links: identical on every post, so they
+                  are the article footer, not part of the article text. */}
+              <footer>
               {/* CTA: jumps to the estimate form at the end of this page */}
               <div className="mt-12 p-8 bg-gradient-to-r from-slate-900 to-blue-900 rounded-2xl text-white">
                 <h3 className="text-2xl font-bold mb-4">Want a price for your house?</h3>
@@ -1686,13 +1689,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   </a>
                 </div>
               </div>
+              </footer>
             </div>
 
             {/* Sidebar */}
-            <div className="lg:col-span-1">
+            <aside className="lg:col-span-1">
               <div className="sticky top-24 space-y-8">
                 {/* Recent Posts */}
-                <div className="bg-slate-50 rounded-2xl p-6">
+                <nav aria-label="Recent posts" className="bg-slate-50 rounded-2xl p-6">
                   <h3 className="text-xl font-bold text-slate-900 mb-4">Recent Posts</h3>
                   <div className="space-y-4">
                     {recentPosts.map((recentPost) => (
@@ -1714,10 +1718,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                       </Link>
                     ))}
                   </div>
-                </div>
+                </nav>
 
                 {/* Related service: one service page per article (lib/related.ts) */}
-                <div className="bg-white rounded-2xl p-6 border border-slate-200">
+                <nav aria-label="Related service" className="bg-white rounded-2xl p-6 border border-slate-200">
                   <h3 className="text-xl font-bold text-slate-900 mb-4">Related Service</h3>
                   <Link
                     href={`/services/${relatedService.slug}/`}
@@ -1729,10 +1733,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   <Link href="/services/" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-amber-700 underline underline-offset-4">
                     All services
                   </Link>
-                </div>
+                </nav>
 
                 {/* Contact Card */}
-                <div className="bg-slate-900 rounded-2xl p-6 text-white">
+                <footer className="bg-slate-900 rounded-2xl p-6 text-white">
                   <h3 className="text-xl font-bold mb-4">Need Help?</h3>
                   <p className="text-white/80 mb-4">
                     Our experts are here to answer your questions.
@@ -1743,9 +1747,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   >
                     {PHONE}
                   </a>
-                </div>
+                </footer>
               </div>
-            </div>
+            </aside>
           </div>
         </div>
       </article>

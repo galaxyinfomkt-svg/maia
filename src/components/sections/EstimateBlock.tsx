@@ -19,12 +19,13 @@ export default function EstimateBlock({
   subtitle = 'Tell us about your house. We visit, measure and send you a written price.',
 }: EstimateBlockProps) {
   return (
-    <section id="estimate" className="scroll-mt-28 bg-slate-900 py-16">
+    <aside id="estimate" aria-label="Free estimate request" className="scroll-mt-28 bg-slate-900 py-16">
       <div className="container mx-auto px-4">
         <div className="mx-auto max-w-xl text-center">
           <h2 className="text-3xl font-bold text-white mb-3">{title}</h2>
           <p className="text-white/80 mb-6">{subtitle}</p>
           <ContactForm lazy />
+          <footer>
           <ProofLine tone="dark" className="mt-3" />
           <p className="text-sm text-white/70">
             No obligation. Prefer to talk?{' '}
@@ -36,8 +37,9 @@ export default function EstimateBlock({
               Privacy
             </Link>
           </p>
+          </footer>
         </div>
       </div>
-    </section>
+    </aside>
   );
 }

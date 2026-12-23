@@ -26,9 +26,11 @@ export default function CTASection({
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
           {displayTitle}
         </h2>
-        <p className="text-xl text-white/90 mb-6 max-w-2xl mx-auto">
-          {subtitle}
-        </p>
+        {subtitle && (
+          <p className="text-xl text-white/90 mb-6 max-w-2xl mx-auto">
+            {subtitle}
+          </p>
+        )}
 
         {/* Trust indicators */}
         {!compact && (

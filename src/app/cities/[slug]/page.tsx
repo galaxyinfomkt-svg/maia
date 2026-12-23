@@ -12,6 +12,7 @@ import { services } from '@/lib/services';
 import { getCityContent, townComparison, SOURCES_NOTE } from '@/lib/local-content';
 import { SITE_NAME, SITE_URL, PHONE, heroPhotoFor } from '@/lib/constants';
 import { AVERAGE_RATING, GOOGLE_REVIEW_COUNT, reviewsFor } from '@/lib/reviews';
+import { getCityPage } from '@/lib/city-pages';
 
 interface CityPageProps {
   params: Promise<{ slug: string }>;
@@ -26,7 +27,9 @@ export async function generateMetadata({ params }: CityPageProps): Promise<Metad
   const city = getCityBySlug(slug);
   if (!city) return {};
 
-  const { title, description } = getCityContent(city);
+  const { title, description: computed } = getCityContent(city);
+  // A written town page brings its own description.
+  const description = getCityPage(city.slug)?.meta ?? computed;
   const url = `${SITE_URL}/cities/${city.slug}/`;
 
   return {
@@ -43,6 +46,8 @@ export default async function CityPage({ params }: CityPageProps) {
   if (!city) notFound();
 
   const local = getCityContent(city);
+  const authored = getCityPage(city.slug);
+  const faqs = authored ? authored.faqs : local.faqs;
   const comparison = townComparison(city);
   const [review] = reviewsFor(`city-${city.slug}`, 1);
   const pageUrl = `${SITE_URL}/cities/${city.slug}/`;
@@ -86,7 +91,7 @@ export default async function CityPage({ params }: CityPageProps) {
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: local.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   };
 
   return (
@@ -96,7 +101,7 @@ export default async function CityPage({ params }: CityPageProps) {
       <JsonLd data={faqSchema} />
 
       <HeroWithForm
-        badge={`${city.name}, MA · ${AVERAGE_RATING} on Google`}
+        badge={`${city.name}, MA · ${city.county} County`}
         title={
           <>
             Siding Contractor in{' '}
@@ -113,6 +118,29 @@ export default async function CityPage({ params }: CityPageProps) {
         </div>
       </div>
 
+      {authored ? (
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-3xl mx-auto">
+              {/* Written for this town (src/data/city/<slug>.json). */}
+              <p className="text-xl text-slate-900 leading-relaxed">{authored.intro}</p>
+              {authored.sections.map((sec) => (
+                <div key={sec.heading}>
+                  <h2 className="mt-12 text-3xl font-bold text-slate-900 mb-5">{sec.heading}</h2>
+                  {sec.paragraphs.map((para) => (
+                    <p key={para.slice(0, 40)} className="mt-4 text-lg text-gray-700 leading-relaxed">
+                      {para}
+                    </p>
+                  ))}
+                </div>
+              ))}
+              <footer>
+                <p className="mt-8 text-xs text-gray-500">Sources: {authored.sources}</p>
+              </footer>
+            </div>
+          </div>
+        </section>
+      ) : (
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto">
@@ -190,7 +218,9 @@ export default async function CityPage({ params }: CityPageProps) {
                 ))}
               </ul>
             </div>
-            <p className="mt-4 text-xs text-gray-500">{SOURCES_NOTE}</p>
+            <footer>
+              <p className="mt-4 text-xs text-gray-500">{SOURCES_NOTE}</p>
+            </footer>
             {local.neighbourhoods.length > 0 && (
               <div className="mt-8">
                 <h3 className="text-lg font-bold text-slate-900 mb-3">Parts of {city.name} we work in</h3>
@@ -204,9 +234,10 @@ export default async function CityPage({ params }: CityPageProps) {
           </div>
         </div>
       </section>
+      )}
 
-      {/* ── The nine service pages for this town ── */}
-      <section className="py-16 bg-slate-50">
+      {/* ── The nine service pages for this town: a list of links, so a nav ── */}
+      <nav aria-label={`Our services in ${city.name}`} className="py-16 bg-slate-50">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8">Our services in {city.name}</h2>
@@ -219,7 +250,7 @@ export default async function CityPage({ params }: CityPageProps) {
             </div>
           </div>
         </div>
-      </section>
+      </nav>
 
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
@@ -240,15 +271,18 @@ export default async function CityPage({ params }: CityPageProps) {
                 </Link>
               ))}
             </div>
-            <ul className="mt-6 space-y-1 text-gray-700">
-              {local.jobLines.map((line) => (
-                <li key={line}>{line}</li>
-              ))}
-            </ul>
+            {!authored && (
+              <ul className="mt-6 space-y-1 text-gray-700">
+                {local.jobLines.map((line) => (
+                  <li key={line}>{line}</li>
+                ))}
+              </ul>
+            )}
           </div>
         </div>
       </section>
 
+      {!authored && (
       <section className="py-12 bg-slate-900 text-white">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
@@ -264,6 +298,7 @@ export default async function CityPage({ params }: CityPageProps) {
           </div>
         </div>
       </section>
+      )}
 
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
@@ -271,7 +306,7 @@ export default async function CityPage({ params }: CityPageProps) {
             <div>
               <h2 className="text-2xl font-bold text-slate-900 mb-6">Questions from {city.name}</h2>
               <div className="space-y-3">
-                {local.faqs.map((f) => (
+                {faqs.map((f) => (
                   <details key={f.q} className="bg-slate-50 rounded-xl border border-slate-200 group">
                     <summary className="px-5 py-4 cursor-pointer font-bold text-slate-900">{f.q}</summary>
                     <p className="px-5 pb-4 text-gray-700 leading-relaxed">{f.a}</p>
@@ -279,7 +314,7 @@ export default async function CityPage({ params }: CityPageProps) {
                 ))}
               </div>
             </div>
-            <div>
+            <nav aria-label={`Towns next to ${city.name}`}>
               <h2 className="text-2xl font-bold text-slate-900 mb-6">Towns next to {city.name}</h2>
               <ul className="space-y-2">
                 {local.neighbours.map((n) => (
@@ -292,12 +327,12 @@ export default async function CityPage({ params }: CityPageProps) {
                 ))}
               </ul>
               <Link href="/cities" className="mt-5 inline-block text-sm font-semibold text-amber-700 hover:underline">All 109 towns we serve</Link>
-            </div>
+            </nav>
           </div>
         </div>
       </section>
 
-      <CTASection title={`Free estimate in ${city.name}`} subtitle={`Call ${PHONE} or request a quote.`} cityName={city.name} compact />
+      <CTASection title={`Free estimate in ${city.name}`} subtitle="" cityName={city.name} compact />
     </>
   );
 }

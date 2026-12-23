@@ -116,7 +116,7 @@ export default async function ServiceCityPage({ params }: ServiceCityPageProps) 
       {faqSchema && <JsonLd data={faqSchema} />}
 
       <HeroWithForm
-        badge={`${city.name}, MA · ${AVERAGE_RATING} on Google`}
+        badge={`${city.name}, MA · ${city.county} County`}
         title={
           <>
             <span className="bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 bg-clip-text text-transparent">
@@ -225,29 +225,22 @@ export default async function ServiceCityPage({ params }: ServiceCityPageProps) 
                     </div>
                   ))}
                 </dl>
-                <p className="mt-10 text-lg text-gray-800">
-                  What is included, how the job runs and what it costs are on the{' '}
-                  <Link href={`/services/${service.slug}`} className="font-semibold text-amber-700 hover:underline">
-                    {service.name} page
-                  </Link>
-                  .
-                </p>
-                <p className="mt-6 text-xs text-gray-500">Sources: {authored.sources}</p>
+                {/* Pointer to the service page and the source line: the same
+                    wording on every authored page, so it is the section footer. */}
+                <footer>
+                  <p className="mt-10 text-lg text-gray-800">
+                    What is included, how the job runs and what it costs are on the{' '}
+                    <Link href={`/services/${service.slug}`} className="font-semibold text-amber-700 hover:underline">
+                      {service.name} page
+                    </Link>
+                    .
+                  </p>
+                  <p className="mt-6 text-xs text-gray-500">Sources: {authored.sources}</p>
+                </footer>
               </div>
             </div>
           </section>
 
-          <section className="py-10 bg-slate-900 text-white">
-            <div className="container mx-auto px-4 text-center">
-              <p className="font-semibold">
-                <span className="text-amber-400" aria-hidden="true">★★★★★ </span>
-                {AVERAGE_RATING} from {GOOGLE_REVIEW_COUNT} Google reviews
-              </p>
-              <Link href="/reviews" className="mt-2 inline-block font-semibold text-amber-400 hover:underline">
-                Read all our reviews
-              </Link>
-            </div>
-          </section>
         </>
       ) : (
         <>
@@ -465,7 +458,7 @@ export default async function ServiceCityPage({ params }: ServiceCityPageProps) 
 
       <CTASection
         title={`Free ${service.name.toLowerCase()} estimate in ${city.name}`}
-        subtitle={`Call ${PHONE} or request a quote.`}
+        subtitle=""
         cityName={city.name}
         compact
       />

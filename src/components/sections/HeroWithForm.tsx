@@ -73,22 +73,23 @@ export default function HeroWithForm({
               </p>
             )}
 
-            {/* One line of proof instead of three vague badges. On a phone it
-                sits under the form (below), next to the submit button. */}
-            <ProofLine tone="dark" className="hidden lg:block" />
           </div>
 
           {/* Right: Contact Form */}
-          <div id="estimate" className="scroll-mt-28">
+          {/* The estimate form and its proof line are the same on every page,
+              so they sit in an aside with a footer, outside the page's own text. */}
+          <aside id="estimate" aria-label="Free estimate request" className="scroll-mt-28">
             <ContactForm />
-            <ProofLine tone="dark" className="mt-2" />
-            <p className="text-sm text-white/80">
-              No obligation. We never share your details.{' '}
-              <Link href="/privacy/" className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-white">
-                Privacy
-              </Link>
-            </p>
-          </div>
+            <footer>
+              <ProofLine tone="dark" className="mt-2" />
+              <p className="text-sm text-white/80">
+                No obligation. We never share your details.{' '}
+                <Link href="/privacy/" className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-white">
+                  Privacy
+                </Link>
+              </p>
+            </footer>
+          </aside>
         </div>
       </div>
     </section>
