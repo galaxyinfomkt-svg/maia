@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "lexington",
+ "meta": "Siding repair in Lexington, MA: loose and cracked panels, leaks traced to their source, faded colour matched from hidden walls, storm damage photographed.",
+ "answer": "Maia Construction repairs siding on Lexington homes by finding the cause of the damage first, then replacing only the panels, boards or shingles that need it. Where faded colour will not match new stock, we borrow pieces from a hidden wall. There is no charge for the written estimate.",
+ "housesHeading": "Freeze, thaw and the damage that follows",
+ "houses": [
+  "NOAA's 1991-2020 averages give the town centre 131 nights a year at or below freezing, and the yearly count has ranged from 107 to 150. On each of those nights, water that worked into a crack or behind a loose lap freezes and expands, and each thaw lets it travel a little further. A hairline split in an old vinyl panel opens into a gap; a nail that backed out slightly in the autumn is fully loose by spring. Small damage compounds this way over one winter, which is why a repair is cheaper done early.",
+  "The same records average 48 inches of precipitation a year. Water that gets behind siding rarely shows up where it went in. A stain on a ceiling or a soft patch of drywall is often fed by a failed flashing several feet away: an unflashed window head above, a roof-to-wall joint without a kick-out, a deck ledger fixed to the wall with no cap over it. We trace the path before cutting anything, because replacing the stained section without finding the leak only moves the stain.",
+  "On average there are also 27 days a year when the temperature never climbs above freezing. Vinyl that has aged for decades turns brittle in that cold, and a snow shovel, a ladder foot or a falling branch can crack it. A cracked panel can usually be unlocked from the course above with a zip tool and replaced without disturbing the wall around it, provided the profile is still made or a matching piece can be found."
+ ],
+ "materialHeading": "Matching what is already on the wall",
+ "material": [
+  "Siding fades, so a new panel in the same colour name from the same maker will still read as a patch on a sunny wall. The fix is to take matching pieces from an elevation nobody looks at, behind a garage or a fence for instance, use them where the damage shows, and put the new stock in that hidden spot. Older vinyl profiles are often discontinued, so we take a sample to compare exposure and texture before ordering. On wood clapboard or shingles, the match comes down to the cut and the paint or stain. When rot has spread through the sheathing behind a whole wall, we say so plainly: replacing that wall is a better use of money than a patch that fails again."
+ ],
+ "permitHeading": "Repairs, permits and insurance",
+ "permit": "Small repairs in kind are often exempt from a building permit, but the Lexington Building Office makes that call, and a repair that grows into a full wall can cross the line. If the damage came from a storm or a falling limb, we photograph each section before and after the work so the record can go with an insurance claim. On a house built before 1978, cutting into painted wood brings federal lead-safe rules into play, even on a small repair, so ask how the dust will be handled.",
+ "nearbyHeading": "Nearest photographed job",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed jobs are full installations, not repairs. The closest is five miles northeast in Woburn, a whole exterior in new vinyl with replacement windows; it shows how panels, channels and trim should meet, which is the standard a repair is matched to."
+ },
+ "faqs": [
+  {
+   "q": "A few panels blew off in a storm. Is the rest of the wall affected?",
+   "a": "Check the panels beside the gap. If they lock firmly into each other and the nails hold, the damage is local. If neighbouring panels lift easily by hand, the nailing has failed across the wall and a wider repair is needed."
+  },
+  {
+   "q": "Can you fix the holes left by an old satellite dish or light fixture?",
+   "a": "Yes. The damaged panel is replaced, the holes in the sheathing behind it are sealed, and a mounting block goes in if a fixture is going back."
+  },
+  {
+   "q": "Why does a repair sometimes look a different colour?",
+   "a": "Because the old siding has faded. Ask for borrowed panels from a hidden wall instead of new stock wherever the patch will be seen."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020 normals; EPA RRP rule (40 CFR 745); Town of Lexington Building Office (lexingtonma.gov, read 2026-12-23); our project records."
+}

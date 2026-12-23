@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "lexington",
+ "meta": "Exterior trim in Lexington, MA: fascia, soffit, rake and corner boards rebuilt in cellular PVC or wood, with ice-dam damage and attic venting addressed.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Lexington houses: fascia, soffit, rake boards, corner boards, window casings and porch trim. Rotted wood comes out, cellular PVC goes back where water sits and wood where the house calls for it, and custom profiles are matched. Estimates cost nothing and are written.",
+ "housesHeading": "Snow load, ice dams and the roof edge",
+ "houses": [
+  "The state code sets Lexington's ground snow load at 40 psf and its flat-roof snow load at 30 psf. That much snow spends long stretches on the roof, and the eave is where it does its damage. Heat escaping from the house melts the underside of the snowpack, the water runs down to the cold overhang, freezes, and builds an ice dam. Water backing up behind the dam works under the shingles and into the fascia and soffit. A sagging soffit panel, peeling paint in a line under the gutter, or icicles hanging from inside the soffit are the signs.",
+  "On average the town also sees 4 nights a year at or below zero Fahrenheit. In a cold spell like that, an ice dam can sit for a long time without melting, and the fascia behind it stays wet the whole while.",
+  "Trim is where most exterior rot starts, and the spots are predictable: the fascia behind a gutter, the foot of a corner board where splash-back keeps it wet, a window sill that holds water instead of shedding it, the bottom of a porch column. On a Colonial Revival house, trim is a large part of the design, with deep cornices, returns and pilasters; on a raised ranch it is mostly fascia, soffit and plain casings. Either way, we open the bad sections before pricing, because paint and caulk hide how far the rot runs."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house needs it",
+ "material": [
+  "Cellular PVC does not rot and is white all the way through, so it suits fascia, the base of corner boards, sills and anything near a roof edge. Where a profile is shaped, such as a crown, a bracket or a curved casing, we match it in PVC cut on site or in wood. Sills are pitched to drain away from the wall. When soffit is replaced, its venting is matched to the attic, because an attic that cannot breathe holds the warm air that feeds ice dams. At the estimate, ask what will be replaced and what will merely be covered, and how far the quote assumes the rot runs."
+ ],
+ "permitHeading": "Permits and historic trim",
+ "permit": "Trim repair in kind is usually an ordinary repair, and the Lexington Building Office decides whether a permit applies; we file when one is needed. On a house in a local historic district such as Battle Green or Munroe Tavern, cornices and casings visible from the street can come under the commission's review if the material or profile changes. On houses from before 1978, scraping or cutting painted trim falls under federal lead-safe rules, so ask how chips and dust will be contained.",
+ "nearbyHeading": "A curved casing we built",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Five miles northeast in Woburn, a Palladian window needed a curved casing that no supplier stocks. Our crew templated the arch on the house, cut it from PVC on site, and fitted the siding around it."
+ },
+ "faqs": [
+  {
+   "q": "My gutters overflow and the fascia behind them is soft. Do the gutters have to come off?",
+   "a": "Yes, for a while. The gutter is taken down, the rotted fascia and any damaged rafter ends are replaced, and the gutter goes back on solid board."
+  },
+  {
+   "q": "Can aluminium wrap go over my old trim?",
+   "a": "We would rather not. Wrap hides rot and traps water against the wood. Repairing the wood or replacing it with PVC leaves nothing hidden."
+  },
+  {
+   "q": "Will PVC trim look like plastic on an older house?",
+   "a": "Not once it is painted. PVC takes paint well, and on a period house it is painted in the sheen chosen for the rest of the trim."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); NOAA RCC-ACIS, PRISM 1991-2020 normals; M.G.L. c. 40C; EPA RRP rule; Town of Lexington Building Office (lexingtonma.gov, read 2026-12-23); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "belmont",
+ "meta": "Door replacement in Belmont, MA: entry, patio and storm doors for single homes and two-families, set over sill pans and fixed through to the framing.",
+ "answer": "Maia Construction replaces entry, patio and storm doors in Belmont, setting each one over a sill pan and fixing the frame through to the studs. Our own crew comes from Charlton, and an opening is never left unsecured overnight. The written estimate is free.",
+ "housesHeading": "Hard-working entries and tired openings",
+ "houses": [
+  "On a Belmont two-family the doors work harder than on a single house: a front entry for each unit, often a shared hall door, and a back door onto each porch and stair. The Census counts 65% of the town's occupied homes as owner-occupied, which leaves many units rented, and doors in rented units tend to get heavy daily use from people who did not choose them. Hardware, weatherstrip and thresholds take that wear first.",
+  "Most door trouble is opening trouble. A door that sticks, drafts or leaks at the bottom usually sits in an opening that has settled out of square, or on a sill that was never flashed, and on an old house the wood under the threshold is often soft. We take the old unit out, check the framing for square and level, repair the sill, set a pan under the new threshold so any water that gets past it drains outward, and fix the frame through to the studs with long screws at the hinges so the door holds its line.",
+  "Old houses also put thresholds at odd heights: a porch deck rebuilt higher than the original, a hall floor that has been refinished, a front step that has settled. The new threshold is set to the floor inside and the deck outside, so the door seals without becoming a trip edge, and the porch side is pitched so water runs away from the sill."
+ ],
+ "materialHeading": "Fiberglass, steel and the brands we have hung",
+ "material": [
+  "Fiberglass holds its shape through wet and dry seasons, does not dent or rust and takes paint or stain, which suits an exposed front entry. Insulated steel is strong and costs less but can dent, and it rusts at the bottom if water sits on it, so it belongs at a covered entry or a back door under a porch roof. For patio openings we have installed Pella sliding doors; for storm doors, ProVia, the brand a Google reviewer named in July 2026. At the estimate, ask about the threshold type, the weatherstrip, and whether new casing inside and out is in the price."
+ ],
+ "permitHeading": "Permits and the paperwork",
+ "permit": "Ask the Building Division at 19 Moore Street whether your door job needs a permit. Swapping a unit in the same opening is treated differently from widening an opening, which changes the framing and goes in on a paper application rather than through the online portal. Any residential job over $1,000 needs a written contract with dates, a payment schedule and our HIC number. On a house built before 1978, removing painted casings and old frames comes under the federal lead-safe rule.",
+ "nearbyHeading": "Doors we have photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Twenty-one miles south in Norfolk, we replaced a sliding patio door and installed a fiberglass entry door with sidelights, each set, insulated and finished with full casing. No Belmont door job is photographed yet."
+ },
+ "faqs": [
+  {
+   "q": "How far is your crew from Belmont?",
+   "a": "Our shop in Charlton is 49 road miles away by I-90, Route 20 and Route 60, about 69 minutes without traffic. We also work in neighbouring Arlington, Watertown and Waltham."
+  },
+  {
+   "q": "Will a new door fit our old opening without enlarging it?",
+   "a": "Usually. Doors come in standard sizes and old openings often do not. We either size the unit to the opening or build the opening out to a standard unit, and the written scope says which."
+  },
+  {
+   "q": "Should we add a storm door over a new entry door?",
+   "a": "Over a wood or older door it helps. Over a new insulated door that faces full sun, a glass storm door can trap heat against it, so check the door maker's guidance before adding one."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003); M.G.L. c. 142A; EPA RRP rule; Town of Belmont Building Division and Online Permitting pages (read 2026-12-23); our project records."
+}

@@ -1,0 +1,42 @@
+{
+ "service": "siding-replacement",
+ "city": "watertown",
+ "meta": "Siding replacement in Watertown, MA: full tear-off to the sheathing on pre-war and mid-century houses, layers counted, rot repaired at an agreed rate.",
+ "answer": "Maia Construction replaces siding on Watertown homes by stripping every layer down to the sheathing, repairing what is behind it at a rate agreed in writing, and re-cladding over new drainable wrap and flashing. Our own crew does the work, and the estimate is free.",
+ "housesHeading": "Old houses, several layers deep",
+ "houses": [
+  "The age of Watertown's housing drives this decision. The Census dates 44% of homes to before 1940, and another 19% to the 1940s and 1950s together, so 63% of the town was standing by 1960. A house that old has rarely kept its original skin. The usual history is wood clapboard, then a layer of asbestos-cement or asphalt shingle in the middle of the century, then aluminium or vinyl on top, each fastened over the last. Opening one of these walls can mean taking off two or three claddings before the sheathing shows.",
+  "That is why we price a full tear-off rather than covering over what is there. Every added layer moves the face of the wall outward, so window and door casings end up recessed and need build-outs, and the old siding underneath keeps any moisture it holds against the house. Stripping the wall also lets us see the condition of the board sheathing, the sills on the foundation and the band joist, which are the parts that rot when water has been getting behind siding for decades. Damaged wood is photographed, shown to you and repaired at the rate written into the contract before the new wrap goes on.",
+  "The middle layer deserves care. Asbestos-cement shingles were common on mid-century houses and turn up under later siding; their removal and disposal are regulated by MassDEP, and a sample can be tested before the tear-off is scheduled. On walls that still carry old paint, the lead question matters too. Subtracting the 1970s share from the 78% of homes built before 1980 leaves at least 72% that predate the 1978 cutoff of the federal lead-safe rules, so ask in writing how dust and debris will be contained."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "With the wall open to the studs, the choice of new cladding is wide. Vinyl, fiber cement, cedar shingle and wood clapboard all install over the same base: repaired sheathing, drainable housewrap with taped seams, sill pans and head flashing at every window and door, and kick-out flashing where each porch or bay roof meets the wall. That is also the cheapest moment to add rigid foam behind the siding if the walls are uninsulated, since the casings are being adjusted anyway. We write the material, the wrap and the flashing details into one scope so quotes can be compared line by line."
+ ],
+ "permitHeading": "Permit, contract and debris",
+ "permit": "A full residing needs a building permit from Watertown Inspectional Services, filed through the city's online system; we apply as the contractor under HIC #204634. The contract states the hidden-damage rate, the start and completion dates and the payment schedule required by state law.",
+ "nearbyHeading": "A full replacement we photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "The closest full siding replacement in our gallery is 13 miles southwest in Framingham: a Cape-style house stripped and re-clad in navy-blue vinyl, with the before and after photographed."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if there is asbestos under my siding?",
+   "a": "Asbestos-cement shingles are hard, brittle and often have a dimpled or wavy face. Only a lab test confirms it, and that should happen before any tear-off is scheduled."
+  },
+  {
+   "q": "Can new siding go over the old to save money?",
+   "a": "It is rarely a good idea on an old house. It hides rot, pushes the wall out past the trim and traps whatever moisture the old siding holds."
+  },
+  {
+   "q": "What happens if the sheathing is rotten?",
+   "a": "We photograph it, show you, and replace it at the rate written in the contract. Nothing is closed up before you have seen it."
+  }
+ ],
+ "derived": {
+  "19": "9+10",
+  "72": "78-6"
+ },
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP rule, 40 CFR 745; M.G.L. c. 142A; Watertown Inspectional Services (read 2026-12-23); our project records."
+}

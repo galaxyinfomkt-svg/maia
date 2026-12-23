@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "brookline",
+ "meta": "Vinyl siding in Brookline, MA: insulated or standard panels, hung loose and fastened for a 120 mph design wind, and what district review means for vinyl.",
+ "answer": "Maia Construction installs insulated and standard vinyl siding on Brookline houses, hung so each panel can move and laid over drainable housewrap with flashing at every opening. Our own crew does the work from the shop in Charlton, and the written estimate is free.",
+ "housesHeading": "What a Brookline wall asks of vinyl",
+ "houses": [
+  "Vinyl has to be hung, not nailed tight. A panel can grow or shrink by about a quarter inch between a January night and a July afternoon, so each nail sits in the centre of its slot with room to slide, and panel ends stop short of the J-channel. Panels fastened hard against that movement ripple in summer and crack along the nail hem in winter, a failure that gets blamed on the product when the installer caused it.",
+  "Wind is the second test. The state building code sets a design wind speed of 120 mph for Brookline, and the town lies about 8 miles from the open coast. A panel on a third-floor gable or on a corner facing an open park takes that load at its lock. We compare the wind rating published for the panel line with the code figure and fasten at the spacing its maker specifies, with the starter strip and the utility trim under windows locked in rather than face-nailed.",
+  "Heating fuel matters more than many owners expect. The Census counts 7,310 Brookline homes heated by electricity, 26% of those occupied, against 16,622 on utility gas. Heat that leaks through a thin wall is dearest to replace in an electrically heated home on baseboard heaters, so on an older wall in such a home the foam-backed panel pays its extra cost back sooner than it would in a gas-heated one. The foam also stiffens the panel, so long, unbroken walls lie flatter."
+ ],
+ "materialHeading": "Insulated or standard panel",
+ "material": [
+  "Behind old clapboard on a pre-war house the stud bays can be empty or only partly filled, and that is where insulated vinyl does the most good: the foam backer runs across the studs as well as the bays and adds a layer the wall never had. On a wall that is already insulated, a heavier-gauge standard panel is the sensible middle. Either way the system underneath stays the same: drainable housewrap with taped seams, flashing tape and a pan at each window, and kick-out flashing wherever a porch or dormer roof meets the siding. At the estimate, ask which panel line is quoted, its thickness, and how corners and window surrounds are finished."
+ ],
+ "permitHeading": "Permit and district review",
+ "permit": "We apply for the building permit as the contractor through the Town of Brookline Building Department's online Accela portal; the department is at 333 Washington Street. If the house is inside one of the town's local historic districts, such as Pill Hill or Cottage Farm, switching a wall to vinyl where it shows from the street goes before the Brookline Preservation Commission first, and that review should be settled before any panel is ordered. A National Register listing alone, such as the Beacon Street Historic District, does not bind a private owner.",
+ "nearbyHeading": "Vinyl we have photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have no Brookline job on the site yet. The closest vinyl project with photographs is 16 miles west in Framingham, where a Cape-style house was re-clad in navy-blue vinyl from top to bottom."
+ },
+ "faqs": [
+  {
+   "q": "Will vinyl look wrong on an old Brookline house?",
+   "a": "It can, when the profile is off. A narrow, clapboard-width panel, real corner boards and wide casings around the windows keep the proportions of a pre-war facade far better than a wide, glossy lap with thin vinyl corners."
+  },
+  {
+   "q": "Does vinyl stand up to a nor'easter?",
+   "a": "Panels rated for the design wind and nailed at the maker's spacing hold. Wind damage tends to start where a panel was nailed tight or left short of its lock, and both are installation faults."
+  },
+  {
+   "q": "Can vinyl go on a two-family while tenants are at home?",
+   "a": "Yes. The work moves around the building one wall at a time, entries stay usable, and each wall is closed against weather before the crew leaves for the day."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); 780 CMR Table 301.2(2); Town of Brookline Building Department (read 2026-12-23); M.G.L. c. 40C; National Park Service; our project records."
+}

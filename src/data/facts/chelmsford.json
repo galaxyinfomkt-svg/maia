@@ -395,5 +395,11 @@
   "25040",
   "301.2",
   "593700"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Chelmsford Building Department, Town Offices, 50 Billerica Road. Contractors and homeowners apply and pay for building permits online through the town's Permit Eyes permitting system, after creating an account.",
+  "source": "https://chelmsfordma.gov/1050/Procedures-for-Obtaining-a-Permit",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (Procedures for Obtaining a Permit, Building Inspector, Permit Fees); the site refused a direct fetch. Solar permits use a separate ViewPermit portal."
+ }
 }

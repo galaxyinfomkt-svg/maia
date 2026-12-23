@@ -1,0 +1,29 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "watertown",
+ "meta": "Fiber cement siding in Watertown, MA: HardiePlank on close-set houses, walls checked for plane, joints flashed, clearances kept at porch roofs.",
+ "answer": "Maia Construction installs fiber cement lap siding, including HardiePlank, on Watertown homes. The board looks like painted wood, does not rot and does not burn, and we install it to the maker's specification with flashed joints and sealed cut edges. Estimates are written and free.",
+ "housesHeading": "Close neighbours, old framing, heavy boards",
+ "houses": [
+  "Watertown's houses stand close together. Of the town's 17,206 homes, the Census counts 2,960 in detached houses and 5,969 in two-unit buildings, many on narrow lots with a single driveway between one wall and the next. On a side wall that faces another house at close range, a cladding that will not burn is a real argument, and fiber cement is one. The same tight spacing affects how the board is cut. Fiber cement gives off silica dust when it is sawn, so we set the cutting station where the dust can be captured and kept away from the neighbour's open windows, and we use shears or a dust-collecting saw.",
+  "Old framing is the second issue. A house from the early decades of the last century often has board sheathing on rough-sawn studs that have shrunk and twisted over time. Vinyl hides much of that. Fiber cement is rigid, and in low winter sun it shows every hollow and bulge in the wall behind it. Before the first course goes up we run a long straightedge across each elevation, and where the wall is out of plane we shim or fur it out so the boards finish straight.",
+  "Porches and their roofs need care. Two-family houses commonly carry stacked front porches and a back stair, and every porch roof that meets the wall is a place where fiber cement must stay clear of the roofing and sit above flashing, never buried in shingles. The bottom course keeps its clearance above grade and above deck boards too, because a board that wicks water from below loses its finish and, with it, the terms of the manufacturer's warranty."
+ ],
+ "materialHeading": "Factory finish or primed board",
+ "material": [
+  "With a median home value of $784,600 in the Census figures, a Watertown house is often worth the extra weight and labour of a board that reads as painted wood up close. Two finishes are available. A factory-finished board such as ColorPlus arrives painted, with only cut ends to touch up, and holds its colour for longer than paint applied on site. A primed board takes any colour you choose and is painted after installation, which suits an owner matching a historic scheme. Either way, each butt joint gets a flashing strip behind it, cut edges are sealed, and boards are blind-nailed where the profile allows, so no fastener heads show."
+ ],
+ "permitHeading": "Permit and historic review",
+ "permit": "A siding job of this size needs a building permit; we apply to Watertown Inspectional Services through the city's online system and list our registration, HIC #204634. Inside the Watertown Historic District, changing a visible wall from wood to fiber cement can require a certificate from the district commission before work begins, so that approval comes before the material is ordered.",
+ "nearbyHeading": "A fiber cement job you can look at",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber cement work is 19 miles west in Marlborough: HardiePlank lap siding on a new carriage house, with straight walls, flashed joints and trim set to the maker's clearances."
+ },
+ "faqs": [
+  {"q": "Is fiber cement too heavy for an old house?", "a": "The wall carries it without trouble; siding weight bears on the studs, not the roof. The weight matters during installation, because long boards are handled by two people and need solid fastening into framing."},
+  {"q": "How often does fiber cement need paint?", "a": "Less often than wood, because the board does not swell and shrink with moisture the way wood does. Factory finishes last longer than site-applied paint; both eventually need a fresh coat."},
+  {"q": "Can fiber cement go on one side of the house only?", "a": "It can, for example on the wall facing the neighbour, but the profile and reveal will differ from vinyl or wood on the other walls. We show a sample against the existing siding first."}
+ ],
+ "sources": "US Census ACS 2020-24 (B25024) and median home value; Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; Watertown Inspectional Services (read 2026-12-23); our project records."
+}

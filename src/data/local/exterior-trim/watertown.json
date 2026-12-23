@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "watertown",
+ "meta": "Exterior trim in Watertown, MA: fascia and soffit under ice dams, porch trim on two-family houses, corner boards and casings in PVC or wood.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Watertown homes: fascia, soffit, rake boards, corner boards, window casings and porch trim. Rotted wood is replaced with cellular PVC where water sits and with wood where the house calls for it, and the estimate is written and free.",
+ "housesHeading": "Snow, eaves and porches",
+ "houses": [
+  "Snow sets the load on Watertown's roof edges. The state building code assigns the town a ground snow load of 40 psf and a flat-roof figure of 30, numbers designers use for framing, but the trim feels the effect too. A heavy snowpack on a poorly insulated attic melts from below, refreezes at the cold eave and builds an ice dam. Meltwater backs up behind it, under the roof edge and into the fascia and soffit. The rot that follows starts behind the gutter where nobody sees it, and the first visible sign is often peeling paint in a line along the fascia or a soffit panel that has started to sag.",
+  "Porches are the other big trim job. Many of the town's two-family houses carry stacked front porches, with columns, railings, a beaded ceiling and a built-up cornice on each level. Every one of those pieces collects water at its joints: the base of a column, the top of a railing cap, the edge of a porch floor where the trim meets it. We take the rotted pieces apart, look at the structure behind them, and rebuild with PVC bases and caps where water lands, keeping the original profiles so the porch still looks as it did.",
+  "Corner boards and window casings fail at their bottoms. End grain at the base of a corner board draws water from the ground or from a roof edge above, and a window sill without enough slope holds water against the casing. We replace these with pieces that are sealed on every face, pitched to shed water and kept clear of the roof or grade below."
+ ],
+ "materialHeading": "PVC, wood and the profiles in between",
+ "material": [
+  "Cellular PVC does not rot and holds paint well, which makes it the right choice for fascia, sills, column bases and anything near a roof or the ground. It does expand with heat, so long runs are joined with glued scarf joints and fastened at close spacing. On the front of an older house, where a cornice or a casing has a moulded profile, we copy the original in PVC or in primed wood, cut to match on site. Soffit is replaced with vented material sized to the attic, because better air movement under the roof is one of the defences against the ice dams that ruined the old trim."
+ ],
+ "permitHeading": "When trim needs a permit",
+ "permit": "Like-for-like trim repair is generally ordinary maintenance, and Watertown Inspectional Services decides when a permit applies; we file through the city's online system when it does. Trim that is being rebuilt in a new design rather than copied should be discussed before fabrication, so the drawings and samples match what the owner expects.",
+ "nearbyHeading": "A porch and trim job we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our trim work on a Dutch Colonial in Worcester, 33 miles west, included a rebuilt front porch along with the new siding. The photos show the porch framing, trim and finish before and after."
+ },
+ "faqs": [
+  {
+   "q": "Why does my fascia keep rotting behind the gutter?",
+   "a": "Water is getting behind the gutter, usually from ice dams or an overflowing gutter. New fascia should be PVC, with drip edge and flashing set so water lands in the gutter, not behind it."
+  },
+  {
+   "q": "Can porch columns be repaired instead of replaced?",
+   "a": "Often. A rotted base can be cut off and replaced with a PVC base, keeping the column shaft. If rot runs up the inside, the column is replaced."
+  },
+  {
+   "q": "Do I need to paint PVC trim?",
+   "a": "It does not need paint to last. Painting it is a matter of colour, and on a period house it usually gets painted to match the rest of the trim."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; Watertown Inspectional Services (read 2026-12-23); our project records."
+}

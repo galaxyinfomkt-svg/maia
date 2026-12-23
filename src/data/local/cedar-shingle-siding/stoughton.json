@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "stoughton",
+ "meta": "Cedar shingle siding in Stoughton, MA: hand-coursed walls built to dry through 119 frost nights a year, stainless nails, woven repairs, red or white cedar.",
+ "answer": "Maia Construction installs and repairs cedar shingle siding on Stoughton homes, hand-coursed with stainless or hot-dipped nails over an underlayment that lets the backs dry. Damaged shingles can be woven into an existing wall, and the written estimate is free.",
+ "housesHeading": "What a Stoughton winter does to a cedar wall",
+ "houses": [
+  "Cedar fails when it stays wet, and Stoughton supplies plenty of both water and cold. NOAA's 1991-2020 averages for the town centre show 51 inches of precipitation a year, about 119 frost nights (between 99 and 134 in a given year) and 26 days when the temperature never rises above freezing. A shingle that stays damp on its back through those cycles cups, splits and grows moss, and its nails corrode sooner.",
+  "That is why the layer behind the shingles matters as much as the shingles. A rainscreen mat or a breathable underlayment leaves a small gap so water that gets behind the courses drains away and the backs dry between storms. The bottom course stays clear of soil and mulch, and the wall is flashed above every window head and wherever a roof meets it, since a shingle wall is not watertight by itself.",
+  "Coursing is the craft. Each shingle gets two stainless or hot-dipped galvanized nails, placed so the next course covers them, and every joint is offset at least an inch and a half from the joint below. Plain steel nails rust and leave dark streaks down the wall within a few seasons. Corners can be woven, with shingles alternating, or finished against corner boards, and copying the method already on the house keeps a repair from standing out."
+ ],
+ "materialHeading": "Red or white cedar, natural or finished",
+ "material": [
+  "Western red cedar is the usual choice for a wall that will be stained or left to weather; white cedar is paler and traditional on New England cottages. Left natural, cedar turns from honey to silver-grey over a few years, unevenly, with sheltered walls changing last. Pre-finished shingles, primed or stained at the factory on all sides, give an even colour from the first day and protect the backs. A repair in natural cedar looks lighter than the weathered wall for a season or two before it catches up."
+ ],
+ "permitHeading": "Permit and older shingle walls",
+ "permit": "Re-shingling a full wall in Stoughton calls for a building permit, which we file as the contractor; a few woven-in replacements can fall under the exemption for small ordinary repairs, and the building department makes that call. Shingles on a house built before 1978 may carry lead-bearing paint or stain, so removing them should follow the federal lead-safe rule.",
+ "nearbyHeading": "A cedar shingle job we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar work is 28 miles north in Reading: western red cedar shingles hand-coursed on a gambrel-roofed addition, finished with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can a few split shingles be replaced without it showing?",
+   "a": "Yes. Damaged shingles are split out, the hidden nails cut with a slate ripper, and new ones slipped in at the same exposure. New natural cedar starts lighter and blends as it weathers."
+  },
+  {
+   "q": "Why are my shingles turning black on the north side?",
+   "a": "Mildew and moss grow where a wall stays damp and shaded, a sign the shingles are not drying. Cleaning helps, but shrubs pressed against the wall, and on a full re-shingle the drying layer underneath, are what decide whether it comes back."
+  },
+  {
+   "q": "Stain, paint or natural?",
+   "a": "Natural needs the least upkeep and goes grey. Semi-transparent stain keeps the grain visible and needs renewing every few years. Paint hides the wood and lasts longest on factory-primed shingles, but it must not trap water behind it."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; EPA RRP rule; 780 CMR; our project records."
+}

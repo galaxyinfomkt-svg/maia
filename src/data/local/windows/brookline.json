@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "brookline",
+ "meta": "Window replacement in Brookline, MA: sash-weight openings in pre-war houses, insert or full-frame, egress, lead rules and the 2026 Mass Save terms.",
+ "answer": "Maia Construction replaces windows in Brookline homes, measuring every opening on its own and setting each unit on a sill pan with low-expansion foam. We choose insert or full-frame per opening and close one before opening the next. Every estimate is written, per window, at no charge.",
+ "housesHeading": "Openings in a pre-war town",
+ "houses": [
+  "The typical Brookline home was built in 1938 by the Census count, and 52% of homes predate 1940. Windows from that era are often wood double-hungs on cords and iron weights, which ride in hollow pockets beside the frame. When a new unit goes in, those pockets have to be emptied and insulated, or each window keeps two cold shafts running from sill to head on either side of it.",
+  "Frames that old have moved. We measure width and height at three points and order to the smallest, so the gap is even and can be sealed. An insert keeps the interior casings and plaster intact, which matters in a house with original woodwork; where the sill is soft or the frame has racked out of square, a full-frame replacement is the honest quote. Bedroom windows are checked for egress before ordering, so a new unit never shrinks the clear opening below what the code requires.",
+  "Many of these windows sit in apartments and condominiums. In a building with tenants or several owners, each opening is closed before the next is started, furniture and floors near the window are covered, and the order of rooms is agreed with the occupants in advance."
+ ],
+ "materialHeading": "Glass, frames and fogged units",
+ "material": [
+  "Glass coating is chosen by the direction each wall faces: one that holds heat in on north walls and in shaded rooms, one that also limits summer gain on south and west walls with a lot of glass. Double-pane units from the 1990s that have fogged have failed seals; the glass cannot be cleared and needs a new sash or unit. Marvin and Pella appear in our photographed work, and the frame material, wood, clad wood or vinyl, is worth matching to the house and, in a historic district, to what the commission will accept."
+ ],
+ "permitHeading": "Rebates, lead paint and the permit",
+ "permit": "Brookline is served by Eversource for electricity and National Grid for gas, both Mass Save sponsors. For 2026 Mass Save lists $75 per window only where single-pane windows are replaced with ENERGY STAR Most Efficient models after a Home Energy Assessment counts them; check masssave.com for current terms. The federal tax credit covered only work done through December 31, 2025. Removing old sashes from a house built before 1978 disturbs paint under federal lead-safe rules, so ask in writing how it will be contained. We file the building permit online with the town.",
+ "nearbyHeading": "Window work we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window work is in Woburn, 10 miles north, where the crew replaced the windows on a ranch and built out a bay window as part of a full exterior. The pictures show the finished openings with new trim around them."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my original wood windows?",
+   "a": "Often, if the sash wood is sound. In a local historic district the Preservation Commission can favour repair, and good storm windows close much of the comfort gap."
+  },
+  {
+   "q": "Do replacement windows need a permit in Brookline?",
+   "a": "Plan on one. Window replacement is filed with the Building Department, and we submit the application as the contractor."
+  },
+  {
+   "q": "Will new windows fit my old trim?",
+   "a": "With an insert, the interior trim stays and the exterior casing is capped or rebuilt. With a full-frame unit, both sides get new trim, matched to the existing profile where it shows."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; Town of Brookline Building Department (read 2026-12-23); our project records."
+}

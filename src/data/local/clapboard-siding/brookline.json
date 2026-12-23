@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "brookline",
+ "meta": "Clapboard siding in Brookline, MA: Colonial Revival walls, matched exposure, back-primed wood or fiber cement lap, and trim repaired before boards go on.",
+ "answer": "Maia Construction installs and replaces clapboard on Brookline homes in primed wood, fiber cement lap or vinyl clapboard. We match the exposure of the existing courses, lay them out to meet the window heads, and repair corner boards and casings before the boards go on. Estimates are free and written.",
+ "housesHeading": "Clapboard on recorded streets",
+ "houses": [
+  "The Massachusetts Historical Commission lists 3,665 Brookline buildings in its inventory, 1,253 dated to the 1800s and 2,061 to the first half of the twentieth century. The style recorded most often is Colonial Revival, with 1,090 entries. Those houses were designed around clapboard: narrow, even courses running between wide corner boards, a water table at the base and flat casings at the windows. The courses are the measure everything else on the facade lines up with.",
+  "That is why exposure is the first measurement we take. On a partial wall the new boards must carry the same reveal as the old, or the line breaks at the seam. On a full wall the layout is worked out from the sills and the window heads, so that a course meets the top of each casing cleanly instead of leaving a thin sliver above the trim. A wall started at the bottom without that check shows the error at every window.",
+  "Trim comes first. An old clapboard wall often fails at its edges: the foot of a corner board, the end grain where boards butt into casings, a water table that holds water instead of shedding it. We repair or replace that trim before any siding, and we do not wrap it in aluminium, which hides rot rather than stopping it."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Clapboard is a profile, so the material is a separate decision. Primed pine or cedar is what a period house first wore; each board is back-primed and its cut ends sealed before installation so it does not cup or draw water. Fiber cement lap holds paint well and does not rot, at the price of weight and a more uniform face. Vinyl clapboard is the lightest and needs no paint, but its corner posts and channels change the edges of a facade. In a local historic district the material question can decide whether the work needs a hearing at all."
+ ],
+ "permitHeading": "Districts, lead and the permit",
+ "permit": "The state's records list eleven local historic districts and landmark properties in Brookline, from Graffam-McKay to the Crowninshield district. In those, a visible change of siding material needs a certificate from the Brookline Preservation Commission before work starts; a National Register district by itself does not restrict a private owner. Stripping painted clapboard on a house built before 1978 brings in the federal lead-safe rules. The building permit is applied for online with the Building Department, and we file it.",
+ "nearbyHeading": "Lap siding and custom trim nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Ten miles north in Woburn we re-sided a ranch in vinyl and replaced its windows, cutting curved PVC trim on site for a Palladian arch. The photographs show lap siding meeting new trim; they do not show wood clapboard on a period house."
+ },
+ "faqs": [
+  {
+   "q": "Can new clapboard be matched to the old on one wall?",
+   "a": "Usually, once the exposure and board thickness are measured and the profile is still milled. Paint then hides the age difference that would show on bare wood."
+  },
+  {
+   "q": "Should the old aluminium on my trim come off?",
+   "a": "Yes, when the walls are being re-sided. The wrap traps water against the wood, and nobody can judge what is under it until it is removed."
+  },
+  {
+   "q": "Is fiber cement allowed in a Brookline historic district?",
+   "a": "That is the Preservation Commission's decision for each house, not ours. Bring the proposed material and a profile sample to the commission before you sign for it."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; EPA RRP rule; Town of Brookline Building Department (read 2026-12-23); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "chelmsford",
+ "meta": "Exterior trim in Chelmsford, MA: fascia and soffit rebuilt after ice dams, rotted corner boards, sills and porch trim replaced in cellular PVC or wood.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Chelmsford homes: fascia, soffit, rake and corner boards, window casings and porch trim. Rotted wood is replaced in cellular PVC where water sits and in primed wood where the house calls for it, under a free written estimate.",
+ "housesHeading": "Snow load and the roof edge",
+ "houses": [
+  "The state code sets Chelmsford's ground snow load at 50 psf (pounds of snow on each square foot of ground), a measure of how much snow the town's roofs are built to carry. Snow that sits on a roof is also snow that melts against warm shingles and refreezes at the cold eave. The ice dam that builds there pushes meltwater back under the roofing and behind the gutter, straight into the fascia board and the soffit beneath it.",
+  "That is why trim rot in this climate concentrates at the eaves. A fascia behind an aluminum gutter can stay wet through much of the winter, rot from the back, and look sound from the ground until the gutter pulls away. Soffits stain and sag where the water travels along them. The other common places sit lower: the foot of a corner board where splash keeps it damp, and a window sill laid flat so rain pools on it.",
+  "A low-slope porch or entry roof carries its own load. The code's flat-roof snow figure for Chelmsford is 30 psf, and a porch roof holds it up on columns, a beam and a band of trim that is often original. When we rebuild porch trim, we look at the beam and the column bases at the same time, because a rotted column base is a structural problem dressed as a trim one."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house needs it",
+ "material": [
+  "Cellular PVC does not absorb water or rot, takes paint, and can be milled to most profiles, so it is the right stock for fascia, sills, the lower end of corner boards and anything near a roof or the ground. On a period house, visible shaped trim such as a crown molding or a bracket can be copied in wood or PVC and painted to match the rest. New soffit is vented to suit the attic's intake needs, and sills are pitched away from the wall so water runs off instead of sitting. At the estimate, ask whether the price includes opening the trim to inspect the rafter tails behind the fascia, since that is where hidden damage changes the number."
+ ],
+ "permitHeading": "Trim, permits and the historic district",
+ "permit": "Like-for-like trim repair is often an ordinary repair; the Chelmsford Building Department, which accepts applications through its online Permit Eyes system, decides whether a permit is needed once the work goes beyond that. In the Chelmsford Center Historic District, swapping a wood cornice or porch detail for a different material in view of the street can need the district commission's approval before anything is fabricated. Scraping or cutting painted trim on a pre-1978 house falls under the EPA lead-safe rule.",
+ "nearbyHeading": "A rebuilt porch in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The porch rebuild nearest to Chelmsford on our project pages is in Worcester, 32 miles southwest: a Dutch Colonial re-sided in blue-grey vinyl, with its front porch rebuilt and newly trimmed."
+ },
+ "faqs": [
+  {
+   "q": "Should aluminum-wrapped trim be torn off?",
+   "a": "Only if water is getting behind it, and from outside you cannot always tell. Soft spots, bulges or rust-colored streaks at the joints are good reasons to open it up."
+  },
+  {
+   "q": "Will new soffit stop ice dams?",
+   "a": "Not on its own. Ice dams come from heat escaping into the attic; vented soffit is one part of the cure, along with attic insulation and air sealing, which are outside our exterior scope."
+  },
+  {
+   "q": "Can PVC trim be painted a dark color?",
+   "a": "It can, with a paint rated for PVC, because a dark coat makes the board hotter and it moves more. Left white, it needs no paint at all."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); M.G.L. c. 40C; EPA RRP rule (40 CFR 745); Town of Chelmsford Building Department pages (read 2026-12-23); our project records."
+}

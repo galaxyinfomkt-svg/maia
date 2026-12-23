@@ -1,0 +1,39 @@
+{
+ "service": "siding-replacement",
+ "city": "lexington",
+ "meta": "Siding replacement in Lexington, MA: every old layer off to the sheathing, asbestos-cement handled under MassDEP rules, rot repaired at an agreed rate.",
+ "answer": "For a siding replacement in Lexington, Maia Construction strips the house to bare sheathing, repairs what the tear-off exposes at a rate written into the scope, and re-clads over new drainable wrap and flashing. The new cladding can be vinyl, fiber cement, cedar or wood clapboard.",
+ "housesHeading": "Lexington walls often hold more than one siding",
+ "houses": [
+  "The Census puts 43% of Lexington's homes before 1960, a group that includes the 21% built before 1940. Houses of that age have had decades in which to be re-sided at least once, and the cheap way to re-side has always been to nail the new layer over the old. A tear-off here can turn up wood clapboard under aluminium, or shingles under vinyl, sometimes two old layers deep. Every one of them comes off. A layer left in place keeps whatever moisture and decay it holds, and it thickens the wall until the window casings sit recessed behind the new siding.",
+  "Building picked up after the war: 17% of the town's homes date from the 1950s and 5% from the 1940s, according to the same survey. That is the generation of asbestos-cement shingles, the stiff grey or white tiles with a dimpled or striated face that were sold as fireproof and are often found under later vinyl. They are not pried off and thrown in the container. MassDEP regulates how they are removed and disposed of, so a suspect shingle is tested first, and a positive result puts that stage on its own regulated track before the rest of the wall is opened.",
+  "The state inventory records 219 split-level and raised-ranch houses in town. On those, the lower level often meets the ground with little clearance, and the bottom of the wall is where we look hardest once the siding is off.",
+  "With the sheathing bare, the wall shows its own history. We probe below window sills, along the band joist where the wall meets the foundation, and at roof-to-wall corners where a missing kick-out flashing may have been sending water into the framing for years. Each soft area is photographed before and after the repair, and you see the pictures before anything covers it."
+ ],
+ "materialHeading": "What goes back on after the tear-off",
+ "material": [
+  "Replacement is the moment to reconsider the material, since the old one is gone either way. Whatever you choose, the layer beneath is the same: drainable housewrap with taped seams, new flashing at every window and door lapped into that wrap, and kick-out flashing wherever a roof edge ends against a wall. Covering an old wall with new siding skips all of that, which is why we rarely recommend it. At any estimate, ask how many layers will come off, where the debris goes, how hidden damage is priced, and whether the quote assumes the sheathing is sound."
+ ],
+ "permitHeading": "Permit, lead paint and historic review",
+ "permit": "A whole-house re-side is permit work, and we submit it to the Lexington Building Office through the town's online portal as the contractor of record. With 65% of the town's homes built before 1980, many tear-offs here disturb old painted wood, and federal lead-safe rules apply on houses from before 1978; ask in writing how the work area will be contained and cleaned up. Inside a local historic district, a change of siding material visible from a public way can need the district commission's certificate first.",
+ "nearbyHeading": "A full tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Thirteen miles southwest in Natick, a split-level was stripped to the sheathing and re-clad in grey vinyl above its original brick base, finished with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old to save money?",
+   "a": "It can be done, and we rarely advise it. Covering hides the condition of the wall, skips new wrap and flashing, and leaves every rotted board where it is."
+  },
+  {
+   "q": "How do I know my siding has reached the end of its life?",
+   "a": "Vinyl that cracks when pressed on a cold day, aluminium that dents and leaves chalk on your hand, cement shingles that are cracking, or painted wood that peels within a season of being painted."
+  },
+  {
+   "q": "Do you haul away the old siding?",
+   "a": "Every layer goes into a container we bring to the driveway. Plantings are covered while walls come down, and a magnetic sweeper goes over the lawn and drive before the crew leaves."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); Massachusetts Historical Commission inventory (MACRIS); 310 CMR 7.15; EPA RRP rule (40 CFR 745); M.G.L. c. 40C; Town of Lexington Building Office (lexingtonma.gov, read 2026-12-23); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "belmont",
+ "meta": "Window replacement in Belmont, MA: insert or full-frame, sash-weight pockets insulated, glass by elevation, and the 2026 Mass Save rules under BMLD.",
+ "answer": "Maia Construction replaces windows in Belmont homes, measuring each opening separately and setting every unit over a sill pan with low-expansion foam. We choose glass by the direction each wall faces and give you a written price per opening at no charge.",
+ "housesHeading": "Fuel, old frames and one opening at a time",
+ "houses": [
+  "Of Belmont's 10,412 occupied homes, the Census counts 7,240 heated with utility gas, 1,921 with oil and 1,052 with electricity. Heat lost through glass costs those households differently. Oil and electric heat often cost more per unit of warmth than gas, so in an oil- or electric-heated house better glass on the north and west walls tends to repay itself sooner, and triple-pane is worth pricing there.",
+  "Where old sashes rode on cords, the pockets beside the jambs become empty boxes open to outside air once the weights are gone. Set an insert into that frame without filling them and each window has a cold flue on both sides. We pull the weights, fill the pockets with insulation and seal the frame before the new unit goes in.",
+  "Old frames also settle out of square, so each opening is measured at three points across and three points up and down, and the unit is ordered to the tightest reading. An insert keeps the interior casing and plaster, which matters on a house with original woodwork inside. Where the sill is soft or the frame has racked, we quote full-frame replacement instead. Only one opening is open at a time."
+ ],
+ "materialHeading": "Glass chosen wall by wall",
+ "material": [
+  "A low-e coating tuned to hold heat in suits north walls and shaded walls. On a south wall, a coating that lets in more winter sun can help, and on a west wall facing afternoon sun, one that cuts solar heat keeps upstairs rooms cooler in summer. We have installed Marvin and Pella units. At the estimate, ask for the U-factor and the solar heat gain figure of every unit quoted, listed window by window, so the choice for each wall is on paper."
+ ],
+ "permitHeading": "Rebates, energy code and the permit",
+ "permit": "Belmont's electricity comes from the Belmont Municipal Light Department, a municipal light plant, so Mass Save does not cover the electric side; the gas side is covered, since National Grid is a Mass Save sponsor. For 2026 Mass Save lists $75 per window only when single-pane windows are replaced with ENERGY STAR Most Efficient models after a Home Energy Assessment counts them; check masssave.com for current terms. The federal credit ended with work done through December 31, 2025. The town adopted the stretch energy code in 2012 and the specialized code from January 1, 2025. Window replacement goes to the Building Division at 19 Moore Street for a permit, and pulling painted sashes on a pre-1978 house falls under the federal lead-safe rule.",
+ "nearbyHeading": "Windows six miles north",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Six miles north in Woburn, we replaced the windows on a ranch as part of a full exterior, including a bay window and a Palladian arch trimmed in curved PVC. It is the closest window job with photos; none in Belmont is on the site yet."
+ },
+ "faqs": [
+  {
+   "q": "Does a bedroom replacement window have to open a certain size?",
+   "a": "A bedroom window is an emergency exit, and a replacement that shrinks the clear opening can fall short of code. We check every bedroom opening before ordering, which sometimes favours a casement over a double-hung."
+  },
+  {
+   "q": "Our double-pane windows from the 1990s look foggy. Can only the glass be replaced?",
+   "a": "Fog between the panes means the seal has failed. The glass unit alone can sometimes be swapped, but when the sash or frame is also worn, a new window is the sounder fix."
+  },
+  {
+   "q": "Should our old storm windows stay?",
+   "a": "Over original single-pane sash they help. Over new double-pane units they trap moisture and add little, so they normally come off with the old windows."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER energy code adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; Town of Belmont Building Division (read 2026-12-23); our project records."
+}

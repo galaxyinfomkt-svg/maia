@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "belmont",
+ "meta": "Cedar shingle siding in Belmont, MA for Craftsman, Queen Anne and Colonial Revival walls: new coursing, woven repairs, stainless nails, walls that dry.",
+ "answer": "Maia Construction hand-courses new cedar shingle walls and weaves single shingles into old ones on Belmont houses. Each shingle gets two stainless or hot-dipped nails over an underlayment that lets the backs dry. The estimate is written and free.",
+ "housesHeading": "Shingle styles on the town's record",
+ "houses": [
+  "Shingle walls belong to particular styles, and Belmont has many of them on record. The Massachusetts Historical Commission inventory lists 124 Craftsman and 84 Queen Anne buildings in town, two styles that often wore cedar shingles on upper storeys, in gables or over whole walls, alongside 337 Colonial Revival buildings, some of them shingled as well. On those houses the shingles are part of the design: a flared course over a belt line, a wall that rounds into a bay, a band of fancy-cut butts in a gable. A repair or a new wall starts by recording that pattern, with photographs and measured exposures, before a single shingle comes off.",
+  "A shingle wall sheds water by overlap and dries from behind. With about 48 inches of rain and snowmelt a year, a wall that cannot dry stains, cups and splits. New work goes over a breathable underlayment or a rainscreen mat so air reaches the backs. Joints are offset at least an inch and a half from the course below, and each shingle takes two stainless or hot-dipped galvanized nails placed where the next course covers them. Plain steel nails rust and run black streaks down the face.",
+  "A worn wall does not always need stripping. Where the damage is local, under a leaking gutter, behind a downspout or along a porch roof, individual shingles can be split out and new ones woven into the existing courses. The patch will show at first: new cedar starts out honey-coloured and needs a season or two to weather toward the silver-grey of the wall around it."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Western red cedar is stable and resists decay, and left natural it weathers to a deeper grey-brown. White cedar starts paler and turns the familiar silver. Both come raw, for staining on site, or pre-finished, primed or stained on all faces at the mill. On a Queen Anne gable that will be painted to match the trim, a primed shingle is the sound pick, because paint over raw cedar peels once the backs take up moisture. At the estimate, ask which grade is quoted, whether the shingles are finished on the back as well as the face, and which nail is specified."
+ ],
+ "permitHeading": "Districts and the permit",
+ "permit": "Belmont's Building Division at 19 Moore Street decides whether a shingle job needs a permit: re-covering a wall generally does, while swapping a handful of shingles can be an ordinary repair. Inside the Common Street, Pleasant Street and Richardson Farm local historic districts, changing a shingle wall to another material where it can be seen from a public way can need a certificate from the district commission first. On a pre-1978 house, ask how painted or stained surfaces will be handled under the federal lead-safe rule.",
+ "nearbyHeading": "A cedar wall we coursed by hand",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "We have not photographed a Belmont shingle job yet. Ten miles north in Reading, we hand-coursed western red cedar on a gambrel-roofed addition and fitted new white trim and corner boards; the photos show the coursing and how the shingles finish into that trim."
+ },
+ "faqs": [
+  {
+   "q": "Should our shingles be stained or left natural?",
+   "a": "Either works if the backs can dry. Natural cedar weathers unevenly on a house with deep eaves, darker under the overhang and lighter on open walls. A penetrating stain evens that out; a painted finish needs shingles primed on all sides."
+  },
+  {
+   "q": "The shingles are curling at the butts. Repair or replace?",
+   "a": "Curling and splitting across a whole sunny wall mean those shingles are at the end of their life. When it is confined to one area, find the water source first, then weave in new shingles."
+  },
+  {
+   "q": "Can new shingles go over the old ones?",
+   "a": "We advise against it. A second layer hides rot in the sheathing, buries the old flashing and adds depth that throws off every window casing and corner board."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS 1991-2020; M.G.L. c. 40C; EPA RRP rule; Town of Belmont Building Division (read 2026-12-23); our project records."
+}

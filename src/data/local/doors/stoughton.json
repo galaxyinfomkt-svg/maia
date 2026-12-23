@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "stoughton",
+ "meta": "Door replacement in Stoughton, MA: entry, patio, French and storm doors set on sill pans and fixed to the framing, openings closed before the crew leaves.",
+ "answer": "Maia Construction replaces entry doors, patio sliders, French doors and storm doors on Stoughton homes. Each door is set on a sill pan, fastened through to the framing and finished with full casing, and the written estimate is free.",
+ "housesHeading": "Why doors fail at the opening",
+ "houses": [
+  "Most door trouble is in the opening. A door that sticks, drafts or lets water in under the threshold usually sits in a frame that has settled out of square, on a sill that was never flashed, or with a threshold set at the wrong height for the porch or deck outside. A new slab alone fixes none of that. A pre-hung unit goes on a sill pan, is shimmed plumb and square, and is fastened through to the framing with long screws at the hinges so it stays in line.",
+  "Stoughton is mainly a town of single houses: of its 11,742 homes, the Census counts 7,339 detached. A detached house usually has more than one exterior door, front, back or side, plus a slider to a deck, and the back doors can be the first to fail because they sit under a roof edge or open onto a deck that has settled. On a house built in the 1960s or 1970s, the original slider may still have an aluminum frame and early glass.",
+  "Our crew travels from Charlton, about 61 road miles by I-90, I-95 and Route 20, so door work is planned so that every opening we start is closed, locked and weathertight before we leave. An opening is never left unsecured overnight."
+ ],
+ "materialHeading": "Fiberglass, steel and patio doors",
+ "material": [
+  "Fiberglass entry doors hold their shape through humid summers and dry, cold winters, and they do not dent or rust; they come smooth or grained to take stain. Insulated steel is a sound, lower-cost choice for an entry under a porch roof, out of direct weather. A sliding patio door suits a deck where space is tight; French doors look heavier and need room to swing. For storm doors, ProVia is a line we have installed, and a storm door over an entry door in full sun should be vented so heat does not build up between them."
+ ],
+ "permitHeading": "Permits and the contract",
+ "permit": "Swapping a door in the same opening can count as a repair, but widening an opening, adding a new one or moving a slider is structural work, and the Stoughton building department decides what it needs; we file the permit when one applies. Any job over $1,000 needs a written contract that carries our HIC registration number.",
+ "nearbyHeading": "Door work we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The closest photographed job to Stoughton is 11 miles west in Norfolk: a sliding patio door replaced and a fiberglass entry door with sidelights installed, each one set, insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can a sidelight be added to my existing entry?",
+   "a": "It means widening the rough opening and adding a header sized for the new span, so it is framing work and needs a permit. On many houses it is possible; the estimate visit confirms what is inside the wall."
+  },
+  {
+   "q": "Why does my threshold leak in heavy rain?",
+   "a": "Water usually gets in under the sill, not through the door. Without a sill pan, rain driven against the door runs behind the threshold into the subfloor. A new door set on a pan sends that water back outside."
+  },
+  {
+   "q": "Should the new door be the same size as the old one?",
+   "a": "Keeping the size avoids framing work and keeps the cost down. If the sill or jambs have rot, that is repaired first either way."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034); M.G.L. c. 142A; our project records."
+}

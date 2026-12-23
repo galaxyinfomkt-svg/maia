@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "lexington",
+ "meta": "Cedar shingle siding in Lexington, MA: hand-coursed red or white cedar, stainless nails, a drying space behind, and repairs woven into old walls.",
+ "answer": "Maia Construction hand-courses cedar shingle siding on Lexington homes and weaves single shingles into existing walls. Each shingle gets two stainless or hot-dipped nails, joints are offset from the course below, and the wall behind is built so the backs can dry. You receive a free estimate in writing.",
+ "housesHeading": "Shingle walls on Capes, Craftsman houses and older",
+ "houses": [
+  "The state inventory records 130 Cape houses and 133 Craftsman houses in Lexington, two styles often finished in wood shingle, and it dates 51 buildings to before 1800. A shingle wall on houses like these lasts when it can dry. A shingle that stays wet on its back cups, splits and grows moss; one that dries out between storms weathers slowly from honey to silver-grey.",
+  "Coursing is done by hand. Each shingle sits with its side joints at least an inch and a half away from the joints in the course below, so water running down a gap lands on solid wood instead of the paper behind. Every shingle gets two nails, set just above the line the next course will cover, in stainless steel or hot-dipped galvanized. Plain steel nails rust and leave a dark streak on the cedar below every head.",
+  "Rain is the test, and the town averages 48 inches of precipitation a year. The first course is kept well clear of soil and mulch, and shingles stop short of roof surfaces and decks so their end grain is not sitting in water. Where a roof meets the wall, step flashing goes in behind the shingles, and a kick-out at the bottom sends the water into the gutter."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Red cedar and white cedar both make good shingles, and both come natural or pre-finished. Behind either, we install a rainscreen mat or a breathable underlayment so air can move behind the courses and the backs can dry. On a repair, new cedar is lighter than the weathered wall around it and takes a season or two to blend; a pre-finished shingle in a weathered tone shortens that wait. At the estimate, ask which grade of shingle is being quoted, which nails, and what is going behind the shingles."
+ ],
+ "permitHeading": "Permits and historic exteriors",
+ "permit": "Re-shingling a whole house goes through the Lexington Building Office, and we file it online as the contractor. Weaving in a handful of replacement shingles is usually ordinary repair, which the office can exempt. On a house inside one of the local historic districts, the shingles are part of the visible exterior, so a switch from cedar to another material there should go to the district commission before anything is ordered. Painted or stained shingles on houses built before 1978 come under federal lead-safe rules when they are disturbed.",
+ "nearbyHeading": "Cedar work eight miles away",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Eight miles northeast in Reading, our crew hand-coursed western red cedar shingles on a gambrel-roofed addition and finished it with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can new shingles be blended into a weathered wall?",
+   "a": "Yes. Damaged shingles are split out, their nails cut with a shingle ripper, and new ones slipped into the course. They look lighter at first and grey toward the old colour over a season or two."
+  },
+  {
+   "q": "Should cedar shingles be stained or left natural?",
+   "a": "Either works. Left natural, cedar weathers to silver-grey on its own. Stain or a factory finish gives a steadier colour but has to be renewed over the years."
+  },
+  {
+   "q": "Why are there black streaks under my shingle nails?",
+   "a": "The nails are plain steel and they are rusting. On a re-shingle we use stainless or hot-dipped nails so it does not happen again."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS, PRISM 1991-2020 normals; M.G.L. c. 40C; EPA RRP rule; Town of Lexington Building Office (lexingtonma.gov, read 2026-12-23); our project records."
+}

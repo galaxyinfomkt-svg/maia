@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "stoughton",
+ "meta": "Clapboard siding in Stoughton, MA: wood, fiber-cement or vinyl lap on Federal, Colonial and Greek Revival houses, exposure matched, trim rebuilt first.",
+ "answer": "Maia Construction installs and restores clapboard on Stoughton homes in primed wood, fiber-cement lap or vinyl, laid out to the exposure and trim already on the house. Corner boards, casings and the water table are repaired before any boards go up, and the written estimate is free.",
+ "housesHeading": "Clapboard on Stoughton's older houses",
+ "houses": [
+  "Older houses are a real share of Stoughton. The Census dates 17% of homes to before 1940, and the Massachusetts Historical Commission inventory records 109 buildings in town, 18 of them dated before 1800 and the oldest to 1732. The styles recorded most often are Federal, Colonial and Greek Revival, all clapboard traditions, followed by Queen Anne, Classical Revival and Italianate houses from later decades.",
+  "On these houses clapboard is part of the design. The exposure, the width of each board left showing, was chosen by the builder and can differ from one wall to the next. The courses were laid out so a board lands evenly at the head and sill of each window. A partial re-side that ignores this leaves a mismatched line where old meets new, and the eye finds it from the street.",
+  "Trim carries the style. Wide corner boards, a water table at the base of the wall, and window casings with a cap or drip on Federal and Greek Revival houses are what make clapboard look right. Many were wrapped in aluminum decades ago, and the wrap hides rot. On a clapboard job the trim is opened and repaired first and the boards are fitted to it, never the other way round."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Clapboard is a profile, so the real choice is the material. Primed pine or cedar keeps the original look and takes paint like the old boards; each board should be primed on the back and the cut ends before it goes up, so it does not cup or wick water. Fiber-cement lap holds paint longer and does not rot, though its even thickness and texture read differently on an eighteenth- or nineteenth-century house. Vinyl clapboard needs the least upkeep, but its butt edge and shadow line are thinner than a wood board's. On a house with a recorded history, matching the original exposure matters more than the material chosen."
+ ],
+ "permitHeading": "Historic records and the permit",
+ "permit": "The state inventory lists no local historic district in Stoughton, and that matters: commission review under M.G.L. c. 40C applies inside local districts, while a building's entry in the inventory or on the National Register does not by itself limit what a private owner does. Re-siding still needs a building permit from the town, which we file as the contractor, and on a pre-1978 house, scraping or removing painted clapboard comes under the federal lead-safe rule.",
+ "nearbyHeading": "Lap siding and custom trim we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest photographed clapboard-profile job is 25 miles north in Woburn: a ranch with new vinyl lap siding and replacement windows, where curved PVC trim was cut on site to fit a Palladian arch. It shows lap siding meeting custom trim, not the restoration of old wood clapboard."
+ },
+ "faqs": [
+  {
+   "q": "Can a few rotted clapboards be replaced without redoing the wall?",
+   "a": "Yes. Damaged boards are cut out, new ones are back-primed and slipped in at the same exposure, and the joints are staggered from the courses above and below. A fresh coat of paint over the wall hides the difference."
+  },
+  {
+   "q": "Is my house on a historic list?",
+   "a": "MACRIS, the state's online inventory, can be searched by address. An entry there records the building's history; on its own it is not a permit requirement."
+  },
+  {
+   "q": "Should old aluminum trim wrap be removed?",
+   "a": "On a clapboard job, usually. The wrap holds water against the wood, and the original casings and corner boards underneath are often worth repairing and painting rather than covering again."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service; our project records."
+}

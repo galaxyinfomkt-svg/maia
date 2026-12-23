@@ -388,6 +388,7 @@
   "205",
   "243",
   "259",
+  "333",
   "370",
   "726",
   "780",
@@ -421,5 +422,11 @@
   "28873",
   "301.2",
   "1246800"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Brookline Building Department, 333 Washington Street, third floor. Building permits are applied for online through the town's Accela permit portal.",
+  "source": "https://www.brooklinema.gov/172/Building-Department",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (172/Building-Department and 187/Online-Permits); the site refuses automated fetches, so not read directly. Exterior work in the local historic districts is reviewed by the Brookline Preservation Commission (brooklinema.gov LHD design guidelines); its exact siding and window wording was not confirmed."
+ }
 }

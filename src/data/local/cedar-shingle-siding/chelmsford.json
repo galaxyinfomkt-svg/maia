@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "chelmsford",
+ "meta": "Cedar shingle siding in Chelmsford, MA: hand-coursed red or white cedar, stainless nails, a drying gap behind, and new shingles woven into old walls.",
+ "answer": "Maia Construction installs and repairs cedar shingle walls in Chelmsford, hand-coursing each row and fastening every shingle with two stainless or hot-dipped nails. We can re-shingle a whole wall or weave new shingles into a weathered one, and the estimate is written at no charge.",
+ "housesHeading": "Rain, sun and a shingle wall",
+ "houses": [
+  "Chelmsford's town center averages about 48 inches of precipitation a year in NOAA's long-term record. A cedar shingle handles that well as long as its back can dry. Pressed tight against plastic wrap or flat sheathing, the back stays damp after each storm, so the shingle cups, splits and stains around rusting nails. A rainscreen mat or a breathable underlayment gives water a path down and air a path up, and that drying space is what lets a shingle wall last.",
+  "The style of a house tells you what shingle wall it was built with. The Massachusetts Historical Commission inventory for Chelmsford lists 22 Queen Anne and 26 Colonial Revival buildings among its most recorded styles, and both periods used wood shingles on gables, upper stories or entire walls, sometimes with shaped butts. Where a wall like that survives, matching the exposure and the butt pattern keeps the house reading as it was designed.",
+  "On an existing wall, rot and splits gather where water lingers: the lowest course near grade, under window sills and behind downspouts. Single bad shingles can be slipped out and new ones woven in, with each joint offset at least an inch and a half from the joint in the course below. The fresh cedar will look lighter than the weathered shingles around it for a season or two before it settles toward the same grey."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Western red cedar is stable and straight-grained, and it weathers from honey to silver-grey. White cedar is the traditional New England shingle, paler, and often left to weather on its own. Pre-finished shingles arrive stained or primed on every face, which slows weathering and evens the color across a new wall. Fasteners matter as much as the wood: plain steel nails rust and streak a cedar wall within a few seasons, so we use stainless or hot-dipped galvanized nails, two per shingle, placed where the next course will cover them. Ask at the estimate which grade of shingle is quoted, what goes behind it, and how the first course will be kept clear of soil and mulch."
+ ],
+ "permitHeading": "The Center district and the permit",
+ "permit": "A shingle wall facing the street inside the Chelmsford Center Historic District is the kind of exterior change the local district commission can review, so a switch in material or exposure there should be cleared before the cedar is ordered. Outside the district, re-shingling a wall goes to the Building Department at 50 Billerica Road through its online Permit Eyes filing, while patching a handful of shingles is an ordinary repair the department may treat as exempt. We file whatever is required as the contractor.",
+ "nearbyHeading": "Hand-coursed cedar in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar work is in Reading, 14 miles east of Chelmsford: hand-coursed western red cedar shingles on a gambrel-roofed addition, finished with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Should new cedar shingles be stained or left natural?",
+   "a": "Either works. Left natural, the wall greys unevenly at first, faster on the sunny sides. A stain or a pre-finish evens it out and needs renewing from time to time."
+  },
+  {
+   "q": "Can you match my old shingles on one section?",
+   "a": "We match the width, the exposure and the butt shape. The color will not match on day one, since new cedar needs a season or two to weather toward the rest."
+  },
+  {
+   "q": "Why are my shingles cupping?",
+   "a": "Cupping generally means the back stays wetter than the face. Shingles nailed over a surface that cannot dry, or laid with too much exposure for their length, curl as they wet and dry."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; Town of Chelmsford Building Department pages (read 2026-12-23); our project records."
+}

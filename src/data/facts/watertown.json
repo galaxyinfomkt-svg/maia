@@ -394,5 +394,11 @@
   "25040",
   "301.2",
   "784600"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Watertown Inspectional Services, 124 Watertown Street, Suite 3D, Watertown, MA 02472. Building permits are filed through the city's online permitting system (Building, Zoning and Planning, and Health permits).",
+  "source": "https://watertown-ma.gov/inspectional-services ; https://www.watertown-ma.gov/online-permitting",
+  "checked": "2026-12-23",
+  "note": "Read directly from the city's own pages. The online-permitting page still lists City Hall, 149 Main Street, as the city's general address; the Inspectional Services page gives 124 Watertown Street, 3D."
+ }
 }

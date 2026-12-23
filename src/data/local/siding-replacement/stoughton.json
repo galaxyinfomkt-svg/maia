@@ -1,0 +1,42 @@
+{
+ "service": "siding-replacement",
+ "city": "stoughton",
+ "meta": "Siding replacement in Stoughton, MA: stripping 1950s and 1960s walls to the sheathing, asbestos-cement layers, lead paint, repairs at a set rate.",
+ "answer": "Siding replacement on a Stoughton house starts by stripping every old layer to the sheathing, then repairing and rewrapping the wall before new cladding goes up. Maia Construction puts the tear-off, the hidden-damage rate and the new material into one written scope, and the estimate is free.",
+ "housesHeading": "What sits under the siding on a post-war house",
+ "houses": [
+  "Census data places 35% of Stoughton's homes before 1960, and the 1950s and 1960s together account for 28%. Houses of those years were clad in wood, asbestos-cement shingle or, a little later, aluminum, and when they were re-sided the earlier material was often left in place underneath. Before a tear-off is priced, one piece lifted at a corner or along the bottom course shows how many layers there are and what each is made of, which fixes the disposal cost and the handling.",
+  "Asbestos-cement shingle is the layer that changes the plan. It is thin, hard and brittle, grey or painted, often with a pebbled or striated face, and its removal and disposal are regulated by MassDEP under 310 CMR 7.15. It should be identified before anyone starts prying, and the scope should state in writing how it will be dealt with.",
+  "With the wall bare, the sheathing decides the rest. On a house near the town's typical build year of 1969 the sheathing can be boards or early plywood, and the weak points are predictable: below window sills, along the bottom where splashback has soaked the sill plate, and behind any deck ledger bolted on without flashing. Each repair is photographed before it is covered and billed at the rate agreed in the scope.",
+  "Some bids offer to fur out and re-side over the old layer. It saves the tear-off but keeps whatever is wrong with the wall, and the added thickness buries window and door casings. We rarely advise it."
+ ],
+ "materialHeading": "Choosing the new cladding once the wall is open",
+ "material": [
+  "Removal frees the choice of material. Vinyl, fiber-cement lap, cedar shingle and primed clapboard each have their own page here; what they share is the base: new drainable housewrap with taped seams, and flashing at every window, door and roof-to-wall joint, kick-out flashing included. On a split-level or ranch from the 1960s, a brick or stone base often stays, and the new siding has to finish cleanly above it with flashing that sends water out over the masonry rather than behind it."
+ ],
+ "permitHeading": "Lead paint and the permit",
+ "permit": "A re-side in Stoughton is permitted work, and we file the building permit as the contractor. Painted wood siding or trim on a house built before 1978 comes under the federal EPA lead-safe rule as soon as it is disturbed, so ask each bidder to describe in writing how dust and debris will be contained and cleaned up.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "The nearest full replacement in our gallery is 16 miles northwest in Natick: a split-level stripped of its old siding and re-clad in grey vinyl above the original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if there is asbestos-cement siding underneath?",
+   "a": "Lift a piece of the outer siding at a corner or a damaged spot and look behind it. Hard, thin grey shingles with a textured face are the usual sign; a lab test on a sample settles it."
+  },
+  {
+   "q": "Is it worth replacing siding that still looks fine from the street?",
+   "a": "Appearance is a poor guide. Cracked vinyl on the shady side, aluminum that dents and chalks, or wood that will not hold paint are end-of-life signs, and stains inside under a window mean water is already in the wall."
+  },
+  {
+   "q": "Do the windows have to come out too?",
+   "a": "No. The siding comes off around them and each opening is reflashed. If a window is already failing, replacing it while the wall is open avoids cutting into new siding later."
+  }
+ ],
+ "derived": {
+  "28": "12+16"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP rule; our project records."
+}

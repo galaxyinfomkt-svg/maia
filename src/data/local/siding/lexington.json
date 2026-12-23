@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "lexington",
+ "meta": "Vinyl siding for Lexington, MA homes: insulated or standard panels, hung loose to move and nailed for the 118 mph code wind. Written estimate, HIC #204634.",
+ "answer": "Maia Construction installs insulated and standard vinyl siding on Lexington houses, hung over taped drainable housewrap with flashing at every opening. Our crew drives about 50 road miles from the Charlton shop, by I-90 and I-95, and the estimate we leave with you is written and free.",
+ "housesHeading": "What a Lexington wall asks of vinyl",
+ "houses": [
+  "Vinyl grows and shrinks with temperature, and that single property decides how it has to be hung. A full-length panel can change by about a quarter inch between a January night and a July afternoon, so each nail is driven to leave a little play under its head, and every panel is set with room at its ends to slide inside the channels. A panel nailed tight has nowhere to go. In the first hot spell it bows out between fasteners, and that wave stays visible from the street for as long as the siding is up.",
+  "The state building code assigns Lexington a design wind speed of 118 mph. Of the town's 12,754 homes, the Census counts 9,394 as detached houses, so most walls stand with open air on all four sides instead of being sheltered by a neighbour's party wall. A two-storey gable end takes that wind on its top courses, where suction pulls panels outward as hard as gusts push them in. Before ordering, we compare the panel maker's published wind rating with the code figure, then nail at the spacing the maker lists for that rating rather than at whatever spacing is quickest.",
+  "Panels are only part of a vinyl wall. Starter strip sets the first course level at the base, J-channel frames every window and door, utility trim catches the cut edge under the soffit, and mounting blocks give each light, outlet, hose bib and dryer vent a flat, flashed seat. Where a porch or garage roof dies into a wall, a kick-out flashing turns the water into the gutter so it cannot run down behind the siding. Those small pieces decide whether the wall stays dry, and they are where a rushed installation usually cuts corners."
+ ],
+ "materialHeading": "Insulated panel or standard panel",
+ "material": [
+  "An insulated panel carries a foam backer glued to the vinyl. It is stiffer, lies flatter across long walls, resists dents better, and adds some warmth to the wall it covers. That warmth matters most on an older wall with little insulation in its stud bays, and Census figures put 43% of Lexington's homes before 1960. On a younger house whose walls are already insulated, the gain in warmth is smaller, and a heavier-gauge standard panel is a sensible middle choice. At the estimate, ask which line and thickness are being quoted, whether new wrap and flashing are in the price, and how the panel's wind rating compares with the code figure for the town."
+ ],
+ "permitHeading": "The permit for a vinyl re-side",
+ "permit": "Lexington's Building Office works out of the Town Office Building on Massachusetts Avenue and takes permit applications online through the town's ViewPoint Cloud portal. We file as the contractor, with our HIC registration on the application. Any job over $1,000 also needs a written contract with start and completion dates and a payment schedule, and state law caps the deposit at one-third of the price or the cost of special-order material.",
+ "nearbyHeading": "Vinyl work close by",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Five miles northeast in Woburn, our crew put new vinyl siding on a ranch along with replacement windows and a bay. The photo set also shows the curved PVC casing we cut on site for its Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Will new vinyl buckle in the summer heat?",
+   "a": "Only if it was nailed tight or butted hard against the trim. A correctly hung panel slides on its nails; after installation you should be able to shift it sideways slightly by hand."
+  },
+  {
+   "q": "Does vinyl need housewrap behind it?",
+   "a": "Yes. Vinyl sheds most rain, but some always gets behind the laps and channels. Drainable wrap with taped seams carries that water down and out, and the flashing at doors and windows keeps it out of the framing."
+  },
+  {
+   "q": "What does the estimate cover?",
+   "a": "A walk around every elevation, measurements of each wall, a probe of any sheathing that looks soft, and a written scope naming the panel line, the wrap, the flashing details and the rate for hidden damage."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25034); 780 CMR 10th ed. Table 301.2(2); M.G.L. c. 142A; Town of Lexington Building Office (lexingtonma.gov, read 2026-12-23); our project records."
+}

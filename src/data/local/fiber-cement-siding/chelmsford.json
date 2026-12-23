@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "chelmsford",
+ "meta": "Fiber-cement siding in Chelmsford, MA: HardiePlank cut with dust control, edges sealed, joints flashed and clearances kept for a long frost season.",
+ "answer": "Maia Construction installs fiber-cement lap siding, including James Hardie's HardiePlank, on Chelmsford houses. We set the boards to the maker's clearances, flash behind every butt joint and seal each cut edge, because the manufacturer's coverage depends on that installation detail.",
+ "housesHeading": "Freeze, thaw and a heavy board",
+ "houses": [
+  "NOAA's 1991-2020 averages give Chelmsford's town center about 144 frost nights a year, in a range of 119 to 161, and around 30 days when the temperature never climbs above freezing. Fiber cement does not rot, but it takes up water at any edge left raw. Water that soaks into an unsealed cut and then freezes is what makes a board end crumble and its paint lift. Sealing every field cut, and keeping the bottom course clear of soil, roofs and decks, are the steps that count most in this climate.",
+  "The board is much heavier than vinyl, so it is fastened into studs or sheathing able to carry it, and blind-nailed through the top of each course where the profile allows. That makes the condition of the wall part of the estimate. A house from the 1960s or earlier can have board sheathing that has shrunk, split or been patched, and those spots are repaired before a rigid plank goes over them.",
+  "Flatness is the third issue. A fiber-cement wall shows every dip and bow when low winter sun rakes across it, far more than vinyl, which flexes over small hollows. We run a string line or a long straightedge across each wall before ordering, and shim or plane the high and low spots so the courses read straight from the street."
+ ],
+ "materialHeading": "Factory color or primed board",
+ "material": [
+  "HardiePlank comes factory-finished in the ColorPlus line or primed for painting on site. The factory finish is baked on and keeps one even color across the wall, with touch-up paint for cut ends. Primed board lets you choose any paint and repaint later, at the cost of a paint job right after installation and recoats over the years. Cutting is done outdoors with a dust-collecting saw or with shears, because dry cutting throws fine dust that should not be breathed. Butt joints get a strip of flashing behind them, the boards are gapped where the instructions say, and trim is held off the board face so water can drain. At the estimate, ask how the joints are flashed, what clearance is kept above roofs and the ground, and who seals the cut edges. Those are the points an inspection or a manufacturer claim turns on."
+ ],
+ "permitHeading": "The permit for a new board",
+ "permit": "A change of cladding is filed with the Chelmsford Building Department through Permit Eyes, the online system the town uses for building applications, and we file it as the contractor. Fiber cement does not burn, which can matter where a wall stands close to a property line or a neighboring building; the inspector applies the code to that case. On a house built before 1978, removing the old painted siding first falls under the EPA's lead-safe rules, so ask how it will be handled and get the answer in writing.",
+ "nearbyHeading": "HardiePlank on a carriage house",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber-cement job is in Marlborough, 20 miles southwest of Chelmsford: HardiePlank lap siding on a newly built carriage house, chosen for low upkeep in New England weather."
+ },
+ "faqs": [
+  {
+   "q": "Why choose fiber cement over vinyl?",
+   "a": "It looks like painted wood, holds a crisp shadow line, will not burn and does not dent the way vinyl can. If your house suits a painted-wood look without the upkeep of wood, it is the closer match."
+  },
+  {
+   "q": "How close to the ground can the bottom course sit?",
+   "a": "The manufacturer sets a minimum clearance above soil, mulch, roofs and decks. We follow the figure printed in the instructions for the product being installed, and lower mulch beds where a house sits close to grade."
+  },
+  {
+   "q": "Can ColorPlus boards be repainted later?",
+   "a": "Yes. Once the factory finish has weathered it takes a good exterior acrylic, so a color change down the road is possible."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; James Hardie installation instructions; EPA RRP rule (40 CFR 745); Town of Chelmsford Building Department pages (read 2026-12-23); our project records."
+}

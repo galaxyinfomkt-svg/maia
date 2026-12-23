@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "stoughton",
+ "meta": "Exterior trim in Stoughton, MA: fascia and soffit after ice dams, corner boards, sills and porch trim rebuilt in cellular PVC or primed wood.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Stoughton homes: fascia, soffit, rake boards, corner boards, window and door casings, and porch trim. Rotted wood comes out, cellular PVC or primed wood goes back, and the written estimate is free.",
+ "housesHeading": "Where trim fails on Stoughton houses",
+ "houses": [
+  "Snow decides a lot about trim here. The state residential code sets Stoughton's ground snow load at 35 psf, a figure that reflects winters with snow sitting on roofs for long stretches. When heat from the house melts the underside of that snow, the water runs to the cold eave and refreezes into an ice dam. Water backing up behind the ice works under the shingles and into the fascia and soffit, which is why rot so often starts at the roof edge behind the gutter.",
+  "The fascia board behind an aluminum gutter is the first casualty, because it stays wet and nobody sees it. A gutter pulling away from the house, peeling paint in a line beneath it, or a soft spot when pressed are the signs. Below it, a plywood soffit can delaminate and sag. On a ranch or split-level from the 1960s and 1970s, the long eaves carry a lot of soffit, and an unvented one adds to the ice-dam problem by holding warm air in the attic.",
+  "Lower down, trim rots where water sits: the foot of corner boards close to the ground, window sills that pitch toward the wall instead of away, and the base of porch columns and railings. Porch trim is exposed on every side, so it is often the most worn wood on the house."
+ ],
+ "materialHeading": "PVC, wood, and venting the soffit",
+ "material": [
+  "Cellular PVC goes where water sits: fascia, sills, the bottom of corner boards and porch bases. It does not rot, takes paint, and can be milled to a profile. Wood stays where the house calls for it, primed on every face and end. New soffit is vented to suit the attic, with the intake planned alongside the ridge or roof vents so air moves from eave to peak. Each new sill is pitched to shed water away from the wall, and fascia is replaced before the gutter goes back up, never after."
+ ],
+ "permitHeading": "Permits for trim work",
+ "permit": "Like-for-like trim repair is usually treated as ordinary repair, but the Stoughton building department decides when a permit is needed, especially once a porch or its framing is involved. When one applies, we file it. Scraping or cutting painted trim on a pre-1978 house brings in the federal lead-safe rule, so ask how the work area will be contained.",
+ "nearbyHeading": "A porch and trim job we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our photographed trim work closest in kind is 37 miles west in Worcester: a Dutch Colonial whose front porch was rebuilt while its worn cedar shingles were replaced with blue-grey vinyl."
+ },
+ "faqs": [
+  {
+   "q": "Will new gutters stop ice dams?",
+   "a": "No. Ice dams come from heat escaping into the attic and melting roof snow, and gutters packed with ice can make the damage worse. Venting the soffit and stopping warm air leaking into the attic address the cause."
+  },
+  {
+   "q": "Should I wrap my wood trim in aluminum?",
+   "a": "Aluminum wrap hides the wood and can trap water behind it, so rot spreads unseen. Replacing rotted pieces with PVC gives a low-upkeep surface without sealing the problem in."
+  },
+  {
+   "q": "Can you match an old moulding profile?",
+   "a": "Yes. A piece of the original serves as a template, and the profile is milled in wood or PVC, or built up from stock pieces where that gives a true match."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); US Census ACS 2020-24 (B25034); EPA RRP rule; our project records."
+}

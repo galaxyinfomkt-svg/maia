@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "lexington",
+ "meta": "Fiber cement siding in Lexington, MA: HardiePlank boards, clearances at roofs and grade, flashed joints, and flat walls checked before the first course.",
+ "answer": "Maia Construction installs fiber cement siding, including James Hardie HardiePlank, on Lexington homes. Boards are cut with dust control, gapped and flashed at every butt joint, kept clear of roofs, decks and grade, and blind-nailed where the profile allows. The estimate is free and comes on paper.",
+ "housesHeading": "Where fiber cement fits Lexington houses",
+ "houses": [
+  "The state inventory records 390 buildings in Lexington as Contemporary, the second most recorded style in town. Houses of that kind tend to have long unbroken walls, flush trim and wide horizontal or vertical siding, the surfaces where a heavy board looks its most finished and where any flaw shows.",
+  "Fiber cement shows every dip in a wall when the sun is low, so the wall is checked for plane before a board goes up. A bowed stud or a swollen patch of sheathing that vinyl would hide becomes a visible wave on cement board. We shim or plane the problem spots, and on long walls we snap a line for each course rather than trusting the course below to stay straight.",
+  "The Census dates 10% of the town's homes to the 2000s and another 10% to the 2010s. A house that young often has sound sheathing and a regular frame, which suits the board well, and the work concentrates on details. The board is kept up off roof surfaces, decks and soil, since a cut edge that sits in water draws it in, and every cut edge is sealed before it goes on the wall."
+ ],
+ "materialHeading": "Factory finish or primed board",
+ "material": [
+  "HardiePlank comes primed for painting on site or factory-finished in ColorPlus colours. With the factory finish, touch-up is limited to cut edges and nail heads; primed board lets you pick any paint colour, and the paint job becomes its own step in the schedule. The board is much heavier than vinyl, so long lengths are carried by two people and fastened into framing at the spacing the maker sets. A flashing strip goes behind every butt joint. The manufacturer warranty depends on installing to specification, which is worth asking about in writing at the estimate. Cutting produces silica dust, so boards are cut with dust-collecting saws or shears, not dry-cut in the open with a bare blade."
+ ],
+ "permitHeading": "Permit and the wall underneath",
+ "permit": "A fiber cement re-side is filed with the Lexington Building Office, which takes applications online, and we file it as the contractor. Because the board is heavier than most of what it replaces, the sheathing and its nailing are checked at tear-off, and any repair is recorded in photos and billed at the rate in the written scope. In a local historic district, the commission may want to see the profile and finish before work starts.",
+ "nearbyHeading": "Fiber cement we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber cement work is 18 miles west in Marlborough: HardiePlank on a new carriage house, showing the board's joints, trim and finish on fresh framing."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "ColorPlus board arrives painted from the factory. Primed board must be painted after installation, and the cut edges are sealed either way."
+  },
+  {
+   "q": "What does fiber cement offer over vinyl?",
+   "a": "It looks like painted wood, does not rot and does not burn. It takes more labour to install and needs a flat wall, so it suits a house the owner plans to keep a long time."
+  },
+  {
+   "q": "Can fiber cement go on only part of the house?",
+   "a": "It can, on an addition or a garage for example, where it meets the other siding at a corner. Mixing materials on a single wall rarely looks right."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); Town of Lexington Building Office (lexingtonma.gov, read 2026-12-23); our project records."
+}

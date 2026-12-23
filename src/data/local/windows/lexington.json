@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "lexington",
+ "meta": "Window replacement in Lexington, MA: insert or full-frame, glass chosen by heating fuel and wall, 2026 Mass Save terms, and lead-safe work on old sashes.",
+ "answer": "Maia Construction replaces windows in Lexington homes, measuring every opening at three points and setting each unit on a sill pan with low-expansion foam. Insert units go where frame and sill are sound, full-frame units where they are not. The price is written per opening and the estimate is free.",
+ "housesHeading": "Openings in a house from 1965",
+ "houses": [
+  "The Census gives Lexington's typical home a 1965 build year, and 65% of homes were built before 1980. Windows in houses of that range are a mix of original wood sashes and later replacements. Double-pane units from the 1990s fog between the panes once their seals fail, and that fog is a reason to replace a unit that otherwise still opens and closes.",
+  "Every opening is measured for width and height in three places and ordered to the smallest reading, because frames settle out of square. When frame and sill are sound, an insert unit goes into the existing frame and the interior trim stays. When the sill is soft or the frame has racked, the whole frame comes out, the rough opening gets a sill pan, and new casing goes on. Old double-hungs with sash weights have their weight pockets insulated once the cords are gone. One opening is closed before the next is opened, and bedroom windows are checked for egress before ordering.",
+  "How the house is heated shapes the glass choice. Of the town's 12,477 occupied homes, the Census counts 6,025 heated by utility gas, 3,868 by fuel oil and 1,762 by electricity. A home that pays more for each unit of heat earns back a better glass package sooner, so the fuel is part of the conversation. The coating is chosen wall by wall, weighing winter heat loss on the north side against summer sun on the south and west."
+ ],
+ "materialHeading": "Frames, glass and what to ask",
+ "material": [
+  "We have installed Marvin and Pella windows, and the right line depends on the house: a wood interior for a period room, a low-upkeep frame where maintenance matters more. Low-e coatings are specified per elevation, and triple pane earns its place mostly on the coldest walls of an oil- or electric-heated house. At the estimate, ask whether each opening is quoted as insert or full-frame, how the sill will be flashed, and what happens if a frame turns out rotted once the old unit is out."
+ ],
+ "permitHeading": "Mass Save, the federal credit and the permit",
+ "permit": "Lexington's electricity comes from Eversource and its gas from National Grid, both Mass Save sponsors. For 2026, Mass Save lists $75 per window only when single-pane windows are replaced with ENERGY STAR Most Efficient models after being counted in a Home Energy Assessment; check masssave.com for current terms. The federal Energy Efficient Home Improvement Credit covered work through December 31, 2025, so windows installed in 2026 do not qualify. Replacement windows go through the Lexington Building Office, and we file the application. Removing old painted sashes on a pre-1978 house falls under federal lead-safe rules.",
+ "nearbyHeading": "Windows we photographed nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, five miles northeast, we replaced the windows on a ranch as part of a full exterior, including a bay window framed into the new siding."
+ },
+ "faqs": [
+  {
+   "q": "Should every window be replaced at once?",
+   "a": "Not necessarily. Fogged, rotted or stuck units come first. Doing a whole elevation together keeps the glass and trim consistent on that side of the house."
+  },
+  {
+   "q": "Will I lose my interior trim?",
+   "a": "Not with an insert, which fits inside the existing frame. A full-frame replacement usually means new interior casing on that opening."
+  },
+  {
+   "q": "Can you replace a bay window?",
+   "a": "Yes. The bay is measured as one assembly, its seat and roof are checked for water damage, and the joints between the units are flashed."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035, B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; Town of Lexington Building Office (lexingtonma.gov, read 2026-12-23); our project records."
+}

@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "belmont",
+ "meta": "Siding replacement in Belmont, MA, where the typical home dates to 1938: full tear-off to the sheathing, repairs priced in advance, new wrap and flashing.",
+ "answer": "Maia Construction replaces siding on Belmont homes by stripping every layer down to the sheathing, repairing what is behind it at a rate agreed in writing, and re-cladding over new housewrap and flashing. The written estimate is free, and we file the permit.",
+ "housesHeading": "Pre-war houses and the layers on them",
+ "houses": [
+  "The typical Belmont home was built in 1938, according to the Census, and 76% of the town's homes date from before 1960. A house that age is seldom on its first siding. A common sequence is wood clapboard or shingle from the start, then something nailed over it: asbestos-cement shingles at mid-century, aluminium or vinyl later. A full replacement here can mean stripping two or three layers, and the real scope is known only when the last one is off.",
+  "The 1940s and 1950s together account for 19% of Belmont's homes, and those were the decades when asbestos-cement shingles were sold as siding; they also turn up nailed over older wood on earlier houses. Their removal and disposal are regulated by MassDEP under 310 CMR 7.15, so they have to be identified before the tear-off is scheduled, not discovered halfway through it.",
+  "Behind the layers, a pre-war wall is usually sheathed in boards rather than plywood, and the sills and band joists at its base take whatever water the old siding let through. We repair what is soft, photograph it, and bill it at the rate fixed in the written scope, so hidden damage has a known price before anyone finds it. Then the wall gets drainable housewrap with taped seams and new flashing at every window, door and roof line before any siding goes back on."
+ ],
+ "materialHeading": "When the old covering has to go",
+ "material": [
+  "The decision rests on what the old siding still does. Vinyl that cracks when pressed on a cold day, aluminium that is dented and chalking, asbestos-cement that is broken, or painted wood that peels again a couple of years after painting: each means that covering is finished. Siding over it is rarely worth it, because the new layer inherits every soft spot underneath and the added depth throws off windows and trim. Any material can go back on a stripped wall, and the choice is made once the bare sheathing has been seen."
+ ],
+ "permitHeading": "Permit, debris and the contract",
+ "permit": "Re-siding a Belmont house needs a building permit from the Building Division at 19 Moore Street. We file online as the registered contractor, and the town's online application includes a debris form stating where the torn-off material will go. For a home built before 1978, ask how painted layers will be contained and cleaned up under the federal lead-safe rule. The contract must carry start and completion dates, a payment schedule and our HIC registration, and the deposit is capped at one-third of the price, or the cost of special-order materials if that is higher.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Twelve miles southwest in Natick, we took a split-level down to its sheathing and re-clad it in grey vinyl above the original brick base, finished with black shutters and white trim. No Belmont replacement is on the site yet."
+ },
+ "faqs": [
+  {
+   "q": "How can we tell if there is asbestos under our siding?",
+   "a": "Look at a cut edge near a corner, a hose bib or a dryer vent, or ask at the estimate for a sample to be tested. Hard, flat grey or white shingles with a textured face are the usual suspects, and a lab test settles it."
+  },
+  {
+   "q": "Do we have to move out during the tear-off?",
+   "a": "No. Only the wall being worked on is open, and it is wrapped before the crew leaves each evening, so the house stays closed to the weather."
+  },
+  {
+   "q": "What if the rot is worse than expected?",
+   "a": "The written scope sets a rate for hidden damage before work starts. We photograph what we find and show you before repairing it, so the extra is agreed in advance."
+  }
+ ],
+ "derived": {
+  "19": "9+10"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP rule; M.G.L. c. 142A; Town of Belmont Building Division and Online Permitting pages (read 2026-12-23); our project records."
+}

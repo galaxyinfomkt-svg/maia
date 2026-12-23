@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "watertown",
+ "meta": "Window replacement in Watertown, MA: sash-weight openings in 1940s houses, insert or full-frame, glass by fuel type, and the 2026 rebate facts.",
+ "answer": "Maia Construction replaces windows in Watertown houses and apartments, choosing between an insert and a full-frame unit for each opening after inspecting its sill and jambs. Every new unit sits on a flashed pan and is foamed with a low-expansion product, and the estimate is itemised by opening and free.",
+ "housesHeading": "Old sash, settled frames and occupied rooms",
+ "houses": [
+  "Census data put the typical Watertown home's construction in 1947, and a sizeable part of the stock is older still. Windows of that era commonly hang on sash cords over cast-iron counterweights, which ride in a cavity on either side of the frame. Those cavities connect to the outside air and stay that way unless someone deals with them. Pulling the counterweights and packing the cavities with insulation is part of our insert installation; skipping it leaves a cold column of air beside each new window.",
+  "Decades of settling leave few frames true. We take three readings across the width and three down the height, then size the new unit from the smallest, which keeps the perimeter joint consistent for foam and sealant. A rotted sill or a twisted jamb changes the plan: an insert placed in a frame that is moving will stick and let water in, so that particular opening is quoted as a full-frame unit while the rest stay inserts. An insert keeps the interior casing and the window stool, which saves original woodwork in a period room.",
+  "On a two-family, every window belongs to somebody's living room or bedroom. The crew opens a single window, installs and seals the new unit, and only then moves on, with drop cloths over the floor and furniture pulled back from the wall. Sleeping rooms are measured for egress before the order goes in, because a replacement with a narrower clear opening can leave a bedroom without a legal escape window."
+ ],
+ "materialHeading": "Choosing glass by heating fuel",
+ "material": [
+  "Heating fuel is a useful guide to glass. The Census counts 16,371 occupied homes in Watertown: 67% heat with utility gas, 15% with electricity and 13% with oil. In the electric and oil households, heat lost through glazing is the expensive kind, and triple glazing on the colder north and west elevations can pay its way there. Gas-heated homes get most of the benefit from double glazing with a low-e coat, foam-sealed joints and filled weight cavities. Coatings are picked per elevation, since a south wall that welcomes winter sun wants a different coat from a west wall that overheats in August. Window brands we have installed include Marvin and Pella."
+ ],
+ "permitHeading": "Mass Save, tax credits, lead and the permit",
+ "permit": "Both of Watertown's utilities, Eversource for electricity and National Grid for gas, sponsor Mass Save. Its 2026 window offer is narrow: $75 for each single-pane window swapped for an ENERGY STAR Most Efficient unit, and only after a Home Energy Assessment has counted those windows. Terms change, so confirm them at masssave.com. The federal home-improvement tax credit stopped with work completed on December 31, 2025, so 2026 installations do not qualify. Old painted sashes in a pre-1978 house bring the EPA lead-safe rules into play when they come out. We file the building permit for window replacement with Inspectional Services online.",
+ "nearbyHeading": "Windows we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, 8 miles north, our crew replaced the windows on a ranch and added a bay as part of a complete exterior; the photos also show the PVC trim fitted around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Do all the windows have to be done at the same time?",
+   "a": "No. Start with single-pane units and any that leak or no longer open, then the north and west sides. Keep the same model and colour across phases so the house reads as one."
+  },
+  {
+   "q": "What causes fog between the panes of newer windows?",
+   "a": "A failed edge seal lets damp air into the space between the glass. With some makes only the glass unit or the sash needs replacing, so we check the label before quoting a whole window."
+  },
+  {
+   "q": "Will my tenants have to move out?",
+   "a": "No. Rooms are worked on in turn, and no window is left open to the weather at the end of the day."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; Watertown online permitting (read 2026-12-23); our project records."
+}

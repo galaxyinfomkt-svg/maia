@@ -1,0 +1,26 @@
+{
+ "service": "siding-repair",
+ "city": "watertown",
+ "meta": "Siding repair in Watertown, MA: cracked vinyl after deep cold, loose panels, leaks traced to flashing, matched panels borrowed from hidden walls.",
+ "answer": "Maia Construction repairs siding on Watertown homes: vinyl cracked in the cold, panels unlocked by wind, dented aluminium, split boards and leaks that show up indoors. We find what caused the damage before patching it, match the existing siding as closely as it allows, and write the estimate at no charge.",
+ "housesHeading": "How damage shows up on a Watertown wall",
+ "houses": [
+  "Cold is what turns small knocks into cracks. NOAA's 1991-2020 normals give Watertown about 26 days a year when the thermometer never climbs above freezing, and on roughly 2 nights a winter it falls to zero or below. Vinyl that has aged in the sun for twenty or thirty years loses its flexibility, and on those days a ladder foot, a shovel or a chunk of ice off the roof can punch straight through a panel. The same panel struck in August would have bent and recovered. A crack that lets rain behind the siding is worth fixing before the next freeze, because water that gets into the wall and freezes there opens the damage further.",
+  "Loose and unlocked panels are the second common call. A panel can work out of its lock after a windstorm, especially high on a gable or along a corner, and once one course opens the wind gets under the next. Sometimes the cause is old nailing: panels fastened tight to the wall years ago cannot move with temperature, so they ripple, pull against their nails and eventually let go. Re-hanging them correctly is part of the repair, otherwise the same section comes loose again.",
+  "A stain on an inside wall or ceiling rarely sits directly under its cause. Water entering at a window head without flashing, a porch ledger or a roof edge with no kick-out often travels along the sheathing and appears a few feet away. We open the siding at the likely entry point, confirm where the water is getting in, and repair the flashing along with the panels, so the visible patch is not covering an ongoing leak."
+ ],
+ "materialHeading": "Matching old siding",
+ "material": [
+  "New siding will not match a wall that has weathered for years, even in the same colour name from the same maker. The dependable way around this is to borrow: sound panels come off a wall nobody looks at, such as one behind a deck or a garage, they fill the damaged spot in plain view, and the new stock goes where it will not be noticed. Many older vinyl profiles and aluminium colours have been discontinued, so we take a cut piece to the supplier to compare the profile and the butt height. If the rot behind a section has spread through the sheathing, we say so and price the larger repair instead of patching over it."
+ ],
+ "permitHeading": "Repairs, permits and insurance",
+ "permit": "Ordinary repairs of small sections can be exempt from a building permit; Watertown Inspectional Services makes that determination, and when a permit is needed we apply through the city's online system. For damage from a storm or a falling limb, we photograph the wall before, during and after the repair so you have a record for your insurance claim.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {"q": "Can one cracked vinyl panel be replaced?", "a": "Yes. The panel above is unlocked with a zip tool, the damaged one is cut out and a new or borrowed piece is slid into place and nailed loose. Nothing else on the wall needs to come down."},
+  {"q": "My aluminium siding is dented. Can it be fixed?", "a": "Dented aluminium cannot be straightened well. The damaged pieces are replaced, ideally with pieces taken from a hidden wall, and the repair is painted if the colour no longer exists."},
+  {"q": "Is it worth repairing siding I plan to replace in a few years?", "a": "If it lets water in, yes. A small repair now keeps the sheathing behind it sound, and that is the part that costs money when the whole wall eventually comes off."}
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; Watertown Inspectional Services and online permitting pages (read 2026-12-23); 780 CMR."
+}

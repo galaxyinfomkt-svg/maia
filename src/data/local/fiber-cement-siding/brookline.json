@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "brookline",
+ "meta": "Fiber cement siding in Brookline, MA: HardiePlank on tall, close-set two-families and multi-unit houses, with clearances, joint flashing and flat walls.",
+ "answer": "Maia Construction installs fiber cement lap siding, including James Hardie's HardiePlank, on Brookline houses and multi-family buildings. Boards are blind-nailed where the profile allows, flashed behind every butt joint and held clear of roofs and grade, and the price comes in a free written estimate.",
+ "housesHeading": "Close neighbours and tall walls",
+ "houses": [
+  "Brookline is mostly a town of shared buildings. Of its 28,873 homes, the Census puts 18% in detached single-family houses and 42% in buildings of two to four units: 2,892 homes in two-families and 4,526 in three- and four-unit buildings. Wood-framed houses of that kind stand tall, and the wall facing the neighbour can be only a few feet from the next building. A board that does not burn is a sensible choice on that side, and fiber cement is made of cement, sand and wood fibre.",
+  "Tall walls show everything. Fiber cement is stiff and heavy, and in low winter sun it reveals every dip and bulge in the framing behind it. On an old two-family the sheathing can be out of plane by more than a board can bridge, so we check the wall with a long straightedge and shim or plane the high spots before the first course goes up. A three-storey elevation is worked from secured staging, and boards are cut at one station with dust control, because cutting the material throws fine silica dust.",
+  "Junctions are where installs fail. The board is kept clear of roofs, decks and grade, gapped at butt joints with flashing behind each one, and every cut edge is sealed before it is nailed up. On the back porches and stair landings that multi-family houses often carry, the clearance above the deck surface is easy to skip and costly to correct later, since a board that sits in standing water wicks it up."
+ ],
+ "materialHeading": "Factory finish or primed board",
+ "material": [
+  "HardiePlank comes factory-finished in ColorPlus or primed for paint on site. Factory finish is the steadier coat on a wall that is hard to reach once staging comes down; primed board lets a building match a colour exactly or change it later. For a building with several owners, choose the finish and the colour once, in writing, for every elevation. The manufacturer's warranty depends on installation to its specification, so ask that the scope name the clearances, the joint detail and the nailing pattern."
+ ],
+ "permitHeading": "Filing and shared buildings",
+ "permit": "The permit goes to the Brookline Building Department, filed online by us as the contractor. In a building run as a condominium, the outside walls are often common area, so the association's written approval should be in hand before the application goes in. Inside a local historic district, a new siding material on a visible wall also needs a certificate from the Preservation Commission.",
+ "nearbyHeading": "Fiber cement we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The fiber cement job in our photographs is 22 miles west in Marlborough: HardiePlank on a newly built carriage house. It shows the board, its trim and its finish on a new frame; it does not show work on an old multi-family wall."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement worth it over vinyl on a two-family?",
+   "a": "It weighs more and takes longer to hang, so it costs more. In return it reads like painted wood, does not burn and does not rot, which counts most on a tall wall close to the next building."
+  },
+  {
+   "q": "Can fiber cement go on only one side of the building?",
+   "a": "It can, provided the trim detail where the two materials meet is planned first. Starting with the elevation that takes the weather is a reasonable first phase."
+  },
+  {
+   "q": "Does it need painting?",
+   "a": "Factory-finished board needs touch-up at cut ends and nail heads. Primed board must be painted soon after it goes up, with a paint the manufacturer approves."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); James Hardie installation instructions; Town of Brookline Building Department (read 2026-12-23); M.G.L. c. 40C; our project records."
+}

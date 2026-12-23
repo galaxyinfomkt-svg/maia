@@ -23,6 +23,10 @@
   "date": "2026-12-08",
   "sha": "9222b5660b"
  },
+ "cedar-shingle-siding/belmont": {
+  "date": "2026-12-23",
+  "sha": "41c155e7a9"
+ },
  "cedar-shingle-siding/berlin": {
   "date": "2026-12-08",
   "sha": "d4e80cf2c6"
@@ -43,6 +47,10 @@
   "date": "2026-12-08",
   "sha": "9cc174b496"
  },
+ "cedar-shingle-siding/brookline": {
+  "date": "2026-12-23",
+  "sha": "b538ab0143"
+ },
  "cedar-shingle-siding/canton": {
   "date": "2026-12-23",
   "sha": "cb5cb0c323"
@@ -54,6 +62,10 @@
  "cedar-shingle-siding/charlton": {
   "date": "2026-12-08",
   "sha": "2eeccc4168"
+ },
+ "cedar-shingle-siding/chelmsford": {
+  "date": "2026-12-23",
+  "sha": "2eb909d0ec"
  },
  "cedar-shingle-siding/clinton": {
   "date": "2026-12-08",
@@ -138,6 +150,10 @@
  "cedar-shingle-siding/leominster": {
   "date": "2026-12-08",
   "sha": "a2cc354225"
+ },
+ "cedar-shingle-siding/lexington": {
+  "date": "2026-12-23",
+  "sha": "93a22311b9"
  },
  "cedar-shingle-siding/lincoln": {
   "date": "2026-12-17",
@@ -255,6 +271,10 @@
   "date": "2026-12-08",
   "sha": "b916339f44"
  },
+ "cedar-shingle-siding/stoughton": {
+  "date": "2026-12-23",
+  "sha": "d189bdd937"
+ },
  "cedar-shingle-siding/stow": {
   "date": "2026-12-08",
   "sha": "a99032eef7"
@@ -282,6 +302,10 @@
  "cedar-shingle-siding/waltham": {
   "date": "2026-12-23",
   "sha": "5eda33622a"
+ },
+ "cedar-shingle-siding/watertown": {
+  "date": "2026-12-23",
+  "sha": "cf3ae8b6cf"
  },
  "cedar-shingle-siding/wayland": {
   "date": "2026-12-08",
@@ -343,6 +367,10 @@
   "date": "2026-12-08",
   "sha": "657389e984"
  },
+ "clapboard-siding/belmont": {
+  "date": "2026-12-23",
+  "sha": "eb3d8186d4"
+ },
  "clapboard-siding/berlin": {
   "date": "2026-12-08",
   "sha": "be7ab0ba2d"
@@ -363,6 +391,10 @@
   "date": "2026-12-08",
   "sha": "a40bd7040f"
  },
+ "clapboard-siding/brookline": {
+  "date": "2026-12-23",
+  "sha": "246bac77f6"
+ },
  "clapboard-siding/canton": {
   "date": "2026-12-23",
   "sha": "ac5b7e4917"
@@ -374,6 +406,10 @@
  "clapboard-siding/charlton": {
   "date": "2026-12-08",
   "sha": "8c21a70c56"
+ },
+ "clapboard-siding/chelmsford": {
+  "date": "2026-12-23",
+  "sha": "0ce92ebf73"
  },
  "clapboard-siding/clinton": {
   "date": "2026-12-08",
@@ -458,6 +494,10 @@
  "clapboard-siding/leominster": {
   "date": "2026-12-08",
   "sha": "ca8f112ce7"
+ },
+ "clapboard-siding/lexington": {
+  "date": "2026-12-23",
+  "sha": "923976a739"
  },
  "clapboard-siding/lincoln": {
   "date": "2026-12-17",
@@ -575,6 +615,10 @@
   "date": "2026-12-08",
   "sha": "e06608fe1b"
  },
+ "clapboard-siding/stoughton": {
+  "date": "2026-12-23",
+  "sha": "bf520e1e89"
+ },
  "clapboard-siding/stow": {
   "date": "2026-12-08",
   "sha": "b3c832ea15"
@@ -602,6 +646,10 @@
  "clapboard-siding/waltham": {
   "date": "2026-12-23",
   "sha": "2ba3e486db"
+ },
+ "clapboard-siding/watertown": {
+  "date": "2026-12-23",
+  "sha": "95f7d4cdd9"
  },
  "clapboard-siding/wayland": {
   "date": "2026-12-08",
@@ -663,6 +711,10 @@
   "date": "2026-12-08",
   "sha": "e92da6772d"
  },
+ "doors/belmont": {
+  "date": "2026-12-23",
+  "sha": "d730d9527b"
+ },
  "doors/berlin": {
   "date": "2026-12-08",
   "sha": "84b03fbcfb"
@@ -683,6 +735,10 @@
   "date": "2026-12-08",
   "sha": "97db21e47b"
  },
+ "doors/brookline": {
+  "date": "2026-12-23",
+  "sha": "c717056833"
+ },
  "doors/canton": {
   "date": "2026-12-23",
   "sha": "96a87fa1fd"
@@ -694,6 +750,10 @@
  "doors/charlton": {
   "date": "2026-12-08",
   "sha": "699fb6e01e"
+ },
+ "doors/chelmsford": {
+  "date": "2026-12-23",
+  "sha": "99560c91ec"
  },
  "doors/clinton": {
   "date": "2026-12-08",
@@ -778,6 +838,10 @@
  "doors/leominster": {
   "date": "2026-12-08",
   "sha": "5e626f533a"
+ },
+ "doors/lexington": {
+  "date": "2026-12-23",
+  "sha": "c7e8c25068"
  },
  "doors/lincoln": {
   "date": "2026-12-17",
@@ -895,6 +959,10 @@
   "date": "2026-12-08",
   "sha": "b087fa6d4d"
  },
+ "doors/stoughton": {
+  "date": "2026-12-23",
+  "sha": "aac6611221"
+ },
  "doors/stow": {
   "date": "2026-12-08",
   "sha": "190cb77afc"
@@ -922,6 +990,10 @@
  "doors/waltham": {
   "date": "2026-12-23",
   "sha": "8eca4e1c6f"
+ },
+ "doors/watertown": {
+  "date": "2026-12-23",
+  "sha": "c2069b2284"
  },
  "doors/wayland": {
   "date": "2026-12-08",
@@ -983,6 +1055,10 @@
   "date": "2026-12-08",
   "sha": "b2b6b2cfca"
  },
+ "exterior-trim/belmont": {
+  "date": "2026-12-23",
+  "sha": "5fca1d5736"
+ },
  "exterior-trim/berlin": {
   "date": "2026-12-08",
   "sha": "41c04e996b"
@@ -1003,6 +1079,10 @@
   "date": "2026-12-08",
   "sha": "f294c3378f"
  },
+ "exterior-trim/brookline": {
+  "date": "2026-12-23",
+  "sha": "f82ec78cfb"
+ },
  "exterior-trim/canton": {
   "date": "2026-12-23",
   "sha": "7b7b2f9355"
@@ -1014,6 +1094,10 @@
  "exterior-trim/charlton": {
   "date": "2026-12-08",
   "sha": "6090b352ec"
+ },
+ "exterior-trim/chelmsford": {
+  "date": "2026-12-23",
+  "sha": "ac296119a3"
  },
  "exterior-trim/clinton": {
   "date": "2026-12-08",
@@ -1098,6 +1182,10 @@
  "exterior-trim/leominster": {
   "date": "2026-12-08",
   "sha": "7e98d869a9"
+ },
+ "exterior-trim/lexington": {
+  "date": "2026-12-23",
+  "sha": "056f01580d"
  },
  "exterior-trim/lincoln": {
   "date": "2026-12-17",
@@ -1215,6 +1303,10 @@
   "date": "2026-12-08",
   "sha": "e766f330b3"
  },
+ "exterior-trim/stoughton": {
+  "date": "2026-12-23",
+  "sha": "0983c495cc"
+ },
  "exterior-trim/stow": {
   "date": "2026-12-08",
   "sha": "065b3e029d"
@@ -1242,6 +1334,10 @@
  "exterior-trim/waltham": {
   "date": "2026-12-23",
   "sha": "be3131e640"
+ },
+ "exterior-trim/watertown": {
+  "date": "2026-12-23",
+  "sha": "3680b25f93"
  },
  "exterior-trim/wayland": {
   "date": "2026-12-08",
@@ -1303,6 +1399,10 @@
   "date": "2026-12-08",
   "sha": "a871e4b0ca"
  },
+ "fiber-cement-siding/belmont": {
+  "date": "2026-12-23",
+  "sha": "5c67807c8c"
+ },
  "fiber-cement-siding/berlin": {
   "date": "2026-12-08",
   "sha": "846c76bba6"
@@ -1323,6 +1423,10 @@
   "date": "2026-12-08",
   "sha": "8cf9815065"
  },
+ "fiber-cement-siding/brookline": {
+  "date": "2026-12-23",
+  "sha": "8903ea44bd"
+ },
  "fiber-cement-siding/canton": {
   "date": "2026-12-23",
   "sha": "4e33a27f1b"
@@ -1334,6 +1438,10 @@
  "fiber-cement-siding/charlton": {
   "date": "2026-12-08",
   "sha": "21d04c959f"
+ },
+ "fiber-cement-siding/chelmsford": {
+  "date": "2026-12-23",
+  "sha": "414669b320"
  },
  "fiber-cement-siding/clinton": {
   "date": "2026-12-08",
@@ -1418,6 +1526,10 @@
  "fiber-cement-siding/leominster": {
   "date": "2026-12-08",
   "sha": "76fa69eb35"
+ },
+ "fiber-cement-siding/lexington": {
+  "date": "2026-12-23",
+  "sha": "7f7afa97e2"
  },
  "fiber-cement-siding/lincoln": {
   "date": "2026-12-17",
@@ -1535,6 +1647,10 @@
   "date": "2026-12-08",
   "sha": "8c5c7be3cb"
  },
+ "fiber-cement-siding/stoughton": {
+  "date": "2026-12-23",
+  "sha": "31cadc08b1"
+ },
  "fiber-cement-siding/stow": {
   "date": "2026-12-08",
   "sha": "10f479bef6"
@@ -1562,6 +1678,10 @@
  "fiber-cement-siding/waltham": {
   "date": "2026-12-23",
   "sha": "fdf7903d70"
+ },
+ "fiber-cement-siding/watertown": {
+  "date": "2026-12-23",
+  "sha": "909fb44e40"
  },
  "fiber-cement-siding/wayland": {
   "date": "2026-12-08",
@@ -1623,6 +1743,10 @@
   "date": "2026-12-08",
   "sha": "f0ce7c7ec7"
  },
+ "siding-repair/belmont": {
+  "date": "2026-12-23",
+  "sha": "ab4a964681"
+ },
  "siding-repair/berlin": {
   "date": "2026-12-08",
   "sha": "e6bfbfb18f"
@@ -1643,6 +1767,10 @@
   "date": "2026-12-08",
   "sha": "95d93a6b25"
  },
+ "siding-repair/brookline": {
+  "date": "2026-12-23",
+  "sha": "668c0a18d3"
+ },
  "siding-repair/canton": {
   "date": "2026-12-23",
   "sha": "c3133557e8"
@@ -1654,6 +1782,10 @@
  "siding-repair/charlton": {
   "date": "2026-12-08",
   "sha": "00080f3500"
+ },
+ "siding-repair/chelmsford": {
+  "date": "2026-12-23",
+  "sha": "8a6cffaaeb"
  },
  "siding-repair/clinton": {
   "date": "2026-12-08",
@@ -1738,6 +1870,10 @@
  "siding-repair/leominster": {
   "date": "2026-12-08",
   "sha": "f789a41558"
+ },
+ "siding-repair/lexington": {
+  "date": "2026-12-23",
+  "sha": "a03aec31c4"
  },
  "siding-repair/lincoln": {
   "date": "2026-12-17",
@@ -1855,6 +1991,10 @@
   "date": "2026-12-08",
   "sha": "6ed5cbfd3d"
  },
+ "siding-repair/stoughton": {
+  "date": "2026-12-23",
+  "sha": "e352c96b4b"
+ },
  "siding-repair/stow": {
   "date": "2026-12-08",
   "sha": "81f01ab1df"
@@ -1882,6 +2022,10 @@
  "siding-repair/waltham": {
   "date": "2026-12-23",
   "sha": "b9dbb1b18a"
+ },
+ "siding-repair/watertown": {
+  "date": "2026-12-23",
+  "sha": "4ce3cc7a23"
  },
  "siding-repair/wayland": {
   "date": "2026-12-08",
@@ -1943,6 +2087,10 @@
   "date": "2026-12-08",
   "sha": "5492d967e7"
  },
+ "siding-replacement/belmont": {
+  "date": "2026-12-23",
+  "sha": "a28fac3e45"
+ },
  "siding-replacement/berlin": {
   "date": "2026-12-08",
   "sha": "4d056e37d5"
@@ -1963,6 +2111,10 @@
   "date": "2026-12-08",
   "sha": "c647fa5606"
  },
+ "siding-replacement/brookline": {
+  "date": "2026-12-23",
+  "sha": "aecc6e1823"
+ },
  "siding-replacement/canton": {
   "date": "2026-12-23",
   "sha": "5639e8bf9f"
@@ -1974,6 +2126,10 @@
  "siding-replacement/charlton": {
   "date": "2026-12-08",
   "sha": "5fb749b326"
+ },
+ "siding-replacement/chelmsford": {
+  "date": "2026-12-23",
+  "sha": "5ca22a72b6"
  },
  "siding-replacement/clinton": {
   "date": "2026-12-08",
@@ -2058,6 +2214,10 @@
  "siding-replacement/leominster": {
   "date": "2026-12-08",
   "sha": "a6a69e231f"
+ },
+ "siding-replacement/lexington": {
+  "date": "2026-12-23",
+  "sha": "d24bc7158e"
  },
  "siding-replacement/lincoln": {
   "date": "2026-12-17",
@@ -2175,6 +2335,10 @@
   "date": "2026-12-08",
   "sha": "0ed8c1b5ca"
  },
+ "siding-replacement/stoughton": {
+  "date": "2026-12-23",
+  "sha": "7dd91e8e19"
+ },
  "siding-replacement/stow": {
   "date": "2026-12-08",
   "sha": "f1e30466ab"
@@ -2202,6 +2366,10 @@
  "siding-replacement/waltham": {
   "date": "2026-12-23",
   "sha": "9ea827bdc3"
+ },
+ "siding-replacement/watertown": {
+  "date": "2026-12-23",
+  "sha": "2f2e3d01d5"
  },
  "siding-replacement/wayland": {
   "date": "2026-12-08",
@@ -2263,6 +2431,10 @@
   "date": "2026-12-08",
   "sha": "48b539fc02"
  },
+ "siding/belmont": {
+  "date": "2026-12-23",
+  "sha": "095a9c2e44"
+ },
  "siding/berlin": {
   "date": "2026-12-08",
   "sha": "efa402fe34"
@@ -2283,6 +2455,10 @@
   "date": "2026-12-08",
   "sha": "e526544c24"
  },
+ "siding/brookline": {
+  "date": "2026-12-23",
+  "sha": "1a82c03f2f"
+ },
  "siding/canton": {
   "date": "2026-12-23",
   "sha": "3036cb161c"
@@ -2294,6 +2470,10 @@
  "siding/charlton": {
   "date": "2026-12-08",
   "sha": "93e6ce9330"
+ },
+ "siding/chelmsford": {
+  "date": "2026-12-23",
+  "sha": "f8b35b778c"
  },
  "siding/clinton": {
   "date": "2026-12-08",
@@ -2378,6 +2558,10 @@
  "siding/leominster": {
   "date": "2026-12-08",
   "sha": "b749551c28"
+ },
+ "siding/lexington": {
+  "date": "2026-12-23",
+  "sha": "6def752909"
  },
  "siding/lincoln": {
   "date": "2026-12-17",
@@ -2495,6 +2679,10 @@
   "date": "2026-12-08",
   "sha": "a31444463d"
  },
+ "siding/stoughton": {
+  "date": "2026-12-23",
+  "sha": "eb8b68cd13"
+ },
  "siding/stow": {
   "date": "2026-12-08",
   "sha": "78a65e0925"
@@ -2522,6 +2710,10 @@
  "siding/waltham": {
   "date": "2026-12-23",
   "sha": "f14b3d8629"
+ },
+ "siding/watertown": {
+  "date": "2026-12-23",
+  "sha": "565f9e09d7"
  },
  "siding/wayland": {
   "date": "2026-12-08",
@@ -2583,6 +2775,10 @@
   "date": "2026-12-08",
   "sha": "b043ba825b"
  },
+ "windows/belmont": {
+  "date": "2026-12-23",
+  "sha": "e3055ea0bc"
+ },
  "windows/berlin": {
   "date": "2026-12-08",
   "sha": "44dd3de7b3"
@@ -2603,6 +2799,10 @@
   "date": "2026-12-08",
   "sha": "72ff9eb454"
  },
+ "windows/brookline": {
+  "date": "2026-12-23",
+  "sha": "df3fefbd2c"
+ },
  "windows/canton": {
   "date": "2026-12-23",
   "sha": "d07fa5ea81"
@@ -2614,6 +2814,10 @@
  "windows/charlton": {
   "date": "2026-12-08",
   "sha": "09a2b800e5"
+ },
+ "windows/chelmsford": {
+  "date": "2026-12-23",
+  "sha": "1e708f4d49"
  },
  "windows/clinton": {
   "date": "2026-12-08",
@@ -2698,6 +2902,10 @@
  "windows/leominster": {
   "date": "2026-12-08",
   "sha": "e2efb675f5"
+ },
+ "windows/lexington": {
+  "date": "2026-12-23",
+  "sha": "d59e705d4e"
  },
  "windows/lincoln": {
   "date": "2026-12-17",
@@ -2815,6 +3023,10 @@
   "date": "2026-12-08",
   "sha": "6a596a0592"
  },
+ "windows/stoughton": {
+  "date": "2026-12-23",
+  "sha": "ed53980d16"
+ },
  "windows/stow": {
   "date": "2026-12-08",
   "sha": "31a6f0b883"
@@ -2842,6 +3054,10 @@
  "windows/waltham": {
   "date": "2026-12-23",
   "sha": "262e16294e"
+ },
+ "windows/watertown": {
+  "date": "2026-12-23",
+  "sha": "3595b9d934"
  },
  "windows/wayland": {
   "date": "2026-12-08",

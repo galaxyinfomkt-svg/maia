@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "lexington",
+ "meta": "Clapboard siding in Lexington, MA for Colonial Revival, Queen Anne and older homes: exposure matched, trim repaired first, wood, fiber cement or vinyl lap.",
+ "answer": "Maia Construction installs and repairs clapboard on Lexington houses in primed wood, fiber cement lap or vinyl clapboard, matching the exposure of the original boards. Corner boards, casings and water table are repaired before the new clapboard meets them, and the estimate is put in writing free of charge.",
+ "housesHeading": "A town of old clapboard houses",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 2,192 buildings in Lexington, and its most recorded style is Colonial Revival, with 514 entries. Another 169 are Queen Anne. Both styles were built largely in clapboard and both depend on it: narrow, even courses give a Colonial Revival front its order, and a Queen Anne mixes clapboard with bands of shingle and trim that the boards have to meet cleanly.",
+  "Clapboard is a profile, and the reveal of each board, its exposure, sets the look of the wall. On a partial re-side, the new boards have to match the old exposure exactly, or the courses will not line up at the corner where old meets new. On a full wall, the courses are laid out from the bottom so they meet window heads and sills evenly, and no board ends in a thin sliver above a window. That layout is done with a story pole before the first board is nailed.",
+  "The Census puts 21% of the town's homes before 1940, and the oldest dated building in the inventory goes back to 1636. On houses that old, aluminium wrap over the trim is worth looking for. It was often nailed over rotted corner boards and casings, and it holds water against the wood behind it. We take it off, repair or replace the wood underneath, and only then cut the clapboard to the trim, instead of the other way round."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in a clapboard profile",
+ "material": [
+  "Primed pine or cedar suits the house where period detail matters most. Every board is back-primed so it does not cup or draw moisture from behind, and end cuts are sealed before the board goes up. Fiber cement lap holds paint longer and does not rot, but it is heavier and needs flashing behind each butt joint. Vinyl clapboard asks for the least upkeep; hold a sample against the old wall to compare the thickness of its bottom edge before deciding. At the estimate, ask to see the material in the exposure proposed, and ask how the trim will be dealt with before any board is hung."
+ ],
+ "permitHeading": "Historic districts and the permit",
+ "permit": "Lexington has local historic districts, among them the Battle Green, East Village, Hancock-Clarke and Munroe Tavern districts. Inside them, a change to the exterior visible from a public way can need a certificate from the district commission before work begins, and trading wood clapboard for another material is the kind of change it reviews. A National Register listing on its own does not restrict a private owner. Old clapboard often carries old paint, and on houses from before 1978 federal lead-safe rules apply when it is disturbed. The permit itself goes to the Building Office, and we file it.",
+ "nearbyHeading": "Lap siding we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, five miles northeast, we clad a ranch in new vinyl lap siding and built curved PVC trim for a Palladian window. It is not a period clapboard house; it shows how lap courses are laid out to meet window heads and trim."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace only the damaged clapboards on one wall?",
+   "a": "Yes, when the exposure and profile can be matched. Boards are cut out course by course, new ones are woven in with staggered joints, and the patch is primed and painted with the wall."
+  },
+  {
+   "q": "Should old wood clapboard be swapped for fiber cement?",
+   "a": "In a local historic district, ask the commission first. Elsewhere it depends on how much of the original wood is still sound; sound boards are often worth keeping and repainting."
+  },
+  {
+   "q": "Do new wood boards need painting right away?",
+   "a": "Primer alone is not a finish, so primed wood should be painted soon after it goes up. Fiber cement can arrive factory-finished, and vinyl needs no paint."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); M.G.L. c. 40C; National Park Service, National Register FAQ; EPA RRP rule; our project records."
+}

@@ -394,5 +394,11 @@
   "25040",
   "301.2",
   "1159000"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Belmont Office of Community Development, Building Division, Homer Municipal Building, 19 Moore Street, 2nd floor. Registered contractors file through the town's Online Permitting Portal; an online building permit carries a Debris Form, a Workers' Compensation Affidavit and the signed contract. Additions, decks, dormers and structural work go in on paper, in person.",
+  "source": "https://www.belmont-ma.gov/339/Building-Division ; https://www.belmont-ma.gov/349/Online-Permitting",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages; direct fetch refused the connection. Town page says an OpenGov portal is coming soon, so the portal name is not stated."
+ }
 }

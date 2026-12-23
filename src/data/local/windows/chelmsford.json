@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "chelmsford",
+ "meta": "Window replacement in Chelmsford, MA: insert or full-frame, sill pan flashing, glass chosen by fuel and wall, and the 2026 Mass Save terms. Free estimate.",
+ "answer": "Maia Construction replaces windows in Chelmsford homes, measuring every opening on its own and choosing insert or full-frame replacement by the state of the frame and sill. Each unit is set on a sill pan and sealed with low-expansion foam, and the written estimate prices each opening.",
+ "housesHeading": "Openings in a 1960s town",
+ "houses": [
+  "With a typical build year of 1967, a Chelmsford house can already be on its second set of windows. The original wood units were often swapped in the 1980s or 1990s for early double-pane vinyl, and those sealed units are now the ones fogging between the panes as their edge seals give out. When the frame and sill are sound, an insert replacement keeps the interior casing and the wall finish intact. When the sill is soft or the frame has racked, we quote full-frame replacement instead.",
+  "We measure width and height at three points each, because houses settle and no two openings in an older house are quite alike. The new unit is ordered to the tightest figure, set on a sloped sill pan that sends any water outward, and sealed with low-expansion foam that will not bow the frame. In the older houses that still hold sash weights, the empty pockets beside the frame are insulated once the cords are gone.",
+  "Bedrooms are checked for egress. A replacement that shrinks the clear opening of a bedroom window can leave it too small to climb through in a fire, which the code does not allow, so the clear opening is confirmed before anything is ordered. Work moves one window at a time, and each opening is closed and sealed before the next one comes out."
+ ],
+ "materialHeading": "Glass, by fuel and by wall",
+ "material": [
+  "Chelmsford heats mostly with gas: the Census counts 10,367 of 13,450 occupied homes on utility gas, or 77%. Another 1,409 heat with electricity and 1,062 with oil, and in those homes heat lost through the glass usually costs more to replace, so the case for better glass is stronger. For a gas-heated house, a double-pane unit with a low-e coating and careful air sealing at the frame is often enough. For electric or oil heat, triple-pane glass on the north and west walls deserves a look. We specify the glass coating by the direction each wall faces, and Marvin and Pella are among the lines we have installed."
+ ],
+ "permitHeading": "Rebates, lead paint and the permit",
+ "permit": "Chelmsford's gas and electricity both come from National Grid, a Mass Save sponsor. For 2026, Mass Save lists $75 per window only where single-pane windows are replaced with ENERGY STAR Most Efficient models after a Home Energy Assessment has counted them; check masssave.com for current terms. The federal home-improvement credit covered work done through December 31, 2025, so windows installed in 2026 do not qualify. We file window replacement with the Building Department through Permit Eyes, and on a pre-1978 house, pulling old painted sashes and stops is lead-safe work under EPA rules. Inside the Center historic district, new windows seen from the street can need the commission's certificate.",
+ "nearbyHeading": "Windows and a bay in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window work closest to Chelmsford is in Woburn, 14 miles southeast: replacement windows and a new bay on a ranch, finished with PVC trim cut on site around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "My double-pane windows are foggy. Can just the glass be replaced?",
+   "a": "Often the sealed glass unit can be swapped in a sound sash. If the frames are also worn or drafty, replacing the whole window is the wiser use of the money."
+  },
+  {
+   "q": "How do you decide between insert and full-frame?",
+   "a": "By the sill and the frame. Sound and square means an insert; soft wood, rot or a racked frame means taking the whole unit out to the rough opening."
+  },
+  {
+   "q": "Do I need a Home Energy Assessment first?",
+   "a": "Only if you want the Mass Save window incentive, which requires the single-pane windows to be counted before they come out. Book it before you sign for the windows."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule (40 CFR 745); M.G.L. c. 40C; Town of Chelmsford Building Department pages (read 2026-12-23); our project records."
+}

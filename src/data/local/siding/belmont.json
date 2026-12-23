@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "belmont",
+ "meta": "Vinyl siding in Belmont, MA: insulated or standard panels hung loose for a 119 mph code wind and about 120 frost nights a year. Free written estimate.",
+ "answer": "Maia Construction installs vinyl siding on Belmont houses, insulated or standard, hung loose over a drainable housewrap with taped seams and a flashed edge at every opening. Our own crew does the work, the estimate is written and free, and Massachusetts registers us as HIC #204634.",
+ "housesHeading": "Wind, cold nights and tall plain walls",
+ "houses": [
+  "Belmont lies about 12 miles from the coast, and the state building code assigns the town a design wind speed of 119 mph. That is the figure a vinyl wall has to be fastened for. Each vinyl line is sold with a tested wind rating, and the rating holds only when nails go in at the spacing printed in the maker's instructions and every panel is locked fully into the one beneath it. Before ordering we set the panel's rating beside the code figure, and on a high gable or an end wall facing open ground we close up the nail spacing as those instructions allow.",
+  "Cold is the other force. NOAA's 1991-2020 averages give the town centre about 120 frost nights a year, and vinyl lengthens and shortens with each swing, by roughly a quarter inch along one panel between a January night and a July afternoon. So the panel is hung, never pinned: each nail goes in the centre of its slot with the head stopped a hair short of the flange, and panel ends sit back from corner posts and J-channel by the gap printed on the carton.",
+  "Many Belmont walls are long and tall. The Census counts 3,228 homes in two-unit buildings, close to three in ten of the town's 10,881, and a two-family often presents a flat side wall that climbs two storeys or more without a break. On a wall like that, a lap joint that lines up course after course shows from the street, so we stagger the laps and turn them away from the sidewalk and the driveway."
+ ],
+ "materialHeading": "Foam-backed or standard panel",
+ "material": [
+  "On a pre-war wall with empty stud bays, an insulated panel earns its place: the foam backer adds a continuous layer outside the framing, stiffens the course so it bridges shallow hollows in old board sheathing, and stands up better to a thrown ball or a ladder. Where the wall is already insulated and flat, a standard panel in a heavier gauge does the job for less. At the estimate, ask to hold both, read the thickness on each carton, and get the line name of the starter strip, corner posts, J-channel and soffit written down, so every part comes from one colour family and ages at the same rate."
+ ],
+ "permitHeading": "Filing the re-siding permit",
+ "permit": "Plan on a building permit to re-side a Belmont house. The Building Division of the Office of Community Development, in the Homer Municipal Building at 19 Moore Street, reviews it, and we file through the town's Online Permitting Portal as the registered contractor. That online application carries a debris form, a workers' compensation affidavit and the signed contract, which state law requires to show start and completion dates, the payment schedule and our HIC number.",
+ "nearbyHeading": "Vinyl you can see six miles north",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "No Belmont job is photographed on the site yet. Six miles north in Woburn, a ranch was re-clad in new vinyl along with replacement windows and a bay; the pictures show how the panels finish against window trim and against a curved PVC casing over a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Will new vinyl rattle or blow off in a nor'easter?",
+   "a": "Not when every panel is locked and nailed to the maker's schedule. Rattling, and panels that pop free in a storm, come from missed locks, nails driven at an angle, or a line whose wind rating sits below the code figure for that wall."
+  },
+  {
+   "q": "Can we side only our half of a two-family?",
+   "a": "Yes, if the owners agree where the break falls. A change at a corner board looks deliberate; a change halfway along a wall does not. Choose the colour with the other half in mind, since the two will sit side by side for a long time."
+  },
+  {
+   "q": "Will vinyl ever need painting?",
+   "a": "No. The colour runs through the panel. Darker shades fade faster on south and west walls, so read the fade terms for the colour you pick, and keep a few spare panels in the basement for future repairs."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); NOAA RCC-ACIS, 1991-2020 normals; Town of Belmont Building Division and Online Permitting pages (read 2026-12-23); M.G.L. c. 142A; our project records."
+}

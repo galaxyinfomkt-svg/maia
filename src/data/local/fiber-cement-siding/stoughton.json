@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "stoughton",
+ "meta": "Fiber-cement siding in Stoughton, MA: HardiePlank lap with sealed edges, flashed joints and code clearances, checked for flat walls first. Free estimate.",
+ "answer": "Maia Construction installs fiber-cement siding on Stoughton homes, including James Hardie HardiePlank, with clearances, flashed butt joints and sealed cut edges done to the manufacturer's instructions. The wall is checked for flatness first, and the written estimate is free.",
+ "housesHeading": "Fiber cement on a Stoughton house",
+ "houses": [
+  "Fiber cement is a long-term choice, and Stoughton's housing data points that way: 74% of homes are lived in by their owners, according to the Census, and the median home value is $523,800. The board looks like painted wood, does not rot, does not burn and holds factory paint well, which suits an owner planning to stay. It is also heavier than vinyl and far less forgiving to install, and that is where the care has to go.",
+  "Its weak spot is water at the edges. Every cut end is sealed, the boards stop above roofs, decks and soil by the clearances in the maker's instructions, and each butt joint has a flashing strip behind it. With around 119 frost nights a year in town, an unsealed edge that soaks up water can swell and flake through repeated freezing. The manufacturer's warranty depends on these details, so ask how each one will be handled.",
+  "Fiber cement also reveals the wall. A rigid board laid over sheathing that has bowed or sagged follows every dip, and low morning or evening sun raking across the wall makes the waves obvious. On a house from the 1960s or 1970s the wall is checked with a straightedge before work starts, and low spots are shimmed or the sheathing repaired so the courses run true."
+ ],
+ "materialHeading": "Pre-finished or primed board",
+ "material": [
+  "HardiePlank comes primed for painting on site, or with a ColorPlus finish applied at the factory. The factory finish costs more, but the colour is even, cut edges are touched up with matching paint, and the first repaint is pushed further out. Primed board allows any colour, but it should be painted soon after it is hung. Lap profile and exposure are picked to suit the house; a smooth board fits a modern elevation, and a cedar-grain texture reads closer to old painted clapboard. Cutting happens outdoors with dust-collecting saws or shears, because silica dust from dry cutting is a health hazard."
+ ],
+ "permitHeading": "The permit and the contract",
+ "permit": "A fiber-cement re-side in Stoughton is filed with the town as a building permit, and we file it as the contractor. Because the job is larger than most siding work, read the contract closely: Massachusetts law caps the deposit at one-third of the price, or the cost of special-order materials if that is higher, and requires the start and completion dates in writing.",
+ "nearbyHeading": "Fiber cement we have installed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our fiber-cement project in the gallery is 28 miles northwest in Marlborough: HardiePlank siding on a newly built carriage house."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement worth it over vinyl?",
+   "a": "It costs more and takes longer to install. In return it does not melt, sag or rattle in wind, it takes paint, and up close it looks like wood. For an owner staying many years the trade can make sense."
+  },
+  {
+   "q": "Can fiber cement go on just the front of the house?",
+   "a": "It can, though the texture and shadow line will differ where it meets the other material. Fiber cement on the front with vinyl on the sides works when the corners are trimmed cleanly."
+  },
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Primed board needs a finish coat soon after it goes up. ColorPlus board arrives finished; touch-up is limited to cut edges and nail heads, and a repaint is years away."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25077); NOAA RCC-ACIS 1991-2020 normals; M.G.L. c. 142A; James Hardie installation instructions; our project records."
+}

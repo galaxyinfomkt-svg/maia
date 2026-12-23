@@ -1,0 +1,29 @@
+{
+ "service": "clapboard-siding",
+ "city": "watertown",
+ "meta": "Clapboard siding in Watertown, MA: wood, fiber cement or vinyl lap on Colonial Revival and Greek Revival houses, with corner boards and casings rebuilt.",
+ "answer": "Maia Construction installs and restores clapboard siding on Watertown homes in primed wood, fiber cement lap or vinyl clapboard. We match the original exposure, line the courses up with the window heads, and repair the corner boards, casings and water table before new boards go on. The estimate is written and free.",
+ "housesHeading": "A town with a long clapboard record",
+ "houses": [
+  "Watertown has been building in wood for a very long time. The state's historic inventory lists 1,375 buildings and structures in town, 62 of them dated before 1800, 555 from the nineteenth century and 657 from the first half of the twentieth. The oldest dated entry goes back to 1642. Colonial Revival is the style recorded most often, with 237 entries, followed by Greek Revival and Italianate houses. All three were clapboard styles, and their proportions depend on the siding being right.",
+  "Exposure is the first thing to get right. Clapboard on these houses was usually laid with a narrow reveal, and the courses were planned so a board line met the top of each window and door casing. When a wall is resided with a wider board, the house looks heavier, and the lines land halfway up the casings. On a partial wall we measure the existing reveal and match it exactly; on a full wall we lay out a story pole so the courses fall evenly between sill and head on every elevation.",
+  "The trim comes before the boards. Corner boards, window casings, the water table at the base of the wall and the frieze under the eaves are part of a clapboard house's design, and on many Watertown houses they were later hidden under bent aluminium. That wrap can hide rot for years. We open it, repair or replace what has gone soft, and leave the trim as wood or PVC that can be painted, so the clapboard has a proper edge to stop against."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Clapboard is a profile, and three materials can produce it. Primed cedar or pine is the traditional choice and the one historic commissions expect; each board is primed on the back and ends before it goes up, so it cannot draw moisture from behind and push paint off the face. Fiber cement lap holds paint well and does not rot, at the cost of weight and a stiffer, more uniform look. Vinyl clapboard needs no paint and costs least, and its reveal and corner details decide whether it looks right on a period house. We bring samples of each to the house so the choice is made against the actual walls."
+ ],
+ "permitHeading": "Historic districts and the permit",
+ "permit": "Inside the Watertown Historic District, replacing clapboard with another material, or changing the reveal on a wall seen from a public way, can require a certificate from the district commission before work starts. The National Register districts in town, the Watertown Arsenal and the Charles River Reservation Parkways, do not by themselves limit what a private owner does. The building permit goes to Inspectional Services through the city's online system, and we file it.",
+ "nearbyHeading": "Lap siding we have photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The nearest clapboard-profile job in our gallery is 8 miles north in Woburn, a ranch re-clad in vinyl lap siding with new windows and custom PVC trim. It shows vinyl clapboard and trim detailing, not wood clapboard on a historic house."
+ },
+ "faqs": [
+  {"q": "Can a few rotten clapboards be replaced without redoing the wall?", "a": "Yes. Individual boards are cut out, new ones are back-primed and slipped in at the same reveal, and the patch is painted to match."},
+  {"q": "Is cedar or pine better for new clapboard?", "a": "Cedar resists rot and moves less; good primed pine is acceptable when it is kept painted. Both need back-priming and stainless or galvanized nails."},
+  {"q": "Will the historic commission allow fiber cement?", "a": "It depends on the commission and on how visible the wall is. We prepare a sample and the profile details so you can ask before anything is ordered."}
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; Watertown online permitting (read 2026-12-23); our project records."
+}

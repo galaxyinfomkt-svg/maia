@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "brookline",
+ "meta": "Siding repair in Brookline, MA: cracked or loose panels, freeze-thaw damage to wood, leaks traced to their flashing, and matching faded siding.",
+ "answer": "Maia Construction repairs siding on Brookline homes: loose or cracked vinyl, split clapboards and shingles, storm damage and leaks. We find the cause before patching, borrow matching material from a hidden wall when the colour has faded, and give a written price at no charge.",
+ "housesHeading": "Damage that winter leaves behind",
+ "houses": [
+  "NOAA's 1991-2020 normals give Brookline about 112 frost nights a year, between 89 and 130 depending on the winter, and about 25 days that never rise above freezing. Every swing across the freezing line works on a wall. Water that soaks into a split clapboard freezes and widens the split; old vinyl, brittle in the cold, cracks where a shovel, a ladder or falling ice strikes it; caulk at the casings shrinks and pulls away. Spring is when much of that damage becomes visible.",
+  "A stain is rarely where the water got in. A brown mark on a ceiling or a soft patch inside an outside wall usually traces back to a flashing failure a few feet higher or to one side: an unflashed window head, a missing kick-out where a porch roof meets the wall, a nail driven through the top of a panel. We remove siding around the symptom until the source is found, fix that first, and only then close the wall.",
+  "Matching is the other half of a repair. Siding that has spent years in the sun never matches new stock, and on older vinyl the profile itself may be discontinued. The practical answer is to take matching pieces from a wall nobody looks at, behind a fence or a back stair, use them where the repair shows, and put the new stock in the hidden spot. On wood, a split board is replaced with one of the same exposure, then primed and painted to blend."
+ ],
+ "materialHeading": "When a repair stops making sense",
+ "material": [
+  "A repair is the right spend when the damage is local and the wall around it is sound. We say plainly when it is not: when rot has spread along the sheathing, when old vinyl cracks wherever it is handled, or when one wall's worth of patches would cost close to re-siding it. After a storm, we photograph the damage before and during the repair so an insurance adjuster has a clear record of what was found and fixed."
+ ],
+ "permitHeading": "Small repairs and the permit",
+ "permit": "Small ordinary repairs can be exempt from a building permit, and the Brookline Building Department, at 333 Washington Street, decides where that line falls; when a permit is needed we file it online as the contractor. A like-for-like repair on a house in a local historic district may still call for a determination from the Preservation Commission, so it is worth asking before work starts. On a house built before 1978, any paint the repair disturbs falls under federal lead-safe rules.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you fix a few panels the wind blew off?",
+   "a": "Usually. If the original panels are found undamaged they go back up; if not, we match from stock or from a hidden wall. A panel that blew off was often nailed too tight or never locked, so the panels around it are checked as well."
+  },
+  {
+   "q": "Why does my repaired spot look different?",
+   "a": "New siding is brighter than siding that has weathered. Borrowing pieces from a hidden elevation keeps the visible wall consistent."
+  },
+  {
+   "q": "Is it a repair or a replacement?",
+   "a": "Repair when the problem is a few boards or panels and the sheathing behind them is sound. With soft wood in several places, brittle vinyl all round, or leaks on more than one wall, ask for both prices."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM normals 1991-2020; Town of Brookline Building Department (read 2026-12-23); M.G.L. c. 40C; EPA RRP rule; our project records."
+}

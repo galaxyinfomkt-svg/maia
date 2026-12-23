@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "brookline",
+ "meta": "Entry, patio and storm doors in Brookline, MA: settled thresholds, shared entries in two-families, sill pans, and fiberglass or insulated steel.",
+ "answer": "Maia Construction replaces entry doors, sliding and French patio doors and storm doors on Brookline homes. Each threshold sits on a sill pan, the unit is fixed through to the framing with long screws at the hinges, and no opening is left unsecured overnight. The estimate is written and free.",
+ "housesHeading": "Old openings and shared entries",
+ "houses": [
+  "Door trouble usually begins in the opening rather than the slab. On an older house the sill has often settled, the framing has racked out of square, and the threshold no longer sits where water can drain off it. A new door set into that opening sticks, drafts or leaks within a season. We level and shim the opening, set a sill pan under the threshold so water that gets past it drains outward, and check the jambs for plumb before the unit is fastened.",
+  "Brookline has a great many shared doors. The Census records 47% of homes as owner-occupied, and thousands of units sit in two-family and three- or four-unit buildings, where a front entry, a back stair door and a rear porch door serve several households. Those doors take hard daily use and need hinges, hardware and closers sized for it. The town also has 1,505 attached homes, whose doors can open straight onto a stoop or the sidewalk with no roof above.",
+  "Exposure decides the door. An entry that faces the weather with no roof over it is better served by fiberglass, which holds its shape, does not dent or rust, and can carry a wood-grain finish that suits an older facade. Insulated steel is a sound choice under a covered porch. A patio door on a rear deck needs the same flashing care as a window, plus a sill that drains to the outside."
+ ],
+ "materialHeading": "Entry, patio and storm",
+ "material": [
+  "Sliding and French patio doors, entry doors with sidelights and storm doors each have their own detail. A storm door in front of an older wood entry protects its finish and cuts drafts; a ProVia storm door is among the work our Google reviewers mention, and Pella sliding doors appear in our photographed jobs. At the estimate, ask whether the price includes new interior and exterior casing, how high the threshold will sit against the floor inside, and which hardware finish is quoted."
+ ],
+ "permitHeading": "Permits, districts and the drive",
+ "permit": "Plan on a building permit when the framed opening changes; for a same-size replacement the Brookline Building Department decides, and we file online when one is needed. Front doors in a local historic district face the street, so a new design or material goes before the Preservation Commission. Our crew comes from Charlton, about 51 road miles by I-90 and Route 9.",
+ "nearbyHeading": "Doors we have photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The door job in our photographs is 18 miles southwest in Norfolk: a sliding patio door replaced and a fiberglass entry door with sidelights set, insulated and cased."
+ },
+ "faqs": [
+  {
+   "q": "Fiberglass or steel for a front door?",
+   "a": "Fiberglass for an entry exposed to rain and sun; insulated steel where a porch roof shelters it. Either seals far better than an old wood door with worn weatherstripping."
+  },
+  {
+   "q": "Can a door be replaced in a building with tenants?",
+   "a": "Yes. Residents are told in advance when the entry will be closed, and the new door is hung, locked and working before the crew leaves."
+  },
+  {
+   "q": "Why does my newer door still leak at the bottom?",
+   "a": "Usually because the threshold went in without a sill pan, or onto a sill that slopes toward the house. The fix is in the opening, not the door."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); Town of Brookline Building Department (read 2026-12-23); M.G.L. c. 40C; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "belmont",
+ "meta": "Exterior trim in Belmont, MA: stacked porches on two-families, fascia and soffit after ice dams, corner boards and sills rebuilt in PVC or wood.",
+ "answer": "Maia Construction rebuilds exterior trim on Belmont homes: fascia, soffit, corner boards, window casings and the columns, rails and ceilings of porches. Rotted wood is replaced with cellular PVC where water sits and primed wood where the house calls for it, and the written estimate is free.",
+ "housesHeading": "Porches, eaves and the boards that hold water",
+ "houses": [
+  "Many Belmont houses carry porches stacked one above another. The Census puts 40% of the town's homes in buildings of two to four units, 3,228 of them in two-unit buildings and 942 in three- and four-unit buildings, against 45% in single-family houses. A two-family often has a porch on each floor, with columns, rails, a beadboard ceiling and its own small roof, and each of those parts is trim that collects water: the column base on the deck, the top rail where it meets a post, the edge of the porch roof.",
+  "The state building code sets the town's ground snow load at 40 psf. Snow on a roof melts from the attic's warmth, refreezes at the cold eave and builds an ice dam, and the water held behind it runs under the shingles into fascia and soffit. Rot that starts this way shows as peeling paint along the fascia, soffit panels that sag, and brown stains on a porch ceiling. We replace the rotted boards and look at why the eave runs cold and the attic warm, because new fascia under the same ice dam fails the same way.",
+  "On the main walls, the first trim to go is the trim that holds water: the foot of a corner board where it meets the water table, a window sill with no pitch, the fascia behind a gutter that overflows. At the estimate we probe every board, open what feels soft, and price what is actually there rather than what the paint suggests."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house needs it",
+ "material": [
+  "Cellular PVC goes where water stands: fascia, sills, the bottoms of corner boards, porch column bases and the skirt boards under a porch deck. It does not rot, takes paint, and can be cut and routed to copy an old profile. Wood stays where the house calls for it, such as the crown moulding of a Colonial Revival cornice, and is primed on every face before it goes up. A replaced soffit gets vents sized to the attic so the roof deck stays cold and an ice dam has less to feed on. Ask at the estimate which pieces will be PVC and which wood, and how the joints between the two will be sealed."
+ ],
+ "permitHeading": "When trim work needs a permit",
+ "permit": "The Building Division at 19 Moore Street decides when trim work needs a permit. Like-for-like replacement of fascia, soffit or casing is usually an ordinary repair. Work that changes structure, such as new porch posts or deck framing, goes in on a paper application filed in person, because the town keeps structural projects off its online portal. Scraping or removing painted trim on a house built before 1978 falls under the federal lead-safe rule, so ask how the dust will be contained.",
+ "nearbyHeading": "Curved PVC cut on site",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, six miles north, a ranch's full exterior needed a curved casing for a Palladian arch that no supplier stocks. The crew templated the arch on site and cut the piece from PVC before the siding was hung around it. No Belmont trim job is photographed yet."
+ },
+ "faqs": [
+  {
+   "q": "Our porch ceiling has brown stains. Is it the roof or the trim?",
+   "a": "Usually water from the porch roof edge or a failed flashing where the porch roof meets the house. A stain marks where water stops, not where it enters, so the edge and the flashing above are opened first."
+  },
+  {
+   "q": "Can porch columns be rebuilt to match the originals?",
+   "a": "Yes. A rotted base or capital is copied in PVC or wood from the original, and the column is set on a base that lets water drain away instead of pooling at the foot."
+  },
+  {
+   "q": "Is the aluminium capping on our trim worth keeping?",
+   "a": "Only if the wood under it is sound, which nobody can see from outside. Bulges, loose seams and soft spots mean the capping should come off and the wood be checked."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); EPA RRP rule; Town of Belmont Building Division and Online Permitting pages (read 2026-12-23); our project records."
+}

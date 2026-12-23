@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "stoughton",
+ "meta": "Window replacement in Stoughton, MA: fogged 1990s units, insert or full-frame by opening, glass matched to gas, oil or electric heat, 2026 rebate facts.",
+ "answer": "Maia Construction replaces windows in Stoughton homes, measuring each opening on its own and setting every unit on a sill pan with low-expansion foam. Insert or full-frame is decided by the condition of each frame, and the written estimate is free.",
+ "housesHeading": "Window openings in a town built mostly before 1980",
+ "houses": [
+  "Census figures place 71% of Stoughton's homes before 1980, and the 1970s alone are the largest decade, at 20%. Plenty of those houses have already had one round of replacement windows, and double-pane units from the 1990s are now at the age when edge seals fail and the glass fogs between the panes. A fogged unit has lost its insulating gas and will not clear; the glass, the sash or the whole window has to go.",
+  "Old frames settle out of square, so we take width and height at three points per opening and order to the smallest. Where the frame and sill are sound, an insert replacement keeps the interior trim and plaster untouched. Where the sill is soft or the frame has racked, the full frame comes out so the new unit can be flashed to the rough opening. On original double-hungs, the empty weight pockets beside the frame are filled with insulation once the cords are removed.",
+  "Bedroom windows must stay large enough to climb out of in a fire, so egress is checked before any bedroom unit is ordered, particularly where a smaller insert would shrink the clear opening. In an occupied house, one opening is closed and sealed before the next is opened."
+ ],
+ "materialHeading": "Glass and the heating bill",
+ "material": [
+  "How a house is heated changes what better glass is worth. Of Stoughton's 11,302 occupied homes, the Census reports 58% heating with utility gas, 24% with fuel oil and 13% with electricity. Homes on oil or electric-resistance heat often pay more for each unit of warmth, so they gain more from a low-e coating chosen for each elevation and, on north and west walls, possibly triple glazing. In a gas-heated house a good double-pane unit and careful air sealing around the frame are often enough."
+ ],
+ "permitHeading": "Rebates, energy code and the permit",
+ "permit": "National Grid supplies the town's electricity and Eversource its gas, and both sponsor Mass Save. Under the 2026 terms, Mass Save pays $75 per window only when single-pane windows, first counted in a Home Energy Assessment, are swapped for ENERGY STAR Most Efficient models; confirm current terms at masssave.com. The federal tax credit covered work finished through December 31, 2025, so 2026 installations do not qualify. Stoughton adopted the state stretch energy code in July 2015, and we file window replacement with the building department; on homes built before 1978, pulling old painted sashes falls under the federal lead-safe rule.",
+ "nearbyHeading": "Window work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window work is 25 miles north in Woburn, where replacement windows and a bay went in as part of a full exterior with new vinyl siding and curved PVC trim."
+ },
+ "faqs": [
+  {
+   "q": "My windows fog between the panes. Can the glass be fixed?",
+   "a": "The seal has failed and the gas has escaped. In many windows the glass unit or sash can be replaced alone; if the frame is also worn, full replacement is the better use of the money."
+  },
+  {
+   "q": "Insert or full-frame: which do I need?",
+   "a": "Press the sill with a screwdriver and see whether the sash closes evenly. A soft sill or a frame out of square points to full-frame; a sound, square frame can take an insert and keep the inside trim."
+  },
+  {
+   "q": "Does the $75 Mass Save amount apply to my windows?",
+   "a": "Only if they are single-pane, counted in a Home Energy Assessment, and replaced with ENERGY STAR Most Efficient units. Double-pane windows from an earlier replacement do not meet those 2026 terms."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Mass. DOER stretch code adoption list; EPA RRP rule; our project records."
+}

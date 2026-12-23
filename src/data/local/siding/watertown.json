@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "watertown",
+ "meta": "Vinyl siding in Watertown, MA for two-family and older homes: insulated or standard panel, hung loose and nailed for the 119 mph design wind.",
+ "answer": "Maia Construction installs insulated and standard vinyl siding on Watertown homes, from tall two-family houses to post-war single-families, over a drainable housewrap with every opening flashed. Our own crew does the work, and the estimate is written and free.",
+ "housesHeading": "What a Watertown house asks of a vinyl wall",
+ "houses": [
+  "Watertown is a town of shared buildings. The Census places 46% of its homes in buildings with two to four units and only 17% in detached single-family houses. A two-family is tall: two full storeys and an attic, often with stacked porches on the front and a long side wall that faces the neighbour across a narrow driveway. That height means staging on every side, and long runs where each course has to stay level over three floors. A course that drifts slightly at the sill plate shows as a visible wave by the time it reaches the gable, so we snap level lines on every elevation before the starter strip goes on.",
+  "Ownership changes how the job is organised. Only 48% of the town's occupied homes are lived in by their owners, which means many of these walls belong to a landlord with tenants inside. We plan the porch walls and the rear stairs so each unit keeps a usable way in and out throughout, and the owner hears in advance which side we are working on.",
+  "Wind is the third factor. Watertown lies about 12 miles from the coast, and the state building code gives it a design wind speed of 119 mph. A vinyl panel resists wind through its nailing hem and its lock, and it only performs as tested when it is fastened the way the maker specifies. We check each line's published wind rating against the code figure and follow the required nail spacing at gables and outside corners, where suction pulls hardest. The nails still sit loose in the slots: vinyl changes length by about a quarter inch between a January night and a July afternoon, and a panel pinned tight to fight the wind is the one that buckles in summer."
+ ],
+ "materialHeading": "Insulated or standard panel",
+ "material": [
+  "Many Watertown walls were framed long before anyone filled stud bays with insulation, and that is where a foam-backed panel earns its place. The backer adds a continuous layer across the studs, stiffens the panel against dents from bicycles and trash barrels in a tight side yard, and lies flatter over old board sheathing that has shifted over the decades. Where a wall was insulated in a later renovation, a heavy-gauge standard panel is a sensible choice and less expensive to buy. Dark colours absorb more sun and move more, so a dark wall gets a panel formulated for it, and the soffit, fascia and corner trim are written into the same scope."
+ ],
+ "permitHeading": "Filing the permit",
+ "permit": "Watertown Inspectional Services, 124 Watertown Street, Suite 3D, takes building applications through the city's online permitting system, and residing a house normally requires a permit. We file it as the contractor under our state registration, HIC #204634. Any home improvement over $1,000 needs a written contract with start and completion dates and a payment schedule, and the deposit cannot exceed one-third of the price unless special-order materials cost more.",
+ "nearbyHeading": "Vinyl we have photographed nearby",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have no photographed Watertown job yet. The closest vinyl project in our gallery is 11 miles southwest in Natick: a split-level stripped to the sheathing and re-clad in grey vinyl above its original brick base, finished with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can the two halves of a condominium two-family be sided at different times?",
+   "a": "They can, but the result usually shows. Vinyl from one production run matches itself; a second order a year later can differ in shade, and the house will read as two buildings. Ordering all the material at once avoids that."
+  },
+  {
+   "q": "Will new vinyl make my apartment warmer?",
+   "a": "Standard vinyl does little on its own. An insulated panel adds some warmth, and the new housewrap with sealed openings cuts drafts, but walls with no insulation inside them gain the most from foam backing."
+  },
+  {
+   "q": "Does vinyl hold up next to a neighbour's window?",
+   "a": "Sunlight reflected off some window glass at close range can distort vinyl. On a tight lot we check what faces each wall before choosing colour and panel."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); 780 CMR 10th ed. Table 301.2(2); Watertown Inspectional Services and online permitting pages (read 2026-12-23); M.G.L. c. 142A; our project records."
+}

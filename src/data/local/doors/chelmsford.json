@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "chelmsford",
+ "meta": "Entry, patio and storm doors in Chelmsford, MA: sill pans under every threshold, frames fixed to the framing, fiberglass or insulated steel.",
+ "answer": "Maia Construction replaces entry, patio and storm doors on Chelmsford homes, correcting the opening before the door goes in. Every threshold sits on a sill pan, the frame is screwed through to the framing, and the free written estimate names the door, the glass and the trim.",
+ "housesHeading": "Doors fail at the opening",
+ "houses": [
+  "Most door problems start in the opening rather than the slab. A door that sticks, drafts or lets water under the threshold is often sitting on a sill that was never flashed, in framing that has settled out of square, or at a height that no longer matches the floor inside or the step outside. Replacing the slab without fixing those leaves the same fault in a new door.",
+  "Cold makes those faults obvious. NOAA's averages for Chelmsford's town center show about five nights a year at or below zero and around 30 days that stay below freezing all day. Weatherstrip that does not meet the frame evenly lets that air straight in, and a threshold with no pan beneath it lets meltwater from a snowy step run into the subfloor, where it freezes, thaws and slowly rots the sill plate.",
+  "Sliding patio doors on houses from the 1960s and 1970s can open onto a deck that was added later. The deck ledger and the door sill meet at the same point, and if that joint was never flashed, water runs behind the siding and into the band joist under the door. We check that junction before a new slider is ordered, since a new door will not cure a wet framing member below it."
+ ],
+ "materialHeading": "Fiberglass, steel and storm doors",
+ "material": [
+  "Fiberglass entry doors hold their shape through freeze and thaw, do not dent or rust, and can be finished to look like painted or stained wood. Insulated steel is a sound choice for a covered entry kept out of direct weather. Patio openings take sliding or hinged French doors, and we have installed Pella sliders. A storm door adds a layer against wind and protects a wood entry from the weather; ProVia is a storm-door line we have hung. Whatever the door, it is set on a sill pan, shimmed plumb, fixed through to the framing with long screws at the hinges so it cannot sag, and air-sealed with low-expansion foam before the casing goes back. Ask at the estimate how the new threshold height will meet your floor and your step."
+ ],
+ "permitHeading": "Permits and street-facing doors",
+ "permit": "Enlarging an opening or adding a new door changes the framing and needs a building permit; a straight swap in an existing opening is filed when the inspector requires it. Chelmsford takes those applications online through Permit Eyes, and we file as the contractor. Inside the Chelmsford Center Historic District, a front door visible from the street is an exterior feature the commission can review before it changes.",
+ "nearbyHeading": "Entry and patio doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our photographed door job is in Norfolk, 33 miles south of Chelmsford: a sliding patio door replaced and a fiberglass entry door with sidelights installed, each insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Why does my front door stick every winter?",
+   "a": "Often the frame has moved, not the door. Settled framing or a sill that has soaked up water changes the opening as it freezes and thaws, and the door binds at the top or on the latch side."
+  },
+  {
+   "q": "Fiberglass or steel for an exposed entry?",
+   "a": "Fiberglass, if the door takes the weather head on. Steel suits a covered porch; in open weather its skin can dent and, where scratched, rust."
+  },
+  {
+   "q": "Can a storm door go on any entry?",
+   "a": "Most, if the frame is square and there is room for the closer. On an entry that takes full afternoon sun, ask about venting glass, since trapped heat can harm the door behind it."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; 780 CMR; M.G.L. c. 40C; Town of Chelmsford Building Department pages (read 2026-12-23); our project records."
+}

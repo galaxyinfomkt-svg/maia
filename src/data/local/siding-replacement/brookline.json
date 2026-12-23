@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "brookline",
+ "meta": "Siding replacement in Brookline, MA: full tear-off to the sheathing, stacked layers of old siding, asbestos-cement checks and repairs at a set rate.",
+ "answer": "Maia Construction replaces siding on Brookline houses by stripping every old layer down to the sheathing, repairing what is found at a rate fixed in the estimate, and closing the wall with new wrap and flashing before the new siding goes on. The written estimate is free.",
+ "housesHeading": "What comes off a Brookline wall",
+ "houses": [
+  "Census figures put 65% of Brookline's homes before 1960, with another 10% from the 1960s and 11% from the 1970s. A building of that age has often been re-sided before, so the old cladding is seldom a single layer. A wall can carry aluminium or vinyl over painted clapboard, sometimes with asphalt or asbestos-cement shingle in between, all nailed into board sheathing with little or no paper behind it.",
+  "The case for stripping rather than covering rests on what that stack does. Each added layer thickens the wall until the window casings sit recessed and the sills no longer shed water past the siding. It also hides the sheathing. A full tear-off exposes board joints that have opened, soft wood under old window sills, and the band joist where years of water ran behind a failed flashing. We photograph those areas, repair them at the agreed rate, and only then wrap the wall.",
+  "Asbestos-cement shingle is the layer to plan for. It was a common siding in the middle of the last century, and on houses of this age it can turn up under later cladding. Removal and disposal are regulated by MassDEP, so the scope should say how the material will be identified and handled before tear-off begins. With 86% of the town's homes built before 1980, painted layers on the older ones also bring the federal lead-safe rules into the job."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "Once the sheathing is exposed, any cladding can go back, and the choice should follow the house rather than habit. Vinyl weighs least and needs no paint; fiber cement and cedar are heavier and come nearer to the painted boards or shingles these houses were built with. Insulation can be added while the wall is open, either in the bays or as a continuous layer outside the sheathing, which changes the depth of window and door trim. Ask that the scope list the wrap, the flashing at each opening and each roof-to-wall joint, which trim is replaced, who removes the debris, and how the building next door, sometimes only a few feet away, is protected."
+ ],
+ "permitHeading": "Filing a full re-side",
+ "permit": "A complete re-side needs a building permit from the Town of Brookline, filed online through the Building Department's Accela portal; we file it as the contractor. If the house stands in a local historic district, a change from the existing material on a wall seen from the street needs the Preservation Commission's approval first, which can narrow the choice above. On a condominium building, the association rather than a single owner signs off on the exterior walls.",
+ "nearbyHeading": "A full tear-off nearby",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "The nearest full tear-off in our photographs is 12 miles west in Natick: a split-level stripped and re-clad in grey vinyl above its original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Is it worth covering the old siding instead?",
+   "a": "Rarely. Covering saves the tear-off but keeps whatever is wrong behind it, adds thickness at every window, and can leave asbestos-cement or rotted sheathing in the wall for the next owner to discover."
+  },
+  {
+   "q": "How is hidden damage priced?",
+   "a": "The estimate sets a rate for sheathing and framing repair before work begins. You see photographs of each area before it is covered, so the extra cost is tied to what was found."
+  },
+  {
+   "q": "What happens to the old siding?",
+   "a": "It goes into a container on site and is hauled away. Any asbestos-cement material is handled under MassDEP rules, apart from the rest of the debris."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP rule; Town of Brookline Building Department (read 2026-12-23); M.G.L. c. 40C; our project records."
+}

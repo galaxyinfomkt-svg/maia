@@ -405,5 +405,11 @@
   "25040",
   "301.2",
   "1203100"
- ]
+ ],
+ "researched": {
+  "permitOffice": "Town of Lexington Building Office, Town Office Building, 1625 Massachusetts Avenue. All permitting is handled online through the town's ViewPoint Cloud (OpenGov) portal.",
+  "source": "https://www.lexingtonma.gov/178/Building-Office",
+  "checked": "2026-12-23",
+  "note": "Read through a search summary of the town's own pages (lexingtonma.gov returned connection refused to direct fetch); not fetched directly."
+ }
 }

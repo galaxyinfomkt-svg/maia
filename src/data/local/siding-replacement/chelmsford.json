@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "chelmsford",
+ "meta": "Siding replacement in Chelmsford, MA: full tear-off on 1950s and 1960s homes, cement shingles tested, sheathing repaired at a rate agreed in writing.",
+ "answer": "Maia Construction replaces siding on Chelmsford homes by removing every old layer down to the sheathing, repairing what is underneath at a rate set in writing, and re-cladding over new drainable wrap and flashing. The written estimate is free and states both the new material and how hidden damage is billed.",
+ "housesHeading": "A mid-century town under its siding",
+ "houses": [
+  "The typical Chelmsford home was built in 1967, the Census estimates, and the 1950s and 1960s together account for 39% of the housing. Houses of that generation have often been re-sided at least once. The first cladding, frequently wood clapboard, cedar or cement-based shingles, may still be on the wall beneath aluminum or vinyl, and some walls carry two old layers under the one you see.",
+  "Those cement-based shingles deserve care. Asbestos-cement siding was common on mid-century houses and turns up under later layers. It is brittle, and breaking it releases fibers, so a confirmed asbestos layer is removed and disposed of under MassDEP rules as its own regulated step before the rest of the strip-out proceeds. Testing a small sample before the job is priced keeps that from becoming a mid-project surprise.",
+  "With the wall bare, the inspection that matters begins. Sheathing below windows, sill plates and band joists at the foundation, and the framing around doors that were never flashed are where damage collects after decades of water finding its way in. Each repair is photographed before it is covered and charged at the rate fixed in the scope, so the price of hidden work is settled before the first old panel is pried loose."
+ ],
+ "materialHeading": "What goes back on the bare wall",
+ "material": [
+  "The new cladding is picked on its own merits: vinyl, fiber cement, cedar shingle or wood clapboard. What does not change is the layer behind it. Repaired sheathing is wrapped in drainable housewrap with every seam taped, each window and door is reflashed and lapped into that wrap shingle-fashion, and a kick-out diverter goes wherever a roof edge dies into a wall. Nailing new siding over the old leaves all of those details undone and buries whatever is wrong, which is why we rarely recommend it. Three questions to ask at the estimate: will every layer come off, how is rot repair priced, and what happens if a layer tests positive for asbestos."
+ ],
+ "permitHeading": "Permit, lead and the contract",
+ "permit": "A full re-side is building work that needs a permit in Chelmsford, and we file it with the Building Department, 50 Billerica Road, through the town's Permit Eyes portal. Where the house predates 1978, tearing off painted siding falls under the EPA's lead-safe renovation rule, and the containment and clean-up method belongs in the written contract. So does the deposit, which state law caps at one-third of the price unless special-order materials cost more.",
+ "nearbyHeading": "A tear-off on a Framingham Cape",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Our photographed replacement nearest in kind is in Framingham, 22 miles south of Chelmsford: a Cape-style house stripped of its old siding and re-clad in navy-blue vinyl."
+ },
+ "faqs": [
+  {
+   "q": "How do I know my siding has reached the end of its life?",
+   "a": "Vinyl that cracks when tapped on a cold day, aluminum that is dented and chalky, asbestos-cement with broken corners, or painted wood that peels again within a season. When that holds on every side of the house, replacement beats repair."
+  },
+  {
+   "q": "What if there is asbestos under my vinyl?",
+   "a": "Have a small sample tested before the job is priced. If it is positive, removal and disposal follow MassDEP's rules as a separate step, and the rest of the tear-off is scheduled after it."
+  },
+  {
+   "q": "Can we live in the house during a tear-off?",
+   "a": "Yes. The work is outside. Expect noise, a container in the driveway and covered beds along the walls; doors and windows stay usable except while their openings are being reflashed."
+  }
+ ],
+ "derived": {
+  "39": "14+25"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP rule (40 CFR 745); M.G.L. c. 142A; Town of Chelmsford Building Department pages (read 2026-12-23); our project records."
+}

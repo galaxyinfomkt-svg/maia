@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "chelmsford",
+ "meta": "Siding repair in Chelmsford, MA: loose and cracked panels, leaks traced to their flashing, faded colors matched, condo rules, storm damage photographed.",
+ "answer": "Maia Construction repairs siding on Chelmsford homes: loose or cracked panels, storm damage, and leaks that show up inside the house. We trace each problem to its cause before replacing anything, match the existing panels as closely as the stock allows, and give a written price at no charge.",
+ "housesHeading": "Repairs on houses and on attached buildings",
+ "houses": [
+  "Of Chelmsford's 13,942 homes, the Census counts 9,302 in detached single-family houses, 1,114 in attached units and 2,652 in buildings of five or more homes. That mix changes a siding repair. On a detached house, the owner decides how a patch should look. In a townhouse row or a condominium complex, the siding often belongs to the association, color and profile are fixed across every building, and a repair has to match the neighbors as well as the wall around it.",
+  "Matching is the hard part of any repair. Siding fades, so a new panel from the same line will look brighter than one that has faced south for twenty winters. The workable answer is to borrow sound panels from a hidden spot, behind a deck or on a rear elevation, use them on the visible repair, and put the new stock where nobody will compare it. On older vinyl the profile may be discontinued altogether, and we say so before any work starts.",
+  "A stain on an inside wall is rarely where the water got in. Leaks often begin at a flashing gap a few feet away: a window head with no drip cap, a missing kick-out where a roof meets the wall, a deck ledger tucked behind the siding. We open the cladding at the likely source, correct the flashing, then close it up. Where rot has spread so far that patching costs more than it saves, we tell you plainly that replacement is the better use of the money."
+ ],
+ "materialHeading": "Panels, boards and a record of the damage",
+ "material": [
+  "A vinyl repair starts with a zip tool that unlocks the panel above, so a damaged piece comes out without disturbing the rest of the wall; the replacement is hung loose, exactly like the original. Cracked fiber-cement boards are cut out and replaced one at a time, with flashing behind the new joint. Holes left by removed lights, dish mounts or hose bibs are closed with proper siding pieces or mounting blocks rather than a bead of caulk. After a storm we photograph each damaged section with something for scale, so an insurance adjuster has a clear, dated record to work from."
+ ],
+ "permitHeading": "When a repair needs a permit",
+ "permit": "Small, like-for-like repairs to a few panels are the sort of ordinary repair the code can exempt from a permit; the Chelmsford Building Department makes that call, and larger sections are filed through its online Permit Eyes system. Condominium owners should read the association's rules first, since exterior work often needs the board's written approval. Repairs that cut into painted trim or old siding on a house built before 1978 come under federal lead-safe rules.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "How far is Chelmsford from your shop?",
+   "a": "It is 52 road miles from our Charlton shop, about 71 minutes without traffic by I-290 and I-495. We take repair work here as well as whole-house jobs, and the estimate visit is free."
+  },
+  {
+   "q": "Can a single damaged panel really be replaced?",
+   "a": "Yes. Vinyl panels lock into one another, so one can be unzipped and swapped without removing the course above it. The difficulty is color, not the work itself."
+  },
+  {
+   "q": "Will my insurance cover storm damage to siding?",
+   "a": "That depends on your policy. What we provide is a written estimate and dated photographs of the damage, which is what an adjuster will ask to see."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR; EPA RRP rule (40 CFR 745); Town of Chelmsford Building Department pages (read 2026-12-23); our project records."
+}

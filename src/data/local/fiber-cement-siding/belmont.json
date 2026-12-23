@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "belmont",
+ "meta": "Fiber cement siding in Belmont, MA: HardiePlank installed with sealed cut edges, flashed joints and ground clearances for 48 inches of yearly rain.",
+ "answer": "Maia Construction installs fiber cement lap siding, including HardiePlank, on Belmont homes, with every cut edge sealed, a flashing strip behind each butt joint and the clearances the maker specifies. The estimate is written and free, and the work is done by our own crew.",
+ "housesHeading": "Rain, old framing and a heavy board",
+ "houses": [
+  "NOAA's 1991-2020 normals give Belmont about 48 inches of precipitation a year, rain and melted snow together. Fiber cement does not mind water on its face. Its weak points are the cut ends and the bottom edge, which wick moisture when they are left raw or sit in it. So every field cut is sealed before the board goes up, the first course stays clear of soil and mulch, and the boards stop short of roofs, decks and paving by the distances in the installation instructions.",
+  "The board is stiff, and it shows the wall behind it. On a house framed before the war, studs and board sheathing can have shrunk, bowed or settled, and in low winter sun a long run of lap board throws a shadow into every dip. Before pricing we run a straightedge and a string line along each elevation. Where the wall is out of plane we shim it or replace the sheathing first, and that work is written into the scope, because it cannot be fixed once the siding is on.",
+  "Handling matters too. A long plank is carried on edge by two people so it does not crack, and it is blind-nailed into the framing where the profile allows, so the next course hides the fasteners. Butt joints are gapped as the maker specifies and backed with flashing. Cutting happens outdoors with a dust-collecting saw or with shears, because fiber cement dust contains silica and has no place in a closed porch or a garage."
+ ],
+ "materialHeading": "Primed board or factory colour",
+ "material": [
+  "HardiePlank, the board we used on a Marlborough carriage house, comes primed for field painting or factory-finished in ColorPlus. Primed board lets you choose any colour now and repaint it later in another. ColorPlus is baked on and is meant to go longer between repaints, though scratches from installation have to be touched up with the maker's kit. On a house whose wood trim gets repainted on a regular cycle anyway, primed board painted along with the trim keeps everything matched; where the owner wants less ladder work, factory colour makes the stronger case. Ask at the estimate what exposure the old siding had, so the new lap keeps the same lines at window heads and corners."
+ ],
+ "permitHeading": "Permit, lead and what may be underneath",
+ "permit": "The town's Building Division, part of the Office of Community Development at 19 Moore Street, issues the permit, and registered contractors apply through its online portal. On a home built before 1978, stripping painted siding to make way for the new board comes under the federal lead-safe renovation rule, so ask in writing how containment and cleanup will be handled. Asbestos-cement shingles can turn up under later siding on mid-century houses; MassDEP regulates their removal and disposal under 310 CMR 7.15.",
+ "nearbyHeading": "Fiber cement we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "There is no photographed Belmont job yet. Our fiber cement example is 19 miles west in Marlborough: HardiePlank on a new carriage house. It shows the board, its trim details and the finished colour, on new framing rather than on an old wall that had to be trued first."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement worth choosing over vinyl here?",
+   "a": "It reads as painted wood from the street, it does not rot and it does not burn. It is heavier, takes longer to install and needs repainting over time. On an older house where the look of wood matters, it is often the closer match."
+  },
+  {
+   "q": "Can it be installed in winter?",
+   "a": "The board can be cut and hung in the cold, but caulk and paint carry minimum temperatures on the tube and the can. A winter job is planned so that sealing and painting wait for a day that meets them."
+  },
+  {
+   "q": "How close to the ground can the bottom course sit?",
+   "a": "Not down to it. The maker sets a minimum gap above soil and another above roofs, decks and paving. Raising a garden bed or piling mulch against the wall later undoes that gap, so keep them below the first course."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; James Hardie installation instructions; EPA RRP rule; 310 CMR 7.15; Town of Belmont Building Division (read 2026-12-23); our project records."
+}

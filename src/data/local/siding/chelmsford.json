@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "chelmsford",
+ "meta": "Vinyl siding in Chelmsford, MA: insulated or standard panels checked against the town's 117 mph design wind, hung loose over taped housewrap.",
+ "answer": "Maia Construction installs vinyl siding on Chelmsford homes, choosing between insulated and standard panels by the age of the wall and hanging every course loose enough to move. Our own crew does the work, 52 road miles from the Charlton shop, and the estimate is written and free.",
+ "housesHeading": "What a Chelmsford wall asks of vinyl",
+ "houses": [
+  "The Census places 68% of Chelmsford's homes before 1980, so a large part of the town was framed when wall insulation was thin or absent. Behind the old cladding there is often a single batt, or nothing at all, in a two-by-four cavity. On that kind of wall the panel you hang does part of the insulating, and a foam-backed product earns its place.",
+  "Wind is the second consideration. The state building code assigns Chelmsford a design wind speed of 117 mph, and a gable end on a rise or facing an open lawn takes that load directly. Each vinyl line publishes a wind rating tied to a specific nailing pattern. We compare that rating with the code figure before ordering, then fasten at the interval the maker lists, into framing or sheathing that will actually hold a nail.",
+  "Vinyl also moves with the season. A full-length panel can grow or shrink by about a quarter inch between a January night and a July afternoon, so each nail is centered in its slot and driven with a small gap under the head. Panels nailed tight are the usual reason a wall ripples in August or cracks at a corner in February, and the same allowance is left at every J-channel and corner post."
+ ],
+ "materialHeading": "Insulated or standard panel",
+ "material": [
+  "Insulated vinyl carries a contoured foam backer glued to the panel. It stiffens the face, so long walls lie flatter and shrug off a thrown stone or a leaning ladder, and it adds a layer of warmth across the studs, where an older wall loses the most heat. Standard panel in a heavier gauge costs less and is a fair choice on newer framing whose cavities are already insulated, or on a detached garage. Under either one we lay drainable housewrap with taped seams, flash every window and door, and add kick-out flashing where a roof edge meets a wall, because vinyl sheds most rain but never all of it. At the estimate, ask which panel thickness, which nailing hem and which wind rating are being quoted. Those three details separate one vinyl line from another more than the color chart does."
+ ],
+ "permitHeading": "Filing the permit",
+ "permit": "Re-siding a house counts as building work in Chelmsford. The Building Department at the Town Offices, 50 Billerica Road, takes applications through its Permit Eyes online system, and we file ours as the contractor with HIC #204634 on the form. Your contract should carry that number as well, with start and completion dates and a payment schedule, as state law requires for home improvement work over $1,000.",
+ "nearbyHeading": "Vinyl you can see in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not photographed a Chelmsford job for the site yet. The closest full vinyl installation on our project pages is in Hudson, 18 miles southwest: a gambrel-roof house clad end to end in olive-green vinyl and finished cleanly at every corner and opening."
+ },
+ "faqs": [
+  {
+   "q": "Will vinyl hold on an exposed lot in a nor'easter?",
+   "a": "It will when the panel's wind rating meets the code figure and it is nailed at the maker's spacing. Blow-offs tend to start where nails were spaced too far apart or missed solid wood."
+  },
+  {
+   "q": "Does a dark color cause problems with vinyl?",
+   "a": "Darker vinyl absorbs more sun and moves more, which makes loose nailing even more important. Ask whether the color you like is made in a heat-resistant formula before you commit to it."
+  },
+  {
+   "q": "Is insulated vinyl worth it on a newer addition?",
+   "a": "Less so. A recent wall already has insulation in its cavities, so the foam backer mainly adds stiffness there. Standard panel in a heavier gauge is a sensible choice for that part of the house."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034); 780 CMR 10th ed., Table 301.2(2); M.G.L. c. 142A; Town of Chelmsford Building Department pages (read 2026-12-23); our project records."
+}

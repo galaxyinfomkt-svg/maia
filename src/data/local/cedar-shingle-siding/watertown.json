@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "watertown",
+ "meta": "Cedar shingle walls in Watertown, MA: Queen Anne gables and Craftsman courses rebuilt by hand, nailed with stainless, set over a wall that can breathe.",
+ "answer": "Maia Construction lays new cedar shingle walls and rebuilds damaged ones on Watertown houses, coursing each shingle by hand over an underlayment that lets the wall dry. Where most of an old wall is sound, we weave replacement shingles into it, and we price the job in writing without charge.",
+ "housesHeading": "Shingle styles and a wet, freezing climate",
+ "houses": [
+  "Shingles belong to a particular set of Watertown buildings. The Massachusetts Historical Commission inventory records 124 Queen Anne and 65 Craftsman buildings in town, two styles that used cedar freely: patterned courses in the gables of a Queen Anne, plain wide courses wrapping a Craftsman bungalow. Many of those walls have since been covered, painted or patched with whatever was at hand, so shingling one of these houses is often a matter of putting back a wall that once existed.",
+  "Climate decides how long the wood lasts. NOAA's 1991-2020 normals put about 48 inches of rain and melted snow on Watertown each year, with 118 frost nights in an average winter and anywhere from 95 to 138 depending on the year. Cedar survives that by drying between wettings. Pressed flat against plastic wrap or damp sheathing, it stays wet from behind, then cups, cracks and turns green where the sun never reaches. Our walls get an underlayment that breathes, or a rainscreen mesh that holds the courses off the wrap so air can move, and the lowest course is kept well above soil and mulch.",
+  "Fastening is where older shingle walls often go wrong. Ordinary steel nails rust out in a few winters this wet and bleed a dark streak beneath each shingle. We drive two stainless steel nails into every shingle, placed just above where the next course will overlap, and we stagger each vertical joint by at least an inch and a half from the one beneath it, so rain running down the wall never lines up with an opening."
+ ],
+ "materialHeading": "Picking the cedar and its finish",
+ "material": [
+  "Western red cedar is stable and silvers to a soft grey over a few years. Eastern white cedar starts paler, costs a little less, and greys faster on a sunny wall. Both can stay bare, take a stain, or arrive from the mill pre-finished on all four faces, which slows the weathering and keeps the colour even. For a decorative Queen Anne gable, fancy cuts such as fish-scale, diamond and half-cove are still produced, and we lay out the pattern from photographs of the original before the first row goes up. A freshly installed shingle is honey-toned next to its weathered neighbours, and that contrast fades within a couple of seasons."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "Re-shingling a full wall or more calls for a building permit from Watertown Inspectional Services, which we request through the city's online system. Replacing scattered shingles in kind can count as routine maintenance, and the inspector has the final word. Older shingles were often painted, and on any house from before 1978 disturbing that paint brings in the EPA lead-safe rules, so get the containment plan in your contract.",
+ "nearbyHeading": "Our photographed cedar job",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The cedar job in our gallery is 11 miles north, in Reading: western red cedar shingles coursed by hand on an addition with a gambrel roof, trimmed out in white."
+ },
+ "faqs": [
+  {
+   "q": "Can a few broken shingles be swapped without redoing the wall?",
+   "a": "Yes, when the surrounding courses are healthy. The broken pieces are split out, their nails cut with a shingle ripper, and new shingles slipped in at the same exposure. They read lighter at first and catch up as they weather."
+  },
+  {
+   "q": "Is it better to stain new cedar or leave it bare?",
+   "a": "It comes down to the look you want. Bare cedar greys unevenly, staying darker under the eaves. A semi-transparent stain or a mill finish keeps the colour more uniform."
+  },
+  {
+   "q": "Why do the shingles on my shady wall curl?",
+   "a": "Curling means one face stays wet longer than the other. Constant shade, moisture trapped behind the courses or nails driven too hard can each cause it, and the repair starts by finding which one applies."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); NOAA RCC-ACIS, PRISM 1991-2020 normals; EPA RRP rule, 40 CFR 745; Watertown online permitting (read 2026-12-23); our project records."
+}

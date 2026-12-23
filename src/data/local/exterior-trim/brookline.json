@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "brookline",
+ "meta": "Exterior trim in Brookline, MA: fascia, soffit and cornice rot from ice dams, stacked porches, and period profiles rebuilt in cellular PVC or wood.",
+ "answer": "Maia Construction rebuilds exterior trim on Brookline homes: fascia, soffit, rake and corner boards, window casings and porch trim. Rotted wood is replaced in cellular PVC where water sits and in wood where the house calls for it, with shaped pieces copied from the originals. The estimate is written and free.",
+ "housesHeading": "Where Brookline trim fails",
+ "houses": [
+  "Snow is the main enemy of a roof edge here. The building code gives Brookline a ground snow load of 40 psf and a flat-roof figure of 30. Snow lying on a roof melts from the attic's heat, runs down and refreezes at the cold eave, and that ridge of ice holds back water, which backs up under the shingles and into the fascia and soffit behind the gutter. Peeling paint in a line under the gutters, a sagging soffit and stains on the cornice are the usual signs.",
+  "Older houses here carry a lot of trim: deep cornices with crown and frieze boards, brackets under the eaves, and porches with columns, rails and beadboard ceilings. A two- or three-unit building can have porches stacked one per floor, and every deck edge, post base and rail is a place where water sits on end grain. The foot of a corner board and the top of a window head are the other repeat offenders.",
+  "We open before we price. Trim painted over many times, or wrapped in aluminium, hides its condition, and the honest figure depends on whether rot stops at the board or runs into the rafter tails and framing behind it. Once the area is open, sills are pitched away from the wall, any new wood is back-primed, and the roof's drip edge is lapped over the new fascia so water lands in the gutter rather than behind it."
+ ],
+ "materialHeading": "Cellular PVC or wood",
+ "material": [
+  "Cellular PVC does not rot, so it belongs where water lingers: fascia behind a gutter, the lowest boards of a porch skirt, sills and the bottom of corner boards. It can be milled to a profile and painted, which keeps a period cornice looking original. Wood still makes sense for shaped pieces seen up close and on houses where the Preservation Commission expects it. New soffit is vented to match the attic so the roof deck can breathe, which also helps keep the eave cold."
+ ],
+ "permitHeading": "Trim and district review",
+ "permit": "Like-for-like trim repair can count as an ordinary repair, and the Brookline Building Department decides when a permit is required. In a local historic district, such as the Olmsted-Richardson thematic district or Cottage Farm, a cornice, bracket or porch seen from the street falls under Preservation Commission review, and a switch from wood to PVC should be cleared before anything is milled. Scraping old painted trim on a house built before 1978 falls under federal lead-safe rules.",
+ "nearbyHeading": "A porch and trim we rebuilt",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "In Worcester, 35 miles west, we rebuilt the front porch of a Dutch Colonial while re-siding it in blue-grey vinyl. The photographs show the new porch and its trim against the finished siding."
+ },
+ "faqs": [
+  {
+   "q": "Will new trim stop my ice dams?",
+   "a": "No. Trim repair fixes the damage, while the dams come from attic heat and ventilation. Vented soffit helps; air sealing and insulation in the attic are separate work."
+  },
+  {
+   "q": "Is a rotted porch column a trim job?",
+   "a": "A hollow wood column and its base are. The structure under a porch floor is assessed once it is opened, and anything structural is shown to you before it is repaired at the agreed rate."
+  },
+  {
+   "q": "Can you copy a bracket or moulding nobody sells?",
+   "a": "Yes. The original is templated, and the piece is cut and assembled to match, in wood or in PVC that takes paint the same way."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); Town of Brookline Building Department (read 2026-12-23); M.G.L. c. 40C; EPA RRP rule; our project records."
+}

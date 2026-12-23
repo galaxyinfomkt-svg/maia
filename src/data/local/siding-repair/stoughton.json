@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "stoughton",
+ "meta": "Siding repair in Stoughton, MA: loose and cracked panels, storm damage, leaks traced to the source, matching on townhouses and two- to four-family homes.",
+ "answer": "Maia Construction repairs siding on Stoughton homes: loose or cracked panels, storm damage, and leaks that show up indoors. The cause is traced before anything is patched, replacement pieces are matched as closely as the old wall allows, and the written estimate is free.",
+ "housesHeading": "Repairs on shared and attached walls",
+ "houses": [
+  "Not every Stoughton home stands alone. The Census counts 931 attached single-family homes, townhouses and row units among them, and 16% of the town's housing is in buildings of two to four units. On those buildings one owner's damaged wall runs into a neighbour's, and the repair has to match siding that another owner, or an association, still has on the wall. Before work starts, find out whether a condominium association controls colour and profile, and get its approval in writing.",
+  "Matching is the hard part of any repair. Vinyl and painted siding fade, so a new panel with the same colour name looks different beside a wall that has had years of sun. The way around it is to borrow pieces from a hidden elevation, behind a deck or on a wall facing a fence, use them where the damage shows, and put the new stock where nobody looks. Older vinyl profiles are frequently discontinued, which makes borrowing the only real match.",
+  "A stain on an inside wall often starts somewhere else. Water that slips past a missing kick-out flashing at a roof edge, or behind an unflashed window head, can run down the sheathing and appear several feet away. Patching the panel at the stain without finding the entry point brings the stain back after the next storm. Where rot has spread across a large part of a wall, we say so plainly, because replacing that section can cost less than chasing it."
+ ],
+ "materialHeading": "Matching panels and parts",
+ "material": [
+  "A repair begins with a sample. A piece of the damaged panel goes to the supplier to identify the profile, exposure and thickness, and the colour is judged outdoors against the wall. Accessories such as J-channel, corner posts and starter strip are matched the same way, because a bright new corner post on a faded wall gives the repair away. For storm damage, each affected area is photographed before anything is removed, so the record is ready for an insurance claim."
+ ],
+ "permitHeading": "Do small repairs need a permit",
+ "permit": "The state building code, 780 CMR, lets a local building department exempt small, ordinary repairs, and in Stoughton it is that department that draws the line, so a few replaced panels and a whole wall can be treated differently. When a permit applies, we file it as the contractor. On homes built before 1978, cutting into painted wood under the vinyl brings in the federal lead-safe rule.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "My siding blew off in a storm. What should I do first?",
+   "a": "Photograph every damaged wall and any pieces on the ground before they are thrown away, then call your insurer. Cover exposed housewrap or sheathing if rain is forecast; we document the damage for the claim when we inspect."
+  },
+  {
+   "q": "Will a repaired spot ever match?",
+   "a": "With panels borrowed from a hidden wall it can be very close. New stock against a faded wall rarely matches exactly, which is why the new panels go on the least visible side."
+  },
+  {
+   "q": "Do you have photos of a repair job?",
+   "a": "Not yet. Our photographed jobs near Stoughton are full installations and replacements, such as the split-level in Natick, 16 miles northwest; they show the materials we use, not a repair."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR; EPA RRP rule; our project records."
+}

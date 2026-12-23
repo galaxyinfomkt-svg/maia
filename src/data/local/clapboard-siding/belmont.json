@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "belmont",
+ "meta": "Clapboard siding in Belmont, MA: wood, fiber cement or vinyl lap laid out to the window heads, with corner boards and casings repaired first.",
+ "answer": "Maia Construction installs and repairs clapboard siding on Belmont houses in primed wood, fiber cement lap or vinyl, laid out so the courses meet the window heads evenly. The trim around it is repaired before the boards go on, and the written estimate is free.",
+ "housesHeading": "Clapboard walls with a long record",
+ "houses": [
+  "Belmont's clapboard walls go back a long way. The state inventory records 843 buildings in town; 258 are dated to the 1800s and 315 to the first half of the twentieth century, and the oldest date on record is 1654. Greek Revival houses (39 on the list) and Italianate ones (43) were usually sheathed in narrow wood clapboards, and the Colonial Revival houses that followed carried the same profile well into the twentieth century.",
+  "On those houses the courses were laid out by hand. A carpenter adjusted the exposure, the visible height of each board, by small amounts so a board edge landed on the head and the sill of each window. A new wall should be set out the same way, with a story pole marked from the window heads. A partial wall has to copy the old exposure exactly, or the line of shadows breaks where new boards meet old ones.",
+  "Trim decides how a clapboard wall reads: corner boards, window casings and the water table at the base. On many older houses that trim was wrapped in aluminium decades ago, and the wrap can hide rot that has spread into the boards beside it. We open it, repair or replace what is soft, and set the clapboards against sound trim, because wrapping it again only hides the next failure."
+ ],
+ "materialHeading": "Three materials, one profile",
+ "material": [
+  "Clapboard is a profile, and it comes in three materials. Primed wood, pine or cedar, matches a historic wall exactly and is back-primed before it goes up so it does not cup. Fiber cement lap holds paint, does not rot and is a common choice when a whole wall is replaced. Vinyl clapboard asks the least upkeep, but its thicker butts and visible laps sit furthest from the look of an old wall. For a partial wall on an older house, wood is usually the only material that disappears into the boards around it once painted."
+ ],
+ "permitHeading": "Historic districts and the permit",
+ "permit": "Belmont has three local historic districts: Common Street, Pleasant Street and Richardson Farm. Inside them, changing the siding material on a wall seen from a public way can need a certificate from the district commission before work starts, so clear it before ordering. A National Register listing alone, as with the McLean Hospital and Metropolitan State Hospital districts, does not restrict what a private owner does with private money. The building permit goes to the Building Division at 19 Moore Street, and we apply online as the contractor. On houses built before 1978, ask in writing how old painted boards will be removed under the lead-safe rule.",
+ "nearbyHeading": "Lap siding and custom trim nearby",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "We have not yet photographed a Belmont clapboard wall. Six miles north in Woburn, a full exterior combined lap siding, new windows and a curved casing cut on site for a Palladian arch; the photos show lap courses meeting custom trim, though in vinyl rather than wood."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the clapboards on one wall of our 1800s house?",
+   "a": "Usually, in wood. We measure the exposure and the thickness at the butt, and if the profile is no longer stock it can be milled. Once primed and painted with the rest of the wall, new wood is hard to pick out."
+  },
+  {
+   "q": "Cedar or pine clapboard?",
+   "a": "Cedar resists decay and moves less with moisture. Primed finger-jointed pine costs less and paints well. Either lasts when it is back-primed, kept clear of the ground and painted on schedule."
+  },
+  {
+   "q": "Do new clapboards need a gap behind them?",
+   "a": "A small drainage space, from a textured wrap or thin furring strips, lets the backs dry and keeps paint on longer. It adds depth at the windows, so the casings are planned with it from the start."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; EPA RRP rule; Town of Belmont Building Division (read 2026-12-23); our project records."
+}

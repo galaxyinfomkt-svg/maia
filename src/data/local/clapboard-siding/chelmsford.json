@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "chelmsford",
+ "meta": "Clapboard siding in Chelmsford, MA: exposure matched on Federal and Greek Revival walls, trim repaired first, back-primed wood, fiber-cement or vinyl lap.",
+ "answer": "Maia Construction installs and repairs clapboard on Chelmsford houses in wood, fiber-cement lap or vinyl, laying out the exposure so each course meets the window heads evenly. Corner boards, casings and the water table are repaired before the boards go on, and the estimate is free and written.",
+ "housesHeading": "A town with old clapboard walls",
+ "houses": [
+  "Chelmsford has a long building record. The Massachusetts Historical Commission inventory lists 345 properties in town, 34 of them dated before 1800 and 223 from the nineteenth century, the oldest dated 1664. Among the styles it records most often are Italianate (39), Greek Revival (35) and Federal (31), and all three were built with painted wood clapboard over a timber frame, framed by wide corner boards and casings. The Census dates 15% of the present housing to before 1940.",
+  "On walls like these the exposure, the strip of each board left to the weather, is part of the design. Federal and Greek Revival fronts often carry a narrow, even exposure, and a replacement board with a wider face changes how the whole elevation reads. On a partial wall we measure the existing exposure and copy it. On a full wall we lay the courses out from the sill upward so a board line lands cleanly at the head of each window instead of leaving a thin sliver above it.",
+  "Trim comes first. Corner boards, casings and the water table at the base of the wall are where the boards stop and where water gets in, and many older houses had that trim wrapped in aluminum during a later re-siding. The wrap hides rot. We take it off, replace what is soft, and set the new clapboard against sound wood rather than closing a problem back in."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in a clapboard profile",
+ "material": [
+  "Clapboard is a profile, not a material. Primed pine or cedar clapboard is the faithful choice on a period house, and each board is primed on the back and at cut ends before it goes up, so moisture from behind cannot cup it or push the paint off. Fiber-cement lap gives the same painted look with no rot and longer paint life, and it suits a wall that is flat and sound. Vinyl clapboard is the low-upkeep option and reads well from a distance, though its thin bottom edge and lapped seams are noticeable up close on an old house. Ask at the estimate what exposure is quoted, how the courses will meet the window heads, and what will happen to any wrapped trim."
+ ],
+ "permitHeading": "Historic review before the building permit",
+ "permit": "The town's local historic district is the Chelmsford Center Historic District, and under M.G.L. c. 40C a change to clapboard or trim visible from a public way there can need a certificate from the district commission before work begins. The Middlesex Canal listing on the National Register does not, by itself, limit what a private owner does with private money. The building permit is filed online with the Building Department through Permit Eyes, and we handle that filing.",
+ "nearbyHeading": "Lap siding and custom trim in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest clapboard-profile job is in Woburn, 14 miles southeast of Chelmsford. It is vinyl lap on a ranch, not period wood, but it shows the trim side of the work: a curved PVC casing cut on site to fit a Palladian arch, with the new siding run up to it."
+ },
+ "faqs": [
+  {
+   "q": "Can a few rotted clapboards be replaced without redoing the wall?",
+   "a": "Yes, when the rest is sound. New boards slide under the course above with their joints staggered, primed on all sides and painted to match the wall."
+  },
+  {
+   "q": "Will vinyl clapboard look wrong on an antique house?",
+   "a": "From the street it can pass. Up close, the thin edge and the seams show, and wide trim is often covered over. On a house of the 1800s with original casings, wood or fiber cement keeps more of its character."
+  },
+  {
+   "q": "Do I have to keep the original exposure?",
+   "a": "Inside the local historic district the commission may expect it. Elsewhere it is your choice, though matching the original keeps the proportions the house was built with."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); M.G.L. c. 40C; National Park Service, National Register FAQ; Town of Chelmsford Building Department pages (read 2026-12-23); our project records."
+}

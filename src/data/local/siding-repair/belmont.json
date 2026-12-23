@@ -1,0 +1,38 @@
+{
+ "service": "siding-repair",
+ "city": "belmont",
+ "meta": "Siding repair in Belmont, MA: cracked vinyl, storm damage and leaks traced to the flashing, with weathered panels borrowed so the repair blends in.",
+ "answer": "Maia Construction repairs siding on Belmont homes: cracked or loose vinyl, storm damage, split clapboards and leaks behind the wall. We trace the cause before patching and match faded walls with weathered panels taken from a hidden side. The written estimate is free.",
+ "housesHeading": "Deep cold, leaks and faded walls",
+ "houses": [
+  "Vinyl is at its most brittle in deep cold, and Belmont's climate record averages 26 days a year when the temperature never climbs above freezing and 3 nights at or below zero. Those are the days a snow shovel, a ladder set against the wall or a slab of ice sliding off the roof cracks a panel that would have flexed in July. A cracked or holed panel is worth fixing soon, because rain driven into the opening runs down behind the siding and soaks the sheathing at the bottom of the wall.",
+  "Find the cause first. A stain on an inside ceiling or a soft patch under a window often starts a few feet away: a missing kick-out flashing where a roof edge meets the wall, a window head with no flashing, a gap behind a light fixture or a hose bib. Replacing the panel where the stain shows, without tracing it, leaves the leak running. We open the wall at the likely source, show you what is there, and repair the flashing with the siding.",
+  "Matching is the hard part of any repair on an older house. Sun fades vinyl and paint, so even the right profile in the right colour from new stock will not match a weathered wall, and many older profiles are discontinued. The usual fix is to take panels from a hidden spot, behind a deck, along a side yard or under a porch, use them on the visible wall, and put the new stock where it will not be seen."
+ ],
+ "materialHeading": "How each material is opened and closed",
+ "material": [
+  "The method follows what is on the wall. A vinyl panel is unlocked with a zip tool and slid out, so one damaged piece can be replaced without disturbing the courses above it. A wood clapboard is cut out between joints, its nails pulled or snapped, and a back-primed board slipped up under the course above. Aluminium is usually patched with salvaged pieces, since new stock in old colours is seldom available. Ask at the estimate where the replacement panels will come from and which wall will give them up. When rot has spread across a wall, we say plainly that replacement is the better use of the money."
+ ],
+ "permitHeading": "Small repairs, claims and lead",
+ "permit": "Replacing a few panels or boards like for like is generally an ordinary repair, and Belmont's Building Division at 19 Moore Street is the office that decides whether a permit applies. For an insurance claim, storm damage is recorded with dated photographs of the damage, its cause and the finished repair. On a house built before 1978, the federal lead-safe rule covers disturbing old paint, so ask in writing how a repair to painted siding or trim will handle it.",
+ "nearbyHeading": "The closest photographed vinyl work",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have not photographed a repair job for the site, in Belmont or anywhere else. Our nearest vinyl photos are 15 miles southwest in Framingham, a Cape re-sided in navy blue. That is a whole-house replacement, so it shows how new panels and trim finish, not how a patch blends into an old wall."
+ },
+ "faqs": [
+  {
+   "q": "A storm tore panels off one wall. Can they go back up?",
+   "a": "If they are intact, often yes: they are relocked and renailed where the nails pulled out. Bent or cracked panels are replaced, and torn housewrap behind them is patched before the wall is closed."
+  },
+  {
+   "q": "Our two-family's siding is faded. Will new panels stand out?",
+   "a": "New panels on a faded wall will show. That is why the visible repair uses weathered panels borrowed from a hidden side, and the new ones go where nobody looks."
+  },
+  {
+   "q": "Can a cracked panel simply be painted?",
+   "a": "Paint will not hold a crack closed, and the panel will keep letting water in. Replace the panel, then repaint the wall if the colour needs refreshing, with a paint made for vinyl."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; EPA RRP rule; Town of Belmont Building Division (read 2026-12-23); our project records."
+}

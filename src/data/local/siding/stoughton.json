@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "stoughton",
+ "meta": "Vinyl siding in Stoughton, MA: panels rated for the town's 122 mph code wind, insulated or standard vinyl on 1960s and 1970s walls, hung to move.",
+ "answer": "Maia Construction installs vinyl siding on Stoughton homes, insulated or standard, hung over a drainable housewrap with every opening flashed. The panel is chosen for the town's code wind speed and for what the wall behind it lacks, and the written estimate is free.",
+ "housesHeading": "A vinyl wall rated for coastal wind",
+ "houses": [
+  "The Massachusetts residential code assigns Stoughton a design wind speed of 122 mph, and the town lies 13 miles inland from salt water, near enough that coastal storms arrive with much of their strength. Vinyl gives way in wind at its fastening: a nailing hem tears, or the lock between two courses pulls apart at a corner or gable end. Every vinyl line publishes a tested wind rating. On any quote, check first that the rating covers the code figure, and then that the crew will nail at the spacing the maker specifies for that rating.",
+  "Age is the second factor. The Census puts the typical Stoughton home at 1969, so many walls were framed before modern insulation rules and can have thin batts, or nothing, in the stud cavities. On a wall like that the foam backer of an insulated panel does two jobs. It lays a continuous layer of insulation over the studs, and it stiffens the panel so long courses lie flat over sheathing that has shifted a little over half a century of winters.",
+  "Vinyl moves with temperature more than any other cladding, about a quarter inch along a full panel between a January night and a July afternoon. So it is hung rather than pinned: each nail goes in the centre of its slot and stops just short of the flange, leaving the panel free to slide. Panels driven tight are the ones that ripple in August and crack in February, and on a wind-rated wall a panel that cannot slide also strains its own fasteners."
+ ],
+ "materialHeading": "Insulated or standard vinyl for these houses",
+ "material": [
+  "For a Stoughton house from the 1960s or 1970s, insulated vinyl usually earns its place, because the walls were built thin and the foam adds warmth as well as rigidity. On a later house with full cavity insulation, a heavier standard panel can be the smarter spend, with the difference put into flashing and trim. Profile is the next decision: a double-four or Dutch-lap panel reads as a modern wall, while a wider single lap sits well on a ranch or split-level. Pick the colour outdoors against the house in daylight. Dark panels absorb more heat and expand more, so the gaps left at every channel and corner post matter even more than they do on white."
+ ],
+ "permitHeading": "Permit and paperwork",
+ "permit": "A full re-side in Stoughton needs a building permit, and we file it as the contractor with our state registration, HIC #204634, on the application; the town's building department rules on smaller repairs. Massachusetts law also requires a written contract for any home improvement over $1,000, listing start and completion dates, a payment schedule and the registration number, and it caps the deposit at one-third of the price unless special-order materials cost more.",
+ "nearbyHeading": "A vinyl job you can look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have not photographed a Stoughton job for the site yet. The closest finished vinyl project in our gallery is 19 miles northwest in Framingham, a Cape-style house re-clad entirely in navy-blue vinyl."
+ },
+ "faqs": [
+  {
+   "q": "Will vinyl stand up to a nor'easter here?",
+   "a": "It will if the panel's rating covers the 122 mph code figure and the courses are nailed at the spacing that rating was tested with. Corners and gable ends are where storm damage begins, so those get the closest attention."
+  },
+  {
+   "q": "Is a dark colour a bad idea on a south wall?",
+   "a": "Not if the line offers that colour for the panel you choose. Dark vinyl runs hotter in sun and moves more, so full expansion gaps at the ends and inside the channels become essential."
+  },
+  {
+   "q": "What should I compare between two vinyl quotes?",
+   "a": "The panel line and thickness, insulated or standard, the housewrap and whether its seams are taped, how windows and doors are flashed, and who files the permit. A quote that lists only a colour and a total leaves all of that open."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25035); 780 CMR 10th ed., Table 301.2(2); M.G.L. c. 142A; our project records."
+}
