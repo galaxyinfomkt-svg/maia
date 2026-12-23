@@ -1,41 +1,39 @@
 {
  "service": "windows",
  "city": "fitchburg",
- "meta": "Window replacement in Fitchburg, MA: insert or full-frame by opening, glass chosen by heating fuel, and the 2026 rebate facts. Free written estimate.",
- "answer": "Maia Construction replaces windows in Fitchburg, measuring each opening by itself and flashing every unit with a sill pan. The price is written opening by opening, and the estimate is free.",
- "housesHeading": "Newer glass and older frames",
+ "meta": "Window replacement in Fitchburg, MA for owners and landlords: occupied apartments, Monument Park rules, Unitil and Mass Save terms. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Fitchburg houses and multi-unit buildings, one opening at a time, each sized on its own and set over a sill pan. Owners and landlords get a written, opening-by-opening estimate at no charge.",
+ "housesHeading": "Apartments, landlords and the window schedule",
  "houses": [
-  "The 1990s and 2000s account for 11% of Fitchburg homes, 4% and 7%. Their windows are mostly double-pane, and double-pane units from the 1990s fog when the seal fails. A fogged unit in a sound frame is a clean case for an insert, which leaves the interior trim alone.",
-  "When the sill has softened or the frame has racked, an insert never seats well, so the quote becomes a full-frame job. We take three readings across every opening, because no two openings in an older house match.",
-  "Old double-hungs have weight pockets beside them. Once the cords go, those pockets are insulated so they stop leaking air. We check bedroom egress before ordering, and we close one opening before the next is opened."
+  "Only 54% of Fitchburg homes are lived in by their owners, and 3,534 sit in buildings of five or more units (Census ACS). In an occupied apartment the work moves room by room: an old unit comes out, the new one is set, foamed and trimmed, and that opening is closed up before the crew moves to the next, so no tenant goes to bed beside a hole in the wall.",
+  "Bedrooms get a measured check before anything is ordered. A bedroom window has to open wide enough for a person to climb out in a fire, and an insert set inside an old frame narrows the clear opening a little. On an upper floor of a multi-unit building, that check decides whether an insert still leaves enough room or whether the whole frame has to come out.",
+  "The Census dates 43% of Fitchburg homes to before 1940, and windows in that group often started as wood double-hungs hung on weights and cords. When the cords have rotted away, the hollow pockets beside the sash still pull cold air into the wall, so those cavities are packed with insulation once the old frame is open. A frame that has dropped out of square, or a sill a screwdriver sinks into, rules out an insert; full-frame replacement takes the opening back to the rough framing.",
+  "Monument Park is Fitchburg's local historic district. There, a new window visible from a public way can need a certificate from the district commission before work begins, which can steer the sash pattern and the divided lites. Academy Street, Crocker Field and Moran Square are National Register districts, and that listing alone puts no limit on what a private owner installs with private money."
  ],
- "materialHeading": "Glass and what heats the house",
+ "materialHeading": "Unitil accounts, oil furnaces and the glass",
  "material": [
-  "Of Fitchburg's 16,659 occupied homes, 8,392 heat with gas, 4,300 with oil and 2,961 with electricity. Where oil or electricity pays for the heat, better glass returns more of the bill, and the coating can be picked for each wall's direction. We choose it elevation by elevation, not one spec for the whole house."
+  "Unitil, through Fitchburg Gas & Electric, carries both the electricity and the gas in Fitchburg. Gas heats 8,392 of the 16,659 occupied homes, but 4,300 burn oil and 2,961 run on electricity, and every unit of heat that slips out through old glass is one the furnace or the baseboard has to replace. We pick the low-e coating wall by wall, since a north face and a south face lose and gain heat differently. Our job photos show Marvin and Pella windows."
  ],
- "permitHeading": "Rebates and permit",
- "permit": "Unitil supplies both electricity and gas in Fitchburg. Mass Save lists $75 per window in 2026 only for single-pane windows replaced with ENERGY STAR Most Efficient models, after a Home Energy Assessment counts them; read masssave.com for current terms and to see whether your account qualifies. The federal credit ran only to December 31, 2025. Window replacement calls for a building permit, which we file.",
- "nearbyHeading": "A window job with a bay",
+ "permitHeading": "Permit, rebates and the contract",
+ "permit": "Replacing windows normally calls for a building permit from the City of Fitchburg, and Maia applies for it as the contractor. Mass Save lists $75 per window for 2026, limited to single-pane windows swapped for ENERGY STAR Most Efficient models after a Home Energy Assessment has counted them; check masssave.com for current terms and whether a Unitil account is eligible. The federal Energy Efficient Home Improvement Credit covered work through December 31, 2025, so a 2026 installation falls outside it. Above $1,000 the job comes with a written contract under Chapter 142A carrying our HIC number, start and finish dates and a payment schedule. Where old painted sash and casings will be cut or scraped, ask in writing how the dust will be contained under the EPA's RRP rule.",
+ "nearbyHeading": "Window work in our photo file",
  "nearby": {
   "projectId": "woburn-ma-siding-windows",
-  "text": "The window work we have photographed is in Woburn, 34 miles east: new windows and a bay on a ranch, within a whole-exterior project."
+  "text": "No Fitchburg window job is in our photo file yet. The closest one that shows windows is a ranch in Woburn, 34 miles east, where replacement units and a bay window went in alongside new siding and curved PVC trim."
  },
  "faqs": [
   {
-   "q": "Do I keep my inside casings?",
-   "a": "With an insert, yes, provided the frame and sill are sound."
+   "q": "Can tenants stay in the apartment while windows are replaced?",
+   "a": "Yes. Each opening is finished and closed before the next one is opened, so a room is out of use only for a short stretch at a time."
   },
   {
-   "q": "Does a bedroom window have a size minimum?",
-   "a": "It has to be big enough to climb out of in a fire, so we check egress first."
+   "q": "My house is in Monument Park. Can I choose any window?",
+   "a": "Check first. A visible change there can need the district commission's certificate, so the style is settled with the commission before the order goes in."
   },
   {
-   "q": "Is the federal tax credit still open?",
-   "a": "Not for windows installed in 2026. It covered work through the end of 2025."
+   "q": "My old windows are double-pane. Does the Mass Save amount apply?",
+   "a": "The 2026 per-window amount is listed only for single-pane windows replaced with ENERGY STAR Most Efficient units. Confirm on masssave.com."
   }
  ],
- "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our service notes and project records.",
- "derived": {
-  "11": "4+7"
- }
+ "sources": "US Census ACS 2020-24 (B25003, B25024, B25034, B25040); MACRIS via MassGIS; M.G.L. c. 40C and c. 142A; National Park Service, National Register FAQ; EPA 40 CFR 745; MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our project records."
 }

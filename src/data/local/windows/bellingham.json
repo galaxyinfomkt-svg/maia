@@ -1,38 +1,38 @@
 {
  "service": "windows",
  "city": "bellingham",
- "meta": "Window replacement in Bellingham, MA: oil, gas and electric heated homes, 2026 Mass Save terms, insert or full-frame. Free written estimate, HIC #204634.",
- "answer": "Heating oil warms 43% of Bellingham's occupied homes and gas another 37%, so the glass in a replacement window affects the fuel bill as well as comfort. Maia Construction measures each opening alone and flashes each new unit with a pan beneath it.",
- "housesHeading": "Heat, fuel and the window",
+ "meta": "Window replacement in Bellingham, MA: oil-heated homes, stretch energy code, insert or full-frame by sill, 2026 Mass Save terms. HIC #204634.",
+ "answer": "Oil heats 2,713 of Bellingham's 6,346 occupied homes, more than any other fuel, so heat lost through old glass here is paid for by the gallon. Maia Construction replaces windows one opening at a time, choosing insert or full-frame from the condition of each sill and setting every unit on a pan.",
+ "housesHeading": "A town that heats with oil",
  "houses": [
-  "The Census records how Bellingham's 6,346 occupied homes are heated: oil in 2,713, gas in 2,347 and electricity in 846. A house on oil pays for every bit of heat that slips out through a pane, and that is the clearest case for upgrading glass.",
-  "Each opening gets three width and three height readings. If the frame and sill are sound, an insert keeps the interior trim; if the sill is spongy or the frame has racked, a full-frame unit is the honest answer. Under each unit goes a sill pan, and low-expansion foam fills the gap. Old weight pockets get insulated once the cords are gone.",
-  "We close one opening before starting the next. Double-pane units from the 1990s fog when their seals fail, which is a frequent reason for the first call."
+  "In the Census heating table, oil covers 43% of Bellingham's occupied homes, utility gas 37% and electricity 13%, with bottled gas at 5%. Oil and electric resistance are the costly ways to make up heat that slips through a pane or around a loose sash, so on those houses the glass package and the air sealing at the frame earn their keep fastest. A gas-heated house still gains comfort near the window.",
+  "Every opening is measured on its own, across the head, middle and sill and up both sides and the center, because an old frame is rarely the same width at the top as at the bottom. Those readings, plus a probe of the sill, decide the method. A sound frame takes an insert unit and keeps its interior casing and stool; a sill that gives under a screwdriver or a frame racked out of square calls for full-frame replacement back to the rough opening.",
+  "A new unit sits on a sill pan that drains to the outside, and the gap to the framing is filled with low-expansion foam that will not bow the jambs. Where old sashes ran on cords and weights, the empty pockets are packed with insulation before the unit is closed in. Fog between two panes means a failed seal, frequent on double-pane units from the 1990s, and the cure is a new unit rather than a repair. One window is opened, finished and closed before the next one is touched."
  ],
- "materialHeading": "Glass chosen by direction",
+ "materialHeading": "Glass for each side of the house",
  "material": [
-  "The coating is chosen wall by wall, since a south elevation and a north one want different things. Marvin and Pella units appear in our job photographs. Before any unit is ordered we check egress at bedroom windows."
+  "Low-e coatings are picked per elevation, since a south wall that takes winter sun and a north wall that never sees it ask different things of the glass. Bedroom windows are checked for egress before an order goes in, because a smaller insert can shrink the clear opening below what a bedroom needs. Marvin and Pella windows appear in our job photographs."
  ],
- "permitHeading": "Rebates, lead and the permit",
- "permit": "Eversource and National Grid supply Bellingham, and both sponsor Mass Save. For 2026 the program lists $75 per window only where single-pane windows come out for ENERGY STAR Most Efficient models, counted in a Home Energy Assessment first; check masssave.com for current terms. The federal credit covered work through December 31, 2025, so it does not apply to windows installed this year. A window replacement calls for a building permit from the town. On a house built before 1978, ask in writing how lead paint will be handled.",
- "nearbyHeading": "Window work you can look at",
+ "permitHeading": "Code, rebates and the 2026 tax picture",
+ "permit": "Bellingham has been on the state's stretch energy code since January 1, 2020. The building department, which issues the permit we file for a window replacement, can say what that code asks of replacement units. Eversource and National Grid deliver electricity in town, and both are Mass Save sponsors. For 2026 Mass Save lists $75 per window only when single-pane windows, first counted in a Home Energy Assessment, are swapped for ENERGY STAR Most Efficient models; check masssave.com for current terms. The federal Energy Efficient Home Improvement Credit covered work done through December 31, 2025, so windows installed in 2026 do not qualify. For a home from before 1978, ask in writing how painted sashes and trim will be handled under the EPA lead rule.",
+ "nearbyHeading": "Windows we photographed",
  "nearby": {
   "projectId": "woburn-ma-siding-windows",
-  "text": "Our photographed window job is a Woburn ranch, 32 miles northeast, with replacement windows and a bay."
+  "text": "Replacement windows we photographed are on a Woburn ranch, 32 miles northeast, done along with new vinyl siding, a bay window and curved PVC trim around a Palladian arch. The pictures show window work on a Woburn house, not one in Bellingham."
  },
  "faqs": [
   {
-   "q": "Insert or full-frame?",
-   "a": "Insert when frame and sill are sound; full-frame when the sill is soft or the frame is out of square."
+   "q": "Does an oil-heated house gain more from new windows?",
+   "a": "Heat lost through glass costs more to make up with oil or electric resistance than with gas, so better glass tends to pay back sooner there."
   },
   {
-   "q": "My 1990s double-pane is cloudy. Can it be fixed?",
-   "a": "Fog means the seal has failed, and the glass cannot be re-sealed. The unit is replaced."
+   "q": "Can my windows be replaced without tearing out the inside trim?",
+   "a": "Yes, when the frame and sill are sound; an insert unit fits inside the old frame. A soft sill or a racked frame means full-frame replacement."
   },
   {
-   "q": "Can I still claim the federal credit?",
-   "a": "Not for 2026 installs. It covered improvements made through December 31, 2025."
+   "q": "Will Mass Save pay toward replacing my double-pane windows?",
+   "a": "The 2026 listing covers single-pane windows only, counted in a Home Energy Assessment first. Check masssave.com for the current terms."
   }
  ],
- "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our project records."
+ "sources": "US Census ACS 2020-24 (B25040); Mass. DOER energy code adoption list; MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our project records."
 }

@@ -74,8 +74,8 @@ export default function CitiesPage() {
         </div>
       </section>
 
-      {/* Services with Cities */}
-      <section className="py-24 bg-white">
+      {/* Services with Cities: the same service cards as the home page, so a nav block */}
+      <nav aria-label="Our services by location" className="py-24 bg-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-slate-900 mb-4">Our Services by Location</h2>
@@ -136,7 +136,7 @@ export default function CitiesPage() {
             ))}
           </div>
         </div>
-      </section>
+      </nav>
 
       {/* Cities by County */}
       <section className="py-24 bg-slate-50">

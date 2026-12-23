@@ -1,0 +1,40 @@
+{
+  "service": "exterior-trim",
+  "sections": [
+    {
+      "heading": "The parts of the trim package and what each one does",
+      "paragraphs": [
+        "Exterior trim is a set of boards with separate jobs. The fascia caps the rafter tails and carries the gutter. The rake boards close the gable ends. The soffit forms the underside of the eave and, when vented, is the intake for attic air. Corner boards protect the panel ends at every outside corner, the water table runs along the base of the wall to kick water off the foundation line, and casings and sills frame each window and door. Older houses often add a frieze board and a built-up cornice with crown and bed mouldings.",
+        "Cellular PVC is solid through its thickness, cuts and mills like wood, and does not absorb water, so it goes at the points that stay wet: the lowest few inches of corner boards, sills, water table and fascia behind a gutter. Wood, usually primed pine or cedar, stays where a profile has to match original work exactly or where the house is old enough that PVC would look out of place up close."
+      ]
+    },
+    {
+      "heading": "How a fascia and soffit rebuild is actually done",
+      "paragraphs": [
+        "The gutter comes down first, because the fascia cannot be judged with it hanging there. Any aluminium wrap is cut away, the old fascia is pried off, and each rafter tail is probed. Soft tails are cut back to sound wood and sistered, and a new subfascia goes on where the original was a single thin board. The roof edge gets a look at this point too, since a missing drip edge is the usual reason the fascia rotted.",
+        "New fascia is set tight to the soffit, scarfed at long runs instead of butted, and fastened into framing. The soffit goes back vented or solid depending on what the attic needs: a vented soffit only helps if insulation is not packed against it from inside. The gutter is rehung last, pitched to its outlets, with its hangers screwed into the rafter tails rather than the fascia board alone."
+      ]
+    },
+    {
+      "heading": "Old houses, newer houses and the movement of PVC",
+      "paragraphs": [
+        "On an older house the challenge is preservation. Original cornice mouldings are often sound in the middle and rotted only at the ends, so a section can be cut out and a new piece milled or cut on site to the same profile. Paint on those boards may contain lead; on a house built before 1978, ask in writing how the work will be handled under the EPA lead-safe rules. Inside a local historic district, a visible change of material can need the district commission's certificate first.",
+        "Newer houses tend to have factory vinyl soffit and fascia wrapped in coil stock, and the wood under that wrap is frequently wet. PVC brings its own rule: it grows and shrinks with temperature along its length. Long boards are glued at scarf joints, fastened close to their ends with trim screws or stainless nails, and never caulked as the only thing holding a joint closed. Dark paint on PVC has to be a product the board maker approves, because dark colours run hot in sun."
+      ]
+    },
+    {
+      "heading": "What a Massachusetts winter does to trim",
+      "paragraphs": [
+        "End grain is where winter wins. Water soaks into the bottom of a wood corner board, freezes, swells the fibres and opens the paint film, and the next thaw lets in more. Snow piled against the wall keeps that end wet for weeks; the bottom of a corner board belongs clear of mulch and grade, its end sealed or made of PVC. At the eaves, ice dams back meltwater up the roof and under the shingles, and it runs behind the fascia and into the soffit. Wind-driven rain finds any casing without a head flashing above it."
+      ]
+    },
+    {
+      "heading": "Comparing estimates and spotting a poor trim job",
+      "paragraphs": [
+        "Ask each contractor which boards will be PVC and which wood, whether the gutters come off and go back on, how rotted rafter tails will be priced, and what fastener is used near salt air.",
+        "The failures are easy to read once you know them. Joints that open every winter mean PVC fastened without allowing for movement. Paint peeling from the bottom up on a corner board means its end sits in water. A sill that holds a puddle after rain was set level or tipped toward the house. Bubbled or sagging aluminium wrap almost always has soft wood behind it."
+      ]
+    }
+  ],
+  "sources": "Maia service notes (src/lib/services.ts), EPA RRP rule 40 CFR 745, M.G.L. c. 40C, general carpentry practice for cellular PVC trim"
+}

@@ -1,38 +1,38 @@
 {
- "meta": "Cedar shingle siding in Berlin, MA: hand-coursed new walls, repairs and woven-in shingles on an inland site. Written estimate, HIC #204634.",
- "answer": "Maia Construction installs and repairs cedar shingle walls in Berlin. Shingles are laid by hand over a breathable underlayment so the backs can dry, and new cedar is lighter than old, weathering to grey.",
- "housesHeading": "Old shingle walls and new ones",
+ "service": "cedar-shingle-siding",
+ "city": "berlin",
+ "meta": "Berlin, MA cedar shingle siding: new walls and repairs, bottom courses raised clear of snow and soil, stainless or galvanized nails. Free estimate.",
+ "answer": "Maia Construction builds and repairs cedar shingle siding in Berlin, nailing each shingle by hand with stainless or hot-dipped galvanized fasteners over a backing that lets the wood breathe. At 322 feet, under a building-code ground snow load of 50 psf, Berlin asks the most of the bottom courses, where snow sits against the wall.",
+ "housesHeading": "Snow at the foot of the wall",
  "houses": [
-  "Berlin has 21 inventoried buildings dated before 1800, and the oldest recorded year is 1740. Houses of that age often show their history on the walls: patches of shingle, repairs that did not take, a section replaced by a later owner. Single shingles can be woven into an existing wall, which saves a section that is otherwise sound.",
-  "Berlin is 35 miles from the coast and sits inland. Salt air is not the concern here, but a wet wall that cannot dry rots from the back. That is why the underlayment matters more than the shingle itself.",
-  "New cedar is a different color from weathered cedar for a season or two. A repaired patch looks pale at first and blends in as the grey comes through. We tell you that before we start, so the patch is no surprise."
+  "Berlin's town center sits at 322 feet, and the state building code assigns the town a ground snow load of 50 psf. Snow of that weight slides off the eaves and banks up along the foundation, where it can rest against the lowest shingle courses for much of the winter.",
+  "So the first course on a Berlin cedar job starts well above the soil, and the starter rows are the first place we inspect on an existing wall. Butts that stay wet through a long thaw darken, soften and loosen around their nails, while the courses higher up can look close to new. Replacing those rows and raising the new first course can settle the problem for that elevation.",
+  "Older walls add their own layer of history. The Census places 22% of Berlin homes before 1940, and a shingle wall on a house of that age may have been redone more than once, with repairs from different decades sitting side by side. Where most of the cedar is still sound, single replacement shingles can be slipped into the old courses instead of stripping the elevation."
  ],
- "materialHeading": "How a cedar wall is built",
+ "materialHeading": "Species, finish and fastening",
  "material": [
-  "Each shingle is placed by hand with its joints at least an inch and a half away from those in the course beneath. Two stainless or hot-dipped nails hold it, and the bottom course stays off the ground. You pick red or white cedar, left natural or bought pre-finished, and we talk through how each will age on your wall."
+  "Red cedar and white cedar both make a good shingle wall; red opens at a honey tone, white starts lighter, and both settle toward silver once weather reaches them. Bare shingles need nothing but time, while pre-finished ones keep a picked color longer and come back around for a fresh coat. Every piece takes two fasteners, stainless or hot-dipped galvanized, because ordinary steel corrodes and leaves rust trails on the wood. Vertical gaps are staggered an inch and a half or more against the row below, and a rainscreen mat or breathable wrap goes behind so the back face can dry after a storm."
  ],
- "permitHeading": "Permit for shingle work",
- "permit": "A full re-cladding needs a building permit, and Berlin's building department decides what applies. Patching a few shingles can fall under ordinary repair. Any required permit is filed by the contractor.",
- "nearbyHeading": "Cedar work we have photographed",
+ "permitHeading": "Berlin building permit",
+ "permit": "Re-covering a wall in new cedar is permit work in Berlin; replacing a few cracked shingles may fall under ordinary repair, and the town's building official makes that ruling. Maia files the application when one is needed, under HIC #204634. The Wachusett Aqueduct Linear District is a National Register listing, and a listing on its own does not limit what a private owner does with a private wall.",
+ "nearbyHeading": "Cedar on a Reading addition",
  "nearby": {
   "projectId": "reading-ma-cedar",
-  "text": "In Reading, 29 miles east of Berlin, we coursed western red cedar by hand on a gambrel-roofed addition, finishing it with new white trim and corner boards. The photographs show the completed wall."
+  "text": "The cedar job we have photographed sits 29 miles east, in Reading: an addition under a gambrel roof, sided in western red cedar coursed by hand and framed with new white trim and corner boards. It is a new wall on an addition and does not show Berlin snow conditions."
  },
  "faqs": [
   {
-   "q": "Can you replace a few damaged shingles?",
-   "a": "Yes. They are woven into the existing wall without stripping the section."
+   "q": "Why are only my bottom rows of shingles rotting?",
+   "a": "Snow and splash keep the lowest courses wet longest. Those rows can be replaced and the new first course set higher off the ground."
   },
   {
-   "q": "Why does new cedar look so different?",
-   "a": "It is paler than weathered cedar and turns from honey to silver-grey with time."
+   "q": "Will a few new shingles stand out?",
+   "a": "For the first couple of seasons, yes. Fresh cedar is paler than the weathered wall and darkens toward it."
   },
   {
-   "q": "Natural or pre-finished?",
-   "a": "Natural weathers to grey. Pre-finished holds its color longer. Both are available."
+   "q": "Does the National Register listing in town affect my siding?",
+   "a": "A listing by itself does not restrict a private owner. A local historic district would, and the state data we used lists none for Berlin."
   }
  ],
- "sources": "Massachusetts Historical Commission inventory (MACRIS); our project records.",
- "service": "cedar-shingle-siding",
- "city": "berlin"
+ "sources": "780 CMR 10th ed., Table 301.2(2); MassGIS and USGS elevation data; US Census ACS 2020-2024 (B25034); Massachusetts Historical Commission (MACRIS); National Park Service, National Register FAQ; our project records (reading-ma-cedar)."
 }

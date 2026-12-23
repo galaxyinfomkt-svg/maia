@@ -10,6 +10,7 @@ import { PHONE, SITE_URL, HIC_NUMBER, heroPhotoFor } from '@/lib/constants';
 import { AVERAGE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews';
 import { TOWN_COUNT } from '@/lib/site-facts';
 import { postsForService } from '@/lib/related';
+import { hubGuideFor } from '@/lib/service-hubs';
 
 const BeforeAfter = dynamic(() => import('@/components/sections/BeforeAfter'), {
   loading: () => <div className="py-24 bg-slate-900" />,
@@ -112,6 +113,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
   const faqs = [...service.faq.map((f) => ({ question: f.q, answer: f.a })), ...COMMON_FAQS];
   const pageUrl = `${SITE_URL}/services/${service.slug}/`;
   const relatedPosts = postsForService(service.slug);
+  const guide = hubGuideFor(service.slug);
 
   // Every town, grouped by county, so all 109 city pages for this service
   // are one click from the service hub.
@@ -184,6 +186,23 @@ export default async function ServicePage({ params }: ServicePageProps) {
               ))}
             </div>
 
+            {/* Text written for this service only (src/data/service-hub/<slug>.json). */}
+            {guide?.sections.map((sec) => (
+              <div key={sec.heading}>
+                <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-4">{sec.heading}</h3>
+                <div className="space-y-5 text-lg text-gray-700 leading-relaxed">
+                  {sec.paragraphs.map((p) => (
+                    <p key={p.slice(0, 32)}>{p}</p>
+                  ))}
+                </div>
+              </div>
+            ))}
+            {guide?.sources && (
+              <footer>
+                <p className="mt-6 text-xs text-gray-500">Sources: {guide.sources}</p>
+              </footer>
+            )}
+
             <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-4">What is included</h3>
             <div className="grid md:grid-cols-2 gap-3">
               {service.features.map((feature) => (
@@ -232,10 +251,16 @@ export default async function ServicePage({ params }: ServicePageProps) {
         </div>
       </section>
 
-      <BeforeAfter title={`Before and after`} subtitle="Real jobs, photographed on site. Drag to compare." />
+      {/* Photos, town list, reviews, other services and the CTA are the same on
+          every service page, so they sit outside the page's own text (aside/nav). */}
+      <aside aria-label="Before and after photos">
+        <footer>
+          <BeforeAfter title={`Before and after`} subtitle="Real jobs, photographed on site. Drag to compare." />
+        </footer>
+      </aside>
 
       {/* ── Every town for this service ── */}
-      <section className="py-16 bg-slate-50">
+      <nav aria-label={`${service.name} by town`} className="py-16 bg-slate-50">
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-3">{service.name} by town</h2>
@@ -263,28 +288,41 @@ export default async function ServicePage({ params }: ServicePageProps) {
             </div>
           </div>
         </div>
-      </section>
+      </nav>
 
-      <RealReviews seed={`service-${service.slug}`} />
+      <aside aria-label="Google reviews">
+        <footer>
+          <RealReviews seed={`service-${service.slug}`} />
+        </footer>
+      </aside>
 
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8">{service.name} questions</h2>
             <div className="space-y-3">
-              {faqs.map((faq) => (
-                <details key={faq.question} className="bg-slate-50 rounded-xl border border-slate-200">
-                  <summary className="px-6 py-4 cursor-pointer font-bold text-slate-900">{faq.question}</summary>
-                  <p className="px-6 pb-5 text-gray-700 leading-relaxed">{faq.answer}</p>
+              {service.faq.map((faq) => (
+                <details key={faq.q} className="bg-slate-50 rounded-xl border border-slate-200">
+                  <summary className="px-6 py-4 cursor-pointer font-bold text-slate-900">{faq.q}</summary>
+                  <p className="px-6 pb-5 text-gray-700 leading-relaxed">{faq.a}</p>
                 </details>
               ))}
+              {/* Same three answers on every service page: the section footer. */}
+              <footer className="space-y-3">
+                {COMMON_FAQS.map((faq) => (
+                  <details key={faq.question} className="bg-slate-50 rounded-xl border border-slate-200">
+                    <summary className="px-6 py-4 cursor-pointer font-bold text-slate-900">{faq.question}</summary>
+                    <p className="px-6 pb-5 text-gray-700 leading-relaxed">{faq.answer}</p>
+                  </details>
+                ))}
+              </footer>
             </div>
           </div>
         </div>
       </section>
 
       {relatedPosts.length > 0 && (
-        <section className="py-16 bg-slate-50">
+        <nav aria-label="Related guides" className="py-16 bg-slate-50">
           <div className="container mx-auto px-4 max-w-4xl">
             <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mb-6">Related guides</h2>
             <ul className="grid gap-4 sm:grid-cols-2">
@@ -301,12 +339,18 @@ export default async function ServicePage({ params }: ServicePageProps) {
               ))}
             </ul>
           </div>
-        </section>
+        </nav>
       )}
 
-      <ServicesSection title="Our other services" subtitle="Everything on the outside of the house, from the siding to the trim." exclude={service.slug} />
+      <nav aria-label="Our other services">
+        <ServicesSection title="Our other services" subtitle="Everything on the outside of the house, from the siding to the trim." exclude={service.slug} />
+      </nav>
 
-      <CTASection title={`Free ${service.name.toLowerCase()} estimate`} subtitle={`We come to you anywhere in our ${TOWN_COUNT} towns. Call ${PHONE} or request a free written estimate.`} />
+      <aside aria-label="Free estimate">
+        <footer>
+          <CTASection title={`Free ${service.name.toLowerCase()} estimate`} subtitle={`We come to you anywhere in our ${TOWN_COUNT} towns. Call ${PHONE} or request a free written estimate.`} />
+        </footer>
+      </aside>
     </>
   );
 }

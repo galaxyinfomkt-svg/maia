@@ -1,38 +1,39 @@
 {
  "service": "clapboard-siding",
  "city": "milford",
- "meta": "Clapboard siding in Milford, MA: wood, fiber cement or vinyl on Greek Revival and Italianate houses, with the corner boards and casings done right.",
- "answer": "Clapboard is a profile, not a material. Maia Construction installs it in primed wood, fiber cement or vinyl on Milford houses, and repairs the trim first so the new boards sit on sound corner boards and casings.",
- "housesHeading": "Milford's clapboard houses",
+ "meta": "Clapboard siding in Milford, MA for Greek Revival, Italianate and Second Empire houses near Prospect Heights: wood, fiber cement or vinyl lap, trim first.",
+ "answer": "Milford's historic houses are overwhelmingly nineteenth-century, and their lapped walls are what Maia Construction restores and re-clads, in primed pine or cedar, fiber cement or vinyl clapboard. The frieze, corner boards, casings and water table are put right before the boards, and the written estimate costs nothing.",
+ "housesHeading": "A nineteenth-century register",
  "houses": [
-  "The Massachusetts Historical Commission inventory records 548 historic buildings in Milford, and 401 are dated to the 1800s. The styles recorded most are Greek Revival (97), Victorian Eclectic (60), Italianate (58), Colonial Revival (50) and Queen Anne (48). Most of these houses were built with clapboard and wide trim around it.",
-  "On a house like that, the siding is only half the wall. Corner boards, window casings, water table and frieze carry the style, and they are where wood rots. Our rule is that trim is repaired first and not wrapped in aluminum, because old aluminum wrap hides rot.",
-  "Exposure matters as much as the board. On a partial wall we match the exposure already there, and on a whole wall we lay it out so the courses meet window heads evenly."
+  "Of the 548 Milford buildings in the Massachusetts Historical Commission inventory, 401 are dated to the 1800s, far more than the 122 from the first half of the twentieth century. Greek Revival leads the recorded styles at 97, ahead of Victorian Eclectic at 60, Italianate at 58, Colonial Revival at 50, Queen Anne at 48 and Second Empire at 27. Most of the town's recorded houses were therefore framed and clad in decades when lapped boards and heavy painted trim were standard.",
+  "Greek Revival and Italianate fronts put a lot of their character into the trim: broad corner boards, a deep frieze under the eaves, thick casings and a water table at the sill line. On a Second Empire house the lap wall stops beneath the mansard, so the top course has to meet that roof cleanly. Those pieces take the weather first, and they are where wood softens. A new wall hung over a decayed frieze or corner board simply traps the problem.",
+  "So the boards wait. Any aluminum coil wrap is pulled off the trim, because it hides rot, and each piece behind it is sounded, repaired or replaced in matching profile. Then comes a drainable wrap, so water that reaches the sheathing can leave. On an inland wall the top edge of each board is where moisture sits and freezes, which is why lap and flashing at every window head are checked course by course.",
+  "Exposure is the measurement that makes or breaks the look. When one elevation is replaced and the others stay, the reveal of the surviving boards is copied. When the whole house is redone, courses are spaced from the window heads so each opening lands on a full board, and joints are staggered rather than stacked."
  ],
- "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "materialHeading": "Which lap board for a Milford house",
  "material": [
-  "Primed wood, pine or cedar, is the closest match to the original and is back-primed before it goes up. Fiber cement lap looks like painted wood and does not rot. Vinyl clapboard is the lowest upkeep, though its profile is thinner at the shadow line. Which one belongs depends on the house and on what the neighbors' houses look like."
+  "Primed pine or cedar, back-primed before it goes up, is the closest match to the boards these houses were built with and suits a front where the detail is seen. Fiber cement lap gives a comparable shadow line, does not rot or burn and keeps paint longer, though it is heavier and must be cut under dust control. Vinyl clapboard has the least upkeep and a thinner butt edge, so it sits more comfortably on a side or rear wall than beside a restored Greek Revival frieze."
  ],
- "permitHeading": "Historic districts and permits",
- "permit": "Milford has no local historic district on record. Hopedale Village and Prospect Heights are National Register districts, and a National Register listing by itself does not restrict what a private owner does with private money. Re-siding still calls for a building permit, which we file.",
- "nearbyHeading": "Clapboard-profile work nearby",
+ "permitHeading": "Register districts and the permit",
+ "permit": "The state inventory lists no local historic district in Milford, so the certificate process of M.G.L. c. 40C does not apply. Prospect Heights and the Hopedale Village district, both recorded for Milford, are National Register districts, and a Register listing by itself does not limit what a private owner does with private money. A building permit is still required to re-clad, and we file it as the contractor. On houses older than 1978, removing painted boards and trim is covered by the EPA renovation rule; ask how dust and chips will be contained.",
+ "nearbyHeading": "Clapboard profile in our photographed work",
  "nearby": {
   "projectId": "woburn-ma-siding-windows",
-  "text": "Our photographed clapboard-profile job is in Woburn, 30 miles northeast of Milford: a ranch re-sided in vinyl with custom PVC trim. It shows vinyl clapboard and trim, not period wood."
+  "text": "There is no Milford clapboard job in our photographs yet. The nearest record that lists a clapboard profile is a Woburn ranch, 30 miles northeast, where vinyl siding, replacement windows and a bay window went in alongside PVC trim curved on site to follow a Palladian arch. It shows trim work and vinyl, not a nineteenth-century wood wall."
  },
  "faqs": [
   {
-   "q": "Can new clapboard match old on one wall?",
-   "a": "Yes, if the exposure and profile are matched. Mismatched exposure is what shows."
+   "q": "Our Greek Revival still has its original boards. Should they come off?",
+   "a": "Only where they are split or will not hold paint. Sound boards can be repaired and repainted, with new ones woven in at the same reveal."
   },
   {
-   "q": "Should I keep my wood clapboard?",
-   "a": "If it is sound and takes paint, yes. Repair and repaint it."
+   "q": "What happens at the frieze and corner boards?",
+   "a": "They are uncovered, checked and rebuilt in matching profile if soft, before any siding goes back on."
   },
   {
-   "q": "Does trim get replaced with the siding?",
-   "a": "Sound trim stays and gets repaired. Rotted trim is replaced in PVC or wood."
+   "q": "Is vinyl clapboard acceptable in Prospect Heights?",
+   "a": "The district is a National Register listing, so no commission certificate applies. On the street face, wood or fiber cement keeps the detail closer to the original."
   }
  ],
- "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; our project records."
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; EPA RRP rule, 40 CFR 745; our project records."
 }

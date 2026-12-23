@@ -1,0 +1,40 @@
+{
+ "service": "siding-repair",
+ "sections": [
+  {
+   "heading": "Reading the damage before touching it",
+   "paragraphs": [
+    "Each kind of damage tells a different story. A vinyl panel hanging loose after a gale has usually come unhooked from the course below, and the panel itself may be fine. A crack that radiates from one point means an impact, often on a cold day when vinyl is at its most brittle. A panel that has sagged or melted near a grill or under a neighbor's low-e window has been overheated. On wood, paint that blisters in one area while the rest of the wall holds paint well means moisture is coming from behind, and a soft board near a downspout or a deck ledger means water has been sitting there for years.",
+    "We press, probe and look along the wall before quoting. The visible spot is the start of the inspection, not the scope."
+   ]
+  },
+  {
+   "heading": "Tracing a leak back to where it gets in",
+   "paragraphs": [
+    "Water inside the house rarely enters where the stain appears. It runs along sheathing, framing and wrap, and it can travel sideways and down for a few feet before it shows. The search starts above and to the sides of the stain: the head of the nearest window, a roofline that meets the wall, a dryer vent or light fixture without a proper mounting block, a hose bib, a J-channel packed with debris, or a seam that freeze-thaw has slowly pulled apart.",
+    "Massachusetts weather adds its own sources. Wind-driven rain gets pushed up and behind laps on the exposed side of a house. Ice dams back meltwater under shingles and behind fascia, and the stain shows up on a wall well below the eave. Snow piled against the bottom courses through the winter keeps the base of the wall wet into April. A repair that replaces the stained material without finding which of these let the water in only moves the leak."
+   ]
+  },
+  {
+   "heading": "How the repair is done on each material",
+   "paragraphs": [
+    "On vinyl, a zip tool unlocks the course above, the damaged panel is cut free, and a new one is slid in, nailed in the center of its slots and locked back, without disturbing the rest of the wall. On fiber cement, the damaged board is cut out, the joint behind it is flashed, and the new piece is fastened and painted to match. Cedar shingles are split out, the hidden nails are cut with a shingle ripper, and new shingles are slipped into the course. Wood clapboard is replaced board by board, back-primed and painted.",
+    "When the sheathing behind is soft, that section is opened, the rotten wood is replaced, and the wrap and flashing are lapped back into the sound material around it so water keeps running outward."
+   ]
+  },
+  {
+   "heading": "Matching a wall that has aged",
+   "paragraphs": [
+    "Sun fades siding unevenly, so a brand-new panel next to a twenty-year-old one rarely looks identical. Where the repair sits on the front of the house, we take matching panels from a hidden elevation, such as behind a deck or on a wall facing the woods, use them for the visible patch, and put the new stock out of sight. Older vinyl profiles are sometimes discontinued altogether; in that case the closest current profile goes on a whole section that ends at a corner or a window, where the change reads as intentional."
+   ]
+  },
+  {
+   "heading": "Storm claims, records and the point where repair stops making sense",
+   "paragraphs": [
+    "After a storm, we photograph the damage before anything is removed, during the opening and after the close-up, so you have a clear record for your own files or for an insurance adjuster. Keep those photos with the written price.",
+    "Repair is the right call while the surrounding wall is sound. When probing finds rot running well beyond the damaged spot, when many panels are cracking from age, or when a profile can no longer be matched on several walls, we say so plainly and explain why a replacement would be the better use of money. Before hiring anyone for a repair, ask what they think caused the damage and what they will check behind it; a vague answer usually means only the surface will be fixed."
+   ]
+  }
+ ],
+ "sources": "Craft notes in services.ts and _services.json; general vinyl, fiber cement and cedar repair practice"
+}

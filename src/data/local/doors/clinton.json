@@ -1,38 +1,39 @@
 {
  "service": "doors",
  "city": "clinton",
- "meta": "Entry, patio and storm doors in Clinton, MA: sill pan, long hinge screws and full casing, 27 road miles from our Charlton shop. HIC #204634.",
- "answer": "Maia Construction replaces entry doors, sliding patio doors and storm doors in Clinton by fixing the opening first: a sill pan, a unit anchored to the framing and a threshold at the right height.",
- "housesHeading": "Doors in houses built from the 1960s and 1970s",
+ "meta": "Door replacement in Clinton, MA: entry, patio and storm doors for single, two-family and attached homes, opening squared and pan-flashed. HIC #204634.",
+ "answer": "A Clinton entry that sticks, drafts or lets water onto the floor usually points to the rough opening, so Maia Construction checks the sill, the framing and the threshold height before a unit is ordered. We install fiberglass and insulated steel entry doors, patio sliders, French doors and storm doors.",
+ "housesHeading": "Front doors, back doors and side-by-side entries",
  "houses": [
-  "The Census puts 7% of Clinton's homes in the 1960s and 11% in the 1970s. A house of those decades can carry a sliding patio door or an entry door whose frame has settled out of square. Most door problems are opening problems: an unflashed sill, a threshold at the wrong height, framing that moved.",
-  "A new unit goes on a sill pan, fixed through to the framing with long screws at the hinges. Fiberglass holds its shape and does not dent or rust. An insulated steel door suits a covered entry. Sliding and French patio doors and storm doors are all part of the work.",
-  "An opening is never left unsecured overnight, so a replacement is planned to be finished and locked the same day it is opened. Storm doors are measured against the finished casing, not the old one, and the threshold height is set before the door is hung so the sweep meets it evenly."
+  "Clinton's 6,977 homes include 602 in two-unit buildings and 773 attached single-family units, according to the Census structure counts. A building like that can have several exterior doors: a front entry, a rear door to a back stair, sometimes a separate door for the upstairs unit. Each is its own opening with its own sill, aged by whichever side of the house it faces.",
+  "A door that drags at the head or shows daylight at the latch is reporting on its frame. Settled framing pulls the jamb out of square, a threshold set too high or too low leaves a gap the sweep cannot close, and a sill that was never flashed lets water creep into the subfloor below it. A new slab in a crooked or wet opening only postpones the complaint, so those are corrected first.",
+  "Once the opening is true, a sill pan goes down first so water that gets past the threshold is turned back outside. The frame is screwed through into the studs, and the hinge side gets long screws that reach the framing, which keeps a heavy slab from sagging toward the latch. The gap around the frame is insulated, then casing is fitted inside and out.",
+  "The Census counts 55% of Clinton's homes as owner-occupied, which leaves a large share rented. When the caller is the landlord of a two-family, it helps to settle early who holds keys, which tenant uses which entry and when the unit can be reached, so a door can be swapped without locking anyone out."
  ],
- "materialHeading": "Fiberglass, steel or a storm door",
+ "materialHeading": "Choosing the slab and the storm door",
  "material": [
-  "Fiberglass is the usual choice for an exposed front entry. Insulated steel fits a covered entry. Our records name a ProVia storm door and a Pella sliding door, so those are the brands we can say we have installed."
+  "Fiberglass keeps its shape and will not dent or rust, so it is the usual pick for a front entry that takes weather head on. Insulated steel is a sound, plainer choice where a porch roof or a recessed entry keeps the rain off it. At the back of the house, a slider saves floor space while a hinged French pair gives the wider opening onto a deck or yard. A storm door is sized to the finished casing of the new entry, not to the old trim. The brands our records show us installing are a ProVia storm door and a Pella sliding door."
  ],
- "permitHeading": "Getting to Clinton and permit",
- "permit": "The shop is in Charlton, 24 miles southwest, and the 27-mile drive up Route 70 and I-290 and across Route 20 takes about 46 minutes without traffic. Whether a door swap in the same opening needs a building permit is a decision for Clinton's building department, and we file when one applies.",
- "nearbyHeading": "Doors in our files",
+ "permitHeading": "Paperwork before the old door comes out",
+ "permit": "Clinton's building office says whether swapping a door inside its existing opening calls for a permit, and we file whatever applies as the contractor. Massachusetts law requires a written contract for home improvement work over $1,000, with start and completion dates, a payment schedule and our HIC number, and it caps the deposit at one-third of the price or the cost of special-order materials when that is higher. Old casing and jambs on a house from before 1978 can carry lead paint; ask in writing how it will be contained when that trim is cut out.",
+ "nearbyHeading": "The door job we photographed",
  "nearby": {
   "projectId": "norfolk-ma-doors",
-  "text": "In Norfolk, 28 miles southeast, a sliding patio door was replaced in a single day and a fiberglass entry door with sidelights was set and cased. It shows door work, not a Clinton house."
+  "text": "Our pictures of door work come from Norfolk, 28 miles southeast of Clinton: a sliding patio door swapped out in one day and a fiberglass entry with sidelights, both set, insulated and cased. Those are Norfolk houses, so the photos show the method rather than a Clinton doorway."
  },
  "faqs": [
   {
-   "q": "Why does my door stick in summer?",
-   "a": "Often the framing has moved or the threshold sits too high; the fix is at the opening."
+   "q": "Our two-family has a front and a back door. Can both be done together?",
+   "a": "Yes. Each opening is checked and measured on its own, and the work is sequenced so every entry is closed and locked again before the crew goes home."
   },
   {
-   "q": "Can a slider be replaced in one day?",
-   "a": "Our Norfolk job did that, though each house differs."
+   "q": "Why does the door rub at the top on the latch side?",
+   "a": "The hinge side has often sagged or the frame has moved out of square. Longer hinge screws into the stud and a squared jamb usually cure it; a new slab alone often does not."
   },
   {
-   "q": "Do you install storm doors?",
-   "a": "Yes."
+   "q": "Can a storm door go on a door you did not install?",
+   "a": "Yes. It is measured to the casing that is there, and the threshold height is checked so the bottom sweep seals."
   }
  ],
- "sources": "US Census ACS 2020-24 (B25034); our project records."
+ "sources": "US Census ACS 2020-24 (B25024, B25003); M.G.L. c. 142A; EPA 40 CFR 745; our project records."
 }

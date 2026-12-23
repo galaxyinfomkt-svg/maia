@@ -1,38 +1,38 @@
 {
  "service": "cedar-shingle-siding",
  "city": "hudson",
- "meta": "Cedar shingle siding in Hudson, MA: hand-coursed shingles for Queen Anne and Victorian walls, built to dry out in New England rain. HIC #204634.",
- "answer": "Maia Construction installs and repairs cedar shingle siding on Hudson houses, coursed by hand with two stainless nails per shingle and a gap behind so the backs can dry. We can weave single shingles into an existing wall.",
- "housesHeading": "Shingles on Victorian walls",
+ "meta": "Hudson, MA cedar shingle siding: new walls, repairs and cut-shingle gables matched on Queen Anne houses, set by hand with stainless nails.",
+ "answer": "Maia Construction installs new cedar shingle walls in Hudson and repairs existing ones, including the cut-shingle patterns found on the town's Queen Anne houses. Each shingle is set by hand, held with two stainless or hot-dipped galvanized nails and backed by a layer that lets it dry.",
+ "housesHeading": "Turn-of-the-century houses and patterned gables",
  "houses": [
-  "Shingles are part of the Queen Anne vocabulary, and the Massachusetts Historical Commission lists 48 Queen Anne properties in Hudson. Gables there often wear fish-scale or staggered cuts, and upper floors are frequently shingled over a clapboard base. Matching a pattern like that means cutting shingles to a shape, not buying them off a rack.",
-  "Water is the thing a shingle wall has to survive. Hudson averages 48 inches of precipitation a year, so the wall behind the shingles needs a way to drain and breathe. We use a rainscreen or a breathable underlayment so the backs of the shingles dry between storms, and we keep the first course clear of the ground.",
-  "Repair is common. Single shingles split at the nail line or curl, and they can be woven into a wall without stripping it. A fresh cedar shingle will look lighter than its weathered neighbors for a season or two, then settle toward the grey around it."
+  "Hudson's entry in the state historic inventory leans heavily on the decades around 1900: 167 recorded buildings date from the 1800s and 157 from 1900 through the 1940s. Queen Anne is the style listed most often, with 48 entries, followed by 33 Victorian Eclectic. Those are the houses where cedar served as ornament as well as weather cover.",
+  "Ornamental shingle work has its own discipline. A gable laid in fish-scale, diamond or sawtooth butts has to be matched shape for shape, and the exposure of each row kept equal so the pattern runs straight across the wall. Replacement pieces are trimmed to profile one at a time, then woven in among the originals so the design reads unbroken from the sidewalk.",
+  "Plain walls still carry most of the shingle area on these houses. Decay there gathers where water lingers: under an overflowing gutter, beside a downspout, along the lowest course near the soil. We trace the water before replacing anything, because a new shingle under the same drip will fail the same way."
  ],
- "materialHeading": "Red or white cedar, natural or pre-finished",
+ "materialHeading": "How the cedar goes on",
  "material": [
-  "Red or white cedar both work. Natural shingles weather from honey toward silver-grey, while pre-finished ones hold a chosen color longer. Joints are offset at least an inch and a half from the course below, and we fasten with two stainless or hot-dipped nails per shingle. Plain steel nails rust and leave black streaks down the wall."
+  "We hang red or white cedar. Red goes up with a honey cast and turns silver-grey under sun and rain; white begins paler. A bare wall weathers on its own schedule, and a pre-finished shingle holds a chosen color until it needs another coat. Butt joints in each row land an inch and a half or more away from the joints in the row under them. Two nails go into every shingle, always stainless or hot-dipped, since bright steel corrodes and leaves dark runs on the face. Behind the cedar sits a rainscreen or a breathable wrap, and the first row stops short of grade."
  ],
- "permitHeading": "Permit and district review",
- "permit": "Re-shingling a wall usually needs a building permit, and the town's building department decides. Inside Hudson's Felton, Silas Historic District, a visible change in siding material can need a certificate from the commission, so confirm the district map before ordering.",
- "nearbyHeading": "Cedar we have photographed",
+ "permitHeading": "Permits and the Silas Felton district",
+ "permit": "Re-shingling a whole wall calls for a building permit in Hudson, while a few replacement shingles can be ordinary repair; the town decides which applies, and Maia files the application under HIC #204634. Houses inside the Silas Felton Historic District face one more step: under Chapter 40C, an exterior change visible from a public way can need a certificate from the district commission before work starts. Check the district map for your lot before material is ordered.",
+ "nearbyHeading": "The cedar job in our photo record",
  "nearby": {
   "projectId": "reading-ma-cedar",
-  "text": "Our cedar photographs are 25 miles east in Reading, hand-coursed western red cedar shingles on a gambrel-roofed addition with white trim and corner boards. It is not a Hudson job, but it shows the coursing and trim details we would use."
+  "text": "Reading, 25 miles east, is where our cedar photographs come from: an addition under a gambrel roof, covered in western red cedar coursed by hand and trimmed out with new white corner boards. It is plain coursing, so it does not show the patterned gable work a Queen Anne house in Hudson can need."
  },
  "faqs": [
   {
-   "q": "Will new shingles match old ones?",
-   "a": "Not at first. New cedar is lighter than weathered cedar, and it takes a season or two to blend."
+   "q": "Can you match the fish-scale shingles in my gable?",
+   "a": "Yes. Replacement shingles are cut to the same shape and exposure and woven in with the originals."
   },
   {
-   "q": "Can you replace a few shingles?",
-   "a": "Yes. Individual shingles can be cut out and woven into the existing course."
+   "q": "Why do new shingles look so much lighter?",
+   "a": "Fresh cedar has not weathered yet. It moves toward the color of the old wall as sun and rain work on it."
   },
   {
-   "q": "Do shingles need a barrier behind them?",
-   "a": "They need a way to dry. A rainscreen gap or breathable underlayment gives the backs of the shingles that chance."
+   "q": "My house is near the Felton district. Do I need approval?",
+   "a": "Only a property inside the district goes to the commission. If yours is inside, the certificate comes before the work."
   }
  ],
- "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS (1991-2020 normals); M.G.L. c. 40C; our project records (reading-ma-cedar)."
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; our project records (reading-ma-cedar)."
 }

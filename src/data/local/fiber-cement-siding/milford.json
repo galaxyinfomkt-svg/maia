@@ -1,39 +1,39 @@
 {
  "service": "fiber-cement-siding",
  "city": "milford",
- "meta": "Fiber-cement siding in Milford, MA: HardiePlank boards on flat walls and multifamily buildings, gapped, flashed and sealed. Free written estimate.",
- "answer": "Maia Construction installs fiber-cement siding, including James Hardie HardiePlank, on Milford homes. The board looks like painted wood, does not rot and does not burn, and it goes up with the clearances and flashing its maker requires.",
- "housesHeading": "A heavier board for Milford's mix of buildings",
+ "meta": "Fiber-cement siding in Milford, MA on two-family, three-family and larger buildings: HardiePlank lap hung flat, flashed at every joint and kept off grade.",
+ "answer": "Maia Construction installs James Hardie HardiePlank fiber-cement siding on Milford houses and multi-unit buildings. The board looks like painted wood, does not rot or burn and is not food for insects, and it goes up with the joint flashing, clearances and sealed edges the maker requires. The written estimate is free.",
+ "housesHeading": "Tall, plain walls on Milford's multi-unit buildings",
  "houses": [
-  "Milford is not only single-family. The Census puts 56% of the town's homes in single-family buildings and 26% in buildings of two to four units, with another 1,628 homes in buildings of five or more. Multifamily walls are large and plain, which suits a board that is flat, stable and slow to burn.",
-  "Fiber cement is heavier than vinyl and shows every dip in the wall in low sun, so we check the wall for plane before hanging a board. Cut edges are sealed, joints are gapped and flashed behind every butt joint, and the board stays clear of roofs, decks and grade.",
-  "Cutting it makes dust, so cuts are made with dust control. The board is also blind-nailed where the profile allows, which keeps nail heads off the face of the wall and leaves a cleaner line when the paint goes on.",
-  "Fiber cement is a good fit when a wall has to look like wood and take paint, but it asks for a straighter wall than vinyl does. If the studs or sheathing are wavy, we correct that first."
+  "A large part of Milford lives in buildings with more than one household. The Census counts 1,161 homes in two-unit buildings, 1,379 in buildings of three or four units and 1,628 in buildings of five or more, and 26% of all homes sit in the two-to-four group. Those buildings tend to present tall, unbroken walls, and a tall wall is where the strengths and the demands of fiber cement both show.",
+  "The board is rigid and heavy. It will not bend into a bowed stud bay the way a vinyl panel does, and in raking morning or evening light every hollow in the sheathing reads through the paint. Before the first course, the wall is checked for plane, and low spots are shimmed or the sheathing is repaired.",
+  "Joints decide how long the wall lasts. Inland, the threat is water held at a butt joint through repeated freezing and thawing, so a flashing piece goes behind every joint. Boards stop short of porch roofs, decks and grade by the clearances James Hardie publishes, measured rather than eyeballed, because a cut edge resting in water wicks it. Each site-cut edge is sealed before the board is hung, since unsealed edges are where paint lets go first.",
+  "Fastening follows the profile. Lap boards are blind-nailed where the profile allows, which keeps heads off the face; elsewhere the fastener pattern the manufacturer specifies is used, because a nail placed too close to an end or corner cracks the board. Cutting is done with dust control to keep silica out of the air near open windows and neighbors."
  ],
- "materialHeading": "Primed or factory finished",
+ "materialHeading": "ColorPlus or primed board",
  "material": [
-  "Boards come primed for paint or with a factory finish such as ColorPlus. Factory color is applied under controlled conditions, while field painting gives a free choice. The manufacturer's warranty depends on installing to spec, so we follow the installation sheet. The Census puts the town's median home value at $476,700, and a board that does not rot is a longer-lived way to protect that."
+  "HardiePlank comes factory-finished in ColorPlus or primed for paint on site. Factory color saves a painting stage on a tall wall; primed board leaves the color open and lets the owner match a neighboring unit. James Hardie also makes panel and shingle profiles, which can dress a gable or a dormer. The manufacturer's warranty depends on installing to its spec, which is why the clearances and joint flashing above are not optional steps."
  ],
- "permitHeading": "Permit and fire rules",
- "permit": "A new siding wall needs a building permit, which we file. On two- to four-family buildings, ask the building department whether any fire-separation rule applies at your property line before choosing a material.",
- "nearbyHeading": "Fiber cement we photographed",
+ "permitHeading": "Permit, energy code and lot lines",
+ "permit": "Milford follows the state's base energy code, not the stretch code, according to the Mass. DOER adoption list. Opening a wall for new siding can still raise insulation or air-sealing questions, so ask the building department what applies before the old cladding comes off. A re-side needs a building permit, which we file as the contractor. On a two- or three-family close to a property line, ask the building department whether a fire-separation requirement affects that wall.",
+ "nearbyHeading": "HardiePlank we photographed",
  "nearby": {
   "projectId": "marlborough-ma-siding",
-  "text": "We photographed HardiePlank on a new carriage house in Marlborough, 14 miles north of Milford. It is a small flat building, not a multifamily house."
+  "text": "Our photographed fiber-cement job is a new carriage house in Marlborough, 14 miles north of Milford, clad in HardiePlank. It is a small new building, so it shows the board, the finish and the trim detail, not a re-side of a multi-unit wall."
  },
  "faqs": [
   {
-   "q": "Is fiber cement more work to install?",
-   "a": "Yes. It is heavier and needs dust control, so installation takes more care than vinyl."
+   "q": "Can you side one unit of a two-family and leave the other?",
+   "a": "Physically, yes, but the owners need to agree on where the new wall stops and how the two finishes meet at that line."
   },
   {
-   "q": "Does it need painting?",
-   "a": "Primed board does. Factory-finished board comes colored."
+   "q": "Why does the wall need straightening first?",
+   "a": "A stiff board shows every hollow in low sun, and shimming is far easier before the siding than after."
   },
   {
-   "q": "Can it touch the ground?",
-   "a": "No. It is kept clear of roofs, decks and grade."
+   "q": "Does fiber cement need painting?",
+   "a": "Primed board is painted once it is up. ColorPlus board arrives finished."
   }
  ],
- "sources": "US Census ACS 2020-24 (B25024, B25077); James Hardie installation requirements; our project records."
+ "sources": "US Census ACS 2020-24 (B25024); Mass. DOER adoption list, 2026-11-03; James Hardie installation requirements; our project records."
 }

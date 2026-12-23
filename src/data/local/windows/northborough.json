@@ -1,29 +1,42 @@
 {
  "service": "windows",
  "city": "northborough",
- "meta": "Replacement windows in Northborough, MA: insert or full-frame, oil-heated houses, 2026 Mass Save terms. HIC #204634. Written estimate.",
- "answer": "Maia Construction replaces windows in Northborough one opening at a time, measured at three points, with a sill pan and low-expansion foam at each. We choose insert or full-frame depending on the sill and frame. The estimate is written and costs nothing.",
- "housesHeading": "Oil-heated houses feel a bad window",
+ "meta": "Window replacement in Northborough, MA: fogged 1970s-1990s glass, insert or full-frame, condo rules, oil heat and Mass Save terms. Free written estimate.",
+ "answer": "Maia Construction replaces windows in Northborough, where a large share of houses date from the 1970s through the 1990s and their first insulated glass is wearing out. Every opening is sized separately, set on a sill pan and foamed, and the estimate is written and free.",
+ "housesHeading": "Three decades of first-generation insulated glass",
  "houses": [
-  "In Northborough, 41% of occupied homes heat with oil, against 35% with gas, 14% with electricity and 7% with bottled gas. An oil-heated house pays for every degree it loses, and a leaky window is among the places it loses it. On a cold night the first sign is a cold sill, frost on the inside glass or a draught you can feel against your hand.",
-  "The town's age spreads that across several generations of windows. The 1990s account for 13% of homes, and a double-pane unit from that decade can fog when its seal fails. Older wood sash from before 1960 may have rotted at the bottom rail, with weights and cords inside the frame leaving a draught path once the cords go.",
-  "We measure each opening at three points, because houses settle and no two openings match. One opening is closed before the next is opened, so the house stays weathertight each night."
+  "Much of Northborough was built in the late twentieth century. The Census puts 14% of its homes in the 1970s, 18% in the 1980s and 13% in the 1990s, so 45% went up across those three decades. A house from those years can still carry the sash it was built with, and double-pane glass of that age reaches the point where the edge seal lets go: a gray film or droplets appear between the panes and cannot be wiped off from either side.",
+  "A failed seal does not always mean a failed frame. When the sill is firm and the frame is square, an insert fits inside the old frame and the interior casing, stool and paint stay put. Where water has run behind a sill for years, the wood goes soft, and the sound fix is to remove the frame, repair the rough opening and set a full-frame unit. That call is made at each opening rather than once for the whole house.",
+  "The 27% of homes built before 1960 bring a different problem. Their windows may be wood double-hungs with weights and cords, and once a cord breaks the sash will not stay up and the empty pocket leaks air. Those pockets are filled with insulation when the frame is opened.",
+  "Of the town's 6,108 homes, 489 are attached units and 584 sit in buildings of five or more. In a condominium, the association's documents may set the window style, color or grille pattern, and some associations handle replacements themselves, so read them before choosing a unit."
  ],
- "materialHeading": "Insert or full-frame",
+ "materialHeading": "Glass for a town that heats with oil",
  "material": [
-  "An insert replacement keeps the existing frame and interior trim, and suits openings where the frame is sound and the sill is solid. A full-frame replacement removes everything to the studs, and is right when the sill is soft or the frame is out of square. Either way, there is a sill pan under the unit, low-expansion foam around it, and the old weight pockets are insulated once the cords are gone. Glass coating is chosen for each elevation, and bedroom egress is checked. We have installed Marvin and Pella windows."
+  "Oil heats more Northborough homes than any other fuel: 2,459 of 5,929 occupied homes burn it, ahead of 2,095 on gas, 807 on electricity and 444 on bottled gas. In a house on oil or propane, warmth lost at the glass shows up as more deliveries. Coatings are matched to each elevation, so a sun-facing wall and a shaded one can get different glass. Frame material and brand follow from the opening; photos of our work include Marvin and Pella units. Low-expansion foam fills the gap around each frame, because ordinary foam can bow a jamb and make the sash bind."
  ],
- "permitHeading": "Permit and incentives",
- "permit": "Window replacement generally needs a building permit from the town's building department, and we file it as the contractor. National Grid, which serves the town's electricity, is a Mass Save sponsor. Mass Save lists $75 per window in 2026, only when single-pane windows are replaced with ENERGY STAR Most Efficient models and counted in a Home Energy Assessment first. Check masssave.com for current terms. The federal credit ended after December 31, 2025, so windows installed in 2026 do not qualify.",
- "nearbyHeading": "Window work you can look at",
+ "permitHeading": "Utilities, rebates and the permit",
+ "permit": "Northborough's electricity comes from National Grid and its gas from Eversource, and both companies sponsor Mass Save. For 2026 the program lists $75 per window, and only where single-pane windows, already counted in a Home Energy Assessment, are replaced with ENERGY STAR Most Efficient models; masssave.com has the current terms. The federal home improvement credit stopped with work completed by December 31, 2025. A window replacement normally needs a building permit from the town, which Maia applies for, and a job over $1,000 gets a written contract with our HIC #204634, start and completion dates and a payment schedule.",
+ "nearbyHeading": "Photographed window work",
  "nearby": {
   "projectId": "woburn-ma-siding-windows",
-  "text": "We have not yet photographed a Northborough window job. The nearest with windows in its scope is 27 miles northeast in Woburn: replacement windows and a bay window on a ranch, done with new siding and custom PVC trim."
+  "text": "We have no Northborough window job in our photo file yet. The nearest one with windows is a Woburn ranch, 27 miles northeast, where replacement windows and a bay went in during a full exterior job with new siding."
  },
  "faqs": [
-  {"q": "How do I know if my windows have failed?", "a": "Fog or film between the panes means the seal has failed. Frost inside on a cold night means the glass is losing heat fast."},
-  {"q": "Will you replace one window?", "a": "Yes. We measure it alone and match the frame style to the others."},
-  {"q": "Can I get a rebate in 2026?", "a": "Possibly through Mass Save, with conditions. Confirm the terms on masssave.com before you order."}
+  {
+   "q": "There is fog between my panes. Can the glass be resealed?",
+   "a": "Not reliably. Once the seal fails, the sealed unit or the window is replaced; whether an insert will do depends on the frame and sill."
+  },
+  {
+   "q": "Our condo association handles exteriors. Can we replace our own windows?",
+   "a": "Often, within the association's rules on style and color. Get its approval in writing before ordering."
+  },
+  {
+   "q": "Do all my windows have to be replaced at once?",
+   "a": "No. Openings are measured and priced one by one, so you can start with the failed units and match the rest later."
+  }
  ],
- "sources": "US Census ACS 2020-24 (B25040, B25034); masssave.com (2026); irs.gov (updated 2026-04-28); MassGIS utility layers; our project records."
+ "derived": {
+  "45": "14+18+13"
+ },
+ "sources": "US Census ACS 2020-24 (B25024, B25034, B25040); MassGIS utility layers; masssave.com (2026); irs.gov (updated 2026-04-28); M.G.L. c. 142A; our project records."
 }

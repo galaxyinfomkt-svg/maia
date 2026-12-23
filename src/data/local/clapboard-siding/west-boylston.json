@@ -1,38 +1,38 @@
 {
- "meta": "Clapboard siding in West Boylston, MA: wood, fiber cement or vinyl lap for Greek Revival and Federal houses, with corner boards and casings repaired first.",
- "answer": "Clapboard is a profile, not a material, and Maia Construction installs it in primed wood, fiber cement or vinyl in West Boylston. On older houses we repair the trim first, match the exposure on partial walls and meet the window heads evenly.",
- "housesHeading": "Clapboard on a town with old roots",
+ "service": "clapboard-siding",
+ "city": "west-boylston",
+ "meta": "Clapboard siding in West Boylston, MA for Greek Revival, Italianate and Queen Anne houses: reveal matched, trim rebuilt, in wood, fiber cement or vinyl.",
+ "answer": "Maia Construction installs clapboard in West Boylston in three materials: back-primed pine or cedar, fiber cement lap, and vinyl in a clapboard profile. On a nineteenth-century house the job starts at the trim and the reveal, because those two things decide whether new boards look like they belong.",
+ "housesHeading": "Six styles in one inventory",
  "houses": [
-  "The Massachusetts Historical Commission inventory lists 216 West Boylston buildings, the oldest dated 1730. The most recorded style is Greek Revival, with 44 entries, followed by Federal with 14, and both were built to wear lapped boards. Many of those walls now wear vinyl or aluminium over their original clapboard.",
-  "When a wall is repaired rather than replaced, exposure decides how it looks. Boards are laid so the reveal matches the existing wall, and the courses are laid out to meet the window heads evenly instead of ending in a thin sliver. A mismatch of half an inch in reveal reads from the street.",
-  "On these houses the boards are rarely the first thing to go. The trim is: corner boards, casings and the water table are repaired before any siding goes up, not wrapped in aluminium. Old aluminium wrap hides rot, and new boards over rotted trim fail early."
+  "The state historic inventory counts 216 buildings in West Boylston, with a wide spread of styles. Greek Revival leads with 44, but Victorian Eclectic (19), Colonial Revival (16), Federal (14), Queen Anne (9) and Italianate (8) all appear. Each one carries clapboard differently. A Greek Revival front pairs the boards with a broad, flat corner board and a deep frieze; an Italianate eave rests on brackets above them; a Queen Anne wall often switches from lap boards to shingles at the gable line. Reading the style comes before choosing a board.",
+  "Exposure, the visible height of each course, is the first measurement taken. On a partial wall the new boards copy the reveal that is already there. On a full wall the courses are spaced so a whole board lands just under each window head and just above each sill, instead of a thin strip. An error of a fraction of an inch per course adds up over a two-story wall and shows at every opening.",
+  "Forty-one of the inventoried buildings are dated before 1800, and the oldest to 1730, so some of these walls have been patched, re-sided and covered more than once. Aluminum or vinyl added in the last century often went straight over the original boards, with the casings wrapped in bent metal. That wrap keeps water against the wood it was meant to protect. On these houses the corner boards, casings and water table are opened, repaired or remade before a single course is nailed."
  ],
- "materialHeading": "Wood, fiber cement or vinyl lap",
+ "materialHeading": "Choosing the board for the wall",
  "material": [
-  "Primed wood in pine or cedar is the closest match to an original wall, and boards are back-primed so they hold paint. Fiber cement lap gives the painted-wood look without the rot, and vinyl clapboard is the lowest-maintenance route. Each has its own page for the details. The choice here is about how closely a wall must match the house next to it and how much repainting you want to do."
+  "Pine or cedar, back-primed, gives the crispest shadow line and can be repaired one board at a time, at the cost of a paint cycle. Fiber cement lap holds paint longer and will not rot, but it is heavy and wants flashing behind each butt joint. Vinyl in a clapboard profile asks the least of the owner and reads thinner at its bottom edge. On an ornate Queen Anne or Italianate front, the board is the quieter decision; the brackets, caps and frieze carry the style, so they stay wood or are copied in PVC."
  ],
- "permitHeading": "Permit and old houses",
- "permit": "Re-siding with clapboard needs a building permit, and the town's building department decides the details. West Boylston has no local historic district. Two National Register districts are named in the state inventory, but a listing by itself does not limit what an owner does with private money. Houses built before 1978 call for a written answer on lead-safe handling.",
- "nearbyHeading": "Clapboard work we photographed",
+ "permitHeading": "Historic listing and the permit",
+ "permit": "West Boylston has two districts on the National Register, Bigelow Tavern and Oakdale Village, and no local historic district in the state records. A National Register listing is recognition; it does not place a private owner's re-siding under review. A full re-side is still building-permit work under 780 CMR, and as the contractor we file the application. Old paint on clapboard and trim on a house older than 1978 falls under the EPA's RRP rule once it is scraped or cut, so the lead-handling plan belongs in the written contract.",
+ "nearbyHeading": "The closest photographed lap siding",
  "nearby": {
   "projectId": "woburn-ma-siding-windows",
-  "text": "Our photographed job that includes clapboard is a full exterior in Woburn, 33 miles east, where vinyl siding, windows and custom trim were done together. It does not show wood clapboard on a Greek Revival, so treat it as an example of the finished wall only."
+  "text": "The only job in our photo records with clapboard-style lap siding is a ranch in Woburn, 33 miles east, done in vinyl with replacement windows and curved PVC trim cut on site around a Palladian arch. It shows lap boards meeting custom trim. It does not show wood clapboard on a period house like those in Oakdale."
  },
  "faqs": [
   {
-   "q": "Can clapboard be repaired in sections?",
-   "a": "Yes. Individual boards can be spliced in, matched to the exposure of the wall."
+   "q": "There is aluminum over my clapboard. Is the wood underneath worth saving?",
+   "a": "Sometimes. Once the aluminum is off, sound boards can be scraped, primed and kept, and rotted ones replaced at the same reveal. Where most of a wall is gone, new boards are the better spend."
   },
   {
-   "q": "Is fiber cement a good clapboard substitute?",
-   "a": "It reproduces the lap profile and does not rot, but it is heavier and needs different fastening."
+   "q": "Should a Queen Anne gable stay shingled?",
+   "a": "If the original had shingles above the lap boards, yes. That change of texture is part of the style, and the transition gets a band board or a drip cap."
   },
   {
-   "q": "Should old aluminium wrap come off?",
-   "a": "Often yes. It can hide rot in the trim behind it."
+   "q": "Can vinyl clapboard go on an Italianate house?",
+   "a": "It can, and it is the lowest-upkeep route. Keep the brackets, frieze and window caps in wood or PVC copies, since covering them flattens the house."
   }
  ],
- "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service National Register FAQ; EPA RRP rule; our project records.",
- "service": "clapboard-siding",
- "city": "west-boylston"
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service National Register FAQ; 780 CMR; EPA RRP rule (40 CFR 745); M.G.L. c. 142A; our project records."
 }

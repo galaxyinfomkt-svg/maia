@@ -1,38 +1,39 @@
 {
  "service": "fiber-cement-siding",
  "city": "bellingham",
- "meta": "Fiber-cement siding in Bellingham, MA: HardiePlank on a town where 4,946 of 6,691 homes are detached. Free written estimate, HIC #204634.",
- "answer": "Fiber-cement board gives a Bellingham house the look of painted wood without rot or fire risk, but it is heavy and shows every dip in a wall. Of the town's 6,691 homes, 4,946 are detached, so many have four open walls for low sun to rake across.",
- "housesHeading": "Open walls and low sun",
+ "meta": "Fiber-cement siding in Bellingham, MA: HardiePlank on owner-occupied detached homes, walls trued before the first course. HIC #204634.",
+ "answer": "Fiber-cement lap board gives a Bellingham house the face of painted wood with a board that will not rot or burn, at the cost of more weight and less tolerance for an uneven wall. Maia Construction installs HardiePlank, the board on our Marlborough carriage house, to the maker's instructions.",
+ "housesHeading": "Four full walls behind the board",
  "houses": [
-  "The Census counts 4,946 detached houses among Bellingham's 6,691 homes, plus 557 attached ones. A detached house has four exposed walls, and each is a long plane in the evening sun. Fiber cement shows every dip in low light, so we check the wall for flatness before a single board goes up and straighten it where it falls short.",
-  "State code gives the town a design wind speed of 121 mph. The board is heavier than vinyl and is fixed to the framing at the maker's spacing, blind-nailed where the profile allows. On an exposed gable end, that fastening is what holds the wall.",
-  "Clearances matter as much as fastening. Board stays clear of roofs, decks and the ground, each butt joint is gapped and flashed behind, and every cut edge is sealed."
+  "The Census counts 79% of Bellingham's homes as owner-occupied and 74% as single-family; 4,946 of the 6,691 are detached. A household that owns a freestanding house is buying cladding for four full walls it will live behind for a long time, which makes the board's service life and its paint schedule part of the decision from the start.",
+  "Fiber cement is unforgiving of a wall that is not flat. Morning or evening light skims the face of a long side wall and turns every bowed stud or proud sheathing seam into a ripple running through the courses. Before the first board is fastened we pull a string and run a straightedge along each elevation, plane down what sticks out and shim what dips.",
+  "The board is heavy next to vinyl and is nailed into the framing on the spacing James Hardie prints, hidden under the next course where the profile allows. It needs room at its lower edge: a gap above roofing where a wall rises from a lower roof, above a deck surface, and above the soil, so the board never sits in standing water or against wet shingles. Where two boards meet end to end, the joint is left open by the specified gap with a flashing strip behind it, and every cut end is sealed before it goes up.",
+  "Cutting the board makes fine dust, so the saws run with dust control and are set up away from open windows and the neighbors' side of the lot."
  ],
- "materialHeading": "Factory-finished or primed board",
+ "materialHeading": "ColorPlus or primed for paint",
  "material": [
-  "We install James Hardie's HardiePlank, the board on our Marlborough carriage house. ColorPlus comes factory-finished, while primed board is painted once it is hung. The maker's warranty depends on installing to its instructions, which is one more reason to hold the clearances. Cutting throws dust, so it is done with dust control."
+  "HardiePlank comes two ways. ColorPlus board arrives with its finish applied at the factory, so the wall is done when the last course is nailed and the trim is caulked. Primed board leaves the color open and is painted after it is hung, which puts a repaint cycle on the owner down the road. Either way the maker's warranty depends on installing to its instructions, which is why the clearances and the joint flashing are held on every wall."
  ],
- "permitHeading": "Permit",
- "permit": "Expect a building permit for a fiber-cement re-side. The town's building department decides what it needs, and we file the application as your contractor. A house built before 1978 brings in the federal lead-safe rules whenever painted surfaces are disturbed, so ask in writing how that will be handled.",
- "nearbyHeading": "Fiber cement you can look at",
+ "permitHeading": "Permit for a re-side in Bellingham",
+ "permit": "Re-cladding a house in fiber cement is work that calls for a building permit, which Bellingham's building department issues and we apply for as the contractor under HIC #204634. Stripping painted siding or trim from a home that predates 1978 brings the federal EPA lead rule into play, so get a written answer on how paint dust and debris will be contained.",
+ "nearbyHeading": "HardiePlank on a carriage house",
  "nearby": {
   "projectId": "marlborough-ma-siding",
-  "text": "Nothing in Bellingham has been photographed yet. The nearest fiber-cement job is 18 miles north, in Marlborough: HardiePlank on a new carriage house."
+  "text": "No Bellingham fiber-cement wall is in our photo files yet. The closest is in Marlborough, 18 miles north: HardiePlank on a newly built carriage house. It shows the board, the courses and the trim details, on new framing rather than an older re-sided wall."
  },
  "faqs": [
   {
-   "q": "Is fiber cement better than vinyl?",
-   "a": "They are different products. Fiber cement is painted, heavy and rot-proof; vinyl is light and needs no paint."
+   "q": "Will a dip in my wall show through the new board?",
+   "a": "It can, most of all in low raking light. That is why each elevation is checked with a straightedge and corrected before boards go on."
   },
   {
-   "q": "Does it need painting?",
-   "a": "Primed board does. ColorPlus board arrives with a factory finish."
+   "q": "How close can the board come to my deck?",
+   "a": "It is held off the deck surface, the roof and the ground by the clearance James Hardie specifies, so its bottom edge stays dry."
   },
   {
-   "q": "Can it go on a wavy wall?",
-   "a": "Poorly. We flatten the wall first or suggest another product."
+   "q": "Should I choose primed or ColorPlus?",
+   "a": "ColorPlus if you want the finish done at the factory; primed if you want a custom color and are ready to repaint over the years."
   }
  ],
- "sources": "US Census ACS 2020-24 (B25024); 780 CMR Table 301.2(2); projects record (Marlborough)."
+ "sources": "US Census ACS 2020-24 (B25003, B25024); EPA 40 CFR 745; our project records (Marlborough)."
 }

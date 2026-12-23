@@ -1,38 +1,39 @@
 {
- "meta": "Entry and patio doors in Berlin, MA: sill pans, framing checks, fiberglass or steel, sliders and storm doors. HIC #204634.",
- "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Berlin. Most door problems are opening problems, so we check the sill, the framing and the threshold before we hang anything. An opening is never left unsecured overnight.",
- "housesHeading": "Doors in a town of detached homes and a few shared entries",
+ "service": "doors",
+ "city": "berlin",
+ "meta": "Entry, patio and storm doors in Berlin, MA: openings squared, sill pans under thresholds, fiberglass or insulated steel. Free written estimate.",
+ "answer": "Maia Construction replaces entry doors, sliding and French patio doors and storm doors in Berlin. Our work starts at the opening, with a sill pan under the threshold and the frame fastened through to the house framing, because a new slab in a crooked or wet opening fails like the old one.",
+ "housesHeading": "Two generations of Berlin doorways",
  "houses": [
-  "Of Berlin's 1,495 homes, 53% are single-family houses. Another 14% sit in two-to-four-family buildings, including 163 two-family and 25 three-or-four-family structures. A shared entry has a different problem from a private one: more traffic, a landing used by several households, and a door that takes more slamming.",
-  "A door on a house this age often fails at the opening, not the slab. An unflashed sill lets water into the framing, a settled wall racks the frame out of square, and the threshold ends up at the wrong height. Replacing the door alone does not cure any of that.",
-  "The town has 29 days a year that never rise above freezing. A threshold that heaves or a gap at the sill shows up first on those days, as a draft or as ice along the bottom."
+  "Census figures split Berlin's houses by age into two large groups: 43% were built before 1980, while the typical home dates from 1992. Each group brings its own door trouble. An older house has had decades for its sill to take water and its framing to settle, so the jamb leans and the door rubs at the head or gaps at the latch.",
+  "A house from the 1990s or 2000s is not immune. Its door may have gone in without a sill pan, so water that gets past the sweep runs into the subfloor, and the damage stays hidden until the threshold feels soft underfoot.",
+  "Winter tests a threshold here. Berlin averages 136 frost nights and 29 days that never climb above freezing, and a threshold set at the wrong height or over a damp sill can lift, leak cold air at the bottom corners, or let ice build along the weatherstrip.",
+  "When we replace a door, the opening is closed in the same visit. No Berlin house is left with a hole in the wall overnight."
  ],
- "materialHeading": "Fiberglass, steel and sliders",
+ "materialHeading": "Fiberglass, insulated steel, sliders and storm doors",
  "material": [
-  "A fiberglass slab keeps its shape and will not dent or rust, while an insulated steel one suits an entry under a roof. Under each threshold we lay a sill pan, then fasten the unit through to the framing with long screws at the hinges. Patio sliders, French doors and storm doors follow the same method."
+  "A fiberglass slab keeps its shape through humid summers and hard freezes and will not dent or rust, which suits an exposed front entry. Insulated steel is a sound pick where a porch roof shelters the door. For the back of the house we install sliding and French patio doors, and a storm door can go over an existing entry. Each unit sits on a sill pan, and long screws at the hinges reach past the jamb into the framing so the door hangs true."
  ],
- "permitHeading": "Permits for doors",
- "permit": "Swapping a door into the same opening is often simple, though the building department makes the call on whether a permit applies. Making an opening bigger or smaller needs one. Any permit is filed by us.",
- "nearbyHeading": "Doors we have installed",
+ "permitHeading": "Permit questions for a Berlin door",
+ "permit": "A door going back into an opening of the same size is often handled as ordinary repair, but Berlin's building official decides whether a permit applies. Widening an opening, or turning a window into a door, changes the framing and does need one, and Maia files it under HIC #204634. Any job over $1,000 also gets a written contract listing start and completion dates and the payment schedule, as Chapter 142A requires.",
+ "nearbyHeading": "Door work in Norfolk",
  "nearby": {
   "projectId": "norfolk-ma-doors",
-  "text": "In Norfolk, 24 miles southeast of Berlin, we replaced a sliding patio door and installed a fiberglass entry door with sidelights. Each unit was set, insulated and finished with full casing."
+  "text": "Our door photographs come from Norfolk, 24 miles southeast: a sliding patio door replaced and a fiberglass entry door with sidelights installed, both insulated and trimmed with full casing. Those are the same unit types and the same method we bring to a Berlin opening."
  },
  "faqs": [
   {
-   "q": "Why does my door stick in summer and leak in winter?",
-   "a": "The frame has often settled out of square. We check the opening, and the slab."
+   "q": "Why is the floor soft in front of my back door?",
+   "a": "Water has probably been getting under the threshold. The sill and subfloor are repaired and a sill pan goes in before the new door."
   },
   {
-   "q": "Fiberglass or steel?",
-   "a": "Fiberglass holds its shape. Insulated steel suits a covered entry."
+   "q": "Should my front door be fiberglass or steel?",
+   "a": "Fiberglass for an entry that takes weather; insulated steel works well under a porch roof."
   },
   {
-   "q": "Can you swap a slider for French doors?",
-   "a": "Yes, within the opening, subject to framing and permit."
+   "q": "Will the doorway be left open overnight?",
+   "a": "No. The new unit is set and the opening closed before we leave."
   }
  ],
- "sources": "US Census ACS 2020-24 (B25024); NOAA RCC-ACIS climate normals 1991-2020; our project records.",
- "service": "doors",
- "city": "berlin"
+ "sources": "US Census ACS 2020-2024 (B25034, B25035); NOAA RCC-ACIS, PRISM 1991-2020 averages; M.G.L. c. 142A; our project records (norfolk-ma-doors)."
 }

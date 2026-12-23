@@ -1,0 +1,41 @@
+{
+  "service": "windows",
+  "sections": [
+    {
+      "heading": "Frame materials, sash styles and the glass package",
+      "paragraphs": [
+        "Three frame families make up almost every replacement unit. Vinyl frames are welded at the corners, need no paint and expand noticeably in summer sun, so they are sized with a little more room in the opening. Fiberglass moves at nearly the same rate as the glass it holds, which keeps the seals under less stress and allows slimmer frames. Wood-clad units have a wood interior with aluminium or vinyl cladding outside. Our own job photos include Marvin and Pella windows.",
+        "The glass matters as much as the frame. A low-emissivity coating reflects heat back toward its source, argon or krypton between the panes slows conduction, and a warm-edge spacer keeps the perimeter of the glass from running cold. Coatings come in versions that admit more or less solar heat, which is why a south wall and a north wall should not always get the same spec. Triple-pane earns its weight on the coldest, most exposed elevations."
+      ]
+    },
+    {
+      "heading": "Inside an insert and a full-frame installation",
+      "paragraphs": [
+        "For an insert, the interior stops and the old sashes come out, the parting bead is pulled, and the sash cords are cut so the iron weights can be lifted from their pockets. Those empty pockets get insulation before anything else. The sill is probed with an awl; if the point sinks in, the plan changes to full-frame. The new unit is set into the old frame on shims at the load points, fastened as its maker specifies, and the gap is filled with low-expansion foam. High-expansion foam bows jambs and makes sashes bind.",
+        "A full-frame job removes the exterior casing and the old frame down to the rough opening. A sloped sill pan goes in first, the unit is set and fastened, and flashing tape is applied in shingle order: sill, then the sides, then the head, so each layer overlaps the one below it. A head flashing over the top casing sends water out past the trim. Inside, the gap is air-sealed and the interior casing goes back on or is replaced."
+      ]
+    },
+    {
+      "heading": "Older New England openings and the rules around them",
+      "paragraphs": [
+        "A double-hung opening on a house from the eighteen hundreds is rarely square, plumb or the same size as the one beside it, which is why each opening is measured at three points across and three points up. Painted sashes and stops on a house built before 1978 fall under the EPA lead-safe rules; ask in writing how dust will be contained. In a local historic district, a change visible from the street can need a certificate from the district commission. Bedroom windows are checked for egress, since a smaller insert can leave an opening too small to escape through.",
+        "On a newer house the common problem is units from the 1990s whose seals have failed, leaving fog between the panes that no cleaning removes. The frame is often sound enough for an insert."
+      ]
+    },
+    {
+      "heading": "Winter performance and incentives",
+      "paragraphs": [
+        "Cold glass is where interior moisture condenses, so a better glass package usually means less water on the sill in January. Heavy condensation on new windows usually points to high indoor humidity rather than a defect. Wind-driven rain tests the flashing far more than the glass, and snow banked against a low sill holds meltwater exactly where a poor pan would leak.",
+        "The federal Energy Efficient Home Improvement Credit covered improvements made through December 31, 2025, so windows installed in 2026 do not qualify. Mass Save lists 75 dollars per window in 2026 only where single-pane windows, first counted in a Home Energy Assessment, are replaced with models carrying the federal efficiency program's Most Efficient designation. Its sponsors are National Grid and Eversource, and towns on a municipal light plant are not covered on the electric side. Check masssave.com for current terms."
+      ]
+    },
+    {
+      "heading": "Questions for the estimate and installation faults",
+      "paragraphs": [
+        "Compare quotes on the frame material, the exact glass spec per elevation, insert or full-frame for each opening, whether exterior trim is rebuilt or capped in coil stock, and who files the permit.",
+        "Faults show up within a season. Drafts at the sash meeting rail point to a unit racked out of square by uneven shims. Water staining under the interior stool means no sill pan. Sashes that stick after the first cold snap often mean overfilled foam."
+      ]
+    }
+  ],
+  "sources": "Maia service notes (src/lib/services.ts), irs.gov Energy Efficient Home Improvement Credit page, masssave.com, EPA RRP rule 40 CFR 745, M.G.L. c. 40C"
+}

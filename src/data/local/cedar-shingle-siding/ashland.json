@@ -1,38 +1,38 @@
 {
  "service": "cedar-shingle-siding",
  "city": "ashland",
- "meta": "Cedar shingle siding in Ashland, MA: hand-coursed walls, stainless fastening, rainscreen backing and weathering inland. Free written estimate.",
- "answer": "We lay cedar shingles by hand on Ashland homes, with stainless or hot-dipped nails, offset joints and a breathable backing so the shingles can dry. Ashland is inland and low, so water, not salt air, is the long-term concern.",
- "housesHeading": "Inland cedar",
+ "meta": "Ashland, MA cedar shingle walls: red or white cedar set by hand, galvanized or stainless fasteners, a drying gap behind. Free written estimate.",
+ "answer": "In Ashland we build new cedar shingle walls and mend worn ones, setting every shingle by hand and fixing it with a pair of stainless or hot-dipped galvanized nails. A town 26 miles inland and 181 feet up wears cedar out through rain held behind the wall, so the backing gets as much attention as the face.",
+ "housesHeading": "Bungalows, Victorian Eclectic houses and the 1980s stock",
  "houses": [
-  "Ashland sits 26 miles from the coast and 181 feet above sea level, an inland setting. Cedar shingles in that setting do not take the salt that grays and strips a seaside wall; they weather from honey to silver-grey over a few seasons, and the real threat is trapped moisture. A shingle wall that cannot dry from behind rots from the back.",
-  "So the build matters more than the species. Each shingle gets two stainless or hot-dipped nails, because plain steel rusts and stains the wood. Joints are offset at least an inch and a half from the course below. The first course is held clear of grade, and behind everything goes a rainscreen or breathable underlayment that gives the backs a path to dry.",
-  "New cedar is lighter than weathered cedar for a season or two. On a partial repair we weave single shingles into an existing wall rather than re-do it, and tell you plainly that the new ones will sit pale for a while before they blend."
+  "The state's historic inventory for Ashland records 21 Victorian Eclectic buildings and 8 Bungalows. Both styles leaned on wood shingle: the Victorian house for texture in its gables and upper stories, the Bungalow often for whole walls under deep eaves. On a house of either kind, the cedar you see today can be a later replacement of the original layer, and its pattern deserves a close read before anything is pried loose.",
+  "Newer houses carry a different story. One in five Ashland homes went up in the 1980s, according to the Census, and a cedar wall from those years has absorbed decades of New England weather. Shingles of that age can cup, split along the grain or thin out at the butt on the sunniest elevation while the shaded sides stay sound. A complete strip is then only one of the options; a worn side can be renewed and the rest left in place.",
+  "Salt plays almost no part in the wear this far from the ocean. Trapped dampness does. A shingle soaked from the front dries out fast when air can reach its back, and stays wet far longer when it is pressed flat against felt or sheathing. Behind new work we hang a rainscreen mat or a breathable wrap, and we hold the lowest course up off the soil and the mulch bed."
  ],
- "materialHeading": "Red or white cedar, natural or pre-finished",
+ "materialHeading": "Choosing species and finish for an Ashland wall",
  "material": [
-  "Red cedar and white cedar both go on as shingles. Either can be left natural, to weather as it will, or bought pre-finished to hold a colour. A natural wall is the lowest-effort option; a finished one needs recoating on a schedule. We lay out which of the two suits the wall at the estimate."
+  "Red cedar opens at a warm honey color and drifts toward silver over a few years of sun; white cedar begins paler and greys to a softer tone. Either one can be hung bare and handed over to the weather, or ordered pre-finished so a chosen color lasts, with the trade-off that a finished wall comes due for recoating. Each course is snapped to a chalk line, and every vertical joint lands an inch and a half or more to the side of the joint beneath it so water never finds a straight path to the sheathing. Plain steel nails stay off the job: they corrode and bleed dark streaks down the face."
  ],
- "permitHeading": "Permit and paperwork",
- "permit": "Whether a shingle wall needs a permit is Ashland's building department's call, and a new wall generally does while a small like-for-like patch can be exempt. We file when one is required, with HIC #204634 on the paperwork. Shingle work on a house built before 1978 may disturb painted surfaces, so ask us in writing how lead-safe rules are handled.",
- "nearbyHeading": "Cedar we have photographed",
+ "permitHeading": "Ashland permit and the paper trail",
+ "permit": "Stripping and re-covering a wall in cedar is work the town will expect a permit for, while swapping a handful of broken shingles can count as ordinary repair; Ashland's building office makes that ruling. When a permit applies, Maia files it, and our registration, HIC #204634, goes on the application and on the written contract. Old painted trim or shingles can contain lead, so if your house predates 1978, get the handling method spelled out in writing before work begins.",
+ "nearbyHeading": "Photographs of our cedar coursing",
  "nearby": {
   "projectId": "reading-ma-cedar",
-  "text": "The nearest cedar job with photographs is in Reading, 26 miles northeast: hand-coursed western red cedar on a gambrel-roofed addition with new white trim and corner boards. It shows coursing and trim, not Ashland conditions."
+  "text": "Our photographed shingle job is a Reading addition with a gambrel roof, 26 miles northeast of Ashland, clad in western red cedar laid by hand and finished with new trim and corner boards in white. The pictures show coursing and corner detail; they say nothing about an Ashland wall."
  },
  "faqs": [
   {
-   "q": "Will cedar rot in a wet New England year?",
-   "a": "Not if it can dry from behind. The rainscreen gap and the clear first course do that work."
+   "q": "My 1980s cedar is worn on one side only. Does the whole house need new shingles?",
+   "a": "Often not. Worn shingles on the weather side can be cut out and replacements slipped into the existing courses, leaving the sound walls alone."
   },
   {
-   "q": "Can you patch a few shingles?",
-   "a": "Yes, by weaving single shingles into the wall. They will look lighter than the weathered ones at first."
+   "q": "How long until patched shingles blend in?",
+   "a": "Fresh cedar reads lighter than weathered cedar for the first couple of seasons, then moves toward the same grey."
   },
   {
-   "q": "Why stainless nails?",
-   "a": "Plain steel rusts and leaves black streaks on the wood."
+   "q": "Is a gap behind cedar really needed on an inland house?",
+   "a": "Yes. Inland walls still take plenty of rain, and a shingle that cannot dry from the back decays from the back."
   }
  ],
- "sources": "MassGIS and USGS elevation data for the town centre; our project records."
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-2024 (B25034); MassGIS and USGS elevation data; EPA RRP rule, 40 CFR 745; our project records (reading-ma-cedar)."
 }

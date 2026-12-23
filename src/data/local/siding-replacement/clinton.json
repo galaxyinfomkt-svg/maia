@@ -1,38 +1,39 @@
 {
  "service": "siding-replacement",
  "city": "clinton",
- "meta": "Siding replacement in Clinton, MA: full tear-off to the sheathing on houses mostly built before 1980. Lead, asbestos, written scope. HIC #204634.",
- "answer": "Replacing the siding on a Clinton house means every layer comes off down to the sheathing, the wall behind it is repaired, and only then does new siding go on. Maia Construction prices hidden damage at an agreed rate before the first panel is pulled.",
- "housesHeading": "Clinton houses are old enough for the tear-off to matter",
+ "meta": "Siding replacement in Clinton, MA: older walls stripped layer by layer to the sheathing, hidden rot priced in the scope first. HIC #204634.",
+ "answer": "A siding replacement on a Clinton house strips the walls to bare sheathing, repairs what that exposes, and rebuilds the weather barrier before any new cladding goes up. Maia Construction writes the rate for hidden carpentry into the scope, so rot found under the old layers is priced before anyone sees it.",
+ "housesHeading": "What a 1956 house tends to be wearing",
  "houses": [
-  "Census figures put 72% of Clinton's homes before 1980 and 54% before 1960, with a typical year built of 1956. Houses of that age are on their second or third generation of cladding, and at that point replacement is a decision about the wall, not a change of color.",
-  "The tear-off settles the estimate. Old siding is often nailed over earlier siding, sometimes two layers deep, and each layer hides what the wall has been doing. With everything off down to the sheathing, soft sills and band joists get repaired, and any extra carpentry is charged at the rate written into the contract beforehand, so a surprise arrives with its price already agreed.",
-  "Two regulated materials come with houses from this period. Federal EPA lead-safe rules apply whenever painted surfaces are disturbed on a home built before 1978, so ask any contractor in writing how that will be handled. Asbestos-cement shingles also turn up beneath later siding on houses from the 1950s, which were 12% of Clinton's stock, and their removal and disposal are regulated by MassDEP."
+  "The Census gives Clinton a typical year built of 1956. Behind that middle figure, 37% of homes predate 1940, another 5% went up in the 1940s and 12% in the 1950s, which puts 54% of the town's housing ahead of 1960. A wall that old has rarely kept its first cladding. It can carry original wood clapboard or shingle, a mid-century layer fastened over it, and a newer vinyl or aluminum skin on top of both.",
+  "Stripping it is how the real condition of the wall shows up. Each layer is pried off and hauled away until the sheathing is bare, and only then can anyone see the soft spots: a sill gone punky under a window, a band joist darkened where a downspout dumped water, nail holes that let moisture wick in for decades. Those repairs are photographed and charged at the rate already set in the written scope.",
+  "Some layers need care before a pry bar touches them. Asbestos-cement shingles turn up under later siding on mid-century houses, and MassDEP regulates how they are removed and disposed of, so their presence is settled before the tear-off is scheduled. Painted wood further down can hold lead, and the federal EPA rule covers disturbing paint on homes from before 1978. Ask in writing how both will be handled.",
+  "Replacement rather than patching makes sense when the outer layer has reached the end of its life: vinyl that cracks when it is tapped on a cold morning, dented or chalking aluminum, asbestos-cement, or wood that sheds each new coat of paint. Nailing one more skin over the stack is rarely the right call. It hides the rot, adds weight, and pushes the face of the wall further out past every window and door casing."
  ],
- "materialHeading": "Choosing the new material after the wall is open",
+ "materialHeading": "Picking the new skin once the wall is bare",
  "material": [
-  "Covering over old siding is rarely a good idea, because it buries rot and adds weight and thickness at every window and door. Once the sheathing is bare, the choice of what goes back up is a separate step: vinyl, fiber cement, cedar shingle or a clapboard profile all go onto the same prepared wall with new drainable wrap and flashing."
+  "With the sheathing exposed and repaired, a drainable housewrap goes on with taped seams and every window and door opening is flashed. From there the cladding decision is open again: vinyl, fiber-cement board, cedar shingle, or a clapboard profile in wood, fiber cement or vinyl can all go onto the same prepared wall. On an older house the trim lines and the depth around the windows often steer that choice as much as the color does."
  ],
- "permitHeading": "Permit and written contract",
- "permit": "A full re-siding in Clinton needs a building permit from the town's building department, filed by the contractor. State law also requires a written contract for any home improvement over $1,000, showing start and completion dates, a payment schedule and the HIC number. The deposit is capped at one-third of the price, or the cost of special-order materials if that is higher.",
- "nearbyHeading": "A tear-off job on file",
+ "permitHeading": "Permit, contract and district records",
+ "permit": "Re-siding a whole house in Clinton calls for a building permit, and the contractor is the one who should pull it; ours goes in under HIC #204634. State law also wants the job on a written contract that lists start and completion dates, the payment schedule and the registration number, with the deposit held to one-third of the price, or the cost of special-order material if that is more. The state's historic records show no local historic district in Clinton. Its seven National Register districts, such as the Bigelow Carpet Mill and Lancaster Mills, do not by themselves restrict what a private owner does to a house.",
+ "nearbyHeading": "A strip and re-clad in our photo files",
  "nearby": {
   "projectId": "worcester-ma-siding",
-  "text": "In Worcester, 12 miles southwest of Clinton's centre, worn cedar shingles on a Dutch Colonial came off and blue-grey vinyl went on, with a rebuilt front porch. It shows a tear-off and re-clad; it is not a Clinton address."
+  "text": "The tear-off nearest Clinton in our photo files is in Worcester, 12 miles to the southwest: tired cedar shingles came off a Dutch Colonial, blue-grey vinyl went on, and the front porch was rebuilt. It is a Worcester house, and it shows the sequence of strip, repair and re-clad."
  },
  "faqs": [
   {
-   "q": "Can new siding go over what is already on the house?",
-   "a": "It is rarely recommended. Rot, moisture and old fasteners stay hidden under the new layer, and the added depth complicates every window and door."
+   "q": "How many layers could be on my walls?",
+   "a": "There is no way to tell from the outside. One siding nailed over another is frequent on houses this old, sometimes two deep, and the count is only certain once the first course comes off."
   },
   {
-   "q": "What if the tear-off shows rotted sheathing?",
-   "a": "It is repaired and priced at the rate agreed in the contract before work starts, with photographs of what was found."
+   "q": "Who decides whether a damaged board gets replaced?",
+   "a": "You see photographs of what the tear-off exposes, and the repair is billed at the rate written into the scope before work began."
   },
   {
-   "q": "My house was built before 1978. Does that change anything?",
-   "a": "Yes. Ask in writing how lead-safe practice will be handled, since the federal rule covers painted surfaces disturbed on homes of that age."
+   "q": "Can you leave the old siding and go over it?",
+   "a": "We rarely advise it. The old layer keeps whatever moisture and rot it hides, and the extra thickness throws off every casing and sill."
   }
  ],
- "sources": "US Census ACS 2020-24 (B25034, B25035); EPA 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A."
+ "sources": "US Census ACS 2020-24 (B25034, B25035); EPA 40 CFR 745; 310 CMR 7.15; M.G.L. c. 142A; MACRIS via MassGIS; NPS National Register FAQ."
 }

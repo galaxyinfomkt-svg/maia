@@ -1,38 +1,38 @@
 {
  "service": "exterior-trim",
  "city": "princeton",
- "meta": "Exterior trim in Princeton, MA: fascia, soffit, corner boards and casings rebuilt in PVC or wood where snow and 50 inches of rain test them.",
- "answer": "Maia Construction rebuilds exterior trim on Princeton homes: fascia, soffit, corner boards and casings, in cellular PVC where water sits and wood where the house calls for it. We open the trim before we price it, because rot hides under paint. The estimate is written and free.",
- "housesHeading": "Snow, rain and the roof edge",
+ "meta": "Exterior trim in Princeton, MA: fascia, soffit, cornice and dormer trim on Second Empire and older houses, rebuilt in wood or cellular PVC.",
+ "answer": "Maia Construction repairs and rebuilds exterior trim in Princeton: fascia and soffit at the eaves, rakes, corner boards, casings and sills, porch parts and the cornices of older houses. We probe the wood before pricing, then use cellular PVC in the wet spots and wood where a period profile has to survive.",
+ "housesHeading": "Long freezes and busy rooflines",
  "houses": [
-  "Trim fails where water collects, and Princeton collects a lot of it. The climate record shows 50 inches of precipitation a year, and the state building code sets a ground snow load of 50 psf for the town. Snow sits on the roof, melts from the warm side and refreezes at the cold eave. That is how an ice dam forms, and it pushes water behind the fascia and up into the soffit.",
-  "The signs show from the ground: paint peeling in a line under the gutter, a soffit panel that sags or stains, a fascia board that has gone soft where a gutter bracket enters it. At corners, the bottom of a corner board stands in splash and snow and is often the first piece to rot. A window sill that holds water, or is not pitched away from the wall, rots the casing below it.",
-  "The same snow figure is why we ask about the roof edge. A flat-roof snow load of 35 psf applies to some porch and dormer roofs, and their trim carries the drip of that melt. We check the gutters, soffit vents and roofline together, so we fix the cause and not only the board."
+  "NOAA's 1991-2020 averages give Princeton 45 days a year when the temperature never climbs above freezing, a high count for this part of Worcester County. In a stretch like that, roof snow does not clear between storms. Heat leaking from the attic melts its underside, the water creeps down to the overhang, which sits outside the warm part of the house, and it freezes there into a ridge. The next melt pools behind that ridge and works under the shingles, into the fascia board and along the soffit, where it can sit unseen until spring.",
+  "The town's older buildings give that water more places to go. The state inventory records 11 Second Empire buildings and 8 Victorian Eclectic ones, styles built with mansard slopes, dormers, bracketed cornices and boxed eaves. Every dormer cheek, cornice return and bracket base is a joint where water can stand. Those pieces are rarely sold ready-made, so a rotted section is copied: a profile is taken from a sound length and new stock is cut to match, in wood or, where the shape allows, in PVC.",
+  "Lower on the wall, the failures are plainer. A sill laid flat instead of pitched holds meltwater against the casing, the foot of a corner board wicks from a snowbank, and porch skirting and post bases sit in splash. A screwdriver tells more than paint does. Where the blade sinks, the piece is opened to see how far the softness runs before the scope is written."
  ],
- "materialHeading": "PVC where it is wet, wood where it belongs",
+ "materialHeading": "Which pieces get PVC",
  "material": [
-  "Cellular PVC takes the wet spots: fascia behind a gutter, corner-board bottoms, sills, anything near the ground. Wood stays on a house that needs the old profile, and custom shapes are matched or cut on site. Soffit venting is matched to the attic so the roof can dry from below."
+  "Cellular PVC cannot rot, so it goes where water lingers: fascia behind a gutter, sills, the bottom of corner boards, skirting and anything a drift can reach. It moves more with temperature than wood, so long runs are joined and fastened to allow for that. Primed wood, sealed on every face and end, stays where an old moulding or cornice profile is part of the house. At the soffit, intake vents are sized against the attic's exhaust, so outside air washes the underside of the roof deck and the eave stays closer to outdoor temperature."
  ],
- "permitHeading": "Permit and historic review",
- "permit": "Like-for-like trim repair is generally ordinary repair, and the town's building department decides whether a permit applies. Princeton has no local historic districts, so no commission reviews the look of your trim, though five National Register districts exist in the town. A National Register listing by itself does not restrict what a private owner does with private money.",
- "nearbyHeading": "A custom trim piece we built",
+ "permitHeading": "When the town is involved",
+ "permit": "Replacing trim piece for piece is usually treated as ordinary repair; the building department makes the call when a porch, a roof edge or framing is part of the job, and we file when a permit applies. Princeton has no local historic district, so no commission reviews trim on a private house, even inside its five National Register districts. Sanding or cutting painted trim on a house older than 1978 falls under the EPA's RRP rule, and the written contract should name how chips and dust will be kept off the ground and out of the house.",
+ "nearbyHeading": "Custom trim we have photographed",
  "nearby": {
   "projectId": "woburn-ma-siding-windows",
-  "text": "In Woburn, 37 miles east of Princeton, a Palladian window needed a curved casing nobody sells. We templated the arch on site, cut it in PVC and fitted it before the siding went on around it. It shows our trim work, not a Princeton house."
+  "text": "The trim job in our photo records is a ranch in Woburn, 37 miles east, where a Palladian window needed a curved casing nobody stocks. The arch was templated on site and cut from PVC before the siding went up around it. It shows custom fabrication, not the repair of a mansard cornice."
  },
  "faqs": [
   {
-   "q": "What causes the stains under my soffit?",
-   "a": "Usually water from the roof edge, often an ice dam or a gutter that has backed up. We find where it enters before we replace the board."
+   "q": "Why does ice keep forming along my gutters?",
+   "a": "The eave is colder than the roof above the attic, so snow melted by escaping heat refreezes there. Trim repair fixes the damage; air sealing and venting the attic address the cause."
   },
   {
-   "q": "Is PVC trim worth it?",
-   "a": "Where water sits, yes: it does not rot. On a period profile that PVC cannot copy, wood is the better fit."
+   "q": "Can you copy the brackets under my cornice?",
+   "a": "Yes. A sound bracket serves as the pattern, and the copy is cut from wood or built up in PVC depending on its shape."
   },
   {
-   "q": "Do you replace gutters too?",
-   "a": "We re-hang the gutter on the new fascia. If the gutter itself is failing, we tell you before we start."
+   "q": "Should old trim be wrapped in aluminum?",
+   "a": "No. Wrap hides rot and holds water against the wood. Rotted parts are replaced first, then painted or made in PVC."
   }
  ],
- "sources": "NOAA RCC-ACIS, PRISM 1991-2020; 780 CMR 10th ed., Table 301.2(2); MassGIS historic layers; National Park Service, National Register FAQ; our project records."
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; EPA RRP rule (40 CFR 745); our project records."
 }

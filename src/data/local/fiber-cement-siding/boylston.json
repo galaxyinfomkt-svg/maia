@@ -1,38 +1,38 @@
 {
  "service": "fiber-cement-siding",
  "city": "boylston",
- "meta": "Fiber-cement siding in Boylston, MA: HardiePlank boards for detached houses, with correct clearances, flashing and sealed cut edges.",
- "answer": "Maia Construction installs James Hardie fiber-cement boards in Boylston, cut with dust control, gapped and flashed behind every joint, with cut edges sealed. The board resists rot and fire, and it is heavier than vinyl.",
- "housesHeading": "Detached houses with long, plain walls",
+ "meta": "Fiber cement siding in Boylston, MA: James Hardie boards on newer and older houses, clearances at grade and roof, and the Boylston Historic District.",
+ "answer": "Maia Construction hangs James Hardie fiber cement in Boylston, on newer houses and on older walls being re-clad. The board will not rot or burn and holds paint well, but it is heavy, unforgiving of a wavy wall and only as good as its clearances and joint flashing. Inside the Boylston Historic District, the commission comes first.",
+ "housesHeading": "New sheathing, older frames and one local district",
  "houses": [
-  "Of Boylston's 1,998 homes, 1,700 are detached, and 85% are single-family. Long walls on freestanding houses are where fiber cement earns its keep, because there is room for full-length boards and few interruptions. The same walls show every dip in low sun, so we check the sheathing for plane before the first board goes on.",
-  "Clearances matter more with this board than with most. It stays clear of roofs, decks and grade, so water that splashes up cannot sit against the bottom edge. Butt joints are gapped and flashed behind, and cut edges are sealed. Boards are blind-nailed where the profile allows.",
-  "Cutting fiber cement makes dust, so we cut with dust control and away from the house. The board is heavy, so the crew sets each one with two people on long runs."
+  "Boylston has a local historic district on the books, the Boylston Historic District, which brings Chapter 40C into play. That matters for fiber cement more than for most products, because the board is so often proposed as a stand-in for painted wood clapboard. Changing a street-facing wall from wood to a cement board inside the district can need a certificate from the district commission before any material is ordered, so that answer is the first thing we ask for.",
+  "Outside the district the stock runs newer. The Census puts 10% of homes in the 2010s and 4% in the 2020s, and on a house that young the wall is usually flat plywood or OSB, which suits a rigid plank. Homes from the 1980s (10%) and 1990s (11%) are a different read. Their sheathing has had decades to cup and their studs to crown, and a fiber cement plank bridges those dips and turns them into a shadow every morning and evening. A long straightedge along each elevation shows where shims or furring are needed before the first course.",
+  "The climate record shows about 47 inches of precipitation a year, and much of it ends up at the foot of the wall. Rain off the eave splashes back, snow piles at the foundation, and a cement board drinks water through any edge left touching. The bottom course is held up off soil and mulch, a gap is kept where a wall meets a roof or a deck ledger, and cut ends are sealed the day they are cut."
  ],
- "materialHeading": "Primed or factory-finished",
+ "materialHeading": "Plank, joint and finish",
  "material": [
-  "Boards come primed for painting on site or with a factory finish such as ColorPlus. A factory finish saves a coat of paint on your house. The manufacturer's warranty depends on the board being installed to its specification, which is one reason the clearances above are not optional. At a median home value of $578,600, the Census figure for Boylston, a siding choice is a long-term decision, and a finish that lasts is part of that."
+  "Each butt joint gets a flashing strip behind it, so water running down the face cannot reach the wrap. Planks are blind-nailed through the lap where the profile allows and face-nailed only where the manufacturer's instructions call for it. Cutting happens outdoors with dust collection, because the silica in the board is a lung hazard. The finish is either a primed board painted after it is hung or the factory ColorPlus coat, which arrives finished and needs only touch-up at cuts. James Hardie ties its product coverage to installation by its own instructions, which is why none of these details is a matter of taste."
  ],
- "permitHeading": "Permit and lead-safe rules",
- "permit": "Plan on a building permit for new siding; the town's building department decides what it needs, and we file it. On homes built before 1978, federal lead-safe rules apply wherever painted surfaces are disturbed, so ask in writing how it will be handled.",
- "nearbyHeading": "Fiber cement you can look at",
+ "permitHeading": "Permit, lead and the district",
+ "permit": "A full re-clad is building-permit work; we file the application as the contractor, and the inspector sets what each job needs. Where the house predates 1978, cutting through or scraping old paint brings in the EPA's RRP rule, and the contract should state how dust and debris are contained. Inside the Boylston Historic District, the commission's decision comes before the permit, not after it.",
+ "nearbyHeading": "Fiber cement in our photo records",
  "nearby": {
   "projectId": "marlborough-ma-siding",
-  "text": "We have not yet photographed a Boylston fiber-cement job. The nearest is in Marlborough, 8 miles southeast: HardiePlank on a new carriage house. It is new construction, so it shows the board, not a tear-off."
+  "text": "Our photographed fiber cement job is a carriage house in Marlborough, 8 miles southeast, clad in HardiePlank as new construction. It shows how planks, joints and trim finish out on fresh sheathing. It does not show a re-clad over an older Boylston frame."
  },
  "faqs": [
   {
-   "q": "Does fiber cement need painting?",
-   "a": "Primed boards do. Factory-finished boards come already coloured."
+   "q": "Will the historic commission accept fiber cement in place of wood?",
+   "a": "That is the commission's call, made house by house. Bring a board sample and the exact profile so the decision is made on the real product."
   },
   {
-   "q": "Is it heavier than vinyl?",
-   "a": "Yes, noticeably, which is why we check the wall for plane and fix each board firmly."
+   "q": "Can fiber cement go over my old siding?",
+   "a": "It should not. The plank needs a flat, solid base fastened into framing, and old siding underneath allows neither."
   },
   {
-   "q": "Can it touch the ground?",
-   "a": "No. We keep it clear of grade, roofs and decks."
+   "q": "Does it have to be painted right away?",
+   "a": "Primed planks should be painted soon after they are hung. Factory-finished planks arrive colored, and only the cut edges need touch-up."
   }
  ],
- "sources": "US Census ACS 2020-24 (B25024, B25077); our project records; EPA RRP rule (40 CFR 745)."
+ "sources": "M.G.L. c. 40C; Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); NOAA RCC-ACIS, PRISM 1991-2020; James Hardie installation instructions; EPA RRP rule (40 CFR 745); our project records."
 }

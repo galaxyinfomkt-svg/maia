@@ -8,8 +8,8 @@
   "sha": "5681315bdb"
  },
  "cedar-shingle-siding/ashland": {
-  "date": "2026-12-08",
-  "sha": "800c4664ee"
+  "date": "2026-12-23",
+  "sha": "f156cd0a67"
  },
  "cedar-shingle-siding/auburn": {
   "date": "2026-12-08",
@@ -32,8 +32,8 @@
   "sha": "41c155e7a9"
  },
  "cedar-shingle-siding/berlin": {
-  "date": "2026-12-08",
-  "sha": "d4e80cf2c6"
+  "date": "2026-12-23",
+  "sha": "0ac5fe3d32"
  },
  "cedar-shingle-siding/beverly": {
   "date": "2026-12-23",
@@ -160,8 +160,8 @@
   "sha": "e72c620986"
  },
  "cedar-shingle-siding/hudson": {
-  "date": "2026-12-08",
-  "sha": "afd8d035bc"
+  "date": "2026-12-23",
+  "sha": "c217655ea4"
  },
  "cedar-shingle-siding/lancaster": {
   "date": "2026-12-08",
@@ -452,8 +452,8 @@
   "sha": "d7db2de9c9"
  },
  "clapboard-siding/ayer": {
-  "date": "2026-12-08",
-  "sha": "f88d5b1cf2"
+  "date": "2026-12-23",
+  "sha": "7968788f8e"
  },
  "clapboard-siding/bedford": {
   "date": "2026-12-14",
@@ -588,8 +588,8 @@
   "sha": "14f7e9937a"
  },
  "clapboard-siding/hopedale": {
-  "date": "2026-12-08",
-  "sha": "01235166ab"
+  "date": "2026-12-23",
+  "sha": "32fabf5e2a"
  },
  "clapboard-siding/hopkinton": {
   "date": "2026-12-08",
@@ -664,8 +664,8 @@
   "sha": "1e65b0ce89"
  },
  "clapboard-siding/milford": {
-  "date": "2026-12-08",
-  "sha": "1fb7b4506c"
+  "date": "2026-12-23",
+  "sha": "ce583ebb5b"
  },
  "clapboard-siding/millbury": {
   "date": "2026-12-08",
@@ -836,8 +836,8 @@
   "sha": "59f859c959"
  },
  "clapboard-siding/west-boylston": {
-  "date": "2026-12-08",
-  "sha": "cc11cd8e1d"
+  "date": "2026-12-23",
+  "sha": "915f51f0ca"
  },
  "clapboard-siding/westborough": {
   "date": "2026-12-08",
@@ -904,8 +904,8 @@
   "sha": "d730d9527b"
  },
  "doors/berlin": {
-  "date": "2026-12-08",
-  "sha": "84b03fbcfb"
+  "date": "2026-12-23",
+  "sha": "6643b3d6bb"
  },
  "doors/beverly": {
   "date": "2026-12-23",
@@ -960,8 +960,8 @@
   "sha": "99560c91ec"
  },
  "doors/clinton": {
-  "date": "2026-12-08",
-  "sha": "b09e899a81"
+  "date": "2026-12-23",
+  "sha": "7e49ff4682"
  },
  "doors/concord": {
   "date": "2026-12-14",
@@ -1049,7 +1049,7 @@
  },
  "doors/lexington": {
   "date": "2026-12-23",
-  "sha": "c7e8c25068"
+  "sha": "4c6a2197e8"
  },
  "doors/lincoln": {
   "date": "2026-12-17",
@@ -1096,8 +1096,8 @@
   "sha": "096fd64cc1"
  },
  "doors/mendon": {
-  "date": "2026-12-08",
-  "sha": "d71f5cad47"
+  "date": "2026-12-23",
+  "sha": "4c6ee4449d"
  },
  "doors/milford": {
   "date": "2026-12-08",
@@ -1532,8 +1532,8 @@
   "sha": "d7f961dbfb"
  },
  "exterior-trim/mendon": {
-  "date": "2026-12-08",
-  "sha": "60e88823a9"
+  "date": "2026-12-23",
+  "sha": "d5b905e201"
  },
  "exterior-trim/milford": {
   "date": "2026-12-08",
@@ -1592,8 +1592,8 @@
   "sha": "be0b0fa1c5"
  },
  "exterior-trim/princeton": {
-  "date": "2026-12-08",
-  "sha": "81e7076171"
+  "date": "2026-12-23",
+  "sha": "fb53f75916"
  },
  "exterior-trim/quincy": {
   "date": "2026-12-23",
@@ -1768,16 +1768,16 @@
   "sha": "a930871909"
  },
  "fiber-cement-siding/bellingham": {
-  "date": "2026-12-08",
-  "sha": "a871e4b0ca"
+  "date": "2026-12-23",
+  "sha": "89738d26ae"
  },
  "fiber-cement-siding/belmont": {
   "date": "2026-12-23",
   "sha": "5c67807c8c"
  },
  "fiber-cement-siding/berlin": {
-  "date": "2026-12-08",
-  "sha": "846c76bba6"
+  "date": "2026-12-23",
+  "sha": "cbb06055d6"
  },
  "fiber-cement-siding/beverly": {
   "date": "2026-12-23",
@@ -1796,8 +1796,8 @@
   "sha": "73261458a5"
  },
  "fiber-cement-siding/boylston": {
-  "date": "2026-12-08",
-  "sha": "8cf9815065"
+  "date": "2026-12-23",
+  "sha": "5cda2976fe"
  },
  "fiber-cement-siding/braintree": {
   "date": "2026-12-23",
@@ -1972,8 +1972,8 @@
   "sha": "ff7d670544"
  },
  "fiber-cement-siding/milford": {
-  "date": "2026-12-08",
-  "sha": "5e5fca6361"
+  "date": "2026-12-23",
+  "sha": "032c4bd015"
  },
  "fiber-cement-siding/millbury": {
   "date": "2026-12-08",
@@ -2704,8 +2704,8 @@
   "sha": "5ca22a72b6"
  },
  "siding-replacement/clinton": {
-  "date": "2026-12-08",
-  "sha": "6d2a6c43c0"
+  "date": "2026-12-23",
+  "sha": "3c30d05c04"
  },
  "siding-replacement/concord": {
   "date": "2026-12-14",
@@ -2844,8 +2844,8 @@
   "sha": "d1ddc7f040"
  },
  "siding-replacement/milford": {
-  "date": "2026-12-08",
-  "sha": "4aa5d5fcd2"
+  "date": "2026-12-23",
+  "sha": "2ccd250b49"
  },
  "siding-replacement/millbury": {
   "date": "2026-12-08",
@@ -3512,8 +3512,8 @@
   "sha": "02da7b7322"
  },
  "windows/bellingham": {
-  "date": "2026-12-08",
-  "sha": "b043ba825b"
+  "date": "2026-12-23",
+  "sha": "703291272a"
  },
  "windows/belmont": {
   "date": "2026-12-23",
@@ -3604,8 +3604,8 @@
   "sha": "9f231f018a"
  },
  "windows/fitchburg": {
-  "date": "2026-12-08",
-  "sha": "4704a64489"
+  "date": "2026-12-23",
+  "sha": "6a253aea1d"
  },
  "windows/foxborough": {
   "date": "2026-12-17",
@@ -3748,8 +3748,8 @@
   "sha": "f64953a842"
  },
  "windows/northborough": {
-  "date": "2026-12-08",
-  "sha": "9384bb99f3"
+  "date": "2026-12-23",
+  "sha": "ca84d9c4cf"
  },
  "windows/northbridge": {
   "date": "2026-12-08",

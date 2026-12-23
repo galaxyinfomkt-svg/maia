@@ -1,38 +1,38 @@
 {
- "meta": "Fiber-cement siding in Berlin, MA: HardiePlank boards, clearances, joints and paint on flat walls, installed to spec. HIC #204634.",
- "answer": "Fiber-cement siding looks like painted wood, does not rot and does not burn. Maia Construction installs it in Berlin with dust control, proper clearances and flashing behind every butt joint. The boards are heavier than vinyl, and the installation has to follow the maker's spec.",
- "housesHeading": "Why owners choose fiber cement in Berlin",
+ "service": "fiber-cement-siding",
+ "city": "berlin",
+ "meta": "Fiber-cement siding in Berlin, MA: HardiePlank on detached and attached homes, walls checked flat, joints flashed, edges sealed. Free written estimate.",
+ "answer": "Maia Construction installs fiber-cement lap siding in Berlin, including James Hardie HardiePlank, the board on our photographed Marlborough job. It reads as painted wood, will not rot or burn, and weighs more than vinyl, so it goes up to the manufacturer's installation spec, joint by joint.",
+ "housesHeading": "Detached houses, attached units and long elevations",
  "houses": [
-  "The median home value in Berlin is $616,600, according to the Census, and 77% of homes are owner-occupied. Owners of houses at that value often want a painted-wood look that will not need repainting as often.",
-  "Fiber cement fits that goal. The board is stable, does not rot, and takes a factory finish or a primed coat. It also does not burn, a property the owner of a large house may weigh.",
-  "The board is also unforgiving. Low sun shows every dip in a wall, so we check the wall for plane before hanging a single board. Where it is out, we fix it first."
+  "Berlin's housing is more varied than its size suggests. Of 1,495 homes, the Census counts 787 detached houses, 300 attached single-family units of the townhouse and side-by-side kind, and 215 in buildings of five or more. Attached units share long, continuous elevations, and on those walls one owner's cladding sits right beside a neighbor's.",
+  "On a long unbroken wall, fiber cement is honest about the framing underneath. Raking morning or evening light picks out every hollow and hump, so before the first course we run a straightedge over the sheathing and shim or plane the high and low spots. A wall that skips that step can look wavy from the road even with every board fastened correctly.",
+  "Weight changes the job too. A fiber-cement plank is much heavier than a vinyl panel, so cutting happens with dust control, and each board is blind-nailed where its profile allows, the fastener hidden beneath the course above."
  ],
- "materialHeading": "Clearances, joints and finish",
+ "materialHeading": "ColorPlus or primed board, and the details that keep it dry",
  "material": [
-  "Boards stay clear of roofs, decks and grade. Each butt joint is gapped and flashed, cut edges are sealed, and boards are blind-nailed where the profile allows. The manufacturer's warranty depends on installing to spec, which is why we follow it exactly. Factory-finished boards come in a range of colors, or boards can be primed and painted on site."
+  "Factory-finished ColorPlus board arrives with its color baked on, which postpones the first repaint; primed board takes any exterior paint once it is hung, with an earlier painting cycle as the price of that freedom. Whichever you pick, the same details apply: a gap and a flashing strip behind every butt joint, sealed cut ends, and clear space between the bottom edge and any roof, deck or soil so the board never stands in water. The manufacturer ties its warranty to that spec, so we keep to it on every elevation."
  ],
- "permitHeading": "Permit and weight",
- "permit": "Re-cladding with fiber cement needs a building permit, and the town's building department decides the details. We file it as the contractor. On a house built before 1978, ask in writing how lead-safe practice will be handled.",
- "nearbyHeading": "HardiePlank nearby",
+ "permitHeading": "Permit, energy code and older paint",
+ "permit": "New fiber-cement cladding means a building permit in Berlin, and the town's building official sets what the application needs; Maia files it under HIC #204634. Berlin adopted the Massachusetts stretch energy code in 2012, and the official can tell you whether it touches your job if insulation goes in while the wall is open. Where the old siding is painted and the house predates 1978, request the lead-handling method in writing.",
+ "nearbyHeading": "HardiePlank on a carriage house",
  "nearby": {
   "projectId": "marlborough-ma-siding",
-  "text": "Marlborough is 5 miles southeast of Berlin. There we installed HardiePlank fiber-cement siding on a new carriage house. The photographs show the finished boards. They do not show a house with existing siding underneath."
+  "text": "Five miles southeast, in Marlborough, we sided a new carriage house in HardiePlank fiber cement. The photographs show finished boards, joints and trim on new framing; they do not show a tear-off or an older wall brought flat."
  },
  "faqs": [
   {
-   "q": "Does fiber cement need painting?",
-   "a": "Factory-finished boards are painted at the plant. Primed boards are painted after hanging. Either way, the finish needs touching up over time."
+   "q": "How do you keep a long wall from looking wavy?",
+   "a": "We check the wall for plane first and shim or plane the uneven spots before any board goes up."
   },
   {
-   "q": "Is it harder to install than vinyl?",
-   "a": "Yes. It is heavier, cut with dust control, and unforgiving on a wall that is not flat."
+   "q": "ColorPlus or primed?",
+   "a": "ColorPlus delays the first repaint. Primed board can be any color but is painted on site and repainted sooner."
   },
   {
-   "q": "Is the board fireproof?",
-   "a": "It does not burn. That is a property of the board, not a promise about the whole house."
+   "q": "Why leave a gap at the roofline and the deck?",
+   "a": "Fiber cement that touches a roof, deck or the ground draws water into its edge. The clearance keeps it dry."
   }
  ],
- "sources": "US Census ACS 2020-24 (B25077, B25003); our project records.",
- "service": "fiber-cement-siding",
- "city": "berlin"
+ "sources": "US Census ACS 2020-2024 (B25024); Mass. DOER energy code adoption list, 2026-11-03; EPA RRP rule, 40 CFR 745; our project records (marlborough-ma-siding)."
 }

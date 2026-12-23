@@ -1,0 +1,41 @@
+{
+ "service": "siding",
+ "sections": [
+  {
+   "heading": "Profiles, panel weight and how each one reads on a house",
+   "paragraphs": [
+    "Vinyl comes in more shapes than most people expect. Traditional lap reads like painted clapboard, Dutch lap adds a small shadow cove under each course, beaded lap carries a rounded bead along the bottom edge, and board and batten runs vertically for gables, dormers or a whole barn-style wall. Shake and scallop panels usually go in gable peaks.",
+    "Panel weight counts too. A thicker panel resists the slight waviness that sun and an uneven wall can bring out, and it takes a knock from a ladder or a snow shovel with less complaint. Insulated vinyl goes further: the foam backer, glued to the panel, keeps it straight over long runs and fills the hollow that a standard panel leaves against the wall. Colors deserve a real look too, because darker vinyl absorbs more heat and moves more than a pale one."
+   ]
+  },
+  {
+   "heading": "The accessories do the waterproofing work",
+   "paragraphs": [
+    "The panels themselves shed most rain, but vinyl was never meant to be a sealed skin. Water gets behind it in a driving storm, and the system is designed so that water runs down the wrap and out at the bottom. That only works when the accessories are set correctly: a starter strip snapped to a level line, corner posts that sit on top of flashing rather than against bare sheathing, undersill trim below each window so the cut top course locks in, and J-channel around openings with the top piece notched and folded over the side pieces so it drains outward.",
+    "Light fixtures, hose bibs, dryer vents and meter bases get mounting blocks made for vinyl. Cutting a ragged hole around a fixture leaves a gap that funnels rain straight to the sheathing, and it is one of the most common leak points on a vinyl wall."
+   ]
+  },
+  {
+   "heading": "Fastening for a wall that freezes and bakes",
+   "paragraphs": [
+    "Each nail goes in the center of its slot, straight, with roughly the thickness of a dime left between the head and the flange. Panels overlap at their factory notches, and those laps are staggered from course to course and turned away from the spot where people usually look at the house, so the seams fade from view.",
+    "Winter changes the handling. Cold vinyl is stiff and can crack under a saw or a careless nail, so it is cut slowly with a fine blade and a little extra room is left at the channels, since a panel hung on a frozen morning will grow when August arrives. In spring the bottom courses sit in wet snow and slush, which is why the first course gets the closest attention. Under the eaves, ice dams can push water behind the top course, and the trim there has to lap so that water still finds its way out."
+   ]
+  },
+  {
+   "heading": "Older houses and newer houses ask for different prep",
+   "paragraphs": [
+    "A house built a century ago rarely has a flat wall. Board sheathing has cupped, studs have settled, and a straight panel across that surface telegraphs every dip. We check each wall with a straightedge and shim or fur the low areas before hanging. Older windows often sit in deep casings, so the trim around them is built out rather than squeezed into a thin channel.",
+    "A newer house usually has sheet sheathing and flatter walls, so the prep is mostly about the wrap and the openings. The trade-off runs the other way: on a tight, well-insulated wall the foam backer adds stiffness and appearance more than comfort."
+   ]
+  },
+  {
+   "heading": "What to compare across estimates, and the faults that give a bad install away",
+   "paragraphs": [
+    "Ask each contractor to name the profile, the panel weight, insulated or standard, the accessory colors, the wrap and whether kick-out flashing is included at every roof and wall meeting. Ask how the laps will be oriented on the front of the house. If two estimates differ, those answers usually explain why.",
+    "Poor vinyl work shows itself within a season or two. Ripples on a sunny wall mean nails driven tight. Panels that pop out of the lock after a windstorm mean the hem was never fully engaged. Sealant smeared into a J-channel to hold a panel pins it and makes it buckle. A brown stain below a roofline, on the inside or the outside, points to a missing kick-out. Each of these is avoidable when the installer treats vinyl as a material that moves."
+   ]
+  }
+ ],
+ "sources": "Craft notes in services.ts and _services.json; general vinyl installation practice"
+}

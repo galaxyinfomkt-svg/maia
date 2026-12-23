@@ -1,0 +1,39 @@
+{
+  "service": "doors",
+  "sections": [
+    {
+      "heading": "Slabs, prehung units and patio doors",
+      "paragraphs": [
+        "An entry door is usually replaced as a prehung unit: the slab already hung in its own frame with the threshold and weatherstripping attached. That is what makes the opening matter so much, because a prehung unit is only as square as the framing it is fastened to. A fiberglass slab has a foam core inside a moulded skin that can be stained to read as wood or painted, and it keeps its shape through humid summers and dry heated winters. An insulated steel slab is a thin steel skin over foam on a wood or composite edge; it is strong and holds paint, but a dent stays.",
+        "Patio doors come in two forms. A slider has one fixed panel and one that rolls on a track at the sill, so it needs a sill that is level and supported along its full length. A French door swings on hinges, with an astragal where the two leaves meet. Our job photos include a Pella sliding door, and a ProVia storm door is named in one of our client write-ups. Sidelights and transoms are glazed panels built into the frame beside or above the slab."
+      ]
+    },
+    {
+      "heading": "Setting an entry door, start to finish",
+      "paragraphs": [
+        "Once the old unit is out, the subfloor and sill plate under the threshold are probed, since that is where hidden rot collects. Damaged wood is cut out and replaced, and the rough opening is checked with a level across the floor and by comparing the two diagonals. A sill pan goes down next, with a back dam at the interior edge and a slope toward the outside, so any water that gets past the threshold drains out instead of into the floor.",
+        "The unit is set in the pan, shimmed behind each hinge and behind the strike, and checked for plumb on the hinge side, because a door hung even slightly off plumb will swing open or shut by itself. Long screws go through the top hinge into the stud so the slab cannot sag. The gaps are filled with low-expansion foam, the exterior is flashed in shingle order with the head last, and the threshold, sweep and strike are adjusted until the door closes against its weatherstrip with even pressure. A multi-point lock helps here: it pulls the slab tight at the top, middle and bottom."
+      ]
+    },
+    {
+      "heading": "Older houses and their door openings",
+      "paragraphs": [
+        "Older New England entries often have openings that match no stock size, framing that has settled toward the center of the house, and an oak threshold resting on a sill plate that has been wet for decades. Painted casings on a house built before 1978 fall under the EPA lead-safe rules, so ask in writing how dust will be controlled. A front entry inside a local historic district can need the district commission's approval when the change shows from the street. On newer houses the failure is usually simpler: a builder-grade unit set with no pan, or hinge screws that only ever reached the jamb."
+      ]
+    },
+    {
+      "heading": "Winter at the threshold",
+      "paragraphs": [
+        "Snow drifts against an exposed entry and melts in the afternoon sun, then refreezes under the sweep overnight. Water that gets beneath an unflashed threshold freezes and lifts it a little more each winter. A concrete stoop or wood landing can also heave with frost and end up pressing against the sill, so the threshold height is set with clearance above the landing. Wind-driven rain gets in at sidelight joints and through a worn sweep first. A storm door shelters a weathered entry, though a glass storm door over a dark entry door in full sun can trap heat, so the entry door maker's guidance is worth checking."
+      ]
+    },
+    {
+      "heading": "Points to settle at the estimate, and signs of a bad install",
+      "paragraphs": [
+        "Confirm in writing the swing, the hinge side, the glass and privacy level, the lock hardware and backset, whether interior casing is reused or replaced, and how rot under the sill will be priced.",
+        "A poorly set door gives itself away: daylight at a corner of the weatherstrip, a latch that has to be lifted to engage, a sweep that drags, or a floor near the threshold that turns soft."
+      ]
+    }
+  ],
+  "sources": "Maia service notes (src/lib/services.ts), job photos and client write-ups listed in _company.json, EPA RRP rule 40 CFR 745, M.G.L. c. 40C"
+}

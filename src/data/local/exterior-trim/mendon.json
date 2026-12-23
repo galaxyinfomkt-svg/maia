@@ -1,29 +1,38 @@
 {
  "service": "exterior-trim",
  "city": "mendon",
- "meta": "Exterior trim in Mendon, MA: fascia, soffit, corner boards and sills where freeze-thaw and ice dams start rot. PVC or wood. Free written estimate.",
- "answer": "Maia Construction replaces rotted fascia, soffit, corner boards, casings and sills on Mendon houses. We use cellular PVC where water sits and wood where the house calls for it. The estimate is free and written, and we file the permit when the scope needs one.",
- "housesHeading": "Why trim fails first in Mendon",
+ "meta": "Exterior trim in Mendon, MA: rake, fascia, soffit and Craftsman eave details, and when the Mendon Center or Washington Street district reviews it.",
+ "answer": "Maia Construction replaces rotted and loose exterior trim on Mendon houses, from rake boards and fascia to soffit, casings, sills and porch parts. Cellular PVC goes where water stands and wood stays where the profile matters. Inside the town's two local historic districts, a visible change may need the commission first.",
+ "housesHeading": "Wind at the gable, history at the street",
  "houses": [
-  "Trim is where most exterior rot begins, and Mendon's winters are hard on it. NOAA's 1991-2020 averages put the town at about 137 frost nights a year, with 25 days that never rise above freezing and about 50 inches of precipitation. Every one of those freeze-thaw cycles pushes water into any joint that holds it: fascia behind a gutter, the bottom of a corner board, a sill that lies flat.",
-  "Ice dams do the rest. Snow melting off a warm roof refreezes at the cold eave and backs water up under the shingles, into the soffit and behind the fascia. On a house with weak attic venting the damage shows first at the roof edge, long before a stain reaches the ceiling. When we replace soffit and fascia, we match the venting to the attic so the roof edge stays cold and dry.",
-  "The same water finds the lower trim. Corner boards soak at the base where snow piles against them, and a sill without enough slope holds water against the window frame. We pitch sills away from the wall and flash the heads, so the water leaves instead of settling."
+  "Mendon's design wind speed under the state code is 120 mph. The trim that takes that wind is at the gable and the eave: the rake board, the cornice return and the soffit. A rake nailed into soft fascia, or a soffit panel held by a few fasteners, is the first part to lift in a storm, and once it lifts, rain is driven into the rafter bay. When a roof edge is rebuilt, the subfascia is checked for solid backing and the rake and soffit are fastened to framing rather than to the old board.",
+  "Of the 287 entries in the state historic inventory for Mendon, 20 are Craftsman, a style that puts its trim on display: exposed rafter tails, knee braces under the gable, wide window casings and tapered porch columns. Rafter tails sit outside the roof and soak through their cut ends, braces trap water where they meet the wall, and column bases rot from below. Each of those parts can be copied one for one, so the house keeps its shape after the rotten wood is gone.",
+  "Down at the sill line, water shows its route through paint. A blistered casing under a window, a dark stripe at the foot of a corner board, or door trim that stays wet after rain marks a place where a sill has lost its pitch or a head has no flashing. Replacing the board without restoring that slope only postpones the next repair."
  ],
- "materialHeading": "PVC where water sits, wood where it belongs",
+ "materialHeading": "Profiles and boards",
  "material": [
-  "Cellular PVC does not rot and takes paint, so it is the sensible choice at the bottom of corners, on sills, and behind gutters. Wood still makes sense where the house calls for it, such as profiles that match the original millwork. Custom profiles can be matched or cut on site, and we repair trim before wrapping anything, since old aluminum wrap hides rot underneath."
+  "PVC trim boards are the practical pick for sills, corner-board bases, porch skirts and fascia behind gutters, since they take paint and do not rot. Primed wood remains right for Craftsman rafter tails and braces, Greek Revival frieze boards and any moulding that PVC stock cannot reproduce, with every face and cut end sealed before it goes up. Soffit vents are sized to the attic's exhaust, and old aluminum coil wrap is stripped rather than layered over, because it hides the rot it was meant to cover."
  ],
- "permitHeading": "Permit and paperwork",
- "permit": "Replacing a small section of trim can be exempt from a permit, while larger scopes involving a porch or a roof edge are not, so the town's building department decides. We file as the contractor when one is needed. A written contract is required for residential work over $1,000. On a house built before 1978, painted trim is exactly what the federal lead-safe rules cover, so ask in writing how it will be handled.",
- "nearbyHeading": "Trim work you can look at",
+ "permitHeading": "Two local districts",
+ "permit": "Mendon has two local historic districts in the state records, Mendon Center and Washington Street. Under Chapter 40C, an exterior change visible from a public way inside either one can need a certificate from the district commission before work begins, and swapping wood trim for PVC or changing a profile is the kind of change to raise with them. Outside the districts, like-for-like trim repair is generally ordinary repair; the building department decides when porch or roof-edge work needs a permit, and we file it. Painted trim on a house older than 1978 falls under the EPA's RRP rule, so agree in writing on how dust and chips are handled.",
+ "nearbyHeading": "Trim we have photographed",
  "nearby": {
   "projectId": "woburn-ma-siding-windows",
-  "text": "We have not yet photographed a Mendon job. The nearest trim work with pictures is 33 miles northeast in Woburn, where curved PVC trim was cut on site to fit a Palladian arch on a ranch. It shows the PVC trim and fitting, not a rot repair."
+  "text": "The trim work in our photo records is a Woburn ranch, 33 miles northeast, where a curved PVC casing was templated and cut on site to fit a Palladian window. It shows fabricated trim. It does not show a Craftsman eave or a rebuilt rake."
  },
  "faqs": [
-  {"q": "Why is my fascia board rotting?", "a": "It is usually water from a gutter or an ice dam sitting behind it. We replace the board and fix the cause."},
-  {"q": "Is PVC trim better than wood?", "a": "It is better where water sits, such as sills and the base of corner boards. Wood remains the choice where the original profile matters."},
-  {"q": "Can you match a custom profile?", "a": "Yes. We match a profile or cut it on site to fit the opening."}
+  {
+   "q": "Do I need the historic commission to replace rotted fascia?",
+   "a": "Inside Mendon Center or Washington Street, ask the commission before work starts, above all if the material or profile will change. Outside them, a like-for-like repair goes by the building department's rules."
+  },
+  {
+   "q": "My rafter tails are rotting at the ends. Can they be saved?",
+   "a": "Often the sound part stays and a new end is scarfed on; where rot runs deeper the whole tail is copied. Either way the new cut end is sealed."
+  },
+  {
+   "q": "Why did my soffit panels blow loose?",
+   "a": "They were likely fastened only to the fascia or to thin nailers. Rebuilt soffit is fastened to framing, and the rake is secured to solid backing."
+  }
  ],
- "sources": "NOAA RCC-ACIS, PRISM grid 1991-2020; M.G.L. c. 142A; EPA RRP rule, 40 CFR 745; our project records."
+ "sources": "780 CMR 10th ed., Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; EPA RRP rule (40 CFR 745); our project records."
 }

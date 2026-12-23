@@ -1,38 +1,39 @@
 {
  "service": "clapboard-siding",
  "city": "ayer",
- "meta": "Clapboard siding in Ayer, MA: wood, fiber cement or vinyl boards for Colonial Revival and Victorian houses, with rotted trim rebuilt first.",
- "answer": "For Ayer houses that wear horizontal boards, Maia Construction supplies new clapboard or restoration in primed wood, fiber cement or vinyl. Rotten trim is rebuilt before any board is hung, and the written estimate is free.",
- "housesHeading": "Old village houses and what they wear",
+ "meta": "Clapboard siding in Ayer, MA for Colonial Revival, Italianate and Craftsman houses, in or out of the Fort Devens district: wood, fiber cement or vinyl.",
+ "answer": "Maia Construction re-clads and patches lapped board walls on Ayer houses in primed pine or cedar, fiber cement lap or vinyl, keeping the reveal each house was built with. Casings, corner boards and the water table are made sound before a new course is nailed, and the written estimate is free.",
+ "housesHeading": "Ayer's older stock is mostly twentieth century",
  "houses": [
-  "The Historical Commission's list holds 345 buildings in Ayer. Eight predate 1800 and 114 belong to the 1800s. The biggest group, 184 buildings, comes from the first half of the twentieth century, and the oldest carries 1729. Horizontal boards are the usual skin on that stock.",
-  "Colonial Revival is the most-recorded style at 62, with Victorian Eclectic next at 27. A Colonial Revival front relies on a slim, even reveal and plain corners, while a Victorian one adds belt courses and heavier casings. Alter the reveal and the house reads differently from the road.",
-  "Because clapboard names a profile rather than a product, carpentry begins with the trim. Corner boards, casings and the water table get fixed before boards go on, and any aluminium wrap is stripped instead of covered, as wrap hides rot. The back of each wood board is primed so it draws no water."
+  "Ayer's recorded history skews younger than people expect. Of the 345 buildings the Massachusetts Historical Commission has catalogued here, 184 date from the first half of the twentieth century, against 114 from the 1800s and 8 from earlier still, with the oldest entry carrying 1729. Narrow lapped boards and painted trim were still the ordinary skin of a frame house in those decades.",
+  "Colonial Revival heads the list at 62 entries. Victorian Eclectic follows at 27, then Italianate at 19, Greek Revival at 16, Craftsman at 13 and Queen Anne at 9. From plain Colonial Revival corners to deeper Italianate casings, each design depends on a steady, repeated reveal. Widen or narrow the visible part of each board and the facade looks remodeled from across the street.",
+  "On an inland wall like Ayer's, a lap board usually fails along its top edge, where water lingers and then freezes. So the order of work is fixed. Old coil-stock wrap, which tends to conceal decay, comes off first with any patch boards, and the casings, corner boards and water table are probed for soft wood and rebuilt where they give. A drainable wrap goes on behind the courses. Every wood board gets primer on its hidden face so it does not cup as it dries.",
+  "Layout starts at the window heads and works across the wall. A board that tapers to a sliver above a sash reads as an error from the sidewalk, so spacing is adjusted to land the courses evenly at each opening, and butt joints are staggered so no two line up."
  ],
- "materialHeading": "Choosing the board",
+ "materialHeading": "Pine, cedar, fiber cement or vinyl lap",
  "material": [
-  "Primed pine or cedar suits a house that should look as it was built. Fiber cement lap gives a matching shadow line without rotting and keeps paint longer. Vinyl needs the least care and suits an addition or a back wall. On a partial wall we read the exposure already there and carry it through new sections."
+  "Primed pine or cedar is what the original builders used and carries a period paint scheme most convincingly and commits you to repainting. Fiber cement lap reproduces the shadow line, does not rot and holds paint far longer, at the cost of a heavier board. Vinyl clapboard skips paint and costs least to keep up, though it reads differently at close range, so it suits a rear elevation, an ell or a later addition better than a front facing Main Street. Inside the Fort Devens district, the commission's view may narrow the list before your preference does."
  ],
- "permitHeading": "Historic districts",
- "permit": "Fort Devens is Ayer's one local historic district. Inside it, a visible change to an exterior can require a certificate from the district commission before work starts. The Ayer Main Street Historic District is on the National Register, and that listing alone does not limit what a private owner does with private money. Check which applies to your address before you pick a material.",
- "nearbyHeading": "Clapboard profile on record",
+ "permitHeading": "Fort Devens, Main Street and the paperwork",
+ "permit": "Ayer has one local historic district, Fort Devens, which also appears on the National Register. Under M.G.L. c. 40C, an exterior change inside a local district that can be seen from a public way can need a certificate from the district commission before work starts,. The Ayer Main Street Historic District is a National Register listing only, and that listing by itself places no limit on what a private owner does with private money. A re-clad still needs a building permit, which we file as the contractor. Scraping or removing painted boards on a house older than 1978 falls under the EPA renovation rule, so get the paint-handling plan in writing.",
+ "nearbyHeading": "Lap siding in our photo records",
  "nearby": {
   "projectId": "woburn-ma-siding-windows",
-  "text": "Our records list clapboard-profile siding among the work on a Woburn ranch, 23 miles east of Ayer. The house is a ranch, not a period building, so it shows a finished wall and no historic detail."
+  "text": "No Ayer clapboard job is in our photographs yet. The closest record listing a clapboard profile is a ranch in Woburn, 23 miles east, re-sided in vinyl with replacement windows, a bay window and PVC trim curved on site around a Palladian arch. It is a ranch rather than a period house, so it shows trim cutting and a finished vinyl wall, not old wood."
  },
  "faqs": [
   {
-   "q": "Will a repaired wall keep its old spacing?",
-   "a": "Yes. We measure it and hold it."
+   "q": "Our house is in the Fort Devens district. Can we move away from wood?",
+   "a": "Possibly, but the district commission may need to issue a certificate first. Talk to the commission before you settle on fiber cement or vinyl, and keep wood on the list."
   },
   {
-   "q": "Why start with the trim?",
-   "a": "Boards hung on a soft corner board or casing fail again."
+   "q": "Why open up the trim when only the boards look bad?",
+   "a": "Soft casings and corner boards are where a lap wall starts to leak, and fresh boards nailed against them fail early."
   },
   {
-   "q": "Is vinyl wrong for a period house?",
-   "a": "Not on an addition or back wall. On the street face, wood or fiber cement sits closer to the original shadow line."
+   "q": "Will a patched elevation look patched?",
+   "a": "Not when the reveal is copied from the surviving boards and joints are staggered. New wood can look brighter than the old until the paint weathers."
   }
  ],
- "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; our project records."
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service, National Register FAQ; EPA RRP rule, 40 CFR 745; our project records."
 }
