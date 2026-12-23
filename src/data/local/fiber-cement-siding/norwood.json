@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "norwood",
+ "meta": "Fiber-cement siding in Norwood, MA: HardiePlank lap boards, flat-wall prep on 1950s houses, clearances, joint flashing and paint choices. Written estimate.",
+ "answer": "Maia Construction installs James Hardie fiber-cement siding on Norwood houses: HardiePlank lap boards gapped and flashed at every butt joint, held clear of roofs, decks and soil, with every cut edge sealed. The board reads as painted wood, does not rot and does not burn. Our estimate is written and free.",
+ "housesHeading": "Fiber cement on Norwood's older walls",
+ "houses": [
+  "The Census puts the median value of a Norwood home at $651,700. On a house in that range, buyers and appraisers notice whether the cladding looks like painted wood or like plastic, and fiber cement is the board that gives the painted-wood look without wood's rot. It is heavier than vinyl and less forgiving to hang, so a good share of its cost is labor rather than material.",
+  "About a fifth of the town's homes, 20% in the Census count, went up in the 1950s. Walls of that age have had decades to move: studs dry and shrink, a sill settles, a bathroom wall bellies where an old pipe leaked. Vinyl hides a shallow dip. A rigid fiber-cement plank shows it, and in low winter sun every wave throws a shadow. Before pricing, we run a straightedge and a string line along each wall, and where the plane is off we shim or fur the framing so the boards lie true.",
+  "The board takes on water at cut ends and bottom edges if it sits in it. It stops above the soil line, above deck boards and above any roof surface where a dormer or porch roof meets the wall, and a kick-out flashing at the bottom of each roof-to-wall joint throws rainwater into the gutter. Those clearances look small and are the first thing a rushed crew skips, so ask us to point them out on your walls during the walk-through."
+ ],
+ "materialHeading": "Primed board or factory finish",
+ "material": [
+  "HardiePlank comes primed, to be painted on site, or factory-finished in the ColorPlus line with the color baked on at the plant. The factory finish saves the first paint job and wears evenly; primed board lets you choose any paint and touch up freely later. On either one, field cuts are sealed before the board goes up, a flashing strip sits behind each butt joint, and nails are hidden under the next course wherever the profile allows. Cutting is done outdoors with dust control and away from open windows. The manufacturer's warranty depends on installation to its published instructions, so ask any bidder how they handle clearances, joint flashing and nailing, and expect a specific answer for each."
+ ],
+ "permitHeading": "Permit and old paint",
+ "permit": "A full fiber-cement job needs a building permit from Norwood's Building Department, which we request through the town's online system. If the cladding coming off is painted wood on a house older than 1978, federal lead-safe work rules come into play, so ask for the containment plan in writing.",
+ "nearbyHeading": "HardiePlank we installed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed fiber-cement work is in Marlborough, 21 miles northwest of Norwood: HardiePlank on a new carriage house. New framing is the easy case because the walls start flat; on an older Norwood house, the wall straightening described above comes first."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement worth the extra cost over vinyl?",
+   "a": "It costs more to buy and to install. In return it holds paint like wood, does not sag in summer heat and does not burn. It makes most sense on the walls people see; on a detached garage or a hidden rear wall, vinyl can be the sensible spend."
+  },
+  {
+   "q": "Can I change the color later?",
+   "a": "Yes. Primed boards take ordinary exterior acrylic paint, and factory-finished boards can be repainted once the original coat has weathered."
+  },
+  {
+   "q": "Is my wall strong enough for the heavier boards?",
+   "a": "A sound wall is. The planks are nailed into framing or solid sheathing as the instructions specify, and any soft sheathing we find is replaced before the first course goes on."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034 and median home value); James Hardie installation practice as described on our service page; EPA RRP rule; our project records."
+}

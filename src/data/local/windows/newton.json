@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "newton",
+ "meta": "Newton, MA window replacement: rope-and-weight frames opened up, inserts or new frames, coatings picked per wall, plus what Mass Save pays in 2026.",
+ "answer": "Maia Construction installs replacement windows in Newton houses, with Marvin and Pella among the units in our job photos. Every new window is set on a flashed sill pan, and we decide between an insert and a new frame one opening at a time. You get the price in writing, at no charge.",
+ "housesHeading": "Sash weights, rot and a code that keeps tightening",
+ "houses": [
+  "A great many Newton houses still have frames made for rope-hung sashes. Pry off an inside casing and you find a narrow cavity on each side where the iron counterweights travelled, open at the top to the attic or the wall and at the bottom to the outdoors. Pulling those weights and packing the cavities with insulation is part of the job; skip it and a brand-new sash sits between two drafty shafts.",
+  "Whether the old frame can stay depends on what the sill and jambs look like underneath the paint. If an awl sinks into the sill, or the jambs have twisted so the diagonals differ, an insert will bind and leak. Then we strip the opening to the rough framing, flash it again, and install a complete unit with new exterior casing.",
+  "Newton was among the early adopters of the state's stretch energy code, in 2010, and moved to the specialized code on January 1, 2024. For a homeowner that is a reason to insist that every quoted unit lists its U-factor and solar heat gain figure, so two proposals can be compared line by line."
+ ],
+ "materialHeading": "Fuel, glass and fogged units",
+ "material": [
+  "The Census counts 32,194 occupied homes in Newton: 71% burn utility gas for heat, 13% use electricity and 13% use oil. Where heat is bought as oil or electric resistance, each window that leaks it costs more, so upgrading the glass on cold north walls and hot west walls can pay back sooner than in a house on gas. We vary the coating by orientation, letting low winter sun into south rooms and blocking late-day heat on the west. Insulated glass made in the 1990s has reached the age when its edge seals give out; once moisture clouds the space inside, nothing outside can clean it, and the glass or the sash must go."
+ ],
+ "permitHeading": "Mass Save, the old credit, lead and the permit",
+ "permit": "Eversource sells Newton its electricity and National Grid its gas; both fund Mass Save, whose 2026 window offer is $75 apiece and only for single-pane windows that a Home Energy Assessment has recorded and that become ENERGY STAR Most Efficient units. Terms change, so read masssave.com before relying on it. Federal tax credit stopped covering windows installed after December 31, 2025. We file the permit with Inspectional Services, and disturbing old painted sashes on a house older than 1978 triggers federal EPA lead rules.",
+ "nearbyHeading": "Windows in our photographs",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Ten miles north in Woburn, we replaced the windows of a ranch and added a bay during a whole-exterior job; the pictures also show the curved PVC casing we built in the driveway for its Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "How do you measure a crooked old opening?",
+   "a": "We take the width at the top, middle and bottom and the height at the left, centre and right, then order to the smallest of each. That leaves an even gap all round for foam and sealant."
+  },
+  {
+   "q": "Can a double-pane window get the Mass Save payment?",
+   "a": "Under the 2026 terms, no: the offer is tied to single-pane windows recorded during a Home Energy Assessment. Look at masssave.com, because the program changes."
+  },
+  {
+   "q": "What about the bedroom windows?",
+   "a": "Each bedroom must keep a window big enough to escape through in a fire. A unit that narrows the clear opening can fail that rule, so we check it before ordering."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); Mass. DOER energy code adoption list (2026-11-03); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

@@ -140,6 +140,12 @@
   "precipitationInches": 51,
   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
  },
+ "researched": {
+  "checked": "2026-12-22",
+  "note": "Read through a search summary of the Mass.gov-hosted Town of Canton permitting guide; the town site (town.canton.ma.us) refused the connection and the PDF returned 403, so not fetched directly. Online portal not confirmed.",
+  "permitOffice": "Town of Canton Building Department, 801 Washington Street (Memorial Hall), Canton. Phone (781) 821-5003.",
+  "source": "https://www.mass.gov/doc/permittingguidetownofcantonguidepdf/download"
+ },
  "nearestTownsWeServe": [
   {
    "town": "Sharon",
@@ -365,9 +371,13 @@
   "239",
   "284",
   "401",
+  "403",
   "421",
   "651",
   "780",
+  "781",
+  "801",
+  "821",
   "1574",
   "1700",
   "1859",
@@ -379,6 +389,7 @@
   "2026",
   "2027",
   "3110",
+  "5003",
   "5516",
   "5754",
   "9630",

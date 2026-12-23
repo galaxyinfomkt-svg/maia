@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "dedham",
+ "meta": "Window replacement in Dedham, MA: insert or full-frame, sill pans, glass chosen by heating fuel, and where Mass Save and the tax credit stand in 2026.",
+ "answer": "Maia Construction replaces windows in Dedham homes, measuring every opening on its own and setting each unit over a sill pan. We drive in from Charlton, 52 road miles away by I-90 and I-95. You get a free written estimate with a price for each window.",
+ "housesHeading": "Old openings and how they come out",
+ "houses": [
+  "The Census places 76% of Dedham's homes before 1980, so the window we remove is often either a wood double-hung that once ran on sash cords or a first-generation replacement. Where the cords are gone, the pockets beside the frame are empty air; we pull any weights left inside and fill those cavities with insulation before the new unit closes them off. Double-pane units from the 1990s have their own failure: when the seal goes, the glass fogs between the panes and the unit has to be replaced.",
+  "Every opening is measured for width and height at three points and ordered to the smallest reading. An insert keeps the interior casings and suits a frame whose sill is sound and square. When the sill is soft or the frame has racked, we quote a full-frame unit for that opening, which goes back to the rough framing and lets us set a pan, flash the sides and seal with low-expansion foam.",
+  "Bedrooms get one more check. The clear opening of the new sash still has to let a person climb out in an emergency, and a replacement that is too small for its frame can fall short, so egress is confirmed before anything is ordered."
+ ],
+ "materialHeading": "Glass by fuel and by wall",
+ "material": [
+  "Of the 10,530 occupied homes the Census counts in Dedham, 7,184 heat with utility gas, 1,614 with electricity and 1,390 with oil. Heat lost through glass costs more to replace with electricity or oil, so better glass on the north and west walls tends to matter more in those houses. For a gas-heated home, a good double-pane low-e unit sealed tightly at the frame usually covers it. We choose the glass coating wall by wall, since a south wall in winter gains from sun that some coatings block."
+ ],
+ "permitHeading": "Rebates, tax credit and permit",
+ "permit": "Eversource supplies both gas and power here and sponsors Mass Save, whose 2026 offer of $75 a window is limited to single-pane units swapped for ENERGY STAR Most Efficient models after a Home Energy Assessment; confirm at masssave.com, and note the federal credit ended with 2025 installs. Pulling painted sashes on a pre-1978 house falls under EPA lead rules, and we file the permit with the Building Department through OpenGov.",
+ "nearbyHeading": "Replacement windows in our photos",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed window job is a full exterior in Woburn, 16 miles north: replacement windows throughout and a new bay window, installed along with the siding and trim."
+ },
+ "faqs": [
+  {
+   "q": "Can I replace the worst windows now and the rest later?",
+   "a": "Yes. Each opening is priced on its own, so you can phase the work by wall or by floor. We record the model and glass so later units match."
+  },
+  {
+   "q": "Will new windows change the look of an older house?",
+   "a": "They can if the sash proportions change. We match the grille pattern and keep the outside casing width where we can, and in a local historic district we check with the commission before ordering."
+  },
+  {
+   "q": "Is a room ever left open overnight?",
+   "a": "No. One opening is finished and closed before the next one is opened."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; Town of Dedham Building Department pages (read 2026-12-22)."
+}

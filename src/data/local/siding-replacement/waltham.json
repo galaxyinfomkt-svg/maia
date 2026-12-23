@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "waltham",
+ "meta": "Siding replacement in Waltham, MA: tear-off to sheathing on mid-century houses, asbestos-cement layers, rot priced at an agreed rate. Free estimate.",
+ "answer": "Maia Construction strips worn siding off Waltham houses down to the sheathing, repairs what the old layers were hiding, and re-clads the walls in vinyl, fiber cement, cedar or wood. The free written estimate fixes the rate for hidden damage before any work starts.",
+ "housesHeading": "Mid-century houses carry more than one skin",
+ "houses": [
+  "The Census puts the typical Waltham home at 1961, and 49% of the city's housing was built before 1960. The 1940s and 1950s alone account for 21% of homes. A house from those years has had more than sixty winters to collect layers: original wood, then asbestos-cement shingles or aluminium in the postwar decades, then vinyl nailed over the top. A tear-off on that house can mean taking down two or three skins before the crew reaches bare boards.",
+  "Asbestos-cement shingles need their own line in the scope. Grey or white, brittle, often with a dimpled or striated face, they were common on mid-century houses and still turn up under later vinyl. Disturbing them is regulated by MassDEP under 310 CMR 7.15, and handling and disposal have to follow those rules. If the estimate does not say what happens when the crew finds them, ask before signing.",
+  "What lies behind decides the final cost. Board sheathing from this era is frequently sound, but sills, the band joist and the sheathing below windows and at roof edges can be soft. With the walls open, each repair is photographed and priced at the rate agreed in the written scope, so the homeowner sees the damage before paying for it. New drainable wrap and flashing at every opening then go on before any siding."
+ ],
+ "materialHeading": "Strip it or cover it, and what goes back on",
+ "material": [
+  "Covering old siding is rarely the right call. It hides rot, buries the window flashing under another layer, adds thickness that leaves every casing too shallow, and on an asbestos-cement wall it only postpones the question. Replacement is also the moment to change material: vinyl for low upkeep, fiber cement for a painted-wood look that will not rot, cedar or wood clapboard where the house was built for it. Each choice changes the trim and the clearances, so decide before the scope is written."
+ ],
+ "permitHeading": "Permit and contract",
+ "permit": "A full re-side needs a building permit in Waltham, filed by the contractor. Massachusetts law requires a written contract with dates, a payment schedule and our HIC number, 204634, on any home job over $1,000, and caps the deposit at one-third.",
+ "nearbyHeading": "A complete re-side we photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Our nearest photographed full replacement is 11 miles southwest in Framingham: a Cape-style house re-sided completely in navy-blue vinyl, with the before and after pictures side by side."
+ },
+ "faqs": [
+  {
+   "q": "How do I know my siding is at the end of its life?",
+   "a": "Vinyl that cracks when pressed on a cold day, aluminium that chalks and dents, wood that will not hold paint more than a few seasons, and asbestos-cement shingles that are cracked or missing are the usual signals."
+  },
+  {
+   "q": "Can insulation be added while the walls are open?",
+   "a": "Yes. Rigid foam over the sheathing or an insulated siding panel adds warmth, but it thickens the wall, so window and door casings are built out to meet the new surface."
+  },
+  {
+   "q": "What if the rot reaches the framing?",
+   "a": "Then the framing is repaired before anything new goes on, photographed and charged at the rate already in the contract, and you see the pictures before the wall is closed."
+  }
+ ],
+ "derived": {
+  "21": "6+15"
+ },
+ "sources": "US Census Bureau ACS 2020-2024 (B25034, B25035); 310 CMR 7.15; M.G.L. c. 142A; our project records."
+}

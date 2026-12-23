@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "waltham",
+ "meta": "Vinyl siding in Waltham, MA for two-families, three-unit houses and singles: panels hung loose and rated for the 119 mph code wind. Free written estimate.",
+ "answer": "Maia Construction hangs standard and insulated vinyl siding on Waltham single-family houses, two-families and small multi-unit buildings, fastened loose enough for each panel to slide with the seasons. Our own crew does the work, and the written estimate is free.",
+ "housesHeading": "Tall walls and shared buildings",
+ "houses": [
+  "Waltham is a city of shared walls as much as single houses. Of its 26,728 homes, the Census counts 9,898 detached houses, 2,921 units in two-family buildings and 3,217 in buildings of three or four units, which puts a third of the housing in the two-to-four-family range. A stacked two-family can present side walls two full stories tall with an attic gable on top, and vinyl on a wall that size has to be laid out so the horizontal laps line up from the foundation to the rake.",
+  "Vinyl grows and shrinks with temperature, by about a quarter inch along one panel between a January night and a July afternoon. Each nail goes in the center of the slot and stops short of snug, so the panel stays free to slide. On a long elevation the overlaps are staggered and turned away from the street and the driveway, where the eye would catch them. Panels pinned tight are the ones that ripple into waves on the first hot day, and that is a fault of the hanging, not of the product.",
+  "The state building code gives Waltham a design wind speed of 119 mph. The exposed gable of a tall two-family and corners facing an open lot or a parking area take that load first. Every vinyl line publishes a wind rating tied to a nailing schedule, and the rating holds only when the nails are spaced as the maker specifies and driven into studs or solid sheathing. At the estimate, ask to see the rating of the quoted panel next to the code figure."
+ ],
+ "materialHeading": "Insulated or standard panel",
+ "material": [
+  "Insulated vinyl has a contoured foam backer glued to the panel. On an older Waltham house whose stud bays hold little or no insulation, that backer warms the wall and stiffens the panel against dents from bicycles and snow shovels in a narrow side yard. On a newer house with insulated walls, a heavier-gauge standard panel delivers most of the stiffness with less material. Either one goes over a drainable housewrap with taped seams, with flashing at each window and door and a kick-out where a roof edge dies into a wall, because vinyl sheds most rain but never all of it."
+ ],
+ "permitHeading": "Permit and the people who share a building",
+ "permit": "Re-siding is work the city expects to see on a building permit, and the application goes in under the contractor's name with our state registration, HIC #204634. Where a two-family has been split into condominiums, the owners should agree on color and profile in writing before anything is ordered, since one wall in a different shade will show for as long as the siding lasts.",
+ "nearbyHeading": "Vinyl on a split-level in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our closest photographed vinyl job is 9 miles southwest of Waltham's centre, in Natick: a split-level stripped and re-sided in grey vinyl above its original brick base, finished with black shutters and white trim. The photos show where the panels stop and meet the masonry."
+ },
+ "faqs": [
+  {
+   "q": "Will vinyl look out of place beside the wood houses on my street?",
+   "a": "Less so with the right choices. A narrow exposure and a low-gloss finish read closer to painted clapboard than a wide Dutch lap with a shiny face, and wide corner posts and window trim keep the proportions of an older facade."
+  },
+  {
+   "q": "Can vinyl be installed in winter?",
+   "a": "Yes, with care. Cold vinyl is stiffer and cracks more easily when it is cut or snapped into place, so panels are kept warm until they are used, cut with a fine-tooth blade, and the gap at each end is set for the growth that summer will bring."
+  },
+  {
+   "q": "Do dark colors fade faster?",
+   "a": "Dark vinyl absorbs more sun, gets hotter and moves more. Lines made for deep colors use pigments meant to hold them, but ask for the fade terms in writing, and expect a south wall to change before a north one."
+  }
+ ],
+ "sources": "US Census Bureau ACS 2020-2024 (B25024); 780 CMR 10th ed., Table 301.2(2); our project records."
+}

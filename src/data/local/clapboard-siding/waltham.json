@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "waltham",
+ "meta": "Clapboard siding in Waltham, MA: wood, fiber-cement or vinyl lap laid out to the windows on a city with 907 inventoried historic buildings. Free estimate.",
+ "answer": "Maia Construction installs clapboard siding on Waltham homes in primed wood, fiber-cement lap or vinyl, with the exposure laid out to the windows and the corner boards and casings rebuilt first. The estimate is written and free.",
+ "housesHeading": "The original skin of old Waltham",
+ "houses": [
+  "Clapboard is what much of old Waltham was built with. The Massachusetts Historical Commission inventory lists 907 buildings in the city, 548 of them dated to the 1800s and 21 to before 1800, the oldest recorded in 1700. Colonial Revival leads the recorded styles with 147 entries, followed by Greek Revival and Italianate at 80 each and Federal at 33, styles typically sided in narrow wood boards set between wide corner boards and a water table at the base. The Census adds that 28% of the city's homes predate 1940.",
+  "Exposure is what makes clapboard look right or wrong. On an old house the reveal can narrow near the sills or change from one elevation to the next, and the original carpenters laid the courses so a board line met the top of each window head. When part of a wall is redone, the new boards copy the old exposure exactly; on a full wall the courses are marked out on a story pole before any nailing, so no window ends up with a sliver of board above it.",
+  "The trim is repaired before the boards go on. Corner boards, casings and the water table on a house this age are often soft at the bottom or hidden under aluminium wrap, which traps water against the wood and hides rot. The wrap comes off, soft wood is replaced, and only then are the clapboards run to the trim. Wood boards are primed on the back and on cut ends before they go up, so they do not cup or draw water."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Primed pine or cedar suits a house whose neighbors are painted wood or whose detail depends on a thin, crisp board edge; it needs repainting on a schedule. Fiber-cement lap holds paint longer and will not rot, but it is heavy and needs a flat wall. Vinyl clapboard needs the least upkeep; on an older facade choose a narrow exposure and a low-gloss finish, and keep the original widths of corner boards and casings so the proportions survive."
+ ],
+ "permitHeading": "Register districts, no local commission",
+ "permit": "Waltham has twelve districts and sites on the National Register, among them Moody Street, Central Square, Piety Corner and the Boston Manufacturing Company, but no local historic district. A Register listing by itself does not limit what a private owner does with private money, so re-siding goes through the building permit, which we file, rather than a district commission. Clapboards painted before 1978 can carry lead, so ask how removal and cleanup will be handled.",
+ "nearbyHeading": "Clapboard profile on a Woburn ranch",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "The closest photographed job with a clapboard profile is 8 miles northeast in Woburn, where a ranch was re-sided in vinyl lap and fitted with PVC trim. It is vinyl on a newer house, not wood on a period one."
+ },
+ "faqs": [
+  {
+   "q": "Can new wood clapboards match my old ones?",
+   "a": "Usually, by matching thickness, width and the bevel of the old boards and setting them at the same exposure. Where an old profile is no longer sold, boards can be milled to match."
+  },
+  {
+   "q": "Is it a problem to put vinyl or fiber cement on an old house in Waltham?",
+   "a": "Not under the law, since the city has no local historic district. Visually, it depends on keeping the trim: proportions survive a change of material far better than they survive narrowed corner boards."
+  },
+  {
+   "q": "Do new wood clapboards come painted?",
+   "a": "They arrive primed on all sides. The finish coats go on once the wall is up, and the written scope says who applies them and when."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-2024 (B25034); M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

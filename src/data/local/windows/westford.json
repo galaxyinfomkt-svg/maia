@@ -1,0 +1,41 @@
+{
+ "service": "windows",
+ "city": "westford",
+ "meta": "Window replacement in Westford, MA: insert or full-frame, glass chosen by wall and by heating fuel, sill pans, and the 2026 Mass Save terms. Free estimate.",
+ "answer": "Maia Construction replaces windows in Westford homes. Each opening is sized on its own, gets an insert or a full-frame unit depending on what we find in the sill and jambs, and is set on a sloped sill pan with foam that will not bow the frame. The written estimate prices every opening separately and costs nothing.",
+ "housesHeading": "Heating fuel and the glass you choose",
+ "houses": [
+  "Fuel shapes the window decision. Of Westford's 8,795 occupied homes, the Census records 6,117 on piped gas, 1,417 burning fuel oil, 810 on electric heat and 349 on propane or other bottled gas. Those oil, electric and bottled-gas households, about 29% of the town, buy the costlier heat, so each pane facing north or west drains more money from them through a winter.",
+  "The unit being removed is frequently an insulated-glass window from the 1980s or 1990s. When its edge seal gives out, moisture clouds the space between the two lites, and the sash or jamb may have moved since it went in. Our tape goes across the top, middle and bottom, and up both sides and the centre, and the order is built to the tightest reading. Where jambs and sill are solid, an insert slips inside them and your interior trim stays. A spongy sill or a racked frame means tearing out to the rough opening and starting clean.",
+  "Westford's older village houses can still hold sash-weight windows. With the pulleys, ropes and iron weights gone, the empty channels in the jambs get packed with insulation before the replacement goes in. In bedrooms we confirm the new sash still leaves an opening big enough to climb through in a fire, and change the size before ordering if it would not. Work moves one window at a time: an old one does not come out until the previous one is in and sealed."
+ ],
+ "materialHeading": "Coatings, panes and frames",
+ "material": [
+  "We pick glass per elevation. North walls want a low-e coat tuned to keep warmth inside; a west wall that cooks in late-day sun takes a coat that blocks more solar heat. A third pane pays back mainly where heat is bought as oil or electricity, and mainly on the cold sides. Frame materials range from vinyl to fiberglass to wood with an aluminium or vinyl cladding. Our job photos include Marvin and Pella units, and every quote lists the exact model so competing bids line up."
+ ],
+ "permitHeading": "Permit, rebate and tax credit",
+ "permit": "Westford takes window replacement applications online, and the Building Department at 55 Main Street reviews them. Because National Grid is the town's utility, Mass Save applies: its 2026 rebate of $75 a window covers single-pane units traded for ENERGY STAR Most Efficient windows after a home energy assessment (confirm on masssave.com). The federal tax credit stopped with 2025 installations.",
+ "nearbyHeading": "Replacement windows we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Windows we have photographed went into a ranch in Woburn, 16 miles southeast of Westford, as part of a full exterior: replacement units throughout, one new bay, and a PVC arch casing shaped on site."
+ },
+ "faqs": [
+  {
+   "q": "Fog sits between my panes. Is a new sealed unit enough?",
+   "a": "It can be, if the sash and frame are still sound. When the frame is going too, or the lock no longer pulls the sash tight, replacing the whole window is the smarter money."
+  },
+  {
+   "q": "Is a third pane worth paying for here?",
+   "a": "That depends on what heats the house. With piped gas, two panes and a low-e coat generally do the job; with oil or electric heat, triple glazing on the colder walls is easier to justify."
+  },
+  {
+   "q": "Do you replace windows in winter?",
+   "a": "Yes. Only one hole in the wall exists at any moment, and it is closed and weather-tight before the crew leaves, so the heat stays on."
+  }
+ ],
+ "derived": {
+  "29": "16+9+4"
+ },
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); Town of Westford Building Department (read 2026-12-22); our project records."
+}

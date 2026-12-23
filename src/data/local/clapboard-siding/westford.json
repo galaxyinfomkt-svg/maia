@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "westford",
+ "meta": "Clapboard siding in Westford, MA: exposure matched on Federal, Greek Revival and Victorian houses, water tables, corner boards, wood or fiber cement.",
+ "answer": "Maia Construction installs clapboard siding on Westford homes in primed wood, fiber-cement lap or vinyl clapboard, laid out so the courses meet the window heads evenly. Rotted corner boards, casings and water tables are repaired first. The estimate is free and in writing.",
+ "housesHeading": "Three centuries of clapboard",
+ "houses": [
+  "The Massachusetts Historical Commission inventory records 726 buildings in Westford: 40 dated before 1800, 302 from the 1800s and 278 from 1900 through the 1940s, the oldest from 1700. Victorian Eclectic is the most recorded style with 166 entries, followed by Colonial Revival with 96, Federal with 29 and Greek Revival with 23. Nearly all of them were built in clapboard, and the boards are only half the look. The other half is the trim they run into.",
+  "On a Federal or Greek Revival house the wall is framed by wide corner boards, a water table at the base and flat casings around each window. Exposure, the visible height of each board, was set by hand and can narrow toward the top of the wall or change between floors. On a partial wall we measure the exposure that is there and carry it through. On a full re-side we lay it out from the sills and window heads, so a board line meets each opening instead of leaving a thin sliver above it.",
+  "Victorian houses add bands of trim, brackets and changes of texture between floors. The danger there is a shortcut from the late twentieth century: old trim wrapped in aluminium coil. The wrap holds water against wood that cannot dry, and the rot carries on out of sight. Before a new board goes up, we strip wrapped trim, cut out the soft wood and rebuild it, so the siding butts against something sound."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar is the faithful choice on a period front, back-primed so moisture cannot enter from behind, and painted soon after. Fiber-cement lap reproduces the line of a painted board and holds paint longer, though it is heavier. Vinyl clapboard needs the least upkeep, but its lap joints and profiles read differently on an old house, so it often suits a rear wall or an addition better than a front. Ask each bidder what exposure they plan, and whether the corner boards will be kept, replaced or covered."
+ ],
+ "permitHeading": "Register districts and the permit",
+ "permit": "Westford has five National Register districts (Brookside, Forge Village, Graniteville, Parker Village and Westford Center) and no local historic district in the state inventory. A Register listing alone does not restrict an owner spending private money, so the ordinary re-siding permit, filed online with the Building Department, is the step to plan for.",
+ "nearbyHeading": "Lap siding and trim in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed clapboard-profile job is a Woburn ranch, 16 miles southeast: new vinyl laid in a lap profile, replacement windows and a curved PVC casing cut on site for a Palladian arch. It shows vinyl clapboard, not period wood."
+ },
+ "faqs": [
+  {
+   "q": "Can new clapboard match the old exposure?",
+   "a": "Yes. We measure the existing reveal at several heights and set the new boards to it, which matters most where new and old walls meet at a corner."
+  },
+  {
+   "q": "My house is in a National Register district. Does that change the job?",
+   "a": "The listing by itself does not add a review for siding. If you are unsure whether another rule touches your lot, ask the town before work starts."
+  },
+  {
+   "q": "What is a water table?",
+   "a": "The wide board at the base of the wall, capped with a sloped piece that throws water outward. The first clapboard sits on that cap, so a rotted water table is fixed before any new siding."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; National Park Service, National Register FAQ; Town of Westford Building Department (read 2026-12-22); our project records."
+}

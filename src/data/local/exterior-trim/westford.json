@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "westford",
+ "meta": "Exterior trim in Westford, MA: fascia and soffit after ice dams, corner boards, sills and porch parts rebuilt in cellular PVC or primed wood.",
+ "answer": "Maia Construction rebuilds exterior trim on Westford homes: fascia, soffit, rake boards, corner boards, window casings and porch parts. Rotted wood comes out and goes back in cellular PVC or primed wood, with sills pitched to shed water. The written estimate is free.",
+ "housesHeading": "Where the snow ends up",
+ "houses": [
+  "Westford sits about 394 feet above sea level and 28 miles from the coast, and its winters keep snow on roofs for long stretches. The state code sets the flat-roof snow load here at 35 psf. Snow lying on a heated roof melts from beneath, runs to the cold eave and refreezes as an ice dam. The water backing up behind that dam reaches the fascia and the soffit first.",
+  "That is why trim at the eaves is where rot tends to begin. The fascia behind a gutter stays wet after every thaw, the rafter tail behind it softens, and a plywood soffit comes apart in layers. The foot of a corner board where it meets a damp foundation, and a window sill laid flat instead of pitched outward, are the other weak spots. A line of peeling paint just under the gutter is often the first sign you can spot from the lawn.",
+  "We do not price trim from the ground. A section is opened and the wood probed with an awl to see how far the softness runs, and the estimate is written around what is actually there: a fascia board alone, or fascia plus rafter tails and subfascia. On older houses the profiles of crowns, brackets and casings are measured and reproduced, and where nothing sold matches, we cut the piece on site."
+ ],
+ "materialHeading": "PVC where water sits",
+ "material": [
+  "Cellular PVC goes where water lingers: fascia, the lower ends of corner boards, sills and porch skirts. It will not rot and takes paint if you want a colour. Wood stays where the house calls for it, such as a moulded crown on a period front. New soffit is vented to suit the attic above, because a soffit sealed shut keeps the roof deck warm and feeds the next ice dam."
+ ],
+ "permitHeading": "Trim and permits",
+ "permit": "Replacing trim in kind is generally treated as ordinary repair, and the Westford Building Department decides when a job, a porch rebuild for instance, goes beyond that and needs a permit.",
+ "nearbyHeading": "Porch and trim in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Our trim work on camera is a Dutch Colonial in Worcester, 29 miles southwest of Westford, where a rebuilt front porch and new trim went in alongside the change from cedar to vinyl siding."
+ },
+ "faqs": [
+  {
+   "q": "Gutters overflow every winter. Is the fascia damaged?",
+   "a": "Possibly. From a ladder, press on the fascia behind the gutter in a few places. If it gives, there is rot, and the gutter has to come down so the board can be replaced."
+  },
+  {
+   "q": "Can aluminium-wrapped trim stay?",
+   "a": "If the wood under it is sound, yes. Bulges, stains running from the seams or soft spots under the metal mean water is getting in, and the wrap should come off."
+  },
+  {
+   "q": "Do you add soffit vents?",
+   "a": "Yes, as part of a soffit replacement, with the vent area sized for the attic above."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); town fact sheet (elevation, distance from the coast); our project records."
+}

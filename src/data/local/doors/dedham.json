@@ -1,0 +1,41 @@
+{
+ "service": "doors",
+ "city": "dedham",
+ "meta": "Entry, patio and storm doors in Dedham, MA: sill pans, settled framing in pre-1940 houses, and fiberglass or steel chosen for the entry.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors on Dedham homes. Each door goes in over a sill pan, fastened through to the framing, with the threshold set at the right height for the floor. We give a written estimate at no charge.",
+ "housesHeading": "Why old doors stick and leak",
+ "houses": [
+  "About 30% of Dedham's homes were built before 1940, according to the Census. A house that old has had generations to settle, and the door opening moves with it: the head drops on the latch side, the frame twists, and a door that fit in its first year now rubs at the top corner and gaps at the bottom. A new slab hung in that opening will bind the same way. The fix lives in the framing, so we check the rough opening for level and square before choosing between a slab and a pre-hung unit.",
+  "Water damage at a door usually starts under it. Many older entries were set with no pan beneath the sill, and rain driven against the door works through the threshold into the subfloor. When a door comes out we inspect the sill plate and floor framing below; soft wood is repaired before the new unit goes in over a formed pan that drains to the outside.",
+  "The newer side of town has its own door. Homes from the 2000s and 2010s add up to 17% of Dedham's housing, and houses of that age often open onto a deck through a sliding patio door. Sliders wear out at the rollers, the track and the seal between the fixed and moving panels. Replacing one takes the same care at the sill as a front door, plus a look at the deck ledger flashing just below."
+ ],
+ "materialHeading": "Fiberglass, steel or wood",
+ "material": [
+  "Fiberglass holds its shape through hot and cold, does not dent or rust, and can be stained to resemble oak. Insulated steel is a strong, economical door for an entry under a porch roof, where it is shaded from sun and rain. A storm door, such as the ProVia model that came up in one of our Google reviews, adds a second weather barrier in front of an old wood door you want to keep. Long screws through the hinges into the framing stop a heavy door from sagging."
+ ],
+ "permitHeading": "Permits and attached homes",
+ "permit": "The Census counts 578 attached single-family homes in Dedham; on one of those, ask any owners' association what it allows on the outside before picking a colour or style. Dedham's Building Department, at 450 Washington Street, decides whether a door swap needs a permit, and when it does we file on OpenGov.",
+ "nearbyHeading": "Doors we have installed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Our photographed door work is in Norfolk, 12 miles southwest: a sliding patio door replacement and a fiberglass entry door with sidelights, each insulated and trimmed with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace a door without touching the inside trim?",
+   "a": "Often, with a pre-hung unit sized to the existing opening. If the frame must come out to fix rot or settling, we replace the inside casing too and leave it ready for paint."
+  },
+  {
+   "q": "Will my entry be left open overnight?",
+   "a": "No. The opening is closed and locked at the end of every working day."
+  },
+  {
+   "q": "Do sidelights make an entry colder?",
+   "a": "Glass loses more heat than an insulated slab, so a sidelight adds some loss. Insulated glass in a well-sealed frame keeps it small, and it brings daylight into a dark front hall."
+  }
+ ],
+ "derived": {
+  "17": "8+9"
+ },
+ "sources": "US Census ACS 2020-24 (B25024, B25034); our Google reviews; Town of Dedham Building Department pages (read 2026-12-22); our project records."
+}

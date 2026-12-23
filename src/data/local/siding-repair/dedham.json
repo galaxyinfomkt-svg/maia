@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "dedham",
+ "meta": "Siding repair in Dedham, MA: storm and impact damage, leaks traced to the flashing, and matching faded panels on two-families and single homes.",
+ "answer": "Maia Construction repairs damaged siding on Dedham houses, from a cracked panel or a hole left by a branch to a leak that shows on an inside wall. We find the cause before patching, borrow matching pieces where colour has faded, and write the repair price down first.",
+ "housesHeading": "Repairs on shared walls and single homes",
+ "houses": [
+  "Dedham has 786 two-unit buildings and 323 with three or four units, according to the Census. On a two-family, a repair often sits on one owner's half of a facade that both owners look at, so the new piece has to blend across the whole wall, not only the damaged bay. With 73% of homes owner-occupied, the person calling about a repair is often the one who will see the patch every day.",
+  "Leaks come first. A wet stain on a ceiling or a swollen baseboard is seldom right behind the hole visible outside. Water that gets past a missing kick-out flashing, a window head with no drip cap or a split J-channel runs down the sheathing and appears several feet away. We take off the panels around the stain, follow the water track up and sideways, and fix the flashing that let it in before any siding goes back.",
+  "Cold makes old vinyl fragile. The climate record gives Dedham an average of 3 nights a year at or below zero, and on mornings like those a thrown ball, a shovel or a ladder foot can shatter a panel that would only dent in summer. The same brittleness means a panel pulled for a repair can crack at its lock, so we unzip old courses with a siding tool, work in the warmer hours when we can, and carry spare stock."
+ ],
+ "materialHeading": "Getting the colour to match",
+ "material": [
+  "Faded vinyl never matches a new panel from the same colour line, and on siding from the 1990s or earlier the profile itself may be discontinued. The answer is to borrow: we take sound, weathered panels from a hidden wall, such as behind a deck or on the side facing a neighbour's garage, use them on the visible repair, and put the new stock where nobody looks. If no profile match exists, we tell you the patch will show and price re-siding that one elevation as an alternative."
+ ],
+ "permitHeading": "When a repair needs a permit",
+ "permit": "Small like-for-like fixes can count as ordinary repairs, and Dedham's Building Department at 450 Washington Street makes that call. Anything larger is filed by us on the town's OpenGov portal.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you document storm damage for my insurance claim?",
+   "a": "Yes. We photograph each damaged panel, the flashing behind it and the finished repair, and give you a written scope to send to the adjuster."
+  },
+  {
+   "q": "The other side of our two-family has different siding. Can you still fix ours?",
+   "a": "Yes. We repair your half in a profile that matches your half, and we check the seam where the two siding systems meet, because that joint is a common place for water to get in."
+  },
+  {
+   "q": "When is repair no longer worth paying for?",
+   "a": "When the sheathing behind is soft across a wide area, or the vinyl cracks wherever it is handled. Patches then keep failing around their edges, and we will say so plainly."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25003, B25024); NOAA RCC-ACIS, PRISM 1991-2020; Town of Dedham Building Department pages (read 2026-12-22)."
+}

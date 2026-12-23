@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "norwood",
+ "meta": "Window replacement in Norwood, MA: insert or full-frame per opening, glass by wall, and what the Municipal Light Department means for Mass Save in 2026.",
+ "answer": "Maia Construction fits replacement windows in Norwood homes. Each opening gets its own measurements, its own choice between an insert and a full-frame unit, and a sloped pan flashing beneath the new sill. Glass coatings follow the direction each wall faces, and the written price lists every opening separately, free of charge.",
+ "housesHeading": "The windows Norwood houses still have",
+ "houses": [
+  "The Census counts 71% of Norwood's homes as built before 1980, so many windows coming out are either original wood double-hungs or first-generation replacements. Original sash-weight windows leave hollow pockets beside the frame; once the weights are removed we pack those pockets with insulation, otherwise they act as open chimneys on both sides of the new unit. Insulated glass from the 1990s is now old enough for its edge seals to quit, which is when a grey haze appears inside the unit.",
+  "We take three widths and three heights of every opening and order to the narrowest figure, which leaves an even margin for sealing all round. An insert unit leaves the inside trim untouched and suits a frame that is still solid and square. A spongy sill or a twisted frame calls for full-frame work at that opening alone, with new outside trim and flashing. Before ordering a bedroom unit we confirm it still leaves an escape opening large enough for the room, since a thicker frame can eat into it.",
+  "Fuel shapes the glass. Of 13,259 occupied homes in the Census, utility gas heats 62%, while electricity and oil each heat 17%. Where oil or electric resistance heat carries the load, upgraded glass on the north and west faces can repay more, and triple-pane may be justified there. Gas-heated houses often do fine with double-pane low-e glass, provided the gap around the frame is sealed properly."
+ ],
+ "materialHeading": "Frames, glass and the install",
+ "material": [
+  "Frame and brand are chosen per house; Pella and Marvin units both appear in our job photographs. The install counts as much as the label: a pan flashing sloped to the outside under every unit, foam rated for low expansion so the jambs stay straight, and an outside seal lapped into the housewrap or trim. Coatings are picked per elevation, since a south wall and a north wall ask different things of the glass. We never open a second window before the first one is closed in."
+ ],
+ "permitHeading": "Rebates, credits and permits in Norwood",
+ "permit": "Norwood's electricity comes from the Norwood Municipal Light Department, a town-owned utility that does not take part in Mass Save, so the electric side of that program does not apply here; the gas side can, because National Grid supplies the town's gas and funds Mass Save. Its 2026 window incentive, $75 a window, is limited to single-pane windows logged during a Home Energy Assessment and swapped for units in the ENERGY STAR Most Efficient tier; confirm the terms on masssave.com before relying on it. Windows installed in 2026 fall outside the federal efficiency tax credit, which ended with work completed by December 31, 2025. A building permit covers the replacement, and we file it with the town.",
+ "nearbyHeading": "Window work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Woburn, 20 miles north of Norwood, is where our photographed window work is: a ranch whose full exterior included new replacement units and a bay window."
+ },
+ "faqs": [
+  {
+   "q": "Why is there a haze inside my glass that I cannot wipe off?",
+   "a": "Moist air has leaked past a failed edge seal into the space inside the sealed unit. No cleaning reaches it; the fix is a new glass unit or a new sash."
+  },
+  {
+   "q": "Does the Light Department have its own window rebate?",
+   "a": "Its programs run separately from Mass Save, and we have not confirmed a current window offer from it. Call the Light Department before you sign, so the window spec can follow any rule it sets."
+  },
+  {
+   "q": "Do I have to replace every window at once?",
+   "a": "No. Openings can be done in groups, for example the drafty north side first. The written price is per opening, so a partial order is priced the same way."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; masssave.com and irs.gov (read 2026-12-08); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "norwood",
+ "meta": "Clapboard siding in Norwood, MA for Italianate, Queen Anne and Greek Revival houses: reveal set to the windows, trim fixed first, wood or fiber cement.",
+ "answer": "Maia Construction installs clapboard siding on Norwood's older houses in primed wood, fiber-cement lap or vinyl clapboard, with the courses laid out to meet the window heads evenly. Corner boards, casings and the water table are repaired before any boards go up. The estimate is in writing and free.",
+ "housesHeading": "The lap board on Norwood's period houses",
+ "houses": [
+  "Clapboard is the original skin of old Norwood. The Massachusetts Historical Commission has inventoried 303 buildings in town, the oldest dated 1680 and 194 of them from the 1800s. The styles it records most often are Colonial Revival (51), Italianate (45), Queen Anne (27) and Greek Revival (20), all designed around a narrow lap board framed by broad painted trim. The Census adds that 25% of the town's homes were built before 1940.",
+  "On those houses the exposure, the strip of each board left showing, was part of the design. The courses were set so a board line runs straight across the top of every window and closes neatly under the frieze. When an installer picks a stock reveal and starts at the sill plate without measuring, the last course lands an inch under a window head and the wall looks patched. We measure from the foundation to the window heads and the eave first, then set the reveal so the courses come out even; on a partial wall, we copy the existing reveal board for board.",
+  "Trim on a nineteenth-century wall is often thick old pine under many layers of paint, and some of it was wrapped in aluminum decades ago. The wrap looks tidy and hides rot. We strip it, repair or replace the corner boards, casings and water table in wood or PVC, and then run the clapboard to them. Wood boards are primed on the back and both edges before installation, so moisture from inside the wall cannot cup them."
+ ],
+ "materialHeading": "Three ways to get the profile",
+ "material": [
+  "Clapboard is a profile, and three materials can carry it. Primed pine or cedar is the authentic choice and needs repainting on a cycle. Fiber-cement lap throws the same shadow line, holds paint well and does not rot, at the price of extra weight and careful joint work. Vinyl clapboard asks the least upkeep, but its thinner butt edge and fixed reveal read differently up close, which shows most next to the deep trim of an Italianate or a Queen Anne. Our estimate names the material, the reveal and the trim plan for each wall, so you can compare like with like."
+ ],
+ "permitHeading": "Inventory listing and permits",
+ "permit": "Appearing in the state inventory does not by itself limit what an owner does to a private house; only a local historic district would, and none is recorded in Norwood. The Building Department rules on the permit, and on a pre-1978 house you should get in writing how painted boards will be taken off under the federal lead rules.",
+ "nearbyHeading": "Clapboard work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our photographed clapboard job is in Woburn, 20 miles north of Norwood: a ranch re-sided in vinyl, finished with custom PVC trim cut on site to follow a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Should a nineteenth-century house get wood clapboard back?",
+   "a": "If the trim and details are original and you are prepared to keep painting, wood is the faithful choice. If repainting is the burden, fiber-cement lap keeps the look with far less upkeep."
+  },
+  {
+   "q": "Can new boards match the reveal on the rest of my house?",
+   "a": "Yes. We measure the existing reveal on more than one wall, since old houses are not always consistent, and set the new boards to match the wall they join."
+  },
+  {
+   "q": "Do I need corner boards, or can the clapboards be mitered?",
+   "a": "Mitered corners look sharp for a few years, then open as the wood moves. Corner boards cover the end grain, shed water and suit the wide-trim styles in the inventory."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); National Park Service National Register FAQ; EPA RRP rule; our project records."
+}

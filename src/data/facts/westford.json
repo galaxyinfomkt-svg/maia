@@ -5,7 +5,7 @@
  "zip": "01886",
  "isShopTown": false,
  "fromShop": {
-  "straightMiles": 41,
+  "straightMiles": 39,
   "direction": "northeast",
   "roadMiles": 48,
   "minutesNoTraffic": 65,
@@ -141,6 +141,12 @@
   "nightsAtOrBelowZeroF": 6,
   "precipitationInches": 48,
   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+ },
+ "researched": {
+  "permitOffice": "Town of Westford Building Department, Town Hall, 55 Main Street. Re-siding and window replacement are applied for online through the town permit portal (permits.westfordma.gov).",
+  "source": "https://westfordma.gov/Directory.aspx?did=6",
+  "checked": "2026-12-22",
+  "note": "Read through a search summary of the town's own pages (direct fetch refused); the online-filing line comes from a directory listing that may be dated."
  },
  "nearestTownsWeServe": [
   {
@@ -327,12 +333,14 @@
   "07",
   "10",
   "11",
+  "12",
   "15",
   "16",
   "17",
   "19",
   "20",
   "21",
+  "22",
   "23",
   "25",
   "28",
@@ -341,11 +349,12 @@
   "32",
   "34",
   "35",
+  "39",
   "40",
-  "41",
   "45",
   "48",
   "50",
+  "55",
   "65",
   "70",
   "74",

@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "norwood",
+ "meta": "Siding repair in Norwood, MA: leaks traced to their source, storm-loosened panels, matching faded vinyl and clapboard on single and two-family houses.",
+ "answer": "Maia Construction repairs siding on Norwood houses: loose or missing panels, cracked vinyl, holes, split clapboards and leaks traced back to the flashing behind the wall. We find the cause first, match profile and color as closely as the material allows, and give a written price at no charge.",
+ "housesHeading": "Damage on shared and single houses",
+ "houses": [
+  "Norwood has a lot of shared houses. The Census counts 1,199 homes in two-unit buildings and 1,461 in buildings of three or four units, and only 54% of the town's homes are lived in by their owners. On a two-family split between two owners, or a rental whose landlord lives elsewhere, a cracked panel on a back wall can go unseen for a season, and water works behind it all winter. If you own one side of a two-family, the siding often runs as one wall across both units, so a repair may mean agreeing the scope with the other owner.",
+  "A stain on an inside ceiling or a soft spot below a window is rarely where the water got in. Water that enters at an unflashed window head, a missing kick-out where a roof meets the wall, or a gap in the J-channel can travel along the sheathing a few feet before it shows. We take off the panels around the symptom, follow the staining on the wrap back to its source and fix the flashing there before closing the wall. Replacing only the visible damage without that step simply moves the leak.",
+  "After a windstorm the typical damage is panels unlocked from the course below, flapping or gone, often on the gable that faces the weather. A panel that has unlocked but not cracked can sometimes be re-hung. Before touching anything we photograph the damage as the storm left it, which is what an insurance adjuster wants to see."
+ ],
+ "materialHeading": "Matching what is already on the wall",
+ "material": [
+  "Matching is the hard part of any repair. New vinyl in the same maker's color will still look darker than a wall that has faced the sun for years, and many older profiles are discontinued. The workaround is to borrow: take sound panels from a hidden wall, behind a deck or on the back of the garage, use them for the visible repair, and put the new stock where nobody looks. Wood clapboard and shingles are easier to match in shape and are painted or stained to blend. When rot has spread through the sheathing over a wide area, or the vinyl is brittle wall to wall, we say so plainly; at that point another patch is money spent on a wall that needs replacing."
+ ],
+ "permitHeading": "Small repairs and the town",
+ "permit": "Small in-kind repairs can be exempt from a building permit, but Norwood's Building Department makes that call, and when a permit is needed we file it. On a house built before 1978, ask how painted clapboard or trim will be cut out without spreading lead dust.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you replace just one piece of siding?",
+   "a": "Yes. A vinyl panel is unlocked with a zip tool and replaced without disturbing the courses above, and a single clapboard can be cut out and a new one slipped in."
+  },
+  {
+   "q": "My neighbor in the other half of our two-family wants to wait. Can you repair only my side?",
+   "a": "Usually, if the damage is on your side. We stop at a natural break, such as a corner or a trim board, so the other half can be matched later."
+  },
+  {
+   "q": "Will you document storm damage for my insurance?",
+   "a": "Yes. We photograph each damaged area, note the profile and color, and give you a written scope you can forward to the adjuster."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, B25003); our service records of repair practice."
+}

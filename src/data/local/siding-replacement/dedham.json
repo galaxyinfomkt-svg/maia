@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "dedham",
+ "meta": "Siding replacement in Dedham, MA: tearing off to the sheathing on houses whose typical year built is 1956, and what may be under the old layer.",
+ "answer": "Maia Construction replaces siding on Dedham homes by stripping every old layer down to the sheathing, repairing what turns up, then re-cladding over new wrap and flashing. The estimate is written, free, and fixes the rate for hidden damage before work begins.",
+ "housesHeading": "What a 1956 house is wearing",
+ "houses": [
+  "The typical Dedham home dates from 1956, according to the Census, and 58% were standing before 1960. One house in five went up during the 1950s alone. A house of that age has very likely been re-sided at least once, and the common habit was to nail the new layer straight over the old. So a tear-off here can run two deep: aluminium or early vinyl on the outside, and beneath it the original wood clapboards or mid-century shingles.",
+  "Those mid-century shingles call for care. Asbestos-cement shingles were a frequent cladding on houses of the 1940s and 1950s, and they surface under later siding. Massachusetts regulates their removal and disposal through MassDEP (310 CMR 7.15), so if the first panels we pull uncover a hard, grey, brittle shingle, work on that wall pauses until the material is identified and the regulated steps are arranged. You are told at once, in writing.",
+  "Once a wall is bare, the sheathing tells the real story. Board sheathing on an older house can be split or soft below the windows, the sill plate can be rotten where soil has crept up against the siding, and the band joist can be damaged behind a deck ledger. Every repair is photographed before it is closed in and billed at the rate written into the scope, so the only open question is how much, never the price per unit."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "Replacement is the moment to change material if the house calls for it. Vinyl, fiber-cement lap, cedar shingle and wood clapboard all go onto the same prepared wall, and the choice turns on style, budget and how much future painting you accept. Whatever goes back, the bare wall first receives a drainable wrap and flashing at each opening. Covering old siding with new is rarely worth it: it buries whatever is wrong underneath and leaves the window casings sunk in a thicker wall."
+ ],
+ "permitHeading": "Permit, lead and contract",
+ "permit": "Re-siding applications are reviewed by the Building Department at Dedham Town Hall after we submit them on OpenGov as the contractor. Where painted wood lies under the old siding on a house older than 1978, federal lead-safe practice applies, so ask us to spell out containment and cleanup in the contract.",
+ "nearbyHeading": "A tear-off ten miles west",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "In Natick, 10 miles west, we stripped a split-level down to the sheathing and re-clad it in grey vinyl above the original brick base, finished with black shutters and white trim. The project page shows it before and after."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if there is a second layer under my siding?",
+   "a": "Look where the siding meets a window casing or the foundation. If the casing sits flush with the siding face or behind it, there is probably more than one layer. We confirm it by lifting a panel during the estimate."
+  },
+  {
+   "q": "Why not leave the old layer on and save the tear-off?",
+   "a": "Because the new siding then rests on a wall nobody has inspected, and every window and door casing must be built out to meet the thicker face. We suggest it only where the old wall has been checked and is flat and dry."
+  },
+  {
+   "q": "Can you work one side of the house at a time?",
+   "a": "Yes. One elevation is stripped, repaired, wrapped and closed before the next is opened, so the house is never left bare overnight."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP rule, 40 CFR 745; Town of Dedham Building Department pages (read 2026-12-22); our project records."
+}

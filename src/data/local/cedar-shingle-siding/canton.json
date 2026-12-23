@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "canton",
+ "meta": "Cedar shingle siding in Canton, MA: hand-coursed walls on a rainscreen, stainless nails, new shingles woven into old ones on colonial-era houses.",
+ "answer": "Maia Construction installs and repairs cedar shingle walls on Canton homes, coursing each shingle by hand over a layer that lets the back of the wall dry. We weave single shingles into existing walls, fasten with stainless or hot-dipped nails, and give you a written estimate at no cost.",
+ "housesHeading": "Old wood walls and how they fail",
+ "houses": [
+  "Wooden walls have stood in Canton for a long time. The state's historic inventory dates 20 buildings in town to before 1800, the oldest to 1700, and 284 more to the nineteenth century. It also lists 45 Colonial Revival buildings, a style that leaned on shingled gables and upper stories. Shingles on houses like these have often been renewed in patches over decades, so one wall can hold several generations of cedar at once, each weathered to its own grey.",
+  "Cedar tends to fail from behind rather than from the face. A shingle laid tight against tar paper over plank sheathing stays wet after rain, cups, splits along the grain and lets its nails rust. With roughly 51 inches of precipitation a year falling on the town, the back of the wall needs a way to dry. We install over a breathable underlayment or a rainscreen mat that holds the shingles off the wrap, and we keep the first course clear of soil and mulch.",
+  "Coursing is slow, careful work. Each joint is offset at least an inch and a half from the joint below, the butt line runs straight off a guide board, and every shingle takes two nails placed just above where the next course will cover them. Plain steel nails rust and leave black streaks down the wall, so ours are stainless or hot-dipped galvanized."
+ ],
+ "materialHeading": "Red or white cedar, natural or finished",
+ "material": [
+  "Western red cedar is the stable, straight-grained option; eastern white cedar is the traditional New England shingle and weathers to a lighter silver. Left natural, either turns from honey to grey over a few seasons, unevenly at first where walls see different sun. Pre-finished shingles leave the mill stained or primed on every face, the back included, so they arrive a uniform colour. Where new shingles are woven into an old wall, expect the patch to read lighter for a season or two before it settles toward the rest."
+ ],
+ "permitHeading": "Shingle work and the town",
+ "permit": "No district commission in town reviews shingle work. Pulling old stained or painted shingles from a house built before 1978 falls under the federal lead-safe rule, worth raising at the estimate, and a whole-wall re-shingle goes through a building permit we take out.",
+ "nearbyHeading": "Cedar we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "The cedar job in our gallery is 25 miles north in Reading: hand-coursed western red cedar on a gambrel-roofed addition, finished with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace only the damaged shingles?",
+   "a": "Yes. We split out the bad ones, slide new shingles into the course and nail them where the course above hides the heads. The patch stays lighter than the weathered wall for a while."
+  },
+  {
+   "q": "Do cedar shingles have to be stained?",
+   "a": "No. Untreated cedar weathers on its own. Stain or a factory finish gives an even colour from the start and slows weathering, and it needs renewing over time."
+  },
+  {
+   "q": "What causes black streaks under my shingles?",
+   "a": "Usually nails that were neither stainless nor galvanized, sometimes mildew on a shaded wall. Rust streaks mean the fasteners themselves are failing."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS normals 1991-2020; EPA RRP rule, 40 CFR 745; our project records."
+}

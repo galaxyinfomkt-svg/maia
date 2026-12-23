@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "norwood",
+ "meta": "Exterior trim in Norwood, MA: fascia and soffit after ice dams, rotted corner boards, Italianate brackets copied in PVC or wood. Free written estimate.",
+ "answer": "Maia Construction rebuilds exterior trim on Norwood homes: fascia, soffit, rake boards, corner boards, window casings and porch trim, in cellular PVC where water sits and wood where the house calls for it. Shaped pieces are copied from the originals or cut to fit on site, and the written estimate costs nothing.",
+ "housesHeading": "Ice dams and old trim",
+ "houses": [
+  "Ice dams do more harm to trim here than anything else. NOAA's averages count 25 days a year when Norwood never climbs above freezing, and the state code designs roofs in town for a ground snow load of 40 psf. When snow sits on a roof through a cold stretch, attic heat melts its underside, the water runs down to the cold eave and refreezes into a ridge, and the next thaw backs up under the shingles and behind the gutter. The fascia board behind the gutter and the soffit beneath it take that water first.",
+  "The rot that follows hides well. Paint peeling in a straight line under the gutter, soffit panels sagging or stained, and a gutter pulling away from its board are the outside signs. On a house with deep overhangs, water can run along the rafter tails before it shows anywhere. We open the soffit at the worst spot before pricing, so the estimate reflects how far the damage really goes.",
+  "Older Norwood houses carry heavier trim. The state inventory records 45 Italianate and 30 Victorian Eclectic buildings in town, styles known for bracketed eaves, wide frieze boards and molded window heads. Corner boards and water tables on those walls rot from the bottom, where splash and snowmelt soak the end grain. Brackets and moldings are copied profile for profile, in wood or in PVC that takes paint the same way."
+ ],
+ "materialHeading": "PVC where water sits, wood where it shows",
+ "material": [
+  "Cellular PVC goes where water collects: fascia, the foot of corner boards, sills and water tables. It does not absorb moisture, takes paint, and can be cut to a curve on site. Wood stays where the character of the house depends on it and the piece stays dry. Sills are pitched away from the wall so water cannot pool. Soffit venting is sized to the attic, because an attic that breathes keeps the roof deck colder and slows the melting that starts an ice dam. Ask whether the quote includes a drip edge behind the gutter and new vent area; leaving them out leaves the cause of the rot in place."
+ ],
+ "permitHeading": "Trim work and paperwork",
+ "permit": "Replacing trim like for like is normally ordinary repair, and Norwood's Building Department decides when a permit applies. Old painted trim on a house built before 1978 is covered by the federal lead rule once it is scraped or cut; get the containment method in writing.",
+ "nearbyHeading": "Trim we rebuilt",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The nearest trim job on our project pages is 31 miles west in Worcester, where we rebuilt the front porch of a Dutch Colonial while re-siding it in blue-grey vinyl."
+ },
+ "faqs": [
+  {
+   "q": "Why does the fascia rot behind my gutter?",
+   "a": "Water collects there: from a gutter that overflows, from ice dams, or from a roof edge with no drip edge. The board stays wet from behind and rots where you cannot see it."
+  },
+  {
+   "q": "Can rotted window sills be fixed without new windows?",
+   "a": "Often, yes. A sill can be cut out and replaced in PVC or wood, pitched to shed water, provided the window frame itself is sound."
+  },
+  {
+   "q": "Can you copy the brackets on my porch?",
+   "a": "Yes. A damaged bracket or molding is traced and reproduced, and we keep a piece of the original until you approve the copy."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; 780 CMR 10th ed., Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); EPA RRP rule; our project records."
+}

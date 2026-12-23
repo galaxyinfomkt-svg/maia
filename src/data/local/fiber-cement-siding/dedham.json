@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "dedham",
+ "meta": "Fiber-cement siding in Dedham, MA: HardiePlank clearances, flashed butt joints and sealed cut edges for about 50 inches of precipitation a year.",
+ "answer": "Maia Construction installs fiber-cement siding on Dedham homes, including James Hardie HardiePlank lap. We keep the boards clear of roofs, decks and soil, flash behind every butt joint and seal each cut edge, which is what this board needs to last. The estimate is written and free.",
+ "housesHeading": "Water and a heavy board",
+ "houses": [
+  "Dedham averages about 50 inches of precipitation a year on the 1991-2020 record, and fiber cement handles water only as well as its edges are treated. The face is sealed at the factory; the ends we cut on site are not. A raw end left in a joint drinks water, swells and pushes the paint off. So every field cut is sealed, and every butt joint between two boards gets a strip of flashing behind it, so water slipping through runs out over the course below.",
+  "Clearances are the other half of the job. A fiber-cement board that touches a roof, a deck or the ground wicks moisture up into its end. Where a porch roof meets the wall, where a deck is ledgered on, or where the foundation sits low to grade, we leave the gap the manufacturer calls for and close it with flashing or trim, never with the board itself.",
+  "The board is heavy and rigid, so it shows the wall behind it. In low winter sun a bowed stud or a swollen sheathing panel becomes a long shadow across the courses. Before hanging fiber cement on an older Dedham house we run a straightedge over each wall and shim or plane the high and low spots, because this board will not hide them the way a flexible panel can."
+ ],
+ "materialHeading": "Factory colour or primed for paint",
+ "material": [
+  "Fiber cement is chosen for the look of painted wood without rot, and it does not burn. It comes factory-finished in ColorPlus colours or primed for a painter to finish on site. The factory finish saves the first paint job; primed board lets you hit an exact colour. Cutting happens outdoors with dust collection on the saw, and the boards are blind-nailed where the profile allows, so the nail heads hide under the next course."
+ ],
+ "permitHeading": "Dust, lead and the permit",
+ "permit": "Cutting this board throws silica dust, which is why the saws run with collection and the cuts stay outdoors. If painted wood is coming off a pre-1978 house first, put the lead-safe plan into your contract. We send the application to the Dedham Building Department through OpenGov.",
+ "nearbyHeading": "Fiber cement we have built",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The closest fiber-cement job in our photos is a new carriage house in Marlborough, 21 miles west, clad in HardiePlank lap siding."
+ },
+ "faqs": [
+  {
+   "q": "Can fiber cement replace the vinyl on my house?",
+   "a": "Yes, once the vinyl is off and the wall is checked for flatness. The heavier board needs solid fastening into the studs, so we mark them before the first course goes up."
+  },
+  {
+   "q": "Will fiber cement need painting?",
+   "a": "Factory-finished board arrives with its colour baked on. Primed board must be painted soon after it is hung. Any board will eventually want a fresh coat, though sealed edges and flashed joints matter more to its life than the top coat."
+  },
+  {
+   "q": "Is it a good choice next to a garage or a close neighbour?",
+   "a": "It is a strong one there, because fiber cement does not burn. Ask us to show the product sheet so you can see how it is rated."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; EPA RRP rule, 40 CFR 745; Town of Dedham Building Department pages (read 2026-12-22); our project records."
+}

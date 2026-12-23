@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "westford",
+ "meta": "Vinyl siding in Westford, MA: how panels are hung on 1980s and 1990s walls, fastening for a 116 mph design wind, insulated or standard. HIC #204634.",
+ "answer": "Maia Construction installs vinyl siding on Westford homes, insulated or standard, hung loose on its nailing slots over a drainable housewrap with taped seams. Our own crew does the work, and the written estimate is free.",
+ "housesHeading": "A 1983 house and its vinyl",
+ "houses": [
+  "The Census puts the typical Westford home at 1983, and the two busiest building decades were the 1980s, with 15% of today's houses, and the 1990s, with 19%. A Colonial or garrison from those years was framed with insulated walls and sheathed in plywood or OSB, so the vinyl question here is seldom about warming a cold wall. It is about how a panel behaves on long, flat elevations and how it is fastened to last through another forty winters.",
+  "Vinyl grows and shrinks with the air temperature. Between a January night and a July afternoon a full-length panel can change by roughly a quarter inch, so each nail is centred in its slot and driven to leave a small gap under the head, and every panel stays free to slide. A panel pinned tight has nowhere to go and ripples by its first summer. That waviness on a south wall is the mark of an installer who nailed vinyl as if it were wood.",
+  "Wind is the other load. Under the state building code, Westford's design wind speed is 116 mph, and a two-storey gable facing an open field takes that pressure across its full height. We compare the wind rating in the panel maker's literature with that figure, fasten at the spacing the maker requires to meet it, and lock the bottom course into a starter strip so it cannot be peeled up. Vents, light blocks and outlet mounts get their own mounting blocks, so no panel is screwed down to make an accessory sit flat."
+ ],
+ "materialHeading": "Insulated or standard panel",
+ "material": [
+  "Insulated vinyl carries a contoured foam backer glued to the panel. On a 1980s or 1990s wall it adds some warmth, but the bigger gain is a stiffer board that lies straighter over long runs and stands up to a thrown stone or a basketball. Standard vinyl in a thicker gauge is a fair alternative where the walls are already flat. Darker colours run hotter in the sun and move more, so ask whether the line you like is made for that colour. At the estimate, ask which line, which thickness and which trim package the price assumes."
+ ],
+ "permitHeading": "Filing the re-siding permit",
+ "permit": "Re-siding in Westford is applied for online through the town's permit portal and reviewed by the Building Department at Town Hall, 55 Main Street. We submit it as the contractor, under HIC #204634.",
+ "nearbyHeading": "A full vinyl job in Hudson",
+ "nearby": {
+  "projectId": "hudson-ma-siding",
+  "text": "We have not photographed a Westford job for the site yet. In Hudson, 15 miles southwest, we clad a gambrel-roof house from top to bottom in olive-green vinyl, and the photos show the finished walls and trim."
+ },
+ "faqs": [
+  {
+   "q": "Our house is from the late 1980s. Is the original siding finished?",
+   "a": "Check the sunny side first. Chalky colour, panels that crack when pressed on a cold morning, and seams that have pulled apart point to vinyl gone brittle. Fading alone can be lived with; brittleness cannot."
+  },
+  {
+   "q": "Will new vinyl hide a wavy wall?",
+   "a": "No. Vinyl follows the wall behind it. Where a wall bows, it is shimmed or furred out first, or the wave shows through in low light."
+  },
+  {
+   "q": "Is the housewrap part of the price?",
+   "a": "Yes. The scope names the drainable wrap, how its seams are taped and how each window and door is flashed before the first panel goes up."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed., Table 301.2(2); Town of Westford Building Department (read 2026-12-22); our project records."
+}

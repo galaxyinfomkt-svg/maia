@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "canton",
+ "meta": "Exterior trim in Canton, MA: fascia and soffit after ice dams, rotted corner boards and sills, Queen Anne porch parts copied in PVC or wood.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Canton homes: fascia, soffit, rake boards, corner boards, window casings and porch parts. Rotted wood goes back in cellular PVC or primed wood, profiles are matched or cut on site, and the estimate is written and free.",
+ "housesHeading": "Where rot starts on a house",
+ "houses": [
+  "Decay on a house usually begins in the trim. Fascia sits behind gutters that overflow in heavy rain and freeze solid in winter, corner boards wick water up from their bottom ends, and window sills that have lost their pitch hold a puddle against the casing. Peeling paint in a straight line just under the gutter, a soft spot at the foot of a corner board or a sill that dents under a fingernail are the signs worth looking for.",
+  "Ice makes it worse. The code puts Canton's ground snow load at 40 psf, and the town averages 24 days a year that stay below freezing from morning to night. Snow melting over a warm attic refreezes at the cold eave, builds an ice dam and pushes water up under the roof edge into the fascia and soffit. On a damaged eave we open the soffit to see how far the water travelled, replace what is soft, and check whether the attic is vented to keep that eave cold.",
+  "Victorian houses need more than flat stock. The historic inventory lists 26 Queen Anne and 17 Victorian Eclectic buildings in town, styles with turned porch posts, brackets, shaped rake boards and layered friezes. When a piece of that work rots, we copy its profile in wood or PVC so the replacement reads the same once painted."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house needs it",
+ "material": [
+  "Cellular PVC belongs wherever water lingers: fascia behind gutters, lower lengths of corner boards, sills, skirt boards and porch bases. It absorbs no water, so it cannot rot, and it accepts paint when a period colour is wanted. Wood still has its place, for a carved bracket or a profile that has to meet old paint lines, and it is primed on all faces before it goes up. Replacement soffit is vented to suit the attic, and new sills are pitched to throw water away from the wall."
+ ],
+ "permitHeading": "Repairs, lead and permits",
+ "permit": "Like-for-like trim replacement is usually treated as ordinary repair, with town officials deciding when a project needs a permit. Scraping or cutting old painted trim on a pre-1978 house is covered by the federal lead-safe rule, so ask how dust will be contained and cleaned.",
+ "nearbyHeading": "Porch and trim work we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The nearest trim work in our gallery is 34 miles west in Worcester, where a Dutch Colonial's worn cedar gave way to blue-grey vinyl and the front porch was rebuilt."
+ },
+ "faqs": [
+  {
+   "q": "Should rotted trim be wrapped in aluminum?",
+   "a": "No. Wrapping hides the rot and traps water against the wood. We cut out the bad wood and replace it with PVC or new primed stock."
+  },
+  {
+   "q": "Why does my soffit sag after winter?",
+   "a": "Usually water from an ice dam or a blocked gutter has soaked the soffit or the fascia behind it. We open the eave, replace the soft material, and look at the gutter and the attic venting."
+  },
+  {
+   "q": "Can you rebuild porch posts and railings?",
+   "a": "Yes. We repair or replace posts, railings, skirt boards and porch ceilings, matching the original profiles in wood or PVC."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS normals 1991-2020; Massachusetts Historical Commission inventory (MACRIS); EPA RRP rule; our project records."
+}

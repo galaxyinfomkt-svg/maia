@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "newton",
+ "meta": "Cedar shingle siding in Newton, MA: Shingle Style walls, new courses and woven repairs, hand-nailed with stainless fasteners over a drying gap.",
+ "answer": "Maia Construction hand-courses red and white cedar shingles on Newton homes and weaves single shingles into walls that need repair. Each shingle gets two corrosion-resistant nails, and the layer behind is built so the backs can dry. The estimate is written and free.",
+ "housesHeading": "Shingle walls in a wet, near-coastal city",
+ "houses": [
+  "Newton has a real stock of shingled architecture. The state's historic inventory lists 367 buildings here in the Shingle Style, the late Victorian manner that wraps the whole house, walls and sometimes porch posts, in cedar. On those houses the coursing lines, the flared bottom course and the way shingles turn a curved corner are part of the design, and a repair has to keep them.",
+  "Water is what a shingle wall fights. NOAA's 1991-2020 normals give the city about 48 inches of precipitation a year, and Newton lies 13 miles from the ocean, near enough for wind-driven rain off the east. Cedar copes with that as long as it can dry from both faces. Shingles nailed hard against building paper with no space behind stay damp, cup, split and gather moss on the shaded side.",
+  "So new work gets a rainscreen mat or a breathable underlayment behind it, the first course is kept clear of soil and mulch, and every joint is offset at least an inch and a half from the joint below. Nails are stainless or hot-dipped galvanised, two per shingle; plain steel rusts and leaves a dark streak running down from each head."
+ ],
+ "materialHeading": "Red or white cedar, natural or finished",
+ "material": [
+  "White cedar left natural weathers from honey to silver-grey. Red cedar is often stained or painted. Pre-finished shingles arrive with stain or primer applied at the mill, which saves a step on site and gives an even colour from the start. For a repair, expect new shingles to look lighter than the old wall for a season or two before they weather in. At the estimate, ask which species and grade is quoted, what the nails are made of and what goes behind the shingles."
+ ],
+ "permitHeading": "Districts and the permit",
+ "permit": "A shingled front in one of Newton's six local historic districts, such as Auburndale or Newton Upper Falls, can need the district commission's certificate before work starts, while a National Register listing alone places no limit on a private owner. Inspectional Services issues the building permit.",
+ "nearbyHeading": "A cedar wall we coursed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Fourteen miles north in Reading we hand-coursed western red cedar shingles on a gambrel-roofed addition, with new white trim and corner boards. The photos show the coursing and how the shingles die into the corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace a few shingles without redoing the wall?",
+   "a": "Yes. Damaged shingles are split out, the nails under them cut with a shingle ripper, and new ones slipped in and fastened beneath the course above. The patch reads lighter until it weathers."
+  },
+  {
+   "q": "Why are shingles cupping on one side of the house?",
+   "a": "Cupping often means the shingle cannot dry from behind, or that its face gets far more sun than its back. A damp, shaded wall and a wall with no gap behind it are typical cases, so we look under the shingles before quoting."
+  },
+  {
+   "q": "Should new cedar be treated right away?",
+   "a": "Pre-finished shingles are done at the mill. Natural shingles can be left to weather or treated, and the right timing depends on the product, so we follow the instructions for the one you choose."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS); NOAA RCC-ACIS normals 1991-2020; M.G.L. c. 40C; National Park Service National Register FAQ; our project records."
+}

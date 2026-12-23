@@ -1,0 +1,41 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "canton",
+ "meta": "Fiber cement siding in Canton, MA: rigid board on 1980s-2000s walls checked for flatness, snow-load clearances at roofs, ColorPlus or primed finish.",
+ "answer": "Maia Construction installs fiber cement siding on Canton homes: lap board, panel and trim that look like painted wood and do not rot. We set it with the gaps the manufacturer requires at roofs, decks and grade, flash behind every butt joint, and give a free written estimate.",
+ "housesHeading": "A rigid board on a modern wall",
+ "houses": [
+  "The typical Canton home was built in 1980, by the Census count, and 26% of homes come from the 1990s and 2000s. Walls from those years are generally plywood or OSB over regular framing, which suits fiber cement. The board is rigid, though, and it shows every hollow and bump when low sun rakes across it late in the day. So we run a straightedge over each wall and shim or plane the high and low spots before the first course goes on.",
+  "Weight changes the job. Fiber cement is heavier than vinyl, so it is fastened into studs or solid sheathing at the spacing the maker specifies, and long boards are carried by two people to avoid snapping them. Each cut is made with dust collection, since the board contains silica, and every cut edge is sealed before it goes up.",
+  "Snow is the Canton factor. The state code sets a ground snow load of 40 psf for the town, meaning 40 pounds on each square foot, and where a lower roof meets a sidewall, drifts sit against the siding and melt slowly. The manufacturer requires a gap between the bottom of the boards and the roof surface; we hold the same discipline at decks, patios and grade, with step and kick-out flashing in place before the board goes down."
+ ],
+ "materialHeading": "Factory finish or primed board",
+ "material": [
+  "Fiber cement comes two ways. Factory-finished board, such as James Hardie ColorPlus, arrives painted, with touch-up for cut ends and nail heads; primed board is painted on site after installation, which allows any colour but adds a painting step. Canton's Census median home value is $710,600, and on houses at that level owners tend to choose siding for its look as much as its upkeep: lap board for a traditional front, vertical panel with battens for a barn-style garage, smooth or wood-grain texture. The maker's warranty depends on installation to its instructions, which is why clearances and joint flashing are never trimmed to save time."
+ ],
+ "permitHeading": "Permit and older paint",
+ "permit": "Fiber cement re-siding is permitted work here, and we submit it to the Building Department. On a house from before 1978, removing old painted siding to make way for the board brings the federal lead-safe rule into play.",
+ "nearbyHeading": "Fiber cement we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The fiber cement job in our gallery is 25 miles northwest in Marlborough: HardiePlank lap siding on a new carriage house."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Factory-finished board is ready once installed and only needs touch-up on cuts. Primed board needs a full paint finish afterward. Because the board does not swell with moisture the way wood does, paint has a steadier surface to hold."
+  },
+  {
+   "q": "Will fiber cement burn?",
+   "a": "No. Fiber cement does not burn, which is one reason owners pick it for a garage set close to the house or a lot backing onto woods."
+  },
+  {
+   "q": "Can it go over my existing siding?",
+   "a": "We advise against it. The board needs a flat, solid wall to sit on, and old siding underneath makes that impossible to check."
+  }
+ ],
+ "derived": {
+  "26": "13+13"
+ },
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 780 CMR 10th ed., Table 301.2(2); evidenced brand from our Marlborough job; our project records."
+}

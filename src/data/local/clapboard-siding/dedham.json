@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "dedham",
+ "meta": "Clapboard siding in Dedham, MA: exposure, corner boards and casings on Colonial Revival and Federal houses, and local historic district review.",
+ "answer": "Maia Construction installs and restores clapboard siding on Dedham homes in primed wood, fiber-cement lap or vinyl clapboard. We match the reveal of the existing boards, repair corner boards and casings first, and lay out courses to meet the window heads. The written estimate is free.",
+ "housesHeading": "A town of old lap siding",
+ "houses": [
+  "The Massachusetts Historical Commission inventory lists 732 buildings in Dedham, 350 of them dated to the 1800s and 45 to before 1800, the oldest dated 1637. Colonial Revival is the style recorded most often, with 179 entries, and Federal accounts for 67. Both are lap-sided styles at heart: narrow boards, plain corner boards and casings that frame each window without fuss. On houses like these the siding is part of the design, and small details decide whether new work looks right.",
+  "The detail people notice without knowing why is exposure, the strip of each board left showing. Old clapboard was often laid with a narrow reveal, and some walls tighten it near the foundation. On a partial wall we measure the existing reveal and match it exactly. On a full wall we lay the courses out from the sill line up, so a board edge lands evenly at the top of each window instead of leaving a sliver above the head casing.",
+  "Trim comes before boards. Corner boards rot from the bottom, the water table at the base of the wall holds rain, and a casing with no drip cap feeds water into the end grain of every clapboard butting against it. We repair or replace those pieces first, so the new siding closes against solid wood. An aluminium-wrapped corner board gets opened, since the metal hides whatever has gone soft beneath it."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl in a clapboard profile",
+ "material": [
+  "Clapboard names the shape of the board, and three materials make it. Primed wood, pine or cedar, is the faithful choice on a period house; every board is primed on the back as well as the face, so moisture cannot cup it from behind. Fiber-cement lap holds paint well and does not rot, though it is heavier and must stay clear of roofs and grade. Vinyl clapboard asks the least upkeep, but its thinner shadow line reads differently from wood on an old facade."
+ ],
+ "permitHeading": "Historic districts in Dedham",
+ "permit": "Dedham has three local historic districts: Connecticut Corner, Federal Hill, and Franklin Square - Court Street. Inside them, a visible change of siding material can need a certificate from the commission before work begins. The Dedham Village and Mother Brook Lower Mill Pond National Register districts do not, on their own, limit what an owner does. The building permit itself goes through the town's OpenGov portal.",
+ "nearbyHeading": "Lap siding and custom trim up north",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest photographed clapboard-profile job is a Woburn ranch 16 miles north, where new vinyl lap siding went on and we cut curved PVC trim on site to fit around a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Can you replace only the rotten clapboards?",
+   "a": "Yes, on wood clapboard. We cut out the damaged boards, slide new ones under the course above, and stagger the joints so the patch does not line up in a column."
+  },
+  {
+   "q": "Is vinyl clapboard allowed in a local historic district?",
+   "a": "That is the commission's decision, made house by house. We can bring samples of the boards for your application and order nothing until the commission rules."
+  },
+  {
+   "q": "Where should wood clapboard be nailed?",
+   "a": "Into the studs where possible, with corrosion-resistant nails placed just above the board below so each nail holds one board only. Nailing through two boards at once pins them together and splits them as they move."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; National Park Service National Register FAQ; Town of Dedham Building Department pages (read 2026-12-22); our project records."
+}

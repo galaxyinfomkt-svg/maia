@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "dedham",
+ "meta": "Exterior trim in Dedham, MA: fascia and soffit under a 40 psf snow load, ice-dam damage, and the wide frieze boards of Greek Revival houses.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Dedham homes: fascia, soffit, rake boards, corner boards, window casings and porch trim. Rotten wood comes out, the cause is fixed, and cellular PVC or primed wood goes back in the original profile. The estimate is free and written.",
+ "housesHeading": "Snow, ice and the roof edge",
+ "houses": [
+  "The state code gives Dedham a ground snow load of 40 psf (pounds on each square foot of roof), and the climate record counts an average of 24 days a year when the temperature never climbs above freezing. Those two numbers together are the recipe for ice dams. Attic heat melts snow on the upper roof, the water refreezes at the cold eave, and the next thaw backs up under the shingles and behind the gutter. The fascia board is the first wood it reaches.",
+  "Fascia rot shows as a gutter that pulls away or tips outward, paint peeling in a stripe just below it, and soffit panels that sag or stain near the corners. Behind an aluminium gutter the board can stay rotten for years unseen. We take the gutter down, cut back to sound wood and probe the rafter tails; if their ends are soft, they are sistered before new fascia goes on.",
+  "Dedham's older streets add a second kind of trim. The Massachusetts Historical Commission records 106 Greek Revival buildings in town, a style built on broad frieze boards under the eaves, flat pilasters at the corners and heavy door surrounds. Those are wide, flat runs of old pine whose joints open with age, and water enters along their top edges. Because the profile is what gives these houses their look, we copy it piece for piece."
+ ],
+ "materialHeading": "PVC where water sits, wood where it shows",
+ "material": [
+  "Cellular PVC does not rot and holds paint, which makes it the right stock for fascia, the lowest part of a corner board, and any sill or water table that collects rain. Where a period house needs a moulded edge, the piece can be milled in wood or routed in PVC to the existing pattern. Soffits get vented panels sized to the attic, because a soffit with no intake air keeps the roof deck warm and feeds the next ice dam."
+ ],
+ "permitHeading": "Rules for trim",
+ "permit": "Swapping rotted trim for the same profile is generally an ordinary repair, and the Building Department at Dedham Town Hall decides whether a permit applies. Inside the Connecticut Corner, Federal Hill or Franklin Square - Court Street local districts, a new material on a cornice seen from the street may first need the commission's certificate.",
+ "nearbyHeading": "Trim carpentry in our photos",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The nearest photographed job with trim carpentry is in Worcester, 33 miles west: a Dutch Colonial where worn cedar came off, new vinyl went on and the front porch was rebuilt. It shows porch and trim work, not a Greek Revival cornice."
+ },
+ "faqs": [
+  {
+   "q": "Will heat cables stop my fascia from rotting?",
+   "a": "They can keep a channel open, but they treat the symptom. Ice dams start with heat escaping into the attic, so air sealing and soffit intake do more for the trim. We fix the wood and point out where the attic lacks air."
+  },
+  {
+   "q": "Can you match a moulding nobody sells anymore?",
+   "a": "Yes. We take a short sample off the house or trace the profile, then mill or route new stock to it, so the replaced length runs in line with the original."
+  },
+  {
+   "q": "Should rotted trim just be wrapped in aluminium?",
+   "a": "We advise against it. Wrapping hides soft wood and traps water at the seams; replacing the bad board with PVC or primed wood removes the cause."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); NOAA RCC-ACIS, PRISM 1991-2020; Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; Town of Dedham Building Department pages (read 2026-12-22); our project records."
+}

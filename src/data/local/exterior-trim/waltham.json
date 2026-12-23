@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "waltham",
+ "meta": "Exterior trim in Waltham, MA: mansard cornices, fascia and soffits hit by ice dams, corner boards and sills rebuilt in PVC or wood. Free written estimate.",
+ "answer": "Maia Construction rebuilds exterior trim on Waltham houses: fascia, soffits, rake and corner boards, casings, porch trim and the cornices of mansard roofs. Rotted wood is replaced with cellular PVC where water sits and with wood where the house calls for it, under a free written estimate.",
+ "housesHeading": "From mansard cornices to plain fascia",
+ "houses": [
+  "Waltham's trim runs from ornate to plain. The state inventory counts 46 Second Empire buildings in the city, houses with a mansard roof whose lower slope ends in a heavy cornice with brackets and, often, a gutter built into the cornice itself. When the metal lining of that built-in gutter fails, water runs into the tops of the brackets and the frieze below, and the rot spreads out of sight.",
+  "Ice is the next problem. NOAA's normals count 27 days a year in Waltham when the temperature never climbs above freezing, enough for ice dams to build at the eaves. Meltwater backs up behind the ice, gets behind the fascia and into the soffit, and rots both from the inside. A line of peeling paint under the eave and soffit boards that give under a thumb are the outward signs.",
+  "Plainer houses fail lower down: the bottom of a corner board standing in splash-back, a window sill that holds water instead of shedding it, porch posts and skirt boards near the ground. These are small pieces with large consequences once the rot reaches the framing, so they are opened and probed before the job is priced."
+ ],
+ "materialHeading": "PVC where water sits, wood where the profile matters",
+ "material": [
+  "Cellular PVC goes wherever water collects: fascia, sills, the lower ends of corner boards, porch skirts. It does not rot, and it can be milled, glued and painted. Wood stays where a profile has to match, such as a bracket, a crown moulding or a turned post, and those pieces are copied in wood or PVC from the originals. Every new sill is pitched away from the wall, and new soffit gets vent area sized to the attic above it."
+ ],
+ "permitHeading": "Repairs, porches and old paint",
+ "permit": "Replacing trim like for like is generally ordinary repair; rebuilding a porch or changing its structure can need a permit, and the building department decides. With no local historic district in the city, switching wood trim to PVC on a street front needs no commission approval. Scraping old painted trim on a pre-1978 house falls under federal lead-safe rules.",
+ "nearbyHeading": "A rebuilt porch in Worcester",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "Thirty miles west, in Worcester, a Dutch Colonial got a rebuilt front porch when its worn cedar shingles were replaced with blue-grey vinyl. The porch is the trim work to look at in those photos."
+ },
+ "faqs": [
+  {
+   "q": "Why does fascia rot behind the gutter?",
+   "a": "The gutter hides it and holds water against it. Ice dams and clogged gutters push water behind the board, and it rots from the back while the face still looks painted."
+  },
+  {
+   "q": "Can a mansard cornice be rebuilt to look the same?",
+   "a": "Yes, piece by piece: profiles are measured and damaged sections copied. The built-in gutter lining has to be watertight before the new trim closes over it, so that repair comes first."
+  },
+  {
+   "q": "Does PVC trim move with temperature?",
+   "a": "It grows and shrinks along its length more than wood does, so long runs are joined with glued scarf joints and fastened closely, and joints are planned where they will not show."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; EPA RRP rule; our project records."
+}

@@ -5,7 +5,7 @@
  "zip": "02026",
  "isShopTown": false,
  "fromShop": {
-  "straightMiles": 42,
+  "straightMiles": 41,
   "direction": "east",
   "roadMiles": 52,
   "minutesNoTraffic": 70,
@@ -143,6 +143,12 @@
   "nightsAtOrBelowZeroF": 3,
   "precipitationInches": 50,
   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+ },
+ "researched": {
+  "permitOffice": "Town of Dedham Building Department, Town Hall (Ames Building), 450 Washington Street. Building permit applications are filed online through the town's OpenGov permitting portal.",
+  "source": "https://www.dedham-ma.gov/town-departments/building/online-permitting ; https://www.dedhamma.gov/town-departments/building",
+  "checked": "2026-12-22",
+  "note": "Read through a search summary of the town's own pages; the pages refused a direct fetch."
  },
  "nearestTownsWeServe": [
   {
@@ -346,7 +352,6 @@
   "35",
   "40",
   "41",
-  "42",
   "45",
   "47",
   "50",
@@ -373,6 +378,7 @@
   "261",
   "323",
   "350",
+  "450",
   "578",
   "732",
   "780",

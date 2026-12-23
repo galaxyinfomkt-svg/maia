@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "newton",
+ "meta": "Clapboard siding in Newton, MA: Colonial Revival and Queen Anne walls in wood, fiber cement or vinyl lap, with exposure and trim kept true.",
+ "answer": "Maia Construction installs and replaces clapboard on Newton houses in primed wood, fiber-cement lap or vinyl clapboard. We match the original exposure, lay the courses out to the window heads, and repair corner boards and casings before any new board goes on. The written estimate is free.",
+ "housesHeading": "A city of recorded houses",
+ "houses": [
+  "Few places in the state have so many houses on record. The Massachusetts Historical Commission inventory holds 7,333 entries for Newton, and the style it records most often is Colonial Revival, with 1,906 buildings, ahead of Queen Anne with 798 and Italianate with 388. All three were built to be clapboarded, and the boards are only half of the look: corner boards, the water table at the base and the casings around each window give the wall its proportions.",
+  "Exposure is the first thing we measure. Older wood walls often run a narrow reveal, sometimes narrower on the front than on the sides, and a Queen Anne may switch to shingles at the second floor or in the gable. A partial repair has to match what is there to a fraction of an inch. A full re-side is laid out with a story pole, so a course lands just above each window head and under each sill instead of leaving a thin sliver of board.",
+  "Trim comes before boards. Aluminium wrap from an earlier renovation often covers corner boards and casings, and it hides rot because water that gets behind it cannot get out. We take the wrap off, repair or replace the wood underneath, and set new clapboards against sound, primed trim."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl lap",
+ "material": [
+  "Primed pine or cedar clapboard, back-primed before it goes up, keeps the exact look of the original and can be painted any colour, but asks for repainting on a cycle. Fiber-cement lap gives the same straight shadow line without rot and comes primed or factory-finished. Vinyl clapboard needs the least upkeep and looks least like the original up close, since its bottom edge is thinner. Inside a local historic district, the commission may have a view on which one faces the street."
+ ],
+ "permitHeading": "Local districts and the permit",
+ "permit": "Newton has six local historic districts, among them Chestnut Hill, Lasell Neighborhood and Newtonville. In one of them, a change to clapboard or trim visible from a public way can require the commission's certificate before work begins. Outside them, Inspectional Services decides whether a repair needs a permit.",
+ "nearbyHeading": "Lap siding around shaped openings",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "In Woburn, ten miles north, a full exterior on a ranch included new lap siding, replacement windows and curved PVC trim cut on site to fit a Palladian arch. It is not a period wood house, but the photos show lap courses meeting custom casings."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the clapboard on our addition to the main house?",
+   "a": "We measure the old boards first: thickness, exposure and the shape of the butt. Where that size is no longer stocked, we say so before quoting and show you the nearest option."
+  },
+  {
+   "q": "Is it worth keeping the original wood?",
+   "a": "Where the boards are sound and only the paint has failed, often yes, and that is a painting job. Where many boards are split or soft, new back-primed boards usually make more sense."
+  },
+  {
+   "q": "Do old painted clapboards contain lead?",
+   "a": "Paint on a house built before 1978 may, and disturbing it falls under federal EPA rules. Ask any contractor, in writing, how the work will be contained and cleaned up."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; M.G.L. c. 40C; EPA RRP rule (40 CFR 745); our project records."
+}

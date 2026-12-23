@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "newton",
+ "meta": "Vinyl siding in Newton, MA: insulated or standard panels on single homes and two-families, hung loose and nailed to the city's 119 mph wind figure.",
+ "answer": "Maia Construction installs vinyl siding on Newton homes, insulated or standard, hung over a drainable housewrap so each panel can move with the weather. Our own crew does the work, the estimate is written and free, and the state registers us as HIC #204634.",
+ "housesHeading": "Single homes, two-families and the wind figure",
+ "houses": [
+  "Newton is far from a city of only single-family houses. The Census puts 55% of its homes in single-family buildings and 23% in buildings of two to four units; 5,277 homes sit in two-unit structures alone. A two-family is tall, often with stacked porches on the front and a long, flat side wall that climbs two full storeys to the eaves. On a wall that tall, vinyl nailed tight gives itself away first: the courses ripple in afternoon sun because the panels were never given room to grow.",
+  "Vinyl lengthens and shrinks with temperature, by about a quarter inch along a panel between a January night and a July afternoon. So each nail goes in the centre of its slot and stops short of the flange, leaving the panel free to slide. At corner posts and in the J-channel around windows we leave the gap printed on the carton, a little wider when we hang panels in cold weather, because a cold panel is already at its shortest.",
+  "The state building code assigns Newton a design wind speed of 119 mph. Every vinyl line carries a published wind rating, and that rating holds only when the nail spacing and the lock along the bottom of each panel are done to the maker's instructions. We compare the rating with the code figure before ordering, and on the exposed gable of a tall two-family we use the closer nail spacing those instructions call for."
+ ],
+ "materialHeading": "Insulated or standard panel",
+ "material": [
+  "A foam-backed panel is stiffer, lies flatter across a long wall and adds a layer of insulation outside the studs. On a house whose walls were never insulated, that layer is worth the most, and it also hides small waves in old sheathing. Standard vinyl in a heavier gauge costs less and suits a wall that is already flat and insulated. At the estimate, ask to hold both panels side by side, read the thickness printed on each carton, and confirm the starter strip, trim and soffit come from the same line so the colours age together."
+ ],
+ "permitHeading": "Filing in Newton",
+ "permit": "Re-siding a Newton house needs a building permit from the Inspectional Services Department at City Hall, 1000 Commonwealth Avenue. Applications go in online through the city's OpenGov portal, and we file as the contractor under our HIC registration.",
+ "nearbyHeading": "A vinyl job to look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have no photographed Newton job yet. Eight miles southwest in Natick, a split-level was stripped and re-clad in grey vinyl over its original brick base, finished with black shutters and white trim; the photos show how the panels end against the masonry."
+ },
+ "faqs": [
+  {
+   "q": "Can you side our two-family one wall at a time?",
+   "a": "Yes. We work one elevation at a time so both units have a closed, weather-tight wall at the end of each day, and we tell both households which side comes next."
+  },
+  {
+   "q": "Can we pick a dark colour?",
+   "a": "Dark panels absorb more sun and move more, so makers offer them only in certain lines. Check that the colour exists in the line you choose and that its instructions allow it on a sunny wall."
+  },
+  {
+   "q": "Does housewrap matter under vinyl?",
+   "a": "It does. Vinyl sheds most rain but some always gets behind at laps and channels. A drainable wrap with taped seams, flashing at every opening and a kick-out where a roof edge meets a wall send that water back out."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); City of Newton Inspectional Services (read 2026-12-22); our project records."
+}

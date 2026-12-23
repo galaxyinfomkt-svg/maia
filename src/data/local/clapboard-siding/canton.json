@@ -1,0 +1,38 @@
+{
+ "service": "clapboard-siding",
+ "city": "canton",
+ "meta": "Clapboard siding in Canton, MA: Italianate, Federal and Greek Revival fronts, exposure matched board by board, trim first. Wood, fiber cement or vinyl.",
+ "answer": "Maia Construction installs and repairs clapboard on Canton homes in primed wood, fiber cement lap or vinyl clapboard, together with the corner boards, casings and water table that frame it. On older houses we match the exposure of the existing boards and fix the trim before any new siding goes up. Estimates are free and in writing.",
+ "housesHeading": "Clapboard on Canton's older fronts",
+ "houses": [
+  "Lapped boards are the oldest wall finish in Canton's housing. The Massachusetts Historical Commission has inventoried 421 buildings in town, and the styles it records most often include Italianate (59), Federal (35) and Greek Revival (33), all built in clapboard. The Census dates 11% of homes to before 1940. On those houses the boards are half the story: proportion comes from the corner boards, the frieze under the eaves and the width of the casings, and new siding that ignores them flattens the whole front.",
+  "Exposure is the measurement that matters most. It is the visible height of each board, and on a Federal or Greek Revival elevation it can be narrower than a stock lap product. For a partial wall we match the existing board exactly; for a full elevation we lay out the courses from the sill line to the window heads, so a whole board meets the top of each casing instead of a thin sliver.",
+  "Trim is repaired before boards are hung. A rotted water table, a corner board soft at its foot or a casing split at the sill is rebuilt first, because new clapboard butted against bad trim will rot at the joint. Where an earlier job wrapped the trim in aluminum, we take the wrap off: it hides decay and holds water against the wood."
+ ],
+ "materialHeading": "Wood, fiber cement or vinyl clapboard",
+ "material": [
+  "Primed pine or cedar is the faithful choice on a period front, provided every board is primed on the back and on cut ends before installation, so it takes paint evenly and does not cup. Fiber cement lap will not rot and keeps paint well, though it is heavier and its fixed widths may not line up with an original exposure. Vinyl clapboard asks the least upkeep and suits later houses and secondary walls; on a Federal front its thin butt edge and plastic corner posts read clearly as replacement. We bring samples of each so you can hold them against your own boards."
+ ],
+ "permitHeading": "Historic listings and the permit",
+ "permit": "No local historic district exists in Canton, so no commission rules on siding material. The Canton Corner Historic District and the Blue Hills Reservation Parkways sit on the National Register, a listing that places no limits on what a private owner does with private funds. The ordinary building permit still applies, and we file it.",
+ "nearbyHeading": "Clapboard and trim we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest photographed clapboard work is 22 miles north in Woburn, on a ranch that received new vinyl siding and replacement windows, with curved PVC trim cut on site to follow a Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Can you match the clapboard on an older house?",
+   "a": "In most cases. We measure the exposure and butt thickness of your boards, find the closest wood or fiber cement stock, and lay the new courses so they line up with the old ones at every corner."
+  },
+  {
+   "q": "Is original clapboard worth keeping?",
+   "a": "Often, when most boards are sound and only some are split or rotted. Replacing single boards and the failing trim, then painting, preserves the original wall. Where most boards have cupped or paint fails again within a few seasons, new clapboard is the better spend."
+  },
+  {
+   "q": "Does vinyl clapboard need different trim?",
+   "a": "Vinyl comes with its own corner posts and channels. On a house where the trim matters, we can run PVC or wood corner boards and casings instead and fit the vinyl against them."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); National Park Service, National Register FAQ; our project records."
+}

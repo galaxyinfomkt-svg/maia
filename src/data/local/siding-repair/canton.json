@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "canton",
+ "meta": "Siding repair in Canton, MA: storm-torn and cracked vinyl, leaks that surface feet from the damage, and matching faded panels on an older wall.",
+ "answer": "Maia Construction repairs siding on Canton houses: blown-off or cracked vinyl, holes, storm damage and leaks that appear indoors. We trace where water really enters before replacing anything, match panels as closely as aged stock allows, and quote the repair in writing at no charge.",
+ "housesHeading": "Where the water goes after it gets in",
+ "houses": [
+  "Canton's town centre averages 51 inches of precipitation a year in the NOAA normals for 1991 to 2020, and plenty of it arrives sideways in coastal storms. Water that slips past a damaged panel rarely stays put. It runs down the housewrap and along the top of a window head, and it can surface as a ceiling or wall stain several feet from the crack you can see outside. So we start at the stain and work outward, pulling panels above and beside it, checking the flashing at the nearest opening and the joint where a roof edge meets the wall.",
+  "Cold turns vinyl brittle. On average the town sees 24 days a year when the thermometer never climbs above freezing, and a panel hit by a shovel, a ladder or ice sliding off a roof on such a day can shatter where it would otherwise flex. Breaks of that kind tend to sit low on the wall and under the eaves.",
+  "Wind leaves a different mark. A panel that came loose in a gust has usually lost the lock along its bottom edge, or its nailing hem has torn. With the hem intact we can re-lock and re-nail it; torn, it is swapped. We photograph each damaged section before and after, which is what an adjuster asks for on a storm claim."
+ ],
+ "materialHeading": "Matching siding that has aged",
+ "material": [
+  "Fresh panels in the same make and colour seldom match a wall that has spent years in the sun, and many older profiles are no longer produced. The practical answer is to borrow. We take sound panels from a hidden elevation, behind a deck or at the back of a garage, use them in the visible repair, and hang the new stock where nobody looks. When a profile has been discontinued, we bring samples of the nearest current one and compare them on your wall in daylight. If damage reaches the sheathing across a wide area, we say so plainly: past a certain point, replacing the wall is the wiser spend."
+ ],
+ "permitHeading": "Small repairs and the rules",
+ "permit": "A few panels are normally treated as minor repair; the town's building officials decide when a fix has grown into re-siding a wall. Opening old painted trim to chase a leak on a pre-1978 house brings in federal lead-safe practice, so ask how the dust will be kept in.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "Can you fix only the panels the storm took?",
+   "a": "Yes, when the surrounding siding is sound. We reconnect or replace the damaged courses and use borrowed panels where the colour has faded."
+  },
+  {
+   "q": "My ceiling stain is nowhere near the broken siding. Could they be related?",
+   "a": "They can. Water travels on the wrap and along framing, so the source is often a few feet above or to one side, at a window head or a roof-to-wall corner."
+  },
+  {
+   "q": "When is repair no longer worth it?",
+   "a": "When panels on the sunny side crack under thumb pressure on a cold morning, the vinyl has reached the end of its life and repairs will keep multiplying. We tell you when a house has reached that point."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 normals; EPA RRP rule, 40 CFR 745; our project records."
+}

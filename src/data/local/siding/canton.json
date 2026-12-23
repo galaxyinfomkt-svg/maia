@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "canton",
+ "meta": "Vinyl siding in Canton, MA: panels nailed for the town's 122 mph design wind, hung loose for 123 frost nights a year, over a taped drainable wrap.",
+ "answer": "Maia Construction installs standard and insulated vinyl siding on Canton homes, hung loose in its nailing slots over a taped, drainable housewrap so each panel can move with the seasons. Our crew drives 59 road miles from the Charlton shop by way of I-90 and I-95, and every estimate is written and free.",
+ "housesHeading": "Wind, frost and a plastic wall",
+ "houses": [
+  "Canton lies 13 miles from salt water, near enough that the state building code assigns it a design wind speed of 122 mph. That figure decides how vinyl is fastened. Each panel line is tested by its maker and given a wind rating, and the rating holds only when nails go through the slot into solid wood at the spacing printed in the installation guide. Before ordering for a tall gable or an exposed elevation, we set the panel's published rating against the code number, and where the margin is thin we move to a heavier panel or closer nailing.",
+  "Frost is the second force. NOAA normals show 123 nights a year at or below freezing at the town centre. Vinyl shrinks in cold and grows in sun, by about a quarter inch along one panel between a January night and a July afternoon, and in spring and fall it makes that trip almost daily. Driven tight, a panel cannot slide, so it bows outward in summer heat and can split at the fastener in winter. We leave each nail head a dime's thickness proud of the hem, centred in its slot, and leave room at every J-channel and corner post for the ends to travel.",
+  "Behind the panel is the layer that actually keeps the framing dry. Vinyl sheds most rain, yet some always gets past the laps in a driving storm, so the wrap beneath has to carry it down and out. We lap that wrap shingle-fashion, tape its seams, flash each window and door head, and fit kick-out flashing wherever a roof edge dies into a sidewall, because that corner pours roof water straight into the wall when left bare."
+ ],
+ "materialHeading": "Standard or insulated panel",
+ "material": [
+  "Insulated vinyl carries a contoured foam backer glued to the panel. The foam stiffens the face, so long runs look flatter and a stray ball or a ladder foot is less likely to crack it, and it adds a continuous blanket over the studs, which pays most on a wall built with little or no cavity insulation. Standard vinyl in a thicker gauge costs less and suits a newer house whose cavities are already filled. Colour deserves a look as well: darker panels absorb more heat and move more, so we read the maker's guidance on colour before ordering, and we hold samples against your house in daylight rather than choosing from a brochure."
+ ],
+ "permitHeading": "Filing the re-side",
+ "permit": "Re-siding is work Canton's Building Department expects a permit for, and we submit the application as the contractor with our HIC registration on it. The office sits in Memorial Hall at 801 Washington Street, and its inspectors decide whether a small patch is ordinary repair.",
+ "nearbyHeading": "Vinyl work you can look at",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "We have not photographed a Canton job yet. The closest vinyl project on the site is 13 miles northwest in Natick, a split-level stripped and re-clad in grey vinyl above its original brick base, finished with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Will vinyl hold on through a nor'easter here?",
+   "a": "It will when the panel's wind rating meets the 122 mph code figure and every course is nailed to the maker's schedule. Blow-offs tend to begin at a panel that was nailed too tight or missed the stud line."
+  },
+  {
+   "q": "Why does my siding ripple on hot afternoons?",
+   "a": "Panels driven hard against the wall have no room to expand, so they bow. The cure is to release and re-nail them, or replace them where the slots have torn."
+  },
+  {
+   "q": "Should trim be chosen at the same time as the panels?",
+   "a": "Yes. Corner posts, window surrounds and soffit ordered with the siding come from the same colour run, and the flashing at each opening is done once instead of twice."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA RCC-ACIS normals 1991-2020; distance from the Charlton shop by road; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "newton",
+ "meta": "Fiber-cement siding in Newton, MA: HardiePlank on post-war Capes and ranches, with flat walls checked, butt joints flashed and clearances kept.",
+ "answer": "Maia Construction installs fiber-cement lap siding on Newton homes, including James Hardie's HardiePlank, the board we put on a carriage house in Marlborough. It is cut with dust control and fastened to the maker's instructions, and the written estimate costs nothing.",
+ "housesHeading": "Post-war walls and a heavy board",
+ "houses": [
+  "Around Newton's older villages sits a ring of houses built after the war. The Massachusetts Historical Commission inventory for the city records 704 buildings it classes as Postwar Traditional and 522 ranches, and the Census dates 12% of today's homes to the 1950s. Those houses tend to have long, low walls with few breaks. That is the wall where fiber cement reads most like painted wood, and also where every flaw under it is easiest to see.",
+  "Raking light is the test. When the sun is low across a ranch wall, a bowed stud or a patch of sheathing that sits proud throws a shadow down the whole run of board. Before we price, we run a straightedge along the wall. Where it rocks, the fix is shimming or planing, done before the wrap goes on, because a rigid plank will not bridge a hollow the way a flexible panel does.",
+  "Weight changes the plan as well. Fiber cement is much heavier than vinyl, so each plank is nailed into framing at the spacing its maker sets, blind-nailed under the next course where the profile allows. Butt joints get a flashing strip behind them, every cut edge is sealed, and the bottom course is held clear of soil, of any roof below and of deck boards, so the plank never stands in water."
+ ],
+ "materialHeading": "Factory colour or primed board",
+ "material": [
+  "The plank comes two ways. Factory-finished ColorPlus arrives painted, so the only field painting is touch-up at cuts and nail heads. Primed board is painted after it goes up, which opens any colour but adds a paint job now and repainting later. On a post-war house in a plain colour, factory finish often makes sense; a period scheme with several trim colours may call for primed. Ask which one the quote assumes, and ask that the install follow the maker's written instructions, since its warranty depends on them."
+ ],
+ "permitHeading": "Permit and what may be under the old wall",
+ "permit": "Newton's Inspectional Services Department issues the permit, and the application is made through its online portal. On a mid-century house, an older layer of asbestos-cement shingle can turn up under later siding; MassDEP regulates its removal, so settle how the quote treats it before the wall is opened.",
+ "nearbyHeading": "Fiber cement we have photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "Our photographed example is 18 miles west in Marlborough: a new carriage house clad in HardiePlank lap. It shows the plank, its corners and its trim on new framing; it does not show a post-war tear-off."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Factory-finished plank needs only touch-up at the cuts when it is installed. Primed plank must be painted soon after it goes up. Either one will want fresh paint in time."
+  },
+  {
+   "q": "Is cutting it next to the house safe?",
+   "a": "The dust contains silica, so we cut with shears or with a saw fitted with dust collection, at a station set away from open windows and cleaned up daily."
+  },
+  {
+   "q": "Can the siding run right down to the ground?",
+   "a": "No. The bottom edge stays above the soil and above any roof, step or deck it meets, at the distances in the maker's instructions, so the board cannot wick water."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS; US Census ACS 2020-24 (B25034); 310 CMR 7.15; our project records."
+}

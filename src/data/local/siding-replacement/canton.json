@@ -1,0 +1,42 @@
+{
+ "service": "siding-replacement",
+ "city": "canton",
+ "meta": "Siding replacement in Canton, MA: tear-off to the sheathing on mid-century houses, layers hidden underneath, lead and asbestos rules, set repair rate.",
+ "answer": "Replacing siding on a Canton house means removing every old layer down to the sheathing, repairing what turns up, and rebuilding the weather barrier before anything new is hung. Maia Construction prices the tear-off, the repairs at an agreed rate and the new cladding in one written scope, and the estimate costs nothing.",
+ "housesHeading": "What comes off a mid-century wall",
+ "houses": [
+  "Census figures place 27% of Canton's homes before 1960, and 24% in the 1950s and 1960s combined. Houses of that generation have often been re-clad once already, and the earlier cladding was frequently left where it was: wood clapboard beneath aluminum, or cement-asbestos shingle beneath vinyl. A wall can be two layers deep, so before pricing the tear-off we lift a sample at a corner, behind a downspout or along the bottom course and count what is there.",
+  "Stripping to the boards is the only honest way to read a wall. We look for sheathing gone soft below window sills, a sill plate stained dark by years of splashback, and band joists where a deck ledger was bolted on without flashing. Every repair is photographed before it is closed in, so each line on the invoice matches something you have already seen.",
+  "Covering the old siding is quicker, and some bids propose it. We rarely recommend it. Furring strips over a wavy wall reproduce the waves, window and door casings end up sunk behind the new surface, and any moisture already in the sheathing stays sealed under a fresh skin.",
+  "Replacement rather than repair usually comes due with the first cladding a house wore: vinyl that cracks when pressed on a cold morning, aluminum that chalks onto your hand and dents at a touch, painted clapboard that peels again a season after painting, or asbestos-cement shingle with broken corners."
+ ],
+ "materialHeading": "Choosing what goes back on",
+ "material": [
+  "Once the wall is bare, the new cladding is free of any tie to the old one. Vinyl, fiber cement lap, cedar shingle and primed clapboard all start from the same prepared surface: sound sheathing, a drainable housewrap with taped seams, and pan and head flashing at every opening. Each material has its own page on this site. At the estimate we walk the house with you and point out which elevations take the hardest weather, which often steers the decision more than colour charts do."
+ ],
+ "permitHeading": "Lead, asbestos and the permit",
+ "permit": "Half of Canton's homes (50%) predate 1980; on any built before 1978, disturbing painted siding brings in the federal lead-safe renovation rule, so get each bidder's dust plan in writing. Cement-asbestos found under a later layer falls under MassDEP rules for removal and disposal, and the whole re-side is filed with the town for a permit by us.",
+ "nearbyHeading": "A whole-house tear-off we photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "The nearest full replacement in our gallery is 16 miles northwest in Framingham: a Cape whose old siding came off entirely and went back in navy-blue vinyl."
+ },
+ "faqs": [
+  {
+   "q": "Can you tell how many layers I have before work starts?",
+   "a": "Usually. Lifting one panel at a corner or the bottom course shows the edge of each layer. The count goes into the estimate so the disposal is priced correctly."
+  },
+  {
+   "q": "What happens if the rot is worse than expected?",
+   "a": "You see the photographs before the wall is closed, and the repair is billed at the rate written into the scope. Nothing beyond that is added without your signature."
+  },
+  {
+   "q": "Can we stay in the house during the tear-off?",
+   "a": "Yes. Noise runs through working hours, windows near the active wall should stay shut, and the paths to your doors stay clear and swept."
+  }
+ ],
+ "derived": {
+  "24": "12+12"
+ },
+ "sources": "US Census ACS 2020-24 (B25034); EPA RRP rule, 40 CFR 745; 310 CMR 7.15; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "waltham",
+ "meta": "Cedar shingle siding in Waltham, MA: hand-coursed walls that dry from behind through 129 frost nights a year, plus weaving into sound walls. Free estimate.",
+ "answer": "Maia Construction installs and repairs cedar shingle walls on Waltham houses, coursing each shingle by hand over a layer that lets the backs dry. We weave new shingles into sound walls, re-shingle whole elevations, and put the price in a free written estimate.",
+ "housesHeading": "Freeze, thaw and the back of the shingle",
+ "houses": [
+  "Cedar's enemy here is water that freezes. NOAA's normals give Waltham about 129 frost nights a year, anywhere from 107 to 150 depending on the winter, and 27 days when the air never rises above freezing. A shingle that stays wet on its back through those cycles cups, splits along the grain and works loose from its nails. The remedy is to let the back of every course dry, with a rainscreen mat or a breathable underlayment between the shingles and the sheathing.",
+  "Fastening is the next place a shingle wall fails. Each shingle gets two nails, stainless steel or hot-dipped galvanized, set just above the line the next course will cover. Plain steel nails rust within a few seasons and draw black streaks down the face from every nail head. Joints are offset at least an inch and a half from the joints in the course below, so water running down a gap lands on solid wood instead of on paper.",
+  "The bottom course is where cedar rots first. Kept clear of soil, mulch and the snow that drifts against a foundation, it lasts; buried, it wicks water up into the wall. The normals also count 3 nights a year at or below zero, and split shingles along the base after a hard January can be a sign of a wall that was never given room to dry."
+ ],
+ "materialHeading": "Red or white, natural or pre-finished",
+ "material": [
+  "Western red cedar holds its shape well and takes a stain evenly. Eastern white cedar is the classic New England shingle and weathers to an even silver. Left natural, either one turns from honey to grey over a few years, and the side facing the weather turns first. Pre-finished shingles come primed or stained on all faces before they arrive, which slows the cupping that starts when a bare back soaks up water, and they spare a ladder-borne paint job on a tall wall."
+ ],
+ "permitHeading": "Repair or re-siding, and old paint",
+ "permit": "Re-shingling a whole wall is re-siding, which Waltham expects to see on a building permit; swapping a handful of split shingles is ordinary repair, and the city's building department makes the call between the two. Shingles that were painted or stained long ago on a pre-1978 house can hold lead, so ask in writing how scraping and tear-off debris will be contained.",
+ "nearbyHeading": "Hand-coursed cedar in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Twelve miles northeast of Waltham, in Reading, we hand-coursed western red cedar shingles on a gambrel-roofed addition and finished it with new white trim and corner boards. The photos show fresh, unweathered cedar against the white trim."
+ },
+ "faqs": [
+  {
+   "q": "Can a few shingles be replaced without the patch showing?",
+   "a": "They can be woven in, course by course, so the new shingles follow the old pattern. New cedar starts out lighter than weathered cedar and stands out for a season or two until it greys to match."
+  },
+  {
+   "q": "Should I stain the shingles or leave them natural?",
+   "a": "Natural cedar needs no coating and weathers unevenly by exposure, which many owners like. A solid or semi-transparent stain evens out the color but becomes a maintenance cycle you have to keep up."
+  },
+  {
+   "q": "When is weaving not enough?",
+   "a": "When the shingles crumble at the butts, pull through at the nails or come off in sheets, the wall has lost its fastening and usually its paper behind it, and a full re-shingle over a drying layer is the sound repair."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages; EPA RRP rule; our project records."
+}

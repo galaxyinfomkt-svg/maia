@@ -1,0 +1,38 @@
+{
+ "service": "siding-replacement",
+ "city": "newton",
+ "meta": "Siding replacement in Newton, MA: full tear-off on pre-war houses, every layer down to the sheathing, hidden repairs at an agreed rate.",
+ "answer": "Maia Construction strips and replaces siding on Newton homes, taking every old layer down to the sheathing before new wrap and siding go on. Repairs to sheathing and framing are photographed and charged at a rate fixed in the written estimate, which is free.",
+ "housesHeading": "Old houses, stacked layers",
+ "houses": [
+  "The typical Newton home was built in 1942, according to the Census, and 49% of the city's homes date from before 1940. A house that old has often been re-sided at least once, so the wall we open can be a stack: newer siding over an earlier layer, over the first wood clapboard or shingle, sometimes over board sheathing with no paper at all.",
+  "Covering that stack again is rarely the right call. Each layer adds thickness, pushes the face of the wall out past the window casings and buries whatever the layers below are doing. Taking everything off exposes the sheathing: boards that have shrunk and gapped, soft areas under windows that were never flashed, and sills and band joists where water ran down for years. We photograph what we find, repair it at the agreed rate, and only then wrap the wall.",
+  "Age also decides what may be hiding. With 67% of Newton homes built before 1960, an older layer of asbestos-cement shingle is a real possibility on a mid-century house. Removing it is regulated by MassDEP, and the scope should state how it will be handled if it appears."
+ ],
+ "materialHeading": "Choosing the new wall",
+ "material": [
+  "A tear-off is the moment to change material, because the wall is bare and every option fits. Vinyl is lightest and asks the least upkeep; fiber cement and cedar look closer to what a pre-war house first wore, and weigh more. Whichever you choose, the scope should list new drainable wrap, flashing tape and a pan at each window and door, kick-out flashing at roof-to-wall joints, and whether trim is replaced or kept. Ask too who hauls the old layers away and how beds and walks are protected."
+ ],
+ "permitHeading": "Permit for a full re-side",
+ "permit": "A complete re-side is filed with Newton's Inspectional Services Department through the city's OpenGov portal. We file as the contractor; under the city's rules the permit holder then arranges each inspection.",
+ "nearbyHeading": "A full tear-off nearby",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "Eleven miles west in Framingham we replaced the siding on a Cape-style house, finishing it in navy-blue vinyl. The before-and-after photos show the whole house re-clad from the sheathing out."
+ },
+ "faqs": [
+  {
+   "q": "How do I know my siding has reached the end?",
+   "a": "Vinyl that cracks when pressed on a cold day, aluminium that chalks and dents, painted wood that peels again a year after painting, and stains or soft spots on the inside of outside walls all point to replacement."
+  },
+  {
+   "q": "Will you find rot behind the old siding?",
+   "a": "Nobody can say until the wall is open. That is why the estimate sets a rate for sheathing and framing repair in advance, and why you see photos before new wrap covers it."
+  },
+  {
+   "q": "Can we stay in the house during a tear-off?",
+   "a": "Yes. The work moves one side at a time, and each opened wall is closed against weather at the end of the day."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; City of Newton Inspectional Services (read 2026-12-22); our project records."
+}

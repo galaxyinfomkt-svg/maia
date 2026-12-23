@@ -1,0 +1,35 @@
+{
+ "service": "siding-repair",
+ "city": "westford",
+ "meta": "Siding repair in Westford, MA: loose and cracked panels after 144 frost nights a year, leaks traced to their source, matching faded vinyl. Free estimate.",
+ "answer": "Maia Construction repairs siding on Westford homes: loose or cracked panels, storm damage, holes and leaks that stain the inside. We trace the water to its source before replacing anything, and we tell you when a wall has gone past repair. The estimate is free.",
+ "housesHeading": "Freeze, thaw and the loose panel",
+ "houses": [
+  "NOAA's normals for the centre of town count 144 frost nights in an average Westford year, anywhere from 123 to 165 depending on the year. Each freeze and thaw works on a wall: vinyl shrinks and tugs at its locks, caulk joints open, and water that got in during a thaw freezes and widens the gap. Repairs here are as much about joints and fasteners as about broken panels.",
+  "Cold also changes what a panel can take. On about 30 days a year the air never rises above freezing, and old vinyl in that cold cracks under a blow it would have shrugged off in June: a stone from a snow blower, a ladder leaned against it, a chunk of ice sliding off the roof. Caught early, the crack is a small fix. Left open, it lets meltwater run down the back of the panel onto the sheathing.",
+  "Leaks are the hardest calls. A brown ring on a ceiling or a damp patch under a window indoors is often caused by a failure several feet away: a missing kick-out at a roof edge, a window head flashed the wrong way, a lapped seam with its overlap reversed. We open the siding along that path until the source turns up, because patching only where the water shows leaves the real fault in the wall."
+ ],
+ "materialHeading": "Making a patch disappear",
+ "material": [
+  "Matching is the other half of repair. Siding that has spent decades in the sun has drifted from new stock of the same colour name, and older vinyl profiles are often out of production. Our method is to take panels off a wall nobody looks at, behind a deck or on the back of a garage, use them in the visible repair, and put the new panels where the difference will not show. When a storm caused the damage, every step is photographed for your insurance claim."
+ ],
+ "permitHeading": "Repairs and the building department",
+ "permit": "Small like-for-like repairs can be exempt from a permit as ordinary repairs, but that call belongs to the Westford Building Department at 55 Main Street. A repair that grows into a full wall of new siding is filed online as re-siding.",
+ "nearbyHeading": null,
+ "nearby": null,
+ "faqs": [
+  {
+   "q": "A panel blew off in a storm. Can it go back up?",
+   "a": "If it is intact and its locks are undamaged, often yes. If it cracked on the way down, we replace it with a matched panel and check the ones around it, since one loose panel can mean its neighbours are working free too."
+  },
+  {
+   "q": "Is a cracked panel urgent in winter?",
+   "a": "On the six nights a year that drop to zero or below, a gap lets wind and snow behind the wall. A temporary cover can hold until the weather allows a proper repair."
+  },
+  {
+   "q": "When should I stop repairing and replace?",
+   "a": "When the sheathing behind the siding is soft over a wide area, or the panels break each time they are handled. We will say so in the estimate rather than sell a patch that will not last."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; Town of Westford Building Department (read 2026-12-22); our process notes."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "westford",
+ "meta": "Cedar shingle siding in Westford, MA: hand-coursed walls that dry behind, stainless nails, weaving in repairs, and 48 inches of rain and snowmelt a year.",
+ "answer": "Maia Construction installs and repairs cedar shingle walls in Westford, coursing each shingle by hand with two stainless or hot-dipped nails. New walls go over a layer that lets the backs of the shingles dry. Estimates are written and free.",
+ "housesHeading": "A wall that has to dry out",
+ "houses": [
+  "NOAA's 1991-2020 normals give Westford about 48 inches of precipitation a year, rain and melted snow together. A cedar wall copes with that only if water that gets behind the shingles can escape and the wood can dry from both faces. Shingles fastened tight over plain felt stay damp on the back, cup, split along the grain and shed their stain early. We hang new cedar over a rainscreen mat or a breathable underlayment so air moves behind each course.",
+  "Coursing is where a shingle wall is won or lost. Each joint sits at least an inch and a half to the side of the joint below, so no gap lines up with another and water has no straight path in. Courses are kept level with a story pole and land evenly at window heads and sills. The bottom course stays well clear of soil and mulch, since a shingle wicking water from a garden bed rots from the butt up.",
+  "On a house that already wears cedar, small damage rarely calls for a new wall. Split or missing shingles are cut out and new ones woven into the courses around them. Expect the patch to look lighter for a season or two: untreated cedar weathers from a honey tone toward silver-grey, and the new pieces catch up as they take the same sun and rain."
+ ],
+ "materialHeading": "Red cedar, white cedar, and the nails",
+ "material": [
+  "Western red cedar is a common pick for a stained or natural wall, and eastern white cedar for a wall left to weather grey. Both come plain or pre-finished, dipped in primer or stain before delivery, which protects every face and saves a coat on site. The nails matter as much as the wood. Plain steel rusts and bleeds black streaks down the courses, so only stainless or hot-dipped galvanized fasteners go into our walls."
+ ],
+ "permitHeading": "When cedar work needs a permit",
+ "permit": "A full re-shingle counts as re-siding, applied for online and reviewed by the Building Department at 55 Main Street in Westford. A handful of replacement shingles is ordinary repair, and the department decides where that line falls.",
+ "nearbyHeading": "Cedar we coursed in Reading",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar work is in Reading, 17 miles east of Westford: western red cedar hand-coursed on a gambrel-roofed addition, finished with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Should new cedar be stained or left natural?",
+   "a": "Either works. Stain or a pre-finished shingle holds a chosen colour and slows weathering. Left natural, the wall turns silver-grey on its own and asks little more than keeping plants and sprinklers off it."
+  },
+  {
+   "q": "Why are some of my shingles black at the bottom?",
+   "a": "Often from water that sits on them: a roof edge without a gutter, a sprinkler, or courses too close to the soil. Rusting nails leave a different mark, streaks running down from each nail head."
+  },
+  {
+   "q": "Can just one side of the house be shingled?",
+   "a": "Yes. A single elevation or a gable can take cedar while the rest keeps its present siding, with trim boards making a clean transition."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; Town of Westford Building Department (read 2026-12-22); our project records."
+}

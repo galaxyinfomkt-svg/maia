@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "norwood",
+ "meta": "Siding replacement in Norwood, MA: full tear-off on 1950s and 1960s houses, layers, asbestos-cement, sheathing repair at an agreed rate. Free estimate.",
+ "answer": "Maia Construction replaces siding on Norwood homes by stripping every old layer down to the sheathing, repairing what sits behind it at a rate agreed in advance, and then installing new wrap, flashing and siding in vinyl, fiber cement or wood. The written estimate is free.",
+ "housesHeading": "What comes off a Norwood wall",
+ "houses": [
+  "The typical Norwood house was built in 1960, and the Census places 49% of the town's homes before that year. A house that old has often been re-sided once already, and the second skin was commonly nailed straight over the first. So a tear-off here should be priced for layers: vinyl or aluminum on top, wood clapboard or shingles beneath, sometimes another course under those. Every layer hides the wall a little more, which is why our written price covers the full strip and states the rate for any sheathing that turns out bad.",
+  "Mid-century houses are where asbestos-cement shingles turn up under later siding, and 24% of Norwood's homes date from the 1940s and 1950s. Those stiff, grey, lightly textured shingles are a regulated material; MassDEP rules govern how they come off and where they go. If a test opening shows them, that is flagged before anything is disturbed, and the estimate spells out how that wall will be handled.",
+  "Once the wall is bare, the house shows its history. Board sheathing can be split or soft near the sills, plywood from later repairs delaminates where a window leaked, and band joists rot where siding met the foundation. Each repair is photographed and logged against the agreed rate, and you see it before the wall is closed. Drainable housewrap with taped seams then goes over the repaired sheathing, and every window and door opening is flashed before the first new course."
+ ],
+ "materialHeading": "When replacing beats repairing",
+ "material": [
+  "Replacement is the right call when the siding itself has reached the end of its life: vinyl that cracks when touched in winter, dented and chalking aluminum, painted wood that peels again a year after paint, or asbestos-cement that can no longer be patched. When the cladding is sound and the trouble is one leak or one storm-hit wall, repair is the better spend. Covering old siding with new is rarely worth it; it saves the tear-off but buries the very wall that most needs inspecting. When you compare bids, ask whether the old siding comes off, how many layers each contractor expects, and what each one charges per sheet of sheathing replaced."
+ ],
+ "permitHeading": "Permit and lead on a tear-off",
+ "permit": "Whole-house re-siding requires a building permit in Norwood; we apply through the town's online permitting system under our own registration. Stripping a house built before 1978 disturbs old paint, so the crew's lead-dust containment should be described in your contract.",
+ "nearbyHeading": "A tear-off we photographed",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Nine miles northwest of Norwood, in Natick, we took a split-level down to the sheathing and re-sided it in grey vinyl above the original brick base, adding black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "Could there be asbestos under my siding?",
+   "a": "On a house from the 1940s to the 1960s it is a real possibility, and nobody can tell from the outside. A small test opening before the estimate settles it, which is far better than finding it halfway through the tear-off."
+  },
+  {
+   "q": "What happens if the sheathing is rotten?",
+   "a": "Work on that section stops, we photograph the damage, and the bad boards are replaced at the rate in your contract before anything covers them. You see the photos before the wrap goes on."
+  },
+  {
+   "q": "Can we stay in the house during the tear-off?",
+   "a": "Yes. All the work is outside. Expect noise, a dumpster in the driveway and some dust, so keep the windows on the working side shut."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25034, B25035); 310 CMR 7.15; EPA RRP rule; our project records.",
+ "derived": {
+  "24": "4+20"
+ }
+}

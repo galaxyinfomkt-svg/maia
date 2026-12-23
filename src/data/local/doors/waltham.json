@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "waltham",
+ "meta": "Door replacement in Waltham, MA: entries for two-families and townhouses, patio sliders and storm doors, each set on a sill pan. Free written estimate.",
+ "answer": "Maia Construction replaces entry, patio and storm doors in Waltham homes, fixing the opening as well as the door: a sill pan under the threshold and a frame set square and screwed into the framing. The estimate is written and free.",
+ "housesHeading": "Doors that see more traffic",
+ "houses": [
+  "Only 37% of Waltham's homes are single-family houses, and that shapes the door work. A two-family or a three-unit house often has side-by-side entries, a shared hall door, and rear doors onto back stairs and porches, and the Census also counts 2,328 attached single-family units, townhouses whose front doors open onto a common walk. Each of those doors sees more traffic than the front door of a single house, and its threshold, weatherstrip and hinges wear faster.",
+  "Most door trouble is in the opening, not the slab. A threshold laid without a sill pan lets water run under it into the subfloor; framing that has settled out of square makes a door bind at the head and gap at the bottom; a threshold at the wrong height drags on the sweep. Before a unit is ordered the rough opening is checked for level and plumb and the sill for rot, and the new door is set on a pan, shimmed at the hinges and the strike, and fastened through to the framing with long screws.",
+  "Patio doors on older houses need the same care. A slider set on a deck or an old porch floor that has sagged will drag on its track, and the sill pan matters even more there because a patio door often faces the weather with no roof over it."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders and storm doors",
+ "material": [
+  "Fiberglass holds its shape through cold, wet winters, does not dent and will not rust, and it takes a wood-grain stain or paint, which suits an exposed front entry. Insulated steel works well under a covered porch. Sliding and hinged French patio doors come in vinyl, fiberglass or clad wood, and our job photos include a Pella slider. A storm door shields an old entry from weather, and ProVia storm doors are among those we have installed."
+ ],
+ "permitHeading": "When a door needs a permit",
+ "permit": "Swapping a door in the same opening is typically ordinary repair; widening an opening or cutting a new one changes the wall and goes on a permit, and the building department decides. On a house from before 1978, removing old painted casings comes under federal lead-safe rules.",
+ "nearbyHeading": "Entry and patio doors in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Eighteen miles south of Waltham, in Norfolk, we replaced a sliding patio door and installed a fiberglass entry door with sidelights, each one insulated and finished with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Will my house be left open while the door is changed?",
+   "a": "No. Our crew drives about 45 road miles from Charlton, roughly 63 minutes on I-90 and Route 20 without traffic, and an opening is never left unsecured overnight, so the old door comes out only when the new one is on site."
+  },
+  {
+   "q": "Can a storm door damage my entry door?",
+   "a": "A full-glass storm door on a sunny side can trap heat against the entry door behind it. Some makers restrict storm doors in front of their doors for that reason, so read both makers' terms first."
+  },
+  {
+   "q": "Can the new door be wider than the old one?",
+   "a": "Yes, but it means a new header and framing, interior trim work and a building permit, so it is priced as a change to the wall."
+  }
+ ],
+ "sources": "US Census Bureau ACS 2020-2024 (B25024); routing from our Charlton shop; EPA RRP rule; our project records."
+}

@@ -42,5 +42,29 @@
   "source": "https://www.norwoodma.gov/departments/building/",
   "checked": "2026-12-14",
   "note": "Read through a search summary of the town's own pages; not fetched directly."
+ },
+ "newton": {
+  "permitOffice": "City of Newton Inspectional Services Department, Newton City Hall, 1000 Commonwealth Avenue (Room 202, 2nd floor). Building permit applications are filed online through the city's OpenGov portal; the permit holder arranges inspections.",
+  "source": "https://www.newtonma.gov/government/inspectional-services",
+  "checked": "2026-12-22",
+  "note": "Read through a search summary of the city's own pages (direct fetch returned 403)."
+ },
+ "dedham": {
+  "permitOffice": "Town of Dedham Building Department, Town Hall (Ames Building), 450 Washington Street. Building permit applications are filed online through the town's OpenGov permitting portal.",
+  "source": "https://www.dedham-ma.gov/town-departments/building/online-permitting ; https://www.dedhamma.gov/town-departments/building",
+  "checked": "2026-12-22",
+  "note": "Read through a search summary of the town's own pages; the pages refused a direct fetch."
+ },
+ "westford": {
+  "permitOffice": "Town of Westford Building Department, Town Hall, 55 Main Street. Re-siding and window replacement are applied for online through the town permit portal (permits.westfordma.gov).",
+  "source": "https://westfordma.gov/Directory.aspx?did=6",
+  "checked": "2026-12-22",
+  "note": "Read through a search summary of the town's own pages (direct fetch refused); the online-filing line comes from a directory listing that may be dated."
+ },
+ "canton": {
+  "checked": "2026-12-22",
+  "note": "Read through a search summary of the Mass.gov-hosted Town of Canton permitting guide; the town site (town.canton.ma.us) refused the connection and the PDF returned 403, so not fetched directly. Online portal not confirmed.",
+  "permitOffice": "Town of Canton Building Department, 801 Washington Street (Memorial Hall), Canton. Phone (781) 821-5003.",
+  "source": "https://www.mass.gov/doc/permittingguidetownofcantonguidepdf/download"
  }
 }

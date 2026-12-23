@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "norwood",
+ "meta": "Vinyl siding in Norwood, MA: insulated or standard panel, hung loose on its nail slots and rated for the town's 121 mph code wind. Free written estimate.",
+ "answer": "Maia Construction installs insulated and standard vinyl siding on Norwood homes, hung loose on its nail slots over taped, drainable housewrap with flashing at every opening. We pick each panel by its published wind rating, checked against the 121 mph design figure the state code sets for Norwood. The estimate is written and costs nothing.",
+ "housesHeading": "What Norwood weather asks of a vinyl wall",
+ "houses": [
+  "Vinyl is a plastic, and its length follows the thermometer. Between a January night and a July afternoon a panel can grow or shrink by about a quarter inch. NOAA's 1991-2020 averages for the center of town record 4 nights a year at or below zero, and those are the nights when a panel nailed tight gets into trouble: it cannot slide, so it bows in the summer and splits along the nail hem in deep cold. Each nail goes in the middle of its slot and stops a hair short of snug, so the panel hangs on its fasteners instead of being pinned by them.",
+  "Wind is the second test. The Massachusetts building code, 780 CMR, gives Norwood a design wind speed of 121 mph. Fifteen miles from the coast the town sits in the inland exposure band, yet a tall gable or a house on an open corner lot still catches gusts near that figure. Every vinyl line publishes a wind-load rating, and the rating only holds when the starter strip, the nail spacing and the lock between courses are done exactly as the maker prints them. At the estimate we name the panel and show its rating beside the code number.",
+  "Vinyl that went up a generation ago tends to lose its flex on the elevations that take the most sun. A panel in that state cracks the first time a snow shovel or a ball hits it on a cold morning, and cracks fan out from the nail slots. Chalk that rubs off on your hand and laps that have pulled apart are other signs the product has aged out."
+ ],
+ "materialHeading": "Insulated panel or standard panel",
+ "material": [
+  "Insulated vinyl carries a contoured foam backer glued to the panel. The foam stiffens it, so long walls lie flatter and shrug off small dents, and it adds a layer of warmth to the wall. That warmth pays most on an older wall with thin or no cavity insulation; on a house already filled with insulation the gain is small, and the stiffness becomes the main reason to choose it. Standard panel in a heavier gauge is the economical pick for a garage, a rear wall or a well-insulated house. Ask to hold a cut sample of each panel on the quote, compare the thickness, and ask how corners, J-channel and window surrounds will be finished, because those accessories decide how the wall looks from the street."
+ ],
+ "permitHeading": "Filing in Norwood",
+ "permit": "Re-siding in Norwood goes through the town Building Department, at Town Hall, 566 Washington Street, Room 8, and applications are submitted through the town's online permitting system. We file as the contractor, and the same registration number, HIC #204634, appears on your written contract along with start and finish dates and a payment schedule.",
+ "nearbyHeading": "A vinyl job you can look at",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "The nearest vinyl job we have photographed for the site is a Cape in Framingham, 13 miles northwest of Norwood, re-sided in navy-blue vinyl. It shows how a deep color reads on a compact house and how white trim frames it."
+ },
+ "faqs": [
+  {
+   "q": "Why should there be a gap where each panel meets a corner post?",
+   "a": "The gap is room for the panel to lengthen on a hot day. Butting vinyl tight against a corner post or a window surround is the most common installation mistake, and it shows up as a ripple during the first warm week."
+  },
+  {
+   "q": "How can I tell whether my vinyl is brittle or only faded?",
+   "a": "On a cold day, flex the bottom edge of a panel on the sunniest wall with your thumb. Faded vinyl bends back; brittle vinyl cracks or snaps. Hairline cracks running out from nail slots point the same way."
+  },
+  {
+   "q": "Does insulated vinyl make the house quieter?",
+   "a": "A little, on a thin wall. Most drafts come through gaps around windows, doors and the sill, so taping the housewrap and flashing the openings does more for comfort than the panel itself."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; 780 CMR 10th ed., Table 301.2(2); Town of Norwood Building Department page (read 2026-12-14); our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "westford",
+ "meta": "Door replacement in Westford, MA: fiberglass and steel entries, patio sliders and storm doors, set on sill pans in square openings. Free written estimate.",
+ "answer": "Maia Construction installs front and back entry doors, patio sliders and storm doors on Westford homes, each one set on a sill pan and screwed through into the framing. Our crew drives up from the Charlton shop, 48 road miles away, and the estimate is written and free.",
+ "housesHeading": "Detached houses, attached units, many doors",
+ "houses": [
+  "Westford's housing is mostly detached: the Census counts 7,317 single houses out of 9,241 homes. A detached house has several exterior doors, a front entry, a slider to the deck, a door in from the garage, and each faces a different exposure. The door on the weather side takes driven rain at its sill and summer sun on its face, and that one tends to give out first.",
+  "The town also has 728 attached homes, units sharing a party wall, and 956 homes in buildings with five or more units. There the front door is often part of a common exterior, and a condominium association may dictate its colour, panel style or hardware. Get those rules from the board first so the door is ordered only once.",
+  "Doors that leak or stick usually have a problem in the opening, not the slab. A sill laid on bare subfloor with nothing beneath it lets water rot the floor; framing that has settled pulls the jamb out of plumb, so the door binds and drafts slip past the weatherstrip; a sill sitting too low invites water underneath. We plumb and square the opening, set a pan under the sill, drive long screws through the hinge jambs into the studs and close it in with full casing. A doorway is never left open to the night."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders and storms",
+ "material": [
+  "For an entry that takes the weather, fiberglass is our first suggestion: it keeps its shape through damp summers and dry winters, resists dents and cannot rust. Insulated steel is a sound pick behind a porch roof. At the back of the house, a slider gives light without swinging into the room, and French doors open the full width; one of our photographed jobs used a Pella slider. A storm door, like the ProVia model a client praised in a Google review, takes the beating off a wooden entry door."
+ ],
+ "permitHeading": "Doors and the permit question",
+ "permit": "Whether a door replacement needs a permit is the Westford Building Department's decision. Swapping a door into its existing opening may be ordinary repair; cutting a wider opening for a slider alters framing and goes through the town's online portal.",
+ "nearbyHeading": "Doors we photographed in Norfolk",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Photographed door work: a house in Norfolk, 32 miles south of Westford, where we swapped a sliding patio door and hung a fiberglass entry with sidelights, both insulated around the frame and cased."
+ },
+ "faqs": [
+  {
+   "q": "How far is Westford from your shop?",
+   "a": "About 48 road miles from Charlton, roughly 65 minutes without traffic by I-290 and I-495. The estimate visit is still free."
+  },
+  {
+   "q": "Why does our front door stick every summer?",
+   "a": "Wood swells with humidity, and a frame that has shifted leaves no room for it. Fiberglass moves far less, and squaring the frame fixes the binding at its source."
+  },
+  {
+   "q": "Can a storm door go on an existing entry?",
+   "a": "Yes, when the casing is sound and flat. We check the jamb depth and the swing so the storm door clears the handle of the main door."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); Town of Westford Building Department (read 2026-12-22); Google reviews; our project records."
+}

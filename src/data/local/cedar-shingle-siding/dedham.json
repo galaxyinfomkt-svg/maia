@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "dedham",
+ "meta": "Cedar shingle siding in Dedham, MA: hand-coursed walls, stainless nails for 125 frost nights a year, and woven repairs on Queen Anne and Craftsman houses.",
+ "answer": "Maia Construction installs and repairs cedar shingle siding on Dedham homes, coursing each shingle by hand over a layer that lets the backs dry. We also weave new shingles into an existing wall when only part of it has failed. Estimates are written and free.",
+ "housesHeading": "Freeze, thaw and a shingle wall",
+ "houses": [
+  "A shingle wall in Dedham goes through about 125 frost nights a year on the 1991-2020 average, anywhere from 103 to 146 depending on the year. On each of those nights, water held in the wood or trapped behind it freezes and swells. A shingle that can dry from both faces shrugs that off; one pressed flat against a damp wrap stays wet, cups and splits along the grain. That is the reason the backs need room to breathe, either a rainscreen mat or a breathable underlayment.",
+  "Among the buildings in the state inventory for Dedham, 27 are recorded as Queen Anne and 22 as Craftsman, two styles that use shingle on purpose: shaped butts in a gable, a flared course at a floor line, a full shingle storey above a lapped first floor. Matching that work on a repair takes the original exposure, the original butt shape and the same coursing breaks at each level.",
+  "Shingle walls also fail at the bottom. The first course should stay well clear of soil and mulch; where a garden bed has been built up against the house, the lowest rows wick water and rot from the butt upward. The cure is to pull the bed back or raise the starting course, then replace the damaged rows."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Western red cedar is steady in size and weathers to a soft grey; white cedar is paler and gives the classic New England look. Either can go up natural, to weather on its own, or pre-finished with a stain or primer applied at the mill. Each shingle takes two stainless or hot-dipped nails, set where the next course covers them, because plain steel rusts and bleeds a dark streak down the face. Joints are offset at least an inch and a half from those in the course below."
+ ],
+ "permitHeading": "Old coatings and the permit",
+ "permit": "Old shingles were often painted or stained more than once, and on a house from before 1978 that coating may hold lead, so get the handling plan in writing. Re-shingling a wall is filed with Dedham's Building Department on OpenGov.",
+ "nearbyHeading": "A cedar wall we coursed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar job is in Reading, 20 miles north: western red cedar shingles hand-coursed on a gambrel-roofed addition and finished with new white trim and corner boards."
+ },
+ "faqs": [
+  {
+   "q": "Will new shingles stand out next to the old ones?",
+   "a": "For a season or two, yes. Fresh cedar is pale beside weathered cedar, and the difference fades as the new wood greys. A bleaching stain can hurry that along."
+  },
+  {
+   "q": "Can a few shingles be replaced without redoing the wall?",
+   "a": "Yes. We split out the damaged shingles, cut the hidden nails with a shingle ripper, and weave new ones in with their joints offset from the rows above and below."
+  },
+  {
+   "q": "Do cedar shingles have to be stained?",
+   "a": "No. Left natural they weather without help. Stain or paint is a colour choice, and a painted wall will need repainting from then on."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; Massachusetts Historical Commission inventory (MACRIS); EPA RRP rule, 40 CFR 745; Town of Dedham Building Department pages (read 2026-12-22); our project records."
+}

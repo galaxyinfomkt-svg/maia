@@ -1,0 +1,38 @@
+{
+ "service": "siding",
+ "city": "dedham",
+ "meta": "Vinyl siding in Dedham, MA: panel choice for a 120 mph design wind, near-coastal exposure and mid-century walls. Written estimate, HIC #204634.",
+ "answer": "Maia Construction hangs standard and insulated vinyl siding on Dedham houses, fastened loose enough to move and rated for the wind the state code assigns the town. Our own crew does the work, and the written estimate is free.",
+ "housesHeading": "Wind and weather on a Dedham wall",
+ "houses": [
+  "The Massachusetts building code (780 CMR, Table 301.2(2)) sets Dedham's design wind speed at 120 mph, and the town sits about 13 miles from the coast, close enough that an ocean storm still arrives with force. For vinyl, that figure matters in two places: the wind-load rating the panel maker publishes, and the nail spacing the maker requires to reach it. A panel that meets the number on paper can still peel off a gable if it was fastened as though the lot were sheltered.",
+  "Of the 10,828 homes the Census counts in Dedham, 7,075 are detached. A free-standing house shows all four walls to the weather, and its gable ends and outside corners take the hardest gusts. On those spots we look closely at the starter strip, the lock along the bottom of each panel and the nailing hem at the top, because a wind failure tends to begin at the first course or at the last row tucked under the soffit.",
+  "Vinyl also grows and shrinks. A panel can change length by about a quarter inch between a January night and a July afternoon, so each nail is driven to leave a small gap under its head, the panel slides freely in its slot, and the ends stop short of the receiving channel. A wall that was nailed tight gives itself away in summer, with long waves across the sunny side and panels bowed between studs."
+ ],
+ "materialHeading": "Insulated or standard panel",
+ "material": [
+  "On a Dedham house built in the 1950s or earlier, the wall cavities are often thin or empty, and that is where foam-backed insulated vinyl earns its place: the backer adds some warmth, stiffens the panel against knocks and keeps long walls looking flat. On a house from the 2000s or 2010s, which already has insulation between the studs, a heavier-gauge standard panel can be the smarter spend. In both cases the panels lap over a drainable housewrap, each window and door head is flashed, and a kick-out diverter goes wherever a lower roof edge stops against a wall."
+ ],
+ "permitHeading": "Filing for the job",
+ "permit": "Dedham's Building Department works out of Town Hall at 450 Washington Street, and applications go in through the town's OpenGov portal. We file as the contractor under our state registration, HIC #204634, so the permit names us.",
+ "nearbyHeading": "Vinyl we have photographed",
+ "nearby": {
+  "projectId": "framingham-ma-siding",
+  "text": "We have no Dedham job on the site yet. The closest finished vinyl work with pictures is in Framingham, 13 miles west: a Cape-style house re-sided top to bottom in navy-blue vinyl."
+ },
+ "faqs": [
+  {
+   "q": "Does a house this near the coast need a stronger panel?",
+   "a": "It needs a panel whose published wind rating meets the 120 mph code figure, installed with the fastening that rating assumes. We show you the product sheet before you sign."
+  },
+  {
+   "q": "Why do some vinyl walls look wavy?",
+   "a": "Usually the panels were nailed too tight, or the wall behind them is out of plane. Loose nailing cures the first; furring or shimming the low spots cures the second."
+  },
+  {
+   "q": "Can we stay in the house while you work?",
+   "a": "Yes. Vinyl work happens outside, nothing inside is opened up, and the doors are clear and usable at the end of each day."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); US Census ACS 2020-24 (B25024, B25034); Town of Dedham Building Department pages (read 2026-12-22); our project records."
+}

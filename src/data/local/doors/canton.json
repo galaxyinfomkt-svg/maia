@@ -1,0 +1,41 @@
+{
+ "service": "doors",
+ "city": "canton",
+ "meta": "Door replacement in Canton, MA: entry doors, sliders, French and storm doors for houses, townhouses and two-families, set on a sill pan, never left open.",
+ "answer": "Maia Construction replaces entry doors, patio sliders, French doors and storm doors on Canton homes. We fix the opening first, with a sill pan under every threshold and the frame fastened into solid framing, and no doorway is left unsecured overnight. Estimates are free and written.",
+ "housesHeading": "Different buildings, different doors",
+ "houses": [
+  "Canton's housing is more varied than its detached houses suggest. Of 9,866 homes, the Census counts 5,516 detached, 651 attached townhouse-style units, 579 in buildings of two to four units and 3,110 in buildings of five or more. The door job differs with each. A detached Colonial may want a new entry with sidelights; a townhouse can be held to a shared door style by its association; a two-family usually has front and rear entries for every unit.",
+  "Most door trouble is really an opening problem. A sill that was never flashed lets water into the subfloor, a frame that has settled out of square makes the slab bind, and a threshold set at the wrong height either leaks or catches the rug. We pull the old unit, inspect the framing and subfloor, set a sill pan under the threshold, shim the frame plumb and drive long screws at the hinges into the stud.",
+  "Cold shows up at the threshold first. The town averages three nights a year at or below zero, and a poorly sealed sill or a warped slab becomes a draft you feel at your ankles. Fiberglass slabs hold their shape through those swings and neither dent nor rust; insulated steel works well at an entry under a porch roof."
+ ],
+ "materialHeading": "Entry, patio and storm doors",
+ "material": [
+  "On an exposed front entry we lean toward fiberglass: it keeps its shape, takes a wood-grain or painted finish, and shrugs off dents. Patio openings take a sliding door or a hinged French pair; the slider saves floor space, while the French pair opens the full width. A storm door shields an older wood entry from weather, and one of our Google reviews describes a ProVia storm door we installed. Hardware, glass and sidelights are chosen at the estimate, with the opening measured and checked for square before anything is ordered."
+ ],
+ "permitHeading": "When a door needs a permit",
+ "permit": "Swapping a door in the same opening can count as ordinary repair; widening an opening or cutting a patio door through a wall changes framing and needs a building permit, which we pull.",
+ "nearbyHeading": "Doors we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "The closest job in our photo gallery is 10 miles west in Norfolk: a sliding patio door replaced and a fiberglass entry door with sidelights, each set, insulated and trimmed with full casing."
+ },
+ "faqs": [
+  {
+   "q": "Fiberglass or steel for my front door?",
+   "a": "Fiberglass if the door faces weather with little overhang; insulated steel does well under a covered porch."
+  },
+  {
+   "q": "Can you replace a door in a rental unit?",
+   "a": "Yes. With 74% of Canton homes owner-occupied, about a quarter are rented. We coordinate access with owner and tenant and leave the doorway locked at the end of every workday."
+  },
+  {
+   "q": "My slider is hard to open. Does it need replacing?",
+   "a": "Not always. Rollers and track can sometimes be serviced, but when the frame has racked or the sill has rotted, a new unit on a sill pan is the lasting fix."
+  }
+ ],
+ "derived": {
+  "579": "401+178"
+ },
+ "sources": "US Census ACS 2020-24 (B25024, B25003); NOAA RCC-ACIS normals 1991-2020; Google review (July 2026); our project records."
+}

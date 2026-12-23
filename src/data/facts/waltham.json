@@ -5,8 +5,8 @@
  "zip": "02451",
  "isShopTown": false,
  "fromShop": {
-  "straightMiles": 41,
-  "direction": "northeast",
+  "straightMiles": 40,
+  "direction": "east",
   "roadMiles": 45,
   "minutesNoTraffic": 63,
   "mainRoads": [
@@ -351,7 +351,6 @@
   "33",
   "37",
   "40",
-  "41",
   "42",
   "44",
   "45",

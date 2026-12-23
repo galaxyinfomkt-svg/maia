@@ -1,0 +1,38 @@
+{
+ "service": "exterior-trim",
+ "city": "newton",
+ "meta": "Exterior trim in Newton, MA: fascia, soffit, corner boards and Victorian cornice and porch details rebuilt in PVC or wood. Free written estimate.",
+ "answer": "Maia Construction repairs and replaces exterior trim on Newton homes: fascia, soffit, rake and corner boards, window casings and porch parts. Rotted wood comes out, cellular PVC goes back where water sits, and profiles on older houses are matched. The written estimate is free.",
+ "housesHeading": "Snow loads and nineteenth-century trim",
+ "houses": [
+  "Snow is hard on trim here. The state code sets Newton's ground snow load at 40 psf (pounds on each square foot of ground), a measure of how much can sit on a roof through a winter. When that snow melts over a warm attic and refreezes at the cold eave, it builds an ice dam, and meltwater behind it is pushed under the shingles, over the back of the gutter and into fascia and soffit.",
+  "The age of the trim makes that worse. The historic inventory dates 3,433 of Newton's recorded buildings to the 1800s and 2,819 to the first half of the twentieth century. Trim on those houses is built up from several pieces: a crown over a frieze, brackets under the eave, a moulded water table. Each joint lets water in, and rot often starts at the hidden top edge of a piece, found only once it is opened.",
+  "Porches need the same attention. Column bases sit in water, the joint where a porch roof meets the house leaks, and rail caps laid flat instead of pitched hold every rainfall. We open suspect spots before pricing so the quote reflects how far the damage really goes."
+ ],
+ "materialHeading": "PVC where water sits, wood where the house calls for it",
+ "material": [
+  "Cellular PVC does not rot and takes paint, so it goes into fascia, sills, column bases and the bottom of corner boards. Where a period profile must stay, we copy it in wood or in PVC that takes the same paint. Sills are pitched away from the wall. New soffit is vented to match the attic, which helps keep the roof edge cold. Ask at the estimate which pieces will be PVC and which wood, and whether the gutters come down and go back up on the new board."
+ ],
+ "permitHeading": "When trim needs a permit",
+ "permit": "Like-for-like trim repair is generally an ordinary repair, but Newton's Inspectional Services Department decides. On a street-facing cornice in a local historic district, swapping wood for PVC may need the commission's review first.",
+ "nearbyHeading": "Trim and porch work we photographed",
+ "nearby": {
+  "projectId": "worcester-ma-siding",
+  "text": "The nearest photographed trim work is 31 miles west in Worcester, where a Dutch Colonial got a rebuilt front porch along with blue-grey vinyl in place of worn cedar shingles."
+ },
+ "faqs": [
+  {
+   "q": "Our gutters overflow every winter. Is that a trim problem?",
+   "a": "It can become one. Ice and overflow soak the fascia behind the gutter, and the rot stays out of sight until the gutter pulls away. Staining or sagging along the eave is the signal to look."
+  },
+  {
+   "q": "Can you copy a bracket or moulding that is falling apart?",
+   "a": "Yes, when enough of the original survives to take its shape. We copy it in wood or PVC and paint it to match its neighbours."
+  },
+  {
+   "q": "Should we wrap sound wood trim in aluminium to stop painting?",
+   "a": "We advise against it. Wrap traps water that gets behind it and hides the rot that follows. PVC replacement or fresh paint leaves trim you can still inspect."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); Massachusetts Historical Commission inventory (MACRIS); M.G.L. c. 40C; our project records."
+}

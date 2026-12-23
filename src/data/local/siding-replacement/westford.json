@@ -1,0 +1,41 @@
+{
+ "service": "siding-replacement",
+ "city": "westford",
+ "meta": "Siding replacement in Westford, MA: full tear-off to the sheathing, older layers and asbestos-cement on mid-century homes, rot repaired at an agreed rate.",
+ "answer": "Maia Construction replaces siding on Westford homes by stripping every layer to the sheathing, repairing what is underneath at a rate agreed in writing, and re-cladding over new drainable wrap. The estimate is free and lists both the new material and how hidden damage is priced.",
+ "housesHeading": "What comes off before anything goes on",
+ "houses": [
+  "Census data shows 45% of Westford's homes were built before 1980 and 25% before 1960. On a house that old, the siding you see is often not the first one it wore. Aluminium or vinyl was frequently fastened straight over wood clapboard or shingles, and some walls carry two old layers under the visible one. A re-side that leaves those layers in place keeps whatever rot or insects are inside them and pushes window and door trim out of line.",
+  "The 1950s and 1960s account for 18% of the housing stock between them, and that is the generation most likely to hide asbestos-cement shingles under later siding. Those brittle grey-white tiles are not something to pry off with a flat bar. Their removal and disposal fall under MassDEP rules, so if a test confirms them, that part of the job follows its own regulated process before the rest of the tear-off goes ahead.",
+  "Once the wall is bare, the real survey starts. We look for soft sheathing below windows, rotted sill plates and band joists at the base of the wall, and openings a previous owner left unflashed. Each repair is photographed before it is closed in and billed at the rate written into the scope, so finding damage does not turn into a fresh negotiation in the driveway."
+ ],
+ "materialHeading": "The layer behind the new siding",
+ "material": [
+  "The new cladding is a separate decision and can be whatever the house suits: vinyl, fiber cement, cedar or wood clapboard. What stays constant is the work behind it. Drainable housewrap goes on with taped seams, every window and door gets new flashing tied into that wrap, and kick-out flashing is added where a roof edge ends against a wall. Covering an old wall with new siding skips every one of those steps, which is why we rarely advise it."
+ ],
+ "permitHeading": "Permit and lead paint",
+ "permit": "A full re-side needs a building permit in Westford; the Building Department at Town Hall reviews it and takes the application online. On pre-1978 houses, disturbing old painted siding brings federal lead-safe rules into play, and the method belongs in your contract.",
+ "nearbyHeading": "A full tear-off in Natick",
+ "nearby": {
+  "projectId": "natick-ma-siding",
+  "text": "Our photographed tear-off nearest in kind is in Natick, 21 miles south of Westford: a split-level stripped down and re-clad in grey vinyl above its original brick base, with black shutters and white trim."
+ },
+ "faqs": [
+  {
+   "q": "When is it time to replace instead of repair?",
+   "a": "When the siding has reached the end of its life across the house: vinyl gone brittle, aluminium dented and chalking, asbestos-cement cracking, or painted wood that peels within a season of being painted. Patching one wall at a time stops making sense then."
+  },
+  {
+   "q": "What happens if you find rot behind the old siding?",
+   "a": "We show you the photos, repair it at the rate already agreed in the scope, and only then cover it with wrap and new siding."
+  },
+  {
+   "q": "Does the old siding leave with you?",
+   "a": "All of it. Beds and shrubs are covered while the old layers come down, and loose nails are picked out of the grass with a magnetic sweeper before we go."
+  }
+ ],
+ "derived": {
+  "18": "8+10"
+ },
+ "sources": "US Census ACS 2020-24 (B25034); 310 CMR 7.15; EPA RRP rule (40 CFR 745); Town of Westford Building Department (read 2026-12-22); our project records."
+}

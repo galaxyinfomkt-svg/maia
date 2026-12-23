@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "norwood",
+ "meta": "Entry, patio and storm doors in Norwood, MA: sill pans, frames fixed to the studs, multi-unit back entries. Shop 54 road miles away. Free written estimate.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Norwood homes, setting each one on a sill pan, fastening it through to the framing and finishing the casing. No opening is left unsecured overnight. The written estimate is free.",
+ "housesHeading": "Door openings in Norwood houses",
+ "houses": [
+  "A door that sticks, drafts or leaks usually has an opening problem, not a slab problem. A sill with no pan flashing lets water run under the threshold into the subfloor; framing that has drifted from square makes it bind in August and leak air in January; a threshold at the wrong height catches the rug and invites snowmelt. On older houses the floor at the entry has often moved, so we check the opening for level and plumb before ordering and plan shims rather than force.",
+  "About a quarter of Norwood's homes, 26% in the Census, sit in buildings of two to four units. Those houses carry more doors than a single-family: separate front entries, a back door for each unit's stairs, and sometimes a door onto a porch on more than one level. Every one of them needs the same care at the sill, and a rear door under an open stair can take more weather than the front.",
+  "Our shop is in Charlton, 54 road miles from Norwood by way of I-90 and I-95, about 75 minutes without traffic. That distance is why a door is scheduled so the old unit comes out only when the new one is on site, and the crew can set, flash and lock the opening before leaving."
+ ],
+ "materialHeading": "Fiberglass, steel, sliders and storm doors",
+ "material": [
+  "A fiberglass slab keeps its shape and resists dents and rust, so it belongs on an entry facing open weather. Insulated steel is good value where the door sits under a porch roof or a deep overhang. For patio openings we install sliding and French doors; a Pella slider appears in our job photographs. A storm door adds a layer against wind-driven rain on an exposed entry, and a customer's July 2026 Google review mentions the ProVia storm door we fitted. Long screws through the hinge jamb into the framing keep a heavy slab from sagging over time."
+ ],
+ "permitHeading": "Contract and permit",
+ "permit": "Whether a door swap needs a building permit is the Norwood Building Department's decision; we file when one applies. By state law a home-improvement job over $1,000 needs a written contract with dates, a payment schedule and our HIC number, and the deposit is capped at one-third of the price unless special-order materials cost more.",
+ "nearbyHeading": "Doors we installed nearby",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Eight miles southwest, in Norfolk, our crew swapped out a sliding patio door and hung a new fiberglass entry door flanked by sidelights; both were insulated around the frame and cased in full."
+ },
+ "faqs": [
+  {
+   "q": "Should my front door be fiberglass or steel?",
+   "a": "Fiberglass if the door faces the weather with little cover, since it will not dent or rust. Insulated steel is a sound choice for a sheltered entry and usually costs less."
+  },
+  {
+   "q": "Why does my patio door leak at the bottom?",
+   "a": "Usually the sill went in without a pan, or the deck outside sits too high and sends water toward the track. The fix starts at the sill, not with more caulk."
+  },
+  {
+   "q": "Can you add a storm door to my existing entry?",
+   "a": "Yes, if the casing is flat and solid enough to fasten to. We measure the opening and check that the main door's handle clears the storm door when both are shut."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024); OSRM route from our shop; M.G.L. c. 142A; our project records and Google reviews."
+}

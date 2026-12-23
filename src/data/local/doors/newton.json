@@ -1,0 +1,38 @@
+{
+ "service": "doors",
+ "city": "newton",
+ "meta": "Door installation in Newton, MA: fiberglass and steel entries, sliding and French patio doors and storm doors, each set on a flashed sill pan.",
+ "answer": "Maia Construction installs entry doors, sliding and French patio doors and storm doors in Newton homes, including ProVia storm doors and Pella sliders. Every threshold sits on a sill pan and every unit is fastened through to the framing. We drive in from Charlton, 45 road miles away, and the written estimate is free.",
+ "housesHeading": "Entries on older Newton houses",
+ "houses": [
+  "Door trouble usually starts in the opening, not the slab. On a house that has stood for decades, the framing around an entry settles out of square, the threshold ends up too low or too high for the floor, and a sill set without a pan lets water into the subfloor whenever rain blows against the door. Changing the slab alone leaves all of that behind, so we check the opening for square, plumb and a solid sill before quoting a unit.",
+  "Newton's building mix adds its own cases. The Census counts 2,576 homes in attached single-family buildings and 5,783 in buildings of five or more units, where an owner's door may open onto a shared hall or common porch and an association may set the look. Ask the association what it allows before ordering a colour or a glass pattern.",
+  "Values are high here, with a median of $1,264,900 in the Census estimates, and the front entry is among the first things a visitor or buyer sees. That argues for a door that keeps its shape. Fiberglass does not dent, warp or rust and can carry a wood-grain finish; insulated steel is strong and suits an entry under a porch roof."
+ ],
+ "materialHeading": "Patio and storm doors",
+ "material": [
+  "A sliding patio door gives the most glass for its width and needs no swing room; a French pair opens the full width but needs floor space inside. Both sit on long sills that collect water, so the pan beneath them matters even more than under an entry. A storm door shields an older wood entry from weather, and a ProVia storm door we installed is the subject of one of our Google reviews. At the estimate, ask how the threshold height will meet your floor and whether the casing is new or reused."
+ ],
+ "permitHeading": "Doors and the city",
+ "permit": "A door swapped in the same opening is often treated as ordinary replacement, but Newton's Inspectional Services Department makes the call. A new or widened opening changes the framing, so expect it to need a permit, which we file through the city's online system.",
+ "nearbyHeading": "Doors we photographed",
+ "nearby": {
+  "projectId": "norfolk-ma-doors",
+  "text": "Sixteen miles south in Norfolk, we replaced a sliding patio door and set a fiberglass entry door with sidelights, each insulated and finished with full casing. The photos show both openings trimmed out."
+ },
+ "faqs": [
+  {
+   "q": "Will the house be left open while the door is changed?",
+   "a": "No. An opening is never left unsecured overnight."
+  },
+  {
+   "q": "Fiberglass or steel for a front door?",
+   "a": "Fiberglass for an entry that takes sun and weather, since it holds its shape and will not dent or rust; insulated steel for a covered entry, where its strength counts and the weather is kept off it."
+  },
+  {
+   "q": "Our patio door drags. Does it need replacing?",
+   "a": "Not always. Worn rollers and a dirty track cause drag. A frame that has settled out of level does too, and that is an opening problem a new door alone will not fix."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25024, median home value); Google reviews (July 2026); our project records."
+}

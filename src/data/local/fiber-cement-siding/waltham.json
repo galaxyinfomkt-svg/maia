@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "waltham",
+ "meta": "Fiber-cement siding in Waltham, MA: HardiePlank lap boards sealed, flashed and kept off roofs and grade for 48 inches of yearly rain. Free estimate.",
+ "answer": "Maia Construction installs James Hardie fiber-cement lap siding on Waltham homes, with every cut edge sealed, every joint flashed and the required clearances kept at roofs, decks and grade. Our own crew does the work, and the estimate is written and free.",
+ "housesHeading": "Water is what a fiber-cement wall is built against",
+ "houses": [
+  "Waltham lies 14 miles from the coast and averages about 48 inches of precipitation a year in NOAA's 1991-2020 normals. That much water dictates how a fiber-cement wall is detailed. The board does not rot, but it is cement bound with wood fiber, and a raw field cut or an open butt joint lets water reach the core and the sheathing behind it. Factory edges stay at the visible ends where possible, every field cut is sealed, and a strip of flashing sits behind each joint between boards.",
+  "Clearances come second, and older city lots make them hard to meet. Fiber cement needs a gap above the soil, above a roof where a dormer or porch roof meets the wall, and above a deck surface. On a house built close to grade, or one with a side porch roof running into the siding, the first course often has to start higher than the old siding did, and the water table and trim are planned around that. Settling it at the estimate avoids a wall that looks right but falls outside the maker's installation terms.",
+  "The board is unforgiving of a wavy wall. Low morning sun across an east elevation shows every hump in the sheathing through a long straight plank. On an older frame house the wall is checked with a string line first, low spots are shimmed and bulging boards planed or replaced before the first course goes on. Boards are heavy, so long lengths are carried by two people and fastened into framing, blind-nailed through the top edge where the profile allows and face-nailed where the length or exposure calls for it."
+ ],
+ "materialHeading": "Factory color or primed board",
+ "material": [
+  "ColorPlus boards arrive with the color baked on at the factory, and cut ends are touched up with the maker's matching paint, so the wall is finished the day the last board goes up. Primed board takes any color, which matters when the trim and body must match a particular shade, but it needs a full paint system soon after installation. Either way, cutting releases crystalline silica, so boards are cut outdoors with dust-collecting saws or shears and away from open windows."
+ ],
+ "permitHeading": "What goes on the permit",
+ "permit": "Changing a wall to fiber cement is a re-siding job that Waltham reviews under the state code, and we take out the permit before work starts. The board, the housewrap, the flashing and the trim are named in the written scope, so the inspector and the homeowner check the wall against the same list.",
+ "nearbyHeading": "HardiePlank we photographed",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The nearest fiber-cement job in our photos is 16 miles west in Marlborough: HardiePlank lap siding on a newly built carriage house. It shows the board and its trim on new framing, not a re-side of an older Waltham-style house."
+ },
+ "faqs": [
+  {
+   "q": "Is fiber cement too heavy for my house?",
+   "a": "It is much heavier than vinyl, but a sound wood-framed wall normally carries it without added structure. The weight matters for handling and for nailing into studs rather than for the frame itself."
+  },
+  {
+   "q": "Why is there metal or flashing behind the board joints?",
+   "a": "Butt joints are where water gets past the face. The flashing strip behind each one catches that water and sends it back out over the course below, so it never sits on the sheathing."
+  },
+  {
+   "q": "Will fiber cement need painting later?",
+   "a": "Eventually, yes, like any painted surface, though a factory finish holds longer than paint applied on site. Caulked joints and sealed cut edges should be checked during the same visits."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; our project records."
+}

@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "canton",
+ "meta": "Window replacement in Canton, MA: glass chosen by heating fuel, insert or full-frame per opening, stretch-code town, and the narrow 2026 Mass Save offer.",
+ "answer": "Maia Construction replaces windows in Canton homes, measuring each opening separately and choosing insert or full-frame installation from the state of the frame and sill. Every unit sits on a sill pan, is sealed with low-expansion foam, and is priced per opening in a free written estimate.",
+ "housesHeading": "Heating fuel, frames and failed seals",
+ "houses": [
+  "Canton heats mostly with gas. Of 9,630 occupied homes, the Census counts 5,754 on utility gas, 1,859 on electricity and 1,574 on fuel oil. That mix shapes the glass. Houses heated with oil or electricity often pay more for every unit of heat lost through a window, so upgraded glass, such as triple pane on north and west walls, earns its cost back sooner there. In a gas-heated house a good double-pane low-e unit with careful air sealing at the frame usually covers it.",
+  "Each opening is measured on its own, at three points across and three points down, because frames settle out of square. With a sound frame and sill we fit an insert and keep the interior trim. If the sill is soft or the frame has racked, full-frame replacement is the honest answer and is quoted that way. Older double-hungs hung on sash weights leave hollow pockets beside the frame; once the weights come out, those pockets are filled with insulation.",
+  "Fog between panes means the seal has failed, a common fate of double-pane units from the 1990s, and it cannot be cleaned out; the sash or unit has to go. We confirm bedroom windows still meet egress size before ordering, and we close one opening before opening the next, so no room sits exposed overnight."
+ ],
+ "materialHeading": "Glass, energy code and brands",
+ "material": [
+  "Canton adopted the state's stretch energy code on July 1, 2017, and the state lists the town for the specialized code starting January 1, 2027; the Building Department will say which performance figures it expects on a replacement unit. Our photographed jobs include Marvin windows and Pella windows with a Pella sliding door. Glass coating is chosen elevation by elevation: one that blocks more solar heat on a west wall, one that lets more winter sun through on a south wall."
+ ],
+ "permitHeading": "Rebates, lead and the permit",
+ "permit": "Eversource supplies both electricity and gas in town and sponsors Mass Save, whose 2026 offer of $75 a window covers only assessed single-pane units swapped for ENERGY STAR Most Efficient models (confirm on masssave.com). Installs in 2026 fall outside the federal credit, which ended December 31, 2025. Sashes in pre-1978 homes come under lead-safe rules, and we file the window permit.",
+ "nearbyHeading": "Window work we photographed",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Our nearest photographed window job is 22 miles north in Woburn: replacement windows and a new bay on a ranch, installed along with new vinyl siding and PVC trim."
+ },
+ "faqs": [
+  {
+   "q": "Is triple pane worth it?",
+   "a": "On a house heated with oil or electricity, on walls facing north and west, it can be. On a gas-heated house, a good double-pane low-e unit usually does the job for less."
+  },
+  {
+   "q": "Will you keep my interior trim?",
+   "a": "With an insert, yes, as long as the frame and sill are sound. Full-frame work removes the old frame and usually means new interior casing."
+  },
+  {
+   "q": "Could a new window make a bedroom fail egress?",
+   "a": "It could if the clear opening shrinks, which is why we check every bedroom window before anything is ordered."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER energy code adoption list (2026-11-03); masssave.com and irs.gov (read 2026-12-08); EPA RRP rule; our project records."
+}

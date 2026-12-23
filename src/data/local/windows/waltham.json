@@ -1,0 +1,38 @@
+{
+ "service": "windows",
+ "city": "waltham",
+ "meta": "Window replacement in Waltham, MA: insert or full-frame, glass chosen by heating fuel and wall direction, and the 2026 Mass Save terms. Free estimate.",
+ "answer": "Maia Construction replaces windows in Waltham homes, measuring every opening on its own and choosing insert or full-frame by the condition of the frame and sill. Each unit sits on a sill pan and is sealed with low-expansion foam, and the written estimate is free.",
+ "housesHeading": "What the heating fuel says about the glass",
+ "houses": [
+  "The fuel a Waltham house burns changes what a better window is worth. Of the city's 25,498 occupied homes, the Census counts 13,624 heated with utility gas, 5,993 with electricity and 4,830 with oil. In a house heated by oil or electric baseboard, every unit of heat that leaks through old glass tends to be dear, and a triple-pane unit on the north and west walls can earn its place. In a gas-heated house, a double-pane unit with a low-e coating, tightly sealed in its opening, captures most of the gain.",
+  "Old openings need individual attention. Behind the casing of an original double-hung sit the weight pockets, hollow and open to the outdoors; once the cords and weights come out, those cavities are filled with insulation before the new unit goes in. Each opening is measured three times across and three times up, and the window is ordered to the smallest reading. A soft sill or a frame racked out of square calls for full-frame replacement instead of an insert.",
+  "Insulated glass from the 1990s is now old enough for its seals to fail and fog between the panes. A fogged unit cannot be cleared; the sash or the whole window is replaced. Bedroom windows are checked for egress before ordering, because a replacement that shrinks the clear opening can fall short of what a bedroom must offer as an escape route."
+ ],
+ "materialHeading": "Glass by elevation, frames by house",
+ "material": [
+  "Glass is chosen wall by wall: a coating that holds winter heat in on the north side, one that cuts summer gain on a west wall in the afternoon sun. Frames come in vinyl, fiberglass or clad wood, and our own job photos include Marvin and Pella units. Waltham has built under the state's stretch energy code since July 2012, so ask that every quoted unit show its rated U-factor on the label and in the written scope."
+ ],
+ "permitHeading": "Rebates, credits, lead and the permit",
+ "permit": "Eversource supplies Waltham's electricity and National Grid its gas, and both sponsor Mass Save. In 2026 Mass Save lists $75 per window only when single-pane windows, counted first in a Home Energy Assessment, are replaced with ENERGY STAR Most Efficient models; check masssave.com for current terms. The federal credit ended with work finished by December 31, 2025. Window replacement goes on a building permit, and since 69% of the city's homes predate 1980, many fall under federal lead-safe rules when old sashes come out.",
+ "nearbyHeading": "Windows and a bay in Woburn",
+ "nearby": {
+  "projectId": "woburn-ma-siding-windows",
+  "text": "Eight miles northeast in Woburn, we fitted replacement windows and a new bay window in a ranch as part of a full exterior, and cut a curved PVC casing on site for its Palladian arch."
+ },
+ "faqs": [
+  {
+   "q": "Will new windows stop my drafts?",
+   "a": "Only if the gap around the frame is sealed as well. Much of the air in an old opening comes around the frame and through the weight pockets, not through the glass, which is why the pockets and the perimeter get as much attention as the unit."
+  },
+  {
+   "q": "Do I lose my interior trim?",
+   "a": "Not with an insert, which sits inside the old frame and leaves the inside casing in place. A full-frame replacement removes the old frame, and the interior trim is reset or replaced around it."
+  },
+  {
+   "q": "Should I restore my old wood sashes instead?",
+   "a": "If the frames are sound and the look of the house depends on them, restoration by a sash specialist can make sense. We replace windows, and we will say when an original is worth keeping."
+  }
+ ],
+ "sources": "US Census Bureau ACS 2020-2024 (B25034, B25040); MassGIS utility layers; Mass. DOER stretch code adoption list; masssave.com and irs.gov; EPA RRP rule; our project records."
+}

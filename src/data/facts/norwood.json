@@ -5,7 +5,7 @@
  "zip": "02062",
  "isShopTown": false,
  "fromShop": {
-  "straightMiles": 40,
+  "straightMiles": 39,
   "direction": "east",
   "roadMiles": 54,
   "minutesNoTraffic": 75,
@@ -136,6 +136,12 @@
   "nightsAtOrBelowZeroF": 4,
   "precipitationInches": 49,
   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+ },
+ "researched": {
+  "permitOffice": "Town of Norwood Building Department, Town Hall, 566 Washington Street, Room 8 (ground floor). Applications go through the town's Online Permitting System.",
+  "source": "https://www.norwoodma.gov/departments/building/",
+  "checked": "2026-12-14",
+  "note": "Read through a search summary of the town's own pages; not fetched directly."
  },
  "nearestTownsWeServe": [
   {
@@ -324,6 +330,7 @@
   "11",
   "12",
   "13",
+  "14",
   "15",
   "17",
   "20",
@@ -358,6 +365,7 @@
   "194",
   "265",
   "303",
+  "566",
   "780",
   "976",
   "1199",

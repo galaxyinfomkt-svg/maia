@@ -1,0 +1,38 @@
+{
+ "service": "fiber-cement-siding",
+ "city": "westford",
+ "meta": "Fiber-cement siding in Westford, MA: HardiePlank lap boards, joint flashing, snow clearances for a 50 psf ground snow load, flat walls and paint.",
+ "answer": "Maia Construction installs fiber-cement lap siding on Westford homes, including James Hardie's HardiePlank, with a strip of flashing behind every butt joint and every cut edge sealed. The written estimate costs nothing and names the board, the finish and the trim it meets.",
+ "housesHeading": "Painted-wood looks without the scraping",
+ "houses": [
+  "Westford's median home value is $748,500 by the Census, and on houses of that standing the siding has to read as painted wood from the street. Fiber cement does that without the scraping and repainting cycle real wood asks for. It does not rot, insects leave it alone and it will not burn, which makes it a natural candidate for a colonial-style house that once wore cedar clapboard.",
+  "The trade-off is weight and precision. A plank is heavy and brittle until it is nailed off, so it is carried on edge, cut outdoors with a saw fitted for dust control, and never hung on a wall that has not been checked with a straightedge. A long elevation lit by low winter sun shows every dip in the sheathing through a fiber-cement board, so we correct the plane before the first course goes on.",
+  "Snow decides the clearances. The state code sets Westford's ground snow load at 50 psf, pounds of snow on each square foot of level ground, and snow sliding off a roof can pile against the wall below it for weeks. The board must stop short of any roof surface it meets, of a deck and of finished grade, with kick-out flashing where a roof edge ends against the wall. A plank buried in wet snow every winter draws water into its bottom edge; that gap is what keeps it dry."
+ ],
+ "materialHeading": "Factory finish or primed board",
+ "material": [
+  "Boards come factory-finished, such as Hardie's ColorPlus line, or primed for painting on site. The baked-on factory finish holds its colour longer; primed board lets you choose any paint and touch up freely. Nails are hidden under the next course wherever the profile allows. The manufacturer's warranty is written around its installation instructions, so ask any bidder which of those steps their price covers, joint flashing and edge sealing included."
+ ],
+ "permitHeading": "Permit and older paint",
+ "permit": "The Westford Building Department reviews re-siding applications, which the town takes through its online permit portal, and we file as the contractor. On a house built before 1978, cutting or sanding old painted trim falls under federal lead-safe rules, so get the method in writing.",
+ "nearbyHeading": "HardiePlank in Marlborough",
+ "nearby": {
+  "projectId": "marlborough-ma-siding",
+  "text": "The fiber-cement job we can show is a new carriage house in Marlborough, 17 miles south of Westford, clad in HardiePlank. It shows the lap boards and corner details on new framing; it is not a re-side of an older home."
+ },
+ "faqs": [
+  {
+   "q": "Does fiber cement need painting?",
+   "a": "Factory-finished board goes up already coloured. Primed board is painted soon after installation. Either way the cut ends are sealed as the boards are hung."
+  },
+  {
+   "q": "Can it match the clapboard on the rest of the house?",
+   "a": "Lap boards come in exposures close to traditional clapboard, so an addition can follow the existing lines. The colour is matched in paint."
+  },
+  {
+   "q": "Why does it take more labour than vinyl?",
+   "a": "Each board is heavier, cuts need dust control and every joint is flashed. That care shows up in the labour line of the estimate."
+  }
+ ],
+ "sources": "US Census ACS 2020-24 (median home value); 780 CMR 10th ed., Table 301.2(2); EPA RRP rule (40 CFR 745); our project records."
+}

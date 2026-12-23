@@ -1,0 +1,38 @@
+{
+ "service": "cedar-shingle-siding",
+ "city": "norwood",
+ "meta": "Cedar shingle siding in Norwood, MA: hand-coursed red or white cedar, rainscreen backing for 49 inches of yearly rain, stainless nails, weaving repairs.",
+ "answer": "Maia Construction puts up new cedar shingle walls in Norwood and repairs old ones, hand-coursed over a breathable underlayment with two stainless or hot-dipped nails in every shingle. We weave single shingles into an existing wall or re-shingle a full elevation, in red or white cedar, natural or pre-finished. The estimate comes in writing at no charge.",
+ "housesHeading": "Wet years, many frosts: what cedar needs here",
+ "houses": [
+  "Norwood averages 49 inches of precipitation a year, according to NOAA's 1991-2020 normals for the town. Cedar handles that well as long as the back of each shingle can dry. Shingles nailed flat against felt on solid sheathing stay damp behind long after the rain stops, and damp backs are what make shingles cup, split and grow moss. We set new shingles over a rainscreen mat or a breathable underlayment so air can move and the wood dries from both faces.",
+  "The same records count 129 frost nights in a typical year, with a spread of 105 to 149 from one winter to the next. Each freeze works on water held in a crack, a cupped edge or a split, and a north wall that never sees sun can stay wet enough for that cycle to finish shingles well before the south side goes. Joints in each course are offset at least an inch and a half from the joints below, so water running down a seam lands on solid wood.",
+  "Fasteners and the bottom course decide how long a shingle wall lasts. Plain steel nails rust within a few seasons and bleed dark streaks down the face, so only stainless or hot-dipped galvanized nails go in. The first course stays clear of soil and mulch, because splash keeps the bottom row wet. Where only a patch has failed, single shingles are woven into the existing courses; new cedar starts paler than its neighbors for a season or two, then closes the gap."
+ ],
+ "materialHeading": "Red or white cedar, natural or pre-finished",
+ "material": [
+  "Both western red cedar and eastern white cedar make good wall shingles, and the choice is mostly about look. Left natural, either one weathers from honey to silver-grey, unevenly at first and fastest where sun and rain hit hardest. Pre-finished shingles arrive stained or primed from the mill, so the color is even from the first day and the first coat went on under cover, with every edge sealed. At the estimate, ask which species and grade the quote names, whether the shingles are sorted for width, what nails and backing are included, and how corners will be finished: woven shingle corners or trim boards."
+ ],
+ "permitHeading": "No district review in Norwood",
+ "permit": "The state's historic inventory lists no local historic district in Norwood, so re-shingling here does not need a district commission's certificate; whether the job needs a building permit is up to the town Building Department, and we file when it does.",
+ "nearbyHeading": "Shingle work we photographed",
+ "nearby": {
+  "projectId": "reading-ma-cedar",
+  "text": "Our photographed cedar job is in Reading, 23 miles north of Norwood: hand-coursed western red cedar shingles on a gambrel-roofed addition, finished with new white trim and corner boards. The pictures show the coursing and the corner detail we use."
+ },
+ "faqs": [
+  {
+   "q": "Should I stain new cedar or let it weather?",
+   "a": "Either works. Natural cedar turns silver on its own, patchy for the first few years. A stain or a pre-finished shingle keeps one color across the wall but needs recoating over time."
+  },
+  {
+   "q": "Why are some shingles on my house curling?",
+   "a": "Most often the backs cannot dry, or wide shingles were nailed without enough room to move. Curling across a whole wall points to the backing behind it; a few curled shingles can be swapped out one at a time."
+  },
+  {
+   "q": "Can new shingles on an addition match the old house?",
+   "a": "Exposure and coursing can be matched exactly. The color will differ at first because new wood is lighter; it evens out in a season or two, or a bleaching stain can bridge the difference now."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 averages; Massachusetts Historical Commission inventory (MACRIS) via MassGIS; our project records."
+}
